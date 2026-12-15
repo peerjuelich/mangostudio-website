@@ -361,3 +361,4 @@ h1, h2, h3, p { margin: 0; }
 .mb-ph { align-self: stretch; min-height: 420px; border-radius: 6px 6px 0 0; background: #E3DFD8 center / cover no-repeat; }
 .mb-ph.is-half { background-size: auto 200%; background-position: center bottom; }
 @media (max-width: 991px) { .mb-hero.has-ph .mb-w { grid-template-columns: 1fr; gap: 0; } .mb-hero.has-ph .mb-w > div:first-child { padding-bottom: 40px; } .mb-ph { min-height: 260px; } }
+.lv-v:not(.is-shot) { background-size: contain; background-position: center bottom; }
