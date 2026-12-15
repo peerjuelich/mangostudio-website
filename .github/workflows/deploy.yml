@@ -42,6 +42,7 @@ jobs:
         uses: actions/deploy-pages@v4
       # Tells Bing and the other IndexNow search engines which pages exist, only on the public domain.
       - name: IndexNow
+        continue-on-error: true
         run: |
           # mangostudio.ai is built by its own host from the same push; wait until the new build is up.
           for i in $(seq 1 30); do [ "$(curl -s -o /dev/null -w '%{http_code}' https://mangostudio.ai/584d72432460d16aad11800c32e74e4d.txt)" = 200 ] && break; sleep 10; done
