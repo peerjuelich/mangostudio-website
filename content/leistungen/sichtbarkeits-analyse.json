@@ -1,7 +1,7 @@
 {
  "slug": "sichtbarkeits-analyse",
  "crumb": "Sichtbarkeits-Analyse",
- "kick": "Schritt 1 von 3",
+ "kick": "Schritt 2 von 4",
  "title": "Sichtbarkeits-Analyse: SEO- und GEO-Audit für Google und ChatGPT | Mango Studio",
  "description": "Wen empfehlen ChatGPT und Google statt Ihnen, und warum? Die Sichtbarkeits-Analyse zeigt es in 5 Arbeitstagen, mit Liste der Änderungen. Ab 990 €.",
  "h1": "Erfahren Sie, warum die KI Ihre Wettbewerber empfiehlt",
@@ -103,9 +103,9 @@
   [
    "Passt, wenn",
    [
-    "Unternehmen, die wollen, dass Kunden sie direkt finden und nicht über ein Portal.",
-    "Etablierte Unternehmen, die bei Google gut dastehen, aber in KI-Antworten fehlen.",
-    "Unternehmen, die von Agenturen enttäuscht wurden und erst wissen wollen, wo sie stehen, bevor sie wieder jemanden bezahlen."
+    "Sie wollen, dass Kunden Sie direkt finden und nicht über ein Portal.",
+    "Sie stehen bei Google gut da, fehlen aber in KI-Antworten.",
+    "Sie wurden von Agenturen enttäuscht und wollen erst wissen, wo Sie stehen, bevor Sie wieder jemanden bezahlen."
    ]
   ],
   [
@@ -163,7 +163,7 @@
  ],
  "data": {
   "h2": "Woher die KI ihre Quellen nimmt",
-  "p": "Mehr als die Hälfte der Quellen, auf die sich ChatGPT und Google stützen, sind die Websites der Unternehmen selbst. Was auf Ihrer Seite steht, entscheidet also mit, ob die KI Sie empfiehlt.",
+  "p": "In vier von 16 Fragengruppen unserer Studie (224 Antworten, Oktober 2026) kam mehr als die Hälfte der Quellen von den Websites der Unternehmen selbst. Was auf Ihrer Seite steht, zählt also mit, wenn die KI ihre Antwort zusammenstellt.",
   "cap": "Anteil der zitierten Quellen aus 4 von 16 Fragengruppen (224 Antworten), KI-Empfehlungsstudie 2026, 15.10.2026"
  },
  "side_img": false,

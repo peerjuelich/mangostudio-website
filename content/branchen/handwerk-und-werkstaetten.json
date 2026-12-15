@@ -58,7 +58,7 @@
   ],
   [
    "Ein Assistent für das Büro",
-   "Ein Chat, in dem Sie Aufträge anlegen, Rechnungen erstellen lassen und Unterlagen für den Steuerberater sammeln. Er arbeitet mit den Programmen, die Sie schon haben."
+   "Ein Chat, in dem Sie Aufträge anlegen, Rechnungen erstellen lassen und Unterlagen für den Steuerberater sammeln. Welche Ihrer Programme sich anbinden lassen, prüfen wir vorab."
   ]
  ],
  "q_h": "Was Ihre Kunden Google und ChatGPT fragen",
@@ -100,7 +100,7 @@
   ]
  ],
  "r_h": "Worauf wir bei Ihrer Werbung achten",
- "r_sub": "Ihre Kammer und Ihr Anwalt haben das letzte Wort. Wir halten uns an diese Grundsätze.",
+ "r_sub": "Damit Ihre Werbung keine Abmahnung riskiert, halten wir uns an diese Grundsätze.",
  "rules": [
   [
    "Meister und Innung nur, wenn es stimmt",
@@ -134,7 +134,7 @@
   ],
   [
    "Muss ich meine Software wechseln?",
-   "Nein. Wir schließen Website und Assistent an die Programme an, mit denen Sie heute arbeiten."
+   "Nein. Wir prüfen vorab, welche Ihrer Programme sich anbinden lassen, und bauen darauf auf."
   ],
   [
    "Können Sie garantieren, dass ChatGPT meinen Betrieb nennt?",

@@ -19,7 +19,7 @@ const faq = [
   ['Welche Daten brauchen Sie?', 'Ihre Website, Ihren Vornamen, Ihre Firma, Ihre WhatsApp-Nummer und Ihre E-Mail-Adresse. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
   ['Was ist der Unterschied zur Sichtbarkeits-Analyse?', 'Der kostenlose Check stellt ChatGPT zwei typische Kundenfragen und eine Frage zu Ihrem Unternehmen. Die Analyse stellt alle wichtigen Kundenfragen in ChatGPT und Google, vergleicht Sie mit drei Wettbewerbern, prüft Website, Google-Profil und Bewertungen und gibt Ihnen eine Liste der Änderungen mit Festpreis.'],
   ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
-  ['Ist KI-Sichtbarkeit nur ein Hype?', 'Immer mehr Kunden fragen ChatGPT und Google, bevor sie anrufen, und die KI antwortet mit Namen. In unserer Studie nannte sie bei 174 von 182 Fragen nach einem Anbieter konkrete Firmen.'],
+  ['Ist KI-Sichtbarkeit nur ein Hype?', 'Immer mehr Kunden fragen ChatGPT und Google, bevor sie anrufen, und die KI antwortet mit Namen. In unserer KI-Empfehlungsstudie 2026 (Oktober 2026) nannte sie bei 174 von 182 Fragen nach einem Anbieter konkrete Firmen.'],
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
@@ -46,7 +46,7 @@ const schema = [
             <div class="ck-row"><label for="ck-firma">Firmenname</label><input id="ck-firma" name="Firmenname" type="text" autocomplete="organization" maxlength="256" placeholder="Ihre Firma" required /></div>
             <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp-Nummer, dorthin schicken wir Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="tel" autocomplete="tel" maxlength="256" placeholder="+49 …" required /></div>
             <div class="ck-row is-full"><label for="ck-email">E-Mail</label><input id="ck-email" name="E-Mail" type="email" autocomplete="email" maxlength="256" placeholder="name@ihre-firma.de" required /></div>
-            <label class="ck-opt is-full"><input type="checkbox" id="ck-optin" name="Follow-up-E-Mails" /><span>Ja, schicken Sie mir in den 10 Tagen nach meiner Bestätigung bis zu 3 E-Mails: einen Tipp zu meinem Ergebnis, ein Kundenbeispiel und eine Einladung zum Gespräch. Abmeldung jederzeit.</span></label>
+            <label class="ck-opt is-full"><input type="checkbox" id="ck-optin" name="Follow-up-E-Mails" /><span>Ja, schicken Sie mir in den 10 Tagen nach dem Check bis zu 3 E-Mails: einen Tipp zu meinem Ergebnis, ein Kundenbeispiel und eine Einladung zum Gespräch. Abmeldung jederzeit.</span></label>
             <input type="hidden" name="Branche" id="ck-branche" value="" />
             <input class="ck-go is-full" type="submit" value="Kostenlos prüfen" data-wait="Einen Moment bitte" />
             <p class="ck-legal is-full">Hinweise zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
@@ -103,6 +103,7 @@ const schema = [
       </div>
       <ul class="ib-faq">{faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
     </div>
+    <div class="m28-w"><p class="m28-more"><a class="btn" href="#wf-form-Kostenloser-Check">Zum Formular</a></p></div>
   </section>
 
   <script is:inline>

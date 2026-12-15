@@ -80,7 +80,6 @@ const schema = [
   {d.proof && (
     <section class="m28 dk ib ib-proof" aria-labelledby="ib-pr">
       <div class="m28-w">
-        <p class="kick"><i></i>Aus unserer Arbeit</p>
         <h2 class="sr" id="ib-pr">Aus unserer Arbeit</h2>
         <ul class={`ib-pr is-${Math.min(d.proof.length, 3)}`}>{d.proof.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul>
       </div>
@@ -90,7 +89,6 @@ const schema = [
   {!d.proof && (
     <section class="m28 dk ib ib-proof" aria-labelledby="ib-pr">
       <div class="m28-w">
-        <p class="kick"><i></i>Aus unserer Arbeit</p>
         <h2 class="sr" id="ib-pr">Aus unserer Arbeit</h2>
         <ul class="ib-pr is-1"><li><h3>Noch kein veröffentlichtes Kundenprojekt in dieser Branche</h3><p>Wie wir arbeiten und messen, zeigt das Projekt Immobilien Klose in Bielefeld, mit jedem Schritt und jedem Messdatum. <a href="/ergebnisse/immobilien-klose">Zur Fallstudie</a></p></li></ul>
       </div>

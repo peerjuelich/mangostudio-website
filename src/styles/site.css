@@ -265,7 +265,7 @@ h1, h2, h3, p { margin: 0; }
 .pl-c li { padding-left: 22px; position: relative; }
 .pl-c li::before { content: ""; position: absolute; left: 0; top: .5em; width: 10px; height: 6px; border-left: 2px solid var(--ember); border-bottom: 2px solid var(--ember); transform: rotate(-45deg); }
 .pl-c .btn { margin-top: auto; }
-.ad { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.ad { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
 .ad a { display: block; padding: 24px 28px; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; background: #fff; }
 .ad h3 { font-size: 22px; font-weight: 520; letter-spacing: -.015em; }
 .ad p { margin-top: 6px; color: var(--graphite); }
@@ -993,3 +993,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input[type="submit
 /* the hero card keeps its height while the question changes */
 .hx-card { min-height: 360px; }
 .hx-q { min-height: 3.4em; }
+
+/* Review round 2 */
+.kt-who { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.kt-who img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center 20%; }
+.kt-who span { display: grid; font-size: 14px; color: var(--graphite); }
+.kt-who b { font-size: 17px; font-weight: 520; color: var(--ink); }

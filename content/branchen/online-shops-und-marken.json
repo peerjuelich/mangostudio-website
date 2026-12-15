@@ -63,12 +63,12 @@
  ],
  "proof": [
   [
-   "Juan Valdez NZ, Kaffee aus Kolumbien",
-   "Für den Shopify-Shop von Juan Valdez in Neuseeland bauen wir seit Oktober 2026 Seiten und Inhalte für Google und KI-Antworten auf. Dazu kommen Newsletter, Aktionen und ein Kaffee-Abo."
-  ],
-  [
    "Autorenexpress, persönliche Briefgeschenke",
    "Vor dem Projekt kam Autorenexpress in 9 von 120 getesteten KI-Antworten vor. Wir haben acht Seiten für einzelne Anlässe und eine Seite für das Briefabo gebaut, live seit Ende Oktober 2026."
+  ],
+  [
+   "Juan Valdez NZ, Kaffee aus Kolumbien",
+   "Für den Shopify-Shop von Juan Valdez in Neuseeland bauen wir seit Oktober 2026 Seiten und Inhalte für Google und KI-Antworten auf. Dazu kommen Newsletter, Aktionen und ein Kaffee-Abo."
   ]
  ],
  "q_h": "Was Ihre Kunden Google und ChatGPT fragen",
@@ -110,7 +110,7 @@
   ]
  ],
  "r_h": "Worauf wir bei Ihrer Werbung achten",
- "r_sub": "Ihr Anwalt hat das letzte Wort. Wir halten uns an diese Grundsätze.",
+ "r_sub": "Damit Ihre Werbung keine Abmahnung riskiert, halten wir uns an diese Grundsätze.",
  "rules": [
   [
    "Preise vollständig",
@@ -126,7 +126,7 @@
   ],
   [
    "Newsletter nur mit Einwilligung",
-   "Wir schreiben nur Menschen an, die zugestimmt haben oder bereits bei Ihnen gekauft haben."
+   "Wir schreiben nur Menschen an, die zugestimmt haben. Bestandskunden bekommen nur Hinweise auf ähnliche eigene Produkte, und in jeder E-Mail steht, wie man widerspricht."
   ]
  ],
  "faq": [
