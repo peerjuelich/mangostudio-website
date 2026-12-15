@@ -5,6 +5,6 @@ export default defineConfig({
   site: 'https://mangostudio.ai',
   trailingSlash: 'never',
   build: { format: 'file' },
-  redirects: { '/individuelle-projekte': '/ki-automatisierung' },
+  redirects: { '/individuelle-projekte': '/ki-automatisierung', '/contact': '/kontakt', '/social-media': '/leistungen', '/linkedin': '/leistungen' },
   integrations: [sitemap()],
 });
