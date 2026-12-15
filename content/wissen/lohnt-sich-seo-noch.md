@@ -64,14 +64,7 @@ written_on: 15.12.2026
 <h2>Welche Rolle spielt die eigene Website in KI-Antworten?</h2>
 <p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
 
-<table><thead><tr><th>Art der Quelle</th><th>ChatGPT, Oktober 2026</th><th>Google KI-Antworten, Oktober 2026</th></tr></thead><tbody>
-<tr><td>Die eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Kartenlisten</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>Bestenlisten („Die besten …“)</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody></table>
+
 <p>Die eigene Website war bei beiden Systemen mit Abstand die häufigste Quelle. Wer seine Website für die Suche pflegt, arbeitet also am größten Teil der Belege, die KI-Antworten zitieren.</p>
 <p>Welche Seiten einer Website gebraucht werden, hängt von der Art der Frage ab. Seiten, die eine Leistung mit Ort klar benennen, passen zur ersten Art von Frage, Ratgebertexte zu typischen Problemen Ihrer Kunden zur zweiten.</p>
 <p>ChatGPT und Google kommen dabei oft zu unterschiedlichen Ergebnissen. Die eigene Website ist der Teil der Arbeit, der beiden Systemen zugutekommt.</p>

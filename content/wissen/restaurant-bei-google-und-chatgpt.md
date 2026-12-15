@@ -32,19 +32,7 @@ written_on: 15.12.2026
 <p>ChatGPT nutzt für lokale Fragen den ungefähren Standort der fragenden Person. Laut OpenAIs Hilfeseite „Searching the web with ChatGPT“ (Stand Dezember 2026) kann ChatGPT einen ungefähren Standort aus der IP-Adresse verwenden, um passende lokale Ergebnisse zu liefern, und auf iOS und Android kann die Antwort eine Karte enthalten. Ein genauer Gerätestandort wird laut derselben Seite nur genutzt, wenn die Person ihn freigibt.</p>
 <p>Für Antworten auf Kartenbasis zählt eine vollständige Adresse. Für ein Restaurant heißt das: Straße, Hausnummer und Ort müssen im Google-Profil, auf der Website und in Verzeichnissen gleich lauten.</p>
 <p>Die folgende Tabelle zeigt die Anteile aus der Erhebung vom Oktober 2026, getrennt nach ChatGPT und Googles KI-Antworten.</p>
-<table>
-<thead>
 
-</thead>
-<tbody>
-<tr><td>Website des Anbieters selbst</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>„Beste“-Listen</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody>
-</table>
 <p>Ein Restaurant, das in der Lokalpresse oder in einer Liste der besten Lokale seiner Stadt vorkommt, hat damit bei Google eine zusätzliche Chance, zitiert zu werden.</p>
 <p>Google beschreibt die Rolle des Profils selbst. In Googles Leitfaden zur Optimierung für generative KI-Funktionen in der Google Suche (zuletzt aktualisiert am 2. Dezember 2026) steht, dass Unternehmensprofile helfen können, Produkte und Dienstleistungen in KI-Antworten und in anderen Suchergebnissen sichtbar zu machen. Gemeint sind damit die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den normalen Suchergebnissen und der <a href="/glossar/ki-modus">KI-Modus</a>, eine eigene Suchansicht, in der Google ganze Antworten formuliert und den Google laut seinem deutschen Blog am 8. Oktober 2025 in Deutschland, Österreich und der Schweiz gestartet hat.</p>
 <p>Beide Systeme empfehlen oft unterschiedliche Betriebe. Die Arbeit für Google heißt <a href="/glossar/seo">SEO</a>, die Arbeit für KI-Antworten <a href="/glossar/geo">GEO</a>, und für ein Restaurant überschneiden sich beide stark, wie der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a> genauer erklärt.</p>

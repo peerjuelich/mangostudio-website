@@ -317,6 +317,9 @@
    },
    {
     "case": "fischer-geserich"
+   },
+   {
+    "case": "maak-immobilien"
    }
   ],
   "work_label": "Für Makler",
@@ -1095,37 +1098,8 @@
   ],
   "work": [
    {
-    "card": {
-     "client": "Calla REF",
-     "country": "Österreich",
-     "logo": "/m/6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg",
-     "panel": "sun",
-     "ui": {
-      "t": "Antworten",
-      "b": "3 SPRACHEN",
-      "rows": [
-       [
-        "Deutsch",
-        "",
-        1
-       ],
-       [
-        "Englisch",
-        "",
-        1
-       ],
-       [
-        "Rumänisch",
-        "",
-        1
-       ]
-      ]
-     },
-     "built": "Sichtbarkeit in Google und KI für ein Reformer-Pilates-Studio in Wien, auf Deutsch, Englisch und Rumänisch",
-     "chips": [
-      "Sichtbarkeit in Google und KI"
-     ]
-    }
+    "case": "calla-ref",
+    "built": "Sichtbarkeit in Google und KI für ein Reformer-Pilates-Studio in Wien, auf Deutsch, Englisch und Rumänisch"
    }
   ],
   "work_label": "Für Studios",
@@ -1609,38 +1583,8 @@
   ],
   "work": [
    {
-    "card": {
-     "client": "The Jetset Society",
-     "country": "Österreich",
-     "logo": "/m/6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg",
-     "panel": "ember",
-     "ui": {
-      "t": "Anfragen",
-      "b": "NEU",
-      "rows": [
-       [
-        "Hochzeit",
-        "",
-        1
-       ],
-       [
-        "Firmenfeier",
-        "",
-        1
-       ],
-       [
-        "Gala",
-        "",
-        1
-       ]
-      ]
-     },
-     "built": "Liveband aus Wien: Website und Sichtbarkeit für Events im Raum Wien",
-     "chips": [
-      "Website",
-      "Sichtbarkeit in Google und KI"
-     ]
-    }
+    "case": "the-jetset-society",
+    "built": "Liveband aus Wien: Website und Sichtbarkeit für Events im Raum Wien"
    }
   ],
   "work_label": "Für Bands und Künstler",

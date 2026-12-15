@@ -163,6 +163,33 @@ export const cases = [
     task: 'Die Anzeigen sollten wieder Anfragen von Unternehmen bringen, die eilige Fracht verschicken müssen.',
     items: [['Neue Kampagnen', 'Anzeigen für die Suchen, hinter denen ein Auftrag steht.'], ['Laufende Betreuung', 'Wir sehen uns die Kampagnen regelmäßig an und verbessern sie.']],
   },
+  {
+    slug: 'maak-immobilien', client: 'Maak Immobilien', country: 'Deutschland', logo: M + '6af625a4c3e3eda5fd90c668-logo-maak-immobilien-ink-ce6d0d.svg', sq: true,
+    panel: 'ember', ui: { t: 'Texte', b: 'IN ARBEIT', rows: [['Elbvororte', '', 1], ['Verkauf', '', 1], ['Bewertung', '', 1]] },
+    built: 'Neue Texte und Google-Profil für ein Maklerbüro in den Hamburger Elbvororten', chips: ['Sichtbarkeit in Google und KI', 'Google-Profil'], tags: ['Sichtbarkeit'],
+    h1: 'Neue Texte und ein Google-Profil für ein Maklerbüro in den <em>Elbvororten.</em>',
+    lead: 'Maak Immobilien vermittelt Immobilien in den Hamburger Elbvororten. Wir schreiben die Texte der Website neu und richten das Google-Profil ein.',
+    task: 'Das Büro soll online von Eigentümern in den Elbvororten gefunden werden, bei Google und in KI-Antworten.',
+    items: [['Neue Texte für die Website', 'Seiten, die erklären, was das Büro für Eigentümer in den Elbvororten tut.'], ['Google-Profil', 'Ein gepflegtes Profil mit den richtigen Angaben.']],
+  },
+  {
+    slug: 'calla-ref', client: 'Calla REF', country: 'Österreich', logo: M + '6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg',
+    panel: 'sun', ui: { t: 'Antworten', b: '3 SPRACHEN', rows: [['Deutsch', '', 1], ['Englisch', '', 1], ['Rumänisch', '', 1]] },
+    built: 'Sichtbarkeit in Google und KI für ein Reformer-Pilates-Studio in Wien', chips: ['Sichtbarkeit in Google und KI'], tags: ['Sichtbarkeit'],
+    h1: 'Sichtbarkeit in Google und KI für ein Reformer-Pilates-Studio in <em>Wien.</em>',
+    lead: 'Calla REF ist ein Studio für Reformer Pilates in Wien. Wir arbeiten daran, dass das Studio bei Google und in KI-Antworten gefunden wird, auf Deutsch, Englisch und Rumänisch.',
+    task: 'Gäste suchen ein Studio in mehreren Sprachen. Das Studio soll in jeder davon mit den richtigen Angaben zu Kursen und Preisen gefunden werden.',
+    items: [['Sichtbarkeit in drei Sprachen', 'Deutsch, Englisch und Rumänisch.'], ['Richtige Angaben zu Kursen und Preisen', 'Damit Google und KI-Assistenten das Angebot korrekt wiedergeben.']],
+  },
+  {
+    slug: 'the-jetset-society', client: 'The Jetset Society', country: 'Österreich', logo: M + '6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg',
+    panel: 'ember', ui: { t: 'Anfragen', b: 'NEU', rows: [['Hochzeit', '', 1], ['Firmenfeier', '', 1], ['Gala', '', 1]] },
+    built: 'Sichtbarkeit für eine Liveband im Raum Wien', chips: ['Sichtbarkeit in Google und KI'], tags: ['Sichtbarkeit'],
+    h1: 'Sichtbarkeit für eine Liveband im Raum <em>Wien.</em>',
+    lead: 'The Jetset Society ist eine Liveband für Hochzeiten, Firmenfeiern und Galas im Raum Wien. Wir arbeiten an Website und Sichtbarkeit, damit Veranstalter die Band finden.',
+    task: 'Wer eine Band für sein Fest sucht, fragt Google und immer öfter ChatGPT. Dort soll die Band mit ihrem Angebot auftauchen.',
+    items: [['Website', 'Seiten für jede Art von Veranstaltung.'], ['Sichtbarkeit in Google und KI', 'Damit Veranstalter die Band bei ihrer Suche finden.']],
+  },
 ].map((c) => ({ ...c, steps: steps4, href: `/ergebnisse/${c.slug}` }));
 
 export const byslug = Object.fromEntries(cases.map((c) => [c.slug, c]));

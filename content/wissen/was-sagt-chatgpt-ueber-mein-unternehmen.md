@@ -126,14 +126,7 @@ written_on: 15.12.2026
 <li><strong>Keine Spur bei Problemfragen:</strong> Prüfen Sie, ob Ihre Website die Probleme Ihrer Kunden in eigenen Worten erklärt. Fehlt eine solche Seite, kann die KI sie auch nicht zitieren.</li>
 </ul>
 
-<table><thead></thead><tbody>
-<tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>Bestenlisten</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody></table>
+
 <p>Deshalb lohnt sich der erste Blick auf die eigenen Seiten: Stehen dort Leistungen, Ort und Kontaktdaten klar lesbar als Text, und beantwortet jede Seite die Fragen, die Kunden stellen?</p>
 <p>Die Arbeit daran, dass KI-Antworten Ihre Seiten finden und zitieren, heißt <a href="/glossar/geo">GEO</a>, kurz für Generative Engine Optimization. Sie baut auf <a href="/glossar/seo">SEO</a> auf, der Optimierung Ihrer Website für die klassischen Suchergebnisse. Wie sich beides unterscheidet, erklärt der Leitfaden <a href="/wissen/seo-oder-geo">SEO oder GEO</a>, und was Sie konkret an Ihrer Website ändern können, steht im Leitfaden <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>. Für Immobilienmakler gibt es einen eigenen Leitfaden: <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>.</p>
 

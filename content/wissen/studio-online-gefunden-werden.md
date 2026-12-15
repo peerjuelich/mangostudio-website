@@ -33,19 +33,7 @@ written_on: 15.12.2026
 <p>Dieselben Fragen lassen sich auch ChatGPT oder Googles <a href="/glossar/ki-uebersicht">KI-Übersicht</a> stellen. Die Sichtbarkeit in solchen KI-Antworten heißt <a href="/glossar/geo">GEO</a>.</p>
 <p>Für Studios heißt das: Wer gezielt nach „Pilates in [Stadt]“ fragt, bekommt in der Regel Namen genannt. Wer „Was hilft gegen Rückenschmerzen?“ fragt, bekommt meist Übungen und keine Adresse. Deshalb lohnt es sich, die Website so zu schreiben, dass sie beide Fragen abdeckt: das Angebot mit Ort und die Beschwerden, bei denen ein Kurs hilft.</p>
 
-<table>
-<thead>
-<tr><th>Quelle</th><th>ChatGPT</th><th>Google KI</th></tr>
-</thead>
-<tbody>
-<tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>„Beste“-Listen</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody>
-</table>
+
 <p>Die Adresse spielt dabei eine eigene Rolle. Ein Studio sollte seine Adresse deshalb vollständig und überall gleich angeben: im Profil, im Impressum, auf der Kontaktseite und in Verzeichnissen. Mehr zu den Unterschieden zwischen Google und ChatGPT lesen Sie im <a href="/wissen/bei-chatgpt-gefunden-werden">Artikel darüber, wie man bei ChatGPT gefunden wird</a>.</p>
 <h3>Wie werde ich bei Suchen nach Stadtteil gefunden, etwa „Reformer Pilates Eimsbüttel“?</h3>
 <p>Bei Suchen mit Ort zeigt Google vor allem Kartenergebnisse aus den Unternehmensprofilen. Auf seiner Hilfeseite zum lokalen Ranking schreibt Google: „Lokale Suchergebnisse basieren hauptsächlich auf Relevanz, Entfernung und Beliebtheit.“ Zur Entfernung heißt es dort: „Bei der Entfernung wird berücksichtigt, wie weit ein Unternehmen vom suchenden Kunden entfernt ist.“ Laut derselben Seite kann ein besseres lokales Ranking nicht eingefordert werden, auch nicht gegen Bezahlung.</p>

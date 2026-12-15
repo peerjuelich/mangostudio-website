@@ -27,14 +27,7 @@ written_on: 15.12.2026
 
 <h2>Aus welchen Quellen holen ChatGPT und Google ihre Empfehlungen?</h2>
 
-<table><thead><tr><th>Art der Quelle</th><th>ChatGPT, Oktober 2026</th><th>Google KI-Antworten, Oktober 2026</th></tr></thead><tbody>
-<tr><td>Die eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Kartenlisten</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>Bestenlisten („Die besten …“)</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody></table>
+
 <p>Gemeinsam ist beiden Systemen die eigene Website als wichtigste Quelle.</p>
 <p>ChatGPT stützte sich danach vor allem auf Verzeichnisse und Kartenlisten.</p>
 <p>Google verteilte die übrigen Quellen breiter auf Seiten anderer Herausgeber.</p>

@@ -102,7 +102,7 @@ written_on: 15.12.2026
 </tbody>
 </table>
 <p>Die Bedingungen von Gigmit, Backstage PRO, CHECK24 Profis und Zankyou ließen sich für diesen Artikel nicht prüfen. Lesen Sie Preise, Provision und Kündigungsfrist auf den Seiten dieser Anbieter, bevor Sie ein Profil anlegen.</p>
-<p>Ein Portalprofil ergänzt die Website, es ersetzt sie nicht. Die eigene Website war dort im Oktober 2026 mit 61 % bei ChatGPT und 51 % bei Google die häufigste Quelle, Verzeichnisse und Karteneinträge kamen bei ChatGPT auf 16 % und bei Google auf 3 %. Für Bands mit öffentlichen Konzerten kommen Bandsintown und Eventbrite dazu, weil Fans dort nach Terminen suchen.</p>
+
 <p>So wählen und pflegen Sie Portale:</p>
 <ol>
 <li>Wählen Sie zwei oder drei Portale, die zu Ihrem wichtigsten Anlass passen, zum Beispiel Hochzeitsportale für eine Hochzeitsband und allgemeine Buchungsportale für Firmenfeiern.</li>

@@ -32,19 +32,7 @@ written_on: 15.12.2026
 <p>Für die Sichtbarkeit einer Praxis zählt vor allem die Frage nach einem Anbieter, etwa „Zahnarzt in Lüneburg für Angstpatienten“ oder „Hautarzt in Hannover mit freien Terminen“.</p>
 <p>OpenAI schreibt in seiner Hilfe zur Websuche in ChatGPT (Stand Dezember 2026), dass ChatGPT einen ungefähren Standort aus der IP-Adresse nutzen kann, um passende lokale Ergebnisse zu zeigen. Eine genaue Adresse im Google-Unternehmensprofil und auf der Website ist deshalb die Grundlage für Antworten auf Fragen aus der Umgebung.</p>
 
-<table>
-<thead>
-<tr><th>Art der Quelle</th><th>ChatGPT</th><th>Google KI</th></tr>
-</thead>
-<tbody>
-<tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>„Beste“-Listen</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody>
-</table>
+
 <p>Wie sich klassische <a href="/glossar/seo">SEO</a> und die Optimierung für KI-Antworten, kurz <a href="/glossar/geo">GEO</a>, unterscheiden, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Gesundheit ist für Google ein Thema mit besonderem Anspruch. In der Dokumentation „Creating helpful, reliable, people-first content“ (zuletzt aktualisiert am 5. Oktober 2026) schreibt Google, dass seine Systeme bei Themen, die die Gesundheit von Menschen erheblich beeinflussen können, Inhalten mit starkem E-E-A-T noch mehr Gewicht geben. E-E-A-T steht für Erfahrung, Fachwissen, Autorität und Vertrauenswürdigkeit, und Google nennt das Vertrauen dort ausdrücklich als wichtigsten Teil. Für eine Praxis heißt das: Auf der Website soll klar erkennbar sein, wer mit welcher Qualifikation behandelt.</p>
 

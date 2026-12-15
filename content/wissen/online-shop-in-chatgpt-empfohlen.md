@@ -74,19 +74,7 @@ written_on: 15.12.2026
 
 <h2>Welche Quellen außerhalb meines Shops zählen?</h2>
 <p>Produktdaten erklären, was Sie verkaufen. Ob eine KI gerade Ihren Shop nennt, hängt auch davon ab, was andere über Sie schreiben. Die Arbeit an diesen Quellen nennt man <a href="/glossar/geo">GEO</a>, die klassische Arbeit an Google-Rankings <a href="/glossar/seo">SEO</a>.</p>
-<table>
-<thead>
-<tr><th>Art der Quelle</th><th>ChatGPT</th><th>KI von Google</th></tr>
-</thead>
-<tbody>
-<tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>Bestenlisten</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody>
-</table>
+
 <p>Für einen Shop heißt das: Ratgeberseiten, Größentabellen, Materialangaben und Antworten auf typische Kauffragen gehören auf die eigene Domain, damit die KI sie dort findet und zitieren kann.</p>
 <p>Bei Google spielten in derselben Auswertung vom Oktober 2026 Bestenlisten mit 13 %, Artikel mit 11 % und YouTube mit 7 % der Quellen eine größere Rolle als bei ChatGPT. Ein Shop, dessen Produkte in Testberichten, Vergleichsartikeln oder Videos vorkommen, hat bei Google deshalb mehr Anknüpfungspunkte. Muster an Fachmagazine oder an YouTube-Kanäle aus Ihrer Nische sind ein naheliegender Weg dorthin.</p>
 <p>Wer nur auf einen der beiden Anbieter achtet, sieht also nur einen Teil des Bildes. Wie sich die Arbeit für Google und für KI-Antworten unterscheidet, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>

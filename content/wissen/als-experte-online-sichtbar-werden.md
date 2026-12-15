@@ -26,14 +26,7 @@ written_on: 15.12.2026
 
 <h2>Warum reicht ein guter Fachbeitrag auf der eigenen Website nicht aus?</h2>
 <p>Die Tabelle zeigt, woher die zitierten Quellen stammten.</p>
-<table><thead><tr><th>Art der Quelle</th><th>ChatGPT, Oktober 2026</th><th>KI-Antworten von Google, Oktober 2026</th></tr></thead><tbody>
-<tr><td>Die eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Kartenlisten</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>Bestenlisten („Die besten …“)</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody></table>
+
 <p>Ihre Personenseite und Ihre Fachbeiträge stehen also dort, wo beide Systeme am häufigsten zitieren.</p>
 <p>Bei Google kommt ein großer Teil der Belege von fremden Seiten. Erwähnungen in Fachmedien, Listen und Videos zählen deshalb vor allem für die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung über den Google-Treffern, und für den <a href="/glossar/ki-modus">KI-Modus</a>, den Suchbereich im Gesprächsstil.</p>
 <p>Auch die Art der Frage zählt. Auf Problemfragen antwortet die KI also vor allem mit Erklärungen.</p>

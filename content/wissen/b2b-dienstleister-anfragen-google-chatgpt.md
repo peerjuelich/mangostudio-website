@@ -36,19 +36,7 @@ written_on: 15.12.2026
 
 <h2>Woher nehmen ChatGPT und Google die Firmen, die sie nennen?</h2>
 <p>Die folgende Tabelle zeigt die Anteile.</p>
-<table>
-<thead>
 
-</thead>
-<tbody>
-<tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>„Die besten“-Listen</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody>
-</table>
 <p>Wenn auf Ihrer Website keine Seite zu Ihrer Leistung auf Ihrer Strecke existiert, findet die KI dort nichts, das sie über Sie zitieren kann. Den Unterschied zwischen klassischem <a href="/glossar/seo">SEO</a> und <a href="/glossar/geo">GEO</a>, also der Arbeit für Suchergebnisse und der Arbeit für KI-Antworten, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Google schreibt in seinem Leitfaden zu KI-Funktionen in der Google-Suche (zuletzt aktualisiert am 02.12.2026), dass für die KI-Übersicht und den <a href="/glossar/ki-modus">KI-Modus</a> keine eigenen KI-Textdateien, kein besonderes Markup und keine llms.txt nötig sind. Eine Seite muss laut demselben Leitfaden indexiert sein und mit Textauszug in der Suche erscheinen dürfen. Den größten Einfluss hat nach Googles Angaben Inhalt mit eigenem Blickwinkel, etwa ein Erfahrungsbericht aus erster Hand, statt einer Zusammenfassung dessen, was ohnehin überall steht.</p>
 <p>In der Google Search Console gibt es laut Google-Hilfe seit dem 31.08.2026 für alle Websites weltweit eine Einstellung, mit der Sie Ihre Website von generativen KI-Funktionen wie KI-Übersicht und KI-Modus ausschließen können. Standardmäßig ist jede Website einbezogen. Ein kurzer Blick in diese Einstellung lohnt sich trotzdem, falls jemand sie früher geändert hat.</p>

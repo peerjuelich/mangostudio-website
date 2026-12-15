@@ -32,19 +32,7 @@ written_on: 15.12.2026
 <p>Entscheidend ist, wie die Frage gestellt wird.</p>
 <p>Für eine Steuerkanzlei heißt das: Eine Frage wie „Kann ich mein Arbeitszimmer absetzen?“ bringt eine allgemeine Steuerauskunft, aber keinen Kanzleinamen. Eine Frage wie „Steuerberater für Ärzte in Köln“ bringt Namen. Ihre Website und Ihr Google-Profil müssen deshalb die Anbieterfrage beantworten: wer Sie sind, für wen Sie arbeiten, was Sie übernehmen und in welcher Stadt.</p>
 <p>Woher die KI ihr Wissen über Anbieter holt, zeigt die folgende Tabelle.</p>
-<table>
-<thead>
-<tr><th>Quellentyp</th><th>ChatGPT</th><th>KI-Antworten von Google</th></tr>
-</thead>
-<tbody>
-<tr><td>Website des Anbieters selbst</td><td>61 %</td><td>51 %</td></tr>
-<tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr>
-<tr><td>„Beste“-Listen</td><td>6 %</td><td>13 %</td></tr>
-<tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr>
-<tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
-<tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
-</tbody>
-</table>
+
 <p>Die eigene Kanzlei-Website ist damit die wichtigste einzelne Quelle. Eine vollständige Adresse auf Website und Google-Profil gehört deshalb zu den Grundlagen. Wie <a href="/glossar/seo">SEO</a> für Google und <a href="/glossar/geo">GEO</a> für KI-Antworten zusammenhängen, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 
 <h2>Was darf eine Steuerkanzlei laut Berufsrecht online sagen?</h2>

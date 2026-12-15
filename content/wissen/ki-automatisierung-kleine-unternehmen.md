@@ -111,7 +111,7 @@ written_on: 15.12.2026
 <li>Rechnen Sie die gesparten Stunden mit Ihrem internen Stundensatz in Euro um und stellen Sie den Betrag den monatlichen Kosten des Werkzeugs gegenüber.</li>
 <li>Verteilen Sie die Kosten der Einrichtung auf die Monate, in denen Sie das Werkzeug nutzen wollen, und rechnen Sie sie mit ein.</li>
 </ol>
-<p>Die Kosten sind ein häufiger Grund, KI nicht einzusetzen, aber nicht der häufigste. Laut Destatis (Pressemitteilung vom 24. November 2026) nannten 36 % der Unternehmen ohne KI hohe Kosten als Grund, dagegen 65 % fehlendes Wissen, 61 % Bedenken beim Datenschutz und 60 % unklare rechtliche Folgen.</p>
+
 
 <h2>Wie starte ich die erste KI-Automatisierung ohne unnötiges Risiko?</h2>
 <p>Die folgenden Schritte können Sie ohne Programmierkenntnisse selbst gehen.</p>
