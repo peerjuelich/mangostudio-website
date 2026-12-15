@@ -1,0 +1,24 @@
+name: Import staging pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/import-staging.mjs', 'import.trigger']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/import-staging.mjs
+      - name: Commit the imported pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/legacy public/legacy
+          git diff --cached --quiet || git commit -m "Import pages from the Webflow staging site"
+          git push
