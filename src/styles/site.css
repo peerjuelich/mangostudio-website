@@ -910,3 +910,18 @@ h1, h2, h3, p { margin: 0; }
 .wl-hero .sp-in a { color: var(--paper); text-underline-offset: 3px; }
 .wl-hero .wl-cats a { color: var(--paper); border-color: rgba(245, 243, 239, .3); }
 .wl-hero .wl-cats a[aria-current="page"], .wl-hero .wl-cats a:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+
+/* ---------- Study page header ---------- */
+.st-top { padding-bottom: 0; }
+.st-top .m28-w { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: end; }
+.st-top-t { padding-bottom: 80px; }
+.st-top h1 { margin: 0; font-size: clamp(38px, 4.4vw, 64px); }
+.st-top .kick { margin: 8px 0 20px; }
+.st-top .sp-in { margin: 24px 0 0; }
+.st-top .sp-facts { margin: 40px 0 0; padding: 0; }
+.st-top .sv-note a { color: var(--paper); }
+.st-top-v { padding-bottom: 56px; }
+.st-top-v .r24-st-hcap, .st-top-v .r24-pl, .st-top-v .r24-call { color: rgba(245, 243, 239, .72) !important; }
+@media (max-width: 900px) { .st-top .m28-w { grid-template-columns: 1fr; gap: 0; } .st-top-t { padding-bottom: 40px; } }
+.st-top h1 { color: var(--paper) !important; font-weight: 520 !important; letter-spacing: -.04em !important; line-height: .98 !important; }
+.st-top .sp-in { color: rgba(245, 243, 239, .84) !important; }
