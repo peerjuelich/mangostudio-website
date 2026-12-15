@@ -1381,3 +1381,4 @@ main:has(section.dk) .ct a:focus-visible, main:has(section.dk) .ct button:focus-
 .wk-g { background: none; border: 0; border-left: 1px solid var(--line); border-radius: 0; padding: 0 0 0 28px; }
 .wk-g li { padding-left: 0 !important; }
 .wk-g li::before { display: none !important; }
+@media (max-width: 1000px) { .hx-f { flex-direction: column; gap: 8px; } .hx-f input, .hx-f button { flex: 0 0 52px; height: 52px; width: 100%; border: 1px solid var(--ink); border-radius: 4px; } .hx-v { padding-top: 0; } }
