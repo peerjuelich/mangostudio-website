@@ -1,5 +1,6 @@
 ---
 import Cta from '../../components/Cta.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
 import services from '../../../content/services.json';
 import Base from '../../layouts/Base.astro';
 import { getArticles } from '../../lib/articles.js';
@@ -29,36 +30,36 @@ const schema = [
 ];
 ---
 <Base title={`${a.seoTitle} | Mango Studio`} description={a.description} schema={schema} type="article">
-  <article class="ar">
-    <p class="ar-bc"><a href="/wissen">Insights</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
-    <h1>{a.name}</h1>
-    <p class="ar-ans">{a.answer}</p>
-    <p class="ar-meta"><span>Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a></span><span><time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
-    {toc.length > 2 && (
-      <nav class="ar-toc" aria-label="In diesem Artikel">
-        <p>In diesem Artikel</p>
-        <ol>{toc.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ol>
-      </nav>
-    )}
-    <div class="ar-body" set:html={body} />
-    <aside class="ar-offer">
-      <h2>{offer[0]}</h2>
-      <p>{offer[1]}</p>
-      <a class="b b-ink" href={offerUrl}>{offer[2]}</a>
-    </aside>
-    {a.faq.length > 0 && (
-      <section>
-        <h2 class="ar-sub">Häufige Fragen</h2>
-        <div class="fq">{a.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
-      </section>
-    )}
-    <section>
-      <h2 class="ar-sub">Weiterlesen</h2>
-      <ul class="ar-rel">{related.map((r) => <li><a href={`/wissen/${r.slug}`}><span>{r.category}</span>{r.name}</a></li>)}</ul>
-    </section>
-    <section class="ar-src">
-      <h2 class="ar-sub">Quellen</h2>
-      <Fragment set:html={a.sources} />
+  <article>
+    <header class="ph is-c ah">
+      <div class="wx">
+        <p class="crumb"><a href="/wissen">Insights</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
+        <h1>{a.name}</h1>
+        <p class="ph-l">{a.answer}</p>
+        <p class="ah-m">Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a> · <time datetime={a.date}>{a.writtenOn}</time> · {a.readingTime} Min. Lesezeit</p>
+      </div>
+    </header>
+    <div class="ab">
+      <div class="ar-body" set:html={body} />
+      <aside class="ao">
+        <div><h2>{offer[0]}</h2><p>{offer[1]}</p></div>
+        <a class="b b-white" href={offerUrl}>{offer[2]}</a>
+      </aside>
+      {a.faq.length > 0 && (
+        <section class="ab-s">
+          <h2>Häufige Fragen</h2>
+          <div class="fa-l">{a.faq.map((f) => <details><summary>{f.q}<i aria-hidden="true"></i></summary><p>{f.a}</p></details>)}</div>
+        </section>
+      )}
+      {a.sources.replace(/<[^>]+>/g, '').trim().length > 0 && (
+        <section class="ab-s ab-src"><h2>Quellen</h2><Fragment set:html={a.sources} /></section>
+      )}
+    </div>
+    <section class="sx is-tight" aria-label="Weiterlesen">
+      <div class="wx">
+        <div class="hrow is-btn"><h2 class="h2">Weiterlesen</h2><a class="b b-line" href="/wissen">Alle Artikel</a></div>
+        <ul class="in is-grid">{related.map((r, i) => <li><ArticleCard a={r} i={i} /></li>)}</ul>
+      </div>
     </section>
   </article>
   <Cta />

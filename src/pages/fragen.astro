@@ -6,35 +6,18 @@ import groups from '../data/faq.json';
 const all = groups.flatMap((g) => g.q);
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: all.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Häufige Fragen zu SEO, GEO, Preisen und Zusammenarbeit | Mango Studio" description="Antworten auf die Fragen, die Unternehmen uns am häufigsten stellen: Was macht eine SEO-Agentur, was kostet sie im Monat, was ist GEO und wie läuft die Zusammenarbeit?" schema={schema}>
-  <section class="sp-hero is-flat" aria-labelledby="h1">
-    <div class="m28-w">
-      <p class="sp-bc"><a href="/">Start</a> / Häufige Fragen</p>
-      <h1 id="h1">Häufige Fragen</h1>
-      <p class="sp-in">Alles, was Unternehmen uns vor dem ersten Gespräch fragen, mit einer klaren Antwort.</p>
-      <div class="fx-s">
-        <label class="sr" for="fx-q">Fragen durchsuchen</label>
-        <input id="fx-q" type="search" placeholder="Fragen durchsuchen" autocomplete="off" />
-        <p id="fx-n" aria-live="polite">{all.length} von {all.length} Fragen</p>
-      </div>
+<Base title="Häufige Fragen zu Leistungen, Preisen und Zusammenarbeit | Mango Studio" description="Antworten auf die Fragen, die Unternehmen uns am häufigsten stellen: was wir bauen, was es kostet und wie die Zusammenarbeit läuft." schema={schema}>
+  <section class="ph is-c" aria-labelledby="h1">
+    <div class="wx">
+      <p class="eyebrow">Häufige Fragen</p>
+      <h1 id="h1">Was Unternehmen uns <em>fragen</em>.</h1>
+      <p class="ph-l">Ihre Frage ist nicht dabei? <a href="/kontakt">Schreiben Sie uns</a>, wir antworten innerhalb von 24 Stunden.</p>
     </div>
   </section>
-  <section class="m28">
-    <div class="m28-w fx">
-      {groups.map((g) => (
-        <div class="fx-g">
-          <h2>{g.g}</h2>
-          <div class="fq is-open">{g.q.map(([q, a]) => <details open><summary>{q}</summary><p>{a}</p></details>)}</div>
-        </div>
-      ))}
-      <p class="fx-0" hidden>Dazu haben wir noch keine Antwort. <a href="/kontakt">Schreiben Sie uns</a>, wir antworten innerhalb von 24 Stunden.</p>
-    </div>
-  </section>
+  {groups.map((g, i) => (
+    <section class="sx is-tight" style="padding-top:0" aria-labelledby={'fg-' + i}>
+      <div class="wx fa"><h2 class="h2" id={'fg-' + i} style="font-size:clamp(28px,3vw,40px)">{g.g}</h2><div>{g.q.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div></div>
+    </section>
+  ))}
   <Cta />
-  <script is:inline>
-  (function(){var i=document.getElementById('fx-q'),n=document.getElementById('fx-n'),d=[].slice.call(document.querySelectorAll('.fx details')),z=document.querySelector('.fx-0');
-    i.addEventListener('input',function(){var v=i.value.trim().toLowerCase(),c=0;d.forEach(function(e){var ok=!v||e.textContent.toLowerCase().indexOf(v)>-1;e.hidden=!ok;if(ok)c++;});
-      [].forEach.call(document.querySelectorAll('.fx-g'),function(g){g.hidden=!g.querySelector('details:not([hidden])');});
-      n.textContent=c+' von '+d.length+' Fragen';z.hidden=c>0;});})();
-  </script>
 </Base>

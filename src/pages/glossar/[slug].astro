@@ -16,25 +16,19 @@ const schema = [
 ];
 ---
 <Base title={t.title} description={t.description} schema={schema}>
-  <article class="ar">
-    <p class="ar-bc"><a href="/wissen">Insights</a> / <a href="/glossar">Glossar</a></p>
-    <h1>{t.name}</h1>
-    <p class="ar-ans">{t.def}</p>
-    {t.updated && <p class="ar-meta"><span>Zuletzt aktualisiert: {t.updated}</span></p>}
-    <div class="ar-body" set:html={t.body} />
-    {t.article && (
-      <aside class="ar-offer">
-        <h2>{t.article[1]}</h2>
-        <p>Der ausführliche Artikel zu diesem Begriff, mit Quellen und Datum.</p>
-        <a class="btn" href={t.article[0]}>Artikel lesen</a>
-      </aside>
-    )}
-    {t.related.length > 0 && (
-      <section>
-        <h2 class="ar-sub">Weitere Begriffe</h2>
-        <ul class="gl-rel">{t.related.map(([u, n]) => <li><a href={u}>{n}</a></li>)}</ul>
-      </section>
-    )}
+  <article>
+    <header class="ph is-c ah">
+      <div class="wx">
+        <p class="crumb"><a href="/wissen">Insights</a> / <a href="/glossar">Glossar</a></p>
+        <h1>{t.name}</h1>
+        <p class="ph-l">{t.def}</p>
+      </div>
+    </header>
+    <div class="ab">
+      <div class="ar-body" set:html={t.body} />
+      {t.related && t.related.length > 0 && <section class="ab-s"><h2>Verwandte Begriffe</h2><p class="chips">{t.related.map(([u, n]) => <a href={u}>{n}</a>)}</p></section>}
+      {t.article && <aside class="ao"><div><h2>Mehr dazu</h2><p>{t.article[1]}</p></div><a class="b b-white" href={t.article[0]}>Artikel lesen</a></aside>}
+    </div>
   </article>
   <Cta />
 </Base>

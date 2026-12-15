@@ -1,132 +1,54 @@
 ---
-// Preise: every price on one page.
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-
+import Faq from '../components/Faq.astro';
 const plans = [
-  { k: 'Kostenloser Check', n: '0 €', m: 'Ergebnis in 24 Stunden per WhatsApp', href: '/kostenloser-check', cta: 'Kostenlos prüfen',
+  { k: 'Kostenloser Check', n: '0 €', m: 'Ergebnis per WhatsApp', href: '/kostenloser-check', cta: 'Kostenlos prüfen',
     li: ['ChatGPT bekommt Fragen, wie Ihre Kunden sie stellen', 'Die Antworten im Wortlaut', 'Die Wettbewerber, die statt Ihnen genannt werden', 'Ihr Ergebnis auf einer Skala von 1 bis 5'] },
-  { k: 'Sichtbarkeits-Analyse', n: '990 €', ab: true, m: 'fertig in 5 Arbeitstagen', href: '/leistungen/sichtbarkeit-google-ki', cta: 'Zur Analyse', hot: true,
-    li: ['Alle wichtigen Kundenfragen in ChatGPT und Google', 'Antworten mit Screenshots', 'Vergleich mit 3 Wettbewerbern', 'Prüfung von Website, Google-Profil und Bewertungen', 'Liste der Änderungen mit Festpreis', 'Vorstellung im Gespräch'] },
-  { k: 'Umsetzung', n: '1.900 €', ab: true, m: 'Erste Änderungen nach 2 Wochen', href: '/leistungen/sichtbarkeit-google-ki', cta: 'Zur Umsetzung',
-    li: ['Mit neuer Website ab 3.500 €', 'Wir setzen jede Änderung aus der Analyse um', 'Website, Google-Profil, Bewertungen und Einträge', 'Test vorher und nachher', '1 Monat Betreuung inklusive', 'Sie setzen lieber selbst um? Begleitung für einmalig 490 €'] },
-  { k: 'Monatliche Betreuung', n: '690 €', ab: true, per: 'im Monat', m: 'nach 3 Monaten monatlich kündbar', href: '/leistungen/laufende-betreuung', cta: 'Zur Betreuung',
-    li: ['Ihre Kundenfragen jeden Monat neu gestellt', 'Vergleich mit 3 Wettbewerbern', '2 neue Artikel im Monat', 'Pflege von Google-Profil und Bewertungen', 'Bericht und Gespräch jeden Monat'] },
+  { k: 'Sichtbarkeits-Analyse', n: '990 €', ab: true, m: 'einmalig', href: '/leistungen/sichtbarkeit-google-ki', cta: 'Zur Leistung',
+    li: ['Alle wichtigen Kundenfragen in ChatGPT und Google', 'Vergleich mit 3 Wettbewerbern', 'Prüfung von Website, Google-Profil und Bewertungen', 'Liste der Änderungen mit Festpreis'] },
+  { k: 'Umsetzung', n: '1.900 €', ab: true, m: 'einmalig', href: '/leistungen/sichtbarkeit-google-ki', cta: 'Zur Leistung', hot: true,
+    li: ['Wir setzen jede Änderung aus der Analyse um', 'Website, Google-Profil, Bewertungen und Einträge', '1 Monat Betreuung inklusive', 'Sie setzen lieber selbst um? Begleitung für einmalig 490 €'] },
+  { k: 'Laufende Betreuung', n: '690 €', ab: true, m: 'im Monat, nach 3 Monaten monatlich kündbar', href: '/leistungen/laufende-betreuung', cta: 'Zur Leistung',
+    li: ['Wir bauen jeden Monat weiter', 'Neue Inhalte und Pflege von Google-Profil und Bewertungen', 'Bericht und Gespräch jeden Monat', 'Ein Ansprechpartner'] },
 ];
-const Y = 'y', N = 'n';
-const matrix = [
-  ['Analyse'],
-  ['Ihre Kundenfragen in ChatGPT', 'eine Auswahl', 'alle wichtigen', N, 'jeden Monat neu'],
-  ['Antworten von Google', N, Y, N, Y],
-  ['Vergleich mit 3 Wettbewerbern', N, Y, N, Y],
-  ['Prüfung von Website, Google-Profil und Bewertungen', N, Y, N, N],
-  ['Liste der Änderungen mit Festpreis', N, Y, N, N],
-  ['Umsetzung'],
-  ['Wir setzen die Änderungen um', N, N, Y, N],
-  ['Erste Änderungen online nach 2 Wochen', N, N, Y, N],
-  ['Test vorher und nachher', N, N, Y, N],
-  ['Betreuung'],
-  ['Neue Artikel', N, N, N, '2 im Monat'],
-  ['Pflege von Google-Profil und Bewertungen', N, N, '1 Monat', Y],
-  ['Bericht mit Datum', N, N, N, 'jeden Monat'],
-  ['Ergebnisgespräch', N, Y, N, 'jeden Monat'],
-];
-const never = [
-  ['Lange Bindung', 'Die monatliche Betreuung läuft drei Monate und ist danach jeden Monat kündbar.'],
-  ['Versteckte Kosten', 'Nach der Analyse gilt ein Festpreis. Kosten, die an Dritte gehen, etwa das Werbebudget bei Google, nennen wir vorher.'],
-  ['Verkaufsdruck', 'Ihren kostenlosen Check bekommen Sie per WhatsApp. Ein Anruf ist nicht nötig.'],
-  ['Gekaufte Links und Massentexte', 'Darauf verzichten wir, weil sie Ihre Sichtbarkeit auf Dauer gefährden.'],
-  ['Funkstille', 'Einer der Gründer antwortet Ihnen innerhalb von 24 Stunden.'],
+const more = [
+  ['Websites', 'ab 3.500 €', 'Neue Websites, die Anfragen bringen. Überarbeitung einer bestehenden Website ab 1.900 €.', '/leistungen/websites'],
+  ['Google Ads', 'ab 490 € im Monat', 'Anzeigen, gemessen an Anfragen. Das Werbebudget kommt dazu und läuft über Ihr eigenes Google-Konto.', '/leistungen/google-ads'],
+  ['KI, Software und Automatisierung', 'Festpreis vor dem Start', 'Der Preis richtet sich danach, was wir für Sie bauen. Sie kennen ihn, bevor wir anfangen.', '/leistungen'],
 ];
 const faq = [
-  ['Gibt es versteckte Kosten?', 'Nein. Den Preis der Umsetzung kennen Sie nach der Analyse, bevor Sie etwas buchen. Extra bezahlen Sie nur, was direkt an Dritte geht, etwa das Werbebudget bei Google oder eine Domain, und das sagen wir Ihnen vorher.'],
-  ['Wird die Analyse angerechnet?', 'Ja. Buchen Sie innerhalb von 30 Tagen nach der Analyse die Umsetzung, rechnen wir den Preis der Analyse voll an.'],
-  ['Wie wird bezahlt?', 'Bei Projekten zahlen Sie die Hälfte zum Auftrag und die Hälfte bei der Übergabe. Monatliche Leistungen zahlen Sie monatlich im Voraus.'],
-  ['Was passiert, wenn ich aufhören möchte?', 'Die Betreuung läuft drei Monate, danach ist sie monatlich kündbar. Alles, was wir bauen, gehört Ihnen, auch die Zugänge.'],
-  ['Brauche ich eine neue Website?', 'Meistens nicht. Wir starten mit Ihrer heutigen Website und schlagen nur dann eine neue vor, wenn sie Sie ausbremst. Eine neue Website kostet ab 3.500 €.'],
-  ['Lohnt sich das für ein Unternehmen meiner Größe?', 'Rechnen Sie mit dem Gewinn, den Ihnen ein neuer Kunde bringt. Bringt er Ihnen 1.000 €, hat sich die Sichtbarkeits-Analyse mit dem ersten zusätzlichen Kunden fast bezahlt. Der kostenlose Check zeigt Ihnen vorher, wen die KI heute statt Ihnen empfiehlt.'],
-  ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Unternehmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
+  ['Warum steht überall „ab“?', 'Weil der Umfang von Ihrem Unternehmen abhängt, zum Beispiel von der Zahl der Standorte oder Seiten. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt.'],
+  ['Kommt Mehrwertsteuer dazu?', 'Nein. Als Kleinunternehmer nach § 19 UStG weisen wir keine Umsatzsteuer aus.'],
+  ['Was ist, wenn mehr Arbeit nötig ist?', 'Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.'],
+  ['Gehört mir, was Sie bauen?', 'Ja. Was wir für Sie bauen, gehört Ihnen. Sie bekommen den Zugang zu allen Systemen.'],
 ];
-const cell = (c) => (c === Y ? '<i class="y" title="enthalten"></i><span class="sr">enthalten</span>' : c === N ? '<i class="n"></i><span class="sr">nicht enthalten</span>' : c);
-const schema = [
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-  { '@context': 'https://schema.org', '@type': 'OfferCatalog', name: 'Preise von Mango Studio', itemListElement: [
-    { '@type': 'Offer', name: 'Kostenloser Check', price: '0', priceCurrency: 'EUR' },
-    { '@type': 'Offer', name: 'Sichtbarkeits-Analyse', price: '990', priceCurrency: 'EUR' },
-    { '@type': 'Offer', name: 'Umsetzung', price: '1900', priceCurrency: 'EUR' },
-    { '@type': 'Offer', name: 'Neue Website', price: '3500', priceCurrency: 'EUR' },
-    { '@type': 'Offer', name: 'Monatliche Betreuung', price: '690', priceCurrency: 'EUR' },
-    { '@type': 'Offer', name: 'Google Ads Betreuung', price: '490', priceCurrency: 'EUR' } ] },
-];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Preise: Analyse, Umsetzung, Website, Betreuung | Mango Studio" description="Alle Preise von Mango Studio: kostenloser Check, Analyse ab 990 €, Umsetzung ab 1.900 €, Website ab 3.500 €, Betreuung ab 690 € im Monat, Google Ads ab 490 €." schema={schema}>
-  <section class="sp-hero is-flat" aria-labelledby="h1">
-    <div class="m28-w">
-      <p class="sp-bc"><a href="/">Start</a> / Preise</p>
-      <h1 id="h1">Unsere Preise, bevor Sie fragen</h1>
-      <p class="sp-in">Sie können bei jedem Schritt einsteigen. Nach der Analyse bekommen Sie einen Festpreis für die Umsetzung, und dabei bleibt es.</p>
+<Base title="Preise: Festpreis vor dem Start | Mango Studio" description="Einstiegspreise für unsere häufigsten Leistungen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt." schema={schema}>
+  <section class="ph is-c" aria-labelledby="h1">
+    <div class="wx">
+      <p class="eyebrow">Preise</p>
+      <h1 id="h1">Sie kennen den Preis, <em>bevor</em> wir anfangen.</h1>
+      <p class="ph-l">Hier stehen die Einstiegspreise für unsere häufigsten Leistungen. Vor dem Start bekommen Sie einen Festpreis, und dieser Preis gilt.</p>
     </div>
   </section>
-
-  <section class="m28" style="padding-top:0;background:var(--paper)" aria-labelledby="h-p">
-    <div class="m28-w">
-      <h2 class="sr" id="h-p">Preise im Überblick</h2>
-      <div class="pl">
+  <section class="sx" style="padding-top:0" aria-label="Preise">
+    <div class="wx">
+      <ul class="pz">
         {plans.map((p) => (
-          <div class:list={['pl-c', p.hot && 'is-hot']}>
-            <p class="pl-k">{p.k}</p>
-            <p class="pl-n">{p.ab && <small>ab </small>}{p.n}{p.per && <small> {p.per}</small>}</p>
-            <p class="pl-m">{p.m}</p>
+          <li class:list={[p.hot && 'is-hot']}>
+            <h2>{p.k}</h2>
+            <p class="pz-n">{p.ab && <small>ab</small>}{p.n}</p>
+            <p class="pz-m">{p.m}</p>
             <ul>{p.li.map((x) => <li>{x}</li>)}</ul>
-            {p.ab ? <a class="tlink" href={p.href}>{p.cta}</a> : <a class="btn" href={p.href}>{p.cta}</a>}
-          </div>
+            <a class:list={['b', p.hot ? 'b-ember' : 'b-line']} href={p.href}>{p.cta}</a>
+          </li>
         ))}
-      </div>
-      <div class="ad">
-        <a href="/leistungen/websites"><h3>Websites</h3><p>Neue Websites und Überarbeitungen, gebaut für die Suche und für Anfragen.</p><b>neue Website ab 3.500 €, Überarbeitung ab 1.900 €</b></a>
-        <a href="/leistungen/google-ads"><h3>Google Ads</h3><p>Anzeigen bei Google, gemessen an Anrufen und Anfragen.</p><b>ab 490 € im Monat, zuzüglich Werbebudget</b></a>
-        <a href="/leistungen/backoffice-automatisierung"><h3>KI-Automatisierung und Radare</h3><p>Werkzeuge, die neue Kunden melden und Büroarbeit abnehmen.</p><b>Festpreis vor dem Start</b></a>
-      </div>
+      </ul>
+      <ul class="pm">{more.map(([t, n, d, u]) => <li><a href={u}><h2>{t}</h2><p class="pm-n">{n}</p><p>{d}</p></a></li>)}</ul>
     </div>
   </section>
-
-  <div class="mb">
-    <section class="mb-sec" aria-labelledby="h-w"><div class="mb-w mb-g">
-      <div><h2 id="h-w">Welcher Schritt passt zu Ihnen?</h2></div>
-      <div><ul class="mb-list">
-        <li><h3>Sie wissen nicht, ob die KI Sie nennt</h3><p>Beginnen Sie mit dem <a href="/kostenloser-check">kostenlosen Check</a>. In 24 Stunden haben Sie die Antwort.</p></li>
-        <li><h3>Sie wissen nicht, warum andere genannt werden</h3><p>Die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> zeigt die Gründe und was es kostet, sie zu beheben.</p></li>
-        <li><h3>Sie wissen, was fehlt</h3><p>Buchen Sie die <a href="/leistungen/sichtbarkeit-google-ki">Umsetzung</a>. Wir erledigen alles, oder Ihr Team setzt um und wir begleiten für einmalig 490 €.</p></li>
-        <li><h3>Ihre Grundlage steht</h3><p>Die <a href="/leistungen/laufende-betreuung">monatliche Betreuung</a> baut aus und misst jeden Monat, ob Sie genannt werden.</p></li>
-      </ul></div>
-    </div></section>
-  </div>
-
-  <section class="m28 is-line" aria-labelledby="h-m">
-    <div class="m28-w">
-      <div class="m28-top"><h2 class="m28-h" id="h-m">Was in welchem Schritt steckt</h2></div>
-      <div class="cmp-wrap"><table class="cmp is-m">
-        <thead><tr><th></th><th>Kostenloser Check</th><th>Analyse</th><th>Umsetzung</th><th>Betreuung</th></tr></thead>
-        <tbody>{matrix.map((r) => r.length === 1
-          ? <tr class="is-grp"><td colspan="5">{r[0]}</td></tr>
-          : <tr>{r.map((c, i) => i === 0 ? <td>{c}</td> : <td set:html={cell(c)} />)}</tr>)}</tbody>
-      </table></div>
-    </div>
-  </section>
-
-  <section class="m28 dk" aria-labelledby="h-n">
-    <div class="m28-w">
-      <div class="m28-top"><h2 class="m28-h" id="h-n">Was Sie bei uns nie erleben</h2></div>
-      <ul class="nv">{never.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
-    </div>
-  </section>
-
-  <section class="m28" aria-labelledby="h-fq">
-    <div class="m28-w">
-      <div class="m28-top"><h2 class="m28-h" id="h-fq">Fragen zu Preisen und Verträgen</h2></div>
-      <div class="fq">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
-    </div>
-  </section>
-
+  <Faq faq={faq} h="Fragen zu den Preisen" />
   <Cta />
 </Base>

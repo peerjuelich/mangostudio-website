@@ -10,19 +10,13 @@ const links = [
   ['/kontakt', 'Kontakt', '30 Minuten mit einem Gründer, oder WhatsApp und E-Mail.', 'Antwort in 24 Stunden'],
 ];
 ---
-<Base title="Seite nicht gefunden | Mango Studio" description="Diese Seite gibt es nicht. Hier geht es zu Leistungen, Branchen, Ergebnissen und Kontakt.">
-  <section class="sp-hero is-flat" aria-labelledby="h1">
-    <div class="m28-w">
-      <p class="kick"><i></i>Fehler 404</p>
-      <h1 id="h1">Diese Seite gibt es nicht</h1>
-      <p class="sp-in">Die Adresse ist falsch geschrieben oder die Seite ist umgezogen. Von hier aus kommen Sie zu allen wichtigen Seiten.</p>
-      <div class="sp-cta"><a class="btn" href="/">Zur Startseite</a><a class="btn is-line" href="/kostenloser-check">Kostenlos prüfen</a></div>
+<Base title="Seite nicht gefunden | Mango Studio" description="Diese Seite gibt es nicht. Hier finden Sie, was Sie suchen.">
+  <section class="ph is-c" aria-labelledby="h1">
+    <div class="wx">
+      <p class="eyebrow">Fehler 404</p>
+      <h1 id="h1">Diese Seite gibt es <em>nicht</em>.</h1>
+      <p class="ph-l">Vielleicht ist die Adresse umgezogen. Hier geht es weiter.</p>
+      <div class="ph-b"><a class="b b-ink" href="/">Zur Startseite</a><a class="b b-line" href="/leistungen">Leistungen</a><a class="b b-line" href="/ergebnisse">Kundenergebnisse</a><a class="b b-line" href="/kontakt">Kontakt</a></div>
     </div>
   </section>
-  <section class="m28 hm-sv ib">
-    <div class="m28-w">
-      <ul class="hm-sv-l">{links.map(([u, n, t, x]) => <li><a href={u}><h3>{n}</h3><p>{t}</p><span>{x}</span></a></li>)}</ul>
-    </div>
-  </section>
-  <Cta />
 </Base>

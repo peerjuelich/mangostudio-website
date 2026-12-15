@@ -9,33 +9,25 @@ const { p } = Astro.props;
 const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: 'Mitgründer', worksFor: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, url: `https://mangostudio.ai/team/${p.slug}`, description: p.description, sameAs: p.rows.filter((r) => r[2] && r[2].startsWith('http')).map((r) => r[2]) }];
 ---
 <Base title={p.title} description={p.description} schema={schema}>
-  <section class="sp-hero tm-hero" aria-labelledby="h1">
-    <div class="m28-w">
-      <div class="sp-txt">
-        <p class="sp-bc"><a href="/">Start</a> / <a href="/ueber-uns">Über uns</a> / {p.name}</p>
+  <section class="ph" aria-labelledby="h1">
+    <div class="wx ph-g tm">
+      <img class="tm-p" src={p.photo} alt={p.photo_alt || p.name} />
+      <div>
+        <p class="crumb"><a href="/ueber-uns">Über uns</a> / {p.name}</p>
         <h1 id="h1">{p.name}</h1>
-        <p class="sp-in">{p.lead}</p>
-        <ul class="tm-chips">{p.focus.map((f) => <li>{f}</li>)}</ul>
+        <p class="ph-l">{p.lead}</p>
+        <p class="chips">{p.focus.map((f) => <span>{f}</span>)}</p>
+        <dl class="tm-d">{p.rows.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u}>{v}</a> : v}</dd></div>)}</dl>
+        <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a></div>
       </div>
-      {p.photo && <img class="tm-ph" src={p.photo} alt={p.photo_alt || p.name} />}
     </div>
   </section>
-  <section class="m28 ib">
-    <div class="m28-w ib-two">
-      <div class="tm-rows">
-        <h2 class="sr">Kontakt</h2>
-        <dl>{p.rows.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u}>{v}</a> : v}</dd></div>)}</dl>
-      </div>
-      <div class="ar-body tm-bio" set:html={p.bio} />
-    </div>
-  </section>
+  <div class="ab"><div class="ar-body" set:html={p.bio} /></div>
+  {p.quotes && p.quotes.length > 0 && (
+    <section class="sx is-tight" aria-label="Kundenstimmen"><div class="wx">{p.quotes.map((q) => <figure class="qs" style="margin:0"><blockquote>{q[0]}</blockquote><p><b>{q[1]}</b>{q[2] ? ', ' + (Array.isArray(q[2]) ? q[2][0] : q[2]) : ''}</p></figure>)}</div></section>
+  )}
   {p.articles.length > 0 && (
-    <section class="m28 ib is-paper" aria-labelledby="tm-a">
-      <div class="m28-w">
-        <div class="m28-top"><h2 class="m28-h" id="tm-a">Artikel von {p.name.split(' ')[0]}</h2><p class="m28-lead"><a class="tlink" href="/wissen">Alle Artikel ansehen</a></p></div>
-        <ul class="hm-sv-l sv-art tm-art">{p.articles.map(([u, t]) => <li><a href={u}><h3>{t}</h3><span>Lesen</span></a></li>)}</ul>
-      </div>
-    </section>
+    <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-ar"><div class="wx"><h2 class="h2" id="h-ar" style="margin-bottom:32px">Artikel von {p.name.split(' ')[0]}</h2><div class="rel">{p.articles.slice(0, 8).map(([u, t]) => <a href={u}><div><b>{t}</b></div><i aria-hidden="true">→</i></a>)}</div></div></section>
   )}
   <Cta />
 </Base>
