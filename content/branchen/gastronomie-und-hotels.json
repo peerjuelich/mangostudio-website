@@ -1,29 +1,65 @@
 {
  "slug": "gastronomie-und-hotels",
- "title": "Sichtbarkeit für Restaurants und Hotels | Mango Studio",
+ "title": "Marketing für Restaurants und Hotels | Mango Studio",
  "description": "Mango Studio macht Restaurants, Cafés und Hotels bei Google und in KI-Antworten sichtbar, damit Gäste direkt bei Ihnen reservieren und buchen.",
  "article": "/wissen/restaurant-bei-google-und-chatgpt",
  "crumb": "Gastronomie und Hotels",
  "who": "Gastronomen und Hoteliers",
- "h1": "Sichtbarkeit für Gastronomie und Hotels",
+ "h1": "Marketing für Restaurants und Hotels",
  "intro": "Gäste suchen bei Google Maps und fragen ChatGPT, wo man am Samstag mit zehn Personen gut essen kann. Wir sorgen dafür, dass Ihr Haus dort genannt wird und die Reservierung oder Buchung direkt bei Ihnen ankommt.",
  "p_h": "Woran es in Gastronomie und Hotellerie meist hängt",
  "problems": [
-  ["Portale verdienen an jeder Buchung mit", "Der Branchenverband DEHOGA warnt vor stetig steigenden Provisionsforderungen der Buchungsportale. Jede Buchung, die über Booking.com oder HRS kommt, kostet einen Teil des Zimmerpreises."],
-  ["Gäste vergleichen nur noch den Preis", "Auf einem Portal steht Ihr Haus neben zwanzig anderen, sortiert nach Preis. Was Sie besonders macht, kommt dort kaum vor."],
-  ["Das Google-Profil ist veraltet", "Alte Öffnungszeiten, die Speisekarte vom letzten Jahr, Fotos von Gästen statt eigener Bilder. Bei „Restaurant in der Nähe“ ist dieses Profil der erste Eindruck."],
-  ["Die Speisekarte ist ein PDF", "Eine Karte als PDF kann am Handy kaum jemand lesen, und Google und ChatGPT finden darin nicht, ob Sie vegane Gerichte, einen Mittagstisch oder Platz für Gruppen haben."],
-  ["Bewertungen bleiben unbeantwortet", "Gäste lesen Bewertungen und die Antworten darauf. Bleibt Kritik wochenlang unbeantwortet, wirkt das, als wäre sie egal."],
-  ["Reservierungen laufen übers Telefon", "Während des Service geht niemand ans Telefon. Wer dann nicht online reservieren kann, ruft beim nächsten Restaurant an."]
+  [
+   "Portale verdienen an jeder Buchung mit",
+   "Der Branchenverband DEHOGA warnt vor stetig steigenden Provisionsforderungen der Buchungsportale. Jede Buchung, die über Booking.com oder HRS kommt, kostet einen Teil des Zimmerpreises."
+  ],
+  [
+   "Gäste vergleichen nur noch den Preis",
+   "Auf einem Portal steht Ihr Haus neben zwanzig anderen, sortiert nach Preis. Was Sie besonders macht, kommt dort kaum vor."
+  ],
+  [
+   "Das Google-Profil ist veraltet",
+   "Alte Öffnungszeiten, die Speisekarte vom letzten Jahr, Fotos von Gästen statt eigener Bilder. Bei „Restaurant in der Nähe“ ist dieses Profil der erste Eindruck."
+  ],
+  [
+   "Die Speisekarte ist ein PDF",
+   "Eine Karte als PDF kann am Handy kaum jemand lesen, und Google und ChatGPT finden darin nicht, ob Sie vegane Gerichte, einen Mittagstisch oder Platz für Gruppen haben."
+  ],
+  [
+   "Bewertungen bleiben unbeantwortet",
+   "Gäste lesen Bewertungen und die Antworten darauf. Bleibt Kritik wochenlang unbeantwortet, wirkt das, als wäre sie egal."
+  ],
+  [
+   "Reservierungen laufen übers Telefon",
+   "Während des Service geht niemand ans Telefon. Wer dann nicht online reservieren kann, ruft beim nächsten Restaurant an."
+  ]
  ],
  "w_h": "Was wir für Restaurants und Hotels tun",
  "work": [
-  ["Ein Google-Profil, das aktuell bleibt", "Öffnungszeiten, Speisekarte, Fotos, Reservierungslink und Ausstattung, jeden Monat gepflegt. Feiertage und Betriebsferien tragen wir rechtzeitig ein."],
-  ["Seiten für jeden Anlass", "Firmenfeier, Hochzeit, Brunch, Tagung, Wochenende zu zweit: Jeder Anlass bekommt eine eigene Seite mit Kapazität, Ablauf und Preisrahmen."],
-  ["Eine Speisekarte, die gelesen werden kann", "Ihre Karte steht als Text auf der Website, mit Preisen, Allergenen und Kennzeichnung für vegetarisch und vegan. So finden Gäste und KI-Antworten, was Sie anbieten."],
-  ["Direkt reservieren und buchen", "Der Weg zur Reservierung und zur Zimmerbuchung ist auf jeder Seite ein Klick. Jede Direktbuchung spart Ihnen die Provision."],
-  ["Bewertungen mit festem Ablauf", "Gäste bekommen nach dem Besuch eine kurze Einladung zur Bewertung, und jede Bewertung erhält eine Antwort."],
-  ["Google Ads für Anlässe und Reisezeiten", "Wir schalten Anzeigen für Suchen wie „Weihnachtsfeier Location Leipzig“ oder „Hotel Messe Hannover“ und messen sie an Reservierungen und Buchungen."]
+  [
+   "Ein Google-Profil, das aktuell bleibt",
+   "Öffnungszeiten, Speisekarte, Fotos, Reservierungslink und Ausstattung, jeden Monat gepflegt. Feiertage und Betriebsferien tragen wir rechtzeitig ein."
+  ],
+  [
+   "Seiten für jeden Anlass",
+   "Firmenfeier, Hochzeit, Brunch, Tagung, Wochenende zu zweit: Jeder Anlass bekommt eine eigene Seite mit Kapazität, Ablauf und Preisrahmen."
+  ],
+  [
+   "Eine Speisekarte, die gelesen werden kann",
+   "Ihre Karte steht als Text auf der Website, mit Preisen, Allergenen und Kennzeichnung für vegetarisch und vegan. So finden Gäste und KI-Antworten, was Sie anbieten."
+  ],
+  [
+   "Direkt reservieren und buchen",
+   "Der Weg zur Reservierung und zur Zimmerbuchung ist auf jeder Seite ein Klick. Jede Direktbuchung spart Ihnen die Provision."
+  ],
+  [
+   "Bewertungen mit festem Ablauf",
+   "Gäste bekommen nach dem Besuch eine kurze Einladung zur Bewertung, und jede Bewertung erhält eine Antwort."
+  ],
+  [
+   "Google Ads für Anlässe und Reisezeiten",
+   "Wir schalten Anzeigen für Suchen wie „Weihnachtsfeier Location Leipzig“ oder „Hotel Messe Hannover“ und messen sie an Reservierungen und Buchungen."
+  ]
  ],
  "q_h": "Was Ihre Gäste Google und ChatGPT fragen",
  "q_sub": "Beispiele, wie Gäste suchen. Für Ihr Haus testen wir die Fragen aus Ihrer Stadt.",
@@ -37,25 +73,72 @@
  "t_h": "Die Werkzeuge, die Sie schon nutzen",
  "t_sub": "Wir arbeiten mit Ihrer Software, Sie müssen nichts wechseln.",
  "tools": [
-  ["gastronovi, resmio, OpenTable", "Tischreservierung und Reservierungsbuch", "Wir binden die Online-Reservierung in Website und Google-Profil ein, damit Gäste ohne Anruf buchen."],
-  ["orderbird", "Kassensystem", "Die Kasse bleibt, wie sie ist. Speisekarte und Preise halten wir auf der Website auf demselben Stand."],
-  ["Mews, CASABLANCA, DIRS21, SiteMinder", "Hotelsoftware, Buchungsmaschine und Channel-Manager", "Wir führen Gäste zur Direktbuchung auf Ihrer Website und achten darauf, dass Zimmer und Preise überall gleich beschrieben sind."],
-  ["Google-Unternehmensprofil", "Der Eintrag bei Google und Google Maps", "Wir pflegen Fotos, Karte und Öffnungszeiten und beantworten Bewertungen mit Ihnen."],
-  ["Tripadvisor, Booking.com, HolidayCheck", "Bewertungen und Buchungen über Portale", "Wir halten Ihre Profile aktuell und stärken daneben den direkten Weg zu Ihnen."]
+  [
+   "gastronovi, resmio, OpenTable",
+   "Tischreservierung und Reservierungsbuch",
+   "Wir binden die Online-Reservierung in Website und Google-Profil ein, damit Gäste ohne Anruf buchen."
+  ],
+  [
+   "orderbird",
+   "Kassensystem",
+   "Die Kasse bleibt, wie sie ist. Speisekarte und Preise halten wir auf der Website auf demselben Stand."
+  ],
+  [
+   "Mews, CASABLANCA, DIRS21, SiteMinder",
+   "Hotelsoftware, Buchungsmaschine und Channel-Manager",
+   "Wir führen Gäste zur Direktbuchung auf Ihrer Website und achten darauf, dass Zimmer und Preise überall gleich beschrieben sind."
+  ],
+  [
+   "Google-Unternehmensprofil",
+   "Der Eintrag bei Google und Google Maps",
+   "Wir pflegen Fotos, Karte und Öffnungszeiten und beantworten Bewertungen mit Ihnen."
+  ],
+  [
+   "Tripadvisor, Booking.com, HolidayCheck",
+   "Bewertungen und Buchungen über Portale",
+   "Wir halten Ihre Profile aktuell und stärken daneben den direkten Weg zu Ihnen."
+  ]
  ],
  "r_h": "Worauf wir bei Ihrer Werbung achten",
  "r_sub": "Ihr Verband und Ihr Anwalt haben das letzte Wort. Wir halten uns an diese Grundsätze.",
  "rules": [
-  ["Preise als Endpreise", "Preise auf Website und Karte enthalten Bedienung und Mehrwertsteuer."],
-  ["Allergene schriftlich", "Die Online-Speisekarte führt die Allergene so auf, wie sie auch im Haus ausgewiesen sind."],
-  ["Sterne und Auszeichnungen nur, wenn sie gelten", "Hotelsterne, Guide-Empfehlungen und Siegel zeigen wir nur mit gültigem Stand."],
-  ["Bewertungen von Gästen", "Wir bitten nur Menschen um eine Bewertung, die bei Ihnen waren, und bieten nichts dafür an."]
+  [
+   "Preise als Endpreise",
+   "Preise auf Website und Karte enthalten Bedienung und Mehrwertsteuer."
+  ],
+  [
+   "Allergene schriftlich",
+   "Die Online-Speisekarte führt die Allergene so auf, wie sie auch im Haus ausgewiesen sind."
+  ],
+  [
+   "Sterne und Auszeichnungen nur, wenn sie gelten",
+   "Hotelsterne, Guide-Empfehlungen und Siegel zeigen wir nur mit gültigem Stand."
+  ],
+  [
+   "Bewertungen von Gästen",
+   "Wir bitten nur Menschen um eine Bewertung, die bei Ihnen waren, und bieten nichts dafür an."
+  ]
  ],
  "faq": [
-  ["Wir sind am Wochenende voll. Was bringt mehr Sichtbarkeit?", "Sie füllt die Tage, die noch nicht voll sind: Mittagstisch, Wochentage, Nebensaison, Feiern und Tagungen. Für genau diese Anlässe bauen wir eigene Seiten."],
-  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."],
-  ["Müssen wir die Buchungsportale verlassen?", "Nein. Portale bringen Gäste, die Sie sonst nicht erreichen. Wir sorgen dafür, dass alle, die Ihr Haus schon beim Namen suchen, direkt bei Ihnen buchen."],
-  ["Wer pflegt Speisekarte und Öffnungszeiten?", "Sie schicken uns die Änderung, wir tragen sie auf der Website und im Google-Profil ein. In der monatlichen Betreuung ist das enthalten."],
-  ["Können Sie garantieren, dass ChatGPT unser Restaurant empfiehlt?", "Nein. Welche Häuser ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."]
+  [
+   "Wir sind am Wochenende voll. Was bringt mehr Sichtbarkeit?",
+   "Sie füllt die Tage, die noch nicht voll sind: Mittagstisch, Wochentage, Nebensaison, Feiern und Tagungen. Für genau diese Anlässe bauen wir eigene Seiten."
+  ],
+  [
+   "Was kostet das?",
+   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
+  ],
+  [
+   "Müssen wir die Buchungsportale verlassen?",
+   "Nein. Portale bringen Gäste, die Sie sonst nicht erreichen. Wir sorgen dafür, dass alle, die Ihr Haus schon beim Namen suchen, direkt bei Ihnen buchen."
+  ],
+  [
+   "Wer pflegt Speisekarte und Öffnungszeiten?",
+   "Sie schicken uns die Änderung, wir tragen sie auf der Website und im Google-Profil ein. In der monatlichen Betreuung ist das enthalten."
+  ],
+  [
+   "Können Sie garantieren, dass ChatGPT unser Restaurant empfiehlt?",
+   "Nein. Welche Häuser ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
+  ]
  ]
 }

@@ -1,32 +1,71 @@
 {
  "slug": "bands-kuenstler-und-events",
- "title": "Sichtbarkeit für Bands, Künstler und Eventdienstleister | Mango Studio",
+ "title": "Marketing für Bands, Künstler und Eventdienstleister | Mango Studio",
  "description": "Mango Studio macht Bands, Künstler und Eventdienstleister bei Google und in KI-Antworten sichtbar, damit Anfragen direkt bei Ihnen ankommen.",
  "article": "/wissen/band-event-online-gebucht-werden",
  "crumb": "Bands, Künstler und Events",
  "who": "Bands, Künstler und Eventdienstleister",
- "h1": "Sichtbarkeit für Bands, Künstler und Events",
+ "h1": "Marketing für Bands, Künstler und Events",
  "intro": "Brautpaare und Veranstalter suchen bei Google und fragen ChatGPT, welche Band, welchen DJ oder welchen Fotografen man für ihren Anlass buchen kann. Wir sorgen dafür, dass Sie in dieser Antwort vorkommen und die Anfrage direkt bei Ihnen landet.",
  "p_h": "Woran es bei Künstlern und Eventdienstleistern meist hängt",
  "problems": [
-  ["Portale kosten Zeit und bringen wenig", "Profile auf vielen Vermittlungsseiten wollen gepflegt werden. Musiker berichten, dass daraus selten Auftritte entstehen und die meiste Zeit in die Pflege der Einträge fließt."],
-  ["Die Anfragen passen nicht", "Wer eine Soul-Band ist, bekommt über Portale Anfragen für Schlagerabende. Das kostet Antworten und Nerven und bringt keinen Auftritt."],
-  ["Der Kalender ist ungleich gefüllt", "Von Mai bis September ist jeder Samstag vergeben, im Winter ist es still. Firmenfeiern und Weihnachtsfeiern wären da, aber dafür werden Sie nicht gefunden."],
-  ["Die Website zeigt nicht, wie Sie klingen", "Ein Foto und eine Telefonnummer reichen nicht. Veranstalter wollen hören und sehen, was sie bekommen: Videos, Repertoire, Besetzung, Ablauf."],
-  ["Instagram ersetzt keine Suche", "Ein Profil mit schönen Clips hilft, wenn jemand Sie schon kennt. Wer „Liveband Hochzeit Wien“ sucht, landet bei Google und nicht in Ihrem Feed."],
-  ["Niemand weiß, was es kostet", "Ohne Preisrahmen fragen viele gar nicht erst an oder melden sich mit einem Budget, das nicht passt."]
+  [
+   "Portale kosten Zeit und bringen wenig",
+   "Profile auf vielen Vermittlungsseiten wollen gepflegt werden. Musiker berichten, dass daraus selten Auftritte entstehen und die meiste Zeit in die Pflege der Einträge fließt."
+  ],
+  [
+   "Die Anfragen passen nicht",
+   "Wer eine Soul-Band ist, bekommt über Portale Anfragen für Schlagerabende. Das kostet Antworten und Nerven und bringt keinen Auftritt."
+  ],
+  [
+   "Der Kalender ist ungleich gefüllt",
+   "Von Mai bis September ist jeder Samstag vergeben, im Winter ist es still. Firmenfeiern und Weihnachtsfeiern wären da, aber dafür werden Sie nicht gefunden."
+  ],
+  [
+   "Die Website zeigt nicht, wie Sie klingen",
+   "Ein Foto und eine Telefonnummer reichen nicht. Veranstalter wollen hören und sehen, was sie bekommen: Videos, Repertoire, Besetzung, Ablauf."
+  ],
+  [
+   "Instagram ersetzt keine Suche",
+   "Ein Profil mit schönen Clips hilft, wenn jemand Sie schon kennt. Wer „Liveband Hochzeit Wien“ sucht, landet bei Google und nicht in Ihrem Feed."
+  ],
+  [
+   "Niemand weiß, was es kostet",
+   "Ohne Preisrahmen fragen viele gar nicht erst an oder melden sich mit einem Budget, das nicht passt."
+  ]
  ],
  "w_h": "Was wir für Bands, Künstler und Eventdienstleister tun",
  "work": [
-  ["Eine Seite pro Anlass", "Hochzeit, Firmenfeier, Gala, Stadtfest: Jeder Anlass bekommt eine eigene Seite mit passendem Repertoire, Besetzung, Technik und Ablauf."],
-  ["Seiten für Ihre Region", "Veranstalter suchen mit Ort. Wir bauen Seiten für die Städte und Regionen, in denen Sie spielen möchten."],
-  ["Videos und Hörproben, die gefunden werden", "Wir binden Ihre Aufnahmen so ein, dass Google sie zuordnen kann, mit Titel, Beschreibung und Anlass."],
-  ["Ein Preisrahmen, der vorsortiert", "„Ab“-Preise oder Pakete auf der Website sorgen dafür, dass sich die Richtigen melden."],
-  ["Anfragen mit allen Angaben", "Das Formular fragt Datum, Ort, Anlass und Gästezahl ab, damit Sie sofort ein Angebot schreiben können."],
-  ["Bewertungen von Veranstaltern", "Nach jedem Auftritt bekommt der Veranstalter eine kurze Einladung zur Bewertung bei Google."]
+  [
+   "Eine Seite pro Anlass",
+   "Hochzeit, Firmenfeier, Gala, Stadtfest: Jeder Anlass bekommt eine eigene Seite mit passendem Repertoire, Besetzung, Technik und Ablauf."
+  ],
+  [
+   "Seiten für Ihre Region",
+   "Veranstalter suchen mit Ort. Wir bauen Seiten für die Städte und Regionen, in denen Sie spielen möchten."
+  ],
+  [
+   "Videos und Hörproben, die gefunden werden",
+   "Wir binden Ihre Aufnahmen so ein, dass Google sie zuordnen kann, mit Titel, Beschreibung und Anlass."
+  ],
+  [
+   "Ein Preisrahmen, der vorsortiert",
+   "„Ab“-Preise oder Pakete auf der Website sorgen dafür, dass sich die Richtigen melden."
+  ],
+  [
+   "Anfragen mit allen Angaben",
+   "Das Formular fragt Datum, Ort, Anlass und Gästezahl ab, damit Sie sofort ein Angebot schreiben können."
+  ],
+  [
+   "Bewertungen von Veranstaltern",
+   "Nach jedem Auftritt bekommt der Veranstalter eine kurze Einladung zur Bewertung bei Google."
+  ]
  ],
  "proof": [
-  ["The Jetset Society, Liveband bei Wien", "Für The Jetset Society arbeiten wir seit Dezember 2026 daran, dass die Band bei Google und in KI-Antworten für Events im Raum Wien gefunden wird."]
+  [
+   "The Jetset Society, Liveband bei Wien",
+   "Für The Jetset Society arbeiten wir seit Dezember 2026 daran, dass die Band bei Google und in KI-Antworten für Events im Raum Wien gefunden wird."
+  ]
  ],
  "q_h": "Was Veranstalter Google und ChatGPT fragen",
  "q_sub": "Beispiele, wie Veranstalter suchen. Für Sie testen wir die Fragen aus Ihrer Region.",
@@ -40,25 +79,72 @@
  "t_h": "Die Werkzeuge, die Sie schon nutzen",
  "t_sub": "Wir arbeiten mit dem, was Sie haben, Sie müssen nichts wechseln.",
  "tools": [
-  ["GigPlanner, BandHelper, Gigwell", "Kalender, Buchungen, Setlisten und Verträge", "Anfragen von der Website kommen mit Datum und Anlass an und lassen sich direkt eintragen."],
-  ["Bandsintown, Eventbrite, pretix", "Termine und Ticketverkauf für öffentliche Auftritte", "Wir zeigen Ihre Termine auf der Website und sorgen dafür, dass Google sie als Veranstaltungen erkennt."],
-  ["sevdesk, Lexware Office", "Angebote und Rechnungen", "Ihre Buchhaltung bleibt, wie sie ist. Auf Wunsch bereitet ein Assistent Angebote aus der Anfrage vor."],
-  ["Google-Unternehmensprofil", "Der Eintrag bei Google und Google Maps", "Wir pflegen Fotos, Videos, Einsatzgebiet und beantworten Bewertungen mit Ihnen."],
-  ["eventpeppers, Gigstarter, Hochzeitsportale", "Vermittlung über Portale", "Wir halten die Profile aktuell, die Ihnen Anfragen bringen, und bauen daneben den direkten Weg zu Ihnen auf."]
+  [
+   "GigPlanner, BandHelper, Gigwell",
+   "Kalender, Buchungen, Setlisten und Verträge",
+   "Anfragen von der Website kommen mit Datum und Anlass an und lassen sich direkt eintragen."
+  ],
+  [
+   "Bandsintown, Eventbrite, pretix",
+   "Termine und Ticketverkauf für öffentliche Auftritte",
+   "Wir zeigen Ihre Termine auf der Website und sorgen dafür, dass Google sie als Veranstaltungen erkennt."
+  ],
+  [
+   "sevdesk, Lexware Office",
+   "Angebote und Rechnungen",
+   "Ihre Buchhaltung bleibt, wie sie ist. Auf Wunsch bereitet ein Assistent Angebote aus der Anfrage vor."
+  ],
+  [
+   "Google-Unternehmensprofil",
+   "Der Eintrag bei Google und Google Maps",
+   "Wir pflegen Fotos, Videos, Einsatzgebiet und beantworten Bewertungen mit Ihnen."
+  ],
+  [
+   "eventpeppers, Gigstarter, Hochzeitsportale",
+   "Vermittlung über Portale",
+   "Wir halten die Profile aktuell, die Ihnen Anfragen bringen, und bauen daneben den direkten Weg zu Ihnen auf."
+  ]
  ],
  "r_h": "Worauf wir bei Ihrer Werbung achten",
  "r_sub": "Ihr Anwalt hat das letzte Wort. Wir halten uns an diese Grundsätze.",
  "rules": [
-  ["Fotos von Gästen nur mit Zustimmung", "Bilder und Videos, auf denen Brautpaare oder Gäste zu erkennen sind, zeigen wir nur, wenn diese zugestimmt haben."],
-  ["Preise als Gesamtpreis", "Wo wir Preise für Privatkunden nennen, steht der Preis, der am Ende zu zahlen ist."],
-  ["Bewertungen von Kunden", "Wir bitten nur Veranstalter um eine Bewertung, für die Sie gespielt oder gearbeitet haben."],
-  ["Kooperationen offen", "Bezahlte Zusammenarbeit mit Locations oder Marken kennzeichnen wir als solche."]
+  [
+   "Fotos von Gästen nur mit Zustimmung",
+   "Bilder und Videos, auf denen Brautpaare oder Gäste zu erkennen sind, zeigen wir nur, wenn diese zugestimmt haben."
+  ],
+  [
+   "Preise als Gesamtpreis",
+   "Wo wir Preise für Privatkunden nennen, steht der Preis, der am Ende zu zahlen ist."
+  ],
+  [
+   "Bewertungen von Kunden",
+   "Wir bitten nur Veranstalter um eine Bewertung, für die Sie gespielt oder gearbeitet haben."
+  ],
+  [
+   "Kooperationen offen",
+   "Bezahlte Zusammenarbeit mit Locations oder Marken kennzeichnen wir als solche."
+  ]
  ],
  "faq": [
-  ["Wir werden über Empfehlungen gebucht. Lohnt sich das für uns?", "Empfehlungen füllen die Samstage im Sommer. Firmenfeiern, Wintertermine und neue Regionen kommen über die Suche. Dafür bauen wir eigene Seiten."],
-  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."],
-  ["Wir haben nur Instagram. Brauchen wir eine Website?", "Ja, wenn Sie über die Suche gefunden werden möchten. Google und ChatGPT stützen sich vor allem auf Websites. Ihre Clips von Instagram nutzen wir dort weiter."],
-  ["Müssen wir Preise veröffentlichen?", "Nein. Ein Rahmen hilft aber, dass die passenden Anfragen kommen. Wie viel Sie zeigen, entscheiden Sie."],
-  ["Können Sie garantieren, dass ChatGPT uns empfiehlt?", "Nein. Wen ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."]
+  [
+   "Wir werden über Empfehlungen gebucht. Lohnt sich das für uns?",
+   "Empfehlungen füllen die Samstage im Sommer. Firmenfeiern, Wintertermine und neue Regionen kommen über die Suche. Dafür bauen wir eigene Seiten."
+  ],
+  [
+   "Was kostet das?",
+   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
+  ],
+  [
+   "Wir haben nur Instagram. Brauchen wir eine Website?",
+   "Ja, wenn Sie über die Suche gefunden werden möchten. Google und ChatGPT stützen sich vor allem auf Websites. Ihre Clips von Instagram nutzen wir dort weiter."
+  ],
+  [
+   "Müssen wir Preise veröffentlichen?",
+   "Nein. Ein Rahmen hilft aber, dass die passenden Anfragen kommen. Wie viel Sie zeigen, entscheiden Sie."
+  ],
+  [
+   "Können Sie garantieren, dass ChatGPT uns empfiehlt?",
+   "Nein. Wen ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
+  ]
  ]
 }

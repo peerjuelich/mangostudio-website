@@ -1,29 +1,65 @@
 {
  "slug": "versicherungs-und-finanzberater",
- "title": "Sichtbarkeit für Versicherungsmakler und Finanzberater | Mango Studio",
+ "title": "Marketing für Versicherungsmakler und Finanzberater | Mango Studio",
  "description": "Mango Studio macht Versicherungsmakler und Finanzberater bei Google und in KI-Antworten sichtbar, damit Kunden Sie finden, bevor sie ein Vergleichsportal öffnen.",
  "article": "/wissen/versicherungsmakler-finanzberater-online-finden",
  "crumb": "Versicherungs- und Finanzberater",
  "who": "Versicherungsmakler und Finanzberater",
- "h1": "Sichtbarkeit für Versicherungs- und Finanzberater",
+ "h1": "Marketing für Versicherungsmakler und Finanzberater",
  "intro": "Wer eine Baufinanzierung oder eine Berufsunfähigkeitsversicherung braucht, informiert sich bei Google und fragt ChatGPT, wer vor Ort unabhängig berät. Wir sorgen dafür, dass Ihr Name in dieser Antwort steht, mit dem Thema, für das Sie gefunden werden möchten.",
  "p_h": "Woran es bei Beratern meist hängt",
  "problems": [
-  ["Vergleichsportale stehen vor Ihnen", "CHECK24 ist selbst Versicherungsmakler und wirbt um dieselben Kunden wie Sie. Wer keine eigene Antwort auf die Frage des Kunden hat, wird in der Suche hinter dem Portal einsortiert."],
-  ["Die Website sieht aus wie jede andere", "Kommt die Website aus dem Baukasten eines Pools, stehen dieselben Texte auch auf den Seiten vieler Kollegen. Google hat dann keinen Grund, ausgerechnet Ihre zu zeigen."],
-  ["Kunden prüfen, bevor sie schreiben", "Bevor jemand über Geld spricht, liest er Bewertungen, sucht Ihren Namen und schaut, wer Sie sind. Wer dabei wenig findet, bekommt die Anfrage nicht."],
-  ["Für alles zuständig, für nichts bekannt", "„Versicherungen und Finanzen aller Art“ merkt sich niemand. Empfohlen wird die Beraterin für Baufinanzierung in Lüneburg oder der Makler für Ärzte."],
-  ["Gekaufte Leads kosten viel und passen selten", "Bei gekauften Kontakten zahlen Sie für jeden einzelnen, auch wenn daraus kein Gespräch wird. Einen eigenen Zustrom an Anfragen bauen Sie damit nicht auf."],
-  ["Bewertungen verteilen sich auf viele Seiten", "Einige Stimmen bei Google, andere bei WhoFinance oder ProvenExpert. Ein vollständiges Bild sieht der Kunde nirgends."]
+  [
+   "Vergleichsportale stehen vor Ihnen",
+   "CHECK24 ist selbst Versicherungsmakler und wirbt um dieselben Kunden wie Sie. Wer keine eigene Antwort auf die Frage des Kunden hat, wird in der Suche hinter dem Portal einsortiert."
+  ],
+  [
+   "Die Website sieht aus wie jede andere",
+   "Kommt die Website aus dem Baukasten eines Pools, stehen dieselben Texte auch auf den Seiten vieler Kollegen. Google hat dann keinen Grund, ausgerechnet Ihre zu zeigen."
+  ],
+  [
+   "Kunden prüfen, bevor sie schreiben",
+   "Bevor jemand über Geld spricht, liest er Bewertungen, sucht Ihren Namen und schaut, wer Sie sind. Wer dabei wenig findet, bekommt die Anfrage nicht."
+  ],
+  [
+   "Für alles zuständig, für nichts bekannt",
+   "„Versicherungen und Finanzen aller Art“ merkt sich niemand. Empfohlen wird die Beraterin für Baufinanzierung in Lüneburg oder der Makler für Ärzte."
+  ],
+  [
+   "Gekaufte Leads kosten viel und passen selten",
+   "Bei gekauften Kontakten zahlen Sie für jeden einzelnen, auch wenn daraus kein Gespräch wird. Einen eigenen Zustrom an Anfragen bauen Sie damit nicht auf."
+  ],
+  [
+   "Bewertungen verteilen sich auf viele Seiten",
+   "Einige Stimmen bei Google, andere bei WhoFinance oder ProvenExpert. Ein vollständiges Bild sieht der Kunde nirgends."
+  ]
  ],
  "w_h": "Was wir für Berater tun",
  "work": [
-  ["Eine Seite pro Thema und Zielgruppe", "Baufinanzierung, Berufsunfähigkeit, betriebliche Altersvorsorge, Absicherung für Selbstständige: Jedes Thema bekommt eine eigene Seite, geschrieben für die Menschen, die Sie beraten möchten."],
-  ["Antworten in Ihrer Sprache", "„Makler oder Vertreter, was ist der Unterschied?“ oder „Wie viel Haus kann ich mir leisten?“ Wir schreiben eigene Antworten mit Ihrem Namen als Autor, die Google und ChatGPT zitieren können."],
-  ["Ein Profil, das Vertrauen schafft", "Wer Sie sind, welche Zulassung Sie haben, wie Sie vergütet werden und wie ein Erstgespräch abläuft, steht klar auf Ihrer Website."],
-  ["Bewertungen an einem Ort", "Wir richten einen festen Ablauf ein, mit dem Kunden nach der Beratung um eine Bewertung gebeten werden, und pflegen Ihre Profile bei Google, WhoFinance und ProvenExpert."],
-  ["Termine ohne Hin und Her", "Der Weg zum Erstgespräch ist auf jeder Seite ein Klick, mit Online-Terminbuchung und den Fragen, die Sie vorab brauchen."],
-  ["Google Ads für Ihr Thema und Ihre Region", "Wir schalten Anzeigen für Suchen wie „Baufinanzierung Beratung Lüneburg“ und messen sie an gebuchten Erstgesprächen."]
+  [
+   "Eine Seite pro Thema und Zielgruppe",
+   "Baufinanzierung, Berufsunfähigkeit, betriebliche Altersvorsorge, Absicherung für Selbstständige: Jedes Thema bekommt eine eigene Seite, geschrieben für die Menschen, die Sie beraten möchten."
+  ],
+  [
+   "Antworten in Ihrer Sprache",
+   "„Makler oder Vertreter, was ist der Unterschied?“ oder „Wie viel Haus kann ich mir leisten?“ Wir schreiben eigene Antworten mit Ihrem Namen als Autor, die Google und ChatGPT zitieren können."
+  ],
+  [
+   "Ein Profil, das Vertrauen schafft",
+   "Wer Sie sind, welche Zulassung Sie haben, wie Sie vergütet werden und wie ein Erstgespräch abläuft, steht klar auf Ihrer Website."
+  ],
+  [
+   "Bewertungen an einem Ort",
+   "Wir richten einen festen Ablauf ein, mit dem Kunden nach der Beratung um eine Bewertung gebeten werden, und pflegen Ihre Profile bei Google, WhoFinance und ProvenExpert."
+  ],
+  [
+   "Termine ohne Hin und Her",
+   "Der Weg zum Erstgespräch ist auf jeder Seite ein Klick, mit Online-Terminbuchung und den Fragen, die Sie vorab brauchen."
+  ],
+  [
+   "Google Ads für Ihr Thema und Ihre Region",
+   "Wir schalten Anzeigen für Suchen wie „Baufinanzierung Beratung Lüneburg“ und messen sie an gebuchten Erstgesprächen."
+  ]
  ],
  "q_h": "Was Ihre Kunden Google und ChatGPT fragen",
  "q_sub": "Beispiele, wie Kunden suchen. Für Ihr Büro testen wir die Fragen aus Ihrer Region.",
@@ -37,25 +73,72 @@
  "t_h": "Die Werkzeuge, die Sie schon nutzen",
  "t_sub": "Wir arbeiten mit Ihrer Software, Sie müssen nichts wechseln.",
  "tools": [
-  ["AMEISE, Professional works, AMS, Keasy", "Maklerverwaltung: Kunden, Verträge und Abrechnung", "Anfragen von der Website kommen mit allen Angaben an, die Sie für die Kundenakte brauchen."],
-  ["VEMAoffice, SMART ADMIN", "Verwaltung, Vergleich und Beratung", "Die Rechner und Vergleiche Ihres Pools binden wir so ein, dass die Website trotzdem Ihre eigene bleibt."],
-  ["meetergo", "Online-Terminbuchung", "Wir setzen die Terminbuchung auf jede Seite und fragen vorab ab, worum es geht."],
-  ["Google-Unternehmensprofil", "Der Eintrag bei Google und Google Maps", "Wir pflegen Leistungen, Fotos und Öffnungszeiten und beantworten Bewertungen mit Ihnen."],
-  ["WhoFinance, ProvenExpert, KennstDuEinen", "Bewertungsportale für Berater", "Wir halten Ihre Profile vollständig und einheitlich."]
+  [
+   "AMEISE, Professional works, AMS, Keasy",
+   "Maklerverwaltung: Kunden, Verträge und Abrechnung",
+   "Anfragen von der Website kommen mit allen Angaben an, die Sie für die Kundenakte brauchen."
+  ],
+  [
+   "VEMAoffice, SMART ADMIN",
+   "Verwaltung, Vergleich und Beratung",
+   "Die Rechner und Vergleiche Ihres Pools binden wir so ein, dass die Website trotzdem Ihre eigene bleibt."
+  ],
+  [
+   "meetergo",
+   "Online-Terminbuchung",
+   "Wir setzen die Terminbuchung auf jede Seite und fragen vorab ab, worum es geht."
+  ],
+  [
+   "Google-Unternehmensprofil",
+   "Der Eintrag bei Google und Google Maps",
+   "Wir pflegen Leistungen, Fotos und Öffnungszeiten und beantworten Bewertungen mit Ihnen."
+  ],
+  [
+   "WhoFinance, ProvenExpert, KennstDuEinen",
+   "Bewertungsportale für Berater",
+   "Wir halten Ihre Profile vollständig und einheitlich."
+  ]
  ],
  "r_h": "Worauf wir bei Ihrer Werbung achten",
  "r_sub": "Ihre IHK und Ihr Anwalt haben das letzte Wort. Wir halten uns an diese Grundsätze.",
  "rules": [
-  ["Ihr Status steht klar da", "Makler, Vertreter oder Honorarberater: Die Website sagt eindeutig, als was Sie beraten, mit Registernummer."],
-  ["Chancen und Risiken gleich sichtbar", "Wo wir über Geldanlagen schreiben, stehen die Risiken so deutlich da wie die Vorteile."],
-  ["Keine Rabatte, keine Geschenke", "Wir werben nicht mit Provisionsabgaben oder Zugaben für einen Abschluss."],
-  ["Kein Eindruck amtlicher Empfehlung", "Die BaFin und andere Aufsichtsbehörden nennen wir nur als das, was sie sind."]
+  [
+   "Ihr Status steht klar da",
+   "Makler, Vertreter oder Honorarberater: Die Website sagt eindeutig, als was Sie beraten, mit Registernummer."
+  ],
+  [
+   "Chancen und Risiken gleich sichtbar",
+   "Wo wir über Geldanlagen schreiben, stehen die Risiken so deutlich da wie die Vorteile."
+  ],
+  [
+   "Keine Rabatte, keine Geschenke",
+   "Wir werben nicht mit Provisionsabgaben oder Zugaben für einen Abschluss."
+  ],
+  [
+   "Kein Eindruck amtlicher Empfehlung",
+   "Die BaFin und andere Aufsichtsbehörden nennen wir nur als das, was sie sind."
+  ]
  ],
  "faq": [
-  ["Meine Kunden kommen über Empfehlungen. Warum eine bessere Website?", "Weil auch empfohlene Berater gesucht und geprüft werden. Was der Kunde dann über Sie findet, entscheidet, ob er sich meldet."],
-  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."],
-  ["Ich habe eine Website von meinem Pool. Reicht die nicht?", "Für die Visitenkarte ja. Um gefunden zu werden, braucht es eigene Texte zu Ihren Themen. Ob wir Ihre Seite ergänzen oder neu bauen, zeigt die Analyse."],
-  ["Schreiben Sie die Fachtexte?", "Wir schreiben die Entwürfe auf Grundlage eines Gesprächs mit Ihnen. Sie prüfen jede fachliche Aussage und geben frei, was online geht."],
-  ["Können Sie garantieren, dass ChatGPT mich empfiehlt?", "Nein. Welche Berater ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."]
+  [
+   "Meine Kunden kommen über Empfehlungen. Warum eine bessere Website?",
+   "Weil auch empfohlene Berater gesucht und geprüft werden. Was der Kunde dann über Sie findet, entscheidet, ob er sich meldet."
+  ],
+  [
+   "Was kostet das?",
+   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
+  ],
+  [
+   "Ich habe eine Website von meinem Pool. Reicht die nicht?",
+   "Für die Visitenkarte ja. Um gefunden zu werden, braucht es eigene Texte zu Ihren Themen. Ob wir Ihre Seite ergänzen oder neu bauen, zeigt die Analyse."
+  ],
+  [
+   "Schreiben Sie die Fachtexte?",
+   "Wir schreiben die Entwürfe auf Grundlage eines Gesprächs mit Ihnen. Sie prüfen jede fachliche Aussage und geben frei, was online geht."
+  ],
+  [
+   "Können Sie garantieren, dass ChatGPT mich empfiehlt?",
+   "Nein. Welche Berater ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
+  ]
  ]
 }
