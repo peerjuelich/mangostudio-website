@@ -1,0 +1,24 @@
+hanseherz-d ok Immobilienmakler Hamburg | Hanseherz Immobilien – Henrike Hoppmanns
+hanseherz-m ok Immobilienmakler Hamburg | Hanseherz Immobilien – Henrike Hoppmanns
+fg-realestate-d ok Immobilienmakler Berlin und Brandenburg | Fischer & Geserich
+fg-realestate-m ok Immobilienmakler Berlin und Brandenburg | Fischer & Geserich
+lennartgeserich-d FAILED Error: page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://lennartgeserich.de/
+Call log:
+  - navigating to "https://lennar
+lennartgeserich-m FAILED Error: page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://lennartgeserich.de/
+Call log:
+  - navigating to "https://lennar
+zykluscoaching-d ok Lisa Jülich · Zykluscoaching im Harz | Mutter-Tochter-Wochenenden und Workshops für Mädchen
+zykluscoaching-m ok Lisa Jülich · Zykluscoaching im Harz | Mutter-Tochter-Wochenenden und Workshops für Mädchen
+danielschuetz-d ok Danke | Daniel Schütz, parteilos für die Samtgemeinde Elbtalaue
+danielschuetz-m ok Danke | Daniel Schütz, parteilos für die Samtgemeinde Elbtalaue
+autorenexpress-d ok Briefgeschenke und Briefabos von Nessa Altura | Autorenexpress
+autorenexpress-m ok Briefgeschenke und Briefabos von Nessa Altura | Autorenexpress
+juanvaldez-nz-d ok Coffee Beans and Instant Coffee NZ | Juan Valdez® Official Store
+juanvaldez-nz-m ok Coffee Beans and Instant Coffee NZ | Juan Valdez® Official Store
+immobilien-klose-d FAILED Error: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://immobilien-klose.de/
+Call log:
+  - navigating to "https:/
+immobilien-klose-m FAILED Error: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://immobilien-klose.de/
+Call log:
+  - navigating to "https:/
