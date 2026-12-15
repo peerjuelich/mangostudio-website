@@ -419,3 +419,5 @@ h1, h2, h3, p { margin: 0; }
 .hx-a mark { white-space: nowrap; }
 .hx { padding-bottom: 64px; }
 .hx-v { aspect-ratio: 1 / .92; }
+.m28-t:not(:has(.m28-i)) { min-height: 0; padding-bottom: 32px; }
+@media (max-width: 640px) { .hx-f input { flex: none; width: 100%; } }
