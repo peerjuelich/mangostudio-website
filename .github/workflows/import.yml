@@ -1,9 +1,6 @@
 name: Import staging pages
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/import-staging.mjs', 'import.trigger']
 permissions:
   contents: write
 jobs:
