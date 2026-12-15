@@ -80,17 +80,18 @@ export default {
         body: JSON.stringify({ chat_id, text: esc(text), parse_mode: 'HTML', disable_web_page_preview: true }),
       }).then((r) => r.ok).catch(() => false)));
 
-    // 2. Mango Loop, in the shape the audit funnel already sends.
+    // 2. Mango Loop, in the flat shape of the Loop form ai-visibility.
     let loop = false;
     if (env.LOOP_URL) {
       loop = await fetch(env.LOOP_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', [env.LOOP_AUTH_NAME]: env.LOOP_AUTH_VALUE },
         body: JSON.stringify({
-          request_id: requestId, src: 'website', source: lead.page || 'https://mangostudio.ai/kostenloser-check', lang: 'de',
-          submitted_at_utc: now.toISOString(), form: 'Kostenloser Check',
-          contact: { name: lead.first_name, first_name: lead.first_name, company: lead.company, website: lead.website, whatsapp: lead.whatsapp, email: lead.email },
-          answers: {}, follow_up_emails: lead.follow_up, branche: lead.branche,
+          submission_id: `ai-visibility-${requestId}`, submitted_at: now.toISOString().replace(/\.\d{3}Z$/, 'Z'),
+          name: lead.first_name, email: lead.email, whatsapp: lead.whatsapp, website: lead.website, company: lead.company,
+          language: /\/en(\/|$)/.test(lead.page) ? 'en' : 'de',
+          message: [lead.branche ? `Branche: ${lead.branche}` : '', `Follow-up-E-Mails: ${lead.follow_up ? 'ja' : 'nein'}`].filter(Boolean).join(' | '),
+          page_url: lead.page || 'https://mangostudio.ai/kostenloser-check',
         }),
       }).then((r) => r.ok).catch(() => false);
     }
