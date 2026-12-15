@@ -1,0 +1,169 @@
+---
+// One layout for the four service detail pages. Content: content/leistungen/<slug>.json
+import Base from '../layouts/Base.astro';
+import Cta from './Cta.astro';
+const { d } = Astro.props;
+const chart = [['Eigene Website', 61, 51], ['Verzeichnisse', 16, 3], ['Bestenlisten', 6, 13], ['Artikel', 4, 11], ['YouTube', 0, 7]];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Service', name: d.crumb, provider: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, description: d.description, areaServed: ['DE', 'AT', 'CH'] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Leistungen', item: 'https://mangostudio.ai/leistungen' },
+    { '@type': 'ListItem', position: 2, name: d.crumb, item: `https://mangostudio.ai/${d.slug}` } ] },
+];
+const hasSide = d.side || d.side_img;
+---
+<Base title={d.title} description={d.description} schema={schema}>
+  <section class:list={['sp-hero', 'sv-hero', !hasSide && 'is-flat']} aria-labelledby="h1">
+    <div class="m28-w">
+      <div class="sv-hero-t">
+        <p class="sp-bc"><a href="/">Start</a> / <a href="/leistungen">Leistungen</a> / {d.crumb}</p>
+        <p class="kick"><i></i>{d.kick}</p>
+        <h1 id="h1">{d.h1}</h1>
+        <p class="sp-in">{d.lead}</p>
+        <div class="sp-cta">{d.actions.map(([t, u], i) => <a class:list={['btn', i > 0 && 'is-line']} href={u}>{t}</a>)}</div>
+        <ul class="sp-facts">{d.facts.map(([a, b]) => <li><b>{a}</b>{b}</li>)}</ul>
+        <p class="sv-note">{d.note}</p>
+      </div>
+      {d.side_img && (
+        <figure class="sv-side is-img"><img src={d.ana_img} alt={d.ana_alt} /></figure>
+      )}
+      {d.side && (
+        <div class="sv-side">
+          <div class="hx-card">
+            <p class="hx-k"><i></i>{d.side.label}</p>
+            {d.side.items && <ul class="sv-done">{d.side.items.map((t) => <li>{t}</li>)}</ul>}
+            {d.side.kpi && <ul class="sv-kpi">{d.side.kpi.map(([a, b]) => <li><b>{a}</b>{b}</li>)}</ul>}
+            {d.side.log && <table class="sv-log"><tbody>{d.side.log.map(([a, b, c]) => <tr><td>{a}</td><td>{b}</td><td>Platz {c}</td></tr>)}</tbody></table>}
+            <a class="tlink" href={d.side.link[1]}>{d.side.link[0]}</a>
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="m28 ib is-paper" aria-labelledby="sv-inc">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="sv-inc">{d.inc_h}</h2>
+        {d.inc_intro && <p class="m28-lead">{d.inc_intro}</p>}
+      </div>
+      <div class:list={['sv-inc', d.get && 'has-get']}>
+        <ul class="ib-cards">{d.inc.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+        {d.get && (
+          <div class="sv-get"><p class="hx-k"><i></i>{d.get_h}</p><ul>{d.get.map((t) => <li>{t}</li>)}</ul></div>
+        )}
+      </div>
+      {d.addon && (
+        <>
+          <p class="kick hm-sv-k"><i></i>Dazu buchbar</p>
+          <ul class="hm-sv-l"><li><a href={d.addon[3]}><h3>{d.addon[0]}</h3><p>{d.addon[1]}</p><span>{d.addon[2]}</span></a></li></ul>
+        </>
+      )}
+    </div>
+  </section>
+
+  <section class="m28 ib" aria-labelledby="sv-tl">
+    <div class="m28-w">
+      <h2 class="m28-h" id="sv-tl">{d.tl_h}</h2>
+      <ol class={`sv-tl is-${d.tl.length}`}>{d.tl.map(([l, a, b]) => <li><span>{l}</span><h3>{a}</h3><p>{b}</p></li>)}</ol>
+    </div>
+  </section>
+
+  {d.ana_img && (
+    <section class="m28 ib is-paper" aria-labelledby="sv-ana">
+      <div class="m28-w ib-two">
+        <div>
+          <h2 class="m28-h" id="sv-ana">{d.ana_h}</h2>
+          <p class="m28-lead">{d.ana_intro}</p>
+          <p class="ib-note">{d.ana_cap}</p>
+        </div>
+        <figure class="sv-ana"><img src={d.ana_img} alt={d.ana_alt} loading="lazy" /></figure>
+      </div>
+    </section>
+  )}
+
+  {d.data && (
+    <section class="m28 dk rx" aria-labelledby="sv-data">
+      <div class="m28-w">
+        <div class="m28-top">
+          <h2 class="m28-h" id="sv-data">{d.data.h2}</h2>
+          <p class="m28-lead">{d.data.p}</p>
+        </div>
+        <div class="rx-c">
+          <div class="rx-ch">
+            <p class="rx-l"><span class="is-a">ChatGPT</span><span class="is-b">Google</span>Anteil der zitierten Quellen in Prozent</p>
+            {chart.map(([n, a, b]) => (
+              <div class="rx-row"><span>{n}</span><div><i class="is-a" style={`width:${a}%`}></i><em>{a}</em></div><div><i class="is-b" style={`width:${b}%`}></i><em>{b}</em></div></div>
+            ))}
+            <p class="rx-s">{d.data.cap}</p>
+          </div>
+          <div class="rx-x"><a class="btn is-line" href="/studien/ki-empfehlungsstudie-2026">Studie lesen</a></div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {d.smp && (
+    <section class="m28 ib is-paper" aria-labelledby="sv-smp">
+      <div class="m28-w">
+        <h2 class="m28-h" id="sv-smp">{d.smp_h}</h2>
+        {d.smp_intro && <p class="m28-lead sv-smp-i">{d.smp_intro}</p>}
+        <ul class="ib-grid sv-smp">{d.smp.map((t) => <li><p>{t}</p></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  {d.case && (
+    <section class="m28 dk ib sv-case" aria-labelledby="sv-case">
+      <div class="m28-w">
+        <p class="kick"><i></i>{d.case_h}</p>
+        <div class:list={['sv-case-g', !d.quote && 'is-solo']}>
+          <a class="sv-case-c" href={d.case.href}>
+            <span class="sv-case-l">{d.case.label}</span>
+            <h2 id="sv-case">{d.case.name}</h2>
+            <p class="sv-case-n">{d.case.num}</p>
+            <p class="sv-case-t">{d.case.text}</p>
+            <span class="sv-case-go">Fallstudie lesen</span>
+          </a>
+          {d.quote && (
+            <figure class="sv-case-q">
+              <blockquote>{d.quote.text}</blockquote>
+              <figcaption><b>{d.quote.name}</b>{d.quote.role}</figcaption>
+            </figure>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {d.fit && (
+    <section class="m28 ib" aria-labelledby="sv-fit">
+      <div class="m28-w">
+        <h2 class="m28-h" id="sv-fit">{d.fit_h}</h2>
+        <div class="sv-fit">{d.fit.map(([h, items], i) => <div class={i === 0 ? 'is-y' : 'is-n'}><h3>{h}</h3><ul>{items.map((t) => <li set:html={t} />)}</ul></div>)}</div>
+      </div>
+    </section>
+  )}
+
+  {d.art && (
+    <section class="m28 ib is-art" aria-labelledby="sv-art">
+      <div class="m28-w">
+        <div class="m28-top"><h2 class="m28-h" id="sv-art">{d.art_h}</h2><p class="m28-lead"><a class="tlink" href="/wissen">Alle Ratgeber ansehen</a></p></div>
+        <ul class="hm-sv-l sv-art">{d.art.map(([u, t, l]) => <li><a href={u}><h3>{t}</h3><p></p><span>{l}</span></a></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  <section class="m28 ib is-paper" aria-labelledby="sv-faq">
+    <div class="m28-w ib-two is-faq">
+      <div>
+        <h2 class="m28-h" id="sv-faq">{d.faq_h}</h2>
+        <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
+      </div>
+      <ul class="ib-faq">{d.faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <Cta />
+</Base>

@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import home from '../data/home.json';
+const [kloseLogo] = home.results;
+const inside = [
+  ['Ihr Ergebnis von 1 bis 5, in einem Satz erklärt', 'So sehen Sie auf einen Blick, wie gut die KI Sie kennt.'],
+  ['Die Antworten von ChatGPT im Wortlaut, mit Datum', 'Genau das, was Ihre Kunden lesen, wenn sie fragen.'],
+  ['Die Wettbewerber, die statt Ihnen genannt werden', 'Mit Namen, damit Sie wissen, gegen wen Sie antreten.'],
+  ['Der wichtigste Grund, warum die KI sie nennt', 'Der erste Hebel, an dem Sie selbst ansetzen können.'],
+];
+const steps = [
+  ['1 Minute', 'Sie geben Ihre Website ein', 'Dazu Ihren Vornamen, Ihre Firma und Ihre WhatsApp-Nummer.'],
+  ['Ihre Kundenfragen', 'Wir fragen ChatGPT und Google', 'Mit den Fragen, die Ihre Kunden stellen, und einer Frage zu Ihrem Unternehmen.'],
+  ['Innerhalb von 24 Stunden', 'Sie bekommen Ihr Ergebnis', 'Per WhatsApp, mit den Antworten im Wortlaut und mit Datum.'],
+];
+const faq = [
+  ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche buchen die Analyse. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
+  ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp. Wenn Sie Fragen haben, antworten Sie einfach dort oder buchen 20 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
+  ['Welche Daten brauchen Sie?', 'Ihre Website, Ihren Vornamen, Ihre Firma, Ihre WhatsApp-Nummer und Ihre E-Mail-Adresse. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
+  ['Was ist der Unterschied zur Sichtbarkeits-Analyse?', 'Der kostenlose Check stellt ChatGPT zwei typische Kundenfragen und eine Frage zu Ihrem Unternehmen. Die Analyse stellt alle wichtigen Kundenfragen in ChatGPT und Google, vergleicht Sie mit drei Wettbewerbern, prüft Website, Google-Profil und Bewertungen und gibt Ihnen eine Liste der Änderungen mit Festpreis.'],
+  ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
+  ['Ist KI-Sichtbarkeit nur ein Hype?', 'Immer mehr Kunden fragen ChatGPT und Google, bevor sie anrufen, und die KI antwortet mit Namen. In unserer Studie nannte sie bei 174 von 182 Fragen nach einem Anbieter konkrete Firmen.'],
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, mit Antworten im Wortlaut, Ergebnis in 24 Stunden per WhatsApp." schema={schema}>
+  <section class="sp-hero ck-hero" aria-labelledby="h1">
+    <div class="m28-w">
+      <div class="ck-t">
+        <p class="sp-bc"><a href="/">Start</a> / Kostenloser Check</p>
+        <h1 id="h1">Wen empfiehlt ChatGPT, wenn Ihre Kunden fragen?</h1>
+        <p class="sp-in">Geben Sie Ihre Website ein. Innerhalb von 24 Stunden sehen Sie auf WhatsApp, was ChatGPT Ihren Kunden antwortet und wen es statt Ihnen empfiehlt.</p>
+        <ul class="ck-in">
+          {inside.map(([a]) => <li>{a}</li>)}
+        </ul>
+        <a class="hx-proof ck-proof" href="/ergebnisse/immobilien-klose"><span>Google KI-Modus, 10.12.2026</span><b>Immobilien Klose steht an erster Stelle</b><em>für Gewerbeimmobilien in Bielefeld. Im Mai nannte ChatGPT ihn als Letzten von sechs.</em></a>
+      </div>
+      <div class="ck-f">
+        <div class="ck-card">
+          <p class="hx-k"><i></i>Ihr Check, kostenlos</p>
+          <form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
+            <div class="ck-row is-full"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
+            <div class="ck-row"><label for="ck-vorname">Vorname</label><input id="ck-vorname" name="Vorname" type="text" autocomplete="given-name" maxlength="256" placeholder="Ihr Vorname" required /></div>
+            <div class="ck-row"><label for="ck-firma">Firmenname</label><input id="ck-firma" name="Firmenname" type="text" autocomplete="organization" maxlength="256" placeholder="Ihre Firma" required /></div>
+            <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp-Nummer, dorthin schicken wir Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="tel" autocomplete="tel" maxlength="256" placeholder="+49 …" required /></div>
+            <div class="ck-row is-full"><label for="ck-email">E-Mail</label><input id="ck-email" name="E-Mail" type="email" autocomplete="email" maxlength="256" placeholder="name@ihre-firma.de" required /></div>
+            <label class="ck-opt is-full"><input type="checkbox" id="ck-optin" name="Follow-up-E-Mails" /><span>Ja, schicken Sie mir in den 10 Tagen nach meiner Bestätigung bis zu 3 E-Mails: einen Tipp zu meinem Ergebnis, ein Kundenbeispiel und eine Einladung zum Gespräch. Abmeldung jederzeit.</span></label>
+            <input type="hidden" name="Branche" id="ck-branche" value="" />
+            <input class="ck-go is-full" type="submit" value="Kostenlos prüfen" data-wait="Einen Moment bitte" />
+            <p class="ck-legal is-full">Hinweise zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+          </form>
+          <div class="w-form-done ck-done" tabindex="-1" role="status"><p>Danke, Ihre Angaben sind angekommen. Ihr Ergebnis kommt innerhalb von 24 Stunden per WhatsApp.</p></div>
+          <div class="w-form-fail ck-fail" role="alert"><p>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a>.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m28 ib" aria-labelledby="ck-in">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="ck-in">Das steht in Ihrem Check</h2>
+        <p class="m28-lead">Sie sehen, was ChatGPT antwortet, wenn Ihre Kunden nach einem Anbieter wie Ihnen fragen, wen die KI stattdessen nennt und was diese Firmen anders machen.</p>
+      </div>
+      <ul class="ib-grid is-4">{inside.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="m28 ib is-paper" aria-labelledby="ck-st">
+    <div class="m28-w">
+      <h2 class="m28-h" id="ck-st">So funktioniert der Check</h2>
+      <ol class="sv-tl is-3">{steps.map(([l, a, b]) => <li><span>{l}</span><h3>{a}</h3><p>{b}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="m28 dk ib sv-case" aria-labelledby="ck-case">
+    <div class="m28-w">
+      <p class="kick"><i></i>Was danach für unsere Kunden passiert ist</p>
+      <div class="sv-case-g">
+        <a class="sv-case-c" href="/ergebnisse/immobilien-klose">
+          <span class="sv-case-l">Gewerbemakler, Bielefeld</span>
+          <h2 id="ck-case">Immobilien Klose</h2>
+          <p class="sv-case-n">Platz 1</p>
+          <p class="sv-case-t">Seit Oktober 2026 nennt ihn der KI-Modus von Google zuerst für „Bester Makler in Bielefeld für Gewerbeimmobilien“. Im Mai war er bei ChatGPT Letzter von sechs.</p>
+          <span class="sv-case-go">Fallstudie lesen</span>
+        </a>
+        <figure class="sv-case-q">
+          <blockquote>„Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt. Vorher gab es online praktisch nichts über mich, und plötzlich bekamen Menschen echte und korrekte Antworten, wenn sie nach mir gefragt haben.“</blockquote>
+          <figcaption><b>Daniel Schütz</b>Bürgermeisterkandidat, Samtgemeinde Elbtalaue 2026</figcaption>
+        </figure>
+      </div>
+      <p class="m28-more"><a class="tlink" href="/ergebnisse" style="color:#F5F3EF">Alle Ergebnisse ansehen</a></p>
+    </div>
+  </section>
+
+  <section class="m28 ib is-paper" aria-labelledby="ck-fq">
+    <div class="m28-w ib-two is-faq">
+      <div>
+        <h2 class="m28-h" id="ck-fq">Fragen zum kostenlosen Check</h2>
+        <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
+      </div>
+      <ul class="ib-faq">{faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var f = document.getElementById('ck-branche'); if (!f) return;
+      var M = { 'immobilienmakler': 'Immobilienmakler', 'aerzte-und-praxen': 'Ärzte und Praxen', 'handwerk-und-werkstaetten': 'Handwerk und Werkstätten', 'steuerberater-und-kanzleien': 'Steuerberater und Kanzleien', 'gastronomie-und-hotels': 'Gastronomie und Hotels', 'fitness-und-pilatesstudios': 'Fitness- und Pilatesstudios', 'online-shops-und-marken': 'Online-Shops und Marken', 'logistik-und-b2b-dienstleister': 'Logistik und B2B', 'versicherungs-und-finanzberater': 'Versicherungs- und Finanzberater', 'bands-kuenstler-und-events': 'Bands, Künstler und Events' };
+      var v = '';
+      try { v = M[(new URLSearchParams(location.search).get('branche') || '').toLowerCase()] || ''; } catch (e) {}
+      if (!v) { try { var seg = new URL(document.referrer).pathname.split('/').filter(Boolean).pop() || ''; v = M[seg.replace(/\.html$/, '')] || ''; } catch (e) {} }
+      f.value = v;
+    })();
+  </script>
+  <script is:inline src="/js/check-form.js" defer></script>
+</Base>

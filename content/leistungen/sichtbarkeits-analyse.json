@@ -1,0 +1,175 @@
+{
+ "slug": "sichtbarkeits-analyse",
+ "crumb": "Sichtbarkeits-Analyse",
+ "kick": "Schritt 1 von 3",
+ "title": "Sichtbarkeits-Analyse: SEO- und GEO-Audit für Google und ChatGPT | Mango Studio",
+ "description": "Wen empfehlen ChatGPT und Google statt Ihnen, und warum? Die Sichtbarkeits-Analyse zeigt es in 5 Arbeitstagen, mit Liste der Änderungen. Ab 990 €.",
+ "h1": "Erfahren Sie, warum die KI Ihre Wettbewerber empfiehlt",
+ "lead": "Wir stellen ChatGPT und Google die Fragen, die Ihre Kunden stellen, vergleichen Sie mit Ihren drei wichtigsten Wettbewerbern und sagen Ihnen, was Sie zuerst ändern sollten. Fertig in 5 Arbeitstagen.",
+ "facts": [
+  [
+   "ab 990 €",
+   "Festpreis"
+  ],
+  [
+   "5 Arbeitstage",
+   "bis zur fertigen Analyse"
+  ],
+  [
+   "45 Minuten",
+   "Gespräch zur Analyse"
+  ]
+ ],
+ "note": "Buchen Sie innerhalb von 30 Tagen die Umsetzung, rechnen wir die 990 € voll an. Danach gilt ein Festpreis, der sich nicht mehr ändert.",
+ "actions": [
+  [
+   "Analyse anfragen",
+   "/kontakt"
+  ],
+  [
+   "Erst kostenlos prüfen",
+   "/kostenloser-check"
+  ]
+ ],
+ "inc_h": "Was in der Analyse steckt",
+ "inc_intro": "",
+ "inc": [
+  [
+   "KI- und Google-Antworten",
+   "Die Kundenfragen in ChatGPT und Google, mit Screenshots und den Wettbewerbern, die genannt werden."
+  ],
+  [
+   "Vergleich mit Ihren Wettbewerbern",
+   "Bewertungen, Seiten, Einträge und Erwähnungen, nebeneinander."
+  ],
+  [
+   "Prüfung von Website und Google-Profil",
+   "Was Google und die KI auf Ihren Seiten nicht lesen können, und was fehlt."
+  ],
+  [
+   "Ihre Liste der Änderungen",
+   "Jede Änderung nach Wirkung sortiert, mit Festpreis für die Umsetzung."
+  ]
+ ],
+ "get_h": "Das bekommen Sie",
+ "get": [
+  "Die Analyse als PDF",
+  "Screenshots jeder KI-Antwort",
+  "Ihr Wettbewerbervergleich",
+  "Ihre Liste der Änderungen, nach Wirkung sortiert",
+  "Ein Festpreis für die Umsetzung",
+  "Ein Gespräch von 45 Minuten"
+ ],
+ "tl_h": "In 5 Arbeitstagen",
+ "tl": [
+  [
+   "Tag 1",
+   "Kurzes Gespräch oder Formular",
+   "Wir klären, was Ihre Kunden fragen und wer Ihre wichtigsten Wettbewerber sind."
+  ],
+  [
+   "Tag 1 bis 3",
+   "Wir stellen die Fragen und prüfen",
+   "Wir fragen ChatGPT und Google und prüfen Website, Google-Profil, Bewertungen und Social Media."
+  ],
+  [
+   "Tag 3 bis 5",
+   "Wir schreiben Ihre Analyse",
+   "Jede Änderung nach Wirkung sortiert, mit Screenshots, Wettbewerbervergleich und Festpreis für die Umsetzung."
+  ],
+  [
+   "Tag 5",
+   "Wir gehen sie mit Ihnen durch",
+   "In 45 Minuten gehen wir die Analyse gemeinsam durch. Danach entscheiden Sie: selbst umsetzen, mit uns umsetzen oder erst einmal nichts tun."
+  ]
+ ],
+ "case_h": "Ein Kunde aus dem Wendland",
+ "case": {
+  "href": "/ergebnisse/michaelshof-sammatz",
+  "img": "/m/6af62681668c29666e93b4e6-case-michaelshof-sammatz-stage-800-188292.webp",
+  "label": "Biohof und Gemeinschaft, Wendland",
+  "name": "Michaelshof Sammatz",
+  "num": "25",
+  "text": "technische Probleme gefunden und nach Wirkung sortiert, dazu ein Plan, wie die KI die Organisation richtig einordnet."
+ },
+ "quote": {
+  "text": "„Zu jedem Punkt gab es eine klare Erklärung, warum er wichtig ist, und konkrete Schritte zur Umsetzung, sortiert nach Priorität. So wussten wir sofort, wo wir anfangen müssen.“",
+  "name": "Ilyes Ben Yaala",
+  "role": "KI-Projekte, Michaelshof Sammatz",
+  "logo": "/m/6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg"
+ },
+ "fit_h": "Für wen die Analyse gedacht ist",
+ "fit": [
+  [
+   "Passt, wenn",
+   [
+    "Unternehmen, die wollen, dass Kunden sie direkt finden und nicht über ein Portal.",
+    "Etablierte Unternehmen, die bei Google gut dastehen, aber in KI-Antworten fehlen.",
+    "Unternehmen, die von Agenturen enttäuscht wurden und erst wissen wollen, wo sie stehen, bevor sie wieder jemanden bezahlen."
+   ]
+  ],
+  [
+   "Passt nicht, wenn",
+   [
+    "Sie wissen schon genau, was zu ändern ist, und suchen nur jemanden, der es macht. Dann passt die <a href=\"/umsetzung\">Umsetzung</a>.",
+    "Sie erwarten eine Garantie für den ersten Platz in ChatGPT."
+   ]
+  ]
+ ],
+ "art_h": "Mehr zur Sichtbarkeit in KI-Antworten",
+ "art": [
+  [
+   "/wissen/bei-chatgpt-gefunden-werden",
+   "Wie wird mein Unternehmen bei ChatGPT gefunden?",
+   "KI-Sichtbarkeit"
+  ],
+  [
+   "/wissen/makler-in-chatgpt",
+   "Wie erscheine ich als Makler in ChatGPT?",
+   "Immobilienmakler"
+  ],
+  [
+   "/wissen/gute-agentur-erkennen",
+   "Woran erkenne ich eine gute SEO- und GEO-Agentur?",
+   "Preise & Agenturwahl"
+  ]
+ ],
+ "faq_h": "Fragen zur Analyse",
+ "faq": [
+  [
+   "Was kostet das?",
+   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 € und die Monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis, der sich danach nicht mehr ändert."
+  ],
+  [
+   "Können Sie garantieren, dass ChatGPT mich empfiehlt?",
+   "Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt."
+  ],
+  [
+   "Kann ich das nicht selbst mit ChatGPT machen?",
+   "Ja, wenn Sie wissen, was Sie zuerst ändern müssen. Die Tools schreiben Texte. Sie sagen Ihnen nicht, welches Ihrer Probleme Sie Kunden kostet. Die Analyse gibt Ihnen diese Reihenfolge, und Sie können sie selbst umsetzen."
+  ],
+  [
+   "ChatGPT sagt Falsches über meine Firma. Können Sie das korrigieren?",
+   "Die KI wiederholt, was sie findet. Wir korrigieren die Quellen, die sie liest (Ihre Website, Ihre Profile, Verzeichnisse), damit sich die richtigen Fakten durchsetzen."
+  ],
+  [
+   "Was muss ich dafür tun?",
+   "Fast nichts. Am Anfang klären wir in einem kurzen Gespräch oder über ein Formular, was Ihre Kunden fragen und wer Ihre wichtigsten Wettbewerber sind. Am Ende nehmen Sie sich 45 Minuten, in denen wir Ihnen die Analyse vorstellen. Alles dazwischen machen wir."
+  ],
+  [
+   "Was ist der Unterschied zum kostenlosen Check?",
+   "Der kostenlose Check stellt ChatGPT zwei typische Kundenfragen und eine Frage zu Ihrem Unternehmen. Die Analyse stellt alle wichtigen Kundenfragen in ChatGPT und Google, vergleicht Sie mit drei Wettbewerbern, prüft Website, Google-Profil und Bewertungen und gibt Ihnen eine Liste der Änderungen mit Festpreis."
+  ]
+ ],
+ "ana_h": "Eine Seite aus der Analyse",
+ "ana_intro": "So sah die Analyse für Immobilien Klose aus: Bei welchen Kundenfragen nennt die KI ihn, und bei welchen nicht.",
+ "ana_img": "/m/klose-analyse-de-s7-95b039.webp",
+ "ana_cap": "Sichtbarkeits-Analyse für Immobilien Klose, Seite 7 von 8, Oktober 2026. Unverändert, mit Erlaubnis von Immobilien Klose.",
+ "ana_alt": "Seite 7 der Sichtbarkeits-Analyse für Immobilien Klose: zehn dokumentierte KI-Antworten, bei sechs wird Immobilien-Klose genannt",
+ "data": {
+  "h2": "Woher die KI ihre Quellen nimmt",
+  "p": "Mehr als die Hälfte der Quellen, auf die sich ChatGPT und Google stützen, sind die Websites der Unternehmen selbst. Was auf Ihrer Seite steht, entscheidet also mit, ob die KI Sie empfiehlt.",
+  "cap": "Anteil der zitierten Quellen aus 4 von 16 Fragengruppen (224 Antworten), KI-Empfehlungsstudie 2026, 15.10.2026"
+ },
+ "side_img": true
+}

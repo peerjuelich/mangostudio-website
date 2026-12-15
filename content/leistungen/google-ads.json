@@ -1,0 +1,99 @@
+{
+ "slug": "google-ads",
+ "crumb": "Google Ads",
+ "kick": "Einzeln oder zur Betreuung buchbar",
+ "title": "Google Ads Agentur: Anzeigen, die an Anfragen gemessen werden | Mango Studio",
+ "description": "Google Ads, die an Anfragen gemessen werden: Kampagne, passende Seite und Monatsbericht in Ihrem eigenen Konto. Ab 490 € im Monat, zuzüglich Werbebudget.",
+ "h1": "Google Ads, die Anfragen bringen",
+ "lead": "Wir schalten Anzeigen nur für Suchen, hinter denen Kunden stehen, bauen die passende Seite dazu und zeigen Ihnen jeden Monat die Anfragen.",
+ "facts": [
+  [
+   "ab 490 €",
+   "im Monat, zuzüglich Werbebudget"
+  ],
+  [
+   "Ihr Konto",
+   "alles bleibt bei Ihnen"
+  ],
+  [
+   "Jeden Monat",
+   "Bericht mit den Anfragen"
+  ]
+ ],
+ "note": "zzgl. Werbebudget, das Sie direkt an Google zahlen.",
+ "actions": [
+  [
+   "Gespräch buchen",
+   "/kontakt"
+  ],
+  [
+   "Alle Preise",
+   "/preise"
+  ]
+ ],
+ "inc_h": "Anzeigen nur dort, wo sie sich rechnen",
+ "inc_intro": "Bevor Sie einen Euro für Anzeigen ausgeben, prüfen wir, ob Google Ads für Ihr Unternehmen sinnvoll ist. Wenn ja, bauen wir die Kampagnen um die Suchen, hinter denen Kunden stehen.",
+ "inc": [
+  [
+   "Kampagne aufsetzen oder neu starten",
+   "Neue Kampagnen oder ein sauberer Neustart Ihrer bestehenden, mit klaren Zielen."
+  ],
+  [
+   "Passende Seite zur Anzeige",
+   "Die Seite hält, was die Anzeige verspricht, damit aus Klicks Anfragen werden können."
+  ],
+  [
+   "Monatliche Optimierung und Bericht",
+   "Jeden Monat verbessern wir die Kampagnen und zeigen Ihnen die Anfragen."
+  ],
+  [
+   "Ihr eigenes Werbekonto",
+   "Wir arbeiten in Ihrem Google-Ads-Konto. Wenn Sie aufhören, bleibt alles bei Ihnen."
+  ]
+ ],
+ "get_h": null,
+ "get": null,
+ "tl_h": "So läuft es ab",
+ "tl": [
+  [
+   "Woche 1",
+   "Prüfung und Budget",
+   "Wir prüfen, ob sich Anzeigen für Sie rechnen, und schlagen ein Budget vor."
+  ],
+  [
+   "Woche 2 bis 3",
+   "Kampagne und Seite online",
+   "Anzeigen und die passende Seite gehen online."
+  ],
+  [
+   "Jeden Monat",
+   "Optimierung und Bericht",
+   "Wir verbessern die Kampagnen und zeigen Ihnen die Anfragen."
+  ]
+ ],
+ "case_h": "Ein Kunde aus Neuseeland",
+ "case": {
+  "href": "/ergebnisse/juan-valdez-nz",
+  "img": "/m/6af62681fb7c9ae89d1d04f5-case-juan-valdez-nz-stage-800-2f5da8.webp",
+  "label": "Online-Kaffeeshop, Neuseeland",
+  "name": "Juan Valdez NZ",
+  "num": "16+",
+  "text": "Newsletter zu saisonalen Kampagnen, dazu Google Ads und eine saubere technische Grundlage für Google."
+ },
+ "quote": null,
+ "faq_h": "Fragen zu Google Ads",
+ "faq": [
+  [
+   "Lohnt sich Google Ads für mein Unternehmen?",
+   "Das prüfen wir zuerst, bevor Sie einen Euro für Anzeigen ausgeben."
+  ],
+  [
+   "Wem gehört das Werbekonto?",
+   "Ihnen. Wir arbeiten in Ihrem eigenen Google-Ads-Konto, und Sie zahlen das Werbebudget direkt an Google. Wenn Sie aufhören, bleibt alles bei Ihnen."
+  ],
+  [
+   "Wie viel Werbebudget brauche ich?",
+   "Das hängt von Ihrer Branche und Ihrer Region ab. Vor dem Start schlagen wir Ihnen ein Budget vor, mit dem sich nach dem ersten Monat sagen lässt, ob sich die Anzeigen für Sie rechnen."
+  ]
+ ]
+}

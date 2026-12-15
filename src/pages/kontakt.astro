@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Cta from '../components/Cta.astro';
+const faq = [
+  ['Wie schnell antworten Sie?', 'Innerhalb von 24 Stunden.'],
+  ['Sprechen Sie Deutsch?', 'Ja. Peer ist Deutscher und betreut jeden deutschen Kunden. Wir arbeiten außerdem auf Englisch und Spanisch.'],
+  ['Sind meine Daten sicher?', 'Wir arbeiten nach der DSGVO. Bevor wir mit Kundendaten von Ihnen arbeiten, schließen wir einen Vertrag zur Auftragsverarbeitung mit Ihnen ab. Auf unserer Seite Datenschutz stehen alle Tools, die wir nutzen, und wo sie gehostet werden.'],
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'ContactPage', name: 'Kontakt', url: 'https://mangostudio.ai/kontakt' },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title="Kontakt: Gespräch mit Peer buchen | Mango Studio" description="20 Minuten mit einem Gründer: Buchen Sie ein Gespräch mit Peer oder schreiben Sie per WhatsApp oder E-Mail. Antwort innerhalb von 24 Stunden." schema={schema}>
+  <section class="sp-hero ck-hero" aria-labelledby="h1">
+    <div class="m28-w">
+      <div class="ck-t">
+        <p class="sp-bc"><a href="/">Start</a> / Kontakt</p>
+        <h1 id="h1">Sprechen Sie direkt mit Peer</h1>
+        <p class="sp-in">Buchen Sie 20 Minuten mit einem Gründer oder schreiben Sie uns. Sie bekommen innerhalb von 24 Stunden eine Antwort.</p>
+      </div>
+      <div class="ck-f">
+        <div class="ck-card">
+          <p class="hx-k"><i></i>Ihr Gespräch mit Peer Jülich, Mitgründer</p>
+          <p class="kt-p">Wählen Sie einen Termin, der Ihnen passt. Wir schauen gemeinsam, wo Ihr Unternehmen bei Google und in KI-Antworten steht.</p>
+          <ul class="sv-done">
+            <li>20 Minuten mit einem Gründer</li>
+            <li>Ein klarer Blick darauf, wo Sie stehen</li>
+            <li>Unverbindlich und ohne Verkaufsdruck</li>
+            <li>Ein klarer nächster Schritt, egal wie Sie sich entscheiden</li>
+          </ul>
+          <a class="btn kt-btn" href="https://calendly.com/peer-mangostudio/let-s-talk-about-your-business">Gespräch buchen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m28 hm-sv ib" aria-labelledby="kt-w">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="kt-w">Lieber schreiben?</h2>
+        <p class="m28-lead">Schreiben Sie uns per WhatsApp oder per E-Mail, oder rufen Sie an. Die Antwort kommt innerhalb von 24 Stunden.</p>
+      </div>
+      <ul class="hm-sv-l">
+        <li><a href="https://wa.me/4915783923929?text=Hallo%20Peer%2C%20ich%20habe%20eine%20Frage%20zu%20Mango%20Studio%3A" rel="noopener"><h3>WhatsApp</h3><p>Der schnellste Weg für eine kurze Frage.</p><span>Nachricht schreiben</span></a></li>
+        <li><a href="mailto:peer@mangostudio.ai"><h3>E-Mail</h3><p>Für alles, was etwas mehr Platz braucht.</p><span>peer@mangostudio.ai</span></a></li>
+        <li><a href="tel:+4915783923929"><h3>Telefon</h3><p>Wenn Sie lieber sprechen als schreiben.</p><span>+49 1578 3923929</span></a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=Im%20Dorfe%2011%2C%2029490%20Neu%20Darchau" rel="noopener"><h3>Adresse</h3><p>Mango Studio, Im Dorfe 11, 29490 Neu Darchau, Niedersachsen</p><span>Route öffnen</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="m28 ib is-paper" aria-labelledby="kt-fq">
+    <div class="m28-w ib-two is-faq">
+      <div>
+        <h2 class="m28-h" id="kt-fq">Häufige Fragen</h2>
+        <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
+      </div>
+      <ul class="ib-faq">{faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <Cta />
+</Base>
