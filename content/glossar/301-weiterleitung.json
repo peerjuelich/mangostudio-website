@@ -1,0 +1,31 @@
+{
+ "slug": "301-weiterleitung",
+ "title": "301-Weiterleitung: einfach erklärt | Mango Studio",
+ "description": "Eine 301-Weiterleitung schickt Besucher und Suchmaschinen dauerhaft von einer alten Adresse auf eine neue. Sie sorgt dafür, dass alte Links nach einem Umbau weiter ans Ziel führen.",
+ "name": "301-Weiterleitung",
+ "def": "Eine 301-Weiterleitung schickt Besucher und Suchmaschinen dauerhaft von einer alten Adresse auf eine neue. Sie sorgt dafür, dass alte Links nach einem Umbau weiter ans Ziel führen.",
+ "updated": "15.12.2026",
+ "article": [
+  "/wissen/website-keine-anfragen",
+  "Warum bekomme ich über meine Website keine Anfragen?"
+ ],
+ "related": [
+  [
+   "/glossar/indexierung",
+   "Indexierung"
+  ],
+  [
+   "/glossar/crawler",
+   "Crawler"
+  ],
+  [
+   "/glossar/search-console",
+   "Search Console"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ]
+ ],
+ "body": "<p>Wenn sich die Adresse einer Seite ändert, etwa bei einem Relaunch, kennt Google noch die alte. Ohne Weiterleitung landen Besucher auf einer Fehlerseite, und die alte Seite verliert ihren Platz in den Suchergebnissen. Die Zahl 301 ist der Code, mit dem der Server „dauerhaft umgezogen“ meldet.</p><p>Vor jedem Umbau lohnt eine Liste aller alten Adressen, die Besucher bringen. Jede bekommt eine passende neue Seite als Ziel. Alles pauschal auf die Startseite zu leiten, hilft wenig, weil Besucher dort nicht finden, was sie gesucht haben.</p><h2>Ein Beispiel</h2><p>Ein Hotel baut seine Website neu, und aus „/zimmer-preise.html“ wird „/zimmer“. Die alte Adresse ist in Reiseportalen und alten Newslettern verlinkt. Mit einer 301-Weiterleitung kommen alle diese Besucher weiter auf der Zimmerseite an.</p><p>Bei einer <a href=\"/websites\">neuen Website von uns</a> gehören die Weiterleitungen zum Umzug dazu.</p>"
+}

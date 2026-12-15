@@ -21,8 +21,8 @@ const story = [
   ['Heute', 'Erst selbst testen, dann empfehlen', 'Bevor wir Kunden etwas empfehlen, testen wir es selbst. Deshalb haben wir für die KI-Empfehlungsstudie 2026 932 Antworten von ChatGPT und Google ausgewertet, und deshalb messen wir bei jedem Kunden jeden Monat nach.'],
 ];
 const team = [
-  ['Peer Jülich', 'Mitgründer', 'Websites, Technik und KI-Sichtbarkeit', 'Deutsch, Englisch', '/team/peer-juelich'],
-  ['Jesús Agamez', 'Mitgründer', 'Strategie, Marke und Texte', 'Spanisch, Englisch', '/team/jesus-agamez'],
+  ['Peer Jülich', 'Mitgründer', 'Websites, Technik und KI-Sichtbarkeit', 'Deutsch, Englisch', '/team/peer-juelich', '/m/c14dcfe74d487dd2c0-6aef2094223a7f469d871ebc-peer-juelich-960-57aa65.webp'],
+  ['Jesús Agamez', 'Mitgründer', 'Strategie, Marke und Texte', 'Spanisch, Englisch', '/team/jesus-agamez', '/m/c14dcfe74d487dd2bd-6aef2094223a7f469d871edf-jesus-agamez-810-7c0abd.webp'],
 ];
 const how = [
   ['Ergebnis zuerst', 'Wenn etwas Ihnen keine Kunden bringt, bauen wir es nicht, auch wenn die Rechnung dadurch kleiner wird.'],
@@ -66,7 +66,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEn
     <div class="m28-w">
       <div class="m28-top"><h2 class="m28-h" id="h-t">Das Team</h2></div>
       <div class="two">
-        {team.map(([n, r, w, l, href]) => <div><h3>{n}</h3><ul><li>{r}</li><li>{w}</li><li>{l}</li></ul><p style="margin-top:18px"><a class="tlink" href={href}>Zum Profil</a></p></div>)}
+        {team.map(([n, r, w, l, href, ph]) => <div class="ab-p"><img src={ph} alt={n} width="96" height="96" loading="lazy" /><h3>{n}</h3><ul><li>{r}</li><li>{w}</li><li>{l}</li></ul><p style="margin-top:18px"><a class="tlink" href={href}>Zum Profil</a></p></div>)}
       </div>
     </div>
   </section>

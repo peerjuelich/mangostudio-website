@@ -7,6 +7,15 @@ export function getStaticPaths() {
 }
 const { cat } = Astro.props;
 const cats = getCategories();
+const intro = {
+  'KI-Sichtbarkeit': 'Wie ChatGPT und die KI-Antworten von Google Firmen auswählen, welche Quellen sie lesen und wie Sie selbst prüfen, ob Ihr Unternehmen genannt wird.',
+  'Google & SEO': 'Was bei Google heute zählt: das Unternehmensprofil, Bewertungen, die Technik Ihrer Website und die Frage, ob sich SEO neben der KI noch lohnt.',
+  'Branchen': 'Wie Kunden in einzelnen Branchen suchen und was Makler, Praxen, Handwerker, Kanzleien, Studios und Shops daraus machen können.',
+  'Preise & Agenturwahl': 'Was SEO, GEO und eine Website kosten, woran Sie eine gute Agentur erkennen und welche Versprechen niemand halten kann.',
+  'Website & Anfragen': 'Warum eine Website Besucher hat, aber keine Anfragen bringt, und was Sie an Inhalt, Aufbau und Technik ändern können.',
+  'Google Ads': 'Wann sich Anzeigen bei Google lohnen, was sie kosten und woran Sie messen, ob aus Klicks Anfragen werden.',
+  'Automatisierung': 'Wo KI im Büro Arbeit abnimmt und wie ein Radar neue Kunden meldet, bevor andere davon erfahren.',
+}[cat.name];
 const articles = getArticles().filter((a) => a.categorySlug === cat.slug);
 ---
 <Base title={`${cat.name}: Wissen | Mango Studio`} description={`Alle Artikel von Mango Studio zum Thema ${cat.name}, mit Quellen und Datum.`}>
@@ -14,7 +23,7 @@ const articles = getArticles().filter((a) => a.categorySlug === cat.slug);
     <div class="m28-w">
       <p class="sp-bc"><a href="/">Start</a> / <a href="/wissen">Wissen</a> / {cat.name}</p>
       <h1 id="h1">{cat.name}</h1>
-      <p class="sp-in">{articles.length} Artikel zu diesem Thema, jeder mit Quellen und Datum.</p>
+      <p class="sp-in">{intro} {articles.length} Artikel, jeder mit Quellen und Datum.</p>
       <nav class="wl-cats" aria-label="Kategorien">
         <a href="/wissen">Alle</a>
         {cats.map((c) => <a href={`/kategorie/${c.slug}`} aria-current={c.slug === cat.slug ? 'page' : undefined}>{c.name}</a>)}
