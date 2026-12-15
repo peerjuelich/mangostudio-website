@@ -1378,6 +1378,6 @@ main:has(section.dk) .ct a:focus-visible, main:has(section.dk) .ct button:focus-
 .sp-hero .sp-facts li { color: var(--graphite); }
 .dk .ab-y { color: var(--sun); }
 .mb-w { max-width: var(--w); }
-.wk-m { background: none; border: 0; border-left: 1px solid var(--line); border-radius: 0; padding: 0 0 0 28px; }
-.wk-m li { padding-left: 0; }
-.wk-m li::before { display: none; }
+.wk-g { background: none; border: 0; border-left: 1px solid var(--line); border-radius: 0; padding: 0 0 0 28px; }
+.wk-g li { padding-left: 0 !important; }
+.wk-g li::before { display: none !important; }
