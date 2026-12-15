@@ -1,4 +1,4 @@
-0 1502 <div class="w-embed w-script"><link rel="stylesheet" href="https://mango-media.mangostudio.workers.dev/r25-stage-v1.css"><script defer src="https://mango-media.
+0 1502 <div class="w-embed w-script"><link rel="stylesheet" href="/m/r25-stage-v1-ae85bb.css"><script defer src="https://mango-media.
 1 4090 <div class="w-embed"><section class="h17 r24-home r24-logos" aria-label="Kunden"><div class="r24-lg"><div class="r24-lg-c"><p>Makler, Händler und Marken in sech
 2 720 <div class="w-embed"><section class="h17 r24-home r24-prob" aria-labelledby="h17-p-h"><div class="r24-prob-g"><div><h2 class="h17-h2" id="h17-p-h">Ihre nächsten
 3 3066 <div class="w-embed"><style>.m26-svc .m26-top{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end;margin-bottom:40px}.m26-svc .m26-lead{margin:0
