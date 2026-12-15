@@ -150,5 +150,9 @@
    "Können Sie garantieren, dass ChatGPT unsere Produkte empfiehlt?",
    "Nein. Welche Produkte ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
   ]
- ]
+ ],
+ "calc": {
+  "one": "neuer Stammkunde",
+  "many": "neue Stammkunden"
+ }
 }

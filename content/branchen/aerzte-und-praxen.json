@@ -148,5 +148,9 @@
  "slug": "aerzte-und-praxen",
  "title": "Praxismarketing für Ärzte und Zahnärzte | Mango Studio",
  "description": "Mango Studio macht Arzt- und Zahnarztpraxen bei Google und in KI-Antworten sichtbar: Website, Google-Profil, Bewertungen und Anzeigen im Rahmen des Berufsrechts.",
- "article": "/wissen/praxis-bei-google-und-chatgpt-gefunden-werden"
+ "article": "/wissen/praxis-bei-google-und-chatgpt-gefunden-werden",
+ "calc": {
+  "one": "neuer Patient",
+  "many": "neue Patienten"
+ }
 }

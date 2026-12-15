@@ -150,6 +150,35 @@ const schema = [
     </div>
   </section>
 
+  <section class="m28 ib ib-calc" aria-labelledby="ib-c">
+    <div class="m28-w ib-two">
+      <div>
+        <h2 class="m28-h" id="ib-c">Ab wann sich das für Sie rechnet</h2>
+        <p class="m28-lead">Die monatliche Betreuung kostet ab 690 € im Monat, also 8.280 € im Jahr. Tragen Sie ein, was Ihnen {d.calc.one === 'neue Buchung' ? 'eine' : 'ein'} {d.calc.one} im ersten Jahr bringt.</p>
+      </div>
+      <div class="ibc" data-ibc data-one={d.calc.one} data-many={d.calc.many}>
+        <label class="dm-cap" for="ibc-in">{d.calc.one === 'neue Buchung' ? 'Eine' : 'Ein'} {d.calc.one} bringt Ihnen im ersten Jahr</label>
+        <div class="ibc-f"><input id="ibc-in" type="text" inputmode="numeric" autocomplete="off" placeholder="Betrag" maxlength="9" /><span>€</span></div>
+        <p class="ibc-out" aria-live="polite"><b data-ibc-n>8.280 € ÷ Ihr Betrag</b><span data-ibc-t>So viele {d.calc.many} braucht es im Jahr, damit sich die Betreuung trägt.</span></p>
+        <p class="ibc-note">Gerechnet mit dem Einstiegspreis. Ihren Festpreis bekommen Sie nach der Analyse. Wie viele {d.calc.many} dazukommen, kann niemand versprechen, deshalb messen wir jeden Monat nach. Ein ausführliches Beispiel steht im Ratgeber <a href="/wissen/lohnt-sich-marketing-agentur">Lohnt sich eine Marketing-Agentur?</a></p>
+      </div>
+    </div>
+  </section>
+  <script is:inline>
+    (function () {
+      var b = document.querySelector('[data-ibc]'); if (!b) return;
+      var i = b.querySelector('input'), n = b.querySelector('[data-ibc-n]'), t = b.querySelector('[data-ibc-t]');
+      var n0 = n.textContent, t0 = t.textContent;
+      i.addEventListener('input', function () {
+        var v = parseInt(i.value.replace(/[^0-9]/g, ''), 10);
+        if (!v) { n.textContent = n0; t.textContent = t0; return; }
+        var k = Math.ceil(8280 / v);
+        n.textContent = k.toLocaleString('de-DE');
+        t.textContent = (k === 1 ? b.dataset.one.charAt(0).toUpperCase() + b.dataset.one.slice(1) + ' im Jahr trägt' : b.dataset.many.charAt(0).toUpperCase() + b.dataset.many.slice(1) + ' im Jahr tragen') + ' die Betreuung.';
+      });
+    })();
+  </script>
+
   <section class="m28 ib is-paper ib-more" aria-labelledby="ib-m">
     <div class="m28-w">
       <div class="m28-top"><h2 class="m28-h" id="ib-m">Zum Weiterlesen</h2><p class="m28-lead">Artikel mit Quellen und Datum, und die Begriffe, die auf dieser Seite vorkommen.</p></div>

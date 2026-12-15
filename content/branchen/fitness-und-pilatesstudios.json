@@ -146,5 +146,9 @@
    "Können Sie garantieren, dass ChatGPT unser Studio empfiehlt?",
    "Nein. Welche Studios ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
   ]
- ]
+ ],
+ "calc": {
+  "one": "neues Mitglied",
+  "many": "neue Mitglieder"
+ }
 }

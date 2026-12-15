@@ -146,5 +146,9 @@
    "Können Sie garantieren, dass ChatGPT uns empfiehlt?",
    "Nein. Wen ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
   ]
- ]
+ ],
+ "calc": {
+  "one": "neue Buchung",
+  "many": "neue Buchungen"
+ }
 }

@@ -146,5 +146,9 @@
    "Können Sie garantieren, dass ChatGPT unser Unternehmen nennt?",
    "Nein. Welche Unternehmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen."
   ]
- ]
+ ],
+ "calc": {
+  "one": "neuer Kunde",
+  "many": "neue Kunden"
+ }
 }

@@ -140,5 +140,9 @@
    "Können Sie garantieren, dass ChatGPT unser Restaurant empfiehlt?",
    "Nein. Welche Häuser ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
   ]
- ]
+ ],
+ "calc": {
+  "one": "neuer Stammgast",
+  "many": "neue Stammgäste"
+ }
 }

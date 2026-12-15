@@ -155,5 +155,9 @@
    "Nein. Welche Makler ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
   ]
  ],
- "card_q": "Makler in meiner Nähe mit guten Bewertungen"
+ "card_q": "Makler in meiner Nähe mit guten Bewertungen",
+ "calc": {
+  "one": "neuer Vermittlungsauftrag",
+  "many": "neue Vermittlungsaufträge"
+ }
 }
