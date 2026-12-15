@@ -18,7 +18,7 @@ const tiles = industries.map(([n, d, u], i) => ({ n, d, u, c: all.find((x) => '/
       <ul class="hc is-2">
         {tiles.map((t) => (
           <li><a href={t.u}>
-            <div class:list={['hc-v', 'bt-' + t.col]} aria-hidden="true"><div class="uc"><p class="uc-h"><b>{t.c.t}</b><span>{t.c.b}</span></p>{t.c.rows.map(([l, r]) => <p class="uc-l">{l}<b>{r}</b></p>)}</div></div>
+            <div class="hc-v has-ph is-card" style={`background-image:linear-gradient(180deg,rgba(18,18,18,.05),rgba(18,18,18,.35)),url(/m/br-${t.u.replace('/', '')}.webp)`} aria-hidden="true"><div class="uc"><p class="uc-h"><b>{t.c.t}</b><span>{t.c.b}</span></p>{t.c.rows.map(([l, r]) => <p class="uc-l">{l}<b>{r}</b></p>)}</div></div>
             <div class="hc-t"><h3>{t.n}</h3><p>{t.d}</p><span>Zur Branche →</span></div>
           </a></li>
         ))}

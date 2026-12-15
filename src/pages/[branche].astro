@@ -41,7 +41,7 @@ const schema = [
         <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="#bauen">Was wir bauen</a></div>
         <div class="ib-lg"><ul>{order.map((i) => <li><img src={M + logoFiles[i][0]} alt={logoFiles[i][1]} loading="lazy" /></li>)}</ul><p>arbeiten bereits mit uns</p></div>
       </div>
-      <div class="ph-v is-1 ib-v" aria-hidden="true">
+      <div class="ph-v ib-v has-ph" style={`background-image:linear-gradient(180deg,rgba(18,18,18,.08),rgba(18,18,18,.42)),url(/m/br-${d.slug}.webp)`} aria-hidden="true">
         {d.hero_cards.map((c) => (
           <div class="uc">
             <p class="uc-h"><b>{c.t}</b><span>{c.b}</span></p>

@@ -586,3 +586,21 @@ a.rk:hover h3 { color: var(--ember); }
 .rv-d { display: flex; justify-content: center; gap: 8px; margin: 28px 0 0; }
 .rv-d button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; background: #cfcac2; cursor: pointer; transition: width .2s, background .2s; } .rv-d button[aria-selected="true"] { width: 28px; background: var(--ink); }
 .kq .kq-g { margin-top: 28px; }
+
+/* 16.12.: photographs behind every hero panel and result card */
+.ph-v.has-ph, .wo-v.has-ph { background-size: cover; background-position: center; }
+.ph-v.has-ph { align-items: flex-end; justify-content: flex-start; padding: 28px; }
+.ph-c { width: min(100%, 400px); background: #fff; border-radius: 18px; padding: 18px; box-shadow: 0 18px 50px rgba(18,18,18,.28) !important; }
+.ph-c:has(> .uc), .ph-c:has(> .v-code), .ph-c:has(> .rd) { background: none; padding: 0; box-shadow: none !important; }
+.ph-c > .uc, .ph-c > .rd, .ph-c > .v-code { box-shadow: 0 18px 50px rgba(18,18,18,.28) !important; }
+.ph-c .v-code { font-size: 12px; padding: 20px 22px; }
+.ph-v.ib-v.has-ph { padding: 0; }
+.ib-v.has-ph .uc { box-shadow: 0 16px 44px rgba(18,18,18,.3) !important; }
+.wo-v.has-ph .uc { box-shadow: 0 16px 44px rgba(18,18,18,.3) !important; }
+.ph-c { width: min(100%, 330px); } .ph-c:has(> .pp), .ph-c:has(> .qa) { width: min(100%, 390px); }
+.ph-c:has(> .sf) { width: min(100%, 400px); }
+.ib-v.has-ph .uc:nth-child(n+3) { display: none; }
+.ib-v.has-ph .uc:nth-child(1) { left: auto; right: 24px; top: 24px; bottom: auto; width: 50%; }
+.ib-v.has-ph .uc:nth-child(2) { left: 24px; right: auto; top: auto; bottom: 24px; width: 54%; }
+.hc-v.has-ph { background-size: cover; background-position: center; min-height: 190px; }
+.hc-v.has-ph.is-card { min-height: 240px; justify-content: flex-start; align-items: flex-end; padding: 20px; } .hc-v.has-ph.is-card .uc { width: min(100%, 300px); box-shadow: 0 14px 40px rgba(18,18,18,.3) !important; }

@@ -192,7 +192,8 @@ export const cases = [
   },
 ].map((c) => ({ ...c, steps: steps4, href: `/ergebnisse/${c.slug}` }));
 
+for (const c of cases) if (!c.photo) c.photo = M + 'case-' + c.slug + '.webp';
 export const byslug = Object.fromEntries(cases.map((c) => [c.slug, c]));
 
 // Cards about what Mango runs itself, for services without a client example.
-export const own = (text, t = 'Wir nutzen selbst, was wir bauen') => ({ own: true, client: 'Mango Studio', country: 'Eigener Einsatz', word: 'Mango Studio', panel: 'ink', ui: { t: 'Im eigenen Einsatz', b: 'TÄGLICH', rows: [['Lead-Radar', '', 1], ['CRM', '', 1], ['KI-Assistenten', '', 1]] }, built: t, chips: [], gainText: text });
+export const own = (text, t = 'Wir nutzen selbst, was wir bauen') => ({ own: true, photo: M + 'foto-team.webp', client: 'Mango Studio', country: 'Eigener Einsatz', word: 'Mango Studio', panel: 'ink', ui: { t: 'Im eigenen Einsatz', b: 'TÄGLICH', rows: [['Lead-Radar', '', 1], ['CRM', '', 1], ['KI-Assistenten', '', 1]] }, built: t, chips: [], gainText: text });

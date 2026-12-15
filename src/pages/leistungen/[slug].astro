@@ -16,6 +16,17 @@ const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
 const flat = serviceGroups.flatMap((g) => g.items);
 const info = (slug) => flat.find(([, , u]) => u.endsWith('/' + slug));
 const cards = s.results.map((r) => (typeof r === 'string' ? byslug[r] : own(r.own, r.t)));
+const hc = {
+  'ki-beratung': ['Ihr KI-Fahrplan', 'ENTWURF', [['Angebote schreiben', 'zuerst'], ['Anfragen beantworten', 'danach'], ['Rechnungen vorbereiten', 'später']]],
+  'ki-einfuehrung': ['Einführung', 'WOCHE 3', [['Werkzeuge eingerichtet', '', 1], ['Mit Ihrer Software verbunden', '', 1], ['Team geschult', 'läuft']]],
+  'ki-schulung': ['Schulung', 'HEUTE', [['Angebote mit KI schreiben', '', 1], ['Was nicht in die KI gehört', '', 1], ['Eigene Aufgaben üben', 'läuft']]],
+  'software-verbinden': ['Verbindungen', 'AKTIV', [['Shop → Buchhaltung', '', 1], ['Website → CRM', '', 1], ['Kalender → WhatsApp', '', 1]]],
+  'backoffice-automatisierung': ['Heute erledigt', 'AUTOMATISCH', [['Rechnungen sortiert', '', 1], ['Aufträge angelegt', '', 1], ['Unterlagen für die Steuerberatung', '', 1]]],
+  'vertrieb-und-marketing': ['Diese Woche', 'GEPLANT', [['Newsletter', 'Di'], ['Kurzvideo', 'Do'], ['Offene Angebote nachfassen', 'Fr']]],
+  'websites': ['Neue Website', 'ONLINE', [['Lädt schnell', '', 1], ['Formular kommt bei Ihnen an', '', 1], ['Für Google und ChatGPT lesbar', '', 1]]],
+  'google-ads': ['Anzeigen', 'LIVE', [['Suchbegriffe mit Kaufabsicht', '', 1], ['Eigene Seite je Anzeige', '', 1], ['Bericht am Monatsende', '', 1]]],
+  'laufende-betreuung': ['Betreuung', 'DIESEN MONAT', [['Systeme gewartet', '', 1], ['Zwei Anpassungen umgesetzt', '', 1], ['Nächster Termin', 'geplant']]],
+}[s.slug];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'] },
@@ -32,7 +43,7 @@ const schema = [
         <p class="ph-l">{s.lead}</p>
         <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="#ergebnisse">Beispiele ansehen</a></div>
       </div>
-      <div class:list={['ph-v', 'is-' + s.group]} aria-hidden="true"><Vis k={s.vis} /></div>
+      <div class="ph-v has-ph" style={`background-image:linear-gradient(180deg,rgba(18,18,18,0) 40%,rgba(18,18,18,.5)),url(/m/svc-${s.slug}.webp)`} aria-hidden="true"><div class="ph-c">{hc ? <div class="uc"><p class="uc-h"><b>{hc[0]}</b><span>{hc[1]}</span></p>{hc[2].map(([l, r, ok]) => <p class="uc-l">{l}{ok ? <span class="tick">✓</span> : <span>{r}</span>}</p>)}</div> : <Vis k={s.vis} />}</div></div>
     </div>
   </section>
   <LogoRow />

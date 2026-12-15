@@ -31,7 +31,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
           <ul class="hc">
             {g.items.map(([n, d, u]) => (
               <li><a href={u}>
-                <div class:list={['hc-v', 'pv-' + gi]} aria-hidden="true"><Vis k={vis[u.split('/').pop()]} /></div>
+                <div class="hc-v has-ph" style={`background-image:url(/m/svc-${u.split('/').pop()}.webp)`} aria-hidden="true"></div>
                 <div class="hc-t"><h3>{n}</h3><p>{d}</p><span>Mehr erfahren →</span></div>
               </a></li>
             ))}
