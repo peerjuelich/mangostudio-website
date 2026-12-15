@@ -102,7 +102,6 @@ written_on: 15.12.2026
 <tr><td>Zapier Professional</td><td>nach Tasks</td><td>19,99 US-Dollar (jährlich) oder 29,99 US-Dollar (monatlich) für 750 Tasks im Monat</td><td>15.12.2026</td></tr>
 </tbody></table>
 <h3>Wie viel Zeit eine Automatisierung spart</h3>
-<p>Ein Beispiel aus einem kleinen Betrieb: Für die Motorradwerkstatt Berlin Bikelife in Berlin-Lichtenberg hat Mango Studio einen Büro-Assistenten eingerichtet, der über WhatsApp läuft. Er erfasst Auftragszettel, die als Foto geschickt werden, und hält Rechnungen und Kontoauszüge für die Steuerberatung geordnet. Eine gemessene Zeitersparnis liegt für dieses Beispiel noch nicht vor.</p>
 <p>Wie viel Zeit eine Automatisierung in Ihrem Betrieb spart, messen Sie am verlässlichsten selbst, bevor Sie dafür dauerhaft bezahlen. So gehen Sie vor:</p>
 <ol>
 <li>Wählen Sie eine Aufgabe und notieren Sie zwei Wochen lang für jeden Vorgang die Minuten, etwa pro beantworteter E-Mail oder pro erfasstem Beleg.</li>
@@ -154,7 +153,6 @@ written_on: 15.12.2026
 <li>OpenAI: ChatGPT Plans and Pricing, https://chatgpt.com/pricing/, geprüft am 15.12.2026</li>
 <li>Microsoft: Microsoft 365 Copilot, Preise, https://www.microsoft.com/de-de/microsoft-365-copilot/pricing?market=de, geprüft am 15.12.2026 (abgerufene Fassung der Seite vom 14.10.2026)</li>
 <li>Zapier: Pricing, aktualisiert am 15.12.2026, https://zapier.com/pricing, geprüft am 15.12.2026</li>
-<li>Mango Studio: Projektdaten Berlin Bikelife (Büro-Assistent), Dezember 2026</li>
 </ul>
 
 ---FAQ---

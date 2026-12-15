@@ -1,9 +1,9 @@
-// Free check form: sends the entries to the n8n check workflow in the same shape
-// the Webflow form used, so the workflow runs unchanged.
+// Free check form: sends the entries to Mango's own endpoint (worker/check-form.js),
+// which tells the team on Telegram and saves the lead in Mango Loop.
 (function () {
   var form = document.getElementById('wf-form-Kostenloser-Check');
   if (!form) return;
-  var HOOK = 'https://peer0.app.n8n.cloud/webhook/62b586d7-cc0c-4a38-8da6-edd89ff9584c';
+  var HOOK = 'https://mango-check.mangostudio.workers.dev/';
   var loaded = Date.now();
   var wrap = form.parentElement;
   var done = wrap.querySelector('.w-form-done');
@@ -39,16 +39,12 @@
       'Branche': v('Branche')
     };
     if (btn) { btn.disabled = true; btn.value = btn.getAttribute('data-wait') || label; }
+    data.trap = trap.value; data.pageUrl = location.href.split('?')[0];
+    var ts = form.querySelector('[name="cf-turnstile-response"]'); if (ts) data.turnstile = ts.value;
     fetch(HOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        triggerType: 'form_submission',
-        payload: {
-          name: 'Kostenloser Check', siteId: '6ad7721587e5991621ce3f73', data: data,
-          submittedAt: new Date().toISOString(), publishedPath: '/kostenloser-check', pageUrl: location.href.split('?')[0]
-        }
-      })
+      body: JSON.stringify(data)
     }).then(function (r) {
       if (!r.ok) throw new Error('status ' + r.status);
       showDone();
