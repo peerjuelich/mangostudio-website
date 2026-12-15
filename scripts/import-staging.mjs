@@ -10,7 +10,7 @@ const OUT = 'content/legacy';
 const ASSETS = 'public/legacy';
 const nativeIndustry = (await readdir('content/branchen')).filter((f) => f.endsWith('.json')).map((f) => '/' + f.replace(/\.json$/, ''));
 // /social-media and /linkedin are no longer offered as separate services.
-const SKIP_EXACT = new Set(['/', '/branchen', '/hero-test', '/wissen', '/404', '/401', '/search', '/social-media', '/linkedin', ...nativeIndustry]);
+const SKIP_EXACT = new Set(['/', '/branchen', '/hero-test', '/wissen', '/leistungen', '/preise', '/individuelle-projekte', '/websites', '/ki-automatisierung', '/404', '/401', '/search', '/social-media', '/linkedin', ...nativeIndustry]);
 const SKIP_PREFIX = ['/en', '/kategorie'];
 
 const nativeArticles = new Set((await readdir('content/wissen')).map((f) => '/wissen/' + f.replace(/\.md$/, '')));

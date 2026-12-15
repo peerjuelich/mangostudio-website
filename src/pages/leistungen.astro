@@ -1,0 +1,128 @@
+---
+// Leistungen: the four things Mango Studio does, each with price and a link to its page.
+import Base from '../layouts/Base.astro';
+import Cta from '../components/Cta.astro';
+
+const cdn = 'https://cdn.prod.website-files.com/6ad7721587e5991621ce3f73/';
+const rows = [
+  { id: 'sichtbarkeit', n: 'Sichtbarkeit bei Google und ChatGPT', href: '/sichtbarkeits-analyse', go: 'Mit der Analyse beginnen',
+    d: 'Wir testen, wen Google und ChatGPT heute statt Ihnen nennen, beheben die Gründe und messen jeden Monat nach.',
+    items: [['Sichtbarkeits-Analyse', 'ab 990 €'], ['Umsetzung', 'ab 1.900 €'], ['Monatliche Betreuung', 'ab 690 € im Monat']],
+    img: 'https://mango-media.mangostudio.workers.dev/klose-ai-mode-answer-r25b.webp', shot: true },
+  { id: 'websites', n: 'Websites', href: '/websites', go: 'Websites ansehen',
+    d: 'Neue Websites und Überarbeitungen, gebaut für die Suche und für Anfragen. Texte, Gestaltung und Technik kommen von uns.',
+    items: [['Neue Website', 'ab 3.500 €'], ['Überarbeitung', 'ab 1.900 €'], ['Erste Seiten', 'nach 2 Wochen']],
+    img: '/img/sites/fg-realestate-d.jpg', shot: true },
+  { id: 'google-ads', n: 'Google Ads', href: '/google-ads', go: 'Mehr zu Google Ads',
+    d: 'Anzeigen für die Suchen, bei denen jemand jetzt einen Anbieter braucht. Wir messen sie an Anrufen und Anfragen.',
+    items: [['Betreuung', 'ab 490 € im Monat'], ['Werbebudget', 'geht direkt an Google'], ['Gemessen an', 'Anrufen und Anfragen']],
+    img: cdn + '6b211355e0e5f95549fb1df9_mango-svc-c1.webp' },
+  { id: 'ki-automatisierung', n: 'KI-Automatisierung und Radare', href: '/ki-automatisierung', go: 'Beispiele ansehen',
+    d: 'Radare, die Ihnen neue Kunden früh melden, und Assistenten, die wiederkehrende Büroarbeit erledigen.',
+    items: [['Radar', 'auf Anfrage'], ['Büro-Assistent', 'auf Anfrage'], ['Angebot', 'mit Festpreis']],
+    img: cdn + '6b211355bce5e6b5882ec76f_mango-svc-c2.webp' },
+];
+const path = [
+  ['Kostenloser Check', 'Sie geben Ihre Website ein. Wir stellen ChatGPT Fragen, wie Ihre Kunden sie stellen, und schicken Ihnen das Ergebnis in 24 Stunden per WhatsApp.'],
+  ['Analyse', 'In fünf Arbeitstagen sehen Sie, wer statt Ihnen genannt wird und warum, im Vergleich mit drei Wettbewerbern. Dazu eine Liste der Änderungen mit Festpreis.'],
+  ['Umsetzung', 'Wir arbeiten die Liste ab: Website, Google-Profil, Bewertungen und Einträge. Die ersten Änderungen sind nach zwei Wochen online.'],
+  ['Betreuung', 'Jeden Monat stellen wir dieselben Fragen neu, liefern neue Inhalte und zeigen Ihnen im Bericht, was sich bewegt hat.'],
+];
+const cmp = [
+  ['Mit wem Sie sprechen', 'Mit den Gründern', 'Mit einem Account Manager', 'Mit niemandem'],
+  ['Google und KI zusammen', 'Ja', 'Meist nur Google', 'Wenn Sie es lernen'],
+  ['Erste Änderungen online', 'Innerhalb von zwei Wochen', 'Nach Angebot und Planung', 'Wenn Sie Zeit finden'],
+  ['Preise', 'Offen, fest nach der Analyse', 'Auf Anfrage', 'Ihre eigenen Stunden'],
+  ['Gemessen gegen Ihre Wettbewerber', 'Jeden Monat', 'Manchmal', 'Nein'],
+  ['Kostenloser Check vorab', 'Ja, Ergebnis in 24 Stunden', 'Manchmal', 'Nein'],
+  ['Was bleibt, wenn Sie aufhören', 'Alles gehört Ihnen', 'Oft an die Agentur gebunden', 'Alles gehört Ihnen'],
+];
+const faq = [
+  ['Womit fange ich an?', 'Mit dem kostenlosen Check. Er zeigt Ihnen in 24 Stunden, ob ChatGPT Ihr Unternehmen heute nennt. Wenn Sie danach genau wissen möchten, was fehlt, ist die Sichtbarkeits-Analyse der nächste Schritt.'],
+  ['Was kostet das?', 'Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, eine neue Website ab 3.500 € und die monatliche Betreuung ab 690 € im Monat. Google Ads betreuen wir ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis.'],
+  ['Ich habe schon einen Webdesigner. Brauche ich Sie trotzdem?', 'Wir arbeiten mit Ihrem Webdesigner zusammen oder übernehmen, je nachdem, was Ihnen mehr Kunden bringt. Bei der begleiteten Umsetzung für 490 € setzt Ihr eigenes Team die Änderungen um, und wir begleiten jeden Schritt.'],
+  ['Ich mache schon SEO. Wozu brauche ich das?', 'SEO bringt Sie in der Liste von Google nach oben. Für ChatGPT und die KI-Antwort von Google zählt zusätzlich, ob andere Seiten Sie nennen und ob Ihre Seiten die Frage des Kunden direkt beantworten. Deshalb arbeiten wir an beidem.'],
+  ['Kann ich nur eine einzelne Leistung buchen?', 'Ja. Sie können nur eine Website, nur Google Ads oder nur ein Radar beauftragen. Die meisten Kunden beginnen mit der Analyse, weil sie danach wissen, was sich für sie am meisten lohnt.'],
+  ['Für welche Branchen arbeiten Sie?', 'Für jedes Unternehmen, das über Google und KI-Assistenten gefunden werden möchte. Für zehn Branchen haben wir eigene Seiten mit den Fragen, die deren Kunden stellen.'],
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Leistungen von Mango Studio', itemListElement: rows.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.n, url: 'https://mangostudio.ai' + r.href })) },
+];
+---
+<Base title="Leistungen: Sichtbarkeit, Websites, Google Ads, KI-Automatisierung | Mango Studio" description="Mango Studio bringt Unternehmen mehr Anfragen: Sichtbarkeit bei Google und ChatGPT ab 990 €, Websites ab 3.500 €, Google Ads ab 490 € im Monat und KI-Automatisierung." schema={schema}>
+  <section class="sp-hero is-flat" aria-labelledby="h1">
+    <div class="m28-w">
+      <p class="sp-bc"><a href="/">Start</a> / Leistungen</p>
+      <h1 id="h1">Vier Wege zu mehr Anfragen</h1>
+      <p class="sp-in">Wir machen Ihr Unternehmen bei Google und ChatGPT sichtbar, bauen Ihre Website, schalten Ihre Anzeigen und automatisieren, was Zeit kostet. Jede Leistung hat einen Preis, den Sie vorher kennen.</p>
+      <div class="sp-cta"><a class="btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="btn is-line" href="/preise">Alle Preise</a></div>
+    </div>
+  </section>
+
+  <section class="m28" aria-labelledby="h-l">
+    <div class="m28-w">
+      <h2 class="sr" id="h-l">Unsere Leistungen</h2>
+      <div class="lv">
+        {rows.map((r) => (
+          <a class="lv-r" id={r.id} href={r.href}>
+            <div class="lv-t">
+              <h3>{r.n}</h3>
+              <p>{r.d}</p>
+              <ul>{r.items.map(([a, b]) => <li>{a}<span>{b}</span></li>)}</ul>
+              <p class="lv-go">{r.go}</p>
+            </div>
+            <div class:list={['lv-v', r.shot && 'is-shot']} style={`background-image:url(${r.img})`} role="img" aria-label={`Beispiel: ${r.n}`}></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="m28 dk" aria-labelledby="h-w">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="h-w">So kommen Sie in die Antwort</h2>
+        <p class="m28-lead">Sie können bei jedem Schritt einsteigen. Der erste kostet nichts.</p>
+      </div>
+      <ol class="stp">{path.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="m28" aria-labelledby="h-c">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="h-c">Mango, klassische Agentur oder selbst machen?</h2></div>
+      <div class="cmp-wrap"><table class="cmp">
+        <thead><tr><th></th><th>Mango Studio</th><th>Klassische Agentur</th><th>Selbst machen</th></tr></thead>
+        <tbody>{cmp.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="m28 is-tight" aria-labelledby="h-f">
+    <div class="m28-w">
+      <h2 class="sr" id="h-f">Für wen wir die Richtigen sind</h2>
+      <div class="two">
+        <div><h3>Mit uns wachsen Unternehmen, die</h3><ul>
+          <li>bei Google und ChatGPT die erste Wahl in ihrem Markt sein wollen.</li>
+          <li>ihre Website und ihr Google-Profil so aufstellen wollen, dass sie empfohlen werden können.</li>
+          <li>jeden Monat sehen wollen, ob sie genannt werden und was das an Anfragen bringt.</li>
+        </ul></div>
+        <div><h3>Wir sind nicht die Richtigen, wenn Sie</h3><ul>
+          <li>Reichweite wollen, aber keine Anfragen.</li>
+          <li>einen Trick für Platz 1 über Nacht suchen.</li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m28 is-tight" aria-labelledby="h-fq">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="h-fq">Fragen zu unseren Leistungen</h2></div>
+      <div class="fq">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+      <p class="m28-more"><a class="tlink" href="/branchen">Alle Branchen ansehen</a></p>
+    </div>
+  </section>
+
+  <Cta />
+</Base>

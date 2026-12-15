@@ -3,10 +3,10 @@ import logo from '../partials/logo.svg?raw';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const cur = (p) => (path === p || path.startsWith(p + '/') ? 'page' : undefined);
 const services = [
-  ['/leistungen', 'Sichtbarkeit bei Google und KI', 'Analyse, Umsetzung und Betreuung, ab 990 €'],
-  ['/umsetzung', 'Websites', 'Neue Website oder Relaunch, gebaut für Anfragen'],
+  ['/leistungen#sichtbarkeit', 'Sichtbarkeit bei Google und KI', 'Analyse, Umsetzung und Betreuung, ab 990 €'],
+  ['/websites', 'Websites', 'Neue Website oder Relaunch, gebaut für Anfragen'],
   ['/google-ads', 'Google Ads', 'Anzeigen, gemessen an Anfragen'],
-  ['/individuelle-projekte', 'KI-Automatisierung und Radare', 'Werkzeuge, die Ihnen Arbeit abnehmen'],
+  ['/ki-automatisierung', 'KI-Automatisierung und Radare', 'Werkzeuge, die Ihnen Arbeit abnehmen'],
 ];
 ---
 <header class="hd">
