@@ -11,7 +11,7 @@ const founders = home.why[0];
 const [fgLogo, kloseLogo2, schuetzLogo] = home.quotes;
 
 const faq = [
-  ['Was kostet die Zusammenarbeit?', 'Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 490 € und die Monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis, der sich danach nicht mehr ändert.'],
+  ['Was kostet die Zusammenarbeit?', 'Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, eine neue Website ab 3.500 € und die monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis, der sich danach nicht mehr ändert.'],
   ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
   ['Wann sehe ich erste Ergebnisse?', 'Die ersten Änderungen gehen innerhalb von zwei Wochen online. Wann ChatGPT und Google sie aufnehmen, bestimmen die Systeme selbst. Deshalb messen wir jeden Monat nach und zeigen Ihnen den Moment, in dem sich etwas bewegt.'],
   ['Lohnt sich das für ein kleines Unternehmen?', 'Rechnen Sie mit dem Gewinn, den ein neuer Kunde Ihnen bringt. Bringt er 1.000 €, hat sich die Analyse mit dem ersten zusätzlichen Kunden fast bezahlt. Der kostenlose Check zeigt Ihnen vorher, wen die KI heute statt Ihnen nennt.'],
@@ -22,17 +22,35 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
-<Base title="Mango Studio: Sichtbar bei Google und in ChatGPT" description="Mango Studio macht Unternehmen bei Google und in KI-Antworten sichtbar: mit Website, Sichtbarkeit, Google Ads und Automatisierung. Feste Preise, kostenloser Check." schema={schema}>
+<Base title="Mango Studio: Agentur für SEO, GEO, Websites und Google Ads" description="Mango Studio ist die Agentur für Unternehmen, die bei Google und in ChatGPT gefunden werden wollen: SEO und GEO, Websites, Google Ads und KI-Automatisierung. Feste Preise, kostenloser Check." schema={schema}>
   <Fragment set:html={hero} />
 
   <section class="m28" aria-label="Kunden">
     <div class="m28-w">
-      <p class="hl-note">Makler, Händler und Marken in sechs Ländern arbeiten mit uns.</p>
+      <p class="hl-note">Mit uns arbeiten Unternehmen aus Deutschland, Österreich und Neuseeland, vom Maklerbüro bis zur Liveband.</p>
       <ul class="hl">
         {home.logos.map((l) => <li><img src={l.src} alt={l.alt} loading="lazy" /></li>)}
       </ul>
     </div>
   </section>
+
+  <section class="m28 is-line" aria-labelledby="h-prob">
+    <div class="m28-w pb">
+      <div>
+        <h2 class="m28-h" id="h-prob">Ihre nächsten Kunden fragen zuerst ChatGPT.</h2>
+        <p class="pb-t">Wer einen Makler, eine Praxis oder einen Handwerker sucht, lässt sich heute Namen nennen. Die KI nennt zwei oder drei. Wer fehlt, bekommt den Anruf nie und erfährt auch nie davon.</p>
+      </div>
+      <div>
+        <p class="pb-n">174 von 182</p>
+        <p class="pb-t">Fragen nach einem Anbieter, bei denen ChatGPT und Google konkrete Firmen nannten. Die KI empfiehlt fast immer jemanden. Offen ist nur, ob Sie das sind.</p>
+        <p class="pb-s">KI-Empfehlungsstudie 2026, Mango Studio, 15.10.2026</p>
+      </div>
+    </div>
+  </section>
+
+  <Fragment set:html={industries} />
+
+  <Fragment set:html={services} />
 
   <section class="m28 is-tight" aria-labelledby="h-res">
     <div class="m28-w">
@@ -68,23 +86,6 @@ const schema = [
       <p class="m28-more"><a class="tlink" href="/ergebnisse">Alle Ergebnisse ansehen</a></p>
     </div>
   </section>
-
-  <section class="m28 is-line" aria-labelledby="h-prob">
-    <div class="m28-w pb">
-      <div>
-        <h2 class="m28-h" id="h-prob">Ihre nächsten Kunden fragen zuerst ChatGPT.</h2>
-        <p class="pb-t">Wer einen Makler, eine Praxis oder einen Handwerker sucht, lässt sich heute Namen nennen. Die KI nennt zwei oder drei. Wer fehlt, bekommt den Anruf nie und erfährt auch nie davon.</p>
-      </div>
-      <div>
-        <p class="pb-n">174 von 182</p>
-        <p class="pb-t">Fragen nach einem Anbieter, bei denen ChatGPT und Google konkrete Firmen nannten. Die KI empfiehlt fast immer jemanden. Offen ist nur, ob Sie das sind.</p>
-        <p class="pb-s">KI-Empfehlungsstudie 2026, Mango Studio, 15.10.2026</p>
-      </div>
-    </div>
-  </section>
-
-  <Fragment set:html={services} />
-  <Fragment set:html={industries} />
 
   <section class="m28 dk" aria-labelledby="h-st">
     <div class="m28-w st">
