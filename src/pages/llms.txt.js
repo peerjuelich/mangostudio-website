@@ -18,6 +18,6 @@ export function GET() {
   L.push('## Wissen', ...getArticles().map((a) => `- [${a.name}](${base}/wissen/${a.slug}): ${a.answer || a.meta_description || ''}`.trim()), '');
   L.push('## Glossar', `- [Glossar](${base}/glossar): 25 Begriffe rund um SEO, GEO und KI-Sichtbarkeit, einfach erklärt`, '');
   L.push('## Vollständige Inhalte', `- [llms-full.txt](${base}/llms-full.txt): alle Texte der Website in einer Datei`, '');
-  L.push('## Über uns', `- [Über uns](${base}/ueber-uns): die Gründer und wie wir arbeiten`, `- [Kontakt](${base}/kontakt): WhatsApp, Telefon und E-Mail`, `- [Impressum](${base}/impressum)`, '');
+  L.push('## Über uns', `- [Über uns](${base}/ueber-uns): die Gründer und wie wir arbeiten`, `- [Was die KI über uns sagt](${base}/was-die-ki-ueber-uns-sagt): vier Fragen an ChatGPT und Google über Mango Studio, mit Datum und Ergebnis`, `- [Daten und KI](${base}/daten-und-ki): was Kunden gehört, wo KI eingesetzt wird, wer freigibt`, `- [Kontakt](${base}/kontakt): WhatsApp, Telefon und E-Mail`, `- [Impressum](${base}/impressum)`, '');
   return new Response(L.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

@@ -22,7 +22,7 @@ const org = {
   founder: [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich', sameAs: ['https://www.linkedin.com/in/peerjuelich/'] }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez', sameAs: ['https://www.linkedin.com/in/jesus-a-02a074115/'] }],
   knowsAbout: ['SEO', 'GEO (Generative Engine Optimization)', 'KI-Sichtbarkeit', 'Webdesign', 'Google Ads', 'KI-Automatisierung'],
   knowsLanguage: ['de', 'en', 'es'],
-  sameAs: ['https://www.linkedin.com/company/mango-studio-ai', 'https://www.youtube.com/@peerjuelic'],
+  sameAs: ['https://www.linkedin.com/company/mango-studio-ai', 'https://www.youtube.com/@peerjuelic', 'https://www.google.com/maps/place/Mango+AI+Studio/@53.2145607,10.9151665,13z/data=!4m6!3m5!1s0x80882846f764667f:0x2c821c5d4549f9a0!8m2!3d53.2145607!4d10.9151665!16s%2Fg%2F11p1htf3sg'],
 };
 const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': 'https://mangostudio.ai/#website', url: 'https://mangostudio.ai', name: 'Mango Studio', inLanguage: 'de', publisher: { '@id': 'https://mangostudio.ai/#organization' } };
 const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).filter((x) => x && x['@type'] !== 'Organization')];
