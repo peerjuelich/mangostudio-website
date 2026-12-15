@@ -1,54 +1,8 @@
 ---
-import logo from '../partials/logo.svg?raw';
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const cur = (p) => (path === p || path.startsWith(p + '/') ? 'page' : undefined);
-const services = [
-  ['/leistungen#sichtbarkeit', 'Sichtbarkeit bei Google und KI', 'Analyse, Umsetzung und Betreuung, ab 990 €'],
-  ['/websites', 'Websites', 'Neue Website oder Relaunch, gebaut für Anfragen'],
-  ['/google-ads', 'Google Ads', 'Anzeigen, gemessen an Anfragen'],
-  ['/ki-automatisierung', 'KI-Automatisierung und Radare', 'Werkzeuge, die Ihnen Arbeit abnehmen'],
-];
+// The header and menu are the ones designed on the Webflow staging site, carried over unchanged.
+// scripts/build-header.mjs produces the markup, the styles and the script from the saved copy.
+import header from '../partials/header.html?raw';
+import '../styles/ms-header.css';
 ---
-<header class="hd">
-  <div class="hd-in">
-    <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={logo} /></a>
-    <nav class="hd-nav" aria-label="Hauptmenü">
-      <div class="hd-dd">
-        <button type="button" aria-haspopup="true">Leistungen</button>
-        <div class="hd-menu">
-          {services.map(([href, name, line]) => <a href={href}><b>{name}</b><span>{line}</span></a>)}
-        </div>
-      </div>
-      <a href="/branchen" aria-current={cur('/branchen')}>Branchen</a>
-      <a href="/ergebnisse" aria-current={cur('/ergebnisse')}>Ergebnisse</a>
-      <a href="/wissen" aria-current={cur('/wissen')}>Wissen</a>
-      <a href="/preise" aria-current={cur('/preise')}>Preise</a>
-      <a href="/ueber-uns" aria-current={cur('/ueber-uns')}>Über uns</a>
-    </nav>
-    <a class="btn is-ink hd-cta" href="/kostenloser-check">Kostenlos prüfen</a>
-    <button class="hd-burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mm"><span></span></button>
-  </div>
-</header>
-<nav class="mm" id="mm" aria-label="Menü">
-  <a href="/leistungen">Leistungen</a>
-  {services.slice(1).map(([href, name]) => <a class="is-sub" href={href}>{name}</a>)}
-  <a href="/branchen">Branchen</a>
-  <a href="/ergebnisse">Ergebnisse</a>
-  <a href="/wissen">Wissen</a>
-  <a href="/preise">Preise</a>
-  <a href="/ueber-uns">Über uns</a>
-  <a href="/kontakt">Kontakt</a>
-  <a class="btn is-ink" href="/kostenloser-check">Kostenlos prüfen</a>
-</nav>
-<script is:inline>
-  (function () {
-    var b = document.querySelector('.hd-burger'), m = document.getElementById('mm');
-    if (!b || !m) return;
-    b.addEventListener('click', function () {
-      var open = m.classList.toggle('is-open');
-      b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      b.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
-      document.documentElement.style.overflow = open ? 'hidden' : '';
-    });
-  })();
-</script>
+<Fragment set:html={header} />
+<script is:inline src="/js/ms-header.js" defer></script>
