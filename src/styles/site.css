@@ -1441,16 +1441,6 @@ main:has(section.dk) .ct a:focus-visible, main:has(section.dk) .ct button:focus-
   @keyframes hvP { from { transform: translateX(24px); opacity: 0; } }
   @keyframes hvU { from { transform: translateY(16px); opacity: 0; } }
 }
-@media (max-width: 1279px) and (min-width: 1024px) {
-  .nx-in { padding: 0 32px; } .nx-nav { gap: 24px; }
-  .hv-w { padding: 132px 32px 0; }
-  .hx.hv h1 { font-size: 88px; } .hx.hv h1 em { font-size: 108px; }
-  .hv-in { font-size: 18px; max-width: 460px; } .hx-f.hv-f { width: 460px; }
-  .hv-shot, .hv-cap { left: calc(50% + 24px); } .hv-shot { width: clamp(480px, 44vw, 650px); }
-  .hv-plate { left: calc(50% + 110px); }
-  .hv-chip { left: calc(50% - 40px); width: 260px; top: calc(150px + clamp(480px, 44vw, 650px) * .534 - 20px); }
-  .h2-lg { padding: 0 32px 96px; }
-}
 @media (max-width: 1023px) {
   .nx-nav, .nx-book, .nx-mega { display: none !important; }
   .nx-in { height: 60px !important; grid-template-columns: 1fr auto; padding: 0 20px; }
@@ -1487,3 +1477,21 @@ main:has(section.dk) .ct a:focus-visible, main:has(section.dk) .ct button:focus-
 .nx-mega .nx-foot { padding: 0 max(24px, calc((100% - 1320px) / 2)); }
 .h2-lg { padding-left: 24px; padding-right: 24px; }
 @media (max-width: 1023px) { .nx-in, .hv-w { padding-left: 20px; padding-right: 20px; } .h2-lg { padding-left: 20px; padding-right: 20px; } }
+
+/* Hero v2, fluid from 1024 px up: nothing may collide at any width */
+@media (min-width: 1024px) {
+  .hx.hv { --col: min(660px, calc(50vw - 40px - max(24px, (100vw - 1320px) / 2))); --shot: min(650px, calc(50vw - 70px)); }
+  .hv-t { width: var(--col); }
+  .hx.hv h1 { font-size: min(108px, calc(var(--col) / 5.75)); }
+  .hx.hv h1 em { font-size: 1.222em; margin-left: -.055em; }
+  .hv-in { font-size: clamp(17px, 1.39vw, 20px); max-width: min(560px, 100%); }
+  .hx-f.hv-f { width: min(540px, 100%); }
+  .hv-proof { position: absolute; left: calc(50% + 36px); top: 116px; width: var(--shot); }
+  .hv-proof .hv-cap { position: static; margin: 0 0 22px; }
+  .hv-proof .hv-shot { position: relative; left: auto; top: auto; width: 100%; }
+  .hv-proof .hv-chip { left: -56px; top: calc(100% - 22px); width: min(292px, 46%); min-width: 250px; }
+  .hv-plate { left: calc(50% + 36px + var(--shot) * .154); }
+}
+@media (min-width: 1024px) and (max-width: 1180px) { .nx-nav { gap: 22px; } .hv-w { padding-top: 104px; } .hv-proof { top: 96px; } }
+@media (max-width: 1023px) { .hv-proof { position: static; } }
+@media (min-width: 1024px) and (max-height: 800px) { .hx.hv { min-height: 620px; } .hv-w { padding-top: 84px; } .hv-proof { top: 64px; } .hv-plate { top: 24px; } }
