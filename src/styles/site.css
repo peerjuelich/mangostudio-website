@@ -355,3 +355,9 @@ h1, h2, h3, p { margin: 0; }
 .mb-list p a { color: var(--ink); }
 @media (max-width: 1000px) { .nv { grid-template-columns: 1fr 1fr; row-gap: 16px; } }
 @media (max-width: 640px) { .nv { grid-template-columns: 1fr; } }
+.mb-hero.has-ph { padding-bottom: 0; overflow: hidden; }
+.mb-hero.has-ph .mb-w { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: end; }
+.mb-hero.has-ph .mb-w > div:first-child { padding-bottom: 80px; }
+.mb-ph { align-self: stretch; min-height: 420px; border-radius: 6px 6px 0 0; background: #E3DFD8 center / cover no-repeat; }
+.mb-ph.is-half { background-size: auto 200%; background-position: center bottom; }
+@media (max-width: 991px) { .mb-hero.has-ph .mb-w { grid-template-columns: 1fr; gap: 0; } .mb-hero.has-ph .mb-w > div:first-child { padding-bottom: 40px; } .mb-ph { min-height: 260px; } }

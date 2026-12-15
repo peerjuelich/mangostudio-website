@@ -1,8 +1,16 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import Base from '../../layouts/Base.astro';
 import { getArticles, getCategories } from '../../lib/articles.js';
 const articles = getArticles();
 const cats = getCategories();
+// Older articles that still live as imported pages are listed too, until each is rewritten natively.
+const dir = path.resolve('content/legacy/wissen');
+const older = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
+  const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+  return { href: d.path, name: d.title.replace(/\s*\|\s*Mango Studio$/, ''), description: d.description };
+}) : [];
 ---
 <Base title="Wissen: Bei Google und ChatGPT gefunden werden | Mango Studio" description="Antworten auf die Fragen, die Unternehmen zu Sichtbarkeit bei Google und in KI-Antworten stellen. Mit eigenen Studiendaten, Quellen und Datum.">
   <div class="wl">
@@ -15,6 +23,9 @@ const cats = getCategories();
     <ul class="wl-list">
       {articles.map((a) => (
         <li><a href={`/wissen/${a.slug}`}><span>{a.category}<br />{a.readingTime} Min. Lesezeit</span><div><h2>{a.name}</h2><p>{a.description}</p></div></a></li>
+      ))}
+      {older.map((a) => (
+        <li><a href={a.href}><span>Ratgeber</span><div><h2>{a.name}</h2><p>{a.description}</p></div></a></li>
       ))}
     </ul>
   </div>
