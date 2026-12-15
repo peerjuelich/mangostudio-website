@@ -6,7 +6,7 @@ const { id = 'h-ct' } = Astro.props;
   <div class="cx-w">
     <div>
       <h2 id={id}>Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
-      <p>Geben Sie Ihre Website ein. Die Antwort kommt in 24 Stunden per WhatsApp und kostet nichts.</p>
+      <p>Geben Sie Ihre Website ein, danach noch Name, Firma und WhatsApp-Nummer. Die Antwort kommt in 24 Stunden per WhatsApp und kostet nichts.</p>
       <form action="/kostenloser-check" method="get">
         <label class="sr" for={id + '-url'}>Ihre Website</label>
         <input id={id + '-url'} name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />

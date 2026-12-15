@@ -158,7 +158,7 @@ const others = [
     <section class="m28 ib is-art" aria-labelledby="sv-art">
       <div class="m28-w">
         <div class="m28-top"><h2 class="m28-h" id="sv-art">{d.art_h}</h2><p class="m28-lead"><a class="tlink" href="/wissen">Alle Ratgeber ansehen</a></p></div>
-        <ul class="hm-sv-l sv-art">{d.art.map(([u, t, l]) => <li><a href={u}><h3>{t}</h3><p></p><span>{l}</span></a></li>)}</ul>
+        <ul class="hm-sv-l sv-art">{d.art.map(([u, t, l]) => <li><a href={u}><h3>{t}</h3><span>{l}</span></a></li>)}</ul>
       </div>
     </section>
   )}

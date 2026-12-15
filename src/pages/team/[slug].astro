@@ -33,7 +33,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.n
     <section class="m28 ib is-paper" aria-labelledby="tm-a">
       <div class="m28-w">
         <div class="m28-top"><h2 class="m28-h" id="tm-a">Artikel von {p.name.split(' ')[0]}</h2><p class="m28-lead"><a class="tlink" href="/wissen">Alle Artikel ansehen</a></p></div>
-        <ul class="hm-sv-l sv-art tm-art">{p.articles.map(([u, t]) => <li><a href={u}><h3>{t}</h3><p></p><span>Lesen</span></a></li>)}</ul>
+        <ul class="hm-sv-l sv-art tm-art">{p.articles.map(([u, t]) => <li><a href={u}><h3>{t}</h3><span>Lesen</span></a></li>)}</ul>
       </div>
     </section>
   )}

@@ -978,3 +978,18 @@ h1, h2, h3, p { margin: 0; }
 /* Keyboard focus that is visible on white, paper, ink and ember */
 a:focus-visible, button:focus-visible, summary:focus-visible, input[type="submit"]:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; border-radius: 4px; }
 .sp-hero a:focus-visible, .hx a:focus-visible, .dk a:focus-visible, .ct a:focus-visible, .ct button:focus-visible { outline-color: var(--paper); }
+
+/* ---------- Review fixes, 15.12.2026 ---------- */
+.ft-nap { margin-top: 18px; font-style: normal; font-size: 14.5px; line-height: 1.6; color: rgba(245, 243, 239, .72); }
+.ft-nap a { color: inherit; text-underline-offset: 3px; }
+.qt figcaption small { display: block; margin-top: 6px; font-size: 12.5px; opacity: .75; }
+.sv-art a, .tm-art a { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
+/* small text on the orange band in Ink, for contrast */
+.ct p, .ct .ct-alt { color: var(--ink); }
+.ct input { color: var(--ink); }
+/* anchored headings clear the sticky header and the section bar */
+.ib [id], .m28 [id] { scroll-margin-top: 140px; }
+.ib-nav { background: #fff; backdrop-filter: none; }
+/* the hero card keeps its height while the question changes */
+.hx-card { min-height: 360px; }
+.hx-q { min-height: 3.4em; }

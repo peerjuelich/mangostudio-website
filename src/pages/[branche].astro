@@ -26,7 +26,8 @@ const extra = { 'immobilienmakler': ['makler-in-chatgpt', 'webdesign-immobilienm
 const general = ['bei-chatgpt-gefunden-werden', 'google-unternehmensprofil-optimieren', 'wie-viele-google-bewertungen', 'in-meiner-stadt-bei-google-gefunden-werden', 'was-kostet-seo-im-monat', 'seo-oder-geo'];
 const reading = [...new Set([own, ...extra, ...general])].filter(Boolean).map((sl) => articles.find((a) => a.slug === sl)).filter(Boolean).slice(0, 6);
 const terms = [['GEO', 'geo'], ['SEO', 'seo'], ['KI-Übersicht', 'ki-uebersicht'], ['KI-Modus', 'ki-modus'], ['Google-Unternehmensprofil', 'google-unternehmensprofil'], ['Local Pack', 'local-pack'], ['Strukturierte Daten', 'strukturierte-daten'], ['Zitierte Quelle', 'zitierte-quelle']];
-const nav = [['ib-p', 'Woran es hängt'], ['ib-w', 'Was wir tun'], ...(d.proof ? [['ib-pr', 'Unsere Arbeit']] : []), ['ib-q', 'Kundenfragen'], ['ib-t', 'Werkzeuge'], ...(d.rules ? [['ib-r', 'Regeln']] : []), ['ib-f', 'Fragen'], ['ib-s', 'Leistungen']];
+const nav = [['ib-p', 'Woran es hängt'], ['ib-w', 'Was wir tun'], ['ib-pr', 'Unsere Arbeit'], ['ib-q', 'Kundenfragen'], ['ib-t', 'Werkzeuge'], ...(d.rules ? [['ib-r', 'Regeln']] : []), ['ib-f', 'Fragen'], ['ib-s', 'Leistungen']];
+const noun = { 'immobilienmakler': 'Ihr Büro', 'aerzte-und-praxen': 'Ihre Praxis', 'handwerk-und-werkstaetten': 'Ihr Betrieb', 'steuerberater-und-kanzleien': 'Ihre Kanzlei', 'gastronomie-und-hotels': 'Ihr Haus', 'fitness-und-pilatesstudios': 'Ihr Studio', 'online-shops-und-marken': 'Ihr Shop', 'versicherungs-und-finanzberater': 'Ihr Büro', 'bands-kuenstler-und-events': 'Ihre Band' }[d.slug] || 'Ihr Unternehmen';
 const clean = (q) => q.replace(/[\u201E\u201C\u201D\u0022]/g, '');
 const note = d.q_note || 'In unserer KI-Empfehlungsstudie 2026 nannten ChatGPT und Google bei Fragen nach einem Anbieter in 174 von 182 Antworten konkrete Unternehmen. Bei Fragen zu einem Problem geschah das nur in 6 von 110 Antworten. Dort ist der Platz noch frei. <a href="/studien/ki-empfehlungsstudie-2026">Zur Studie</a>';
 const schema = [
@@ -46,15 +47,15 @@ const schema = [
         <h1 id="h1">{d.h1}</h1>
         <p class="sp-in">{d.intro}</p>
         <div class="sp-cta"><a class="btn" href={`/kostenloser-check?branche=${d.slug}`}>Kostenlos prüfen</a><a class="btn is-line" href="/kontakt">Gespräch buchen</a></div>
-        <p class="ib-badge">{d.proof ? <a href="#ib-pr">Wir zeigen Ihnen Kunden aus dieser Branche, mit Namen und Zahlen.</a> : <span>Aus dieser Branche haben wir noch kein veröffentlichtes Kundenprojekt. Unten steht, was wir für Sie tun würden.</span>}</p>
+        {d.proof && <p class="ib-badge"><a href="#ib-pr">Kundenprojekte aus dieser Branche finden Sie weiter unten.</a></p>}
       </div>
       <div class="ib-hero-v" aria-hidden="true">
         <div class="hx-card">
           <div class="hx-tabs"><span class="is-on">ChatGPT</span><span>Google KI-Modus</span></div>
-          <p class="hx-q">„{clean(d.questions[0])}“</p>
-          <p class="hx-k"><i></i>Antwort</p>
-          <p class="hx-a">Empfohlen wird vor allem <mark>Ihr Unternehmen</mark>.</p>
-          <p class="ib-hero-n">So soll die Antwort aussehen. Der kostenlose Check zeigt Ihnen, wen ChatGPT und Google heute nennen.</p>
+          <p class="hx-q">„{clean(d.card_q || d.questions[0])}“</p>
+          <p class="hx-k"><i></i>Die Frage für Sie</p>
+          <p class="hx-a">Wird hier <mark>{noun}</mark> genannt?</p>
+          <p class="ib-hero-n">Der kostenlose Check zeigt Ihnen in 24 Stunden, wen ChatGPT bei solchen Fragen heute nennt.</p>
         </div>
       </div>
     </div>
@@ -82,6 +83,16 @@ const schema = [
         <p class="kick"><i></i>Aus unserer Arbeit</p>
         <h2 class="sr" id="ib-pr">Aus unserer Arbeit</h2>
         <ul class={`ib-pr is-${Math.min(d.proof.length, 3)}`}>{d.proof.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  {!d.proof && (
+    <section class="m28 dk ib ib-proof" aria-labelledby="ib-pr">
+      <div class="m28-w">
+        <p class="kick"><i></i>Aus unserer Arbeit</p>
+        <h2 class="sr" id="ib-pr">Aus unserer Arbeit</h2>
+        <ul class="ib-pr is-1"><li><h3>Noch kein veröffentlichtes Kundenprojekt in dieser Branche</h3><p>Wie wir arbeiten und messen, zeigt das Projekt Immobilien Klose in Bielefeld, mit jedem Schritt und jedem Messdatum. <a href="/ergebnisse/immobilien-klose">Zur Fallstudie</a></p></li></ul>
       </div>
     </section>
   )}
@@ -135,7 +146,7 @@ const schema = [
     <div class="m28-w">
       <div class="m28-top">
         <h2 class="m28-h" id="ib-s">So können wir helfen</h2>
-        <p class="m28-lead">Jede Leistung hat einen festen Preis, den Sie vorher kennen. Die meisten Kunden beginnen mit der Analyse.</p>
+        <p class="m28-lead">Die Preise stehen offen auf dieser Website. Nach der Analyse bekommen Sie einen Festpreis, und dabei bleibt es.</p>
       </div>
       <ul class="hm-sv-l">{services.map(([n, t, pr, u]) => <li><a href={u}><h3>{n}</h3><p>{t}</p><span>{pr}</span></a></li>)}</ul>
       <p class="m28-more"><a class="tlink" href="/leistungen">Alle Leistungen ansehen</a></p>
@@ -145,7 +156,7 @@ const schema = [
   <section class="m28 ib is-paper ib-more" aria-labelledby="ib-m">
     <div class="m28-w">
       <div class="m28-top"><h2 class="m28-h" id="ib-m">Zum Weiterlesen</h2><p class="m28-lead">Artikel mit Quellen und Datum, und die Begriffe, die auf dieser Seite vorkommen.</p></div>
-      <ul class="hm-sv-l sv-art">{reading.map((a) => <li><a href={`/wissen/${a.slug}`}><h3>{a.name}</h3><p></p><span>{a.readingTime} Min. Lesezeit</span></a></li>)}</ul>
+      <ul class="hm-sv-l sv-art">{reading.map((a) => <li><a href={`/wissen/${a.slug}`}><h3>{a.name}</h3><span>{a.readingTime} Min. Lesezeit</span></a></li>)}</ul>
       <ul class="gl-rel ib-terms">{terms.map(([n, sl]) => <li><a href={`/glossar/${sl}`}>{n}</a></li>)}</ul>
     </div>
   </section>

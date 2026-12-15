@@ -9,7 +9,7 @@
  "facts": [
   [
    "ab 990 €",
-   "Festpreis"
+   "je nach Umfang"
   ],
   [
    "5 Arbeitstage",
@@ -161,15 +161,25 @@
    "Der kostenlose Check stellt ChatGPT zwei typische Kundenfragen und eine Frage zu Ihrem Unternehmen. Die Analyse stellt alle wichtigen Kundenfragen in ChatGPT und Google, vergleicht Sie mit drei Wettbewerbern, prüft Website, Google-Profil und Bewertungen und gibt Ihnen eine Liste der Änderungen mit Festpreis."
   ]
  ],
- "ana_h": "Eine Seite aus der Analyse",
- "ana_intro": "So sah die Analyse für Immobilien Klose aus: Bei welchen Kundenfragen nennt die KI ihn, und bei welchen nicht.",
- "ana_img": "/m/klose-analyse-de-s7-95b039.webp",
- "ana_cap": "Sichtbarkeits-Analyse für Immobilien Klose, Seite 7 von 8, Oktober 2026. Unverändert, mit Erlaubnis von Immobilien Klose.",
- "ana_alt": "Seite 7 der Sichtbarkeits-Analyse für Immobilien Klose: zehn dokumentierte KI-Antworten, bei sechs wird Immobilien-Klose genannt",
  "data": {
   "h2": "Woher die KI ihre Quellen nimmt",
   "p": "Mehr als die Hälfte der Quellen, auf die sich ChatGPT und Google stützen, sind die Websites der Unternehmen selbst. Was auf Ihrer Seite steht, entscheidet also mit, ob die KI Sie empfiehlt.",
   "cap": "Anteil der zitierten Quellen aus 4 von 16 Fragengruppen (224 Antworten), KI-Empfehlungsstudie 2026, 15.10.2026"
  },
- "side_img": true
+ "side_img": false,
+ "side": {
+  "label": "Das bekommen Sie",
+  "items": [
+   "Die Analyse als PDF",
+   "Screenshots jeder KI-Antwort",
+   "Ihr Wettbewerbervergleich",
+   "Ihre Liste der Änderungen, nach Wirkung sortiert",
+   "Ein Festpreis für die Umsetzung",
+   "Ein Gespräch von 45 Minuten"
+  ],
+  "link": [
+   "So läuft die Analyse ab",
+   "#sv-tl"
+  ]
+ }
 }

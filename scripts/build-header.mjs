@@ -9,6 +9,7 @@ html = html.replace(/<a hreflang="en"[\s\S]*?<\/a>/g, '').replace(/<div aria-hid
 html = html.replace(/<div lang="de" aria-current="true" class="r16-mm-de">Deutsch<\/div>/, '');
 html = html.replace(/ w--current/g, '').replace(/ aria-current="page"/g, '');
 html = html.replaceAll('href="/individuelle-projekte"', 'href="/ki-automatisierung"');
+html = html.replace('<div class="ms-mm-label">Erweiterungen</div><a href="/google-ads" class="ms-mm-link">Google Ads</a>', '<div class="ms-mm-label">Erweiterungen</div><a href="/websites" class="ms-mm-link">Websites</a><a href="/google-ads" class="ms-mm-link">Google Ads</a>').replace('<div class="ms-case-text">Platz 1 im KI-Modus von Google</div>', '<div class="ms-case-text">Im KI-Modus von Google zuerst genannt für Gewerbeimmobilien in Bielefeld, Stand 10.12.2026</div>');
 html = html.replace('<a href="/google-ads" class="ms-mega-link w-inline-block">', '<a href="/websites" class="ms-mega-link w-inline-block"><div class="ms-mega-name">Websites</div><div class="ms-mega-desc">Neue Website oder Überarbeitung, gebaut für Anfragen</div></a><a href="/google-ads" class="ms-mega-link w-inline-block">');
 // Categories that changed since the staging site was built.
 html = html.replace(/(<a href=")\/kategorie\/immobilienmakler("[^>]*class="ms-cat-link[\s\S]*?<div>)Immobilienmakler/, '$1/kategorie/branchen$2Branchen')

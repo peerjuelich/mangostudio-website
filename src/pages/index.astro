@@ -27,7 +27,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
-<Base title="Mango Studio: Agentur für SEO, GEO, Websites und Google Ads" description="Mango Studio ist die Agentur für SEO, GEO, Websites und Google Ads. Wir sorgen dafür, dass Google und ChatGPT Ihr Unternehmen nennen. Feste Preise, kostenloser Check." schema={schema}>
+<Base title="Mango Studio: Agentur für SEO, GEO, Websites und Google Ads" description="Mango Studio ist die Agentur für SEO, GEO, Websites und Google Ads. Wir arbeiten dafür, dass Google und ChatGPT Ihr Unternehmen nennen. Feste Preise, kostenloser Check." schema={schema}>
   <Fragment set:html={hero} />
 
   <section class="hm-lg" aria-label="Kunden">
@@ -78,14 +78,14 @@ const schema = [
   <section class="m28" aria-labelledby="h-res">
     <div class="m28-w">
       <div class="m28-top">
-        <h2 class="m28-h" id="h-res">Von unsichtbar zur ersten Empfehlung</h2>
+        <h2 class="m28-h" id="h-res">Was sich für unsere Kunden geändert hat</h2>
         <p class="m28-lead">Drei Kunden, drei Ausgangslagen. Jede Zahl stammt aus dem Projekt und ist in der Fallstudie belegt.</p>
       </div>
       <div class="rs">
         <a class="rs-c" href="/ergebnisse/immobilien-klose">
           <span class="rs-who"><img src={kloseLogo.src} alt="" />Immobilien Klose, Bielefeld</span>
-          <p class="rs-n">Platz 1</p>
-          <p class="rs-t">Im KI-Modus von Google für „Bester Makler in Bielefeld für Gewerbeimmobilien“, seit Oktober 2026. Im Mai nannte ChatGPT ihn als Letzten von sechs.</p>
+          <p class="rs-n">Von Platz 6 auf 2</p>
+          <p class="rs-t">Im Mai 2026 nannte ChatGPT das Büro in unserer ersten Messung als Letztes von sechs. Am 10.12.2026 stand es bei ChatGPT für „Gewerbeimmobilie in Bielefeld vermieten: welcher Makler?“ an zweiter Stelle und im KI-Modus von Google für „Bester Makler in Bielefeld für Gewerbeimmobilien“ an erster.</p>
           <p class="rs-go">Fallstudie lesen</p>
           <img class="rs-shot" src={kloseShot.src} alt={kloseShot.alt} loading="lazy" />
         </a>
@@ -115,13 +115,13 @@ const schema = [
       <div class="m28-top">
         <div>
           <p class="kick"><i></i>KI-Empfehlungsstudie 2026</p>
-          <h2 class="m28-h" id="h-st">Ihre nächsten Kunden fragen zuerst ChatGPT.</h2>
+          <h2 class="m28-h" id="h-st">ChatGPT und Google nennen selten dieselbe Firma.</h2>
         </div>
         <p class="m28-lead">Wir haben 932 Antworten von ChatGPT und Google ausgewertet, um zu sehen, wen die KI empfiehlt und worauf sie sich dabei stützt. Darauf bauen wir jede Empfehlung an unsere Kunden.</p>
       </div>
       <ul class="rx-n">
-        <li><b>174<small> von 182</small></b><span>Fragen nach einem Anbieter, bei denen ChatGPT und Google konkrete Firmen nannten</span></li>
-        <li><b>1<small> von 3</small></b><span>So selten nennen ChatGPT und Google bei derselben Frage dieselbe Firma</span></li>
+        <li><b>96<small> %</small></b><span>der Antworten auf Fragen nach einem Anbieter nannten konkrete Firmen (174 von 182)</span></li>
+        <li><b>1<small> von 3</small></b><span>Nur bei etwa einer von drei Fragen nannten ChatGPT und Google dieselbe Firma (32 von 91)</span></li>
         <li><b>61<small> %</small></b><span>der Quellen, auf die ChatGPT sich stützt, sind die Websites der Unternehmen selbst</span></li>
       </ul>
       <div class="rx-c">
@@ -134,7 +134,7 @@ const schema = [
           <p class="rx-s">KI-Empfehlungsstudie 2026, Mango Studio, Stand 20.10.2026</p>
         </div>
         <div class="rx-x">
-          <p>Wer bei Google gut dasteht, fehlt deshalb oft bei ChatGPT. Beide lesen zuerst Ihre eigene Website, und genau dort setzen wir an.</p>
+          <p>Wer bei Google gut dasteht, kann bei ChatGPT trotzdem fehlen. Beide stützen sich am häufigsten auf die Website des Unternehmens selbst, und dort setzen wir an.</p>
           <a class="btn is-line" href="/studien/ki-empfehlungsstudie-2026">Studie lesen</a>
         </div>
       </div>
@@ -145,12 +145,12 @@ const schema = [
     <div class="m28-w">
       <div class="m28-top">
         <h2 class="m28-h" id="h-sv">Was wir für Sie übernehmen</h2>
-        <p class="m28-lead">Jede Leistung hat einen festen Preis, den Sie vorher kennen. Die meisten Kunden beginnen mit der Analyse, weil sie danach wissen, was bei ihnen Anfragen bringt.</p>
+        <p class="m28-lead">Die Preise stehen offen auf dieser Website. Nach der Analyse bekommen Sie einen Festpreis, und dabei bleibt es. Die meisten Kunden beginnen deshalb mit der Analyse.</p>
       </div>
       <p class="kick"><i></i>SEO und Sichtbarkeit in ChatGPT, in drei Schritten</p>
       <div class="pr">
         <a href="/sichtbarkeits-analyse"><p class="pr-k">1. Sichtbarkeits-Analyse</p><p class="pr-n"><small>ab</small> 990 €</p><p class="pr-m">fertig in 5 Arbeitstagen</p><p class="pr-d">Sie sehen, wen ChatGPT und Google statt Ihnen empfehlen, warum, und was Sie zuerst ändern sollten. Mit Festpreis für die Umsetzung.</p></a>
-        <a href="/umsetzung"><p class="pr-k">2. Umsetzung</p><p class="pr-n"><small>ab</small> 1.900 €</p><p class="pr-m">erste Änderungen nach 2 Wochen</p><p class="pr-d">Wir bringen Website, Google-Profil, Bewertungen und Einträge in Ordnung. Sie möchten lieber selbst umsetzen? Mit unserer Begleitung kostet das 490 €.</p></a>
+        <a href="/umsetzung"><p class="pr-k">2. Umsetzung</p><p class="pr-n"><small>ab</small> 1.900 €</p><p class="pr-m">erste Änderungen nach 2 Wochen</p><p class="pr-d">Wir bringen Website, Google-Profil, Bewertungen und Einträge in Ordnung. Sie möchten lieber selbst umsetzen? Mit unserer Begleitung kostet das einmalig 490 €.</p></a>
         <a href="/monatliche-betreuung"><p class="pr-k">3. Monatliche Betreuung</p><p class="pr-n"><small>ab</small> 690 € <small>im Monat</small></p><p class="pr-m">Bericht jeden Monat</p><p class="pr-d">Jeden Monat neue Inhalte, ein gepflegtes Google-Profil und ein Bericht, ob ChatGPT und Google Sie nennen.</p></a>
       </div>
       <p class="kick hm-sv-k"><i></i>Einzeln oder dazu buchbar</p>
@@ -182,9 +182,9 @@ const schema = [
       </div>
       <h2 class="sr" id="h-qt">Kundenstimmen</h2>
       <div class="qt hm-qt">
-        <figure class="is-big"><img src={schuetzLogo.src} alt="" loading="lazy" /><blockquote>„Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt. Vorher gab es online praktisch nichts über mich, und <mark>plötzlich bekamen Menschen echte und korrekte Antworten</mark>, wenn sie nach mir gefragt haben.“</blockquote><figcaption><b>Daniel Schütz</b>Bürgermeisterkandidat, Samtgemeinde Elbtalaue 2026</figcaption></figure>
-        <figure><img src={fgLogo.src} alt="" loading="lazy" /><blockquote>„Innerhalb von gerade einmal zwei Wochen hat er <mark>Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten</mark>. Für uns war das nicht nur eine enorme Zeitersparnis, sondern letztendlich auch ein echter wirtschaftlicher Mehrwert.“</blockquote><figcaption><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate, Berlin</figcaption></figure>
-        <figure><img src={kloseLogo2.src} alt="" loading="lazy" /><blockquote>„Der Website-Audit hat uns vollständig überzeugt. Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür <mark>mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten</mark>.“</blockquote><figcaption><b>Andreas Klose</b>Inhaber, Immobilien Klose, Bielefeld</figcaption></figure>
+        <figure class="is-big"><img src={kloseLogo2.src} alt="" loading="lazy" /><blockquote>„Der Website-Audit hat uns vollständig überzeugt. Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür <mark>mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten</mark>.“</blockquote><figcaption><b>Andreas Klose</b>Inhaber, Immobilien Klose, Bielefeld<small>Empfehlung auf LinkedIn, Juni 2026, zum Website-Audit</small></figcaption></figure>
+        <figure><img src={fgLogo.src} alt="" loading="lazy" /><blockquote>„Innerhalb von gerade einmal zwei Wochen hat er <mark>Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten</mark>. Für uns war das nicht nur eine enorme Zeitersparnis, sondern letztendlich auch ein echter wirtschaftlicher Mehrwert.“</blockquote><figcaption><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate, Berlin<small>Empfehlung auf LinkedIn, August 2026</small></figcaption></figure>
+        <figure><img src={schuetzLogo.src} alt="" loading="lazy" /><blockquote>„Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt. Vorher gab es online praktisch nichts über mich, und <mark>plötzlich bekamen Menschen echte und korrekte Antworten</mark>, wenn sie nach mir gefragt haben.“</blockquote><figcaption><b>Daniel Schütz</b>Bürgermeisterkandidat, Samtgemeinde Elbtalaue 2026<small>Empfehlung auf LinkedIn, August 2026</small></figcaption></figure>
       </div>
       <p class="hm-rv"><span><b>4,9 von 5</b> bei 14 Bewertungen auf Google, Stand 15.12.2026</span><a class="tlink" href="https://www.google.com/maps/place/Mango+AI+Studio/@53.2145607,10.9151665,13z/data=!4m6!3m5!1s0x80882846f764667f:0x2c821c5d4549f9a0!8m2!3d53.2145607!4d10.9151665!16s%2Fg%2F11p1htf3sg" rel="noopener">Bewertungen auf Google lesen</a><a class="tlink" href="https://www.linkedin.com/in/peerjuelich/details/recommendations/" rel="noopener">Empfehlungen auf LinkedIn ansehen</a></p>
     </div>
@@ -207,7 +207,7 @@ const schema = [
     <div class="cx-w">
       <div>
         <h2 id="h-ct">Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
-        <p>Geben Sie Ihre Website ein. Die Antwort kommt in 24 Stunden per WhatsApp und kostet nichts.</p>
+        <p>Geben Sie Ihre Website ein, danach noch Name, Firma und WhatsApp-Nummer. Die Antwort kommt in 24 Stunden per WhatsApp und kostet nichts.</p>
         <form action="/kostenloser-check" method="get">
           <label class="sr" for="ct-url">Ihre Website</label>
           <input id="ct-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />

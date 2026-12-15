@@ -5,7 +5,7 @@
  "crumb": "Immobilienmakler",
  "who": "Makler",
  "h1": "SEO für Immobilienmakler",
- "intro": "Eigentümer, die verkaufen möchten, suchen einen Makler bei Google und fragen immer öfter ChatGPT, wer in ihrer Stadt gut ist. Wir sorgen dafür, dass Ihr Büro dort genannt wird, mit Ihren Stadtteilen, Ihren Referenzen und Ihren Bewertungen.",
+ "intro": "Eigentümer, die verkaufen möchten, suchen einen Makler bei Google und fragen immer öfter ChatGPT, wer in ihrer Stadt gut ist. Wir arbeiten dafür, dass Ihr Büro dort genannt wird, mit Ihren Stadtteilen, Ihren Referenzen und Ihren Bewertungen.",
  "p_h": "Woran es bei Maklern meist hängt",
  "problems": [
   [
@@ -140,7 +140,7 @@
   ],
   [
    "Was kostet das?",
-   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, die Monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
+   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, die monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
   ],
   [
    "Wie viele Bewertungen brauche ich?",
@@ -154,5 +154,6 @@
    "Können Sie garantieren, dass ChatGPT mein Büro nennt?",
    "Nein. Welche Makler ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."
   ]
- ]
+ ],
+ "card_q": "Makler in meiner Nähe mit guten Bewertungen"
 }
