@@ -9,7 +9,8 @@ const ORIGIN = 'https://jesuss-spectacular-site-4352b5.webflow.io';
 const OUT = 'content/legacy';
 const ASSETS = 'public/legacy';
 const nativeIndustry = (await readdir('content/branchen')).filter((f) => f.endsWith('.json')).map((f) => '/' + f.replace(/\.json$/, ''));
-const SKIP_EXACT = new Set(['/', '/branchen', '/hero-test', '/wissen', '/404', '/401', '/search', ...nativeIndustry]);
+// /social-media and /linkedin are no longer offered as separate services.
+const SKIP_EXACT = new Set(['/', '/branchen', '/hero-test', '/wissen', '/404', '/401', '/search', '/social-media', '/linkedin', ...nativeIndustry]);
 const SKIP_PREFIX = ['/en', '/kategorie'];
 
 const nativeArticles = new Set((await readdir('content/wissen')).map((f) => '/wissen/' + f.replace(/\.md$/, '')));
@@ -44,7 +45,9 @@ for (const p of paths) {
     if (!main) { report.push(`${p}: no <main>, skipped`); continue; }
     const title = decode((/<title>([^<]*)<\/title>/i.exec(html) || [, ''])[1]);
     const description = decode((/<meta[^>]+name="description"[^>]+content="([^"]*)"/i.exec(html) || /<meta[^>]+content="([^"]*)"[^>]+name="description"/i.exec(html) || [, ''])[1]);
-    const head = html.slice(0, html.indexOf('</head>'));
+    // Stylesheets and style blocks that come before the page content: the document head and the
+    // style embeds Webflow placed in the old header.
+    const head = html.slice(0, main.index);
     const css = [];
     for (const m of head.matchAll(/<link[^>]+rel="stylesheet"[^>]*>/gi)) { const h = /href="([^"]+)"/.exec(m[0]); if (h) css.push(await localCss(h[1])); }
     const inlineCss = [...head.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map((m) => m[1]).join('\n');
