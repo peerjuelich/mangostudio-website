@@ -6,7 +6,7 @@ seo_title: Was kostet SEO im Monat? Preise im Vergleich
 meta_description: SEO kostet 249 bis 4.000 € im Monat, im Median 1.500 € (25 deutsche Agenturen, Oktober 2026). Was in der Gebühr steckt und welche Angebote Sie meiden.
 answer: Im Preisvergleich von Mango Studio vom 19.10.2026 lagen die monatlichen Pauschalen von 25 deutschen Agenturen zwischen 249 € und 4.000 €, im Median bei 1.500 €. Was Sie für diesen Betrag bekommen, hängt von den Stunden und Leistungen ab, die im Angebot stehen. Ein Angebot, das Ihnen die erste Stelle bei Google zusagt, sollten Sie laut Google selbst ablehnen, weil niemand eine solche Platzierung zusichern kann.
 answer_word: kostet
-reading_time: 13
+reading_time: 17
 offer_page: /preise
 written_on: 15.12.2026
 ---
@@ -17,6 +17,8 @@ written_on: 15.12.2026
 <tr><td>Was kostet SEO im Monat bei deutschen Agenturen?</td><td>249 € bis 4.000 €, im Median 1.500 € (Preisvergleich vom 19.10.2026)</td></tr>
 <tr><td>Wie viele Agenturen nennen keinen Preis?</td><td>10 von 25 (Preisvergleich vom 19.10.2026)</td></tr>
 <tr><td>Was zeigt eine internationale Umfrage?</td><td>Am häufigsten 501 bis 1.000 US-Dollar im Monat, im Durchschnitt 2.917 US-Dollar (Ahrefs, Stand August 2024)</td></tr>
+<tr><td>Was kosten Agentur, Freelancer und Berater?</td><td>Im Durchschnitt 3.209, 1.348 und 3.250 US-Dollar im Monat (Ahrefs, Stand August 2024)</td></tr>
+<tr><td>Gibt es Preise nach Größe des Kunden?</td><td>Weder Ahrefs noch der Preisvergleich teilen danach auf, eine solche deutsche Erhebung haben wir am 15.12.2026 nicht gefunden</td></tr>
 <tr><td>Wie viel Arbeit steckt in 1.500 € im Monat?</td><td>Knapp 19 Stunden bei 80 € pro Stunde, dem Median deutschsprachiger SEO-Freelancer (freelancermap, September 2026)</td></tr>
 <tr><td>Was ist das deutlichste Warnzeichen?</td><td>Die Zusage einer Platzierung ganz oben, die laut Google niemand geben kann (Stand Dezember 2026)</td></tr>
 </tbody></table>
@@ -45,6 +47,30 @@ written_on: 15.12.2026
 <tr><td>Anteil mit Monatspauschale</td><td>Nicht erhoben</td><td>78,2 % der Anbieter</td></tr>
 </tbody></table>
 <p>Die internationalen Zahlen lassen sich nicht direkt auf Deutschland übertragen, weil die Preise zwischen den Regionen stark auseinandergehen. Laut Ahrefs (Stand August 2024) verlangten 76 % der Anbieter aus Indien höchstens 1.000 US-Dollar im Monat, während 79,1 % der Anbieter aus den USA und Kanada mindestens 1.001 US-Dollar verlangten. Ahrefs weist selbst darauf hin, dass für einige Regionen nur wenige Antworten vorlagen.</p>
+
+<h2>Was kosten Agentur, Freelancer und Berater im Vergleich?</h2>
+<p>Die Ahrefs-Umfrage ist die einzige Erhebung, die wir bei der Recherche am 15.12.2026 gefunden haben, die monatliche SEO-Preise nach Art des Anbieters trennt und nicht von einer Agentur stammt, die ihre eigenen Preise verkauft. Ahrefs unterscheidet darin Agenturen, Freelancer und Berater (Consultants) und nennt für jede Gruppe einen Durchschnitt und die häufigste Preisklasse (Stand August 2024, Preise in US-Dollar).</p>
+<table><thead><tr><th>Anbieterart</th><th>Durchschnitt pro Monat</th><th>Häufigste Preisklasse pro Monat</th><th>Anteil mit mindestens 1.001 US-Dollar</th></tr></thead><tbody>
+<tr><td>Agenturen</td><td>3.209 US-Dollar</td><td>500 bis 1.000 US-Dollar</td><td>57,4 %</td></tr>
+<tr><td>Freelancer</td><td>1.348 US-Dollar</td><td>251 bis 500 US-Dollar (Ahrefs nennt daneben 101 bis 500 US-Dollar)</td><td>32,2 %</td></tr>
+<tr><td>Berater</td><td>3.250 US-Dollar</td><td>2.501 bis 5.000 US-Dollar</td><td>70,6 %</td></tr>
+</tbody></table>
+<p>Alle Werte der Tabelle stammen aus der Ahrefs-Umfrage (Stand August 2024). Bei Agenturen liegen Durchschnitt und häufigste Preisklasse weit auseinander: Die häufigste Klasse war laut Ahrefs 500 bis 1.000 US-Dollar im Monat, zugleich verlangten 57,4 % der Agenturen mindestens 1.001 US-Dollar. Die Preise verteilen sich also über viele Klassen, und ein einzelner Durchschnitt beschreibt ein typisches Agenturangebot nur ungenau.</p>
+<p>Freelancer waren in der Ahrefs-Umfrage (Stand August 2024) die günstigste Gruppe: Nur 32,2 % verlangten mindestens 1.001 US-Dollar im Monat, gegenüber 57,4 % bei Agenturen und 70,6 % bei Beratern. Die deutschen Stundensätze von Freelancern aus der Auswertung von freelancermap (September 2026) finden Sie weiter unten im Abschnitt zu den Stunden.</p>
+<p>Nach der Größe des Kundenunternehmens, also etwa Einzelbetrieb, Mittelstand oder Konzern, teilt die Ahrefs-Umfrage die Preise nicht auf, und der Preisvergleich vom 19.10.2026 ebenfalls nicht. Am nächsten kommt die Aufteilung nach dem Einsatzgebiet des Anbieters: Laut Ahrefs (Stand August 2024) verlangten Anbieter mit lokalem Schwerpunkt im Durchschnitt 1.557 US-Dollar im Monat und weltweit tätige Anbieter 3.474 US-Dollar.</p>
+<p>Auch die Erfahrung des Anbieters verschiebt den Preis. Laut der Ahrefs-Umfrage (Stand August 2024) lag der Durchschnitt bei Anbietern mit höchstens zwei Jahren im Geschäft bei 1.541 US-Dollar im Monat und bei Anbietern mit fünf bis zehn Jahren bei 3.648 US-Dollar. Für Anbieter mit mehr als zehn Jahren nennt Ahrefs keinen Wert und begründet den Rückgang in dieser Gruppe selbst mit zu wenigen Antworten.</p>
+<p>Ahrefs hat im Juli 2026 zusätzlich einen deutschsprachigen Beitrag <a href="https://ahrefs.com/de/blog/seo-kosten/">„Was kostet SEO?“</a> mit Euro-Spannen nach Anbieterart veröffentlicht. Diese Werte beruhen laut dem Text auf der Einschätzung von Ahrefs und nicht auf einer Befragung, deshalb stehen sie nicht in der Tabelle oben.</p>
+
+<h2>Wie belastbar sind die Preiszahlen in diesem Beitrag?</h2>
+<p>Keine der Quellen in diesem Beitrag ist eine amtliche Statistik, und jede hat Grenzen, die Sie beim Vergleich mit einem Angebot kennen sollten. Die folgende Tabelle fasst zusammen, wer die Zahlen erhoben hat, was sie abdecken und was sie nicht zeigen.</p>
+<table><thead><tr><th>Quelle</th><th>Was sie abdeckt</th><th>Was Sie beachten sollten</th></tr></thead><tbody>
+<tr><td>Preisvergleich, 25 deutsche Agenturen, 19.10.2026</td><td>Veröffentlichte Preise deutscher Agenturen in Euro, an einem Tag erfasst</td><td>Erhoben von einer Agentur, die selbst SEO anbietet. Nur 15 der 25 Agenturen nennen einen Preis. Keine Freelancer, keine Aufteilung nach Größe des Kunden.</td></tr>
+<tr><td>Ahrefs, 439 Anbieter, Stand August 2024</td><td>Angaben von Agenturen, Freelancern und Beratern aus vielen Ländern</td><td>Ahrefs ist ein Anbieter von SEO-Software und keine Agentur. Das Jahr der Befragung und die Zahl der Antworten je Anbieterart nennt die Seite nicht, die Seitenbeschreibung spricht von 350 statt 439 Befragten. Preise in Dollar ohne Angabe der Währung, für einige Regionen wenige Antworten.</td></tr>
+<tr><td>freelancermap, 2.744 Profile, September 2026</td><td>Stundensätze von Freelancern aus Deutschland, Österreich und der Schweiz</td><td>Angebotspreise aus Profilen, keine abgerechneten Honorare. Keine Agenturen.</td></tr>
+</tbody></table>
+<p>Die Durchschnitte der Ahrefs-Umfrage sind zudem gerechnet und nicht gemessen. Ahrefs schreibt (Stand August 2024), dass für die Durchschnitte angenommen wurde, dass alle Befragten das obere Ende ihrer Preisklasse verlangen, also etwa 1.500 US-Dollar bei der Klasse 1.001 bis 1.500 US-Dollar. Die Durchschnitte liegen deshalb eher zu hoch als zu niedrig.</p>
+<p>Bei den Stundensätzen widerspricht sich die Ahrefs-Seite selbst. In einem Abschnitt nennt sie 75 bis 100 US-Dollar als häufigste Spanne mit 24 % der Befragten, in einem anderen 100 bis 150 US-Dollar mit 25 % (Stand August 2024). Nehmen Sie Stundensätze aus dieser Umfrage deshalb nur als groben Rahmen.</p>
+<p>Eine unabhängige Erhebung nur für Deutschland, die SEO-Preise nach Größe des Kundenunternehmens oder nach Anbieterart aufteilt, haben wir bei der Recherche am 15.12.2026 nicht gefunden. Wenn Ihnen ein Anbieter eine solche Studie nennt, lassen Sie sich die Originalquelle mit Datum, Stichprobe und Methode zeigen.</p>
 
 <h2>Was steckt in einer monatlichen SEO-Gebühr?</h2>
 <p>Google beschreibt auf seiner Seite <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=de">„Benötigst du einen Suchmaschinenoptimierer (SEO)?“</a> (Stand Dezember 2026), welche Leistungen ein SEO anbieten kann. Dazu zählen laut Google die Überprüfung von Inhalt und Struktur der Website, technische Beratung etwa zu Hosting, Weiterleitungen, Fehlerseiten und JavaScript, die Entwicklung von Inhalten, die Keyword-Recherche, Schulungen, Fachwissen zu bestimmten Märkten und Standorten sowie die Optimierung für generative KI.</p>
@@ -119,6 +145,8 @@ written_on: 15.12.2026
 <p>Viele Grundlagen können Sie selbst übernehmen, etwa die Search Console einrichten, das Google-Unternehmensprofil pflegen und für jede Leistung eine eigene Seite anlegen. Google nennt Schulungen ausdrücklich als eine Leistung, die ein SEO anbieten kann (Stand Dezember 2026). Eine Agentur lohnt sich vor allem dann, wenn Ihnen die Zeit oder das technische Wissen fehlt.</p>
 <h3>Wie lange dauert es, bis SEO Ergebnisse bringt?</h3>
 <p>Google nennt auf seiner Seite zur Auswahl eines SEO (Stand Dezember 2026) keinen festen Zeitraum. Stattdessen empfiehlt Google, den Anbieter zu fragen, welche Ergebnisse er in welchem Zeitraum erwartet und wie er den Erfolg misst. Lassen Sie sich die Antwort schriftlich geben, damit Sie sie später prüfen können.</p>
+<h3>Sind Freelancer für SEO günstiger als Agenturen?</h3>
+<p>In der internationalen Ahrefs-Umfrage (Stand August 2024) verlangten Freelancer im Durchschnitt 1.348 US-Dollar im Monat, Agenturen 3.209 US-Dollar und Berater 3.250 US-Dollar. Ahrefs rechnet dabei mit dem oberen Ende jeder Preisklasse und nennt das Jahr der Befragung nicht. Für Deutschland allein gibt es nach unserer Recherche vom 15.12.2026 keine unabhängige Erhebung mit dieser Aufteilung.</p>
 <h3>Ist die Optimierung für ChatGPT im SEO-Preis enthalten?</h3>
 <p>Das hängt vom Angebot ab. Google zählt die Optimierung für generative KI zu den Leistungen eines SEO (Stand Dezember 2026), ob sie in der Pauschale steckt, zeigt aber nur das Angebot selbst. Fragen Sie nach, ob Arbeiten für ChatGPT und die KI-Übersicht von Google in der Monatspauschale stehen.</p>
 <p>Wenn Sie wissen möchten, was eine laufende Betreuung bei uns kostet, finden Sie alle Preise auf der Seite <a href="/preise">Preise</a>: Die monatliche Betreuung von Mango Studio beginnt bei 690 € im Monat, und beide Gründer arbeiten selbst an jedem Projekt. Eine Platzierung bei Google oder eine Nennung in ChatGPT sagen wir dabei nicht zu.</p>
@@ -127,6 +155,7 @@ written_on: 15.12.2026
 <ul>
 <li>Preisvergleich von Mango Studio, 25 deutsche Agenturen, 19.10.2026</li>
 <li>Ahrefs: SEO Pricing: How Much Does SEO Cost? 439 People Polled, aktualisiert am 15.08.2024, https://ahrefs.com/blog/seo-pricing/, geprüft am 15.12.2026</li>
+<li>Ahrefs: Was kostet SEO? Preise &amp; Agentur-Kosten im Überblick, 27.07.2026 (Einschätzung, keine Umfrage), https://ahrefs.com/de/blog/seo-kosten/, geprüft am 15.12.2026</li>
 <li>freelancermap: Was kostet ein SEO-Freelancer? Preise und Stundensätze 2026, 28.09.2026 (Auswertung von 2.744 Profilen, September 2026), https://www.freelancermap.de/blog/seo-freelancer-kosten/, geprüft am 15.12.2026</li>
 <li>Google Search Central: Benötigst du einen Suchmaschinenoptimierer (SEO)?, zuletzt aktualisiert am 10.06.2026, https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=de, geprüft am 15.12.2026</li>
 <li>Google Search Console Hilfe: Verwalten von Inhabern, Nutzern und Berechtigungen, https://support.google.com/webmasters/answer/7687615?hl=de, geprüft am 15.12.2026</li>
@@ -141,5 +170,7 @@ Q: Kann ich SEO auch selbst machen?
 A: Viele Grundlagen können Sie selbst übernehmen, etwa die Search Console einrichten, das Google-Unternehmensprofil pflegen und für jede Leistung eine eigene Seite anlegen. Google nennt Schulungen ausdrücklich als eine Leistung, die ein SEO anbieten kann (Stand Dezember 2026). Eine Agentur lohnt sich vor allem dann, wenn Ihnen die Zeit oder das technische Wissen fehlt.
 Q: Wie lange dauert es, bis SEO Ergebnisse bringt?
 A: Google nennt auf seiner Seite zur Auswahl eines SEO (Stand Dezember 2026) keinen festen Zeitraum. Stattdessen empfiehlt Google, den Anbieter zu fragen, welche Ergebnisse er in welchem Zeitraum erwartet und wie er den Erfolg misst. Lassen Sie sich die Antwort schriftlich geben, damit Sie sie später prüfen können.
+Q: Sind Freelancer für SEO günstiger als Agenturen?
+A: In der internationalen Ahrefs-Umfrage (Stand August 2024) verlangten Freelancer im Durchschnitt 1.348 US-Dollar im Monat, Agenturen 3.209 US-Dollar und Berater 3.250 US-Dollar. Ahrefs rechnet dabei mit dem oberen Ende jeder Preisklasse und nennt das Jahr der Befragung nicht. Für Deutschland allein gibt es nach unserer Recherche vom 15.12.2026 keine unabhängige Erhebung mit dieser Aufteilung.
 Q: Ist die Optimierung für ChatGPT im SEO-Preis enthalten?
 A: Das hängt vom Angebot ab. Google zählt die Optimierung für generative KI zu den Leistungen eines SEO (Stand Dezember 2026), ob sie in der Pauschale steckt, zeigt aber nur das Angebot selbst. Fragen Sie nach, ob Arbeiten für ChatGPT und die KI-Übersicht von Google in der Monatspauschale stehen.

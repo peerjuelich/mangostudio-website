@@ -2,11 +2,11 @@
 name: Wie wird mein Restaurant bei Google und ChatGPT empfohlen?
 slug: restaurant-bei-google-und-chatgpt
 category: Branchen
-seo_title: Restaurant bei Google und ChatGPT sichtbar machen
-meta_description: Google und ChatGPT empfehlen Restaurants aus Google-Profil, Website und Bewertungen. So pflegen Sie Profil, Speisekarte als Text und Reservierungslinks.
+seo_title: SEO für Restaurants: bei Google und ChatGPT sichtbar
+meta_description: Google und ChatGPT empfehlen Restaurants aus Google-Profil, Website und Bewertungen. So pflegen Sie Profil, Speisekarte als Text, Reservierung und Portale.
 answer: Google und ChatGPT bauen Restaurant-Empfehlungen aus dem Google-Unternehmensprofil, der eigenen Website und Bewertungen. In der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von den Websites der Anbieter selbst. Wer Profil, Speisekarte als Text, regelkonform gesammelte Bewertungen und einen Reservierungslink pflegt, liefert beiden Systemen das Material, eine Garantie auf eine Nennung gibt es nicht.
 answer_word: empfohlen
-reading_time: 13
+reading_time: 16
 offer_page: /kostenloser-check
 written_on: 15.12.2026
 ---
@@ -21,6 +21,7 @@ written_on: 15.12.2026
 <tr><td>Speisekarte als Text</td><td>Eine eigene Seite mit allen Gerichten und Preisen anlegen und im Profil verlinken</td><td>Google übernimmt Speisekarten von Websites, und KI-Antworten zitieren am häufigsten die Website des Anbieters</td></tr>
 <tr><td>Bewertungen</td><td>Alle Gäste ohne Gegenleistung um eine Bewertung bitten und jede beantworten</td><td>Mehr und positive Bewertungen können das lokale Ranking verbessern</td></tr>
 <tr><td>Reservierungslinks</td><td>Im Profil einen Reservierungslink hinterlegen und als bevorzugt markieren</td><td>Gäste buchen direkt aus dem Suchergebnis heraus</td></tr>
+<tr><td>Restaurantführer und Portale</td><td>Einträge bei Tripadvisor, Yelp und regionalen Verzeichnissen beanspruchen und mit dem Google-Profil abgleichen</td><td>Google zitierte in der KI-Empfehlungsstudie 2026 Bestenlisten und Artikel häufiger als ChatGPT, ChatGPT dagegen Verzeichnisse</td></tr>
 <tr><td>Selbsttest</td><td>Regelmäßig abgemeldet bei ChatGPT und Google nachfragen und mitschreiben</td><td>Sie sehen, welche Quellen gelesen werden und wo Angaben fehlen</td></tr>
 </tbody>
 </table>
@@ -107,6 +108,36 @@ written_on: 15.12.2026
 </tbody>
 </table>
 
+<h2>Welche Restaurantführer und Portale sollte mein Restaurant pflegen?</h2>
+<p>Neben dem Google-Profil und der eigenen Website lesen Google und ChatGPT auch, was andere über ein Restaurant schreiben. In der KI-Empfehlungsstudie 2026 (Oktober 2026, über alle Branchen der Studie, ohne eigene Auswertung für Gastronomie) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen, bei Google nur 3 %. Google zitierte dafür häufiger „Beste“-Listen mit 13 % und Artikel mit 11 %, ChatGPT nur 6 % und 4 %. Für ein Restaurant heißt das: Verzeichnisse und Portale zählen eher für ChatGPT, Restaurantführer, Stadtmagazine und Bestenlisten eher für Google.</p>
+<p>Die Portale unterscheiden sich darin, ob Sie selbst etwas eintragen können. Die Tabelle fasst zusammen, was die Seiten der Anbieter am 15.12.2026 dazu sagten:</p>
+<table>
+<thead>
+<tr><th>Portal oder Führer</th><th>Länder</th><th>Eintrag laut Anbieter</th></tr>
+</thead>
+<tbody>
+<tr><td>Tripadvisor</td><td>International, auch Deutschland, Österreich, Schweiz</td><td>Eintrag lässt sich kostenlos beanspruchen, bezahlte Zusatzangebote nennt die Seite nicht</td></tr>
+<tr><td>Yelp</td><td>International</td><td>„It's free to be on Yelp“, Werbung auf Yelp ist kostenpflichtig</td></tr>
+<tr><td>OpenTable</td><td>Deutschland und international</td><td>Bedingungen für einen Eintrag auf der Website nicht gefunden</td></tr>
+<tr><td>TheFork</td><td>Laut Anbieter 11 Länder, welche im deutschsprachigen Raum, nennt die Seite nicht</td><td>Kein kostenloser Tarif und keine Preise auf der Seite genannt</td></tr>
+<tr><td>Guide MICHELIN</td><td>Deutschland, Österreich, Schweiz</td><td>Keine Anmeldung, Restaurants werden von anonymen Inspektoren besucht</td></tr>
+<tr><td>Falstaff</td><td>Ausgaben für Österreich, Deutschland, Schweiz</td><td>Bedingungen für die Aufnahme auf der Website nicht gefunden</td></tr>
+<tr><td>local.ch und search.ch</td><td>Schweiz</td><td>Kostenloser Firmeneintrag, Werbeangebote freiwillig</td></tr>
+<tr><td>HEROLD</td><td>Österreich</td><td>Kostenloser Firmeneintrag</td></tr>
+</tbody>
+</table>
+<p>Restaurantführer wie der Guide MICHELIN nehmen keine Bewerbungen an, hier entscheidet allein die Küche. Bei Stadtmagazinen, Food-Blogs und lokalen Zeitungen können Sie dagegen auf sich aufmerksam machen, etwa mit einer kurzen Nachricht, wenn Sie neu eröffnen, die Karte ändern oder einen Mittagstisch einführen. Bezahlte Einträge in Bestenlisten sollten Sie meiden. Ob eine solche Liste von Google oder ChatGPT zitiert wird, kann Ihnen niemand zusagen.</p>
+<p>Für ChatGPT hat OpenTable eine Sonderrolle, die im Abschnitt zu Reservierungslinks beschrieben ist: Nur Restaurants mit Daten bei einem unterstützten Anbieter zeigen dort freie Tische. Welche Portale ChatGPT und Google bei Restaurantfragen in Ihrer Stadt am häufigsten verlinken, lässt sich mit dem Test im nächsten Abschnitt herausfinden.</p>
+<p>So bringen Sie Ihre Einträge in Ordnung:</p>
+<ol>
+<li>Suchen Sie Ihr Restaurant bei Tripadvisor, Yelp und, je nach Land, bei local.ch oder HEROLD und beanspruchen Sie jeden Eintrag, den es schon gibt.</li>
+<li>Gleichen Sie Name, Adresse, Telefonnummer, Öffnungszeiten und Küche mit Ihrem Google-Profil ab.</li>
+<li>Verlinken Sie in jedem Eintrag Ihre Website und die Speisekarte als Text, nicht das PDF.</li>
+<li>Laden Sie aktuelle Fotos von Gerichten und Gastraum hoch.</li>
+<li>Prüfen Sie, auf welchen Portalen Gäste über Sie buchen können, und schließen Sie alte Einträge bei Anbietern, mit denen Sie nicht mehr arbeiten.</li>
+<li>Notieren Sie, in welchen Bestenlisten und Artikeln Ihr Restaurant bereits steht, und prüfen Sie, ob die Angaben dort noch stimmen.</li>
+</ol>
+
 <h2>Wie prüfe ich selbst, ob ChatGPT mein Restaurant nennt?</h2>
 <p>Bevor Sie testen, sollte Ihre Website für ChatGPT lesbar sein. Laut OpenAIs Dokumentation zu seinen Crawlern (Stand Dezember 2026) durchsucht der OAI-SearchBot Websites für die Suchfunktionen von ChatGPT, und Websites, die diesen Bot in ihrer robots.txt aussperren, werden in ChatGPT-Suchantworten nicht gezeigt. Die <a href="/glossar/robots-txt">robots.txt</a> ist eine kleine Datei auf Ihrer Website, in der steht, welche Programme die Seiten lesen dürfen, und Ihr Webdienstleister kann sie in wenigen Minuten prüfen.</p>
 <p>Die Suche in ChatGPT funktioniert auch ohne Anmeldung, das bestätigt OpenAIs Hilfeseite „Searching the web with ChatGPT“ (Stand Dezember 2026). Testen Sie deshalb abgemeldet, damit frühere Unterhaltungen das Ergebnis nicht färben.</p>
@@ -129,6 +160,8 @@ written_on: 15.12.2026
 <p>Nein, das ist nicht erlaubt. Die Richtlinie für von Nutzern erstellte Inhalte in Google Maps (Stand Dezember 2026) verbietet Anreize wie Rabatte, kostenlose Waren oder Geld im Austausch für Rezensionen. Erlaubt und von Google empfohlen ist die Bitte an alle Gäste über Link oder QR-Code.</p>
 <h3>Muss mein Restaurant bei OpenTable sein, damit ChatGPT es empfiehlt?</h3>
 <p>Für eine Nennung ist das nicht nötig. OpenTable ist laut OpenAIs Hilfeseite (Stand Dezember 2026) nur dafür nötig, dass ChatGPT in Deutschland freie Reservierungszeiten anzeigen und eine Reservieren-Schaltfläche einblenden kann. Ob ein Restaurant genannt wird, hängt an den Quellen, die ChatGPT über das Lokal findet.</p>
+<h3>Bringt ein Eintrag bei Tripadvisor etwas für ChatGPT?</h3>
+<p>Einzelne Portale hat die KI-Empfehlungsstudie 2026 nicht ausgewertet. Laut der Studie (Oktober 2026) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen. Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.</p>
 <h3>Wie schnell erscheinen Änderungen an der Speisekarte bei Google?</h3>
 <p>Laut der Google-Hilfeseite „Der Menüeditor“ (Stand Dezember 2026) kann es 24 bis 48 Stunden dauern, bis Änderungen in Google Maps und der Google Suche sichtbar sind. Ändern Sie Website und Profil am selben Tag, damit beide Fassungen übereinstimmen.</p>
 <p>Wenn Sie wissen möchten, wie Ihr Restaurant heute bei Google und in KI-Antworten dasteht, nutzen Sie den <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a>: Sie geben die Adresse Ihrer Website ein und erhalten das Ergebnis innerhalb eines Tages per WhatsApp.</p>
@@ -148,6 +181,14 @@ written_on: 15.12.2026
 <li>Google Blog Deutschland: Der KI-Modus startet in Deutschland, Österreich und der Schweiz (08.10.2025), https://blog.google/intl/de-de/produkte/suchen-entdecken/ki-modus-startet-in-dach/, geprüft am 15.12.2026</li>
 <li>OpenAI Help Center: Searching the web with ChatGPT, https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt, geprüft am 15.12.2026</li>
 <li>OpenAI Developers: Overview of OpenAI Crawlers (OAI-SearchBot), https://developers.openai.com/api/docs/bots, geprüft am 15.12.2026</li>
+<li>Tripadvisor: Tripadvisor for Business, https://www.tripadvisor.com/Owners, geprüft am 15.12.2026</li>
+<li>Yelp for Business, https://business.yelp.com/, geprüft am 15.12.2026</li>
+<li>OpenTable Deutschland, https://www.opentable.de/, geprüft am 15.12.2026</li>
+<li>TheFork Manager, https://www.theforkmanager.com/de, geprüft am 15.12.2026</li>
+<li>Guide MICHELIN: Über uns, https://guide.michelin.com/de/de/about-us, geprüft am 15.12.2026</li>
+<li>Falstaff, https://www.falstaff.com/, geprüft am 15.12.2026</li>
+<li>localsearch: Ihr Eintrag auf local.ch und search.ch, https://www.localsearch.ch/de/ihr-eintrag, geprüft am 15.12.2026</li>
+<li>HEROLD: Firmeneintrag, https://www.herold.at/firmeneintrag/, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---
@@ -162,6 +203,9 @@ A: Nein, das ist nicht erlaubt. Die Richtlinie für von Nutzern erstellte Inhalt
 
 Q: Muss mein Restaurant bei OpenTable sein, damit ChatGPT es empfiehlt?
 A: Für eine Nennung ist das nicht nötig. OpenTable ist laut OpenAIs Hilfeseite (Stand Dezember 2026) nur dafür nötig, dass ChatGPT in Deutschland freie Reservierungszeiten anzeigen und eine Reservieren-Schaltfläche einblenden kann. Ob ein Restaurant genannt wird, hängt an den Quellen, die ChatGPT über das Lokal findet.
+
+Q: Bringt ein Eintrag bei Tripadvisor etwas für ChatGPT?
+A: Einzelne Portale hat die KI-Empfehlungsstudie 2026 nicht ausgewertet. Laut der Studie (Oktober 2026) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen. Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.
 
 Q: Wie schnell erscheinen Änderungen an der Speisekarte bei Google?
 A: Laut der Google-Hilfeseite „Der Menüeditor“ (Stand Dezember 2026) kann es 24 bis 48 Stunden dauern, bis Änderungen in Google Maps und der Google Suche sichtbar sind. Ändern Sie Website und Profil am selben Tag, damit beide Fassungen übereinstimmen.

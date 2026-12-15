@@ -6,7 +6,7 @@ seo_title: Was kostet eine Website für kleine Unternehmen?
 meta_description: Ein Baukasten kostet laut STRATO 9 € im Monat plus 15 € Einrichtung. Dazu kommen Domain, Pflege und Pflichtposten wie Impressum und Cookie-Einwilligung.
 answer: Die Kosten hängen vom Weg ab: Ein Homepage-Baukasten wie STRATO SmartWebsite Basic kostet laut Anbieterseite (Stand 15.12.2026) 9 € im Monat plus 15 € Einrichtung, bei Freelancern und Agenturen ergibt sich der Preis aus Stunden und Stundensatz. Zum Budget gehören außerdem Domain, Pflege, Impressum, Datenschutzerklärung, Cookie-Einwilligung und je nach Angebot die Barrierefreiheit nach dem BFSG.
 answer_word: kostet
-reading_time: 14
+reading_time: 15
 offer_page: /umsetzung
 written_on: 15.12.2026
 ---
@@ -18,7 +18,7 @@ written_on: 15.12.2026
 <tr><td>Was kostet WordPress selbst gehostet?</td><td>Die Software ist Open Source (wordpress.org, Stand Dezember 2026), STRATO WordPress Basic kostet 6 € im Monat plus 10 € Einrichtung (STRATO, Stand 15.12.2026)</td></tr>
 <tr><td>Was kostet ein Freelancer?</td><td>Stunden mal Stundensatz, im Durchschnitt aller Fachgebiete 103 € pro Stunde laut Freelancer-Kompass 2026 von freelancermap</td></tr>
 <tr><td>Was kostet eine Agentur?</td><td>Festpreis oder Stunden laut Angebot, eine unabhängige veröffentlichte Preiserhebung für Website-Projekte gibt es nicht (Stand Dezember 2026)</td></tr>
-<tr><td>Welche Rechtsposten gehören ins Budget?</td><td>Impressum nach § 5 DDG, Datenschutzerklärung nach Art. 13 DSGVO, Einwilligung nach § 25 TDDDG, je nach Angebot Barrierefreiheit nach dem BFSG</td></tr>
+<tr><td>Welche Rechtsposten gehören ins Budget?</td><td>Impressum nach § 5 DDG, Datenschutzerklärung nach Art. 13 DSGVO, Einwilligung nach § 25 TDDDG, je nach Angebot Barrierefreiheit nach dem BFSG; jeder Posten als eigene Zeile mit Arbeitszeit oder Preis</td></tr>
 </tbody></table>
 
 <h2>Welche Wege gibt es, und was kosten sie einmalig und im Monat?</h2>
@@ -72,11 +72,16 @@ written_on: 15.12.2026
 <h3>Barrierefreiheit nach dem BFSG</h3>
 <p>Das Barrierefreiheitsstärkungsgesetz gilt laut <a href="https://www.gesetze-im-internet.de/bfsg/__1.html">§ 1 Absatz 3 BFSG</a> für bestimmte Dienstleistungen, die für Verbraucher nach dem 28. Juni 2025 erbracht werden, darunter „Dienstleistungen im elektronischen Geschäftsverkehr“. Diese sind laut <a href="https://www.gesetze-im-internet.de/bfsg/__2.html">§ 2 Nummer 26 BFSG</a> digitale Dienste, die über Webseiten und Apps angeboten und auf individuelle Anfrage eines Verbrauchers im Hinblick auf den Abschluss eines Verbrauchervertrags erbracht werden. Nach diesem Wortlaut geht es um Angebote, bei denen über die Website ein Vertrag mit Verbrauchern zustande kommen soll. Ob Ihre Website darunter fällt, zum Beispiel mit Shop, Online-Buchung oder nur mit Kontaktformular, prüfen Sie für Ihren eigenen Fall.</p>
 <p>Für sehr kleine Betriebe gibt es eine Ausnahme. Laut <a href="https://www.gesetze-im-internet.de/bfsg/__3.html">§ 3 Absatz 3 BFSG</a> gilt die Pflicht zur Barrierefreiheit nicht für Kleinstunternehmen, die Dienstleistungen anbieten oder erbringen. Kleinstunternehmen ist laut § 2 Nummer 17 BFSG ein Unternehmen, das weniger als zehn Personen beschäftigt und entweder einen Jahresumsatz von höchstens 2 Millionen Euro erzielt oder eine Jahresbilanzsumme von höchstens 2 Millionen Euro hat. Die Ausnahme gilt laut Gesetzestext nur für Dienstleistungen, nicht für Produkte.</p>
-<table><thead><tr><th>Rechtsposten</th><th>Grundlage</th><th>Wann er anfällt</th></tr></thead><tbody>
-<tr><td>Impressum</td><td>§ 5 DDG, seit 14.05.2024</td><td>bei geschäftsmäßigen, in der Regel entgeltlichen digitalen Diensten</td></tr>
-<tr><td>Datenschutzerklärung</td><td>Art. 13 DSGVO</td><td>sobald personenbezogene Daten erhoben werden</td></tr>
-<tr><td>Einwilligungsbanner</td><td>§ 25 TDDDG</td><td>sobald Informationen auf dem Gerät gespeichert oder ausgelesen werden, die nicht unbedingt erforderlich sind</td></tr>
-<tr><td>Barrierefreiheit</td><td>§§ 1 bis 3 BFSG</td><td>bei Online-Verträgen mit Verbrauchern nach dem 28.06.2025, außer bei Kleinstunternehmen mit Dienstleistungen</td></tr>
+<p>Jeder dieser Rechtsposten gehört als eigene Zeile ins Budget, auch wenn er auf dem günstigsten Weg nur Arbeitszeit kostet. Die Preise in diesem Abschnitt stammen von den Seiten der Anbieter und stehen für eine Preisklasse, nicht für eine Empfehlung.</p>
+<p>Impressum und Datenschutzerklärung lassen sich mit Generatoren erstellen. eRecht24 bezeichnet seinen <a href="https://e-recht24.de/impressum-generator.html">Impressum-Generator</a> (Stand der Seite 01.12.2026) und seinen <a href="https://www.e-recht24.de/muster-datenschutzerklaerung.html">Datenschutz-Generator</a> (Stand der Seite 30.11.2026) als kostenlos. Die bezahlte Mitgliedschaft eRecht24 Premium, mit der sich die Texte laut diesen Seiten später aktualisieren und bearbeiten lassen, kostet laut denselben Seiten ab 14,90 € im Monat.</p>
+<p>Ein Generator nimmt Ihnen die Arbeit nicht ganz ab. Jeder Dienst, den Ihre Website einbindet, muss in der Datenschutzerklärung stehen, und mit jedem neuen Kartenausschnitt, Buchungstool oder Statistikdienst muss der Text angepasst werden. Planen Sie dafür bei jeder neuen Funktion Arbeitszeit ein.</p>
+<p>Für die Cookie-Einwilligung gibt es neben Diensten mit Monatsabo auch Erweiterungen mit Jahreslizenz. Borlabs Cookie, eine Erweiterung für WordPress, kostet laut der <a href="https://de.borlabs.io/borlabs-cookie/preise/">Preisseite des Herstellers</a> 49 € netto im Jahr für eine Website (Fassung der Seite vom Oktober 2026). Nutzt Ihre Website nur unbedingt erforderliche Cookies, fällt dieser Posten nach § 25 Absatz 2 TDDDG weg.</p>
+<p>Barrierefreiheit kostet vor allem Arbeitszeit bei Gestaltung, Texten und Technik, und eine förmliche Prüfung kommt dazu, wenn Sie Ihre Website prüfen lassen möchten. Für den BIK BITV-Test berechnet der Anbieter die Kosten laut seinen <a href="https://bitvtest.de/en/translate-to-english-tests-beratung/tests/frequently-asked-questions">häufigen Fragen</a> (abgerufen am 15.12.2026) einzeln nach Zahl und Schwierigkeit der geprüften Seiten. Sein Rechenbeispiel mit sieben Seiten kommt auf 4.200 € netto, dazu eine Grundgebühr von 250 €. Für Kleinstunternehmen mit Dienstleistungen gilt die Ausnahme aus § 3 Absatz 3 BFSG, dann entfällt der Posten.</p>
+<table><thead><tr><th>Rechtsposten</th><th>Grundlage</th><th>Wann er anfällt</th><th>Was er kosten kann</th></tr></thead><tbody>
+<tr><td>Impressum</td><td>§ 5 DDG, seit 14.05.2024</td><td>bei geschäftsmäßigen, in der Regel entgeltlichen digitalen Diensten</td><td>eigene Arbeitszeit mit kostenlosem Generator, oder eRecht24 Premium ab 14,90 € im Monat (Stand 01.12.2026)</td></tr>
+<tr><td>Datenschutzerklärung</td><td>Art. 13 DSGVO</td><td>sobald personenbezogene Daten erhoben werden</td><td>eigene Arbeitszeit mit kostenlosem Generator und bei jeder neuen Funktion, oder eRecht24 Premium ab 14,90 € im Monat (Stand 30.11.2026)</td></tr>
+<tr><td>Einwilligungsbanner</td><td>§ 25 TDDDG</td><td>sobald Informationen auf dem Gerät gespeichert oder ausgelesen werden, die nicht unbedingt erforderlich sind</td><td>Cookiebot kostenlos bis 50 Unterseiten (Stand Dezember 2026), Borlabs Cookie 49 € netto im Jahr für eine Website (Stand Oktober 2026)</td></tr>
+<tr><td>Barrierefreiheit</td><td>§§ 1 bis 3 BFSG</td><td>bei Online-Verträgen mit Verbrauchern nach dem 28.06.2025, außer bei Kleinstunternehmen mit Dienstleistungen</td><td>Arbeitszeit beim Bau; BIK BITV-Test im Beispiel des Anbieters mit sieben Seiten 4.200 € netto plus 250 € Grundgebühr (abgerufen 15.12.2026)</td></tr>
 </tbody></table>
 
 <h2>Wie plane ich mein Website-Budget selbst?</h2>
@@ -143,6 +148,10 @@ written_on: 15.12.2026
 <li>Gesetze im Internet: § 1 Barrierefreiheitsstärkungsgesetz (BFSG), Anwendungsbereich, https://www.gesetze-im-internet.de/bfsg/__1.html, geprüft am 15.12.2026</li>
 <li>Gesetze im Internet: § 2 BFSG, Begriffsbestimmungen, https://www.gesetze-im-internet.de/bfsg/__2.html, geprüft am 15.12.2026</li>
 <li>Gesetze im Internet: § 3 BFSG, Barrierefreiheit, Ausnahme für Kleinstunternehmen, https://www.gesetze-im-internet.de/bfsg/__3.html, geprüft am 15.12.2026</li>
+<li>eRecht24: Impressum Generator, Stand 01.12.2026, https://e-recht24.de/impressum-generator.html, geprüft am 15.12.2026</li>
+<li>eRecht24: Datenschutzerklärung Generator, Stand 30.11.2026, https://www.e-recht24.de/muster-datenschutzerklaerung.html, geprüft am 15.12.2026</li>
+<li>Borlabs: Borlabs Cookie, Preise, https://de.borlabs.io/borlabs-cookie/preise/, geprüft am 15.12.2026 (abgerufene Fassung der Seite vom 25.10.2026)</li>
+<li>BIK BITV-Test: Frequently asked questions (Kosten eines BIK BITV-Tests), https://bitvtest.de/en/translate-to-english-tests-beratung/tests/frequently-asked-questions, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---

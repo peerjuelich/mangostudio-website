@@ -6,7 +6,7 @@ seo_title: KI-Automatisierung im kleinen Unternehmen: 10 Aufgaben
 meta_description: Zehn Aufgaben, die kleine Unternehmen mit KI automatisieren können, mit Aufwand, Risiko und den Fällen, in denen die DSGVO einen AV-Vertrag verlangt.
 answer: Ein kleines Unternehmen kann mit KI vor allem wiederkehrende Text- und Sortierarbeit automatisieren, etwa Antwortentwürfe auf E-Mails, die Vorsortierung von Anfragen, Gesprächsprotokolle, Angebotsentwürfe, die Belegerfassung und Website-Texte. Laut Statistischem Bundesamt nutzten im Jahr 2026 bereits 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten KI (Pressemitteilung vom November 2026). Was Kunden erreicht oder über Menschen entscheidet, sollte ein Mensch prüfen, und sobald Kundendaten in ein externes KI-Werkzeug gehen, braucht es in der Regel einen Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO.
 answer_word: automatisieren
-reading_time: 14
+reading_time: 16
 offer_page: /leistungen
 written_on: 15.12.2026
 ---
@@ -19,7 +19,7 @@ written_on: 15.12.2026
 <tr><td>Wo muss immer ein Mensch prüfen?</td><td>Bei allem, was an Kunden geht, was rechtlich bindet und was über Menschen entscheidet (Art. 22 DSGVO)</td></tr>
 <tr><td>Wann braucht es einen AV-Vertrag?</td><td>Sobald ein externer Anbieter personenbezogene Daten in Ihrem Auftrag verarbeitet (Art. 28 DSGVO)</td></tr>
 <tr><td>Was verlangt die KI-Verordnung?</td><td>Maßnahmen zur KI-Kompetenz der Beschäftigten (Art. 4, seit 2. Februar 2025) und Hinweise bei Chatbots (Art. 50, seit 2. August 2026)</td></tr>
-<tr><td>Was kostet das im Monat?</td><td>Meist Lizenzen pro Nutzer oder eine Abrechnung nach Verbrauch, dazu die Zeit für die Einrichtung; die Höhe hängt von Werkzeug und Umfang ab</td></tr>
+<tr><td>Was kostet das im Monat?</td><td>Meist Lizenzen pro Nutzer oder eine Abrechnung nach Verbrauch, dazu die Zeit für die Einrichtung; Microsoft 365 Copilot Business etwa 21,84 € pro Nutzer im Monat zzgl. MwSt. bei monatlicher Zahlung (Preisseite, Oktober 2026)</td></tr>
 </tbody></table>
 
 <h2>Welche Aufgaben kann ein kleines Unternehmen mit KI automatisieren?</h2>
@@ -87,13 +87,30 @@ written_on: 15.12.2026
 <p>Die zweite Pflicht betrifft Chatbots nach Art. 50 der KI-Verordnung. Laut der Seite der EU-Kommission zu <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50">Art. 50</a> (Stand Dezember 2026) müssen KI-Systeme, die direkt mit Menschen kommunizieren, so gestaltet sein, dass die Menschen spätestens bei der ersten Interaktion erfahren, dass sie mit einer KI sprechen, sofern das nicht offensichtlich ist. Die Pflicht liegt beim Anbieter des Systems, doch ein Chatbot auf Ihrer Website sollte den Hinweis in jedem Fall am Anfang zeigen. Wer mit KI Bilder, Videos oder Tonaufnahmen erzeugt, die existierenden Personen oder Orten täuschend ähnlich sind, muss das nach Art. 50 Abs. 4 offenlegen.</p>
 <p>Die Transparenzpflichten gelten laut der <a href="https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august">Mitteilung der EU-Kommission</a> vom 31. Juli 2026 seit dem 2. August 2026, und der Digital Omnibus hat dieses Datum nicht verschoben. Verschoben hat er die Regeln für Hochrisiko-Systeme: Laut <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113">Art. 113 der KI-Verordnung</a> in der Fassung vom 27. Juli 2026 gelten sie für Systeme nach Anhang III, zu denen die Auswahl von Bewerbern gehört, ab dem 2. Dezember 2027.</p>
 
-<h2>Womit entstehen bei KI-Automatisierung laufende Kosten?</h2>
-<p>Die monatlichen Kosten einer KI-Automatisierung setzen sich meist aus drei Posten zusammen, deren Höhe vom Werkzeug und vom Umfang abhängt. Feste Preise nennt dieser Beitrag nicht, weil Anbieter ihre Tarife oft ändern und je nach Land unterschiedlich abrechnen.</p>
+<h2>Was kostet KI-Automatisierung im Monat, und wie viel Zeit spart sie?</h2>
+<p>Die monatlichen Kosten einer KI-Automatisierung setzen sich meist aus drei Posten zusammen, deren Höhe vom Werkzeug und vom Umfang abhängt. Die Beispielpreise weiter unten stammen von den Preisseiten der Anbieter und tragen den Stand der Seite, weil Anbieter ihre Tarife oft ändern und je nach Land unterschiedlich abrechnen.</p>
 <ul>
 <li><strong>Lizenzen pro Nutzer:</strong> KI-Assistenten und KI-Funktionen in Büro-, Buchhaltungs- oder Kundenservice-Software werden meist pro Person und Monat berechnet. Für Kundendaten brauchen Sie meist einen Geschäftstarif, weil viele Anbieter nur dort einen AV-Vertrag anbieten.</li>
 <li><strong>Abrechnung nach Verbrauch:</strong> Wer ein Sprachmodell über eine Schnittstelle in eigene Abläufe einbindet, zahlt meist nach der verarbeiteten Textmenge. Automatisierungsplattformen, die Programme miteinander verbinden, rechnen häufig nach der Zahl der ausgeführten Abläufe ab.</li>
 <li><strong>Einrichtung und Pflege:</strong> Vorlagen, Regeln und die Wissensbasis eines Chatbots müssen erstellt, getestet und aktuell gehalten werden.</li>
 </ul>
+<p>Zwei Beispiele zeigen die Größenordnung für die ersten beiden Posten. Microsoft verlangt für den KI-Zusatz Microsoft 365 Copilot Business laut seiner <a href="https://www.microsoft.com/de-de/microsoft-365-copilot/pricing?market=de">Preisseite</a> 21,84 € pro Nutzer im Monat bei monatlicher Zahlung und 18,20 € bei einem Jahresvertrag, jeweils zuzüglich Mehrwertsteuer und nur zusätzlich zu einem passenden Microsoft-365-Geschäftstarif (Fassung der Seite vom Oktober 2026). Für bestehende Geschäftskunden nennt dieselbe Seite bis zum 31.12.2026 einen Aktionspreis von 15,60 € im ersten Jahr.</p>
+<p>Die Automatisierungsplattform Zapier, die Programme miteinander verbindet, hat laut ihrer <a href="https://zapier.com/pricing">Preisseite</a> (aktualisiert am 15.12.2026) einen kostenlosen Tarif mit 100 Tasks im Monat. Der Tarif Professional mit 750 Tasks kostet dort 19,99 US-Dollar im Monat bei jährlicher Zahlung oder 29,99 US-Dollar bei monatlicher Zahlung.</p>
+<table><thead><tr><th>Werkzeug</th><th>Abrechnung</th><th>Preis laut Anbieter</th><th>Stand der Preisseite</th></tr></thead><tbody>
+<tr><td>Microsoft 365 Copilot Business</td><td>pro Nutzer und Monat, zusätzlich zu Microsoft 365</td><td>21,84 € monatlich oder 18,20 € im Jahresvertrag, zzgl. MwSt.</td><td>Oktober 2026</td></tr>
+<tr><td>Zapier Free</td><td>nach Tasks</td><td>0 US-Dollar für 100 Tasks im Monat</td><td>15.12.2026</td></tr>
+<tr><td>Zapier Professional</td><td>nach Tasks</td><td>19,99 US-Dollar (jährlich) oder 29,99 US-Dollar (monatlich) für 750 Tasks im Monat</td><td>15.12.2026</td></tr>
+</tbody></table>
+<h3>Wie viel Zeit eine Automatisierung spart</h3>
+<p>Ein Beispiel aus einem kleinen Betrieb: Für die Motorradwerkstatt Berlin Bikelife in Berlin-Lichtenberg hat Mango Studio einen Büro-Assistenten eingerichtet, der über WhatsApp läuft. Er erfasst Auftragszettel, die als Foto geschickt werden, und hält Rechnungen und Kontoauszüge für die Steuerberatung geordnet. Eine gemessene Zeitersparnis liegt für dieses Beispiel noch nicht vor.</p>
+<p>Wie viel Zeit eine Automatisierung in Ihrem Betrieb spart, messen Sie am verlässlichsten selbst, bevor Sie dafür dauerhaft bezahlen. So gehen Sie vor:</p>
+<ol>
+<li>Wählen Sie eine Aufgabe und notieren Sie zwei Wochen lang für jeden Vorgang die Minuten, etwa pro beantworteter E-Mail oder pro erfasstem Beleg.</li>
+<li>Richten Sie die Automatisierung ein und notieren Sie danach zwei Wochen lang erneut die Minuten pro Vorgang, einschließlich der Zeit, in der ein Mensch das Ergebnis prüft und korrigiert.</li>
+<li>Ziehen Sie den zweiten Wert vom ersten ab und multiplizieren Sie den Unterschied mit der Zahl der Vorgänge in einem Monat.</li>
+<li>Rechnen Sie die gesparten Stunden mit Ihrem internen Stundensatz in Euro um und stellen Sie den Betrag den monatlichen Kosten des Werkzeugs gegenüber.</li>
+<li>Verteilen Sie die Kosten der Einrichtung auf die Monate, in denen Sie das Werkzeug nutzen wollen, und rechnen Sie sie mit ein.</li>
+</ol>
 <p>Die Kosten sind ein häufiger Grund, KI nicht einzusetzen, aber nicht der häufigste. Laut Destatis (Pressemitteilung vom 24. November 2026) nannten 36 % der Unternehmen ohne KI hohe Kosten als Grund, dagegen 65 % fehlendes Wissen, 61 % Bedenken beim Datenschutz und 60 % unklare rechtliche Folgen.</p>
 
 <h2>Wie starte ich die erste KI-Automatisierung ohne unnötiges Risiko?</h2>
@@ -135,6 +152,9 @@ written_on: 15.12.2026
 <li>Datenschutzkonferenz (DSK): Orientierungshilfe Künstliche Intelligenz und Datenschutz, Version 1.0, 06.05.2024, https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf, geprüft am 15.12.2026</li>
 <li>OpenAI: Enterprise privacy, aktualisiert am 08.01.2026, https://openai.com/enterprise-privacy/, geprüft am 15.12.2026</li>
 <li>OpenAI: ChatGPT Plans and Pricing, https://chatgpt.com/pricing/, geprüft am 15.12.2026</li>
+<li>Microsoft: Microsoft 365 Copilot, Preise, https://www.microsoft.com/de-de/microsoft-365-copilot/pricing?market=de, geprüft am 15.12.2026 (abgerufene Fassung der Seite vom 14.10.2026)</li>
+<li>Zapier: Pricing, aktualisiert am 15.12.2026, https://zapier.com/pricing, geprüft am 15.12.2026</li>
+<li>Mango Studio: Projektdaten Berlin Bikelife (Büro-Assistent), Dezember 2026</li>
 </ul>
 
 ---FAQ---

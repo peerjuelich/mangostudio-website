@@ -2,7 +2,7 @@
 name: Wie werde ich in meiner Stadt bei Google gefunden?
 slug: in-meiner-stadt-bei-google-gefunden-werden
 category: Google & SEO
-seo_title: In meiner Stadt bei Google gefunden werden
+seo_title: Lokales SEO: In Ihrer Stadt bei Google gefunden werden
 meta_description: Google ordnet lokale Treffer nach Relevanz, Entfernung und Bekanntheit. So richten Sie Profil, Einzugsgebiet und Website für Stadt und Nachbarorte ein.
 answer: Google ordnet lokale Treffer laut seiner Unternehmensprofil-Hilfe (Stand Dezember 2026) nach Relevanz, Entfernung und Bekanntheit, und ein besseres lokales Ranking lässt sich nicht kaufen. Sie werden in Ihrer Stadt gefunden, wenn Ihr Google-Unternehmensprofil die Regeln einhält, Ihre Website Leistung und Ort klar nennt und für Nachbarorte Seiten mit Aufträgen aus diesen Orten statt kopierter Stadtseiten bestehen. Betriebe, die zu ihren Kunden fahren, blenden die Adresse aus und legen ein Einzugsgebiet von höchstens 20 Gebieten fest.
 answer_word: gefunden

@@ -6,7 +6,7 @@ seo_title: Wie viele Google-Bewertungen braucht ein Unternehmen?
 meta_description: Google nennt keine Mindestzahl an Bewertungen. Ihr Ziel ergibt sich aus der Konkurrenz in Stadt und Branche. So ermitteln Sie es und bitten regelkonform.
 answer: Eine feste Zahl gibt es nicht, denn Google veröffentlicht keine Mindestzahl an Bewertungen und nennt Anzahl und Bewertung nur als einen Teil der Bekanntheit eines Unternehmens (Stand Dezember 2026). In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) hatte der Immobilienmakler, den ChatGPT zuerst nannte, im Mittel 150 Google-Bewertungen, je nach Stadt zwischen rund 88 und 1.360. Ihr eigenes Ziel ergibt sich aus den Profilen der stärksten Mitbewerber in Ihrer Stadt und Branche.
 answer_word: Bewertungen
-reading_time: 13
+reading_time: 15
 offer_page: /umsetzung
 written_on: 15.12.2026
 ---
@@ -17,6 +17,7 @@ written_on: 15.12.2026
 <tr><td>Gibt es eine Mindestzahl?</td><td>Nein, Google nennt keine. Laut Google zählen Anzahl der Rezensionen und positive Bewertungen zur Bekanntheit eines Unternehmens (Stand Dezember 2026)</td></tr>
 <tr><td>Was hatten die zuerst genannten Makler?</td><td>4,9 bis 5,0 Sterne und mindestens 104 Bewertungen, im Mittel 150 (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
 <tr><td>Wie finde ich mein Ziel?</td><td>Die stärksten Profile in Ihrer Stadt und Branche auf Google Maps vergleichen</td></tr>
+<tr><td>Wie viele neue Bewertungen pro Tag?</td><td>Kein belegter Wert, auch Google nennt keinen (Stand Dezember 2026). Ihr Tempo ergibt sich aus Ihren Kunden und dem Zuwachs der Mitbewerber</td></tr>
 <tr><td>Wie bitte ich um Bewertungen?</td><td>Mit dem Link oder QR-Code aus dem Unternehmensprofil (Google, Stand Dezember 2026)</td></tr>
 <tr><td>Was ist verboten?</td><td>Anreize für Bewertungen, gezielt nur zufriedene Kunden fragen, Druck vor Ort, Bewertungen mit Interessenkonflikt (Google, Stand Dezember 2026)</td></tr>
 <tr><td>Was sagt das Gesetz?</td><td>Gefälschte oder in Auftrag gegebene Verbraucherbewertungen zur Verkaufsförderung sind nach dem UWG gegenüber Verbrauchern stets unzulässig (Stand Dezember 2026)</td></tr>
@@ -61,6 +62,19 @@ written_on: 15.12.2026
 <p>Prüfen Sie die Suche auch mit zwei oder drei anderen Formulierungen und für die Stadtteile, in denen Sie arbeiten. Bei manchen Leistungen stehen je nach Formulierung andere Anbieter oben, und Ihr Ziel sollte sich an den Profilen orientieren, die bei den Suchanfragen Ihrer Kunden erscheinen.</p>
 <p>Die Durchschnittsnote verdient denselben Blick wie die Anzahl. Liegen alle Mitbewerber nahe an fünf Sternen, fällt ein Profil mit deutlich niedrigerer Note auch mit vielen Bewertungen auf. Das Datum der neuesten Bewertung zeigt Ihnen, ob bei der Konkurrenz laufend neue Rezensionen eingehen oder ob ein Profil seit Monaten ruht.</p>
 
+<h2>Wie viele neue Bewertungen pro Monat sollte ich anstreben?</h2>
+<p>Ein festes Tempo für neue Bewertungen nennt Google nicht. Weder die Hilfeseite zum lokalen Ranking noch die Seite „Tipps für mehr Rezensionen“ noch die Richtlinie für Beiträge auf Google Maps geben eine Zahl pro Tag, Woche oder Monat an (alle Stand Dezember 2026). Auch die KI-Empfehlungsstudie 2026 (Oktober 2026) hat nur die Gesamtzahl der Bewertungen erfasst und nicht, wie schnell sie hinzukamen.</p>
+<p>Ein Richtwert wie „ein bis zwei neue Bewertungen pro Tag“ hat keine belegte Quelle. Die KI-Übersicht von Google nannte diese Zahl bei einer Abfrage der Frage „Wie viele Google-Bewertungen braucht mein Unternehmen?“ am 15.12.2026, eine Primärquelle dafür haben wir bei der Recherche am selben Tag nicht gefunden. Für die meisten kleinen Betriebe wäre ein solcher Wert schon deshalb kein sinnvolles Ziel, weil jede Bewertung einen Kunden braucht, der Ihre Leistung genutzt hat.</p>
+<p>Ein starres Tagesziel kann sogar gegen die Regeln von Google arbeiten. Laut der Richtlinie für Beiträge auf Google Maps (Stand Dezember 2026) werden Inhalte entfernt, die ungewöhnliche Mengen oder Muster von Rezensionen aufweisen und auf einen Manipulationsversuch hindeuten. Dieselbe Richtlinie verbietet, Mitarbeitende anzuweisen, von Kunden eine bestimmte Anzahl von Rezensionen zu erbitten.</p>
+<p>Ihr passendes Tempo ergibt sich deshalb aus zwei Werten, die Sie selbst ermitteln können: dem Zuwachs bei Ihren Mitbewerbern und der Zahl Ihrer eigenen Kunden. Die folgende Tabelle zeigt, wo Sie jeden Wert finden.</p>
+<table><thead><tr><th>Wert</th><th>Wo Sie ihn finden</th><th>Wozu er dient</th></tr></thead><tbody>
+<tr><td>Neue Bewertungen der fünf stärksten Mitbewerber in den letzten drei Monaten</td><td>Google Maps, Rezensionen nach „Neueste“ sortiert und gezählt</td><td>Zeigt, wie schnell die Profile wachsen, an denen Kunden Sie messen</td></tr>
+<tr><td>Ihre abgeschlossenen Aufträge oder Kunden pro Monat</td><td>Rechnungen, Kassensystem oder Terminkalender</td><td>Obergrenze, denn mehr Kundenbewertungen als Kunden kann es nicht geben</td></tr>
+<tr><td>Anteil Ihrer Kunden, die nach einer Bitte bewerten</td><td>Versendete Links eines Monats gegen neue Bewertungen vier Wochen später</td><td>Rechnet Ihre Kundenzahl in erwartbare Bewertungen um</td></tr>
+<tr><td>Lücke zum Median Ihrer Mitbewerber</td><td>Schritt 6 der Anleitung oben</td><td>Zeigt, wie viele Bewertungen Ihnen insgesamt fehlen</td></tr>
+</tbody></table>
+<p>Aus diesen Werten ergibt sich eine einfache Rechnung. Teilen Sie die Lücke zum Median durch die Zahl der Monate, in denen Sie aufholen möchten, und vergleichen Sie das Ergebnis mit Ihren Kunden pro Monat mal Ihrem Anteil an Bewertenden. Liegt der nötige Zuwachs darüber, verlängern Sie den Zeitraum, statt mehr Druck auf Kunden auszuüben oder Bewertungen zu sammeln, die gegen die Regeln verstoßen.</p>
+
 <h2>Wie bitte ich Kunden um eine Google-Bewertung?</h2>
 <p>Google stellt für Bewertungsanfragen einen eigenen Link und einen QR-Code bereit. Laut der Hilfeseite <a href="https://support.google.com/business/answer/16816815?hl=de">„Link oder QR-Code zum Anfordern von Rezensionen erstellen“</a> (Stand Dezember 2026) erhalten Sie beides direkt in Ihrem Unternehmensprofil:</p>
 <ol>
@@ -104,6 +118,8 @@ written_on: 15.12.2026
 <h2>Häufige Fragen</h2>
 <h3>Reichen ein paar Dutzend Google-Bewertungen für ein kleines Unternehmen?</h3>
 <p>Das hängt von Ihrer Stadt und Ihrer Branche ab, denn Google nennt keine Mindestzahl (Stand Dezember 2026). Vergleichen Sie Ihr Profil mit den ersten fünf Anbietern Ihrer Leistung in Google Maps und nehmen Sie deren mittlere Bewertungszahl als Ziel. In einer kleinen Stadt kann diese Zahl vorne liegen, in einer Großstadt dagegen deutlich darunter.</p>
+<h3>Brauche ich jeden Tag neue Google-Bewertungen?</h3>
+<p>Nein, ein tägliches Ziel nennt Google weder in seiner Hilfe noch in der Richtlinie für Beiträge auf Maps (Stand Dezember 2026), und eine Primärquelle für Werte wie „ein bis zwei pro Tag“ haben wir am 15.12.2026 nicht gefunden. Laut Google werden ungewöhnliche Mengen oder Muster von Rezensionen entfernt. Bitten Sie lieber jeden Kunden zum selben Zeitpunkt, dann wächst die Zahl im Takt Ihrer Aufträge.</p>
 <h3>Darf ich Kunden für eine Bewertung einen Rabatt geben?</h3>
 <p>Nein, Google verbietet in seiner Richtlinie für Beiträge auf Maps (Stand Dezember 2026) Anreize wie Zahlungen, Rabatte, kostenlose Produkte oder Dienstleistungen für eine Bewertung. Das gilt auch dann, wenn Sie keine bestimmte Note verlangen. Solche Bewertungen werden laut Google entfernt.</p>
 <h3>Darf ich nur zufriedene Kunden um eine Bewertung bitten?</h3>
@@ -118,6 +134,7 @@ written_on: 15.12.2026
 <ul>
 <li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
 <li>Google Unternehmensprofil-Hilfe: Ranking in lokalen Suchergebnissen auf Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
+<li>Google-Suche (google.de, abgemeldet, ohne Standort), KI-Übersicht zur Frage „Wie viele Google-Bewertungen braucht mein Unternehmen?“, abgefragt am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Link oder QR-Code zum Anfordern von Rezensionen erstellen, https://support.google.com/business/answer/16816815?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Tipps für mehr Rezensionen, https://support.google.com/business/answer/3474122?hl=de, geprüft am 15.12.2026</li>
 <li>Google Maps, Richtlinie für nutzergenerierte Inhalte: Verbotene und eingeschränkt zulässige Inhalte, https://support.google.com/contributionpolicy/answer/7400114?hl=de, geprüft am 15.12.2026</li>
@@ -129,6 +146,8 @@ written_on: 15.12.2026
 ---FAQ---
 Q: Reichen ein paar Dutzend Google-Bewertungen für ein kleines Unternehmen?
 A: Das hängt von Ihrer Stadt und Ihrer Branche ab, denn Google nennt keine Mindestzahl (Stand Dezember 2026). Vergleichen Sie Ihr Profil mit den ersten fünf Anbietern Ihrer Leistung in Google Maps und nehmen Sie deren mittlere Bewertungszahl als Ziel. In einer kleinen Stadt kann diese Zahl vorne liegen, in einer Großstadt dagegen deutlich darunter.
+Q: Brauche ich jeden Tag neue Google-Bewertungen?
+A: Nein, ein tägliches Ziel nennt Google weder in seiner Hilfe noch in der Richtlinie für Beiträge auf Maps (Stand Dezember 2026), und eine Primärquelle für Werte wie „ein bis zwei pro Tag“ haben wir am 15.12.2026 nicht gefunden. Laut Google werden ungewöhnliche Mengen oder Muster von Rezensionen entfernt. Bitten Sie lieber jeden Kunden zum selben Zeitpunkt, dann wächst die Zahl im Takt Ihrer Aufträge.
 Q: Darf ich Kunden für eine Bewertung einen Rabatt geben?
 A: Nein, Google verbietet in seiner Richtlinie für Beiträge auf Maps (Stand Dezember 2026) Anreize wie Zahlungen, Rabatte, kostenlose Produkte oder Dienstleistungen für eine Bewertung. Das gilt auch dann, wenn Sie keine bestimmte Note verlangen. Solche Bewertungen werden laut Google entfernt.
 Q: Darf ich nur zufriedene Kunden um eine Bewertung bitten?

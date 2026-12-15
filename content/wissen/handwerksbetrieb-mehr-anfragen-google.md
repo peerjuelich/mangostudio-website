@@ -2,11 +2,11 @@
 name: Wie bekommt mein Handwerksbetrieb mehr Anfragen über Google?
 slug: handwerksbetrieb-mehr-anfragen-google
 category: Branchen
-seo_title: Handwerker: mehr Anfragen über Google | Mango Studio
+seo_title: SEO für Handwerker: mehr Anfragen über Google
 meta_description: Mehr Google-Anfragen für Handwerksbetriebe: Profil mit Einzugsgebiet nach Googles Regeln, eine Referenzseite pro Leistung und laufend neue Bewertungen.
-answer: Ein Handwerksbetrieb bekommt mehr Anfragen über Google, wenn sein Unternehmensprofil mit einem korrekten Einzugsgebiet eingerichtet ist (laut Googles Hilfeseite höchstens 20 Gebiete, Stand Dezember 2026), jede Leistung eine eigene Seite mit Referenzen aus abgeschlossenen Aufträgen hat und regelmäßig neue Bewertungen dazukommen. Viele fast gleiche Stadtseiten helfen dagegen nicht, denn Google führt solche Seiten in seinen Spam-Richtlinien als Brückenseiten.
+answer: Ein Handwerksbetrieb bekommt mehr Anfragen über Google, wenn sein Unternehmensprofil mit einem korrekten Einzugsgebiet eingerichtet ist (laut Googles Hilfeseite höchstens 20 Gebiete, Stand Dezember 2026), jede Leistung eine eigene Seite mit Referenzen aus abgeschlossenen Aufträgen und nachprüfbaren Angaben wie dem Meistertitel hat und regelmäßig neue Bewertungen dazukommen. Viele fast gleiche Stadtseiten helfen dagegen nicht, denn Google führt solche Seiten in seinen Spam-Richtlinien als Brückenseiten.
 answer_word: Anfragen
-reading_time: 12
+reading_time: 16
 offer_page: /kostenloser-check
 written_on: 15.12.2026
 ---
@@ -21,6 +21,7 @@ written_on: 15.12.2026
 <tr><td>Leistungen im Profil</td><td>Jede Leistung eintragen, die Sie anbieten, mit kurzer Beschreibung</td><td>Relevanz entscheidet mit darüber, ob Ihr Profil zur Suche passt</td></tr>
 <tr><td>Website</td><td>Eine Seite pro Art von Auftrag, gefüllt mit Referenzen, Fotos und Ablauf</td><td>Viele fast gleiche Seiten für einzelne Städte gelten als Brückenseiten und verstoßen gegen die Spam-Richtlinien</td></tr>
 <tr><td>Bewertungen</td><td>Jeden Kunden nach dem Auftrag mit Link oder QR-Code um eine Bewertung bitten</td><td>Keine Rabatte oder Geschenke für Bewertungen, keine Bitte gezielt an zufriedene Kunden</td></tr>
+<tr><td>Vertrauenssignale und Portale</td><td>Meistertitel und Eintrag in die Handwerksrolle sichtbar machen, Portale wie MyHammer nur als Ergänzung nutzen</td><td>Angaben zu Titel, Status und Mitgliedschaften müssen stimmen (§ 51 HwO, § 5 UWG); Portale berechnen teils Gebühren je Kundenkontakt</td></tr>
 <tr><td>Antwort auf Anfragen</td><td>Anrufe und Nachrichten schnell beantworten</td><td>Eine Anfrage, die liegen bleibt, bringt keinen Auftrag, egal wie gut das Profil ist</td></tr>
 </tbody>
 </table>
@@ -56,7 +57,7 @@ written_on: 15.12.2026
 <li>Hinterlegen Sie Telefonnummer und Website sowie die Zeiten, zu denen Sie erreichbar sind.</li>
 </ol>
 
-<h2>Welche Fehler im Profil kosten Handwerker Anfragen?</h2>
+<h3>Welche Fehler im Profil kosten Handwerker Anfragen?</h3>
 <p>Ein typischer Fehler ist ein aufgeblähter Name. In Googles Richtlinien für die Darstellung von Unternehmen steht (geprüft im Dezember 2026): „Es ist nicht erlaubt, dem Namen eines Unternehmens unnötige Informationen hinzuzufügen.“ Ausdrücklich genannt werden Standortinformationen und Angaben zu Dienstleistungen. Ein Name wie „Müller Haustechnik Heizung Sanitär Notdienst Hamburg“ verstößt gegen diese Regel, auch wenn er auf den ersten Blick mehr Suchbegriffe abdeckt.</p>
 <p>Ein weiterer Fehler sind Adressen, an denen der Betrieb nicht arbeitet. Laut denselben Google-Richtlinien sind Postfächer an entfernten Orten nicht zulässig, und eine nur angemietete Postanschrift, an der das Unternehmen nicht tätig ist, kommt für ein Unternehmensprofil nicht in Frage. Wer in einer größeren Nachbarstadt sichtbar sein will, erreicht das über ein ehrliches Einzugsgebiet und gute Seiten, nicht über ein virtuelles Büro.</p>
 <p>Ebenso problematisch sind mehrere Profile für denselben Standort. Google schreibt in seinen Richtlinien, dass Unternehmen ohne festen Standort ein Profil für die Zentrale anlegen und dort das Einzugsgebiet festlegen sollen. Ein zweites Profil für dieselbe Werkstatt, nur um in einem weiteren Ort aufzutauchen, verstößt gegen die Regel, nicht mehr als ein Profil pro Standort zu erstellen.</p>
@@ -108,6 +109,42 @@ written_on: 15.12.2026
 </ol>
 <p>Wie viele Bewertungen in Ihrem Gewerk und Ort üblich sind und wie Sie die Bitte formulieren, steht ausführlich im Artikel <a href="/wissen/mehr-google-bewertungen">Wie bekomme ich mehr Google-Bewertungen?</a></p>
 
+<h2>Was bringen Meistertitel, Innung und Portale wie MyHammer für mehr Anfragen?</h2>
+<p>Bevor jemand einen Handwerker ins Haus lässt, sucht er nach Belegen dafür, dass der Betrieb sein Fach beherrscht. Für zulassungspflichtige Handwerke gibt das Gesetz dafür einen festen Rahmen vor. Nach § 1 Abs. 1 der Handwerksordnung (HwO) darf ein zulassungspflichtiges Handwerk, also eines der in Anlage A der HwO aufgeführten Gewerke, nur selbstständig betreiben, wer in die Handwerksrolle bei der Handwerkskammer eingetragen ist. Den Titel „Meister“ oder „Meisterin“ in Verbindung mit einem zulassungspflichtigen Handwerk darf nach § 51 HwO nur führen, wer die Meisterprüfung in diesem Handwerk bestanden hat.</p>
+<p>Solche Angaben sind für Kunden und für KI-Antworten nachprüfbare Fakten, deshalb gehören sie auf die Website und in die Beschreibung des Unternehmensprofils. Sie müssen aber stimmen. § 5 Abs. 2 Nr. 3 des Gesetzes gegen den unlauteren Wettbewerb (UWG) verbietet irreführende Angaben über Befähigung, Status, Zulassung, Mitgliedschaften und Auszeichnungen eines Unternehmens. Bezeichnungen wie „Meisterbetrieb“, „Innungsfachbetrieb“ oder „zertifizierter Fachbetrieb“ verwenden Sie deshalb nur, wenn sie für Ihren Betrieb zutreffen. Wer einen geschützten Titel nach § 51 HwO ohne Berechtigung führt, begeht nach § 117 HwO (Stand Dezember 2026) eine Ordnungswidrigkeit, die mit einer Geldbuße von bis zu 5.000 Euro geahndet werden kann. Was eine bestimmte Formulierung für Ihren Betrieb bedeutet, klärt im Einzelfall Ihre Handwerkskammer.</p>
+<table>
+<thead>
+<tr><th>Vertrauenssignal</th><th>Wo Sie es zeigen</th><th>Was dafür gilt</th></tr>
+</thead>
+<tbody>
+<tr><td>Eintrag in die Handwerksrolle</td><td>Über-uns-Seite, zum Beispiel mit der zuständigen Handwerkskammer</td><td>Voraussetzung für ein zulassungspflichtiges Handwerk nach § 1 HwO</td></tr>
+<tr><td>Meistertitel</td><td>Teamseite, Referenzseiten, Beschreibung im Unternehmensprofil</td><td>Nur nach bestandener Meisterprüfung im jeweiligen Handwerk (§ 51 HwO)</td></tr>
+<tr><td>Innungsmitgliedschaft, Zertifikate, Herstellerschulungen</td><td>Über-uns-Seite und die Leistungsseite, zu der die Schulung passt</td><td>Nur wenn zutreffend, sonst irreführend nach § 5 Abs. 2 Nr. 3 UWG</td></tr>
+<tr><td>Bewertungen auf Portalen</td><td>Portalprofil mit Link zu Ihrer Website</td><td>Name, Adresse und Telefonnummer gleich wie im Google-Profil</td></tr>
+</tbody>
+</table>
+<p>Neben Google vermitteln Portale Aufträge an Handwerksbetriebe. Ihre Bedingungen unterscheiden sich deutlich, wie die Seiten der Anbieter am 15.12.2026 zeigten:</p>
+<table>
+<thead>
+<tr><th>Portal</th><th>Kosten laut Anbieterseite (geprüft am 15.12.2026)</th><th>Was dort passiert</th></tr>
+</thead>
+<tbody>
+<tr><td>MyHammer</td><td>Registrierung kostenlos; eine Gebühr fällt an, wenn ein Kunde Sie kontaktiert, die Höhe nennt die Seite nicht</td><td>Kunden stellen Aufträge ein, Betriebe melden sich; die Seite nannte 97.386 Handwerker und 1.238.166 Bewertungen</td></tr>
+<tr><td>CHECK24 Profis</td><td>Keine Anmeldegebühr; bei einzelnen Dienstleistungen Gebühren für die Vermittlung von Kundenkontakten</td><td>Anfragen unter anderem aus dem Bereich Handwerk und Garten</td></tr>
+<tr><td>Blauarbeit</td><td>Premium-Mitgliedschaft 99 Euro im Monat im Jahrespaket oder 149 Euro im Monatspaket, eine kostenlose Mitgliedschaft nennt die Seite nicht</td><td>Kunden schreiben Aufträge aus</td></tr>
+<tr><td>Gelbe Seiten und Das Örtliche</td><td>Kostenfreier Eintrag beziehungsweise kostenfreies Firmenprofil</td><td>Verzeichniseintrag mit Kontaktdaten und Leistungen</td></tr>
+</tbody>
+</table>
+<p>Ein Portal kann Anfragen bringen, solange Ihre eigene Website noch wenig gefunden wird. Jede Anfrage kostet dort aber je nach Portal Geld, und der Kunde vergleicht Sie auf derselben Seite mit anderen Betrieben. Anfragen über das eigene Unternehmensprofil und die eigene Website kosten keine Vermittlungsgebühr. Für KI-Antworten bleibt die eigene Website die wichtigere Quelle: In der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten bei ChatGPT 61 % der zitierten Quellen von den Websites der Anbieter und 16 % aus Verzeichnissen und Karteneinträgen, bei Googles KI-Antworten waren es 51 % und 3 %. Ein Portalprofil ist damit eine sinnvolle Ergänzung, ersetzt aber weder Website noch Google-Profil.</p>
+<p>So prüfen Sie Vertrauenssignale und Portale selbst:</p>
+<ol>
+<li>Klären Sie, ob Ihr Gewerk in Anlage A der HwO steht, und halten Sie die Angaben zu Ihrem Eintrag in die Handwerksrolle bereit.</li>
+<li>Nennen Sie auf der Teamseite, wer den Meistertitel in welchem Handwerk führt, und verweisen Sie auf den Referenzseiten darauf.</li>
+<li>Streichen Sie jede Mitgliedschaft und jedes Siegel, das Sie nicht belegen können.</li>
+<li>Rechnen Sie für jedes Portal, das Sie nutzen, die Kosten des letzten Jahres durch die Zahl der Aufträge, die daraus entstanden sind. So sehen Sie, was ein Auftrag über das Portal gekostet hat.</li>
+<li>Gleichen Sie Name, Adresse und Telefonnummer in allen Portalprofilen mit Ihrem Google-Profil ab und verlinken Sie überall Ihre Website.</li>
+</ol>
+
 <h2>Spielt ChatGPT für Handwerksbetriebe schon eine Rolle?</h2>
 <p>Neben der klassischen Suche beantworten heute ChatGPT und die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den Google-Ergebnissen Fragen nach Handwerkern. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a>, erhoben am 15. und 20. Oktober 2026, nannte die KI in 174 von 182 Antworten konkrete Betriebe, wenn nach einem Anbieter gefragt wurde. Wer also „Welcher Dachdecker in Hannover repariert Sturmschäden?“ fragt, bekommt in der Regel Namen.</p>
 <p>Woher die KI diese Namen nimmt, zeigt die KI-Empfehlungsstudie 2026 mit Daten vom Oktober 2026: Die eigene Website des Anbieters war bei ChatGPT in 61 % und bei Googles KI-Antworten in 51 % der Fälle die zitierte Quelle. Die Referenzseiten aus dem vorigen Abschnitt sind damit auch das Material, aus dem KI-Antworten entstehen. Eine Seite, die eine Leistung mit Ort, Ablauf und abgeschlossenen Aufträgen beschreibt, lässt sich leichter zitieren als ein allgemeiner Werbetext.</p>
@@ -123,6 +160,8 @@ written_on: 15.12.2026
 <p>Wenn sich diese Seiten nur im Ortsnamen unterscheiden, ja. Google nennt Seiten, die auf einzelne Regionen oder Städte ausgerichtet sind und alle zum selben Ziel führen, in seinen Spam-Richtlinien als Beispiel für Brückenseiten. Besser ist eine eigene Seite pro Leistung mit Referenzen und einer Liste der Orte, in denen Sie arbeiten.</p>
 <h3>Darf ich Kunden einen Rabatt geben, wenn sie mich bewerten?</h3>
 <p>Nein. Googles Richtlinien verbieten Anreize wie Zahlungen, Rabatte oder kostenlose Leistungen für eine Rezension. Erlaubt ist, jeden Kunden nach dem Auftrag mit einem Link oder QR-Code um eine Bewertung zu bitten.</p>
+<h3>Lohnen sich Portale wie MyHammer oder CHECK24 Profis für meinen Betrieb?</h3>
+<p>Das zeigt die Rechnung aus Kosten und gewonnenen Aufträgen. Beide Portale verlangen laut ihren Anbieterseiten (geprüft am 15.12.2026) keine Anmeldegebühr, berechnen aber Gebühren für vermittelte Kundenkontakte. Teilen Sie die Kosten eines Jahres durch die Zahl der Aufträge, die daraus entstanden sind, und vergleichen Sie das Ergebnis mit Ihrem Gewinn je Auftrag.</p>
 <h3>Kann ich mir einen besseren Platz in der Google-Kartensuche kaufen?</h3>
 <p>Nein. Google schreibt auf seiner Hilfeseite zum lokalen Ranking, dass ein besseres Ranking nicht eingefordert werden kann, auch nicht gegen Bezahlung. Was Sie beeinflussen können, sind vollständige Angaben im Profil, passende Seiten und Ihre Bewertungen.</p>
 
@@ -139,6 +178,15 @@ written_on: 15.12.2026
 <li>Google Maps: Verbotene und eingeschränkte Inhalte (Richtlinien für nutzergenerierte Inhalte), https://support.google.com/contributionpolicy/answer/7400114?hl=de, geprüft am 15.12.2026</li>
 <li>Google Search Central: Spamrichtlinien für die Google Websuche, https://developers.google.com/search/docs/essentials/spam-policies?hl=de, geprüft am 15.12.2026</li>
 <li>Google Search Central: Hilfreiche, zuverlässige Inhalte erstellen, bei denen die Nutzer im Vordergrund stehen, https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de, geprüft am 15.12.2026</li>
+<li>Handwerksordnung (HwO), § 1, https://www.gesetze-im-internet.de/hwo/__1.html, geprüft am 15.12.2026</li>
+<li>Handwerksordnung (HwO), § 51, https://www.gesetze-im-internet.de/hwo/__51.html, geprüft am 15.12.2026</li>
+<li>Handwerksordnung (HwO), § 117, https://www.gesetze-im-internet.de/hwo/__117.html, geprüft am 15.12.2026</li>
+<li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 5, https://www.gesetze-im-internet.de/uwg_2004/__5.html, geprüft am 15.12.2026</li>
+<li>MyHammer, Registrierung für Auftragnehmer, https://www.my-hammer.de/auftragnehmer/registrieren, geprüft am 15.12.2026</li>
+<li>CHECK24 Profis, Informationen für Unternehmen, https://experts.profis.check24.de/portal/cs/unternehmen/, geprüft am 15.12.2026</li>
+<li>Blauarbeit, Mitgliedschaften, https://www.blauarbeit.de/unsere-mitgliedschaften, geprüft am 15.12.2026</li>
+<li>Gelbe Seiten, Eintragsservice, https://www.gelbeseiten.de/eintragsservice, geprüft am 15.12.2026</li>
+<li>Das Örtliche, Eintragsservice, https://www.dasoertliche.de/eintragsservice/, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---
@@ -153,6 +201,9 @@ A: Wenn sich diese Seiten nur im Ortsnamen unterscheiden, ja. Google nennt Seite
 
 Q: Darf ich Kunden einen Rabatt geben, wenn sie mich bewerten?
 A: Nein. Googles Richtlinien verbieten Anreize wie Zahlungen, Rabatte oder kostenlose Leistungen für eine Rezension. Erlaubt ist, jeden Kunden nach dem Auftrag mit einem Link oder QR-Code um eine Bewertung zu bitten.
+
+Q: Lohnen sich Portale wie MyHammer oder CHECK24 Profis für meinen Betrieb?
+A: Das zeigt die Rechnung aus Kosten und gewonnenen Aufträgen. Beide Portale verlangen laut ihren Anbieterseiten (geprüft am 15.12.2026) keine Anmeldegebühr, berechnen aber Gebühren für vermittelte Kundenkontakte. Teilen Sie die Kosten eines Jahres durch die Zahl der Aufträge, die daraus entstanden sind, und vergleichen Sie das Ergebnis mit Ihrem Gewinn je Auftrag.
 
 Q: Kann ich mir einen besseren Platz in der Google-Kartensuche kaufen?
 A: Nein. Google schreibt auf seiner Hilfeseite zum lokalen Ranking, dass ein besseres Ranking nicht eingefordert werden kann, auch nicht gegen Bezahlung. Was Sie beeinflussen können, sind vollständige Angaben im Profil, passende Seiten und Ihre Bewertungen.

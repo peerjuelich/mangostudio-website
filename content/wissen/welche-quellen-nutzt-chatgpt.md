@@ -6,18 +6,20 @@ seo_title: Welche Quellen nutzt ChatGPT für Empfehlungen?
 meta_description: ChatGPT stützt Anbieterempfehlungen vor allem auf die Website des Anbieters und auf Kartenlisten. Was OpenAI dazu dokumentiert und was Sie prüfen können.
 answer: Laut der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der eigenen Website des Anbieters und 16 % aus Verzeichnissen und Kartenlisten. ChatGPT sucht dafür über Suchanbieter von Drittfirmen und erfasst Websites für die Suche mit dem Crawler OAI-SearchBot, so beschreibt es OpenAI im Dezember 2026.
 answer_word: Quellen
-reading_time: 12
+reading_time: 15
 offer_page: /sichtbarkeits-analyse
 written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Wenn ChatGPT einen Anbieter empfiehlt, stützt es sich häufig auf Seiten aus dem Web, die es über eine Websuche findet und in der Antwort als Quelle verlinkt. Die Zahlen in dieser Übersicht stammen aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026), die 932 KI-Antworten auf deutsche Fragen ausgewertet hat, die Angaben zur Technik stammen von OpenAI selbst.</p>
+<p>Wenn ChatGPT einen Anbieter empfiehlt, stützt es sich häufig auf Seiten aus dem Web, die es über eine Websuche findet und in der Antwort als Quelle verlinkt. Die Zahlen in dieser Übersicht stammen aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026), die 932 KI-Antworten auf deutsche Fragen ausgewertet hat, die Angaben zur Technik stammen von OpenAI selbst, ergänzt um Auswertungen von BrightLocal und eine Ankündigung von Microsoft.</p>
 <table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
 <tr><td>Welche Quelle zitiert ChatGPT am häufigsten?</td><td>Die eigene Website des Anbieters mit 61 % der Quellen (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
 <tr><td>Welche Quelle folgt danach?</td><td>Verzeichnisse und Kartenlisten mit 16 % (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
 <tr><td>Was zählt bei Anbietern vor Ort?</td><td>Alle 17 Agenturen aus kartenbasierten Antworten zeigten eine vollständige Straßenadresse in der Stadt (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
 <tr><td>Wie sucht ChatGPT?</td><td>Über Suchanbieter von Drittfirmen, an die es umformulierte Suchanfragen schickt (OpenAI Hilfe, Stand Dezember 2026)</td></tr>
+<tr><td>Welche Daten kommen bei Firmen vor Ort dazu?</td><td>Unternehmenseinträge von Drittanbietern (OpenAI Hilfe, Stand Dezember 2026), in den USA, Großbritannien und Australien vor allem Yelp mit 80 % der lokalen Antworten (BrightLocal, 26.08.2026)</td></tr>
+<tr><td>Nutzt ChatGPT Bing?</td><td>OpenAI nennt seine Suchanbieter nicht (Stand Dezember 2026), Microsoft kündigte Bing im Mai 2023 als Standardsuche in ChatGPT an</td></tr>
 <tr><td>Welcher Crawler entscheidet über die Suche?</td><td>OAI-SearchBot, wer ihn sperrt, erscheint nicht in den Suchantworten (OpenAI Crawler-Übersicht, Stand Dezember 2026)</td></tr>
 <tr><td>Wie messe ich Besuche aus ChatGPT?</td><td>Verweise tragen den Parameter utm_source=chatgpt.com (OpenAI Publisher-FAQ, Stand Dezember 2026)</td></tr>
 </tbody></table>
@@ -50,6 +52,22 @@ written_on: 15.12.2026
 <p>Zur Herkunft der lokalen Daten gibt OpenAI einen deutlichen Hinweis: ChatGPT kann den Standort laut Hilfeartikel (Stand Dezember 2026) mit vertrauenswürdigen Drittanbietern teilen, die lokale Informationen liefern, etwa Unternehmenseinträge oder Wetterdaten. Welche Anbieter von Unternehmenseinträgen das sind, nennt OpenAI auf dieser Seite nicht.</p>
 <p>Die Beobachtungen aus der KI-Empfehlungsstudie 2026 passen zu dieser Beschreibung. ChatGPT baute laut der KI-Empfehlungsstudie 2026 (Oktober 2026) Antworten nach Anbietern aus Kartenlisten in der Nähe der fragenden Person, und alle 17 Agenturen, die in kartenbasierten Antworten genannt wurden, zeigten eine vollständige Straßenadresse in der jeweiligen Stadt.</p>
 <p>Für ein Unternehmen mit Kunden vor Ort folgt daraus eine einfache Prüfaufgabe: Die Adresse muss in allen Karten- und Verzeichniseinträgen vollständig und gleichlautend stehen. Mehr zu Bewertungen in diesen Einträgen lesen Sie im Beitrag <a href="/wissen/mehr-google-bewertungen">Wie Sie mehr Google-Bewertungen bekommen</a>.</p>
+
+<h2>Welche Quellen nutzt ChatGPT bei Fragen nach Firmen vor Ort?</h2>
+<p>Für Empfehlungen von Betrieben vor Ort kommen bei ChatGPT mehrere Arten von Daten zusammen. Die folgende Tabelle trennt, was OpenAI selbst dokumentiert, was die KI-Empfehlungsstudie 2026 bei deutschen Fragen gemessen hat und was Auswertungen von BrightLocal aus den USA, Großbritannien und Australien zeigen.</p>
+<table><thead><tr><th>Quelle</th><th>Was belegt ist</th><th>Beleg</th></tr></thead><tbody>
+<tr><td>Website des Betriebs</td><td>61 % der von ChatGPT zitierten Quellen bei deutschen Fragen, in 800 lokalen Suchen in 20 US-Städten waren es 58 %</td><td>KI-Empfehlungsstudie 2026, Oktober 2026, und BrightLocal, Daten vom November 2024</td></tr>
+<tr><td>Kartenlisten und Verzeichnisse</td><td>16 % der Quellen bei deutschen Fragen, alle 17 in kartenbasierten Antworten genannten Agenturen mit vollständiger Straßenadresse in der Stadt, in den US-Suchen 15 % Verzeichnisse</td><td>KI-Empfehlungsstudie 2026, Oktober 2026, und BrightLocal, Daten vom November 2024</td></tr>
+<tr><td>Unternehmenseinträge von Drittanbietern</td><td>ChatGPT kann den Standort mit vertrauenswürdigen Drittanbietern teilen, die lokale Informationen wie Unternehmenseinträge in der Nähe liefern, in den Apps für iOS und Android kann eine Karte erscheinen, die Anbieter nennt OpenAI nicht</td><td>OpenAI Hilfe zur Websuche, Stand Dezember 2026</td></tr>
+<tr><td>Yelp und ähnliche Plattformen</td><td>Yelp war in 80 % der lokalen ChatGPT-Antworten eine Quelle, danach folgten Tripadvisor mit 10.227 und OpenTable mit 9.147 Zitierungen</td><td>BrightLocal, veröffentlicht am 26.08.2026, 1.355 Standorte in den USA, Großbritannien und Australien</td></tr>
+<tr><td>Google-Unternehmensprofil</td><td>Gehörte nicht zu den häufigsten Quellen von ChatGPT, der Eintrag von Apple dagegen schon, mit 600 Zitierungen</td><td>BrightLocal, veröffentlicht am 26.08.2026</td></tr>
+<tr><td>Bewertungsportale als verlinkte Quelle</td><td>2 % der von ChatGPT zitierten Quellen bei deutschen Fragen</td><td>KI-Empfehlungsstudie 2026, Oktober 2026</td></tr>
+<tr><td>Suchindex von Bing</td><td>OpenAI nennt keinen Suchanbieter, Microsoft kündigte im Mai 2023 Bing als Standardsuche in ChatGPT an, BrightLocal schrieb im Dezember 2024, ChatGPT stütze sich größtenteils auf den Index von Bing</td><td>OpenAI Hilfe, Stand Dezember 2026, Microsoft News Center, 29.05.2023, und BrightLocal, 12.12.2024</td></tr>
+</tbody></table>
+<p>Die Zahlen von BrightLocal stammen aus den USA, aus Großbritannien und aus Australien. Ob Yelp, Tripadvisor oder Apple Karten bei deutschen Fragen eine ähnliche Rolle spielen, hat keine der hier genannten Auswertungen gemessen, denn die KI-Empfehlungsstudie 2026 (Oktober 2026) weist die Quellen nach ihrer Art aus und nicht nach einzelnen Plattformen.</p>
+<p>Yelp ist eine Plattform mit Firmeneinträgen und Bewertungen. Dass Bewertungsportale in der KI-Empfehlungsstudie 2026 (Oktober 2026) nur 2 % der verlinkten Quellen ausmachten und Yelp bei BrightLocal (26.08.2026) in 80 % der Antworten auftauchte, liegt an unterschiedlichen Ländern und an unterschiedlichen Zählweisen, und beide Werte lassen sich deshalb nicht direkt vergleichen.</p>
+<p>Für Ihre Arbeit folgt daraus, dass Sie sich bei ChatGPT nicht allein auf das Google-Unternehmensprofil verlassen sollten. Laut der Auswertung von BrightLocal (26.08.2026) war das Profil für die KI-Übersicht und den KI-Modus von Google die meistzitierte Quelle, für ChatGPT dagegen nicht. Einträge in Apple Karten, in Bing Maps und auf den Plattformen Ihrer Branche gehören deshalb mit auf die Liste der Einträge, die Sie regelmäßig pflegen.</p>
+<p>Zur Rolle von Bing gibt es heute keine Aussage von OpenAI. Die Hilfeseite zur Websuche spricht im Dezember 2026 nur von Suchanbietern von Drittfirmen, ohne einen Namen zu nennen. Die Ankündigung von Microsoft stammt aus dem Mai 2023, also aus der Zeit vor der heutigen ChatGPT-Suche, die OpenAI am 31.10.2024 vorstellte.</p>
 
 <h2>Wie erlaube ich ChatGPT, meine Website zu lesen?</h2>
 <p>Ob ChatGPT eine Website in seinen Suchantworten zeigen darf, steuert der Betreiber über die Datei robots.txt. Die <a href="/glossar/robots-txt">robots.txt</a> ist eine kleine Textdatei im Hauptverzeichnis der Domain, in der Sie festlegen, welche Programme Ihre Seiten lesen dürfen. Nach dem Standard <a href="https://www.rfc-editor.org/rfc/rfc9309.html">RFC 9309 vom September 2022</a> liegt sie immer unter der Adresse /robots.txt Ihrer Domain.</p>
@@ -101,6 +119,7 @@ written_on: 15.12.2026
 <p>Diese Schritte können Sie ohne Agentur erledigen:</p>
 <ol>
 <li>Prüfen Sie Ihr Google-Unternehmensprofil und Ihre Einträge in den gängigen Kartendiensten auf eine vollständige Straßenadresse, die richtige Kategorie und aktuelle Öffnungszeiten.</li>
+<li>Beanspruchen Sie Ihren Eintrag in Apple Karten über Apple Business und in Bing Maps über Bing Places for Business, so beschreiben es Apple und Microsoft auf ihren Seiten (abgerufen im Dezember 2026), und prüfen Sie, ob Ihre Firma auf Yelp und den Bewertungsplattformen Ihrer Branche mit derselben Adresse steht.</li>
 <li>Suchen Sie Ihren Firmennamen in den Branchenbüchern Ihrer Region und gleichen Sie Name, Adresse und Telefonnummer mit Ihrer Website ab.</li>
 <li>Bitten Sie zufriedene Kunden nach Abschluss eines Auftrags um eine Bewertung im Google-Unternehmensprofil.</li>
 <li>Suchen Sie bei Google nach „beste“ und Ihrer Leistung mit Ihrer Stadt und notieren Sie, welche Bestenlisten und Artikel dort erscheinen.</li>
@@ -111,9 +130,11 @@ written_on: 15.12.2026
 
 <h2>Häufige Fragen</h2>
 <h3>Liest ChatGPT Google-Bewertungen, bevor es einen Anbieter empfiehlt?</h3>
-<p>OpenAI beschreibt nicht, welche Rolle Bewertungen bei der Auswahl spielen. Laut Hilfeartikel (Stand Dezember 2026) kommen lokale Informationen aber unter anderem von Drittanbietern für Unternehmenseinträge. Bei den Immobilienmaklern hatten laut der KI-Empfehlungsstudie 2026 (Oktober 2026) alle zuerst genannten Makler 4,9 bis 5,0 Google-Sterne und mindestens 104 Bewertungen.</p>
+<p>OpenAI beschreibt nicht, welche Rolle Bewertungen bei der Auswahl spielen. Laut Hilfeartikel (Stand Dezember 2026) kommen lokale Informationen aber unter anderem von Drittanbietern für Unternehmenseinträge. Bei den Immobilienmaklern hatten laut der KI-Empfehlungsstudie 2026 (Oktober 2026) alle zuerst genannten Makler 4,9 bis 5,0 Google-Sterne und mindestens 104 Bewertungen. In einer Auswertung von BrightLocal (26.08.2026) aus den USA, Großbritannien und Australien gehörte das Google-Unternehmensprofil nicht zu den häufigsten Quellen von ChatGPT.</p>
 <h3>Kann ich dafür bezahlen, in den Antworten von ChatGPT genannt zu werden?</h3>
 <p>Die Publisher-Seiten von OpenAI beschreiben, Stand Dezember 2026, keinen Weg, einen Platz in den Suchantworten zu kaufen. Die Crawler-Dokumentation erwähnt Anzeigen in ChatGPT, deren Zielseiten der OAI-AdsBot prüft. Wie solche Anzeigen aussehen, beschreibt die Publisher-FAQ nicht.</p>
+<h3>Nutzt ChatGPT die Suchmaschine Bing?</h3>
+<p>OpenAI schreibt in seiner Hilfe (Stand Dezember 2026) nur, dass ChatGPT mit Suchanbietern von Drittfirmen zusammenarbeitet, und nennt keinen davon. Microsoft kündigte im Mai 2023 an, Bing als Standardsuche in ChatGPT einzuführen. Ein gepflegter Eintrag in Bing Places for Business schadet deshalb nicht, auch wenn OpenAI die heutige Rolle von Bing nicht bestätigt.</p>
 <h3>Schadet es meiner Sichtbarkeit, wenn ich GPTBot sperre?</h3>
 <p>Laut der Crawler-Dokumentation von OpenAI (Stand Dezember 2026) sind die Einstellungen für GPTBot und OAI-SearchBot unabhängig voneinander. Sie können das Training über GPTBot ausschließen und OAI-SearchBot für die Suche zulassen. Für die Suchantworten zählt allein OAI-SearchBot.</p>
 <h3>Nutzt ChatGPT die Websuche auch ohne Anmeldung?</h3>
@@ -129,14 +150,21 @@ written_on: 15.12.2026
 <li>OpenAI Help Center: Publishers and Developers FAQ, https://help.openai.com/en/articles/12627856-publishers-and-developers-faq, geprüft am 15.12.2026</li>
 <li>OpenAI: Overview of OpenAI Crawlers, https://developers.openai.com/api/docs/bots, geprüft am 15.12.2026</li>
 <li>OpenAI Blog: Introducing ChatGPT search, 31.10.2024, https://openai.com/index/introducing-chatgpt-search/, geprüft am 15.12.2026</li>
+<li>BrightLocal: Top sources and directories for local AI search (veröffentlicht am 26.08.2026, Standorte in USA, Großbritannien und Australien), https://www.brightlocal.com/resources/ai-directory-sources/, geprüft am 15.12.2026</li>
+<li>BrightLocal: Uncovering ChatGPT Search Sources (veröffentlicht am 12.12.2024, Daten vom November 2024, 800 Suchen in 20 US-Städten), https://www.brightlocal.com/research/uncovering-chatgpt-search-sources/, geprüft am 15.12.2026</li>
+<li>Microsoft News Center Japan: Bing at Microsoft Build 2023 (29.05.2023, Übersetzung des Bing-Blogbeitrags vom 23.05.2023), https://news.microsoft.com/ja-jp/2023/05/29/230529-bing-at-microsoft-build-2023/, geprüft am 15.12.2026</li>
+<li>Apple Business: Claim your location on Maps, https://business.apple.com/, geprüft am 15.12.2026</li>
+<li>Microsoft Support: Add and manage your business listing (Bing Places for Business, aktualisiert am 31.08.2026), https://support.microsoft.com/en-us/bing/add-and-manage-your-business-listing, geprüft am 15.12.2026</li>
 <li>RFC 9309: Robots Exclusion Protocol, IETF, September 2022, https://www.rfc-editor.org/rfc/rfc9309.html, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---
 Q: Liest ChatGPT Google-Bewertungen, bevor es einen Anbieter empfiehlt?
-A: OpenAI beschreibt nicht, welche Rolle Bewertungen bei der Auswahl spielen. Laut Hilfeartikel (Stand Dezember 2026) kommen lokale Informationen aber unter anderem von Drittanbietern für Unternehmenseinträge. Bei den Immobilienmaklern hatten laut der KI-Empfehlungsstudie 2026 (Oktober 2026) alle zuerst genannten Makler 4,9 bis 5,0 Google-Sterne und mindestens 104 Bewertungen.
+A: OpenAI beschreibt nicht, welche Rolle Bewertungen bei der Auswahl spielen. Laut Hilfeartikel (Stand Dezember 2026) kommen lokale Informationen aber unter anderem von Drittanbietern für Unternehmenseinträge. Bei den Immobilienmaklern hatten laut der KI-Empfehlungsstudie 2026 (Oktober 2026) alle zuerst genannten Makler 4,9 bis 5,0 Google-Sterne und mindestens 104 Bewertungen. In einer Auswertung von BrightLocal (26.08.2026) aus den USA, Großbritannien und Australien gehörte das Google-Unternehmensprofil nicht zu den häufigsten Quellen von ChatGPT.
 Q: Kann ich dafür bezahlen, in den Antworten von ChatGPT genannt zu werden?
 A: Die Publisher-Seiten von OpenAI beschreiben, Stand Dezember 2026, keinen Weg, einen Platz in den Suchantworten zu kaufen. Die Crawler-Dokumentation erwähnt Anzeigen in ChatGPT, deren Zielseiten der OAI-AdsBot prüft. Wie solche Anzeigen aussehen, beschreibt die Publisher-FAQ nicht.
+Q: Nutzt ChatGPT die Suchmaschine Bing?
+A: OpenAI schreibt in seiner Hilfe (Stand Dezember 2026) nur, dass ChatGPT mit Suchanbietern von Drittfirmen zusammenarbeitet, und nennt keinen davon. Microsoft kündigte im Mai 2023 an, Bing als Standardsuche in ChatGPT einzuführen. Ein gepflegter Eintrag in Bing Places for Business schadet deshalb nicht, auch wenn OpenAI die heutige Rolle von Bing nicht bestätigt.
 Q: Schadet es meiner Sichtbarkeit, wenn ich GPTBot sperre?
 A: Laut der Crawler-Dokumentation von OpenAI (Stand Dezember 2026) sind die Einstellungen für GPTBot und OAI-SearchBot unabhängig voneinander. Sie können das Training über GPTBot ausschließen und OAI-SearchBot für die Suche zulassen. Für die Suchantworten zählt allein OAI-SearchBot.
 Q: Nutzt ChatGPT die Websuche auch ohne Anmeldung?

@@ -2,11 +2,11 @@
 name: Wie wird mein Online-Shop in ChatGPT und Google empfohlen?
 slug: online-shop-in-chatgpt-empfohlen
 category: Branchen
-seo_title: Online-Shop in ChatGPT und Google empfohlen werden
+seo_title: SEO für Online-Shops: in ChatGPT und Google empfohlen
 meta_description: ChatGPT und Google wählen Produkte aus Produktdaten, Shopseiten und Testberichten. So bereiten Sie Ihren Online-Shop vor, Stand Dezember 2026.
 answer: ChatGPT und Google stellen Produkte aus Produktdaten der Händler, aus den Shopseiten selbst und aus Quellen wie Testberichten und Bestenlisten zusammen; einen Platz in diesen Antworten kann niemand kaufen oder garantieren. Wer seinen Shop für die Crawler beider Anbieter offen hält, vollständige Produktdaten über das Google Merchant Center und den Produkt-Feed von OpenAI liefert und jede Produktseite sauber beschreibt, erfüllt die Voraussetzungen, die OpenAI und Google im Dezember 2026 dokumentieren. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der Quellen, die ChatGPT bei Fragen nach Anbietern zitierte, von der eigenen Website des Anbieters.
 answer_word: empfohlen
-reading_time: 12
+reading_time: 16
 offer_page: /sichtbarkeits-analyse
 written_on: 15.12.2026
 ---
@@ -21,6 +21,7 @@ written_on: 15.12.2026
 <tr><td>Wie liefere ich Produktdaten?</td><td>Produkt-Feed über den Business Hub von OpenAI, per Upload, HTTPS-Adresse oder SFTP</td><td>Feed im Google Merchant Center und strukturierte Daten auf jeder Produktseite</td></tr>
 <tr><td>Was muss technisch offen sein?</td><td>Der Crawler OAI-SearchBot darf in der robots.txt nicht ausgesperrt sein</td><td>Die Seite muss indexiert und für ein Snippet in der Suche geeignet sein</td></tr>
 <tr><td>Gibt es eine Garantie?</td><td>Nein, ein Feed garantiert laut OpenAI keine Empfehlung, und Produktergebnisse sind keine Anzeigen</td><td>Nein, auch kostenlose Einträge werden laut Google nicht garantiert angezeigt</td></tr>
+<tr><td>Produkt oder Shop?</td><td>Produktfragen beantwortet ChatGPT mit Produktdaten, Fragen nach einem Händler mit dem, was über den Shop bekannt ist</td><td>Merchant Center für Produkte, eigene Website, Artikel und Bestenlisten für den Shop als Anbieter</td></tr>
 <tr><td>Kauf direkt im Chat?</td><td>OpenAI setzt seit März 2026 auf die eigenen Kassen der Händler</td><td>Agentischer Checkout laut Google bisher für Händler in den USA</td></tr>
 </tbody>
 </table>
@@ -47,7 +48,7 @@ written_on: 15.12.2026
 <p>Hinter den Produktantworten steht der Shopping Graph, Googles Datenbank der Produktangebote. Laut dem Google-Blog vom 13.11.2025 enthält er mehr als 50 Milliarden Produkteinträge, von denen 2 Milliarden jede Stunde aktualisiert werden. Im KI-Modus können Menschen laut demselben Beitrag beschreiben, was sie suchen, und erhalten Preise, Bewertungen und Lagerbestand, je nach Frage auch mit einkaufbaren Bildern oder Vergleichstabellen.</p>
 <p>Der KI-Modus ist in Deutschland seit dem 08.10.2025 auf Deutsch verfügbar, so der deutsche Google-Blog in seiner Ankündigung für Deutschland, Österreich und die Schweiz. Deutschsprachige Kunden können ihre Kauffragen dort also als ganze Sätze stellen, und Google beantwortet sie mit Produkten aus dem Shopping Graph.</p>
 
-<h2>Welche Produktdaten braucht mein Shop dafür?</h2>
+<h3>Welche Produktdaten braucht mein Shop dafür?</h3>
 <p>Google kennt zwei Wege, Produktdaten zu bekommen: einen Feed im Merchant Center und strukturierte Daten direkt im Code Ihrer Produktseiten. Strukturierte Daten sind ein festes Format, mit dem Sie Suchmaschinen Name, Preis und Verfügbarkeit eines Produkts maschinenlesbar mitteilen. Laut Googles Dokumentation zu Produkt-Markup (zuletzt aktualisiert am 10.12.2025, geprüft am 15.12.2026) erhöht die Nutzung beider Wege die Eignung und hilft Google, Ihre Daten zu verstehen und zu prüfen.</p>
 <p>Die folgende Tabelle zeigt, was Google laut seinen Hilfeseiten für kostenlose Einträge im Merchant Center und für strukturierte Daten bei Händlereinträgen verlangt (geprüft am 15.12.2026).</p>
 <table>
@@ -89,6 +90,34 @@ written_on: 15.12.2026
 <p>Bei Google spielten in derselben Auswertung vom Oktober 2026 Bestenlisten mit 13 %, Artikel mit 11 % und YouTube mit 7 % der Quellen eine größere Rolle als bei ChatGPT. Ein Shop, dessen Produkte in Testberichten, Vergleichsartikeln oder Videos vorkommen, hat bei Google deshalb mehr Anknüpfungspunkte. Muster an Fachmagazine oder an YouTube-Kanäle aus Ihrer Nische sind ein naheliegender Weg dorthin.</p>
 <p>Dieselbe Studie zeigte im Oktober 2026, dass ChatGPT und Google nur in 32 von 91 Fragepaaren mindestens ein gleiches Unternehmen nannten. Wer nur auf einen der beiden Anbieter achtet, sieht also nur einen Teil des Bildes. Wie sich die Arbeit für Google und für KI-Antworten unterscheidet, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 
+<h2>Was unterscheidet eine Produktempfehlung von einer Shop-Empfehlung?</h2>
+<p>Kauffragen an ChatGPT und Google gibt es in zwei Formen, und für einen kleinen Shop ist der Unterschied wichtig. „Welche Laufschuhe eignen sich für breite Füße?“ fragt nach einem Produkt. Die Antwort nennt Modelle und Marken, Ihr Shop erscheint dabei höchstens als einer der Händler, bei denen man das Produkt kaufen kann. „Wo kaufe ich Laufschuhe für breite Füße online?“ fragt nach einem Händler. Hier geht es um Ihren Shop als Anbieter.</p>
+<p>Für die Produktfrage zählen die Produktdaten aus den Abschnitten oben: Feed, Merchant Center und strukturierte Daten. Verkaufen mehrere Händler dasselbe Produkt, ordnet ChatGPT sie laut OpenAI-Hilfe (geprüft am 15.12.2026) unter anderem nach Verfügbarkeit, Preis und Qualität und danach, ob der Händler das Produkt selbst herstellt. Ein Shop mit Eigenmarke hat hier einen Vorteil, weil sein Produkt nur bei ihm erhältlich ist. Ein Shop mit Markenware steht dagegen neben großen Händlern, die dasselbe Modell führen.</p>
+<p>Für die Händlerfrage zählt, was über den Shop selbst zu lesen ist: wer ihn betreibt, worauf er spezialisiert ist, wie Versand und Rückgabe geregelt sind und wer anderswo über ihn schreibt. Die KI-Empfehlungsstudie 2026 (Oktober 2026) zeigt, wie stark die Art der Frage zählt. Fragte jemand nach einem Anbieter, nannte die KI in 174 von 182 Antworten konkrete Unternehmen. Beschrieb die Person nur ihr Problem, nannte die KI in 6 von 110 Antworten einen Anbieter. Eine eigene Auswertung für Online-Shops enthält die Studie nicht.</p>
+<p>Die Tabelle ordnet drei typische Fragen zu. Die Spalte zur Antwort beschreibt, was die Dokumentationen von OpenAI und Google erwarten lassen, gemessen ist sie nicht.</p>
+<table>
+<thead>
+<tr><th>Art der Frage</th><th>Beispiel</th><th>Was die Antwort nennt</th><th>Was Ihr Shop dafür braucht</th></tr>
+</thead>
+<tbody>
+<tr><td>Produktfrage</td><td>„Welche Laufschuhe eignen sich für breite Füße?“</td><td>Produkte und Marken, Händler als Kaufoption</td><td>Vollständige Produktdaten, eine Seite pro Produkt, bei Eigenmarke den Hinweis, dass Sie Hersteller sind</td></tr>
+<tr><td>Händlerfrage</td><td>„Wo kaufe ich Laufschuhe für breite Füße online?“</td><td>Shops</td><td>Über-uns-Seite, Ratgeberseiten, Versand- und Rückgabeseite als Text, Erwähnungen in Artikeln und Bestenlisten</td></tr>
+<tr><td>Preisfrage</td><td>„Wo gibt es Modell X am günstigsten?“</td><td>Händler mit Preis</td><td>Aktueller Preis und Lagerstand im Feed, gegebenenfalls ein Eintrag in Preisvergleichsportalen</td></tr>
+</tbody>
+</table>
+<p>Bei Bewertungen lohnt ein Blick auf die Kosten. Trusted Shops nennt auf seiner Preisseite (geprüft am 15.12.2026) das Paket START ab 119 Euro im Monat, PRO ab 199 Euro, eine Einrichtungsgebühr von 99 Euro und eine Mindestlaufzeit von 12 Monaten. Trustpilot bietet ein kostenloses Unternehmenskonto an. Was es genau umfasst, ließ sich auf der Seite nicht prüfen. Bewertungsportale machten in der KI-Empfehlungsstudie 2026 (Oktober 2026) nur 2 % der von ChatGPT und 1 % der von Google zitierten Quellen aus. Für Kunden, die Ihren Shop noch nicht kennen, bleiben Bewertungen trotzdem ein Grund zum Kauf.</p>
+<h3>Was kann ein kleiner Shopify- oder WooCommerce-Shop in einer Woche erledigen?</h3>
+<p>Die folgende Liste verteilt die wichtigsten Schritte auf sieben Arbeitstage. Sie passt für Shopify, WooCommerce und andere Shop-Systeme, nur der Weg zu einzelnen Einstellungen unterscheidet sich.</p>
+<ol>
+<li><strong>Tag 1, Zugang prüfen:</strong> Öffnen Sie Ihre robots.txt und stellen Sie sicher, dass OAI-SearchBot und Googlebot nicht gesperrt sind. Prüfen Sie auch Sicherheits-Plugins, die Bots blockieren.</li>
+<li><strong>Tag 2, Merchant Center:</strong> Richten Sie das Google Merchant Center ein oder prüfen Sie ein bestehendes Konto. Aktivieren Sie die kostenlosen Produkteinträge und hinterlegen Sie Versand und Rückgabe, die in Deutschland und Österreich Pflicht sind.</li>
+<li><strong>Tag 3, Produktseiten:</strong> Überarbeiten Sie die Seiten Ihrer zehn meistverkauften Produkte mit Name, Beschreibung, Maßen, Material, Preis, Verfügbarkeit und GTIN. Prüfen Sie jede Seite im Test für Rich-Suchergebnisse.</li>
+<li><strong>Tag 4, Händlerseiten:</strong> Schreiben Sie eine Über-uns-Seite mit Standort, Gründungsjahr, Spezialisierung und dem Hinweis, ob Sie Hersteller oder Händler sind. Stellen Sie Versand- und Rückgabebedingungen als Text auf eine eigene Seite.</li>
+<li><strong>Tag 5, Ratgeber:</strong> Beantworten Sie die häufigste Kauffrage Ihrer Kunden auf einer eigenen Seite, zum Beispiel eine Größenberatung oder einen Materialvergleich.</li>
+<li><strong>Tag 6, ChatGPT:</strong> Prüfen Sie als Shopify-Händler, ob Ihre Produktdaten in Shopify vollständig sind, denn darüber läuft laut OpenAI der Shopify Catalog. Mit WooCommerce oder einem anderen System beantragen Sie den Zugang für einen Produkt-Feed über den Business Hub von OpenAI.</li>
+<li><strong>Tag 7, Test:</strong> Stellen Sie fünf Produktfragen und fünf Händlerfragen in ChatGPT ohne Anmeldung und im KI-Modus von Google und notieren Sie, welche Produkte, Shops und Quellen genannt werden.</li>
+</ol>
+
 <h2>Wie prüfe ich selbst, ob mein Shop in KI-Antworten auftaucht?</h2>
 <p>Diese Prüfung können Sie ohne Agentur und ohne Kosten an einem Nachmittag durchführen. Sie zeigt, wo Ihr Shop heute steht und welche der oben beschriebenen Grundlagen fehlen.</p>
 <ol>
@@ -115,6 +144,8 @@ written_on: 15.12.2026
 <p>Kostenlose Einträge kosten laut Merchant-Center-Hilfe (geprüft am 15.12.2026) nichts. Google garantiert allerdings nicht, dass die Produkte angezeigt werden. Bezahlte Anzeigen sind ein getrenntes Angebot und können neben den kostenlosen Einträgen laufen.</p>
 <h3>Reichen strukturierte Daten ohne Merchant Center?</h3>
 <p>Strukturierte Daten machen Ihre Produktseiten für Händlereinträge in der Google-Suche geeignet. Laut Google (geprüft am 15.12.2026) erhöht die Kombination aus Feed und strukturierten Daten die Eignung, und das Merchant Center wird ausdrücklich als Hilfe für die Sichtbarkeit in KI-Antworten genannt. Für einen Shop lohnen sich daher beide Wege.</p>
+<h3>Warum nennt eine KI mein Produkt, aber nicht meinen Shop?</h3>
+<p>Weil Produktfragen und Händlerfragen auf unterschiedlichen Grundlagen beruhen. Für Produktfragen nutzt ChatGPT laut OpenAI strukturierte Produktdaten, für die Frage nach einem Händler zählt, was über den Shop selbst zu lesen ist. Eine Über-uns-Seite, Ratgeberseiten und Erwähnungen in Artikeln helfen bei der zweiten Art.</p>
 <h3>Wie schnell wirken Änderungen?</h3>
 <p>Eine geänderte robots.txt berücksichtigt ChatGPT laut OpenAI (geprüft am 15.12.2026) nach rund 24 Stunden. Für Produktdaten und Inhalte nennen weder OpenAI noch Google eine feste Frist. Planen Sie deshalb wiederholte Tests ein, statt nach einem Tag ein Urteil zu fällen.</p>
 
@@ -136,6 +167,9 @@ written_on: 15.12.2026
 <li>Google Search Console Hilfe: Rich Results Test, https://support.google.com/webmasters/answer/7445569, geprüft am 15.12.2026</li>
 <li>Google Blog: Google Shopping launches agentic checkout and more AI shopping tools (13.11.2025), https://blog.google/products-and-platforms/products/shopping/agentic-checkout-holiday-ai-shopping/, geprüft am 15.12.2026</li>
 <li>Google Blog Deutschland: Der KI-Modus startet in Deutschland, Österreich und der Schweiz (08.10.2025), https://blog.google/intl/de-de/produkte/suchen-entdecken/ki-modus-startet-in-dach/, geprüft am 15.12.2026</li>
+<li>Google Merchant Center Hilfe: Produkteinträge, https://support.google.com/merchants/answer/9199328?hl=de, geprüft am 15.12.2026</li>
+<li>Trusted Shops: Preise, https://business.trustedshops.de/preise, geprüft am 15.12.2026</li>
+<li>Trustpilot Business, https://business.trustpilot.com/, geprüft am 15.12.2026</li>
 <li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026</li>
 </ul>
 
@@ -151,6 +185,9 @@ A: Kostenlose Einträge kosten laut Merchant-Center-Hilfe (geprüft am 15.12.202
 
 Q: Reichen strukturierte Daten ohne Merchant Center?
 A: Strukturierte Daten machen Ihre Produktseiten für Händlereinträge in der Google-Suche geeignet. Laut Google (geprüft am 15.12.2026) erhöht die Kombination aus Feed und strukturierten Daten die Eignung, und das Merchant Center wird ausdrücklich als Hilfe für die Sichtbarkeit in KI-Antworten genannt. Für einen Shop lohnen sich daher beide Wege.
+
+Q: Warum nennt eine KI mein Produkt, aber nicht meinen Shop?
+A: Weil Produktfragen und Händlerfragen auf unterschiedlichen Grundlagen beruhen. Für Produktfragen nutzt ChatGPT laut OpenAI strukturierte Produktdaten, für die Frage nach einem Händler zählt, was über den Shop selbst zu lesen ist. Eine Über-uns-Seite, Ratgeberseiten und Erwähnungen in Artikeln helfen bei der zweiten Art.
 
 Q: Wie schnell wirken Änderungen?
 A: Eine geänderte robots.txt berücksichtigt ChatGPT laut OpenAI (geprüft am 15.12.2026) nach rund 24 Stunden. Für Produktdaten und Inhalte nennen weder OpenAI noch Google eine feste Frist. Planen Sie deshalb wiederholte Tests ein, statt nach einem Tag ein Urteil zu fällen.

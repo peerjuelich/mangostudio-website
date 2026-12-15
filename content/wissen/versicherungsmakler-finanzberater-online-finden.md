@@ -2,11 +2,11 @@
 name: Wie finden Kunden einen Versicherungsmakler oder Finanzberater online?
 slug: versicherungsmakler-finanzberater-online-finden
 category: Branchen
-seo_title: Versicherungsmakler und Finanzberater online finden
+seo_title: SEO für Versicherungsmakler und Finanzberater
 meta_description: Kunden finden Makler und Finanzberater über Google, ChatGPT und Portale. Entscheidend sind Ihre Website, Ihr Google-Profil und die Pflichtangaben.
 answer: Kunden suchen Makler und Finanzberater über Google, über ChatGPT und über Bewertungs- und Vergleichsportale, und im Vermittlerregister können sie prüfen, ob der Berater registriert ist. In der KI-Empfehlungsstudie 2026 (Oktober 2026) nannte die KI in 174 von 182 Antworten konkrete Firmen, wenn nach einem Anbieter gefragt wurde, und am häufigsten stützte sie sich auf die eigene Website der Anbieter. Wer gefunden werden will, braucht deshalb eine Website mit klaren Leistungsseiten und vollständigen Pflichtangaben, ein gepflegtes Google-Unternehmensprofil und ehrliche Bewertungen.
 answer_word: finden
-reading_time: 14
+reading_time: 18
 offer_page: /kostenloser-check
 written_on: 15.12.2026
 ---
@@ -21,6 +21,7 @@ written_on: 15.12.2026
 <tr><td>Ist dieser Berater seriös?</td><td>Google-Bewertungen, Bewertungsportale für Finanzberatung</td><td>Regelmäßige, ehrlich eingeholte Bewertungen und Antworten darauf</td></tr>
 <tr><td>Darf er das überhaupt?</td><td>Vermittlerregister der IHKs</td><td>Registrierungsnummer und Status gut sichtbar auf der Website</td></tr>
 <tr><td>Wie wird der Berater bezahlt?</td><td>Erstinformation des Vermittlers</td><td>Die Angaben nach § 15 VersVermV oder § 12 FinVermV, leicht auffindbar und aktuell</td></tr>
+<tr><td>Was darf der Berater versprechen?</td><td>Website, Google-Profil, Portalprofile</td><td>Status genau wie im Register, keine Prämien über 15 Euro pro Vertrag und Kalenderjahr, Risiken so deutlich wie Chancen</td></tr>
 <tr><td>Gibt es das günstiger?</td><td>Vergleichsportale</td><td>Klare Aussagen, wofür Ihre persönliche Beratung steht</td></tr>
 </tbody>
 </table>
@@ -56,11 +57,41 @@ written_on: 15.12.2026
 <p>Für Finanzanlagenvermittler erlaubt § 12 Abs. 3 FinVermV eine mündliche Information, wenn der Anleger das wünscht. Die Textform muss dann unverzüglich nach Vertragsschluss folgen. Wer beide Erlaubnisse hat, kann nach § 12 Abs. 2 FinVermV die Pflichten mit der Erstinformation nach § 15 VersVermV erfüllen, sofern alle Angaben aus § 12 Abs. 1 FinVermV darin stehen.</p>
 <p>Daneben gilt für geschäftsmäßige Websites die Impressumspflicht nach § 5 des Digitale-Dienste-Gesetzes (DDG). Gehört die Website zu einer Tätigkeit, „die der behördlichen Zulassung bedarf“, verlangt § 5 Abs. 1 Nr. 3 DDG zusätzlich Angaben zur zuständigen Aufsichtsbehörde. Dieser Artikel ist eine praktische Orientierung und keine Beratung im Einzelfall. Ob Ihre Unterlagen vollständig sind, klären Sie am besten mit Ihrer IHK oder einem Fachanwalt.</p>
 
-<h2>Wie prüfen Kunden, ob ein Makler oder Berater registriert ist?</h2>
+<h3>Wie prüfen Kunden, ob ein Makler oder Berater registriert ist?</h3>
 <p>Das Vermittlerregister wird nach § 11a Abs. 1 GewO von den Industrie- und Handelskammern als Registerbehörde geführt. Sein Zweck ist laut Gesetz insbesondere, dass die Allgemeinheit sowie Versicherungsunternehmen und Anleger überprüfen können, ob jemand registriert ist und wie weit seine Erlaubnis reicht. Nach § 11a Abs. 2 GewO erfolgt die Auskunft unter anderem im Wege des „automatisierten Abrufs über das Internet“.</p>
 <p>Dieser Abruf läuft über vermittlerregister.info. Auf der Suchseite kann jeder mit der Registrierungsnummer suchen oder mit Name, Firmenname, Straße, Postleitzahl und Ort (Stand Dezember 2026). Das Register führt Versicherungsvermittler und Versicherungsberater, Finanzanlagenvermittler und Honorar-Finanzanlagenberater sowie Immobiliardarlehensvermittler und Darlehensvermittler.</p>
 <p>Für Ihre Sichtbarkeit hat das Register eine klare Grenze: Es ist ein Prüfwerkzeug und kein Verzeichnis zur Kundengewinnung. Die Startseite des Registers sagt ausdrücklich: „Die Nutzung der Daten zu werblichen Zwecken ist untersagt.“ Kunden finden Sie dort also kaum zufällig, sie bestätigen dort nur, was sie vorher auf Ihrer Website oder bei Google gesehen haben.</p>
 <p>Genau deshalb lohnt es sich, die Registrierungsnummer auf der Website so zu zeigen, dass ein Kunde sie in Sekunden kopieren kann. Auch KI-Systeme sind bei ihren eigenen Empfehlungen vorsichtig: Laut KI-Empfehlungsstudie 2026 (Oktober 2026) sagte die KI in etwa 146 von 884 Antworten selbst, dass ihre Vorschläge ungeprüft seien. Eine Registrierungsnummer, die jeder nachprüfen kann, gibt dem Kunden die Sicherheit, die ihm die KI-Antwort allein nicht gibt.</p>
+
+<h2>Was darf ich in Werbung und auf Portalen über mich sagen?</h2>
+<p>Eine eigene Berufsordnung mit Werberegeln wie bei Ärzten oder Steuerberatern hat sich für Makler und Finanzberater bei der Recherche für diesen Artikel nicht gefunden. Die Grenzen stehen in der Gewerbeordnung und ihren Verordnungen, im Versicherungsaufsichtsgesetz, im Gesetz gegen den unlauteren Wettbewerb, kurz UWG, und in der Preisangabenverordnung. Sie gelten für Ihre Website, Ihr Google-Profil und Ihre Profile auf Bewertungsportalen gleichermaßen, ebenso für Ratgebertexte, die ChatGPT zitieren soll.</p>
+<p>Die häufigsten Stolperstellen betreffen den eigenen Status. Nach § 5 Abs. 2 Nr. 3 UWG ist Werbung irreführend, wenn sie unwahre oder täuschende Angaben über Befähigung, Status, Zulassung oder Auszeichnungen enthält. Wer als gebundener Vertreter registriert ist und sich auf der Website „unabhängiger Makler“ nennt, riskiert also zweierlei: eine Irreführung nach dem UWG und den Anschein eines Maklers nach § 34d Abs. 1 GewO, den der Abschnitt oben beschreibt. Ein Versicherungsberater darf nach § 34d Abs. 2 GewO nur vom Kunden bezahlt werden und keine Vergütung von Versicherern für die Beratung annehmen. Werbung mit „Beratung ohne Provision“ passt deshalb nur, wenn sie für Ihr Geschäftsmodell stimmt.</p>
+<table>
+<thead>
+<tr><th>Aussage in Werbung oder Profil</th><th>Wann sie heikel ist</th><th>Regel</th></tr>
+</thead>
+<tbody>
+<tr><td>„Unabhängiger Versicherungsmakler“</td><td>Wenn Sie als gebundener Vertreter oder Versicherungsvertreter registriert sind</td><td>§ 34d Abs. 1 GewO, § 5 Abs. 2 Nr. 3 UWG</td></tr>
+<tr><td>„Beratung ohne Provision“</td><td>Wenn Sie Provisionen von Versicherern erhalten</td><td>§ 34d Abs. 2 GewO, § 5 Abs. 2 Nr. 3 UWG</td></tr>
+<tr><td>Prämie, Gutschein oder Cashback beim Abschluss einer Versicherung</td><td>Wenn der Wert 15 Euro pro Vertrag und Kalenderjahr übersteigt</td><td>§ 48b VAG</td></tr>
+<tr><td>Siegel, Auszeichnungen, Zusatzqualifikationen</td><td>Wenn Sie sie nicht haben oder sie nicht mehr gelten</td><td>§ 5 Abs. 2 Nr. 3 UWG</td></tr>
+<tr><td>Hinweis auf die BaFin bei Finanzanlagen</td><td>Wenn er so wirkt, als habe die BaFin die angebotenen Anlagen genehmigt</td><td>§ 14 Abs. 4 FinVermV</td></tr>
+<tr><td>Renditen aus der Vergangenheit</td><td>Wenn sie hervorgehoben werden, weniger als fünf Jahre zeigen, obwohl es die Anlage länger gibt, oder der Warnhinweis fehlt</td><td>§ 14 Abs. 5 FinVermV mit Art. 44 der Delegierten Verordnung (EU) 2017/565</td></tr>
+<tr><td>Zinssatz in Werbung für Kredite oder Baufinanzierungen</td><td>Wenn Nettodarlehensbetrag, Sollzinssatz, effektiver Jahreszins und ein repräsentatives Beispiel fehlen</td><td>§ 17 PAngV</td></tr>
+<tr><td>Werbeanruf oder Werbe-E-Mail an Privatkunden</td><td>Ohne vorherige ausdrückliche Einwilligung</td><td>§ 7 Abs. 2 UWG, Nachweis nach § 7a UWG</td></tr>
+</tbody>
+</table>
+<p>Für Prämien und Geschenke gilt das Sondervergütungsverbot. Nach § 48b VAG dürfen Versicherungsvermittler Kunden keine Sondervergütungen wie abgegebene Provisionen, Rabatte oder Geschenke gewähren oder versprechen. Ausgenommen sind kleine Zuwendungen bis 15 Euro pro Vertrag und Kalenderjahr. Nach § 48b Abs. 4 VAG sind außerdem Vorteile erlaubt, die dauerhaft zur Erhöhung der Leistung oder zur Senkung der Prämie des vermittelten Vertrags verwendet werden.</p>
+<p>Für Finanzanlagenvermittler nach § 34f GewO verlangt § 14 Abs. 1 FinVermV, dass alle Informationen für Anleger einschließlich Werbung redlich, eindeutig und nicht irreführend sind, dass wichtige Aussagen und Warnhinweise nicht verschleiert werden und dass Werbung als solche erkennbar ist. Über § 14 Abs. 5 FinVermV gilt Art. 44 der Delegierten Verordnung (EU) 2017/565: Risiken müssen mindestens so deutlich erscheinen wie Vorteile, und frühere Wertentwicklungen brauchen den Hinweis, dass sie kein verlässlicher Indikator für künftige Ergebnisse sind. Ein Ratgebertext auf Ihrer Website, der zugleich für Ihre Beratung wirbt, sollte deshalb Chancen und Risiken im selben Absatz nennen. Eine KI zitiert oft nur einen Absatz.</p>
+<p>Wer neue Kunden über Telefon oder E-Mail gewinnen will, braucht nach § 7 Abs. 2 UWG deren vorherige ausdrückliche Einwilligung. Nach § 7a UWG muss die Einwilligung in Telefonwerbung bei der Erteilung dokumentiert und fünf Jahre lang aufbewahrt werden. Das gilt auch, wenn Sie Kontakte von einem Anbieter kaufen: Den Nachweis müssen Sie selbst führen können.</p>
+<p>So prüfen Sie Ihre Werbung in einem Durchgang:</p>
+<ol>
+<li>Rufen Sie Ihren Eintrag im Vermittlerregister auf und gleichen Sie die Bezeichnung auf Website, Google-Profil und Portalprofilen damit ab.</li>
+<li>Streichen Sie Wörter wie „unabhängig“ oder „provisionsfrei“, wenn Ihr Status und Ihre Vergütung sie nicht tragen.</li>
+<li>Prüfen Sie laufende Aktionen mit Prämien oder Gutscheinen auf die Grenze von 15 Euro pro Vertrag und Kalenderjahr.</li>
+<li>Lesen Sie Ratgebertexte zu Geldanlagen Absatz für Absatz und ergänzen Sie Risiken überall dort, wo nur Chancen stehen.</li>
+<li>Prüfen Sie, ob Sie für jeden Kontakt in Ihrer Telefon- und E-Mail-Werbung eine dokumentierte Einwilligung haben.</li>
+</ol>
 
 <h2>Welche Rolle spielen Bewertungs- und Vergleichsportale?</h2>
 <p>Bewertungsportale und Vergleichsportale erfüllen für Kunden zwei verschiedene Aufgaben. Auf Bewertungsportalen sucht der Kunde einen Menschen, dem er vertraut. Auf Vergleichsportalen sucht er einen Tarif und kann ihn dort direkt abschließen. Für einen Makler oder Berater vor Ort sind Bewertungsportale deshalb eine Chance und Vergleichsportale eher ein Mitbewerber.</p>
@@ -125,6 +156,8 @@ written_on: 15.12.2026
 <p>Die VersVermV verlangt die Angaben „beim ersten Geschäftskontakt“, nicht ausdrücklich auf der Website. Eine Website genügt nach § 16 Abs. 2 VersVermV nur, wenn der Kunde zugestimmt hat und die Fundstelle elektronisch mitgeteilt bekommen hat. Eine eigene Seite mit der Erstinformation ist trotzdem sinnvoll, weil Kunden dort Ihren Status prüfen.</p>
 <h3>Kann ich mich auf Vergleichsportalen als Makler eintragen?</h3>
 <p>Manche Versicherungsvergleiche arbeiten selbst als Makler. CHECK24 nennt sich in seiner Erstinformation (Stand Oktober 2026) Versicherungsmakler nach § 34d Abs. 1 GewO. Für Ihre Sichtbarkeit sind deshalb Bewertungsportale und Ihr Google-Unternehmensprofil der passendere Ort.</p>
+<h3>Darf ich Neukunden einen Gutschein für den Abschluss einer Versicherung schenken?</h3>
+<p>Nur in engen Grenzen. Nach § 48b VAG dürfen Versicherungsvermittler keine Sondervergütungen wie Rabatte oder Geschenke gewähren, ausgenommen sind kleine Zuwendungen bis 15 Euro pro Vertrag und Kalenderjahr. Erlaubt sind außerdem Vorteile, die dauerhaft die Leistung des vermittelten Vertrags erhöhen oder seine Prämie senken.</p>
 <h3>Darf ich Kunden für eine Google-Bewertung etwas schenken?</h3>
 <p>Nein. Google untersagt in seiner Richtlinie zu verbotenen Inhalten (Stand Dezember 2026) Rabatte oder Geschenke als Gegenleistung für Rezensionen. Bewertungen, die so entstanden sind, entfernt Google.</p>
 <h3>Hilft der Eintrag im Vermittlerregister bei Google?</h3>
@@ -152,6 +185,13 @@ written_on: 15.12.2026
 <li>WhoFinance, Startseite, https://www.whofinance.de/, geprüft am 15.12.2026</li>
 <li>KennstDuEinen.de, Rubrik Finanzberater, https://www.kennstdueinen.de/branche-finanzberater-430.html, geprüft am 15.12.2026</li>
 <li>CHECK24 Vergleichsportal für Sachversicherungen GmbH, Erstinformation (Stand 10.2026), https://www.check24.de/privathaftpflicht/erstinformationen/, geprüft am 15.12.2026</li>
+<li>Versicherungsaufsichtsgesetz (VAG), § 48b Sondervergütungs- und Provisionsabgabeverbot, https://www.gesetze-im-internet.de/vag_2016/__48b.html, geprüft am 15.12.2026</li>
+<li>Finanzanlagenvermittlungsverordnung (FinVermV), § 14 Informationen und Werbung, https://www.gesetze-im-internet.de/finvermv/__14.html, geprüft am 15.12.2026</li>
+<li>Delegierte Verordnung (EU) 2017/565, Art. 44, https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32017R0565, geprüft am 15.12.2026</li>
+<li>Preisangabenverordnung (PAngV), § 17 Werbung für Verbraucherdarlehen, https://www.gesetze-im-internet.de/pangv_2022/__17.html, geprüft am 15.12.2026</li>
+<li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 5, https://www.gesetze-im-internet.de/uwg_2004/__5.html, geprüft am 15.12.2026</li>
+<li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7, https://www.gesetze-im-internet.de/uwg_2004/__7.html, geprüft am 15.12.2026</li>
+<li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7a, https://www.gesetze-im-internet.de/uwg_2004/__7a.html, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---
@@ -160,6 +200,9 @@ A: Die VersVermV verlangt die Angaben „beim ersten Geschäftskontakt“, nicht
 
 Q: Kann ich mich auf Vergleichsportalen als Makler eintragen?
 A: Manche Versicherungsvergleiche arbeiten selbst als Makler. CHECK24 nennt sich in seiner Erstinformation (Stand Oktober 2026) Versicherungsmakler nach § 34d Abs. 1 GewO. Für Ihre Sichtbarkeit sind deshalb Bewertungsportale und Ihr Google-Unternehmensprofil der passendere Ort.
+
+Q: Darf ich Neukunden einen Gutschein für den Abschluss einer Versicherung schenken?
+A: Nur in engen Grenzen. Nach § 48b VAG dürfen Versicherungsvermittler keine Sondervergütungen wie Rabatte oder Geschenke gewähren, ausgenommen sind kleine Zuwendungen bis 15 Euro pro Vertrag und Kalenderjahr. Erlaubt sind außerdem Vorteile, die dauerhaft die Leistung des vermittelten Vertrags erhöhen oder seine Prämie senken.
 
 Q: Darf ich Kunden für eine Google-Bewertung etwas schenken?
 A: Nein. Google untersagt in seiner Richtlinie zu verbotenen Inhalten (Stand Dezember 2026) Rabatte oder Geschenke als Gegenleistung für Rezensionen. Bewertungen, die so entstanden sind, entfernt Google.

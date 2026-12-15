@@ -2,11 +2,11 @@
 name: Wie gewinnt ein B2B-Dienstleister oder Logistiker Anfragen über Google und ChatGPT?
 slug: b2b-dienstleister-anfragen-google-chatgpt
 category: Branchen
-seo_title: B2B und Logistik: Anfragen über Google und ChatGPT
+seo_title: SEO für B2B und Logistik: Anfragen über Google und ChatGPT
 meta_description: B2B-Dienstleister und Logistiker gewinnen Anfragen mit eigenen Seiten je Leistung und Strecke, prüfbaren Belegen und einem sauberen Google-Profil.
 answer: Ein B2B-Dienstleister oder Logistiker gewinnt Anfragen mit einer eigenen Seite für jede Leistung und jede Strecke oder Region, die er regelmäßig bedient, gefüllt mit Angaben und Belegen, die nur dort gelten. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der Quellen, die ChatGPT zitierte, von den Websites der Anbieter selbst. Viele fast gleiche Stadtseiten schaden dagegen, weil Google sie in seinen Spamrichtlinien als Brückenseiten einordnet.
 answer_word: gewinnt
-reading_time: 12
+reading_time: 15
 offer_page: /sichtbarkeits-analyse
 written_on: 15.12.2026
 ---
@@ -21,6 +21,7 @@ written_on: 15.12.2026
 <tr><td>Was sollten Sie vermeiden?</td><td>Viele fast gleiche Stadtseiten, auf denen nur der Ortsname wechselt. Google ordnet solche Seiten in seinen Spamrichtlinien als Brückenseiten ein.</td></tr>
 <tr><td>Was überzeugt Einkäufer?</td><td>Referenzfälle mit Branche und Ergebnis, Nachweise zu Zertifikaten und Versicherung, ein Ansprechpartner mit Namen und die Möglichkeit eines Probeauftrags.</td></tr>
 <tr><td>Was liest ChatGPT?</td><td>Am häufigsten die Website des Anbieters selbst, daneben Verzeichnisse und Kartenangaben.</td></tr>
+<tr><td>Wo suchen Einkäufer noch?</td><td>In B2B-Verzeichnissen wie wlw, auf Frachtenbörsen wie TIMOCOM oder Trans.eu und in Ausschreibungen, öffentliche national über den Bekanntmachungsservice, EU-weit über TED.</td></tr>
 <tr><td>Was braucht das Google-Profil?</td><td>Ein korrekt gepflegtes Einzugsgebiet, Ihre Leistungen und laufend neue Bewertungen von Geschäftskunden.</td></tr>
 <tr><td>Womit fangen Sie an?</td><td>Mit einer Liste der Leistungen und Strecken, die im vergangenen Jahr Umsatz gebracht haben.</td></tr>
 </tbody>
@@ -52,6 +53,35 @@ written_on: 15.12.2026
 <p>In der Google Search Console gibt es laut Google-Hilfe seit dem 31.08.2026 für alle Websites weltweit eine Einstellung, mit der Sie Ihre Website von generativen KI-Funktionen wie KI-Übersicht und KI-Modus ausschließen können. Standardmäßig ist jede Website einbezogen. Ein kurzer Blick in diese Einstellung lohnt sich trotzdem, falls jemand sie früher geändert hat.</p>
 <p>Für ChatGPT ist die Datei <a href="/glossar/robots-txt">robots.txt</a> entscheidend, in der eine Website Suchprogrammen bestimmte Bereiche erlaubt oder verbietet. Laut OpenAIs Dokumentation zu seinen Crawlern (abgerufen im Dezember 2026) erscheinen Websites, die den Crawler OAI-SearchBot aussperren, nicht in den Suchantworten von ChatGPT. Das Sperren von GPTBot, den OpenAI für das Training seiner Modelle nutzt, ist laut derselben Dokumentation davon unabhängig.</p>
 
+<h2>Welche Rolle spielen wlw, Frachtenbörsen und Ausschreibungen?</h2>
+<p>Neben Google und ChatGPT gibt es drei weitere Wege, auf denen Geschäftskunden Dienstleister und Logistiker finden: B2B-Verzeichnisse für die Suche nach einem dauerhaften Partner, Frachtenbörsen für einzelne Ladungen und Ausschreibungen für größere oder öffentliche Aufträge. Jeder Weg folgt eigenen Regeln, und für jeden brauchen Sie andere Angaben.</p>
+<p>Die Tabelle fasst zusammen, was die Seiten der Anbieter am 15.12.2026 dazu sagten:</p>
+<table>
+<thead>
+<tr><th>Weg</th><th>Beispiele</th><th>Bedingungen laut Anbieter</th></tr>
+</thead>
+<tbody>
+<tr><td>B2B-Verzeichnis</td><td>wlw (Wer liefert was)</td><td>Laut Startseite 570.000 B2B-Anbieter und 1,3 Mio. Einkäufer pro Monat, einen Preis für den Eintrag nennt die Seite nicht</td></tr>
+<tr><td>Branchenverzeichnisse</td><td>Gelbe Seiten (Deutschland), FirmenABC (Österreich), local.ch und search.ch (Schweiz)</td><td>Kostenloses Firmenprofil oder kostenloser Eintrag, bezahlte Werbeangebote zusätzlich</td></tr>
+<tr><td>Frachtenbörse</td><td>TIMOCOM</td><td>Kostenloser, unverbindlicher Test, den laufenden Preis nennt die Startseite nicht</td></tr>
+<tr><td>Frachtenbörse</td><td>Trans.eu</td><td>Private Frachtenbörse ab 99,00 Euro netto pro Monat, sonst Angebot auf Anfrage</td></tr>
+<tr><td>Transportplattform</td><td>Transporeon</td><td>Bedingungen für Dienstleister auf der Website nicht gefunden</td></tr>
+<tr><td>Öffentliche Ausschreibungen</td><td>Bekanntmachungsservice, TED für EU-weite Verfahren, Vergabeplattformen von Bund und Ländern</td><td>Ausschreibungen öffentlich einsehbar, Teilnahme nach den Regeln des jeweiligen Verfahrens</td></tr>
+</tbody>
+</table>
+<p>Frachtenbörsen sind auf einzelne Ladungen ausgerichtet: Verlader und Speditionen finden dort Frachtführer für konkrete Transporte. Für die Suche nach einem dauerhaften Logistikpartner passen Verzeichnisse wie wlw, die Google-Suche und KI-Antworten besser. In der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen, bei Google 3 %. Einzelne Verzeichnisse wie wlw hat die Studie nicht gesondert ausgewertet.</p>
+<p>Bei privaten Ausschreibungen von Industrie und Handel kommt es darauf an, eingeladen zu werden. TIMOCOM schreibt in seinem Ratgeber zu Ausschreibungen für Speditionen vom 19.11.2026: „Häufig erhalten nur registrierte oder gezielt eingeladene Dienstleister Zugang.“ Öffentliche Aufträge werden dagegen bekannt gemacht. Die IHK Freiburg schreibt auf ihrer Seite zum Finden öffentlicher Ausschreibungen: „Für nationale Ausschreibungen stellt der Bekanntmachungsservice eine zentrale Anlaufstelle dar.“ EU-weite Ausschreibungen erscheinen laut derselben Seite in TED, dazu kommen die Vergabeplattform des Bundes und Plattformen der Länder wie Bayern oder Berlin.</p>
+<p>Wer Einkäufer, die er in einem Verzeichnis gefunden hat, direkt anschreiben will, muss das UWG beachten. Nach § 7 Abs. 2 Nr. 2 UWG braucht Werbung per E-Mail die vorherige ausdrückliche Einwilligung des Empfängers, und der Wortlaut macht für Unternehmen keine Ausnahme. Ein Werbeanruf bei einem Unternehmen ist nach § 7 Abs. 2 Nr. 1 UWG nur mit zumindest mutmaßlicher Einwilligung zulässig. Eine gute Website, die bei der Recherche gefunden wird, ist deshalb der sicherere Weg zu neuen Anfragen.</p>
+<p>So nutzen Sie die drei Wege:</p>
+<ol>
+<li>Prüfen Sie, ob es bei wlw, Gelbe Seiten, FirmenABC oder local.ch schon einen Eintrag für Ihre Firma gibt, und gleichen Sie Leistungen, Adresse und Ansprechpartner mit Ihrer Website ab.</li>
+<li>Verlinken Sie in jedem Verzeichniseintrag die passende Leistungsseite statt der Startseite.</li>
+<li>Testen Sie eine Frachtenbörse, die zu Ihren Strecken passt, bevor Sie einen Vertrag mit fester Laufzeit abschließen.</li>
+<li>Fragen Sie Ihre wichtigsten Kunden, ob Sie sich für deren Ausschreibungen als Dienstleister registrieren können.</li>
+<li>Suchen Sie regelmäßig beim Bekanntmachungsservice und auf der Vergabeplattform Ihres Bundeslandes nach Aufträgen für Ihre Leistungen.</li>
+<li>Halten Sie Zertifikate, Versicherungsnachweis und Referenzen auf Ihrer Website bereit, damit Sie bei einer Ausschreibung schnell antworten können.</li>
+</ol>
+
 <h2>Brauche ich eine eigene Seite für jede Leistung und jede Strecke?</h2>
 <p>Eine eigene Seite lohnt sich für jede Leistung und jede Strecke oder Region, die Sie regelmäßig bedienen und zu der Sie etwas Eigenes sagen können. Eine Spedition, die Teilladungen, Gefahrgut und Lagerlogistik anbietet, braucht für jede dieser Leistungen eine Seite. Wenn sie einzelne Verbindungen regelmäßig fährt, etwa von Norddeutschland nach Skandinavien, verdient auch jede dieser Verbindungen eine Seite.</p>
 <p>Für Dienstleister ohne Fahrzeuge gilt dieselbe Logik mit Regionen statt Strecken. Ein Wartungsdienst für Industrieanlagen, der Teams im Ruhrgebiet und im Rheinland hat, kann für beide Regionen eine Seite führen, sofern dort jeweils andere Ansprechpartner, Einsatzzeiten oder Referenzen stehen.</p>
@@ -71,7 +101,7 @@ written_on: 15.12.2026
 </tbody>
 </table>
 
-<h2>Was gehört auf eine Seite für eine Leistung oder eine Strecke?</h2>
+<h3>Was gehört auf eine Seite für eine Leistung oder eine Strecke?</h3>
 <p>Eine gute Leistungs- oder Streckenseite beantwortet die Fragen, die ein Disponent oder Einkäufer sonst am Telefon stellen würde. Diese Bausteine gehören auf jede solche Seite:</p>
 <ul>
 <li>Leistung und Strecke oder Region im Seitentitel und im ersten Satz, in den Worten, die Ihre Kunden benutzen, zum Beispiel „Kühltransporte von Bayern nach Österreich“.</li>
@@ -128,6 +158,8 @@ written_on: 15.12.2026
 <p>Als Ergänzung helfen solche Profile, als Ersatz reichen sie nicht. In der KI-Empfehlungsstudie 2026 (Oktober 2026) war die eigene Website mit 61 Prozent bei ChatGPT und 51 Prozent bei Google die häufigste Quelle. Verzeichnisse und Karteneinträge lagen bei Google laut derselben Studie (Oktober 2026) nur bei 3 Prozent.</p>
 <h3>Muss ich strukturierte Daten einbauen, damit KI meine Seiten versteht?</h3>
 <p>Laut Googles Leitfaden zu KI-Funktionen (zuletzt aktualisiert am 02.12.2026) sind strukturierte Daten für die KI-Antworten in der Google-Suche nicht nötig. Sie können aber weiterhin für erweiterte Suchergebnisse nützlich sein. Wichtiger sind klare Seiten mit eigenen Angaben und Belegen.</p>
+<h3>Darf ich Einkäufer per E-Mail anschreiben, die ich in einem Verzeichnis gefunden habe?</h3>
+<p>Nur mit deren vorheriger ausdrücklicher Einwilligung. Nach § 7 Abs. 2 Nr. 2 UWG gilt das für Werbung per E-Mail, und der Wortlaut macht für Unternehmen keine Ausnahme. Ein Werbeanruf bei einem Unternehmen ist nach § 7 Abs. 2 Nr. 1 UWG nur mit zumindest mutmaßlicher Einwilligung zulässig.</p>
 <h3>Darf ich die Adresse meines Lagers im Google-Profil zeigen?</h3>
 <p>Ja, wenn Sie dort während der angegebenen Zeiten Kunden empfangen, Personal vor Ort ist und eine dauerhafte Beschilderung mit Ihrem Firmennamen hängt. Empfangen Sie dort keine Kunden, verlangen Googles Richtlinien (abgerufen im Dezember 2026), die Adresse auszublenden und nur das Einzugsgebiet zu zeigen.</p>
 <h3>Kann eine Agentur garantieren, dass ChatGPT mein Unternehmen empfiehlt?</h3>
@@ -148,6 +180,16 @@ written_on: 15.12.2026
 <li>Google Unternehmensprofil-Hilfe, Tipps für mehr Rezensionen, https://support.google.com/business/answer/3474122?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe, Verbotene und eingeschränkt zulässige Inhalte, https://support.google.com/business/answer/7400114?hl=de, geprüft am 15.12.2026</li>
 <li>OpenAI, Overview of OpenAI Crawlers (OAI-SearchBot und GPTBot), https://developers.openai.com/api/docs/bots, geprüft am 15.12.2026</li>
+<li>wlw (Wer liefert was), Startseite, https://www.wlw.de/, geprüft am 15.12.2026</li>
+<li>Gelbe Seiten, Eintragsservice, https://www.gelbeseiten.de/eintragsservice, geprüft am 15.12.2026</li>
+<li>FirmenABC, Unternehmen eintragen, https://www.firmenabc.at/unternehmen-eintragen, geprüft am 15.12.2026</li>
+<li>localsearch, Ihr Eintrag auf local.ch und search.ch, https://www.localsearch.ch/de/ihr-eintrag, geprüft am 15.12.2026</li>
+<li>TIMOCOM, Startseite, https://www.timocom.de/, geprüft am 15.12.2026</li>
+<li>Trans.eu, Preisliste, https://www.trans.eu/de/preisliste/, geprüft am 15.12.2026</li>
+<li>Transporeon, https://www.transporeon.com/de/, geprüft am 15.12.2026</li>
+<li>TIMOCOM Blog, Ausschreibungen für Speditionen (19.11.2026), https://www.timocom.de/blog/ausschreibungen-für-speditionen, geprüft am 15.12.2026</li>
+<li>IHK Freiburg, Öffentliche Ausschreibungen finden, https://www.ihk.de/freiburg/unternehmen-beraten/recht-steuern/vergaberecht/oeffentliche-ausschreibungen-finden-7138276, geprüft am 15.12.2026</li>
+<li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7, https://www.gesetze-im-internet.de/uwg_2004/__7.html, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---
@@ -159,6 +201,9 @@ A: Als Ergänzung helfen solche Profile, als Ersatz reichen sie nicht. In der KI
 
 Q: Muss ich strukturierte Daten einbauen, damit KI meine Seiten versteht?
 A: Laut Googles Leitfaden zu KI-Funktionen (zuletzt aktualisiert am 02.12.2026) sind strukturierte Daten für die KI-Antworten in der Google-Suche nicht nötig. Sie können aber weiterhin für erweiterte Suchergebnisse nützlich sein. Wichtiger sind klare Seiten mit eigenen Angaben und Belegen.
+
+Q: Darf ich Einkäufer per E-Mail anschreiben, die ich in einem Verzeichnis gefunden habe?
+A: Nur mit deren vorheriger ausdrücklicher Einwilligung. Nach § 7 Abs. 2 Nr. 2 UWG gilt das für Werbung per E-Mail, und der Wortlaut macht für Unternehmen keine Ausnahme. Ein Werbeanruf bei einem Unternehmen ist nach § 7 Abs. 2 Nr. 1 UWG nur mit zumindest mutmaßlicher Einwilligung zulässig.
 
 Q: Darf ich die Adresse meines Lagers im Google-Profil zeigen?
 A: Ja, wenn Sie dort während der angegebenen Zeiten Kunden empfangen, Personal vor Ort ist und eine dauerhafte Beschilderung mit Ihrem Firmennamen hängt. Empfangen Sie dort keine Kunden, verlangen Googles Richtlinien (abgerufen im Dezember 2026), die Adresse auszublenden und nur das Einzugsgebiet zu zeigen.

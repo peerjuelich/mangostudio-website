@@ -2,11 +2,11 @@
 name: Wie wird meine Arztpraxis oder Zahnarztpraxis bei Google und ChatGPT gefunden?
 slug: praxis-bei-google-und-chatgpt-gefunden-werden
 category: Branchen
-seo_title: Arztpraxis und Zahnarztpraxis bei Google und ChatGPT
+seo_title: SEO für Arzt- und Zahnarztpraxen: Google und ChatGPT
 meta_description: Praxen werden über ein vollständiges Google-Profil, faire Bewertungen und sachliche Leistungsseiten gefunden, im Rahmen von HWG und Berufsordnung.
-answer: Eine Arzt- oder Zahnarztpraxis wird bei Google und ChatGPT gefunden, wenn ihr Google-Unternehmensprofil vollständig ist, Patienten regelmäßig Bewertungen schreiben und die eigene Website jede Leistung sachlich auf einer eigenen Seite erklärt. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der Website des Anbieters selbst. Was dort stehen darf, regeln das Heilmittelwerbegesetz und die Berufsordnung Ihrer Kammer.
+answer: Eine Arzt- oder Zahnarztpraxis wird bei Google und ChatGPT gefunden, wenn ihr Google-Unternehmensprofil vollständig ist, Patienten regelmäßig Bewertungen schreiben und die eigene Website jede Leistung sachlich auf einer eigenen Seite erklärt. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der Website des Anbieters selbst. Was dort stehen darf, regeln das Heilmittelwerbegesetz, das Gesetz gegen den unlauteren Wettbewerb und die Berufsordnung Ihrer Kammer, auch für Texte, die ChatGPT zitieren soll.
 answer_word: gefunden
-reading_time: 14
+reading_time: 18
 offer_page: /kostenloser-check
 written_on: 15.12.2026
 ---
@@ -18,10 +18,11 @@ written_on: 15.12.2026
 </thead>
 <tbody>
 <tr><td>Google-Unternehmensprofil</td><td>Profil für die Praxis und für jede behandelnde Person anlegen, mit Namen ohne Zusätze, Sprechzeiten und Terminlink</td><td>Google-Richtlinien für Unternehmensprofile</td></tr>
-<tr><td>Bewertungen auf Google</td><td>Alle Patienten auf dieselbe Weise um eine Bewertung bitten und sachlich antworten</td><td>Google verbietet Gegenleistungen und das gezielte Einsammeln nur positiver Bewertungen; in Antworten gilt die Schweigepflicht</td></tr>
+<tr><td>Bewertungen auf Google</td><td>Alle Patienten auf dieselbe Weise um eine Bewertung bitten und sachlich antworten</td><td>Google verbietet Gegenleistungen und das gezielte Einsammeln nur positiver Bewertungen; das UWG verbietet gefälschte und gekaufte Bewertungen; in Antworten gilt die Schweigepflicht</td></tr>
 <tr><td>Jameda und andere Portale</td><td>Einträge prüfen und Adresse, Sprechzeiten und Fachrichtung überall gleich halten</td><td>Regeln des jeweiligen Portals</td></tr>
 <tr><td>Praxis-Website</td><td>Je Leistung oder Tätigkeitsschwerpunkt eine eigene Seite mit sachlichen Informationen und dem zuständigen Team</td><td>Berufsordnung: sachliche, berufsbezogene Information ist erlaubt</td></tr>
 <tr><td>Werbeaussagen</td><td>Auf Heilversprechen und Vergleiche mit anderen Praxen verzichten, bei Schönheitsoperationen ohne Vorher-nachher-Bilder arbeiten</td><td>Heilmittelwerbegesetz §§ 3, 11, 12 und Berufsordnung</td></tr>
+<tr><td>Texte für KI-Antworten</td><td>Jeden Absatz so schreiben, dass er auch allein zitiert zulässig ist: ohne Erfolgsversprechen, Pauschalpreise oder Superlative</td><td>HWG §§ 3, 9, 11, UWG §§ 3a, 5b, GOÄ und GOZ § 5</td></tr>
 <tr><td>Eigene Kontrolle</td><td>Ohne Login in ChatGPT und Google nach Ihrem Fach in Ihrer Stadt fragen und die Antworten notieren</td><td>Mehrere Durchläufe, weil Antworten schwanken</td></tr>
 </tbody>
 </table>
@@ -64,7 +65,7 @@ written_on: 15.12.2026
 </table>
 <p>Ob eine konkrete Formulierung zulässig ist, entscheiden im Einzelfall Ihre Kammer oder eine Anwältin oder ein Anwalt für Medizinrecht.</p>
 
-<h2>Was verbietet das Heilmittelwerbegesetz auf einer Praxis-Website?</h2>
+<h3>Was verbietet das Heilmittelwerbegesetz auf einer Praxis-Website?</h3>
 <p>Das Heilmittelwerbegesetz, kurz HWG, gilt nach § 1 Abs. 1 Nr. 2 HWG auch für Werbung für „andere Mittel, Verfahren, Behandlungen und Gegenstände“, soweit sich die Werbeaussage auf „die Erkennung, Beseitigung oder Linderung von Krankheiten, Leiden, Körperschäden oder krankhaften Beschwerden beim Menschen“ bezieht. Erfasst sind nach Buchstabe c auch „operative plastisch-chirurgische Eingriffe zur Veränderung des menschlichen Körpers ohne medizinische Notwendigkeit“. Leistungsseiten einer Praxis können deshalb unter das HWG fallen. Das Gesetz wurde laut gesetze-im-internet.de zuletzt durch Artikel 5 des Gesetzes vom 26. Juni 2026 geändert.</p>
 <p>§ 3 HWG beginnt mit dem Satz: „Unzulässig ist eine irreführende Werbung.“ Irreführend ist nach dieser Vorschrift unter anderem eine Werbung, die fälschlich den Eindruck erweckt, ein Erfolg sei mit Sicherheit zu erwarten. Formulierungen wie „schmerzfrei garantiert“ oder „dauerhaft beschwerdefrei“ sind deshalb ein Risiko.</p>
 <p>§ 11 Abs. 1 HWG regelt Werbung „außerhalb der Fachkreise“, also gegenüber Patientinnen und Patienten. Für eine Praxis-Website sind vor allem drei Nummern wichtig. Nr. 3 betrifft die Wiedergabe von Krankengeschichten, wenn sie missbräuchlich, abstoßend oder irreführend erfolgt oder „durch eine ausführliche Beschreibung oder Darstellung zu einer falschen Selbstdiagnose verleiten kann“. Nr. 5 betrifft bildliche Darstellungen, die Veränderungen des menschlichen Körpers auf Grund von Krankheiten oder Schädigungen in missbräuchlicher, abstoßender oder irreführender Weise verwenden. Nr. 11 betrifft Werbung „mit Äußerungen Dritter, insbesondere mit Dank-, Anerkennungs- oder Empfehlungsschreiben“, und zwar dann, „wenn diese in missbräuchlicher, abstoßender oder irreführender Weise erfolgen“.</p>
@@ -82,6 +83,35 @@ written_on: 15.12.2026
 <tr><td>Werbung zu Krebs, Suchtkrankheiten, meldepflichtigen Infektionen</td><td>Eingeschränkt nach § 12 Abs. 2 HWG mit Anlage</td></tr>
 </tbody>
 </table>
+
+<h2>Was darf in Texten stehen, die ChatGPT und Google zitieren sollen?</h2>
+<p>Ein Text, den ChatGPT oder die KI-Übersicht von Google zitieren soll, bleibt ein Text auf Ihrer Praxis-Website. Für ihn gelten deshalb dieselben Regeln wie für jede andere Seite: das Heilmittelwerbegesetz, die Berufsordnung Ihrer Kammer, die Gebührenordnung und das Gesetz gegen den unlauteren Wettbewerb, kurz UWG.</p>
+<p>Solche Texte geraten trotzdem leichter an die Grenze, weil sie kurze, klare Antworten geben sollen. Ein Satz wie „Nach der Behandlung sind Sie dauerhaft schmerzfrei“ lässt sich gut zitieren, kann aber nach § 3 HWG irreführend sein, weil er einen sicheren Erfolg verspricht. Dazu kommt: Eine KI gibt einzelne Sätze ohne den Zusammenhang Ihrer Seite wieder. Ein Hinweis im nächsten Absatz, dass jeder Verlauf anders ist, erscheint in der Antwort dann womöglich nicht. Schreiben Sie deshalb jeden Absatz so, dass er auch allein zulässig ist.</p>
+<p>Die folgende Tabelle ordnet typische Inhalte für KI-Antworten den Regeln zu. Die Beispiele sind Formulierungen zur Orientierung und ersetzen keine Prüfung durch Ihre Kammer.</p>
+<table>
+<thead>
+<tr><th>Inhalt</th><th>Zulässig formuliert</th><th>Heikel oder verboten</th></tr>
+</thead>
+<tbody>
+<tr><td>Antwort auf eine häufige Frage</td><td>„Eine Parodontitisbehandlung umfasst in unserer Praxis mehrere Termine. Den Ablauf besprechen wir nach der Untersuchung.“</td><td>„Bei uns ist Parodontitis nach einer Sitzung geheilt.“ (irreführend nach § 3 HWG)</td></tr>
+<tr><td>Kosten von Selbstzahlerleistungen</td><td>Hinweis, dass das Honorar nach GOÄ oder GOZ berechnet wird, zwischen dem 1,0-fachen und dem 3,5-fachen Satz</td><td>Pauschalpreise und Rabatte, laut Bundesärztekammer ein Konflikt mit § 5 GOÄ und der GOZ</td></tr>
+<tr><td>Patientenstimmen</td><td>Bewertungen mit dem Hinweis, ob und wie Sie prüfen, dass sie von Patienten stammen (§ 5b Abs. 3 UWG)</td><td>Gefälschte oder gekaufte Bewertungen (UWG, Anhang Nr. 23b und 23c), missbräuchliche oder irreführende Dankschreiben (§ 11 Abs. 1 Nr. 11 HWG)</td></tr>
+<tr><td>Vorher-nachher-Bilder</td><td>Sachliche Darstellungen bei medizinisch notwendigen Behandlungen, laut Bundesärztekammer seit der HWG-Reform 2012 grundsätzlich erlaubt</td><td>Bei Eingriffen ohne medizinische Notwendigkeit, laut BGH auch bei Hyaluron-Injektionen (§ 11 Abs. 1 Satz 3 HWG)</td></tr>
+<tr><td>Online-Sprechstunde</td><td>Hinweis auf eine Videosprechstunde für Fälle, in denen nach anerkannten fachlichen Standards kein persönlicher Kontakt nötig ist (§ 9 Satz 2 HWG)</td><td>Werbung für Diagnose oder Behandlung ohne eigene Wahrnehmung am Patienten (§ 9 Satz 1 HWG)</td></tr>
+<tr><td>Vergleiche mit anderen Praxen</td><td>Sachliche Angaben zu Ausstattung, Sprachen und Sprechzeiten</td><td>„Die beste Zahnarztpraxis in Köln“ (anpreisend und vergleichend nach § 27 Abs. 3 MBO-Ä und § 21 Abs. 1 MBO-Z)</td></tr>
+</tbody>
+</table>
+<p>Wie weit die Verbote reichen, zeigt ein Urteil des Bundesgerichtshofs vom 31. Juli 2025 (Az. I ZR 170/24). Laut einem Bericht im Hessischen Ärzteblatt 03/2026 der Landesärztekammer Hessen hat der BGH das Verbot von Vorher-nachher-Bildern auf Hyaluron-Injektionen angewandt, die die Form des Gesichts oder Körpers verändern. Werbung für die Injektionen ohne solche Bilder bleibt laut demselben Bericht erlaubt. Offene Fragen sieht die Kammer bei Microneedling und Laserbehandlungen.</p>
+<p>Verstöße gegen diese Regeln haben eine zweite Seite. Nach § 3a UWG handelt unlauter, wer gegen eine gesetzliche Vorschrift verstößt, die auch das Verhalten am Markt regelt, wenn das Patienten oder Mitbewerber spürbar beeinträchtigen kann. Dann können Mitbewerber und Verbände abmahnen und klagen. Die Bundesärztekammer nennt in ihrem Leitfaden „Arzt, Werbung, Öffentlichkeit“ aus dem Jahr 2017 beworbene Pauschalpreise als Beispiel für einen solchen Verstoß.</p>
+<p>So prüfen Sie einen Text, bevor Sie ihn veröffentlichen:</p>
+<ol>
+<li>Lesen Sie jeden Absatz einzeln und streichen Sie Sätze, die allein gelesen einen sicheren Erfolg versprechen.</li>
+<li>Streichen Sie Superlative und Vergleiche mit anderen Praxen.</li>
+<li>Ersetzen Sie Pauschalpreise und Rabatte durch einen Hinweis, wie sich das Honorar nach GOÄ oder GOZ berechnet.</li>
+<li>Prüfen Sie alle Bilder auf Vorher-nachher-Vergleiche bei Eingriffen ohne medizinische Notwendigkeit, auch bei Injektionen.</li>
+<li>Schreiben Sie bei jeder Sammlung von Patientenstimmen dazu, woher die Bewertungen stammen und ob Sie sie prüfen.</li>
+<li>Lassen Sie Texte zu Selbstzahlerleistungen und ästhetischen Behandlungen von Ihrer Kammer oder einer Anwältin oder einem Anwalt für Medizinrecht prüfen.</li>
+</ol>
 
 <h2>Wie richte ich das Google-Unternehmensprofil einer Praxis richtig ein?</h2>
 <p>Google behandelt Ärztinnen, Ärzte, Zahnärztinnen und Zahnärzte in seinen „Richtlinien zur Darstellung Ihres Unternehmens auf Google“ als sogenannte individuelle Fachkräfte. Eine Ärztin oder ein Arzt soll laut dieser Seite (Stand Dezember 2026) ein eigenes Profil bekommen, wenn sie oder er direkt mit Patienten arbeitet und am bestätigten Standort während der angegebenen Zeiten erreichbar ist. Mitarbeitende am Empfang oder in der Assistenz bekommen kein eigenes Profil, und eine Person soll nicht für jedes Fachgebiet ein weiteres Profil anlegen.</p>
@@ -101,6 +131,7 @@ written_on: 15.12.2026
 
 <h2>Wie gehe ich mit Bewertungen auf Google und Jameda um?</h2>
 <p>Google verbietet in seinen Richtlinien zu verbotenen und eingeschränkten Inhalten für Maps (Stand Dezember 2026) Anreize für Bewertungen, etwa Geld, Rabatte oder kostenlose Leistungen. Ebenso untersagt ist es, negative Bewertungen zu verhindern oder gezielt nur zufriedene Patienten um eine positive Bewertung zu bitten. Bewertungen von Mitarbeitenden oder Familienangehörigen gelten laut Google als Interessenkonflikt und sind nicht erlaubt.</p>
+<p>Neben den Regeln von Google gilt das UWG. Nach Nr. 23c des Anhangs zum UWG ist es stets unzulässig, gefälschte Bewertungen abzugeben oder in Auftrag zu geben oder Bewertungen in sozialen Medien falsch darzustellen. Gekaufte Bewertungen über eine Agentur scheiden damit aus. Zeigen Sie Bewertungen auf Ihrer eigenen Website, verlangt § 5b Abs. 3 UWG, dass Sie angeben, ob und wie Sie sicherstellen, dass sie von Personen stammen, die Ihre Leistung genutzt haben. Nach Nr. 23b des Anhangs ist es unzulässig, das zu behaupten, ohne es angemessen zu prüfen. Ein kurzer Satz unter den Bewertungen genügt, zum Beispiel „Auszüge aus Bewertungen in unserem Google-Unternehmensprofil. Wir prüfen nicht, ob die Verfasser bei uns in Behandlung waren.“</p>
 <p>Daraus folgt eine einfache Regel für den Praxisalltag: Bitten Sie alle Patienten auf dieselbe Weise um eine Bewertung, zum Beispiel mit einer Karte am Empfang oder einem Hinweis in der Terminbestätigung. Den passenden Link und einen QR-Code erzeugen Sie laut Google-Hilfe im Unternehmensprofil im Bereich der Rezensionen, der QR-Code lässt sich dort nur im Browser am Computer abrufen. Mehr zum Vorgehen steht im Artikel <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen bekommen</a>.</p>
 <p>Auf Bewertungen dürfen Sie antworten. Google prüft Antworten auf seine Inhaltsrichtlinien, zeigt sie im Namen der Praxis und benachrichtigt die Person, die bewertet hat. Für Ärztinnen und Ärzte gilt dabei die Schweigepflicht nach § 9 Abs. 1 MBO-Ä, die alles umfasst, was ihnen in ihrer Eigenschaft als Ärztin oder Arzt anvertraut oder bekannt geworden ist. Bestätigen Sie in einer Antwort deshalb nicht, dass jemand bei Ihnen in Behandlung war, und nennen Sie keine Diagnose oder Behandlungsdetails. Eine gute Antwort dankt sachlich und lädt bei Kritik zu einem Gespräch in der Praxis ein.</p>
 <p>Jameda ist ein Bewertungsportal für Ärztinnen, Ärzte und Zahnärzte. Prüfen Sie Ihren Eintrag dort, ob Adresse, Sprechzeiten und Fachrichtung stimmen und mit Ihrem Google-Profil übereinstimmen. Die Regeln für Bewertungen und Antworten legt jedes Portal selbst fest. Lesen Sie die Regeln von Jameda deshalb auf der Website des Portals, bevor Sie Patienten dorthin schicken oder auf eine Bewertung antworten.</p>
@@ -133,6 +164,8 @@ written_on: 15.12.2026
 <h2>Häufige Fragen</h2>
 <h3>Darf ich Google-Bewertungen meiner Patienten auf der Praxis-Website zeigen?</h3>
 <p>Das HWG verbietet in § 11 Abs. 1 Nr. 11 Werbung mit Äußerungen Dritter dann, wenn sie missbräuchlich, abstoßend oder irreführend erfolgt. Zusätzlich verbietet die Berufsordnung anpreisende Werbung. Ob Ihre konkrete Darstellung zulässig ist, klären Sie am besten mit Ihrer Kammer.</p>
+<h3>Darf ich auf meiner Website Festpreise für Leistungen wie Bleaching nennen?</h3>
+<p>Laut Leitfaden der Bundesärztekammer (2017) stehen beworbene Pauschalpreise und Rabatte im Konflikt mit § 5 GOÄ und für Zahnärzte mit der GOZ, weil sich das Honorar nach dem Gebührenrahmen zwischen dem 1,0-fachen und dem 3,5-fachen Satz richtet. Für Zahnärzte hat das Kammergericht Berlin 2013 (Az. 5 U 88/12) eine beworbene professionelle Zahnreinigung unter dem GOZ-Mindestsatz als unzulässig eingestuft, so die Urteilsdatenbank der Bundeszahnärztekammer. Schreiben Sie statt eines Festpreises, wie sich das Honorar berechnet, und nennen Sie die Kosten im persönlichen Gespräch.</p>
 <h3>Darf ich Patienten für eine Bewertung einen kleinen Rabatt anbieten?</h3>
 <p>Nein. Google verbietet Anreize für Bewertungen wie Geld, Rabatte oder kostenlose Leistungen ausdrücklich. Solche Bewertungen können entfernt werden.</p>
 <h3>Braucht jede Ärztin und jeder Arzt ein eigenes Google-Profil?</h3>
@@ -163,11 +196,20 @@ written_on: 15.12.2026
 <li>Google Search Central, KI-Funktionen und Ihre Website, https://developers.google.com/search/docs/appearance/ai-features, geprüft am 15.12.2026</li>
 <li>Google Search Console Hilfe, Steuerung für generative KI-Funktionen der Suche, https://support.google.com/webmasters/answer/16908024, geprüft am 15.12.2026</li>
 <li>OpenAI Hilfe, Searching the web with ChatGPT, https://help.openai.com/en/articles/9237897-searching-the-web, geprüft am 15.12.2026</li>
+<li>Heilmittelwerbegesetz, § 9 (Fernbehandlung), https://www.gesetze-im-internet.de/heilmwerbg/__9.html, geprüft am 15.12.2026</li>
+<li>Gesetz gegen den unlauteren Wettbewerb (UWG), §§ 3a, 5b und Anhang Nr. 23b und 23c, https://www.gesetze-im-internet.de/uwg_2004/BJNR141400004.html, geprüft am 15.12.2026</li>
+<li>Gebührenordnung für Ärzte (GOÄ), § 5, https://www.gesetze-im-internet.de/go__1982/__5.html, geprüft am 15.12.2026</li>
+<li>Gebührenordnung für Zahnärzte (GOZ), § 5, https://www.gesetze-im-internet.de/goz_1987/__5.html, geprüft am 15.12.2026</li>
+<li>Bundesärztekammer, Arzt, Werbung, Öffentlichkeit (2017), https://www.bundesaerztekammer.de/fileadmin/user_upload/downloads/pdf-Ordner/Recht/Arzt-Werbung-Oeffentlichkeit.pdf, geprüft am 15.12.2026</li>
+<li>Landesärztekammer Hessen, Hessisches Ärzteblatt 03/2026, Keine Werbung mit Vorher-nachher-Bildern für Hyaluron-Injektionen (BGH, 31.07.2025, I ZR 170/24), https://www.laekh.de/fileadmin/user_upload/Heftarchiv/Einzelartikel/2026/03_2026/Recht_Keine_Werbung_Hyaluron_Injektionen.pdf, geprüft am 15.12.2026</li>
+<li>Bundeszahnärztekammer, Urteilsdatenbank Berufsrecht, Werbung mit Pauschalpreisen und Unterschreitung des Mindestsatzes der GOZ (KG Berlin, 09.08.2013, 5 U 88/12), https://www.bzaek.de/recht/urteiledatenbank-berufsrecht/urteil/werbung-mit-pauschalpreisen-fuer-zahnaerztliche-leistungen-und-unterschreitung-des-mindestsatzes-der-goz.html, geprüft am 15.12.2026</li>
 </ul>
 
 ---FAQ---
 Q: Darf ich Google-Bewertungen meiner Patienten auf der Praxis-Website zeigen?
 A: Das HWG verbietet in § 11 Abs. 1 Nr. 11 Werbung mit Äußerungen Dritter dann, wenn sie missbräuchlich, abstoßend oder irreführend erfolgt. Zusätzlich verbietet die Berufsordnung anpreisende Werbung. Ob Ihre konkrete Darstellung zulässig ist, klären Sie am besten mit Ihrer Kammer.
+Q: Darf ich auf meiner Website Festpreise für Leistungen wie Bleaching nennen?
+A: Laut Leitfaden der Bundesärztekammer (2017) stehen beworbene Pauschalpreise und Rabatte im Konflikt mit § 5 GOÄ und für Zahnärzte mit der GOZ, weil sich das Honorar nach dem Gebührenrahmen zwischen dem 1,0-fachen und dem 3,5-fachen Satz richtet. Für Zahnärzte hat das Kammergericht Berlin 2013 (Az. 5 U 88/12) eine beworbene professionelle Zahnreinigung unter dem GOZ-Mindestsatz als unzulässig eingestuft, so die Urteilsdatenbank der Bundeszahnärztekammer. Schreiben Sie statt eines Festpreises, wie sich das Honorar berechnet, und nennen Sie die Kosten im persönlichen Gespräch.
 Q: Darf ich Patienten für eine Bewertung einen kleinen Rabatt anbieten?
 A: Nein. Google verbietet Anreize für Bewertungen wie Geld, Rabatte oder kostenlose Leistungen ausdrücklich. Solche Bewertungen können entfernt werden.
 Q: Braucht jede Ärztin und jeder Arzt ein eigenes Google-Profil?
