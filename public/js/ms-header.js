@@ -50,7 +50,7 @@ d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest(
 
 (function(){
 if(window.__msCal)return;window.__msCal=1;
-var CAL='https://calendly.com/peer-mangostudio/let-s-talk-about-your-business';
+var CAL='https://calendly.com/peer-mangostudio/kostenlose-erstberatung';
 var BOOK=['Gespräch buchen','Website besprechen','Gespräch mit Peer buchen','Report bestellen','Fix anfragen','Fix, Guided anfragen','Fix, Done for You anfragen','Projekt besprechen'];
 var calQ=[],calS=null;
 var cal=function(cb,fail){if(window.Calendly){cb();return;}calQ.push(cb);if(calS)return;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);calS=document.createElement('script');calS.src='https://assets.calendly.com/assets/external/widget.js';calS.async=true;calS.onload=function(){var q=calQ;calQ=[];q.forEach(function(f){f();});};calS.onerror=function(){calQ=[];calS=null;if(fail)fail();};document.head.appendChild(calS);};
