@@ -5,40 +5,44 @@ import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 const dir = path.resolve('content/ergebnisse');
-const order = ['immobilien-klose', 'hanseherz-immobilien', 'fischer-geserich', 'daniel-schuetz', 'autorenexpress', 'your-web-team', 'juan-valdez-nz', 'michaelshof-sammatz'];
+const order = ['immobilien-klose', 'Immobilien Klose · hanseherz-immobilien', 'fischer-geserich', 'daniel-schuetz', 'autorenexpress', 'your-web-team', 'juan-valdez-nz', 'michaelshof-sammatz'];
 const all = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))).sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
-const [first, ...rest] = all;
+const rows = [
+  ['immobilien-klose', 'Immobilien Klose · Google KI-Modus · 10.12.2026', 'Gewerbemakler in Bielefeld, im KI-Modus von Google zuerst genannt', 'Bei „Bester Makler in Bielefeld für Gewerbeimmobilien“ an erster Stelle.', '1.'],
+  ['hanseherz-immobilien', 'HanseHerz Immobilien · Website · Hamburg', 'Ein Hamburger Maklerbüro mit einer Seite für jeden seiner Stadtteile', 'Website überarbeitet und um Seiten für 30 Stadtteile erweitert. Die erste Messung folgt.'],
+  ['fischer-geserich', 'Fischer & Geserich · 12 Wochen Sichtbarkeit · Berlin', 'Ein Berliner Maklerbüro, dessen Bezirksseiten Google nicht fand', '16 fertige Bezirksseiten waren für Google unsichtbar. Wir verlinken sie, die erste Messung folgt Anfang 2027.'],
+  ['daniel-schuetz', 'Daniel Schütz · Bürgermeisterwahl · Elbtalaue', 'Ein Kandidat, über den KI-Assistenten jetzt das Richtige sagen', 'Kampagnen-Website mit sieben Seiten, gebaut für Wähler und für KI-Assistenten.'],
+  ['autorenexpress', 'Autorenexpress · Ausgangslage · 9 von 120 Antworten', 'Ein Geschenk-Abo, das die KI bei Geschenkfragen nie nannte', 'Vor unserer Arbeit nannten ChatGPT, Perplexity, Claude und Google das Unternehmen in 9 von 120 Antworten, bei Geschenkfragen in keiner.'],
+  ['your-web-team', 'Your Web Team · Aufrufe im Monat · vorher 930', 'Eine Webdesign-Agentur holt sich unseren Rat für ihre eigenen Kunden', 'Videos mit getesteten Varianten für den Kanal der Agentur.', '40.000+'],
+  ['juan-valdez-nz', 'Juan Valdez NZ · Kampagnen und SEO · Neuseeland', 'Saisonale Kampagnen und ein technisches SEO-Fundament für einen Online-Kaffeeshop', 'Newsletter zu jeder Saison und die technische Grundlage für die Suche.'],
+  ['michaelshof-sammatz', 'Michaelshof Sammatz · Audit · Wendland', 'Ein technisches Audit für eine Organisation mit 300 Menschen', '25 technische Probleme, nach Wichtigkeit sortiert, mit Plan für die Behebung.'],
+].map(([slug, mono, h, t, big]) => ({ slug, mono, h, t, big, d: all.find((x) => x.slug === slug) }));
 const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Ergebnisse von Mango Studio', hasPart: all.map((d) => ({ '@type': 'Article', headline: d.h1, url: `https://mangostudio.ai/ergebnisse/${d.slug}` })) }];
 ---
 <Base title="Ergebnisse: Kundenprojekte mit Zahlen | Mango Studio" description="Acht Kundenprojekte von Mango Studio mit Ausgangslage, Arbeit und Ergebnis: von der ersten Nennung im KI-Modus von Google bis zu 30 neuen Stadtteilseiten." schema={schema}>
-  <section class="sp-hero is-flat" aria-labelledby="h1">
+  <section class="sp-hero is-flat er-hero" aria-labelledby="h1">
     <div class="m28-w">
       <p class="sp-bc"><a href="/">Start</a> / Ergebnisse</p>
       <h1 id="h1">Ergebnisse</h1>
-      <p class="sp-in">Acht Kundenprojekte, jedes mit Ausgangslage, unserer Arbeit und dem Stand heute. Jede Zahl stammt aus dem Projekt.</p>
+      <p class="sp-in">Acht Kundenprojekte, jedes mit Ausgangslage, unserer Arbeit und dem Stand heute. Jede Angabe hat ein Datum.</p>
     </div>
   </section>
-  <section class="m28">
+  <section class="m28 er-sec">
     <div class="m28-w">
-      <a class="cs-top" href={`/ergebnisse/${first.slug}`}>
-        <div>
-          <p class="kick"><i></i>{first.label}</p>
-          <h2>{first.h1}</h2>
-          <ul>{first.stats.slice(0, 2).map(([n, t]) => <li><b>{n}</b><span>{t}</span></li>)}</ul>
-          <p class="lv-go">Fallstudie lesen</p>
-        </div>
-        <img src={first.cover} alt={first.coverAlt} />
-      </a>
-      <div class="cs-l">
-        {rest.map((d) => (
-          <a href={`/ergebnisse/${d.slug}`}>
-            <img src={d.cover} alt={d.coverAlt} loading="lazy" />
-            <p class="kick"><i></i>{d.label}</p>
-            <h2>{d.h1}</h2>
-            {d.stats[0] && <p class="cs-ls"><b>{d.stats[0][0]}</b>{d.stats[0][1]}</p>}
-          </a>
+      <ul class="er">
+        {rows.map((r) => (
+          <li><a href={`/ergebnisse/${r.slug}`}>
+            <div>
+              <p class="dm-cap">{r.mono}</p>
+              {r.big && <b>{r.big}</b>}
+              <h2>{r.h}</h2>
+              <p>{r.t}</p>
+              <span class="tlink">Zur Fallstudie</span>
+            </div>
+            <img src={r.d.cover} alt={r.d.coverAlt} loading="lazy" />
+          </a></li>
         ))}
-      </div>
+      </ul>
     </div>
   </section>
   <Cta />

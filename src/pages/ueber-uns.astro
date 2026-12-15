@@ -25,11 +25,10 @@ const team = [
   ['Jesús Agamez', 'Mitgründer', 'Strategie, Marke und Texte', 'Spanisch, Englisch', '/team/jesus-agamez', '/m/c14dcfe74d487dd2bd-6aef2094223a7f469d871edf-jesus-agamez-810-7c0abd.webp'],
 ];
 const how = [
-  ['Ergebnis zuerst', 'Wenn etwas Ihnen keine Kunden bringt, bauen wir es nicht, auch wenn die Rechnung dadurch kleiner wird.'],
-  ['Klare Worte', 'Sie wissen immer, wo Sie stehen, mit Zahlen und Datum.'],
-  ['Verständlich', 'Wenn Sie ein Wörterbuch brauchen, haben wir es falsch geschrieben.'],
-  ['Schnell', 'Die ersten Änderungen gehen innerhalb von zwei Wochen online.'],
-  ['Persönlich', 'Sie arbeiten direkt mit uns beiden, ohne Projektmanager dazwischen.'],
+  'Wir bauen nichts, was Ihnen keine Kunden bringt, auch wenn die Rechnung dadurch kleiner wird.',
+  'Die ersten Änderungen gehen innerhalb von zwei Wochen online.',
+  'Sie bekommen jeden Monat die Antworten von ChatGPT und Google im Wortlaut, mit Datum.',
+  'Einer von uns beiden antwortet Ihnen innerhalb von 24 Stunden.',
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEntity: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai', foundingDate: '2025',
   address: { '@type': 'PostalAddress', streetAddress: 'Im Dorfe 11', postalCode: '29490', addressLocality: 'Neu Darchau', addressCountry: 'DE' },
@@ -41,8 +40,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEn
     <div class="m28-w">
       <div class="sp-txt">
         <p class="sp-bc"><a href="/">Start</a> / Über uns</p>
-        <h1 id="h1">Zwei Gründer, ein Ziel: dass Kunden Sie finden</h1>
-        <p class="sp-in">Mango Studio sind Peer Jülich und Jesús Agamez. Wir haben Mango gegründet, weil viele gute Unternehmen online kaum zu finden sind, obwohl ihre Arbeit überzeugt.</p>
+        <h1 id="h1">Wir sind Peer und Jesús.</h1>
+        <p class="sp-in">Wir haben Mango Studio 2025 gegründet, nachdem wir beim Michaelshof Sammatz gemeinsam Marketing und Technik für 300 Menschen aufgebaut hatten. Heute arbeiten wir für Unternehmen in Deutschland, Österreich und Neuseeland, direkt und ohne Projektmanager dazwischen.</p>
       </div>
       <figure class="sp-vis ab-ph"><img src={founders.src} alt={founders.alt} /></figure>
     </div>
@@ -55,7 +54,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEn
     </div>
   </section>
 
-  <section class="m28 dk" aria-labelledby="h-s">
+  <section class="m28 is-paper" aria-labelledby="h-s">
     <div class="m28-w">
       <div class="m28-top"><h2 class="m28-h" id="h-s">Woher Mango kommt</h2></div>
       <ol class="stp is-3">{story.map(([k, a, b]) => <li><span class="ab-y">{k}</span><h3>{a}</h3><p>{b}</p></li>)}</ol>
@@ -74,7 +73,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEn
   <div class="mb">
     <section class="mb-sec" aria-labelledby="h-w"><div class="mb-w mb-g">
       <div><h2 id="h-w">Wie wir arbeiten</h2><p class="mb-sub"><a href="/so-arbeiten-wir">Der Ablauf Schritt für Schritt</a></p></div>
-      <div><ul class="mb-list">{how.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul></div>
+      <div><ul class="mb-list">{how.map((a) => <li><h3>{a}</h3></li>)}</ul></div>
     </div></section>
   </div>
   <Cta />

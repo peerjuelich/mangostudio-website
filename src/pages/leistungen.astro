@@ -14,11 +14,11 @@ const rows = [
     img: '/img/sites/fg-realestate-d.jpg', shot: true },
   { id: 'google-ads', n: 'Google Ads', href: '/google-ads', go: 'Mehr zu Google Ads',
     d: 'Anzeigen für die Suchen, bei denen jemand jetzt einen Anbieter braucht. Wir messen sie an Anrufen und Anfragen.',
-    items: [['Betreuung', 'ab 490 € im Monat'], ['Werbebudget', 'geht direkt an Google'], ['Gemessen an', 'Anrufen und Anfragen']],
+    items: [['Betreuung', 'ab 490 € im Monat, zuzüglich Werbebudget'], ['Werbebudget', 'geht direkt an Google'], ['Gemessen an', 'Anrufen und Anfragen']],
     fig: ['ab 490 €', 'im Monat, zuzüglich Werbebudget'] },
   { id: 'ki-automatisierung', n: 'KI-Automatisierung und Radare', href: '/ki-automatisierung', go: 'Beispiele ansehen',
     d: 'Radare, die Ihnen neue Kunden früh melden, und Assistenten, die wiederkehrende Büroarbeit erledigen.',
-    items: [['Radar', 'auf Anfrage'], ['Büro-Assistent', 'auf Anfrage'], ['Angebot', 'mit Festpreis']],
+    items: [['Preis', 'Festpreis vor dem Start']],
     fig: ['Festpreis', 'vor dem Start, für jedes Projekt'] },
 ];
 const path = [
@@ -31,7 +31,7 @@ const cmp = [
   ['Mit wem Sie sprechen', 'Mit den Gründern', 'Mit einem Account Manager', 'Sie sind auf sich gestellt'],
   ['Google und KI zusammen', 'Ja', 'Meist nur Google', 'Mit Einarbeitung'],
   ['Erste Änderungen online', 'Innerhalb von zwei Wochen', 'Nach Angebot und Planung', 'Wenn Sie Zeit finden'],
-  ['Preise', 'Offen auf der Website, Festpreis nach der Analyse', 'Auf Anfrage', 'Ihre eigenen Stunden'],
+  ['Preise', 'Preise auf der Website, bei Automatisierung Festpreis vor dem Start', 'Preis erst im Gespräch', 'Ihre eigenen Stunden'],
   ['Gemessen gegen Ihre Wettbewerber', 'Jeden Monat', 'Manchmal', 'Nein'],
   ['Kostenloser Check vorab', 'Ja, Ergebnis in 24 Stunden', 'Manchmal', 'Nein'],
   ['Was bleibt, wenn Sie aufhören', 'Alles gehört Ihnen', 'Oft an die Agentur gebunden', 'Alles gehört Ihnen'],
@@ -56,28 +56,23 @@ const schema = [
   <section class="sp-hero is-flat" aria-labelledby="h1">
     <div class="m28-w">
       <p class="sp-bc"><a href="/">Start</a> / Leistungen</p>
-      <h1 id="h1">Vier Wege zu mehr Anfragen</h1>
-      <p class="sp-in">Wir machen Ihr Unternehmen bei Google und ChatGPT sichtbar, bauen Ihre Website, schalten Ihre Anzeigen und automatisieren, was Zeit kostet. Die Preise stehen offen auf dieser Seite.</p>
-      <div class="sp-cta"><a class="btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="btn is-line" href="/preise">Alle Preise</a></div>
+      <h1 id="h1">Gefunden werden, bei Google und in KI-Antworten.</h1>
+      <p class="sp-in">Darum geht es in jedem Projekt. Websites, Google Ads und Automatisierung bauen wir dann, wenn sie dabei helfen.</p>
+      <div class="sp-cta"><a class="btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="btn is-line" href="/preise">Preise ansehen</a></div>
     </div>
   </section>
 
   <section class="m28" aria-labelledby="h-l">
     <div class="m28-w">
       <h2 class="sr" id="h-l">Unsere Leistungen</h2>
-      <div class="lv">
-        {rows.map((r) => (
-          <a class="lv-r" id={r.id} href={r.href}>
-            <div class="lv-t">
-              <h3>{r.n}</h3>
-              <p>{r.d}</p>
-              <ul>{r.items.map(([a, b]) => <li>{a}<span>{b}</span></li>)}</ul>
-              <p class="lv-go">{r.go}</p>
-            </div>
-{r.img ? <div class:list={['lv-v', r.shot && 'is-shot']} style={`background-image:url(${r.img})`} role="img" aria-label={`Beispiel: ${r.n}`}></div> : <div class="lv-v is-fig"><p><b>{r.fig[0]}</b>{r.fig[1]}</p></div>}
-          </a>
-        ))}
-      </div>
+      <a class="lz-main" href={rows[0].href} id={rows[0].id}>
+        <div><p class="dm-cap">Der Kern jedes Projekts</p><h3>{rows[0].n}</h3></div>
+        <div><p>{rows[0].d}</p><ul>{rows[0].items.map(([a, b]) => <li>{a}<span>{b}</span></li>)}</ul><span class="tlink">{rows[0].go}</span></div>
+      </a>
+      <p class="dm-cap lz-cap">Erweiterungen</p>
+      <ul class="lz-list">
+        {rows.slice(1).map((r) => <li><a href={r.href} id={r.id}><h3>{r.n}</h3><p>{r.d}</p><small>{r.items[0][1]}</small></a></li>)}
+      </ul>
     </div>
   </section>
 

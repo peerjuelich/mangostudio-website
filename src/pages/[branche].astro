@@ -18,7 +18,7 @@ const services = [
   ['Sichtbarkeits-Analyse', 'Sie sehen, wer statt Ihnen genannt wird, warum, und was Sie zuerst ändern sollten.', 'ab 990 €', '/sichtbarkeits-analyse'],
   ['Umsetzung und Websites', 'Wir bringen Website, Google-Profil, Bewertungen und Einträge auf den Stand, nach dem Google und KI auswählen.', 'ab 1.900 €', '/umsetzung'],
   ['Google Ads', 'Anzeigen für die Suchen, bei denen Kunden sofort einen Anbieter brauchen.', 'ab 490 € im Monat', '/google-ads'],
-  ['KI-Automatisierung', 'Abläufe und Radare, die Ihnen Arbeit abnehmen.', 'auf Anfrage', '/ki-automatisierung'],
+  ['KI-Automatisierung', 'Abläufe und Radare, die Ihnen Arbeit abnehmen.', 'Festpreis vor dem Start', '/ki-automatisierung'],
 ];
 const articles = getArticles();
 const own = d.article ? d.article.split('/').pop() : null;
@@ -40,28 +40,28 @@ const schema = [
 ];
 ---
 <Base title={d.title} description={d.description} schema={schema}>
-  <section class="sp-hero ib-hero" aria-labelledby="h1">
+  <section class:list={['sp-hero ib-hero', d.slug !== 'immobilienmakler' && 'is-flat']} aria-labelledby="h1">
     <div class="m28-w">
       <div class="ib-hero-t">
         <p class="sp-bc"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / {d.crumb}</p>
         <h1 id="h1">{d.h1}</h1>
         <p class="sp-in">{d.intro}</p>
         <div class="sp-cta"><a class="btn" href={`/kostenloser-check?branche=${d.slug}`}>Kostenlos prüfen</a><a class="btn is-line" href="/kontakt">Gespräch buchen</a></div>
-        {d.proof && <p class="ib-badge"><a href="#ib-pr">Kundenprojekte aus dieser Branche finden Sie weiter unten.</a></p>}
-      </div>
-      <div class="ib-hero-v" aria-hidden="true">
-        <div class="hx-card">
-          <div class="hx-tabs"><span class="is-on">ChatGPT</span><span>Google KI-Modus</span></div>
-          <p class="hx-q">„{clean(d.card_q || d.questions[0])}“</p>
-          <p class="hx-k"><i></i>Die Frage für Sie</p>
-          <p class="hx-a">Wird hier <mark>{noun}</mark> genannt?</p>
-          <p class="ib-hero-n">Der kostenlose Check zeigt Ihnen in 24 Stunden, wen ChatGPT bei solchen Fragen heute nennt.</p>
-        </div>
-      </div>
+              </div>
+      {d.slug === 'immobilienmakler' && (
+        <figure class="hx-v ib-hero-v">
+          <p class="dm-cap">Google KI-Modus · 10.12.2026 · Ausschnitte aus der Antwort</p>
+          <a class="hx-shot" href="/ergebnisse/immobilien-klose" aria-label="Zur Fallstudie Immobilien Klose">
+            <img class="is-q" src="/m/klose-ki-modus-frage.webp" alt="Frage im KI-Modus von Google: Bester Makler in Bielefeld für Gewerbeimmobilien" width="805" height="114" />
+            <img src="/m/klose-ki-modus-adressen.webp" alt="Überschrift der Antwort: Top-Adressen für Gewerbe und Immobilien in Bielefeld" width="1032" height="64" />
+            <img class="is-n" src="/m/klose-ki-modus-nennung.webp" alt="Erstes genanntes Büro: immobilien-klose, Immobilienmakler Bielefeld" width="778" height="100" />
+          </a>
+          <figcaption><mark class="dm">Immobilien Klose</mark>, unser Kunde in Bielefeld, steht bei dieser Frage an erster Stelle. <a class="tlink" href="/ergebnisse/immobilien-klose">Zur Fallstudie</a></figcaption>
+        </figure>
+      )}
     </div>
   </section>
 
-  <nav class="ib-nav" aria-label="Auf dieser Seite"><div>{nav.map(([id, t]) => <a href={`#${id}`}>{t}</a>)}</div></nav>
 
   <section class="m28 ib" aria-labelledby="ib-p">
     <div class="m28-w">
@@ -144,7 +144,6 @@ const schema = [
     <div class="m28-w">
       <div class="m28-top">
         <h2 class="m28-h" id="ib-s">So können wir helfen</h2>
-        <p class="m28-lead">Die Preise stehen offen auf dieser Website. Nach der Analyse bekommen Sie einen Festpreis, und dabei bleibt es.</p>
       </div>
       <ul class="hm-sv-l">{services.map(([n, t, pr, u]) => <li><a href={u}><h3>{n}</h3><p>{t}</p><span>{pr}</span></a></li>)}</ul>
       <p class="m28-more"><a class="tlink" href="/leistungen">Alle Leistungen ansehen</a></p>
@@ -159,14 +158,6 @@ const schema = [
     </div>
   </section>
 
-  <script is:inline>
-    (() => {
-      const links = [...document.querySelectorAll('.ib-nav a')]; if (!links.length || !('IntersectionObserver' in window)) return;
-      const secs = links.map((a) => document.getElementById(a.getAttribute('href').slice(1))?.closest('section')).filter(Boolean);
-      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a, i) => a.classList.toggle('is-on', secs[i] === e.target)); }), { rootMargin: '-45% 0px -50% 0px' });
-      secs.forEach((s) => io.observe(s));
-    })();
-  </script>
 
   <Cta />
 </Base>

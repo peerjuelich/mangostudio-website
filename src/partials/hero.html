@@ -1,50 +1,24 @@
 <section class="hx" aria-labelledby="hx-h">
-  <div class="hx-glow" aria-hidden="true"></div>
   <div class="hx-w">
     <div class="hx-t">
-      <p class="hx-e"><i></i>Agentur für SEO, GEO, Websites und Google Ads</p>
+      <p class="hx-e">Sichtbarkeit bei Google und ChatGPT</p>
       <h1 id="hx-h">Seien Sie die <em>Antwort.</em></h1>
-      <p class="hx-in">Wenn Ihre Kunden ChatGPT oder Google fragen, wen sie beauftragen sollen, arbeiten wir dafür, dass Ihr Unternehmen in den Antworten vorkommt.</p>
+      <p class="hx-in">Wenn Ihre Kunden ChatGPT oder Google fragen, wen sie beauftragen sollen, nennt die Antwort nur wenige Firmen. Wir bauen auf, worauf sich diese Antworten stützen, angefangen bei Ihrer Website und Ihrem Google-Profil.</p>
       <form class="hx-f" action="/kostenloser-check" method="get">
         <label class="sr" for="hx-url">Ihre Website</label>
-        <input id="hx-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="Ihre Website, z. B. ihre-firma.de" />
+        <input id="hx-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />
         <button type="submit">Kostenlos prüfen</button>
       </form>
-      <ul class="hx-p">
-        <li>Ergebnis in 24 Stunden</li>
-        <li>Preise offen auf der Website</li>
-        <li>Die Gründer als Ansprechpartner</li>
-      </ul>
+      <p class="hx-p">Antwort in 24 Stunden per WhatsApp · kostenlos</p>
     </div>
-    <div class="hx-v" aria-hidden="true">
-      <div class="hx-card">
-        <div class="hx-tabs"><span class="is-on" data-hx-tab>ChatGPT</span><span data-hx-tab>Google KI-Modus</span></div>
-        <p class="hx-q" data-hx-q>„Welchen Steuerberater in Köln können Sie empfehlen?“</p>
-        <p class="hx-k"><i></i>Die Frage für Sie</p>
-        <p class="hx-a">Wird hier <mark>Ihr Unternehmen</mark> genannt? <span data-hx-a>Der kostenlose Check zeigt es Ihnen in 24 Stunden.</span></p>
-        <ul class="hx-src"><li>ihre-firma.de</li><li>Google-Profil</li><li>Bewertungen</li></ul>
-      </div>
-      <a class="hx-proof" href="/ergebnisse/immobilien-klose" tabindex="-1">
-        <span>Google KI-Modus, 10.12.2026</span>
-        <b>Immobilien Klose als Erster genannt</b>
-        <em>bei „Bester Makler in Bielefeld für Gewerbeimmobilien“</em>
+    <figure class="hx-v">
+      <p class="dm-cap">Google KI-Modus · 10.12.2026 · Ausschnitte aus der Antwort</p>
+      <a class="hx-shot" href="/ergebnisse/immobilien-klose" aria-label="Zur Fallstudie Immobilien Klose">
+        <img class="is-q" src="/m/klose-ki-modus-frage.webp" alt="Frage im KI-Modus von Google: Bester Makler in Bielefeld für Gewerbeimmobilien" width="805" height="114" />
+        <img src="/m/klose-ki-modus-adressen.webp" alt="Überschrift der Antwort: Top-Adressen für Gewerbe und Immobilien in Bielefeld" width="1032" height="64" />
+        <img class="is-n" src="/m/klose-ki-modus-nennung.webp" alt="Erstes genanntes Büro: immobilien-klose, Immobilienmakler Bielefeld, 5 von 5 Sternen bei 20 Bewertungen" width="778" height="100" />
       </a>
-    </div>
+      <figcaption><mark class="dm">Immobilien Klose</mark>, Gewerbemakler in Bielefeld, steht bei dieser Frage an erster Stelle. <a class="tlink" href="/ergebnisse/immobilien-klose">Zur Fallstudie</a></figcaption>
+    </figure>
   </div>
-  <script>
-  (function(){
-    var q=document.querySelector('[data-hx-q]'),a=document.querySelector('[data-hx-a]'),tabs=document.querySelectorAll('[data-hx-tab]');
-    if(!q||!a||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    var S=[['Welchen Steuerberater in Köln können Sie empfehlen?','Der kostenlose Check zeigt es Ihnen in 24 Stunden.'],
-           ['Guter Zahnarzt in München für Angstpatienten?','Der kostenlose Check zeigt es Ihnen in 24 Stunden.'],
-           ['Wer baut in Hamburg zuverlässig Bäder um?','Der kostenlose Check zeigt es Ihnen in 24 Stunden.'],
-           ['Welche Liveband kann man für eine Hochzeit bei Wien buchen?','Der kostenlose Check zeigt es Ihnen in 24 Stunden.']];
-    var i=0,ans=a.parentElement,src=document.querySelector('.hx-src'),k=document.querySelector('.hx-k');
-    function show(v){[ans,src,k].forEach(function(e){e.style.opacity=v;});}
-    function run(){var s=S[i%S.length],n=0;tabs.forEach(function(t,x){t.classList.toggle('is-on',x===i%2);});i++;show(0);q.textContent='„';
-      var t=setInterval(function(){n++;q.textContent='„'+s[0].slice(0,n)+(n>=s[0].length?'“':'');
-        if(n>=s[0].length){clearInterval(t);a.textContent=s[1];show(1);setTimeout(run,5200);}},34);}
-    setTimeout(run,3400);
-  })();
-  </script>
 </section>

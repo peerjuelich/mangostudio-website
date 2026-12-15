@@ -8,8 +8,8 @@ const plans = [
     li: ['ChatGPT bekommt Fragen, wie Ihre Kunden sie stellen', 'Die Antworten im Wortlaut, mit Datum', 'Die Wettbewerber, die statt Ihnen genannt werden', 'Ihr Ergebnis auf einer Skala von 1 bis 5'] },
   { k: 'Sichtbarkeits-Analyse', n: '990 €', ab: true, m: 'fertig in 5 Arbeitstagen', href: '/sichtbarkeits-analyse', cta: 'Zur Analyse', hot: true,
     li: ['Alle wichtigen Kundenfragen in ChatGPT und Google', 'Antworten mit Screenshots', 'Vergleich mit 3 Wettbewerbern', 'Prüfung von Website, Google-Profil und Bewertungen', 'Liste der Änderungen mit Festpreis', 'Vorstellung im Gespräch'] },
-  { k: 'Umsetzung', n: '1.900 €', ab: true, m: 'ab 3.500 € mit neuer Website. Erste Änderungen nach 2 Wochen', href: '/umsetzung', cta: 'Zur Umsetzung',
-    li: ['Wir setzen jede Änderung aus der Analyse um', 'Website, Google-Profil, Bewertungen und Einträge', 'Test vorher und nachher', '1 Monat Betreuung inklusive', 'Sie setzen lieber selbst um? Begleitung für einmalig 490 €'] },
+  { k: 'Umsetzung', n: '1.900 €', ab: true, m: 'Erste Änderungen nach 2 Wochen', href: '/umsetzung', cta: 'Zur Umsetzung',
+    li: ['Mit neuer Website ab 3.500 €', 'Wir setzen jede Änderung aus der Analyse um', 'Website, Google-Profil, Bewertungen und Einträge', 'Test vorher und nachher', '1 Monat Betreuung inklusive', 'Sie setzen lieber selbst um? Begleitung für einmalig 490 €'] },
   { k: 'Monatliche Betreuung', n: '690 €', ab: true, per: 'im Monat', m: 'nach 3 Monaten monatlich kündbar', href: '/monatliche-betreuung', cta: 'Zur Betreuung',
     li: ['Ihre Kundenfragen jeden Monat neu gestellt', 'Vergleich mit 3 Wettbewerbern', '2 neue Artikel im Monat', 'Pflege von Google-Profil und Bewertungen', 'Bericht und Gespräch jeden Monat'] },
 ];
@@ -78,14 +78,14 @@ const schema = [
             <p class="pl-n">{p.ab && <small>ab </small>}{p.n}{p.per && <small> {p.per}</small>}</p>
             <p class="pl-m">{p.m}</p>
             <ul>{p.li.map((x) => <li>{x}</li>)}</ul>
-            <a class:list={['btn', !p.hot && 'is-line']} href={p.href}>{p.cta}</a>
+            {p.ab ? <a class="tlink" href={p.href}>{p.cta}</a> : <a class="btn" href={p.href}>{p.cta}</a>}
           </div>
         ))}
       </div>
       <div class="ad">
         <a href="/websites"><h3>Websites</h3><p>Neue Websites und Überarbeitungen, gebaut für die Suche und für Anfragen.</p><b>neue Website ab 3.500 €, Überarbeitung ab 1.900 €</b></a>
         <a href="/google-ads"><h3>Google Ads</h3><p>Anzeigen bei Google, gemessen an Anrufen und Anfragen.</p><b>ab 490 € im Monat, zuzüglich Werbebudget</b></a>
-        <a href="/ki-automatisierung"><h3>KI-Automatisierung und Radare</h3><p>Werkzeuge, die neue Kunden melden und Büroarbeit abnehmen.</p><b>auf Anfrage, mit Festpreis vor dem Start</b></a>
+        <a href="/ki-automatisierung"><h3>KI-Automatisierung und Radare</h3><p>Werkzeuge, die neue Kunden melden und Büroarbeit abnehmen.</p><b>Festpreis vor dem Start</b></a>
       </div>
       <p class="pr-x">Stand der Preise: 15.12.2026</p>
     </div>
