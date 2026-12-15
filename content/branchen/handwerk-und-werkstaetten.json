@@ -1,0 +1,64 @@
+{
+ "slug": "handwerk-und-werkstaetten",
+ "title": "Sichtbarkeit für Handwerksbetriebe und Werkstätten | Mango Studio",
+ "description": "Mango Studio macht Handwerksbetriebe und Werkstätten bei Google und in KI-Antworten sichtbar und nimmt dem Büro mit einem Assistenten Arbeit ab.",
+ "article": "/wissen/handwerksbetrieb-mehr-anfragen-google",
+ "crumb": "Handwerk und Werkstätten",
+ "who": "Handwerker und Werkstattinhaber",
+ "h1": "Sichtbarkeit für Handwerk und Werkstätten",
+ "intro": "Wer einen Elektriker, einen Dachdecker oder eine Werkstatt braucht, sucht bei Google und fragt immer öfter ChatGPT. Wir sorgen dafür, dass Ihr Betrieb dort mit den Aufträgen gefunden wird, die Sie haben möchten, und dass im Büro weniger liegen bleibt.",
+ "p_h": "Woran es im Handwerk meist hängt",
+ "problems": [
+  ["Für die Website bleibt keine Zeit", "Der Betrieb ist ausgelastet, die Website stammt von vor Jahren. Sie zeigt eine Liste von Leistungen, aber keine Antwort auf das, was Kunden vorher wissen wollen: Was kostet das, wie lange dauert es, wann haben Sie Zeit?"],
+  ["Es kommen die falschen Anfragen", "Sie möchten Badsanierungen oder Wartungsverträge, angefragt werden Kleinstreparaturen. Solange jede Leistung nur ein Stichwort auf der Startseite ist, kann Google nicht erkennen, wofür Ihr Betrieb gefunden werden soll."],
+  ["Portale verdienen an jedem Kontakt", "Bei MyHammer und CHECK24 Profis ist die Anmeldung kostenlos, bezahlt wird für vermittelte Kundenkontakte. Eine Mitgliedschaft bei Blauarbeit kostet 99 oder 149 € im Monat (Stand 15.12.2026). Wer nur über Portale Aufträge bekommt, zahlt dauerhaft für jeden einzelnen."],
+  ["Das Google-Profil wird nicht gepflegt", "Für „Elektriker in der Nähe“ entscheidet das Google-Profil: Leistungen, Einsatzgebiet, Fotos von fertigen Arbeiten und aktuelle Bewertungen. In vielen Betrieben ist es einmal angelegt und seitdem unverändert."],
+  ["Zufriedene Kunden bewerten nicht von selbst", "Nach einem gelungenen Auftrag denkt kaum ein Kunde an eine Bewertung. Ohne festen Ablauf bleibt es bei wenigen Stimmen, und die sind nicht immer die freundlichsten."],
+  ["Das Büro frisst die Abende", "Angebote, Rechnungen, Unterlagen für den Steuerberater, Bestellungen und WhatsApp-Nachrichten von Kunden laufen nebenher. Jede Stunde im Büro fehlt auf der Baustelle oder in der Werkstatt."]
+ ],
+ "w_h": "Was wir für Handwerksbetriebe tun",
+ "work": [
+  ["Eine Seite pro Leistung", "Jede Leistung, für die Sie Aufträge möchten, bekommt eine eigene Seite: was gemacht wird, wie der Ablauf ist, mit welchen Kosten Kunden rechnen können und in welchem Gebiet Sie arbeiten."],
+  ["Antworten auf die Fragen Ihrer Kunden", "„Was kostet ein Elektriker pro Stunde?“ oder „Heizung geht nicht an, was tun?“ sind Fragen, die täglich gestellt werden. Wir schreiben die Antworten so, dass Google und ChatGPT sie zitieren können, mit Ihrem Betrieb als Quelle."],
+  ["Ein Google-Profil, das arbeitet", "Leistungen, Einsatzgebiet, Öffnungszeiten, Notdienst und Fotos Ihrer Arbeiten, jeden Monat aktuell gehalten."],
+  ["Bewertungen mit festem Ablauf", "Nach jedem abgeschlossenen Auftrag bekommt der Kunde eine kurze Nachricht mit dem Link zur Bewertung. Alle Kunden werden gleich gefragt."],
+  ["Google Ads für dringende Suchen", "Bei „Notdienst Sanitär“ oder „Werkstatt Termin heute“ zählt, wer oben steht. Wir schalten Anzeigen genau für diese Suchen und messen sie an Anrufen und Anfragen."],
+  ["Ein Assistent für das Büro", "Ein Chat, in dem Sie Aufträge anlegen, Rechnungen erstellen lassen und Unterlagen für den Steuerberater sammeln. Er arbeitet mit den Programmen, die Sie schon haben."]
+ ],
+ "proof": [
+  ["Berlin Bikelife, Motorradwerkstatt in Berlin-Lichtenberg", "Für Berlin Bikelife haben wir einen Büro-Assistenten gebaut, der dort im Einsatz ist: ein Chat für die Büroarbeit der Werkstatt."]
+ ],
+ "q_h": "Was Ihre Kunden Google und ChatGPT fragen",
+ "q_sub": "Beispiele, wie Kunden suchen. Für Ihren Betrieb testen wir die Fragen aus Ihrer Stadt.",
+ "questions": [
+  "Elektriker in der Nähe, heute noch",
+  "Guter Dachdecker in Köln, Erfahrungen?",
+  "Was kostet ein Elektriker pro Stunde?",
+  "Heizung geht nicht an, was tun?",
+  "Freie Werkstatt Inspektion, Termin online"
+ ],
+ "t_h": "Die Werkzeuge, die Sie schon nutzen",
+ "t_sub": "Wir arbeiten mit Ihrer Software, Sie müssen nichts wechseln.",
+ "tools": [
+  ["HERO, plancraft, Craftnote", "Angebote, Rechnungen, Zeiterfassung und Baustellendokumentation", "Anfragen von der Website kommen dort an, wo Sie Angebote schreiben. Fotos fertiger Arbeiten nutzen wir für Website und Google-Profil."],
+  ["TAIFUN, pds, Label Software", "Auftragsabwicklung, Kalkulation und Service für größere Betriebe", "Wir richten Formulare so ein, dass alle Angaben für die Kalkulation gleich mitkommen."],
+  ["LOCO-Soft, SilverDAT 3", "Werkstattplanung, Kundenverwaltung und Reparaturkalkulation", "Online-Terminanfragen und Erinnerungen an Inspektion oder Reifenwechsel schließen wir an Ihre Abläufe an."],
+  ["Google-Unternehmensprofil", "Der Eintrag bei Google und Google Maps", "Wir pflegen Leistungen, Einsatzgebiet, Fotos und beantworten Bewertungen mit Ihnen."],
+  ["MyHammer, CHECK24 Profis", "Aufträge über Portale", "Wir halten die Angaben überall gleich und bauen daneben einen eigenen Weg zu Ihnen auf, der keine Gebühr pro Kontakt kostet."]
+ ],
+ "r_h": "Worauf wir bei Ihrer Werbung achten",
+ "r_sub": "Ihre Kammer und Ihr Anwalt haben das letzte Wort. Wir halten uns an diese Grundsätze.",
+ "rules": [
+  ["Meister und Innung nur, wenn es stimmt", "„Meisterbetrieb“, „Innungsfachbetrieb“ und Siegel stehen nur auf Ihrer Website, wenn Sie sie führen dürfen."],
+  ["Preise als Gesamtpreis", "Wo wir Preise nennen, steht der Preis, den Ihr Kunde am Ende zahlt, mit Mehrwertsteuer."],
+  ["Keine Anrufe ohne Einwilligung", "Wir werben nicht mit unerbetenen Anrufen oder E-Mails an Privatkunden."],
+  ["Nur Bewertungen von Kunden", "Wir bitten ausschließlich Menschen um eine Bewertung, für die Sie gearbeitet haben, und bieten nichts dafür an."]
+ ],
+ "faq": [
+  ["Ich bin ausgelastet. Warum sollte ich sichtbarer werden?", "Weil Sie dann wählen können. Mit mehr Anfragen entscheiden Sie, welche Aufträge Sie annehmen, und werden unabhängiger von Portalen, die an jedem Kontakt verdienen."],
+  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."],
+  ["Wie viel Zeit muss ich selbst aufbringen?", "Ein Gespräch zum Start und Fotos Ihrer Arbeiten. Texte, Seiten und das Google-Profil übernehmen wir, und Sie geben frei, was online geht."],
+  ["Muss ich meine Software wechseln?", "Nein. Wir schließen Website und Assistent an die Programme an, mit denen Sie heute arbeiten."],
+  ["Können Sie garantieren, dass ChatGPT meinen Betrieb nennt?", "Nein. Welche Betriebe ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."]
+ ]
+}

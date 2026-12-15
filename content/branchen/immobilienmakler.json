@@ -1,0 +1,66 @@
+{
+ "slug": "immobilienmakler",
+ "title": "Sichtbarkeit für Immobilienmakler | Mango Studio",
+ "description": "Mango Studio macht Immobilienmakler bei Google und in KI-Antworten sichtbar, damit Eigentümer Sie finden, bevor sie ein Portal fragen.",
+ "crumb": "Immobilienmakler",
+ "who": "Makler",
+ "h1": "Sichtbarkeit für Immobilienmakler",
+ "intro": "Eigentümer, die verkaufen möchten, suchen einen Makler bei Google und fragen immer öfter ChatGPT, wer in ihrer Stadt gut ist. Wir sorgen dafür, dass Ihr Büro dort genannt wird, mit Ihren Stadtteilen, Ihren Referenzen und Ihren Bewertungen.",
+ "p_h": "Woran es bei Maklern meist hängt",
+ "problems": [
+  ["Auf den Portalen steht oben, wer am meisten zahlt", "ImmoScout24 und Immowelt bringen Käufer, aber die Reihenfolge dort folgt dem Budget. Kleinere Büros verlieren diesen Wettbewerb, auch wenn sie vor Ort die bessere Wahl wären."],
+  ["Eigentümer-Anfragen sind die knappe Ware", "Käufer finden sich. Schwer ist es, den Auftrag des Eigentümers zu bekommen. Und der sucht nach „Makler in meinem Stadtteil“, lange bevor ein Objekt auf einem Portal steht."],
+  ["Die Website zeigt Objekte, aber nicht Sie", "Aktuelle Angebote wechseln ständig und sagen Google wenig. Was fehlt, sind dauerhafte Seiten zu Ihren Stadtteilen, Ihrem Vorgehen und Ihren verkauften Objekten."],
+  ["Die KI kennt Ihr Büro nicht", "In unserer Studie hatten die genannten Büros je nach Stadt im Median zwischen rund 88 und 1.360 Google-Bewertungen. Wer weit darunter liegt oder keine eigene Website mit Substanz hat, taucht in den Antworten selten auf."],
+  ["Referenzen liegen im Ordner", "Verkaufte Objekte sind Ihr stärkstes Argument. Auf den meisten Makler-Websites stehen sie gar nicht oder ohne Ort, Objektart und Ergebnis."],
+  ["Bewertungen kommen zufällig", "Nach dem Notartermin ist der Kunde zufrieden, aber niemand fragt. So bleiben es zwanzig Bewertungen, während der Wettbewerber zweihundert hat."]
+ ],
+ "w_h": "Was wir für Makler tun",
+ "work": [
+  ["Eine Seite pro Stadtteil", "Für jeden Stadtteil, in dem Sie Aufträge möchten, entsteht eine eigene Seite mit Lage, Preisniveau, Ihren Verkäufen dort und Antworten auf die Fragen der Eigentümer."],
+  ["Referenzen, die gefunden werden", "Jedes verkaufte Objekt wird zu einem kurzen Eintrag mit Ort, Objektart und Ergebnis. Diese Liste lesen Google und KI."],
+  ["Antworten auf Eigentümerfragen", "„Was ist mein Haus wert?“, „Verkaufen oder vermieten?“, „Was kostet ein Makler?“: Wir schreiben die Antworten so, dass sie zitiert werden, mit Ihrem Büro als Quelle."],
+  ["Google-Profil und Bewertungen", "Ein gepflegtes Profil und ein fester Ablauf, der jeden Kunden nach dem Abschluss um eine Bewertung bittet."],
+  ["Technik, die Maschinen lesen können", "Strukturierte Daten, schnelle Seiten und eine klare Gliederung, damit Suchmaschinen und KI Ihre Website vollständig erfassen."],
+  ["Jeden Monat nachgemessen", "Wir stellen ChatGPT und Google die Fragen der Eigentümer in Ihrer Stadt und zeigen Ihnen die Antworten mit Datum, neben Ihren wichtigsten Wettbewerbern."]
+ ],
+ "proof": [
+  ["Immobilien Klose, Bielefeld", "Im Mai 2026 nannte ChatGPT das Büro als Letztes von sechs. Seit Oktober 2026 steht es im KI-Modus von Google für „Bester Makler in Bielefeld für Gewerbeimmobilien“ an erster Stelle. <a href=\"/ergebnisse/immobilien-klose\">Zur Fallstudie</a>"],
+  ["HanseHerz Immobilien, Hamburg", "Die Website wurde überarbeitet und um Seiten für 30 Hamburger Stadtteile erweitert. Das Google-Profil steht bei 5,0 Sternen aus 9 Bewertungen (Stand Dezember 2026). <a href=\"/ergebnisse/hanseherz-immobilien\">Zur Fallstudie</a>"],
+  ["Fischer & Geserich Real Estate, Berlin", "Die neue Website ging am 31. Oktober 2026 online, mit 46 beantworteten Fragen, strukturierten Daten und 203 Seiten, die für Suchmaschinen und KI lesbar gemacht wurden."]
+ ],
+ "q_h": "Was Eigentümer Google und ChatGPT fragen",
+ "q_sub": "Beispiele aus unseren Tests. Für Ihr Büro testen wir die Fragen aus Ihrer Stadt.",
+ "questions": [
+  "Welcher Makler in Hamburg verkauft meine Wohnung zum besten Preis?",
+  "Bester Makler in Bielefeld für Gewerbeimmobilien",
+  "Was kostet ein Makler beim Hausverkauf?",
+  "Haus geerbt, verkaufen oder vermieten?",
+  "Makler in meiner Nähe mit guten Bewertungen"
+ ],
+ "q_note": "Für unsere <a href=\"/studien/ki-empfehlungsstudie-2026\">KI-Empfehlungsstudie 2026</a> haben wir auch 48 Antworten zu Maklern in sechs Städten ausgewertet. Die Zahl der Google-Bewertungen der genannten Büros lag im Median zwischen rund 88 in Lüneburg und 1.360 in Berlin. Wie viele Sie in Ihrer Stadt brauchen, zeigt die Analyse.",
+ "t_h": "Die Werkzeuge, die Sie schon nutzen",
+ "t_sub": "Wir arbeiten mit Ihrer Maklersoftware, Sie müssen nichts wechseln.",
+ "tools": [
+  ["onOffice, FLOWFACT, Propstack", "Kontakte, Objekte, Exposés und der Export an die Portale", "Anfragen von der Website kommen als Kontakt in Ihrem CRM an. Verkaufte Objekte übernehmen wir als Referenzen auf die Website."],
+  ["Justimmo, CASAONE", "Maklersoftware in Österreich und der Schweiz", "Dieselbe Anbindung für Büros in Wien, Zürich und Umgebung."],
+  ["ImmoScout24, Immowelt", "Reichweite für Objekte und das Maklerprofil dort", "Wir halten Profiltexte und Angaben gleich und bauen daneben den eigenen Weg zu Ihnen auf, der kein Portalbudget braucht."],
+  ["Google-Unternehmensprofil", "Der Eintrag bei Google und Google Maps", "Wir pflegen Leistungen, Stadtteile und Fotos und beantworten Bewertungen mit Ihnen."],
+  ["ProvenExpert", "Bewertungen sammeln und zeigen", "Wir binden die Bewertungen auf der Website ein und sorgen dafür, dass der Schwerpunkt bei Google liegt, weil die KI dort liest."]
+ ],
+ "r_h": "Worauf wir bei Ihrer Werbung achten",
+ "r_sub": "Ihr Verband und Ihr Anwalt haben das letzte Wort. Wir halten uns an diese Grundsätze.",
+ "rules": [
+  ["Provision klar benannt", "Wo eine Käuferprovision anfällt, steht sie mit Betrag und Mehrwertsteuer in der Anzeige."],
+  ["Energieangaben vollständig", "Liegt ein Energieausweis vor, stehen die Pflichtangaben im Inserat."],
+  ["Keine Versprechen zum Preis", "Wir werben nicht mit Verkaufspreisen, die der Markt nicht hergibt, um einen Auftrag zu gewinnen."],
+  ["Nur Bewertungen von Kunden", "Wir bitten ausschließlich Menschen um eine Bewertung, für die Sie tätig waren, und bieten nichts dafür an."]
+ ],
+ "faq": [
+  ["Ich bin bei ImmoScout24 gut aufgestellt. Wozu noch mehr?", "Die Portale bringen Käufer. Eigentümer entscheiden sich früher, oft nach einer Suche bei Google oder einer Frage an ChatGPT. Dort möchten Sie genannt werden, bevor der Auftrag vergeben ist."],
+  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, die Monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."],
+  ["Wie viele Bewertungen brauche ich?", "Das hängt von Ihrer Stadt ab. In unserer Studie lagen die genannten Büros in Lüneburg im Median bei rund 88 Bewertungen, in Hamburg bei 175 und in München bei 214. Die Analyse zeigt, wo Ihre Wettbewerber stehen."],
+  ["Wir arbeiten vor allem mit Gewerbeimmobilien. Passt das?", "Ja. Unser Kunde Immobilien Klose ist Gewerbemakler in Bielefeld und steht dort im KI-Modus von Google an erster Stelle."],
+  ["Können Sie garantieren, dass ChatGPT mein Büro nennt?", "Nein. Welche Makler ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."]
+ ]
+}

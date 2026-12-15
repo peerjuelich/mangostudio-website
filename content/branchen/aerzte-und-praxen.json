@@ -1,51 +1,148 @@
 {
+ "crumb": "Praxen",
+ "who": "Praxisinhaber",
+ "h1": "Sichtbarkeit für Ärzte, Zahnärzte und Praxen",
+ "intro": "Patienten suchen eine Praxis heute bei Google und fragen immer öfter ChatGPT. Wir sorgen dafür, dass Ihre Praxis dort gefunden wird, mit den Leistungen, für die Sie neue Patienten möchten, und im Rahmen dessen, was Heilberufe bewerben dürfen.",
+ "p_h": "Woran es in Praxen meist hängt",
+ "problems": [
+  [
+   "Die Website nennt Leistungen, erklärt sie aber nicht",
+   "Eine Liste wie „Implantologie, Prophylaxe, Bleaching“ beantwortet keine Patientenfrage. Google und KI zitieren Seiten, die erklären, für wen eine Behandlung passt, wie sie abläuft und was die Kasse übernimmt."
+  ],
+  [
+   "Das Google-Profil ist angelegt und dann vergessen",
+   "Falsche Sprechzeiten, keine Leistungen, alte Fotos. Für die Suche „Zahnarzt in der Nähe“ ist das Profil wichtiger als die Website."
+  ],
+  [
+   "Bewertungen kommen nur, wenn etwas schiefging",
+   "Zufriedene Patienten schreiben selten von selbst. Ohne festen Ablauf bestimmen wenige unzufriedene Stimmen das Bild."
+  ],
+  [
+   "Die falschen Patienten fragen an",
+   "Die Praxis möchte mehr Implantat- oder Selbstzahler-Patienten, gefunden wird sie aber nur für allgemeine Suchen."
+  ],
+  [
+   "Portale sammeln die Anfragen ein",
+   "Wer nur über Jameda oder Doctolib gefunden wird, steht dort direkt neben allen anderen Praxen der Stadt."
+  ],
+  [
+   "Am Empfang bleibt keine Zeit",
+   "Anrufe, Rückfragen und Terminwünsche über drei Kanäle binden das Team, und Online-Anfragen bleiben liegen."
+  ]
+ ],
+ "w_h": "Was wir für Praxen tun",
+ "work": [
+  [
+   "Eine Seite pro Behandlung",
+   "Jede Leistung, für die Sie Patienten gewinnen möchten, bekommt eine eigene Seite: Ablauf, Dauer, Kosten und Kassenanteil, häufige Fragen. In verständlicher Sprache und fachlich von Ihnen freigegeben."
+  ],
+  [
+   "Ein gepflegtes Google-Profil",
+   "Leistungen, Sprechzeiten, Fotos der Praxis und regelmäßige Beiträge, dazu die passenden Kategorien für Ihre Fachrichtung."
+  ],
+  [
+   "Ein Ablauf für Bewertungen",
+   "Patienten werden nach dem Termin freundlich um eine Bewertung gebeten, per Karte am Empfang oder per Nachricht. Ohne Gegenleistung, so wie Google es verlangt."
+  ],
+  [
+   "Antworten auf Patientenfragen",
+   "Wir testen, was Patienten in Ihrer Stadt Google und ChatGPT fragen, und schreiben die Antworten auf Ihre Website, mit Ihnen als genannter Autorin oder genanntem Autor."
+  ],
+  [
+   "Einheitliche Einträge",
+   "Name, Adresse, Telefon und Fachrichtung stimmen in Google, Bing, Jameda, Doctolib und den Ärzteverzeichnissen überein. Widersprüche sind ein häufiger Grund, warum KI eine Praxis falsch beschreibt."
+  ],
+  [
+   "Anzeigen für dringende Suchen",
+   "Für Suchen wie „Zahnarzt Notdienst“ oder „Hautarzt Termin kurzfristig“ schalten wir Google Ads und messen sie an Terminanfragen."
+  ],
+  [
+   "Entlastung für den Empfang",
+   "Auf Wunsch richten wir Abläufe ein, die Online-Anfragen vorsortieren und Standardfragen beantworten, damit Ihr Team Zeit für die Patienten vor Ort hat."
+  ]
+ ],
+ "q_h": "Was Patienten Google und ChatGPT fragen",
+ "q_sub": "Beispiele für Fragen, auf die eine Praxis genannt werden möchte.",
+ "questions": [
+  "Guter Zahnarzt in München für Angstpatienten?",
+  "Welcher Hautarzt in Hamburg hat kurzfristig Termine?",
+  "Wo kann ich in Köln ein Implantat machen lassen, und was kostet das?",
+  "Welcher Orthopäde in Leipzig ist auf Knie spezialisiert?",
+  "Kinderarzt in Hannover, der neue Patienten aufnimmt?"
+ ],
+ "q_note": "In unserer <a href=\"/studien/ki-empfehlungsstudie-2026\">KI-Empfehlungsstudie 2026</a> nannten ChatGPT und Google bei Fragen nach einem Anbieter in 174 von 182 Antworten konkrete Firmen. Die meisten Quellen waren die eigenen Websites der Anbieter: 61 % bei ChatGPT, 51 % bei Google. Welche Praxen bei Ihren Fragen genannt werden, zeigt der <a href=\"/kostenloser-check\">kostenlose Check</a>.",
+ "t_h": "Die Werkzeuge, die Sie schon nutzen",
+ "tools": [
+  [
+   "Google-Unternehmensprofil",
+   "Adresse, Sprechzeiten, Bewertungen",
+   "Vollständig ausfüllen, Leistungen eintragen, laufend pflegen"
+  ],
+  [
+   "Doctolib",
+   "Online-Terminbuchung",
+   "Buchung auf Ihrer eigenen Website einbinden, damit Patienten bei Ihnen bleiben"
+  ],
+  [
+   "Jameda",
+   "Arztbewertungen und Profil",
+   "Profil mit denselben Angaben wie überall führen, Bewertungen beantworten"
+  ],
+  [
+   "Praxis-Website",
+   "Informationen und Kontakt",
+   "Um Behandlungsseiten und Patientenfragen erweitern oder neu bauen"
+  ],
+  [
+   "Praxissoftware",
+   "Termine und Patientenverwaltung",
+   "Bleibt unberührt. Wir arbeiten nur mit dem, was öffentlich sichtbar ist"
+  ]
+ ],
+ "r_h": "Regeln, an die wir uns halten",
+ "r_sub": "Werbung für Heilberufe hat eigene Grenzen. Wir arbeiten innerhalb davon.",
+ "rules": [
+  [
+   "Sachlich statt anpreisend",
+   "Die Berufsordnungen untersagen anpreisende, irreführende und vergleichende Werbung. Unsere Texte informieren: was eine Behandlung ist, wie sie abläuft, für wen sie passt."
+  ],
+  [
+   "Heilmittelwerbegesetz",
+   "Keine Heilversprechen und keine Vorher-Nachher-Bilder bei operativen plastisch-chirurgischen Eingriffen. Jede Behandlungsseite wird vor der Veröffentlichung von Ihnen fachlich freigegeben."
+  ],
+  [
+   "Gesundheitsdaten",
+   "Kontaktformulare fragen nur ab, was für einen Rückruf nötig ist. Gesundheitsangaben gehören in Ihre Praxissoftware, nicht in ein Website-Formular."
+  ],
+  [
+   "Bewertungen ohne Gegenleistung",
+   "Wir bitten Patienten um eine Bewertung, bieten dafür aber nichts an und filtern nicht vor."
+  ]
+ ],
+ "faq": [
+  [
+   "Dürfen Ärzte überhaupt werben?",
+   "Ja. Sachliche Information über die eigene Praxis und ihre Leistungen ist erlaubt. Untersagt ist Werbung, die anpreist, in die Irre führt oder Kollegen vergleicht. Daran richten wir jeden Text aus."
+  ],
+  [
+   "Wir sind schon bei Jameda und Doctolib. Reicht das nicht?",
+   "Portale helfen, aber dort stehen Sie neben allen anderen Praxen. In unserer Studie stammten die meisten Quellen der KI-Antworten von den eigenen Websites der Anbieter. Die eigene Website entscheidet deshalb mit, ob Sie genannt werden."
+  ],
+  [
+   "Wer schreibt die medizinischen Texte?",
+   "Wir schreiben die Entwürfe in verständlicher Sprache, Sie prüfen und korrigieren sie fachlich. Ohne Ihre Freigabe geht kein Text online."
+  ],
+  [
+   "Können Sie garantieren, dass ChatGPT unsere Praxis empfiehlt?",
+   "Nein, das kann niemand. Wir zeigen Ihnen vor und nach unserer Arbeit, bei welchen Fragen Ihre Praxis genannt wird, und arbeiten an den Punkten, nach denen Google und ChatGPT auswählen."
+  ],
+  [
+   "Was kostet das?",
+   "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 € und die monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
+  ]
+ ],
  "slug": "aerzte-und-praxen",
  "title": "Sichtbarkeit für Ärzte, Zahnärzte und Praxen | Mango Studio",
  "description": "Mango Studio macht Arzt- und Zahnarztpraxen bei Google und in KI-Antworten sichtbar: Website, Google-Profil, Bewertungen und Anzeigen im Rahmen des Berufsrechts.",
- "schema": {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-   {
-    "@type": "Question",
-    "name": "Dürfen Ärzte überhaupt werben?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Ja. Sachliche Information über die eigene Praxis und ihre Leistungen ist erlaubt. Untersagt ist Werbung, die anpreist, in die Irre führt oder Kollegen vergleicht. Daran richten wir jeden Text aus."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Wir sind schon bei Jameda und Doctolib. Reicht das nicht?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Portale helfen, aber dort stehen Sie neben allen anderen Praxen. In unserer Studie stammten die meisten Quellen der KI-Antworten von den eigenen Websites der Anbieter. Die eigene Website entscheidet deshalb mit, ob Sie genannt werden."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Wer schreibt die medizinischen Texte?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Wir schreiben die Entwürfe in verständlicher Sprache, Sie prüfen und korrigieren sie fachlich. Ohne Ihre Freigabe geht kein Text online."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Können Sie garantieren, dass ChatGPT unsere Praxis empfiehlt?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Nein, das kann niemand. Wir zeigen Ihnen vor und nach unserer Arbeit, bei welchen Fragen Ihre Praxis genannt wird, und arbeiten an den Punkten, nach denen Google und ChatGPT auswählen."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Was kostet das?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 € und die monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
-    }
-   }
-  ]
- }
+ "article": "/wissen/praxis-bei-google-und-chatgpt-gefunden-werden"
 }

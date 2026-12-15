@@ -1,4 +1,5 @@
 ---
+// One template for every industry page. The content of each page is a JSON file in content/branchen.
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
@@ -6,13 +7,82 @@ import Base from '../layouts/Base.astro';
 export function getStaticPaths() {
   const dir = path.resolve('content/branchen');
   return fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
-    const meta = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
-    const html = fs.readFileSync(path.join(dir, f.replace(/\.json$/, '.html')), 'utf8');
-    return { params: { branche: meta.slug }, props: { meta, html } };
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    return { params: { branche: d.slug }, props: { d } };
   });
 }
-const { meta, html } = Astro.props;
+const { d } = Astro.props;
+const services = [
+  ['Sichtbarkeits-Analyse', 'Wer statt Ihnen genannt wird, und warum. Ab 990 €.', '/sichtbarkeits-analyse'],
+  ['Umsetzung und Website', 'Website, Google-Profil und Bewertungen auf Stand. Ab 1.900 €.', '/umsetzung'],
+  ['Google Ads', 'Anzeigen für Suchen mit akutem Bedarf. Ab 490 € im Monat.', '/google-ads'],
+  ['KI-Automatisierung', 'Abläufe und Radare, die Ihnen Arbeit abnehmen. Auf Anfrage.', '/individuelle-projekte'],
+];
+const note = d.q_note || 'In unserer KI-Empfehlungsstudie 2026 nannten ChatGPT und Google bei Fragen nach einem Anbieter in 174 von 182 Antworten konkrete Unternehmen. Bei Fragen zu einem Problem geschah das nur in 6 von 110 Antworten. Dort ist der Platz noch frei. <a href="/studien/ki-empfehlungsstudie-2026">Zur Studie</a>';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Branchen', item: 'https://mangostudio.ai/branchen' },
+    { '@type': 'ListItem', position: 2, name: d.crumb, item: `https://mangostudio.ai/${d.slug}` },
+  ] },
+];
 ---
-<Base title={meta.title} description={meta.description} schema={meta.schema ? [meta.schema] : []}>
-  <Fragment set:html={html} />
+<Base title={d.title} description={d.description} schema={schema}>
+  <div class="mb">
+    <section class="mb-hero"><div class="mb-w">
+      <p class="mb-bc"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / {d.crumb}</p>
+      <h1>{d.h1}</h1>
+      <p class="mb-in">{d.intro}</p>
+      <div class="mb-cta"><a class="mb-btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="mb-btn is-2" href="/kontakt">Gespräch buchen</a></div>
+    </div></section>
+
+    <section class="mb-sec" aria-labelledby="mb-p"><div class="mb-w mb-g">
+      <div><h2 id="mb-p">{d.p_h}</h2></div>
+      <div><ul class="mb-list">{d.problems.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
+    </div></section>
+
+    <section class="mb-sec" aria-labelledby="mb-w2"><div class="mb-w mb-g">
+      <div><h2 id="mb-w2">{d.w_h}</h2></div>
+      <div><ul class="mb-list">{d.work.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
+    </div></section>
+
+    {d.proof && (
+      <section class="mb-sec" aria-labelledby="mb-pr"><div class="mb-w mb-g">
+        <div><h2 id="mb-pr">Aus unserer Arbeit</h2></div>
+        <div><ul class="mb-list">{d.proof.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
+      </div></section>
+    )}
+
+    <section class="mb-sec" aria-labelledby="mb-q"><div class="mb-w mb-g">
+      <div><h2 id="mb-q">{d.q_h}</h2>{d.q_sub && <p class="mb-sub">{d.q_sub}</p>}</div>
+      <div>
+        <ul class="mb-q">{d.questions.map((q) => <li>„{q}“</li>)}</ul>
+        <p class="mb-note" set:html={note} />
+        {d.article && <p class="mb-note"><a href={d.article}>Der ausführliche Artikel für Ihre Branche</a></p>}
+      </div>
+    </div></section>
+
+    <section class="mb-sec" aria-labelledby="mb-t"><div class="mb-w mb-g">
+      <div><h2 id="mb-t">{d.t_h}</h2>{d.t_sub && <p class="mb-sub">{d.t_sub}</p>}</div>
+      <div><table><thead><tr><th>Werkzeug</th><th>Wofür Sie es nutzen</th><th>Was wir damit machen</th></tr></thead>
+        <tbody>{d.tools.map(([a, b, c]) => <tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>)}</tbody></table></div>
+    </div></section>
+
+    {d.rules && (
+      <section class="mb-sec" aria-labelledby="mb-r"><div class="mb-w mb-g">
+        <div><h2 id="mb-r">{d.r_h}</h2>{d.r_sub && <p class="mb-sub">{d.r_sub}</p>}</div>
+        <div><ul class="mb-list">{d.rules.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
+      </div></section>
+    )}
+
+    <section class="mb-sec" aria-labelledby="mb-f"><div class="mb-w mb-g">
+      <div><h2 id="mb-f">Fragen, die uns {d.who} stellen</h2></div>
+      <div><ul class="mb-list">{d.faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul></div>
+    </div></section>
+
+    <section class="mb-sec" aria-labelledby="mb-s"><div class="mb-w mb-g">
+      <div><h2 id="mb-s">So können wir helfen</h2><p class="mb-sub"><a href="/leistungen" style="color:#121212">Alle Leistungen ansehen</a></p></div>
+      <div><ul class="mb-svc">{services.map(([n, s, u]) => <li><a href={u}><h3>{n}</h3><span>{s}</span></a></li>)}</ul></div>
+    </div></section>
+  </div>
 </Base>

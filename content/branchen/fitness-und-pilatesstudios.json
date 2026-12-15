@@ -1,0 +1,64 @@
+{
+ "slug": "fitness-und-pilatesstudios",
+ "title": "Sichtbarkeit für Fitness-, Pilates- und Yogastudios | Mango Studio",
+ "description": "Mango Studio macht Fitness-, Pilates- und Yogastudios bei Google und in KI-Antworten sichtbar, damit neue Mitglieder direkt bei Ihnen buchen.",
+ "article": "/wissen/studio-online-gefunden-werden",
+ "crumb": "Fitness, Pilates und Studios",
+ "who": "Studioinhaber",
+ "h1": "Sichtbarkeit für Fitness-, Pilates- und Yogastudios",
+ "intro": "Wer ein Studio sucht, fragt Google nach einem Kurs in der Nähe und immer öfter ChatGPT nach einer Empfehlung. Wir sorgen dafür, dass Ihr Studio dort genannt wird, mit richtigen Preisen und Kursen, und dass die Buchung bei Ihnen landet.",
+ "p_h": "Woran es in Studios meist hängt",
+ "problems": [
+  ["Der Kursplan steckt in der Buchungssoftware", "Kurse, Zeiten und Preise sind nur im eingebetteten Buchungsfenster zu sehen. Google und KI lesen dort wenig, also fehlt Ihr Studio bei Suchen wie „Reformer Pilates für Anfänger“."],
+  ["Die KI nennt falsche Preise", "Wenn Preise nirgends klar auf der Website stehen, füllt die KI die Lücke selbst. Bei einem unserer Kunden nannte ChatGPT einen Einstiegspreis, den es dort gar nicht gibt."],
+  ["Plattformen bringen Gäste, aber wenig Marge", "Urban Sports Club, ClassPass und Wellpass füllen Plätze. Wer nur darüber gefunden wird, steht dort neben allen anderen Studios der Stadt und gibt einen Teil des Umsatzes ab."],
+  ["Neue Mitglieder werden jedes Jahr teurer", "Anzeigen bei Instagram und Google kosten mehr als früher. Sichtbarkeit bei Google und in KI-Antworten bringt Interessenten, ohne dass für jeden Klick gezahlt wird."],
+  ["Bewertungen sagen nichts über das Angebot", "Viele Sterne, aber kaum ein Wort zu Kursen, Trainern oder Einsteigerfreundlichkeit. Genau diese Stichworte nutzt die KI, wenn sie ein Studio empfiehlt."],
+  ["Probetraining ist schwer zu finden", "Der wichtigste Schritt für neue Gäste liegt drei Klicks tief. Wer nicht sofort sieht, wie er ein erstes Training bucht, bucht woanders."]
+ ],
+ "w_h": "Was wir für Studios tun",
+ "work": [
+  ["Eine Seite pro Kursart", "Reformer, Matte, Yoga, Personal Training: Jede Kursart bekommt eine eigene Seite mit Ablauf, Niveau, Preis und Antworten auf die Fragen von Einsteigern."],
+  ["Preise und Kursplan lesbar machen", "Was heute nur im Buchungsfenster steht, erscheint zusätzlich als Text auf der Website. So nennen Google und ChatGPT die richtigen Zahlen."],
+  ["Ein Google-Profil pro Standort", "Kurse, Öffnungszeiten, Fotos aus dem Studio und der direkte Link zur Buchung, jeden Monat aktuell."],
+  ["Bewertungen, die etwas aussagen", "Nach dem dritten Besuch bitten wir Ihre Mitglieder um eine Bewertung und fragen, was ihnen am Kurs gefallen hat. Alle werden gleich gefragt."],
+  ["Der Weg zum Probetraining", "Ein Schritt von der Startseite zur Buchung, auf dem Handy getestet."],
+  ["Jeden Monat nachgemessen", "Wir stellen ChatGPT und Google die Fragen Ihrer Gäste und zeigen Ihnen die Antworten mit Datum."]
+ ],
+ "proof": [
+  ["Calla REF, Reformer Pilates aus Wien", "Für Calla REF haben wir im Dezember 2026 260 Fragen auf Deutsch, Englisch und Rumänisch gestellt und rund 1.140 KI-Antworten ausgewertet, um zu sehen, wo das Angebot genannt wird und wo die KI falsche Angaben macht."]
+ ],
+ "q_h": "Was Ihre Gäste Google und ChatGPT fragen",
+ "q_sub": "Beispiele, wie Gäste suchen. Für Ihr Studio testen wir die Fragen aus Ihrer Stadt.",
+ "questions": [
+  "Wo kann ich in Wien Reformer Pilates ausprobieren?",
+  "Pilatesstudio für Anfänger in München",
+  "Was kostet Reformer Pilates im Monat?",
+  "Hilft Pilates bei Rückenschmerzen?",
+  "Fitnessstudio ohne Vertragsbindung in Hamburg"
+ ],
+ "t_h": "Die Werkzeuge, die Sie schon nutzen",
+ "t_sub": "Wir arbeiten mit Ihrer Buchungssoftware, Sie müssen nichts wechseln.",
+ "tools": [
+  ["Eversports, bsport, Mindbody", "Kursplan, Online-Buchung und Zahlung", "Wir verlinken jede Kursseite direkt auf die passende Buchung und stellen Kursplan und Preise zusätzlich als lesbaren Text bereit."],
+  ["Magicline, Virtuagym, SportsNow", "Mitglieder, Verträge, App und Zutritt", "Interessenten von der Website landen als Kontakt dort, wo Ihr Team Probetrainings nachfasst."],
+  ["Urban Sports Club, ClassPass, Wellpass", "Gäste über Sammelmitgliedschaften", "Wir halten Angaben und Fotos überall gleich und zeigen diesen Gästen den Weg zur eigenen Mitgliedschaft."],
+  ["Google-Unternehmensprofil", "Der Eintrag bei Google und Google Maps", "Wir pflegen Kurse, Zeiten und Fotos und beantworten Bewertungen mit Ihnen."],
+  ["Instagram", "Einblicke ins Studio und in die Kurse", "Was dort gut ankommt, wird zu Inhalten für die Website, die auch gefunden werden."]
+ ],
+ "r_h": "Worauf wir bei Ihrer Werbung achten",
+ "r_sub": "Ihr Anwalt hat das letzte Wort. Wir halten uns an diese Grundsätze.",
+ "rules": [
+  ["Keine Heilversprechen", "Wir schreiben, was ein Kurs trainiert und für wen er sich eignet. Dass er Beschwerden heilt, versprechen wir nicht."],
+  ["Kostenlos heißt kostenlos", "Ein Probetraining nennen wir nur dann kostenlos, wenn dafür nichts zu zahlen ist."],
+  ["Preise als Gesamtpreis", "Mitgliedschaften und Karten stehen mit dem Betrag auf der Seite, den Ihre Gäste zahlen."],
+  ["Nur Bewertungen von Gästen", "Wir bitten ausschließlich Menschen um eine Bewertung, die bei Ihnen trainiert haben."]
+ ],
+ "faq": [
+  ["Wir sind schon bei Urban Sports Club. Reicht das nicht?", "Es füllt Plätze, aber die Gäste gehören der Plattform. Wer Sie bei Google oder ChatGPT findet, bucht direkt bei Ihnen und wird eher festes Mitglied."],
+  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, die Monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."],
+  ["Wir haben mehrere Standorte. Geht das?", "Ja. Jeder Standort bekommt eine eigene Seite und ein eigenes Google-Profil, weil Gäste nach einem Studio in ihrer Nähe suchen."],
+  ["Unsere Website wurde von uns selbst gebaut. Müssen wir sie neu machen?", "Nicht zwingend. Wir prüfen zuerst, was sich auf der bestehenden Website ergänzen lässt. Eine neue Website empfehlen wir nur, wenn das günstiger ist als die Reparatur."],
+  ["Können Sie garantieren, dass ChatGPT unser Studio empfiehlt?", "Nein. Welche Studios ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen, und zeigen Ihnen jeden Monat, was sich bewegt."]
+ ]
+}
