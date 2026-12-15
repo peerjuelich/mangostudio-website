@@ -1,0 +1,51 @@
+{
+ "slug": "aerzte-und-praxen",
+ "title": "Sichtbarkeit für Ärzte, Zahnärzte und Praxen | Mango Studio",
+ "description": "Mango Studio macht Arzt- und Zahnarztpraxen bei Google und in KI-Antworten sichtbar: Website, Google-Profil, Bewertungen und Anzeigen im Rahmen des Berufsrechts.",
+ "schema": {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Dürfen Ärzte überhaupt werben?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ja. Sachliche Information über die eigene Praxis und ihre Leistungen ist erlaubt. Untersagt ist Werbung, die anpreist, in die Irre führt oder Kollegen vergleicht. Daran richten wir jeden Text aus."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Wir sind schon bei Jameda und Doctolib. Reicht das nicht?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Portale helfen, aber dort stehen Sie neben allen anderen Praxen. In unserer Studie stammten die meisten Quellen der KI-Antworten von den eigenen Websites der Anbieter. Die eigene Website entscheidet deshalb mit, ob Sie genannt werden."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Wer schreibt die medizinischen Texte?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Wir schreiben die Entwürfe in verständlicher Sprache, Sie prüfen und korrigieren sie fachlich. Ohne Ihre Freigabe geht kein Text online."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Können Sie garantieren, dass ChatGPT unsere Praxis empfiehlt?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Nein, das kann niemand. Wir zeigen Ihnen vor und nach unserer Arbeit, bei welchen Fragen Ihre Praxis genannt wird, und arbeiten an den Punkten, nach denen Google und ChatGPT auswählen."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Was kostet das?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 € und die monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis."
+    }
+   }
+  ]
+ }
+}

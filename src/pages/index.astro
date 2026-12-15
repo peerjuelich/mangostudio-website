@@ -1,0 +1,168 @@
+---
+import Base from '../layouts/Base.astro';
+import hero from '../partials/hero.html?raw';
+import services from '../partials/svc.html?raw';
+import industries from '../partials/br.html?raw';
+import home from '../data/home.json';
+
+const [kloseLogo, kloseShot, hanseLogo, hanseShot, ywtLogo] = home.results;
+const [, , pairChatgpt, pairGoogle] = home.study;
+const founders = home.why[0];
+const [fgLogo, kloseLogo2, schuetzLogo] = home.quotes;
+
+const faq = [
+  ['Was kostet die Zusammenarbeit?', 'Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 490 € und die Monatliche Betreuung ab 690 € im Monat. Nach der Analyse bekommen Sie einen Festpreis, der sich danach nicht mehr ändert.'],
+  ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
+  ['Wann sehe ich erste Ergebnisse?', 'Die ersten Änderungen gehen innerhalb von zwei Wochen online. Wann ChatGPT und Google sie aufnehmen, bestimmen die Systeme selbst. Deshalb messen wir jeden Monat nach und zeigen Ihnen den Moment, in dem sich etwas bewegt.'],
+  ['Lohnt sich das für ein kleines Unternehmen?', 'Rechnen Sie mit dem Gewinn, den ein neuer Kunde Ihnen bringt. Bringt er 1.000 €, hat sich die Analyse mit dem ersten zusätzlichen Kunden fast bezahlt. Der kostenlose Check zeigt Ihnen vorher, wen die KI heute statt Ihnen nennt.'],
+  ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie kennen jeden Preis im Voraus, und Sie sehen jeden Monat schriftlich und mit Datum, ob ChatGPT und Google Sie nennen. Die Betreuung ist nach drei Monaten monatlich kündbar, und alles, was wir bauen, gehört Ihnen.'],
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai', founder: [{ '@type': 'Person', name: 'Peer Jülich' }, { '@type': 'Person', name: 'Jesús Agamez' }] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title="Mango Studio: Sichtbar bei Google und in ChatGPT" description="Mango Studio macht Unternehmen bei Google und in KI-Antworten sichtbar: mit Website, Sichtbarkeit, Google Ads und Automatisierung. Feste Preise, kostenloser Check." schema={schema}>
+  <Fragment set:html={hero} />
+
+  <section class="m28" aria-label="Kunden">
+    <div class="m28-w">
+      <p class="hl-note">Makler, Händler und Marken in sechs Ländern arbeiten mit uns.</p>
+      <ul class="hl">
+        {home.logos.map((l) => <li><img src={l.src} alt={l.alt} loading="lazy" /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="m28 is-tight" aria-labelledby="h-res">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="h-res">Von unsichtbar zur ersten Empfehlung</h2>
+        <p class="m28-lead">Drei Kunden, drei Ausgangslagen. Jede Zahl stammt aus dem Projekt und ist in der Fallstudie belegt.</p>
+      </div>
+      <div class="rs">
+        <a class="rs-c" href="/ergebnisse/immobilien-klose">
+          <span class="rs-who"><img src={kloseLogo.src} alt="" />Immobilien Klose, Bielefeld</span>
+          <p class="rs-n">Platz 1</p>
+          <p class="rs-t">Im KI-Modus von Google für „Bester Makler in Bielefeld für Gewerbeimmobilien“, seit Oktober 2026. Im Mai nannte ChatGPT ihn als Letzten von sechs.</p>
+          <p class="rs-go">Fallstudie lesen</p>
+          <img class="rs-shot" src={kloseShot.src} alt={kloseShot.alt} loading="lazy" />
+        </a>
+        <div class="rs-side">
+          <a class="rs-c" href="/ergebnisse/hanseherz-immobilien">
+            <span class="rs-who"><img src={hanseLogo.src} alt="" />HanseHerz Immobilien, Hamburg</span>
+            <p class="rs-n">30</p>
+            <p class="rs-t">Hamburger Stadtteile mit eigener Seite.</p>
+            <p class="rs-go">Fallstudie lesen</p>
+            <img class="rs-shot" src={hanseShot.src} alt={hanseShot.alt} loading="lazy" />
+          </a>
+          <a class="rs-c is-flat" href="/ergebnisse/your-web-team">
+            <span class="rs-who"><img src={ywtLogo.src} alt="" />Your Web Team, Neuseeland</span>
+            <p class="rs-n">40.000+</p>
+            <p class="rs-t">Aufrufe im Monat mit getesteten Videos, vorher 930.</p>
+            <p class="rs-go">Fallstudie lesen</p>
+          </a>
+        </div>
+      </div>
+      <p class="rs-src">Screenshot: Google KI-Modus, 10.12.2026. Unverändert, mit Erlaubnis von Immobilien Klose.</p>
+      <p class="m28-more"><a class="tlink" href="/ergebnisse">Alle Ergebnisse ansehen</a></p>
+    </div>
+  </section>
+
+  <section class="m28 is-line" aria-labelledby="h-prob">
+    <div class="m28-w pb">
+      <div>
+        <h2 class="m28-h" id="h-prob">Ihre nächsten Kunden fragen zuerst ChatGPT.</h2>
+        <p class="pb-t">Wer einen Makler, eine Praxis oder einen Handwerker sucht, lässt sich heute Namen nennen. Die KI nennt zwei oder drei. Wer fehlt, bekommt den Anruf nie und erfährt auch nie davon.</p>
+      </div>
+      <div>
+        <p class="pb-n">174 von 182</p>
+        <p class="pb-t">Fragen nach einem Anbieter, bei denen ChatGPT und Google konkrete Firmen nannten. Die KI empfiehlt fast immer jemanden. Offen ist nur, ob Sie das sind.</p>
+        <p class="pb-s">KI-Empfehlungsstudie 2026, Mango Studio, 15.10.2026</p>
+      </div>
+    </div>
+  </section>
+
+  <Fragment set:html={services} />
+  <Fragment set:html={industries} />
+
+  <section class="m28 dk" aria-labelledby="h-st">
+    <div class="m28-w st">
+      <div>
+        <h2 class="m28-h" id="h-st">Die KI-Empfehlungsstudie 2026</h2>
+        <p class="pb-t">Wen ChatGPT und Google empfehlen, und warum: 932 Antworten ausgewertet.</p>
+        <p class="pb-n" style="margin-top:40px">1 von 3</p>
+        <p class="pb-t">Nur etwa jedes dritte Mal nennen ChatGPT und Google dieselbe Firma. Wer bei Google gut dasteht, fehlt deshalb oft bei ChatGPT.</p>
+        <p class="pb-s">KI-Empfehlungsstudie 2026, 91 Fragenpaare, 15.10.2026</p>
+        <a class="btn is-line" href="/studien/ki-empfehlungsstudie-2026">Studie lesen</a>
+      </div>
+      <div class="st-pair">
+        <figure><figcaption>ChatGPT</figcaption><img src={pairChatgpt.src} alt={pairChatgpt.alt} loading="lazy" /></figure>
+        <figure><figcaption>Google KI-Modus</figcaption><img src={pairGoogle.src} alt={pairGoogle.alt} loading="lazy" /></figure>
+        <p class="st-cap">Dieselbe Frage am selben Tag, 10.12.2026. Keine Firma steht in beiden Antworten. Unverändert.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="m28" aria-labelledby="h-wy">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="h-wy">Warum Mango Studio</h2></div>
+      <div class="wy">
+        <img src={founders.src} alt={founders.alt} loading="lazy" />
+        <ol>
+          <li><h3>Sie sehen jeden Monat, ob die KI Sie nennt.</h3><p>Wir stellen ChatGPT und Google die Fragen Ihrer Kunden und zeigen Ihnen die Antworten mit Datum, neben Ihren drei wichtigsten Wettbewerbern.</p></li>
+          <li><h3>Sie arbeiten direkt mit den Gründern.</h3><p>Peer Jülich und Jesús Agamez arbeiten selbst an Ihrem Projekt, von der ersten Analyse bis zum Monatsbericht, und Sie erreichen beide direkt.</p></li>
+          <li><h3>Wir forschen selbst, bevor wir beraten.</h3><p>Für unsere KI-Empfehlungsstudie haben wir 932 Antworten von ChatGPT und Google ausgewertet. Unsere Empfehlungen an Sie stützen sich auf diese Daten.</p></li>
+          <li><h3>Sie kennen den Preis, bevor wir anfangen.</h3><p>Alle Preise stehen auf dieser Website. Nach der Analyse bekommen Sie einen Festpreis für die Umsetzung, und dabei bleibt es.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="m28 is-tight" aria-labelledby="h-qt">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="h-qt">Kundenstimmen</h2></div>
+      <div class="qt">
+        <figure><img src={fgLogo.src} alt="" loading="lazy" /><blockquote>„Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten. Für uns war das nicht nur eine enorme Zeitersparnis, sondern letztendlich auch ein echter wirtschaftlicher Mehrwert.“</blockquote><figcaption><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate, Berlin</figcaption></figure>
+        <figure><img src={kloseLogo2.src} alt="" loading="lazy" /><blockquote>„Der Website-Audit hat uns vollständig überzeugt. Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote><figcaption><b>Andreas Klose</b>Inhaber, Immobilien Klose, Bielefeld</figcaption></figure>
+        <figure><img src={schuetzLogo.src} alt="" loading="lazy" /><blockquote>„Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt. Vorher gab es online praktisch nichts über mich, und plötzlich bekamen Menschen echte und korrekte Antworten, wenn sie nach mir gefragt haben.“</blockquote><figcaption><b>Daniel Schütz</b>Bürgermeisterkandidat, Samtgemeinde Elbtalaue 2026</figcaption></figure>
+      </div>
+      <p class="m28-more"><a class="tlink" href="https://www.linkedin.com/in/peerjuelich/details/recommendations/" rel="noopener">Die Empfehlungen auf LinkedIn ansehen</a></p>
+    </div>
+  </section>
+
+  <section class="m28 is-line" aria-labelledby="h-pr">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="h-pr">Drei Schritte, jeder mit festem Preis</h2>
+        <p class="m28-lead">Sie können bei jedem Schritt einsteigen. Die meisten Kunden beginnen mit der Analyse, weil sie danach genau wissen, was sich für sie lohnt und was es kostet.</p>
+      </div>
+      <div class="pr">
+        <a href="/sichtbarkeits-analyse"><p class="pr-k">1. Sichtbarkeits-Analyse</p><p class="pr-n"><small>ab</small> 990 €</p><p class="pr-m">fertig in 5 Arbeitstagen</p><p class="pr-d">Sie sehen, wen ChatGPT und Google statt Ihnen empfehlen, warum, und was Sie zuerst ändern sollten. Mit Festpreis für die Umsetzung.</p></a>
+        <a href="/umsetzung"><p class="pr-k">2. Umsetzung</p><p class="pr-n"><small>ab</small> 1.900 €</p><p class="pr-m">erste Änderungen nach 2 Wochen</p><p class="pr-d">Wir bringen Website, Google-Profil, Bewertungen und Einträge in Ordnung. Sie möchten lieber selbst umsetzen? Mit unserer Begleitung kostet das 490 €.</p></a>
+        <a href="/monatliche-betreuung"><p class="pr-k">3. Monatliche Betreuung</p><p class="pr-n"><small>ab</small> 690 € <small>im Monat</small></p><p class="pr-m">Bericht jeden Monat</p><p class="pr-d">Jeden Monat neue Inhalte, ein gepflegtes Google-Profil und ein Bericht, ob ChatGPT und Google Sie nennen.</p></a>
+      </div>
+      <p class="pr-x">Dazu buchbar: Google Ads ab 490 € im Monat. KI-Automatisierung und individuelle Projekte auf Anfrage. <a class="tlink" href="/preise">Alle Preise ansehen</a></p>
+    </div>
+  </section>
+
+  <section class="m28 is-tight" aria-labelledby="h-fq">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="h-fq">Häufige Fragen</h2></div>
+      <div class="fq">
+        {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="ct" aria-labelledby="h-ct">
+    <h2 id="h-ct">Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
+    <p>Website eingeben, Antwort in 24 Stunden per WhatsApp.</p>
+    <form action="/kostenloser-check" method="get">
+      <label class="sr" for="ct-url">Ihre Website</label>
+      <input id="ct-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />
+      <button class="btn is-ink" type="submit">Kostenlos prüfen</button>
+    </form>
+    <a class="ct-alt" href="/kontakt">Gespräch buchen</a>
+  </section>
+</Base>

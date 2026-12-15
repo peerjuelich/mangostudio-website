@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getArticles } from '../../lib/articles.js';
+export function getStaticPaths() {
+  return getArticles().map((a) => ({ params: { slug: a.slug }, props: { a } }));
+}
+const { a } = Astro.props;
+const url = `https://mangostudio.ai/wissen/${a.slug}`;
+const offers = {
+  '/kostenloser-check': ['Sehen Sie, wen ChatGPT heute statt Ihnen empfiehlt', 'Wir fragen ChatGPT, was Ihre Kunden fragen würden, und schicken Ihnen die Antworten innerhalb von 24 Stunden.', 'Kostenlos prüfen'],
+  '/sichtbarkeits-analyse': ['Die Sichtbarkeits-Analyse, ab 990 €', 'Sie sehen, wen ChatGPT und Google statt Ihnen empfehlen, warum, und was Sie zuerst ändern sollten.', 'Zur Analyse'],
+  '/leistungen': ['Alles, was Sie brauchen, um gefunden zu werden', 'Analyse, Umsetzung und Betreuung, jede Leistung mit festem Preis.', 'Leistungen ansehen'],
+  '/monatliche-betreuung': ['Monatliche Betreuung, ab 690 € im Monat', 'Jeden Monat neue Inhalte, ein gepflegtes Google-Profil und ein Bericht, ob ChatGPT und Google Sie nennen.', 'Zur Betreuung'],
+};
+const offer = offers[a.offerPage] || offers['/kostenloser-check'];
+const authors = [{ '@type': 'Person', name: 'Peer Jülich' }, { '@type': 'Person', name: 'Jesús Agamez' }];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
+  ...(a.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Wissen', item: 'https://mangostudio.ai/wissen' },
+    { '@type': 'ListItem', position: 2, name: a.category, item: `https://mangostudio.ai/kategorie/${a.categorySlug}` },
+    { '@type': 'ListItem', position: 3, name: a.name, item: url },
+  ] },
+];
+---
+<Base title={`${a.seoTitle} | Mango Studio`} description={a.description} schema={schema} type="article">
+  <article class="ar">
+    <p class="ar-bc"><a href="/wissen">Wissen</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
+    <h1>{a.name}</h1>
+    <p class="ar-ans">{a.answer}</p>
+    <p class="ar-meta"><span>Von Peer Jülich und Jesús Agamez</span><span>Zuletzt aktualisiert: <time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
+    <div class="ar-body" set:html={a.body} />
+    <aside class="ar-offer">
+      <h2>{offer[0]}</h2>
+      <p>{offer[1]}</p>
+      <a class="btn" href={a.offerPage}>{offer[2]}</a>
+    </aside>
+    {a.faq.length > 0 && (
+      <section>
+        <h2 class="ar-sub">Häufige Fragen</h2>
+        <div class="fq">{a.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+      </section>
+    )}
+    <section class="ar-src">
+      <h2 class="ar-sub">Quellen</h2>
+      <Fragment set:html={a.sources} />
+    </section>
+  </article>
+</Base>

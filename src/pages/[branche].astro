@@ -1,0 +1,18 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../layouts/Base.astro';
+
+export function getStaticPaths() {
+  const dir = path.resolve('content/branchen');
+  return fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
+    const meta = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const html = fs.readFileSync(path.join(dir, f.replace(/\.json$/, '.html')), 'utf8');
+    return { params: { branche: meta.slug }, props: { meta, html } };
+  });
+}
+const { meta, html } = Astro.props;
+---
+<Base title={meta.title} description={meta.description} schema={meta.schema ? [meta.schema] : []}>
+  <Fragment set:html={html} />
+</Base>
