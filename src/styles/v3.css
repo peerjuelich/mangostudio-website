@@ -604,3 +604,10 @@ a.rk:hover h3 { color: var(--ember); }
 .ib-v.has-ph .uc:nth-child(2) { left: 24px; right: auto; top: auto; bottom: 24px; width: 54%; }
 .hc-v.has-ph { background-size: cover; background-position: center; min-height: 190px; }
 .hc-v.has-ph.is-card { min-height: 240px; justify-content: flex-start; align-items: flex-end; padding: 20px; } .hc-v.has-ph.is-card .uc { width: min(100%, 300px); box-shadow: 0 14px 40px rgba(18,18,18,.3) !important; }
+
+/* Rendered hero object */
+.hr-art.is-img { background: none; }
+.hr-art.is-img img { position: absolute; left: 50%; bottom: 0; width: auto; height: 78%; max-width: none; transform: translateX(-50%); object-fit: contain; -webkit-mask-image: radial-gradient(ellipse 50% 62% at 50% 62%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 50% 62% at 50% 62%, #000 55%, transparent 100%); }
+.hr { background: #0b0908; }
+.hr-art.is-img img { height: 68%; -webkit-mask-image: radial-gradient(ellipse 50% 60% at 50% 64%, #000 35%, transparent 96%); mask-image: radial-gradient(ellipse 50% 60% at 50% 64%, #000 35%, transparent 96%); }
+@media (min-width: 768px) and (max-height: 820px) { .hr-art.is-img img { height: 60%; } }
