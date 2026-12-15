@@ -20,7 +20,7 @@
    "Bericht mit den Anfragen"
   ]
  ],
- "note": "zzgl. Werbebudget, das Sie direkt an Google zahlen.",
+ "note": "",
  "actions": [
   [
    "Gespräch buchen",
@@ -77,8 +77,8 @@
   "img": "/m/6af62681fb7c9ae89d1d04f5-case-juan-valdez-nz-stage-800-2f5da8.webp",
   "label": "Online-Kaffeeshop, Neuseeland",
   "name": "Juan Valdez NZ",
-  "num": "16+",
-  "text": "Newsletter zu saisonalen Kampagnen, dazu Google Ads und eine saubere technische Grundlage für Google."
+  "num": "",
+  "text": "Für den Online-Kaffeeshop betreuen wir Google Ads, dazu Newsletter zu saisonalen Kampagnen und eine saubere technische Grundlage für Google."
  },
  "quote": null,
  "faq_h": "Fragen zu Google Ads",
@@ -94,6 +94,54 @@
   [
    "Wie viel Werbebudget brauche ich?",
    "Das hängt von Ihrer Branche und Ihrer Region ab. Vor dem Start schlagen wir Ihnen ein Budget vor, mit dem sich nach dem ersten Monat sagen lässt, ob sich die Anzeigen für Sie rechnen."
+  ],
+  [
+   "Lohnt sich Google Ads für kleine Unternehmen?",
+   "Google Ads lohnt sich für ein kleines Unternehmen, wenn Kunden die Leistung aktiv bei Google suchen und ein neuer Auftrag mehr Gewinn bringt, als die Klicks bis zu diesem Auftrag kosten. Ob das zutrifft, lässt sich vor dem ersten Euro ausrechnen: aus dem Gewinn pro Auftrag, der Abschlussquote und den Klickpreisen, die der Keyword-Planer von Google für Ihre Region zeigt. Liegt der Klickpreis, den Sie sich leisten können, unter dem, was Google dort anzeigt, lohnt sich Werbung bei Google für diese Leistung derzeit nicht."
+  ],
+  [
+   "Was kostet Google Ads im Monat?",
+   "Google Ads hat keinen festen Preis: Sie legen ein durchschnittliches Tagesbudget fest, und Google berechnet Ihnen im Monat höchstens das 30,4-Fache davon (Google-Ads-Hilfe, Stand Dezember 2026). Lassen Sie das Konto von einer Agentur betreuen, kommt eine Gebühr hinzu, im Preisvergleich von Mango Studio vom 19.10.2026 lag sie bei 25 deutschen Agenturen zwischen 490 € und 1.500 € im Monat, im Median bei 710 €."
+  ],
+  [
+   "Google Ads oder SEO: Womit sollte ich anfangen?",
+   "Brauchen Sie schnell Anfragen und rechnet sich der Klickpreis, fangen Sie mit Google Ads an, denn Anzeigen erscheinen, sobald die Kampagne läuft. Für Sichtbarkeit ohne laufende Klickkosten und für Nennungen in ChatGPT und der KI-Übersicht von Google brauchen Sie SEO, bei der laut Google manche Änderungen nach Stunden und andere erst nach mehreren Monaten wirken (Stand Dezember 2026). In beiden Fällen kommt zuerst eine Zielseite, die genau Ihre Leistung zeigt und Anfragen messbar macht."
+  ]
+ ],
+ "fit_h": "Für wen Google Ads gedacht ist",
+ "fit": [
+  [
+   "Passt, wenn",
+   [
+    "Kunden Ihre Leistung aktiv bei Google suchen, mit Ort oder mit Dringlichkeit.",
+    "Ein neuer Auftrag Ihnen mehr bringt, als die Klicks bis dahin kosten. Das rechnen wir vor dem Start mit Ihnen aus.",
+    "Sie neue Anfragen annehmen können und Anrufe zuverlässig entgegennehmen."
+   ]
+  ],
+  [
+   "Passt nicht, wenn",
+   [
+    "Kaum jemand nach Ihrer Leistung sucht, weil sie neu oder sehr speziell ist. Dann bringen Inhalte und die <a href=\"/sichtbarkeits-analyse\">Sichtbarkeits-Analyse</a> mehr.",
+    "Die Anzeige nur auf die Startseite führen soll. Ohne passende Seite werden aus Klicks selten Anfragen."
+   ]
+  ]
+ ],
+ "art_h": "Ratgeber zu Google Ads",
+ "art": [
+  [
+   "/wissen/lohnt-sich-google-ads",
+   "Lohnt sich Google Ads für kleine Unternehmen?",
+   "Google Ads"
+  ],
+  [
+   "/wissen/was-kostet-google-ads",
+   "Was kostet Google Ads im Monat?",
+   "Google Ads"
+  ],
+  [
+   "/wissen/google-ads-oder-seo",
+   "Google Ads oder SEO: Womit sollte ich anfangen?",
+   "Google Ads"
   ]
  ]
 }

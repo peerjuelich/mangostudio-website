@@ -2133,33 +2133,21 @@ textarea.w-input, textarea.w-select {
   display: grid;
 }
 
-@font-face {
-  font-family: Inter Tight;
-  src: url("https://webflow-files-prod.global.ssl.fastly.net/6ad7721587e5991621ce3f73/fonts/6aef56f4504a979ca9d3b41f-InterTight-Variable-400-900-latin.woff2") format("woff2");
-  font-weight: 400 900;
-  font-style: normal;
-  font-display: swap;
-}
+
 
 @font-face {
   font-family: Instrument Serif;
-  src: url("https://webflow-files-prod.global.ssl.fastly.net/6ad7721587e5991621ce3f73/fonts/6aedd0891053d3c15bda372a-InstrumentSerif-Italic-latin.woff2") format("woff2");
+  src: url("/fonts/instrument-serif-italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 
-@font-face {
-  font-family: JetBrains Mono;
-  src: url("https://webflow-files-prod.global.ssl.fastly.net/6ad7721587e5991621ce3f73/fonts/6aedd08939671b810666f08d-JetBrainsMono-Regular-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
+
 
 @font-face {
   font-family: Geist;
-  src: url("https://webflow-files-prod.global.ssl.fastly.net/6ad7721587e5991621ce3f73/fonts/6af86a075643a1131399f8f3-Geist-Variable-latin.woff2") format("woff2");
+  src: url("/fonts/geist.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -2167,7 +2155,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Geist Mono;
-  src: url("https://webflow-files-prod.global.ssl.fastly.net/6ad7721587e5991621ce3f73/fonts/6af86a0781e3fe4e5b7df07b-GeistMono-Variable-latin.woff2") format("woff2");
+  src: url("/fonts/geist-mono.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -2312,7 +2300,7 @@ textarea.w-input, textarea.w-select {
 
 .w-checkbox-input--inputType-custom.w--redirected-checked {
   background-color: #3898ec;
-  background-image: url("https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg");
+  background-image: url("");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;

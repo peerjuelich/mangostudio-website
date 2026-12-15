@@ -31,7 +31,7 @@ const others = [
         <p class="sp-in">{d.lead}</p>
         <div class="sp-cta">{d.actions.map(([t, u], i) => <a class:list={['btn', i > 0 && 'is-line']} href={u}>{t}</a>)}</div>
         <ul class="sp-facts">{d.facts.map(([a, b]) => <li><b>{a}</b>{b}</li>)}</ul>
-        <p class="sv-note">{d.note}</p>
+        {d.note && <p class="sv-note">{d.note}</p>}
       </div>
       {d.side_img && (
         <figure class="sv-side is-img"><img src={d.ana_img} alt={d.ana_alt} /></figure>
@@ -130,7 +130,7 @@ const others = [
           <a class="sv-case-c" href={d.case.href}>
             <span class="sv-case-l">{d.case.label}</span>
             <h2 id="sv-case">{d.case.name}</h2>
-            <p class="sv-case-n">{d.case.num}</p>
+            {d.case.num && <p class="sv-case-n">{d.case.num}</p>}
             <p class="sv-case-t">{d.case.text}</p>
             <span class="sv-case-go">Fallstudie lesen</span>
           </a>
