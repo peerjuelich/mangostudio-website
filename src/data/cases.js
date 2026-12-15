@@ -18,7 +18,7 @@ const steps4 = [
 
 export const cases = [
   {
-    slug: 'michaelshof-sammatz', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg',
+    photo: M + 'foto-getreidefeld.webp', slug: 'michaelshof-sammatz', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg',
     panel: 'sun', ui: { t: 'KI-Übersetzer', b: 'FERTIG', rows: [['Buch, 214 Seiten', 'übersetzt', 1], ['Englisch → Deutsch', '59 Min.']] },
     built: 'Software, Shop und PR für einen Hof mit über 300 Mitarbeitern', chips: ['KI-Übersetzer', 'PR-Dashboard', 'Kassensystem', 'Online-Shop'],
     gain: '15-mal schneller', gainText: 'Ein Buch ist jetzt in rund einer Stunde übersetzt statt in 15 Stunden.', tags: ['KI und Software', 'Websites', 'Marketing'],
@@ -35,7 +35,7 @@ export const cases = [
     quote: ['Zu jedem Punkt gab es eine klare Erklärung, warum er wichtig ist, und konkrete Schritte zur Umsetzung, sortiert nach Priorität. So wussten wir sofort, wo wir anfangen müssen.', 'Ilyes Ben Yaala', 'KI-Projekte, Michaelshof Sammatz'],
   },
   {
-    slug: 'juan-valdez-nz', client: 'Juan Valdez', country: 'Neuseeland', logo: M + '6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg', sq: true,
+    photo: M + 'foto-kaffeebohnen.webp', slug: 'juan-valdez-nz', client: 'Juan Valdez', country: 'Neuseeland', logo: M + '6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg', sq: true,
     panel: 'red', ui: { t: 'Kaffee-Abo', b: 'AKTIV', rows: [['Alle 4 Wochen', 'Medium Roast'], ['Nächste Lieferung', 'geplant', 2]] },
     built: 'Online-Shop, Kaffee-Abo und Newsletter für kolumbianischen Kaffee', chips: ['Shopify-Ausbau', 'Abo', 'Newsletter', 'Google und KI'],
     gain: 'Laufend betreut', gainText: 'Wir bauen den Shop Monat für Monat weiter aus, mit Abo, Newsletter und neuen Seiten.', tags: ['Sichtbarkeit', 'Marketing'],
@@ -50,7 +50,7 @@ export const cases = [
     ],
   },
   {
-    slug: 'your-web-team', client: 'Your Web Team', country: 'Neuseeland', logo: M + '6af8714cbbd12af8ea23d092-r19-logo-your-web-team-ink-7d506d.svg',
+    photo: M + 'foto-kamera.webp', slug: 'your-web-team', client: 'Your Web Team', country: 'Neuseeland', logo: M + '6af8714cbbd12af8ea23d092-r19-logo-your-web-team-ink-7d506d.svg',
     panel: 'ink', ui: { t: 'Videoplan', b: 'DIESE WOCHE', rows: [['Mo · Kurzvideo', 'live', 2], ['Mi · Kurzvideo', 'live', 2], ['Fr · Kurzvideo', 'geplant']] },
     built: 'Ein Videosystem, das jede Woche Inhalte liefert', chips: ['Content-System', 'Kurzvideos', 'Social Media'],
     gain: 'Jede Woche neue Videos', gainText: 'Wir haben die Kurzvideos geplant, geschnitten und veröffentlicht.', tags: ['Marketing'],
@@ -94,7 +94,7 @@ export const cases = [
     ],
   },
   {
-    slug: 'hanseherz-immobilien', client: 'HanseHerz Immobilien', country: 'Deutschland', logo: M + '6af625a42c245e5df22c52df-logo-hanseherz-immobilien-ink-9883ad.svg',
+    photo: M + 'foto-hamburg-rathaus.webp', slug: 'hanseherz-immobilien', client: 'HanseHerz Immobilien', country: 'Deutschland', logo: M + '6af625a42c245e5df22c52df-logo-hanseherz-immobilien-ink-9883ad.svg',
     panel: 'ink', ui: { t: 'Stadtteile', b: 'ONLINE', rows: [['Eimsbüttel', '', 1], ['Winterhude', '', 1], ['Barmbek', '', 1], ['+ 27 weitere', '']] },
     built: 'Eine Website mit einer Seite für jeden Hamburger Stadtteil', chips: ['Website', 'Sichtbarkeit in Google und KI', 'Google-Profil'], tags: ['Websites', 'Sichtbarkeit'],
     h1: 'Eine Website mit einer Seite für jeden Hamburger <em>Stadtteil.</em>',

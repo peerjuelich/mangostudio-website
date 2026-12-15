@@ -5,7 +5,7 @@ const { c, link = true } = Astro.props;
 const Tag = link && c.href ? 'a' : 'div';
 ---
 <Tag class="rk" href={link && c.href ? c.href : undefined} data-tags={(c.tags || []).join('|')}>
-  <div class:list={['rk-v', 'is-' + c.panel]} aria-hidden="true">
+  <div class:list={['rk-v', 'is-' + c.panel, c.photo && 'has-ph']} style={c.photo ? `background-image:linear-gradient(180deg,rgba(18,18,18,.10),rgba(18,18,18,.45)),url(${c.photo})` : undefined} aria-hidden="true">
     <div class="uc is-s">
       <p class="uc-h"><b>{c.ui.t}</b><span>{c.ui.b}</span></p>
       {c.ui.rows.map(([l, r, ok]) => <p class="uc-l">{l}{ok === 1 && !r ? <span class="tick">✓</span> : ok ? <span class:list={['ok', ok === 2 && 'is-plain']}>{r}</span> : r ? <span>{r}</span> : null}</p>)}

@@ -118,7 +118,7 @@
 .lg-l li { display: flex; align-items: center; opacity: .7; transition: opacity .2s; } .lg-l li:hover { opacity: 1; }
 .lg-l img { display: block; height: 38px; width: 132px; object-fit: contain; }
 .lg-l span { font-size: 19px; font-weight: 600; letter-spacing: -.02em; white-space: nowrap; color: var(--ink); }
-.lg-more, .rk-more { display: none; }
+.lg-more, .rc-more { display: none; }
 
 /* What we build */
 .bc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -303,7 +303,7 @@ a.rk:hover h3 { color: var(--ember); }
   .pk li:nth-child(n+6):not(.pk-all) { display: none; } .pk-all { display: block; } .pk-all a { border-bottom: 0; color: rgba(255,255,255,.7); }
   .rc.is-home > li:nth-child(n+2) { display: none; }
   .hrow.is-btn .b { display: none; }
-  .rk-more { display: block; text-align: center; margin: 24px 0 0; }
+  .rc-more { display: block; text-align: center; margin: 24px 0 0; }
   .sw { grid-template-columns: 1fr; gap: 0; margin-top: 32px; } .sw li { padding: 20px 0; border-top-width: 1px; }
   .kq { padding: 16px 0 72px; }
   .fa summary { font-size: 17px; padding: 20px 0; } .fa details p { padding-right: 0; font-size: 16px; }
@@ -557,3 +557,11 @@ a.rk:hover h3 { color: var(--ember); }
 .pm-n { margin: 10px 0 0 !important; font-size: 24px !important; font-weight: 600; letter-spacing: -.02em; color: var(--ember) !important; } .pm p { margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: #3b3a38; }
 @media (max-width: 1023px) { .pz { grid-template-columns: 1fr 1fr; } .gl { grid-template-columns: 1fr 1fr; } .tm { grid-template-columns: 1fr; } .tm-p { max-width: 420px; } }
 @media (max-width: 767px) { .ab > .ar-body, .ab-s { padding: 32px 22px; border-radius: 22px; } .ab { padding: 0 12px; margin-bottom: 56px; } .ao { flex-direction: column; align-items: flex-start; padding: 32px 24px; border-radius: 22px; } .pz, .pm, .gl { grid-template-columns: 1fr; } .kw a { flex-direction: column; align-items: flex-start; gap: 8px; } }
+
+/* Photographs */
+.hr-art { position: absolute; inset: 0; z-index: 1; background: none; display: block; }
+.hr-art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; }
+.hr::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(18,18,18,.82) 0%, rgba(18,18,18,.62) 34%, rgba(18,18,18,.18) 68%, rgba(18,18,18,.38) 100%); }
+.hr-in > p { color: rgba(255,255,255,.86); }
+.rk-v.has-ph { background-size: cover; background-position: center; }
+@media (max-width: 767px) { .hr-art img { object-position: 50% 100%; } .hr::after { background: linear-gradient(180deg, rgba(18,18,18,.86) 0%, rgba(18,18,18,.7) 46%, rgba(18,18,18,.15) 78%, rgba(18,18,18,.4) 100%); } }
