@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
-import photos from '../data/branchen-img.json';
+import Cta from '../components/Cta.astro';
 
 export function getStaticPaths() {
   const dir = path.resolve('content/branchen');
@@ -13,13 +13,13 @@ export function getStaticPaths() {
   });
 }
 const { d } = Astro.props;
-const photo = photos[d.slug];
 const services = [
-  ['Sichtbarkeits-Analyse', 'Wer statt Ihnen genannt wird, und warum. Ab 990 €.', '/sichtbarkeits-analyse'],
-  ['Websites und Umsetzung', 'Website, Google-Profil und Bewertungen auf Stand. Ab 1.900 €.', '/websites'],
-  ['Google Ads', 'Anzeigen für Suchen mit akutem Bedarf. Ab 490 € im Monat.', '/google-ads'],
-  ['KI-Automatisierung', 'Abläufe und Radare, die Ihnen Arbeit abnehmen. Auf Anfrage.', '/ki-automatisierung'],
+  ['Sichtbarkeits-Analyse', 'Sie sehen, wer statt Ihnen genannt wird, warum, und was Sie zuerst ändern sollten.', 'ab 990 €', '/sichtbarkeits-analyse'],
+  ['Umsetzung und Websites', 'Wir bringen Website, Google-Profil, Bewertungen und Einträge auf den Stand, nach dem Google und KI auswählen.', 'ab 1.900 €', '/umsetzung'],
+  ['Google Ads', 'Anzeigen für die Suchen, bei denen Kunden sofort einen Anbieter brauchen.', 'ab 490 € im Monat', '/google-ads'],
+  ['KI-Automatisierung', 'Abläufe und Radare, die Ihnen Arbeit abnehmen.', 'auf Anfrage', '/ki-automatisierung'],
 ];
+const clean = (q) => q.replace(/[\u201E\u201C\u201D\u0022]/g, '');
 const note = d.q_note || 'In unserer KI-Empfehlungsstudie 2026 nannten ChatGPT und Google bei Fragen nach einem Anbieter in 174 von 182 Antworten konkrete Unternehmen. Bei Fragen zu einem Problem geschah das nur in 6 von 110 Antworten. Dort ist der Platz noch frei. <a href="/studien/ki-empfehlungsstudie-2026">Zur Studie</a>';
 const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
@@ -30,64 +30,105 @@ const schema = [
 ];
 ---
 <Base title={d.title} description={d.description} schema={schema}>
-  <div class="mb">
-    <section class:list={['mb-hero', photo && 'has-ph']}><div class="mb-w">
-      <div>
-        <p class="mb-bc"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / {d.crumb}</p>
-        <h1>{d.h1}</h1>
-        <p class="mb-in">{d.intro}</p>
-        <div class="mb-cta"><a class="mb-btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="mb-btn is-2" href="/kontakt">Gespräch buchen</a></div>
+  <section class="sp-hero ib-hero" aria-labelledby="h1">
+    <div class="m28-w">
+      <div class="ib-hero-t">
+        <p class="sp-bc"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / {d.crumb}</p>
+        <h1 id="h1">{d.h1}</h1>
+        <p class="sp-in">{d.intro}</p>
+        <div class="sp-cta"><a class="btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="btn is-line" href="/kontakt">Gespräch buchen</a></div>
       </div>
-      {photo && <div class:list={['mb-ph', d.slug === 'online-shops-und-marken' && 'is-half']} style={`background-image:url(${photo})`} role="img" aria-label={d.crumb}></div>}
-    </div></section>
-
-    <section class="mb-sec" aria-labelledby="mb-p"><div class="mb-w mb-g">
-      <div><h2 id="mb-p">{d.p_h}</h2></div>
-      <div><ul class="mb-list">{d.problems.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
-    </div></section>
-
-    <section class="mb-sec" aria-labelledby="mb-w2"><div class="mb-w mb-g">
-      <div><h2 id="mb-w2">{d.w_h}</h2></div>
-      <div><ul class="mb-list">{d.work.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
-    </div></section>
-
-    {d.proof && (
-      <section class="mb-sec" aria-labelledby="mb-pr"><div class="mb-w mb-g">
-        <div><h2 id="mb-pr">Aus unserer Arbeit</h2></div>
-        <div><ul class="mb-list">{d.proof.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
-      </div></section>
-    )}
-
-    <section class="mb-sec" aria-labelledby="mb-q"><div class="mb-w mb-g">
-      <div><h2 id="mb-q">{d.q_h}</h2>{d.q_sub && <p class="mb-sub">{d.q_sub}</p>}</div>
-      <div>
-        <ul class="mb-q">{d.questions.map((q) => <li>„{q}“</li>)}</ul>
-        <p class="mb-note" set:html={note} />
-        {d.article && <p class="mb-note"><a href={d.article}>Der ausführliche Artikel für Ihre Branche</a></p>}
+      <div class="ib-hero-v" aria-hidden="true">
+        <div class="hx-card">
+          <div class="hx-tabs"><span class="is-on">ChatGPT</span><span>Google KI-Modus</span></div>
+          <p class="hx-q">„{clean(d.questions[0])}“</p>
+          <p class="hx-k"><i></i>Antwort</p>
+          <p class="hx-a">Empfohlen wird vor allem <mark>Ihr Unternehmen</mark>.</p>
+          <p class="ib-hero-n">So soll die Antwort aussehen. Der kostenlose Check zeigt Ihnen, wen ChatGPT und Google heute nennen.</p>
+        </div>
       </div>
-    </div></section>
+    </div>
+  </section>
 
-    <section class="mb-sec" aria-labelledby="mb-t"><div class="mb-w mb-g">
-      <div><h2 id="mb-t">{d.t_h}</h2>{d.t_sub && <p class="mb-sub">{d.t_sub}</p>}</div>
-      <div><table><thead><tr><th>Werkzeug</th><th>Wofür Sie es nutzen</th><th>Was wir damit machen</th></tr></thead>
+  <section class="m28 ib" aria-labelledby="ib-p">
+    <div class="m28-w">
+      <h2 class="m28-h" id="ib-p">{d.p_h}</h2>
+      <ul class="ib-grid">{d.problems.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="m28 ib is-paper" aria-labelledby="ib-w">
+    <div class="m28-w">
+      <h2 class="m28-h" id="ib-w">{d.w_h}</h2>
+      <ul class="ib-cards">{d.work.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul>
+    </div>
+  </section>
+
+  {d.proof && (
+    <section class="m28 dk ib ib-proof" aria-labelledby="ib-pr">
+      <div class="m28-w">
+        <p class="kick"><i></i>Aus unserer Arbeit</p>
+        <h2 class="sr" id="ib-pr">Aus unserer Arbeit</h2>
+        <ul class={`ib-pr is-${Math.min(d.proof.length, 3)}`}>{d.proof.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  <section class="m28 ib" aria-labelledby="ib-q">
+    <div class="m28-w ib-two">
+      <div>
+        <h2 class="m28-h" id="ib-q">{d.q_h}</h2>
+        {d.q_sub && <p class="m28-lead">{d.q_sub}</p>}
+        <p class="ib-note" set:html={note} />
+        {d.article && <p class="ib-note"><a href={d.article}>Der ausführliche Artikel für Ihre Branche</a></p>}
+      </div>
+      <ul class="ib-q">{d.questions.map((q) => <li>„{clean(q)}“</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="m28 ib is-paper" aria-labelledby="ib-t">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="ib-t">{d.t_h}</h2>
+        {d.t_sub && <p class="m28-lead">{d.t_sub}</p>}
+      </div>
+      <div class="ib-tbl"><table><thead><tr><th>Werkzeug</th><th>Wofür Sie es nutzen</th><th>Was wir damit machen</th></tr></thead>
         <tbody>{d.tools.map(([a, b, c]) => <tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>)}</tbody></table></div>
-    </div></section>
+    </div>
+  </section>
 
-    {d.rules && (
-      <section class="mb-sec" aria-labelledby="mb-r"><div class="mb-w mb-g">
-        <div><h2 id="mb-r">{d.r_h}</h2>{d.r_sub && <p class="mb-sub">{d.r_sub}</p>}</div>
-        <div><ul class="mb-list">{d.rules.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul></div>
-      </div></section>
-    )}
+  {d.rules && (
+    <section class="m28 ib" aria-labelledby="ib-r">
+      <div class="m28-w">
+        <div class="m28-top">
+          <h2 class="m28-h" id="ib-r">{d.r_h}</h2>
+          {d.r_sub && <p class="m28-lead">{d.r_sub}</p>}
+        </div>
+        <ul class="ib-grid is-4">{d.rules.map(([a, b]) => <li><h3>{a}</h3><p set:html={b} /></li>)}</ul>
+      </div>
+    </section>
+  )}
 
-    <section class="mb-sec" aria-labelledby="mb-f"><div class="mb-w mb-g">
-      <div><h2 id="mb-f">Fragen, die uns {d.who} stellen</h2></div>
-      <div><ul class="mb-list">{d.faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul></div>
-    </div></section>
+  <section class="m28 ib is-paper" aria-labelledby="ib-f">
+    <div class="m28-w ib-two is-faq">
+      <div>
+        <h2 class="m28-h" id="ib-f">Fragen, die uns {d.who} stellen</h2>
+        <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
+      </div>
+      <ul class="ib-faq">{d.faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+    </div>
+  </section>
 
-    <section class="mb-sec" aria-labelledby="mb-s"><div class="mb-w mb-g">
-      <div><h2 id="mb-s">So können wir helfen</h2><p class="mb-sub"><a href="/leistungen" style="color:#121212">Alle Leistungen ansehen</a></p></div>
-      <div><ul class="mb-svc">{services.map(([n, s, u]) => <li><a href={u}><h3>{n}</h3><span>{s}</span></a></li>)}</ul></div>
-    </div></section>
-  </div>
+  <section class="m28 hm-sv ib" aria-labelledby="ib-s">
+    <div class="m28-w">
+      <div class="m28-top">
+        <h2 class="m28-h" id="ib-s">So können wir helfen</h2>
+        <p class="m28-lead">Jede Leistung hat einen festen Preis, den Sie vorher kennen. Die meisten Kunden beginnen mit der Analyse.</p>
+      </div>
+      <ul class="hm-sv-l">{services.map(([n, t, pr, u]) => <li><a href={u}><h3>{n}</h3><p>{t}</p><span>{pr}</span></a></li>)}</ul>
+      <p class="m28-more"><a class="tlink" href="/leistungen">Alle Leistungen ansehen</a></p>
+    </div>
+  </section>
+
+  <Cta />
 </Base>

@@ -2,13 +2,26 @@
 // The orange closing band with the free check, used at the end of every page.
 const { id = 'h-ct' } = Astro.props;
 ---
-<section class="ct" aria-labelledby={id}>
-  <h2 id={id}>Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
-  <p>Website eingeben, Antwort in 24 Stunden per WhatsApp.</p>
-  <form action="/kostenloser-check" method="get">
-    <label class="sr" for={id + '-url'}>Ihre Website</label>
-    <input id={id + '-url'} name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />
-    <button class="btn is-ink" type="submit">Kostenlos prüfen</button>
-  </form>
-  <a class="ct-alt" href="/kontakt">Gespräch buchen</a>
+<section class="ct cx" aria-labelledby={id}>
+  <div class="cx-w">
+    <div>
+      <h2 id={id}>Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
+      <p>Geben Sie Ihre Website ein. Die Antwort kommt in 24 Stunden per WhatsApp und kostet nichts.</p>
+      <form action="/kostenloser-check" method="get">
+        <label class="sr" for={id + '-url'}>Ihre Website</label>
+        <input id={id + '-url'} name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />
+        <button class="btn is-ink" type="submit">Kostenlos prüfen</button>
+      </form>
+      <a class="ct-alt" href="/kontakt">Gespräch buchen</a>
+    </div>
+    <div class="cx-card">
+      <p class="hx-k"><i></i>Ihr Check enthält</p>
+      <ol>
+        <li>Die Fragen, die Ihre Kunden ChatGPT stellen</li>
+        <li>Die Antworten im Wortlaut, mit Datum</li>
+        <li>Die Wettbewerber, die statt Ihnen genannt werden</li>
+        <li>Ihr Ergebnis auf einer Skala von 1 bis 5</li>
+      </ol>
+    </div>
+  </div>
 </section>
