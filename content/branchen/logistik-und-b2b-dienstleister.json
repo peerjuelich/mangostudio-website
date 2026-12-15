@@ -1,0 +1,64 @@
+{
+ "slug": "logistik-und-b2b-dienstleister",
+ "title": "Sichtbarkeit für Logistik und B2B-Dienstleister | Mango Studio",
+ "description": "Mango Studio macht Speditionen, Logistiker und B2B-Dienstleister bei Google und in KI-Antworten sichtbar, damit Einkäufer direkt bei Ihnen anfragen.",
+ "article": "/wissen/b2b-dienstleister-anfragen-google-chatgpt",
+ "crumb": "Logistik und B2B-Dienstleister",
+ "who": "Speditionen, Logistiker und B2B-Dienstleister",
+ "h1": "Sichtbarkeit für Logistik und B2B-Dienstleister",
+ "intro": "Einkäufer und Disponenten suchen neue Dienstleister bei Google und lassen sich von ChatGPT eine erste Liste erstellen. Wir sorgen dafür, dass Ihr Unternehmen auf dieser Liste steht, mit den Leistungen und Strecken, für die Sie Aufträge möchten.",
+ "p_h": "Woran es bei B2B-Dienstleistern meist hängt",
+ "problems": [
+  ["Aufträge kommen nur über Kontakte", "Das Geschäft läuft über Empfehlungen und wenige Stammkunden. Fällt einer weg, fehlt ein großer Teil des Umsatzes, und ein zweiter Weg zu neuen Kunden ist nicht aufgebaut."],
+  ["Ausschreibungen bleiben unter Bekannten", "Verlader vergeben Transporte bevorzugt an Unternehmen, die sie schon kennen. Wer bei der Suche nach einem neuen Partner nicht auftaucht, wird gar nicht erst gefragt."],
+  ["Die Frachtenbörse drückt den Preis", "Über TIMOCOM oder Trans.eu lassen sich Leerfahrten füllen. Dort zählt vor allem der Preis, und der Kunde gehört am Ende der Börse und nicht Ihnen."],
+  ["Die Website ist eine Visitenkarte", "„Wir fahren alles, europaweit“ sagt einem Einkäufer nichts. Er sucht eine Spedition für Kühlware nach Italien oder einen Kurier für Ersatzteile am selben Tag."],
+  ["Einkäufer lesen, bevor sie anrufen", "Im B2B wird vor dem ersten Gespräch geprüft: Zertifikate, Referenzen, Branchen, Standorte. Was auf der Website fehlt, kann nicht überzeugen."],
+  ["Anzeigen bringen die falschen Anfragen", "Ohne klare Suchbegriffe melden sich Privatleute mit Umzügen und Paketen. Das Budget ist weg, und im Postfach steht nichts Brauchbares."]
+ ],
+ "w_h": "Was wir für B2B-Dienstleister tun",
+ "work": [
+  ["Eine Seite pro Leistung und Strecke", "Expressfracht, Kühltransport, Lagerlogistik, die Strecke Deutschland und Österreich: Jede Leistung bekommt eine eigene Seite mit Fahrzeugen, Laufzeiten, Branchen und Ansprechpartner."],
+  ["Antworten auf Fragen von Einkäufern", "Wir schreiben die Antworten auf das, was vor einer Anfrage gefragt wird: Was kostet ein Sondertransport? Wie schnell ist ein Direktkurier? Welche Papiere braucht Gefahrgut?"],
+  ["Belege, die man nachlesen kann", "Zertifikate, Fuhrpark, Standorte und Referenzen stehen so auf der Website, dass ein Einkäufer sie in zwei Minuten findet und Google und ChatGPT sie auslesen können."],
+  ["Einträge in den Verzeichnissen der Branche", "Wir pflegen Ihr Google-Profil und Ihre Einträge in den Verzeichnissen, in denen Einkäufer suchen, etwa wlw, Europages und Gelbe Seiten, mit denselben Angaben wie auf Ihrer Website."],
+  ["Google Ads nur für Geschäftskunden", "Wir schalten Anzeigen für genau die Suchen, die zu Aufträgen führen, schließen Privatanfragen aus und messen an Anfragen von Unternehmen."],
+  ["Ein Radar für neue Kunden", "Ein Radar meldet Ihnen jede Woche Unternehmen, die zu Ihnen passen könnten, zum Beispiel neu gegründete Firmen oder neue Standorte in Ihrer Region."]
+ ],
+ "proof": [
+  ["Cargobolt, Expresstransporte für Geschäftskunden", "Cargobolt fährt Expresstransporte in Deutschland und Österreich. Wir betreuen seit November 2026 die Google Ads des Unternehmens."]
+ ],
+ "q_h": "Was Einkäufer Google und ChatGPT fragen",
+ "q_sub": "Beispiele, wie Einkäufer suchen. Für Ihr Unternehmen testen wir die Fragen aus Ihrem Markt.",
+ "questions": [
+  "Welche Spedition liefert Expressfracht noch am selben Tag?",
+  "Kühltransport Deutschland Italien, Anbieter?",
+  "Lagerlogistik für Online-Shops in Hamburg",
+  "Was kostet ein Sondertransport pro Kilometer?",
+  "Zuverlässiger Kurierdienst für Ersatzteile"
+ ],
+ "t_h": "Die Werkzeuge, die Sie schon nutzen",
+ "t_sub": "Wir arbeiten mit Ihrer Software, Sie müssen nichts wechseln.",
+ "tools": [
+  ["CarLo, WinSped, CargoSoft", "Auftragsannahme, Disposition und Abrechnung", "Anfragen von der Website kommen mit allen Angaben an, die Ihre Disposition für ein Angebot braucht."],
+  ["TIMOCOM, Trans.eu", "Frachtenbörsen für Ladungen und freien Laderaum", "Wir bauen daneben einen eigenen Weg zu Direktkunden auf, bei dem nicht nur der Preis entscheidet."],
+  ["Transporeon, Cargoclix", "Ausschreibungen und Zeitfenster an der Rampe", "Wir sorgen dafür, dass Verlader Sie kennen, bevor sie die nächste Ausschreibung öffnen."],
+  ["wlw, Europages, Gelbe Seiten", "Verzeichnisse, in denen Einkäufer suchen", "Wir halten Leistungen, Standorte und Kontakt überall gleich."],
+  ["Google-Unternehmensprofil, LinkedIn", "Der Eintrag bei Google und die Unternehmensseite", "Wir pflegen beide Profile und zeigen dort, was Sie fahren und für wen."]
+ ],
+ "r_h": "Worauf wir bei Ihrer Werbung achten",
+ "r_sub": "Ihr Anwalt hat das letzte Wort. Wir halten uns an diese Grundsätze.",
+ "rules": [
+  ["Nur zusagen, was Sie leisten", "Laufzeiten, Gebiete und Verfügbarkeit stehen so auf der Website, wie Sie sie einhalten."],
+  ["Vergleiche nur mit prüfbaren Fakten", "Wenn wir Sie mit anderen Anbietern vergleichen, dann sachlich und mit Angaben, die jeder nachprüfen kann."],
+  ["Keine E-Mails ohne Einwilligung", "Wir verschicken keine Werbe-E-Mails an Firmen, die nicht zugestimmt haben. Ein Radar liefert Ihnen die Liste, den ersten Kontakt gestalten wir mit Ihnen."],
+  ["Lizenzen und Zertifikate nur, wenn sie vorliegen", "Wir nennen nur Zulassungen und Zertifikate, die Sie führen, mit Stand und Aussteller."]
+ ],
+ "faq": [
+  ["Unsere Kunden kommen über Empfehlungen. Bringt Sichtbarkeit im B2B etwas?", "Auch ein empfohlener Dienstleister wird vor dem ersten Anruf gesucht und geprüft. Und wer keinen Tipp bekommen hat, sucht bei Google oder fragt ChatGPT. In beiden Fällen entscheidet, was dort über Sie steht."],
+  ["Was kostet das?", "Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, Google Ads ab 490 € im Monat. Radare und Automatisierung bieten wir auf Anfrage an."],
+  ["Wie lange dauert es, bis Anfragen kommen?", "Google Ads können in den ersten Wochen Anfragen bringen. Seiten, die ohne Anzeige gefunden werden, brauchen in der Regel einige Monate. Wir zeigen Ihnen jeden Monat, was sich bewegt."],
+  ["Was ist ein Radar?", "Ein Programm, das öffentliche Quellen nach Unternehmen durchsucht, die zu Ihnen passen, und Ihnen regelmäßig eine Liste liefert. Was es beobachtet, legen wir gemeinsam fest."],
+  ["Können Sie garantieren, dass ChatGPT unser Unternehmen nennt?", "Nein. Welche Unternehmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir sorgen dafür, dass alles vorhanden ist, worauf solche Antworten sich stützen."]
+ ]
+}
