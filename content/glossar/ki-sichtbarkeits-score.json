@@ -1,0 +1,39 @@
+{
+ "slug": "ki-sichtbarkeits-score",
+ "title": "KI-Sichtbarkeits-Score: einfach erklärt | Mango Studio",
+ "description": "Der Score von Mango von 1 bis 5 im Kostenlosen Check. Er beruht darauf, ob und an welcher Stelle ChatGPT ein Unternehmen nennt.",
+ "name": "KI-Sichtbarkeits-Score",
+ "def": "Der KI-Sichtbarkeits-Score ist der Wert von 1 bis 5 aus dem Kostenlosen Check, der zeigt, ob und wo ChatGPT ein Unternehmen nennt.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ],
+  [
+   "/glossar/share-of-voice",
+   "Share of Voice"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/llm",
+   "LLM"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/ki-modus",
+   "KI-Modus"
+  ]
+ ],
+ "body": "<p>Der KI-Sichtbarkeits-Score zeigt Ihnen auf einen Blick, wo Sie bei ChatGPT heute stehen. Sie bekommen ihn im Kostenlosen Check: Sie geben Ihren Firmennamen und Ihre Website ein, und innerhalb von 24 Stunden schicken wir Ihnen per WhatsApp Ihren Wert von 1 bis 5.</p><p>Dazu kommen die Antwort von ChatGPT Wort für Wort mit Datum und die Firmen, die ChatGPT statt Ihnen nennt. Sie bekommen das Ergebnis per WhatsApp, ein Verkaufsgespräch gibt es nicht.</p><p>Eine KI-Antwort ist kurz und nennt wenige Firmen. Wer nicht genannt wird, steht auch nicht weiter unten. Er kommt in dieser Antwort schlicht nicht vor. In unserer Studie mit 884 KI-Antworten nannte die KI bei Fragen nach einer Agentur in 96 % der Fälle konkrete Firmen.</p><p>Die Frage ist also nur, ob Ihr Name dabei ist. Der Score gibt Ihnen einen festen Ausgangspunkt. Stellen Sie dieselben Fragen danach jeden Monat neu, sehen Sie, ob und wann sich etwas bewegt.</p><h2>Ein Beispiel aus Bielefeld</h2><p>Wie viel die Stelle in der Antwort ausmacht, zeigt Immobilien Klose. Andreas Klose verkauft und vermietet Gewerbeimmobilien in Bielefeld. Im Mai 2026 nannte ChatGPT ihn bei der Frage nach dem besten Makler für Gewerbeimmobilien in Bielefeld als Letzten von sechs Maklern.</p><p>Nach der Überarbeitung seiner Website nannte ChatGPT ihn für „Gewerbeimmobilie in Bielefeld vermieten: welcher Makler?“ an dritter Stelle. Weil die Ausgangslage vorher festgehalten war, ist dieser Unterschied klar zu sehen.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+}

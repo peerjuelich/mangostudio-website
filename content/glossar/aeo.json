@@ -1,0 +1,39 @@
+{
+ "slug": "aeo",
+ "title": "AEO: Answer Engine Optimization erklärt | Mango Studio",
+ "description": "Inhalte so schreiben, dass sie die Fragen der Menschen direkt beantworten, in einer Form, die KI und Suchmaschinen zitieren können.",
+ "name": "AEO (Answer Engine Optimization)",
+ "def": "AEO heißt, Inhalte so zu schreiben, dass sie die Fragen der Menschen direkt beantworten, in einer Form, die KI und Suchmaschinen zitieren können.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/seo-oder-geo",
+  "SEO oder GEO: Was ist der Unterschied, und was brauche ich?"
+ ],
+ "related": [
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/ki-uebersicht",
+   "KI-Übersicht"
+  ],
+  [
+   "/glossar/strukturierte-daten",
+   "Strukturierte Daten"
+  ],
+  [
+   "/glossar/llm",
+   "LLM"
+  ]
+ ],
+ "body": "<p>AEO steht für Answer Engine Optimization. Gemeint ist eine Art zu schreiben: Jede Seite beantwortet eine Frage, die Kunden stellen, und zwar gleich in den ersten Sätzen. Die Einzelheiten folgen danach. Schreiben Sie so, wie Ihre Kunden fragen, nicht so, wie Ihre Branche intern spricht.</p><p>AEO ist ein Teil der Arbeit, die GEO ausmacht. Die KI zitiert Seiten, die eine Frage direkt beantworten. Kunden fragen die KI oft konkret: Was kostet das? Wie lange dauert es? Wie läuft es ab? Beantwortet Ihre Website diese Fragen, hat ChatGPT etwas zu zitieren.</p><p>Eine dünne Leistungsseite, auf der nur ein Begriff wie Suchmaschinenoptimierung steht, bietet der KI dagegen kaum etwas. Ein Abschnitt mit häufigen Fragen auf jeder Leistungsseite hilft, wenn jede Antwort auch ohne den Rest der Seite verständlich ist.</p><h2>Ein Beispiel</h2><p>Ein Heizungsbauer in Freiburg hört von Kunden immer wieder die Frage „Was kostet eine Wärmepumpe?“. Er beantwortet sie auf seiner Leistungsseite gleich im ersten Absatz und erklärt danach, wie der Einbau abläuft und wie lange er dauert. Darunter folgen häufige Fragen mit kurzen Antworten, die jeweils für sich stehen. So hat die KI etwas, das sie zitieren kann.</p><p>Mehr dazu im Artikel <a href=\"/wissen/seo-oder-geo\">SEO oder GEO: Was ist der Unterschied, und was brauche ich?</a></p>"
+}

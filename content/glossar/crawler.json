@@ -1,0 +1,39 @@
+{
+ "slug": "crawler",
+ "title": "Crawler: OAI-SearchBot und Googlebot erklärt | Mango Studio",
+ "description": "Crawler wie Googlebot und OAI-SearchBot lesen Ihre Website für Google und ChatGPT. Wer sie aussperrt, fehlt in den Antworten. So prüfen Sie Ihre robots.txt.",
+ "name": "Crawler (OAI-SearchBot, Googlebot)",
+ "def": "Crawler sind Programme wie Googlebot und OAI-SearchBot, die Websites für Suchmaschinen und KI-Assistenten lesen und die eine Website hereinlassen muss.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/llms-txt",
+   "llms.txt"
+  ],
+  [
+   "/glossar/llm",
+   "LLM"
+  ],
+  [
+   "/glossar/bing-places",
+   "Bing Places"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/strukturierte-daten",
+   "Strukturierte Daten"
+  ],
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ]
+ ],
+ "body": "<p>Ein Crawler ist ein Programm, das Websites aufruft und liest. So erfahren Suchmaschinen und KI-Assistenten, was auf Ihren Seiten steht. Googlebot und Bingbot lesen für die Suchmaschinen.</p><p>OpenAI nutzt mehrere Crawler mit unterschiedlichen Aufgaben: OAI-SearchBot liest Seiten für die Suche in ChatGPT, ChatGPT-User ruft Seiten auf, wenn ein Nutzer ChatGPT direkt auf eine Seite schickt, und GPTBot sammelt Inhalte für das Training der Modelle.</p><p>Welche Crawler Ihre Website lesen dürfen, steht in einer Datei namens robots.txt. Laut OpenAI erscheinen Seiten, die OAI-SearchBot ausschließen, nicht in den Suchantworten von ChatGPT.</p><p>Oft ist eine Sperre ein Versehen: eine alte Einstellung, ein Plugin oder eine Firewall beim Hosting-Anbieter. Prüfen können Sie das in wenigen Minuten. Rufen Sie Ihre-Domain.de/robots.txt im Browser auf. Steht bei OAI-SearchBot „Disallow: /“, ist der Zugang gesperrt.</p><h2>Ein Beispiel</h2><p>Lässt ein Elektrobetrieb in Berlin seine Website neu bauen, kann nach dem Start die Sperre aus der Testumgebung aktiv bleiben. Dann bittet die neue Website Google ausdrücklich, sie nicht aufzunehmen.</p><p>Deshalb gehört eine Prüfung auf die Liste für den Starttag: Dürfen Googlebot, Bingbot und OAI-SearchBot die neue Website lesen? Mit gespeicherten KI-Antworten von vorher sieht der Betrieb danach, ob sich etwas verändert hat.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "strukturierte-daten",
+ "title": "Strukturierte Daten / Schema: einfach erklärt | Mango Studio",
+ "description": "Code auf einer Seite, der Suchmaschinen und KI genau sagt, worum es auf der Seite geht (Unternehmen, Leistung, FAQ, Artikel).",
+ "name": "Strukturierte Daten / Schema",
+ "def": "Strukturierte Daten sind Code auf einer Seite, der Suchmaschinen und KI genau sagt, worum es auf der Seite geht (Unternehmen, Leistung, FAQ, Artikel).",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/website-relaunch-seo",
+  "Website-Relaunch mit SEO: Wie behalten Sie Ihre Besucher und Anfragen?"
+ ],
+ "related": [
+  [
+   "/glossar/llms-txt",
+   "llms.txt"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/crawler",
+   "Crawler"
+  ],
+  [
+   "/glossar/google-unternehmensprofil",
+   "Google-Unternehmensprofil"
+  ],
+  [
+   "/glossar/aeo",
+   "AEO"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ]
+ ],
+ "body": "<p>Strukturierte Daten sind ein kleiner Code-Abschnitt auf Ihrer Website, den Besucher nicht sehen. Er sagt Google und der KI in fester Form, wer Sie sind: Name, Adresse, Leistungen und häufige Fragen. Für Makler gibt es bei schema.org zum Beispiel den eigenen Typ RealEstateAgent, eine Unterart von LocalBusiness. Die meisten Website-Baukasten bieten dafür Felder oder Erweiterungen an.</p><p>Für Maschinen macht dieser Code Ihre Angaben eindeutig. Er gehört zu den Grundlagen, die SEO und GEO teilen: Strukturierte Daten sagen Maschinen, wer Sie sind und was Sie anbieten.</p><p>Ein häufiger Fehler beim Relaunch: Die strukturierten Daten gehen verloren. Prüfen Sie deshalb am Starttag, ob die Angaben zu Firma, Adresse, Leistungen und FAQ übernommen wurden, mit dem Test für Rich-Suchergebnisse von Google.</p><h2>Ein Beispiel aus Hamburg</h2><p>Henrike Hoppmanns hat 2026 HanseHerz Immobilien in Hamburg Nordost gegründet. Für das neue Unternehmen war eine neue Website der richtige Weg. Wir haben Seiten für 30 Hamburger Stadtteile gebaut, dazu 29 Fragen und Antworten und strukturierte Daten für RealEstateAgent, Person, FAQPage und Service. Die Website ging Anfang Oktober 2026 live.</p><p>Worauf Sie bei einer neuen Website außerdem achten sollten, lesen Sie im Artikel <a href=\"/wissen/website-relaunch-seo\">Website-Relaunch mit SEO: Wie behalten Sie Ihre Besucher und Anfragen?</a></p>"
+}

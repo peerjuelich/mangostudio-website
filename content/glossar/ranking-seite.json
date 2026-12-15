@@ -1,0 +1,39 @@
+{
+ "slug": "ranking-seite",
+ "title": "Ranking-Seite: einfach erklärt | Mango Studio",
+ "description": "Eine Website, die Anbieter in eine Rangfolge bringt, zum Beispiel „Die besten Makler in Hamburg“. KI-Assistenten zitieren solche Seiten oft.",
+ "name": "Ranking-Seite",
+ "def": "Eine Ranking-Seite ist eine Website, die Anbieter in eine Rangfolge bringt, zum Beispiel „Die besten Makler in Hamburg“, und die KI-Assistenten oft zitieren.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/makler-in-chatgpt",
+  "Wie erscheine ich als Makler in ChatGPT?"
+ ],
+ "related": [
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/bewertungsplattform",
+   "Bewertungsplattform"
+  ],
+  [
+   "/glossar/ki-uebersicht",
+   "KI-Übersicht"
+  ],
+  [
+   "/glossar/ki-modus",
+   "KI-Modus"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/share-of-voice",
+   "Share of Voice"
+  ]
+ ],
+ "body": "<p>Ranking-Seiten ordnen Anbieter nach Bewertungen, Erfahrung oder Auszeichnungen. Sie tragen Titel wie „Die besten Makler in Hamburg“ und beantworten damit genau die Frage, die Kunden stellen, wenn sie einen Anbieter suchen. Deshalb greifen KI-Assistenten so oft auf sie zurück. In unserer Studie heißen sie Bestenlisten.</p><p>Wie stark sie wirken, hängt vom System ab. In unserer Studie (4 von 16 Fragengruppen, 224 Antworten) machten Bestenlisten bei Google 13 % der zitierten Quellen aus, bei ChatGPT 6 %. Google zitiert sie also mehr als doppelt so oft.</p><p>Wer bei Google genannt werden möchte, sollte deshalb auch dort vorkommen, wo andere über ihn schreiben. Solche Erwähnungen entstehen nicht über Nacht. Sie lassen sich aber planen, zum Beispiel über Bewerbungen bei Ranking-Seiten für Ihre Stadt oder Branche.</p><h2>Ein Beispiel</h2><p>Ein Makler in München fragt ChatGPT und Google, wer in seiner Stadt der beste Makler ist, und liest die Quellen unter den Antworten. In unserem Makler-Test stützte sich die KI unter anderem auf Deutschlands Experten, MaklerRank, STILPUNKTE, Jacasa und Makler-Empfehlung.</p><p>Er prüft, ob er auf diesen Seiten vertreten ist und ob Name, Adresse, Telefonnummer und Leistungen dort genauso lauten wie auf seiner Website und in seinem Google-Unternehmensprofil.</p><p>Alle Zahlen zu den Quellen finden Sie in der <a href=\"/studien/ki-empfehlungsstudie-2026\">KI-Empfehlungsstudie 2026</a>.</p>"
+}

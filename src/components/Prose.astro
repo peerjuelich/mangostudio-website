@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+const { d } = Astro.props;
+---
+<Base title={d.title} description={d.description}>
+  <article class="ar">
+    <h1>{d.h1}</h1>
+    {d.updated && <p class="ar-meta"><span>Zuletzt aktualisiert: {d.updated}</span></p>}
+    <div class="ar-body" set:html={d.body} />
+  </article>
+</Base>

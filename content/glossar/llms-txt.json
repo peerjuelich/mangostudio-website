@@ -1,0 +1,39 @@
+{
+ "slug": "llms-txt",
+ "title": "llms.txt: einfach erklärt | Mango Studio",
+ "description": "llms.txt: eine Textdatei auf Ihrer Website, die für KI-Systeme zusammenfasst, wer Sie sind, was Sie anbieten und wo. So beschreibt die KI Sie eher richtig.",
+ "name": "llms.txt",
+ "def": "llms.txt ist eine einfache Textdatei auf einer Website, die die Website für KI-Systeme zusammenfasst.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/crawler",
+   "Crawler"
+  ],
+  [
+   "/glossar/strukturierte-daten",
+   "Strukturierte Daten"
+  ],
+  [
+   "/glossar/llm",
+   "LLM"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/bing-places",
+   "Bing Places"
+  ],
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ]
+ ],
+ "body": "<p>Eine llms.txt ist so etwas wie ein kurzer Steckbrief Ihrer Website für KI-Systeme. Sie liegt als einfache Textdatei auf Ihrer Website, so wie die robots.txt. Die beiden Dateien haben aber unterschiedliche Aufgaben. Die robots.txt legt fest, welche Programme Ihre Seiten lesen dürfen. Die llms.txt fasst zusammen, was auf diesen Seiten steht: wer Sie sind, was Sie anbieten und wo.</p><p>Wenn ChatGPT Ihre Seiten lesen darf, entscheidet der Inhalt. In unserer Studie (4 von 16 Fragengruppen, 224 Antworten) waren 61 % der Quellen von ChatGPT die eigenen Leistungsseiten der Firmen. Die KI liest also vor allem, was eine Firma selbst über sich schreibt.</p><p>Dieselbe Idee wie die llms.txt verfolgt eine Faktenseite. Sie fasst Name, Leistungen, Standort, Gründer, Sprachen, Preise und Kontakt auf einer Seite zusammen und hilft der KI, Ihr Unternehmen richtig zu beschreiben. Wichtig ist, dass die Angaben überall gleich sind. Widersprechen sie sich, weiß die KI nicht, welche Angabe stimmt.</p><h2>Ein Beispiel</h2><p>Eine Hausverwaltung in Nürnberg beginnt ihre llms.txt mit einem klaren Satz: Wir sind eine Hausverwaltung in Nürnberg und betreuen Wohnanlagen in der Stadt und im Umland. Darunter stehen dieselben Angaben wie auf ihrer Faktenseite. Name, Adresse und Telefonnummer lauten genauso wie im Google-Unternehmensprofil und bei Bing Places. So findet die KI überall dasselbe Bild.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "share-of-voice",
+ "title": "Share of Voice: einfach erklärt | Mango Studio",
+ "description": "Share of Voice: wie oft Ihr Unternehmen in KI-Antworten genannt wird, verglichen mit Ihren Wettbewerbern. So messen wir es jeden Monat mit festen Kundenfragen.",
+ "name": "Share of Voice",
+ "def": "Share of Voice ist der Anteil der Antworten, in denen ein Unternehmen genannt wird, im Vergleich zu seinen Wettbewerbern.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/gute-agentur-erkennen",
+  "Woran erkenne ich eine gute SEO- und GEO-Agentur?"
+ ],
+ "related": [
+  [
+   "/glossar/ki-sichtbarkeits-score",
+   "KI-Sichtbarkeits-Score"
+  ],
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/ki-modus",
+   "KI-Modus"
+  ],
+  [
+   "/glossar/ranking-seite",
+   "Ranking-Seite"
+  ]
+ ],
+ "body": "<p>Share of Voice beantwortet eine einfache Frage: Wie oft kommen Sie in den Antworten vor, und wie oft Ihre Wettbewerber? Bei GEO lässt sich das nicht in einem Konto ablesen. Sie messen es, indem Sie ChatGPT und Google die Fragen Ihrer Kunden stellen und festhalten, wer genannt wird. Daraus ergibt sich Ihr Share of Voice.</p><p>Weil sich KI-Antworten ändern, stellen Sie dieselben Fragen jeden Monat neu und speichern die Antworten mit Datum. Fragen Sie eine Agentur deshalb, welche Fragen sie stellt, ob die Antworten mit Datum gespeichert werden und ob Ihre Wettbewerber mitgemessen werden.</p><p>Wichtig ist ein fester Ausgangspunkt: Die erste Messung sollte vor der ersten Änderung stattfinden. Sonst lässt sich später nicht zeigen, was sich verbessert hat.</p><h2>Ein Beispiel</h2><p>Eine Fahrschule in Köln legt typische Fragen ihrer Kunden fest. Sie stellt diese Fragen ChatGPT und Google jeden Monat neu und notiert das Datum, die genannten Firmen und die Quellen.</p><p>So sieht sie, wie oft ihr Name fällt, wie oft die Namen ihrer Wettbewerber fallen und ob eine Änderung etwas bewegt hat. In der <a href=\"/monatliche-betreuung\">Monatlichen Betreuung</a> stellen wir Ihre Kundenfragen jeden Monat neu und zeigen Ihnen, wer genannt wird.</p><p>Woran Sie eine Agentur erkennen, die so misst, lesen Sie im Artikel <a href=\"/wissen/gute-agentur-erkennen\">Woran erkenne ich eine gute SEO- und GEO-Agentur?</a></p>"
+}

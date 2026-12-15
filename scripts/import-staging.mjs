@@ -10,8 +10,8 @@ const OUT = 'content/legacy';
 const ASSETS = 'public/legacy';
 const nativeIndustry = (await readdir('content/branchen')).filter((f) => f.endsWith('.json')).map((f) => '/' + f.replace(/\.json$/, ''));
 // /social-media and /linkedin are no longer offered as separate services.
-const SKIP_EXACT = new Set(['/', '/branchen', '/hero-test', '/wissen', '/ergebnisse', '/ueber-uns', '/fragen', '/so-arbeiten-wir', '/leistungen', '/preise', '/individuelle-projekte', '/websites', '/ki-automatisierung', '/sichtbarkeits-analyse', '/umsetzung', '/monatliche-betreuung', '/google-ads', '/kontakt', '/kostenloser-check', '/glossar', '/team', '/fakten', '/404', '/401', '/search', '/social-media', '/linkedin', ...nativeIndustry]);
-const SKIP_PREFIX = ['/ergebnisse', '/en', '/kategorie'];
+const SKIP_EXACT = new Set(['/', '/branchen', '/hero-test', '/wissen', '/ergebnisse', '/ueber-uns', '/fragen', '/so-arbeiten-wir', '/leistungen', '/preise', '/individuelle-projekte', '/websites', '/ki-automatisierung', '/sichtbarkeits-analyse', '/umsetzung', '/monatliche-betreuung', '/google-ads', '/kontakt', '/kostenloser-check', '/glossar', '/fakten', '/impressum', '/datenschutz', '/404', '/401', '/search', '/social-media', '/linkedin', ...nativeIndustry]);
+const SKIP_PREFIX = ['/glossar', '/team', '/wissen', '/ergebnisse', '/en', '/kategorie'];
 
 const nativeArticles = new Set((await readdir('content/wissen')).map((f) => '/wissen/' + f.replace(/\.md$/, '')));
 const get = async (url) => { const r = await fetch(url, { headers: { 'user-agent': 'mangostudio-import' } }); if (!r.ok) throw new Error(`${r.status} ${url}`); return r; };

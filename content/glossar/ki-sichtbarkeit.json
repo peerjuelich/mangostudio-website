@@ -1,0 +1,39 @@
+{
+ "slug": "ki-sichtbarkeit",
+ "title": "KI-Sichtbarkeit: einfach erklärt | Mango Studio",
+ "description": "KI-Sichtbarkeit: wie oft und wie richtig ChatGPT und die KI von Google Ihr Unternehmen nennen, wenn Kunden nach Ihrem Angebot fragen. Einfach erklärt.",
+ "name": "KI-Sichtbarkeit",
+ "def": "KI-Sichtbarkeit beschreibt, wie oft und wie gut KI-Assistenten ein Unternehmen erwähnen, wenn Menschen nach seinem Angebot fragen.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/ki-sichtbarkeits-score",
+   "KI-Sichtbarkeits-Score"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/share-of-voice",
+   "Share of Voice"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/llm",
+   "LLM"
+  ],
+  [
+   "/glossar/strukturierte-daten",
+   "Strukturierte Daten"
+  ]
+ ],
+ "body": "<p>Bei KI-Sichtbarkeit geht es um das Ob und um das Wie. Kommt Ihr Unternehmen überhaupt vor, wenn Kunden ChatGPT, die KI-Übersicht oder den KI-Modus von Google nach Ihrer Leistung fragen? Und beschreibt die KI Sie richtig, mit dem richtigen Namen, der richtigen Adresse und den passenden Leistungen?</p><p>Immer mehr Kunden fragen ChatGPT oder die KI von Google, bevor sie eine Website öffnen. Die Antwort ist kurz und nennt wenige Firmen. In unserer Studie nannte die KI bei Fragen nach einer Agentur in 174 von 182 Antworten konkrete Firmen.</p><p>Wer dort fehlt, bekommt diese Anfragen nicht. Damit ChatGPT Sie nennt, muss es Ihre Seiten finden können, sie lesen dürfen und darin verstehen, was Sie anbieten und wo. Fehlt ein Glied, fällt Ihr Name nicht.</p><h2>Ein Beispiel aus Hamburg</h2><p>Wie wichtig das Wie ist, zeigt HanseHerz Immobilien. Henrike Hoppmanns hat 2026 ihre eigene Maklerfirma in Hamburg Nordost gegründet. Ihre Telefonnummer und Adresse zeigten online aber noch auf ihr altes Unternehmen, und KI-Assistenten und Google vermischten die beiden Firmen.</p><p>Wir haben die beiden Identitäten überall im Netz getrennt, Bing eingerichtet und strukturierte Daten ergänzt. Heute beschreiben ChatGPT und Google HanseHerz richtig mit Namen.</p><p>Wo Sie heute stehen, zeigt Ihnen der Kostenlose Check innerhalb von 24 Stunden. Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+}

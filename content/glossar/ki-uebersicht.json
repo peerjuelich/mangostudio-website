@@ -1,0 +1,39 @@
+{
+ "slug": "ki-uebersicht",
+ "title": "KI-Übersicht (AI Overview): einfach erklärt | Mango Studio",
+ "description": "KI-Übersicht (AI Overview): die von KI geschriebene Zusammenfassung über den Google-Ergebnissen. Welche Seiten Google dort verlinkt und wie Ihre dazukommt.",
+ "name": "KI-Übersicht (AI Overview)",
+ "def": "Die KI-Übersicht (AI Overview) ist die von KI geschriebene Zusammenfassung, die Google bei vielen Suchen über den normalen Ergebnissen zeigt.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/ki-modus",
+   "KI-Modus"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/ranking-seite",
+   "Ranking-Seite"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ]
+ ],
+ "body": "<p>Die KI-Übersicht, englisch AI Overview, beantwortet eine Suche direkt auf der Ergebnisseite von Google. Sie nennt einige Firmen mit Namen und begründet die Auswahl in ein paar Sätzen. Darunter verlinkt Google die Seiten, auf die sich die Antwort stützt. Viele Unternehmer stellen ihre Frage heute zuerst einer KI. Wer in dieser Antwort fehlt, bekommt von der Anfrage nie etwas mit.</p><p>Damit verschiebt sich die Frage, die sich Unternehmer stellen sollten. Früher lautete sie: Auf welchem Platz stehe ich bei Google? Heute kommt eine zweite dazu: Werde ich in der Antwort überhaupt genannt?</p><p>Ohne GEO stehen Sie vielleicht gut in der Liste, werden in der Antwort darüber aber nicht genannt. Auch ein vollständiger Eintrag in einem Branchenverzeichnis bringt Sie nicht automatisch in die KI-Übersicht. Google zitiert häufiger als ChatGPT Bestenlisten, Artikel und YouTube.</p><h2>Ein Beispiel</h2><p>Ein Dachdecker in Dresden sucht bei Google so, wie seine Kunden suchen, mit seiner Leistung und seiner Stadt. Er achtet darauf, ob eine KI-Übersicht erscheint, wen sie nennt und welche Seiten darunter als Quelle stehen.</p><p>Kommt er nicht vor, sieht er an den Quellen, wo seine Wettbewerber erwähnt werden und er nicht, etwa in einer Bestenliste für seine Stadt oder in einem Artikel. Er notiert das Datum, denn KI-Antworten ändern sich.</p><p>Mehr dazu in der <a href=\"/studien/ki-empfehlungsstudie-2026\">KI-Empfehlungsstudie 2026</a>.</p>"
+}

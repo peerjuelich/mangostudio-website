@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cta from '../../components/Cta.astro';
+export function getStaticPaths() {
+  const mods = import.meta.glob('../../../content/team/*.json', { eager: true });
+  return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { p: m.default } }));
+}
+const { p } = Astro.props;
+const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: 'Mitgründer', worksFor: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, url: `https://mangostudio.ai/team/${p.slug}`, description: p.description, sameAs: p.rows.filter((r) => r[2] && r[2].startsWith('http')).map((r) => r[2]) }];
+---
+<Base title={p.title} description={p.description} schema={schema}>
+  <section class="sp-hero tm-hero" aria-labelledby="h1">
+    <div class="m28-w">
+      <div class="sp-txt">
+        <p class="sp-bc"><a href="/">Start</a> / <a href="/ueber-uns">Über uns</a> / {p.name}</p>
+        <h1 id="h1">{p.name}</h1>
+        <p class="sp-in">{p.lead}</p>
+        <ul class="tm-chips">{p.focus.map((f) => <li>{f}</li>)}</ul>
+      </div>
+      {p.photo && <img class="tm-ph" src={p.photo} alt={p.photo_alt || p.name} />}
+    </div>
+  </section>
+  <section class="m28 ib">
+    <div class="m28-w ib-two">
+      <div class="tm-rows">
+        <h2 class="sr">Kontakt</h2>
+        <dl>{p.rows.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u}>{v}</a> : v}</dd></div>)}</dl>
+      </div>
+      <div class="ar-body tm-bio" set:html={p.bio} />
+    </div>
+  </section>
+  {p.articles.length > 0 && (
+    <section class="m28 ib is-paper" aria-labelledby="tm-a">
+      <div class="m28-w">
+        <div class="m28-top"><h2 class="m28-h" id="tm-a">Artikel von {p.name.split(' ')[0]}</h2><p class="m28-lead"><a class="tlink" href="/wissen">Alle Artikel ansehen</a></p></div>
+        <ul class="hm-sv-l sv-art tm-art">{p.articles.map(([u, t]) => <li><a href={u}><h3>{t}</h3><p></p><span>Lesen</span></a></li>)}</ul>
+      </div>
+    </section>
+  )}
+  <Cta />
+</Base>

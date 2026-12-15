@@ -9,12 +9,18 @@ const cats = getCategories();
 const articles = getArticles().filter((a) => a.categorySlug === cat.slug);
 ---
 <Base title={`${cat.name}: Wissen | Mango Studio`} description={`Alle Artikel von Mango Studio zum Thema ${cat.name}, mit Quellen und Datum.`}>
+  <section class="sp-hero is-flat wl-hero" aria-labelledby="h1">
+    <div class="m28-w">
+      <p class="sp-bc"><a href="/">Start</a> / <a href="/wissen">Wissen</a> / {cat.name}</p>
+      <h1 id="h1">{cat.name}</h1>
+      <p class="sp-in">{articles.length} Artikel zu diesem Thema, jeder mit Quellen und Datum.</p>
+      <nav class="wl-cats" aria-label="Kategorien">
+        <a href="/wissen">Alle</a>
+        {cats.map((c) => <a href={`/kategorie/${c.slug}`} aria-current={c.slug === cat.slug ? 'page' : undefined}>{c.name}</a>)}
+      </nav>
+    </div>
+  </section>
   <div class="wl">
-    <h1>{cat.name}</h1>
-    <nav class="wl-cats" aria-label="Kategorien">
-      <a href="/wissen">Alle</a>
-      {cats.map((c) => <a href={`/kategorie/${c.slug}`} aria-current={c.slug === cat.slug ? 'page' : undefined}>{c.name}</a>)}
-    </nav>
     <ul class="wl-list">
       {articles.map((a) => (
         <li><a href={`/wissen/${a.slug}`}><span>{a.readingTime} Min. Lesezeit</span><div><h2>{a.name}</h2><p>{a.description}</p></div></a></li>

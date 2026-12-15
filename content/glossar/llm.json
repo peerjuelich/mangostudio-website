@@ -1,0 +1,39 @@
+{
+ "slug": "llm",
+ "title": "LLM (Large Language Model): einfach erklärt | Mango Studio",
+ "description": "LLM (Large Language Model): die Art von KI hinter ChatGPT, Gemini und Claude. Mit Websuche liest sie Seiten und entscheidet, welche Firmen sie nennt.",
+ "name": "LLM (Large Language Model)",
+ "def": "Ein LLM (Large Language Model) ist die Art von KI, die hinter ChatGPT, Gemini und Claude steckt.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/crawler",
+   "Crawler"
+  ],
+  [
+   "/glossar/ki-modus",
+   "KI-Modus"
+  ],
+  [
+   "/glossar/bing-places",
+   "Bing Places"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ],
+  [
+   "/glossar/llms-txt",
+   "llms.txt"
+  ]
+ ],
+ "body": "<p>LLM steht für Large Language Model, auf Deutsch großes Sprachmodell. Ein solches Modell hat beim Training gelernt, Fragen in ganzen Sätzen zu beantworten. Die Inhalte für das Training sammeln Programme wie GPTBot von OpenAI im Web. Wenn Ihr Kunde ChatGPT eine Frage stellt, schreibt ein LLM die Antwort.</p><p>Für Ihr Unternehmen ist wichtig, woher die Antwort kommt. Ohne Websuche antwortet ChatGPT aus dem, was es beim Training gelernt hat. Diese Antworten sind oft veraltet und nennen bei lokalen Fragen selten konkrete Firmen.</p><p>Mit eingeschalteter Websuche schickt ChatGPT dagegen eine Suchanfrage über Bing ins Web, liest einige der gefundenen Seiten und schreibt daraus eine Antwort. Die KI von Google nutzt dafür die Suche von Google. Für Sie zählt deshalb vor allem die Websuche: Wer dort nicht gefunden wird, kommt in der Antwort nicht vor.</p><h2>Ein Beispiel</h2><p>Ein Sanitärbetrieb in Bremen sorgt deshalb dafür, dass die Websuche ihn findet. Seine robots.txt lässt OAI-SearchBot herein, seine Website ist bei Bing angemeldet, und jede Leistungsseite sagt im ersten Absatz, was er anbietet, für wen und wo.</p><p>Name, Adresse und Telefonnummer stimmen auf der Website, im Google-Unternehmensprofil und bei Bing Places überein. So findet ChatGPT bei seiner Suche aktuelle Seiten, auf die sich die Antwort stützen kann.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+}

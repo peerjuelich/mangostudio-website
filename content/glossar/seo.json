@@ -1,0 +1,39 @@
+{
+ "slug": "seo",
+ "title": "SEO: einfach erklärt | Mango Studio",
+ "description": "SEO: die Arbeit an Ihrer Website, damit sie in den normalen Google-Ergebnissen weit oben steht. Warum SEO auch die Grundlage für Nennungen in ChatGPT ist.",
+ "name": "SEO",
+ "def": "SEO ist die Optimierung einer Website, damit sie in den normalen Suchergebnissen von Google gut rankt.",
+ "updated": "08.11.2026",
+ "article": [
+  "/wissen/seo-oder-geo",
+  "SEO oder GEO: Was ist der Unterschied, und was brauche ich?"
+ ],
+ "related": [
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/aeo",
+   "AEO"
+  ],
+  [
+   "/glossar/google-unternehmensprofil",
+   "Google-Unternehmensprofil"
+  ],
+  [
+   "/glossar/strukturierte-daten",
+   "Strukturierte Daten"
+  ],
+  [
+   "/glossar/crawler",
+   "Crawler"
+  ],
+  [
+   "/glossar/local-pack",
+   "Local Pack"
+  ]
+ ],
+ "body": "<p>SEO steht für Search Engine Optimization, auf Deutsch Suchmaschinenoptimierung. Dazu gehören eine saubere Technik, schnelle Ladezeiten auch auf dem Handy, klare Texte zu jeder Leistung, ein gepflegtes Google-Unternehmensprofil und Links von anderen Websites.</p><p>Das Ergebnis ist ein Platz in einer Liste. Der Kunde sieht die Treffer und entscheidet selbst, welche Seite er öffnet und wen er anruft. Wer weiter oben steht, wird eher angeklickt.</p><p>SEO ist zugleich die Grundlage für Ihre Sichtbarkeit in KI-Antworten. KI-Assistenten erfinden ihre Antworten nicht aus dem Nichts. Mit Websuche lesen sie Seiten, die eine Suchmaschine vorher gefunden und aufgenommen hat. Die KI von Google nutzt dafür die Suche von Google, ChatGPT die Suche von Bing.</p><p>Eine Seite, die keine Suchmaschine kennt, kann die KI auch nicht zitieren. Messen lässt sich SEO in der Google Search Console. Dort sehen Sie, bei welchen Suchen Ihre Website erscheint, auf welcher Position und wie oft sie angeklickt wird.</p><h2>Ein Beispiel</h2><p>Eine Steuerkanzlei in Hamburg legt für jede Leistung eine eigene Seite mit einem klaren ersten Absatz an. Sie verkleinert große Bilder, damit die Seiten auf dem Handy schnell laden, und prüft das mit dem kostenlosen Tool PageSpeed Insights von Google. In der Search Console sieht sie danach, welche Seiten Klicks bekommen. Am Ende zählt, ob mehr Anfragen kommen.</p><p>Mehr dazu im Artikel <a href=\"/wissen/seo-oder-geo\">SEO oder GEO: Was ist der Unterschied, und was brauche ich?</a></p>"
+}
