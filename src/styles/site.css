@@ -54,7 +54,7 @@ h1, h2, h3, p { margin: 0; }
 .mm.is-open { display: block; }
 .mm a { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 20px; font-weight: 520; letter-spacing: -.01em; text-decoration: none; }
 .mm a.is-sub { padding: 12px 0 12px 16px; font-size: 16px; font-weight: 500; color: var(--graphite); }
-.mm .btn { margin-top: 24px; width: 100%; border: 0; color: #fff; font-size: 16px; }
+.mm .btn { display: flex; margin-top: 24px; padding: 0 20px; width: 100%; border: 0; color: #fff; font-size: 16px; }
 @media (max-width: 1000px) { .hd-nav, .hd-in > .hd-cta { display: none; } .hd-in { justify-content: space-between; } .hd-burger { display: block; } }
 
 /* Footer */
