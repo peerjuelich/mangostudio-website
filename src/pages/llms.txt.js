@@ -16,6 +16,8 @@ export function GET() {
   L.push('## Branchen', ...branchen.map((b) => `- [${b.crumb}](${base}/${b.slug}): ${b.description}`), '');
   L.push('## Ergebnisse und Studie', `- [Ergebnisse](${base}/ergebnisse): Kundenprojekte mit Zahlen`, `- [KI-Empfehlungsstudie 2026](${base}/studien/ki-empfehlungsstudie-2026): 932 KI-Antworten ausgewertet, wen ChatGPT und Google empfehlen und warum`, '');
   L.push('## Wissen', ...getArticles().map((a) => `- [${a.name}](${base}/wissen/${a.slug}): ${a.answer || a.meta_description || ''}`.trim()), '');
+  L.push('## Glossar', `- [Glossar](${base}/glossar): 25 Begriffe rund um SEO, GEO und KI-Sichtbarkeit, einfach erklärt`, '');
+  L.push('## Vollständige Inhalte', `- [llms-full.txt](${base}/llms-full.txt): alle Texte der Website in einer Datei`, '');
   L.push('## Über uns', `- [Über uns](${base}/ueber-uns): die Gründer und wie wir arbeiten`, `- [Kontakt](${base}/kontakt): WhatsApp, Telefon und E-Mail`, `- [Impressum](${base}/impressum)`, '');
   return new Response(L.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

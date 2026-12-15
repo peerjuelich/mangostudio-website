@@ -19,7 +19,7 @@ const org = {
   foundingDate: '2025', email: 'peer@mangostudio.ai', telephone: '+4915783923929', priceRange: 'ab 490 €',
   address: { '@type': 'PostalAddress', streetAddress: 'Im Dorfe 11', postalCode: '29490', addressLocality: 'Neu Darchau', addressRegion: 'Niedersachsen', addressCountry: 'DE' },
   areaServed: [{ '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }],
-  founder: [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }],
+  founder: [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich', sameAs: ['https://www.linkedin.com/in/peerjuelich/'] }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez', sameAs: ['https://www.linkedin.com/in/jesus-a-02a074115/'] }],
   knowsAbout: ['SEO', 'GEO (Generative Engine Optimization)', 'KI-Sichtbarkeit', 'Webdesign', 'Google Ads', 'KI-Automatisierung'],
   knowsLanguage: ['de', 'en', 'es'],
   sameAs: ['https://www.linkedin.com/company/mango-studio-ai', 'https://www.youtube.com/@peerjuelic'],
@@ -48,6 +48,7 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://mangostudio.ai/og.png" />
+    <link rel="alternate" type="application/rss+xml" title="Mango Studio Wissen" href="/wissen/feed.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}

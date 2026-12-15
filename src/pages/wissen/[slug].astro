@@ -6,6 +6,11 @@ export function getStaticPaths() {
   return getArticles().map((a) => ({ params: { slug: a.slug }, props: { a } }));
 }
 const { a } = Astro.props;
+const all = getArticles();
+const related = [...all.filter((x) => x.slug !== a.slug && x.categorySlug === a.categorySlug), ...all.filter((x) => x.slug !== a.slug && x.categorySlug !== a.categorySlug)].slice(0, 3);
+// Headings get an id so the table of contents can link to them.
+const toc = [];
+const body = a.body.replace(/<h2>(.*?)<\/h2>/g, (m, t) => { const id = 'a-' + (toc.length + 1); toc.push([id, t.replace(/<[^>]+>/g, '')]); return `<h2 id="${id}">${t}</h2>`; });
 const url = `https://mangostudio.ai/wissen/${a.slug}`;
 const offers = {
   '/kostenloser-check': ['Sehen Sie, wen ChatGPT heute statt Ihnen empfiehlt', 'Wir fragen ChatGPT, was Ihre Kunden fragen würden, und schicken Ihnen die Antworten innerhalb von 24 Stunden.', 'Kostenlos prüfen'],
@@ -14,7 +19,7 @@ const offers = {
   '/monatliche-betreuung': ['Monatliche Betreuung, ab 690 € im Monat', 'Jeden Monat neue Inhalte, ein gepflegtes Google-Profil und ein Bericht, ob ChatGPT und Google Sie nennen.', 'Zur Betreuung'],
 };
 const offer = offers[a.offerPage] || offers['/kostenloser-check'];
-const authors = [{ '@type': 'Person', name: 'Peer Jülich' }, { '@type': 'Person', name: 'Jesús Agamez' }];
+const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
   ...(a.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
@@ -30,8 +35,14 @@ const schema = [
     <p class="ar-bc"><a href="/wissen">Wissen</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
     <h1>{a.name}</h1>
     <p class="ar-ans">{a.answer}</p>
-    <p class="ar-meta"><span>Von Peer Jülich und Jesús Agamez</span><span>Zuletzt aktualisiert: <time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
-    <div class="ar-body" set:html={a.body} />
+    <p class="ar-meta"><span>Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a></span><span>Zuletzt aktualisiert: <time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
+    {toc.length > 2 && (
+      <nav class="ar-toc" aria-label="In diesem Artikel">
+        <p>In diesem Artikel</p>
+        <ol>{toc.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ol>
+      </nav>
+    )}
+    <div class="ar-body" set:html={body} />
     <aside class="ar-offer">
       <h2>{offer[0]}</h2>
       <p>{offer[1]}</p>
@@ -43,6 +54,10 @@ const schema = [
         <div class="fq">{a.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
       </section>
     )}
+    <section>
+      <h2 class="ar-sub">Weiterlesen</h2>
+      <ul class="ar-rel">{related.map((r) => <li><a href={`/wissen/${r.slug}`}><span>{r.category}</span>{r.name}</a></li>)}</ul>
+    </section>
     <section class="ar-src">
       <h2 class="ar-sub">Quellen</h2>
       <Fragment set:html={a.sources} />

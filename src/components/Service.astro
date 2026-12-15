@@ -5,13 +5,21 @@ import Cta from './Cta.astro';
 const { d } = Astro.props;
 const chart = [['Eigene Website', 61, 51], ['Verzeichnisse', 16, 3], ['Bestenlisten', 6, 13], ['Artikel', 4, 11], ['YouTube', 0, 7]];
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: d.crumb, provider: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, description: d.description, areaServed: ['DE', 'AT', 'CH'] },
+  { '@context': 'https://schema.org', '@type': 'Service', name: d.crumb, provider: { '@id': 'https://mangostudio.ai/#organization' }, description: d.description, areaServed: ['DE', 'AT', 'CH'] },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Leistungen', item: 'https://mangostudio.ai/leistungen' },
     { '@type': 'ListItem', position: 2, name: d.crumb, item: `https://mangostudio.ai/${d.slug}` } ] },
 ];
 const hasSide = d.side || d.side_img;
+const others = [
+  ['sichtbarkeits-analyse', 'Sichtbarkeits-Analyse', 'Wer statt Ihnen genannt wird, warum, und was Sie zuerst ändern sollten.', 'ab 990 €'],
+  ['umsetzung', 'Umsetzung', 'Website, Google-Profil, Bewertungen und Einträge auf dem Stand, nach dem Google und KI auswählen.', 'ab 1.900 €'],
+  ['monatliche-betreuung', 'Monatliche Betreuung', 'Jeden Monat neue Inhalte und ein Bericht, ob ChatGPT und Google Sie nennen.', 'ab 690 € im Monat'],
+  ['websites', 'Websites', 'Neue Website oder Relaunch, gebaut für Anfragen.', 'ab 3.500 €'],
+  ['google-ads', 'Google Ads', 'Anzeigen für die Suchen, bei denen Kunden sofort einen Anbieter brauchen.', 'ab 490 € im Monat'],
+  ['ki-automatisierung', 'KI-Automatisierung', 'Radare und Assistenten, die Ihnen Arbeit abnehmen.', 'auf Anfrage'],
+].filter((o) => o[0] !== d.slug);
 ---
 <Base title={d.title} description={d.description} schema={schema}>
   <section class:list={['sp-hero', 'sv-hero', !hasSide && 'is-flat']} aria-labelledby="h1">
@@ -162,6 +170,13 @@ const hasSide = d.side || d.side_img;
         <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
       </div>
       <ul class="ib-faq">{d.faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="m28 hm-sv ib" aria-labelledby="sv-o">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="sv-o">Weitere Leistungen</h2><p class="m28-lead"><a class="tlink" href="/preise">Alle Preise ansehen</a></p></div>
+      <ul class="hm-sv-l">{others.map(([u, n, t, pr]) => <li><a href={`/${u}`}><h3>{n}</h3><p>{t}</p><span>{pr}</span></a></li>)}</ul>
     </div>
   </section>
 

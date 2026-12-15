@@ -1,5 +1,6 @@
 /* Mango Studio: the one stylesheet for the whole site.
    Tokens come from the brand book: Ink, Paper, Ember, Sunlight, Line, Graphite. */
+img { height: auto; }
 :root {
   --ink: #121212;
   --paper: #F5F3EF;
@@ -925,3 +926,32 @@ h1, h2, h3, p { margin: 0; }
 @media (max-width: 900px) { .st-top .m28-w { grid-template-columns: 1fr; gap: 0; } .st-top-t { padding-bottom: 40px; } }
 .st-top h1 { color: var(--paper) !important; font-weight: 520 !important; letter-spacing: -.04em !important; line-height: .98 !important; }
 .st-top .sp-in { color: rgba(245, 243, 239, .84) !important; }
+
+/* ---------- Article extras, industry page bar and badge ---------- */
+.ar-meta a { color: inherit; text-underline-offset: 3px; }
+.ar-toc { margin-top: 36px; padding: 22px 26px; border: 1px solid var(--line); border-radius: 20px 20px 20px 0; }
+.ar-toc p { font: 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--graphite); }
+.ar-toc ol { margin: 12px 0 0; padding-left: 20px; columns: 2; column-gap: 36px; }
+.ar-toc li { margin-bottom: 7px; font-size: 15.5px; line-height: 1.35; break-inside: avoid; }
+.ar-toc a { color: var(--ink); text-decoration: none; }
+.ar-toc a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ar-body h2 { scroll-margin-top: 96px; }
+.ar-rel { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.ar-rel a { display: block; padding: 18px 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 21px; line-height: 1.25; font-weight: 520; letter-spacing: -.015em; }
+.ar-rel span { display: block; margin-bottom: 4px; font: 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); font-weight: 400; }
+.ar-rel a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ib-badge { margin-top: 26px; font-size: 15px; color: rgba(245, 243, 239, .72); }
+.ib-badge a, .ib-badge span { display: inline-flex; align-items: center; gap: 10px; color: inherit; text-underline-offset: 3px; }
+.ib-badge a::before, .ib-badge span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--sun); flex: none; }
+.ib-badge span::before { background: rgba(245, 243, 239, .4); }
+.ib-nav { position: sticky; top: 72px; z-index: 5; background: rgba(255, 255, 255, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); padding: 0 24px; }
+.ib-nav > div { max-width: 1232px; margin: 0 auto; display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
+.ib-nav a { padding: 15px 0 13px; border-bottom: 2px solid transparent; color: var(--graphite); font-size: 14.5px; text-decoration: none; white-space: nowrap; }
+.ib-nav a:hover { color: var(--ink); }
+.ib-nav a.is-on { color: var(--ink); border-bottom-color: var(--ember); }
+.ib section, section.ib { scroll-margin-top: 120px; }
+.ib-terms { margin-top: 32px; }
+.ib-terms a { background: #fff; }
+@media (max-width: 700px) { .ar-toc ol { columns: 1; } }
+.rs-who img, .qt img, .hm-lg img { object-fit: contain; object-position: left center; }
+.hm-lg img { object-position: center; }

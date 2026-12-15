@@ -1,0 +1,31 @@
+{
+ "slug": "snippet",
+ "title": "Snippet: einfach erklärt | Mango Studio",
+ "description": "Ein Snippet ist der kurze Ausschnitt, mit dem Google eine Seite in den Suchergebnissen zeigt: Titel, Adresse und ein bis zwei Zeilen Beschreibung.",
+ "name": "Snippet",
+ "def": "Ein Snippet ist der kurze Ausschnitt, mit dem Google eine Seite in den Suchergebnissen zeigt: Titel, Adresse und ein bis zwei Zeilen Beschreibung.",
+ "updated": "15.12.2026",
+ "article": [
+  "/wissen/google-ki-uebersicht-erscheinen",
+  "Wie komme ich in die KI-Übersicht von Google?"
+ ],
+ "related": [
+  [
+   "/glossar/ki-uebersicht",
+   "KI-Übersicht"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ],
+  [
+   "/glossar/strukturierte-daten",
+   "Strukturierte Daten"
+  ]
+ ],
+ "body": "<p>Das Snippet entscheidet mit darüber, ob jemand auf Ihr Ergebnis klickt. Google baut es meist aus dem Seitentitel und der Meta-Beschreibung, kann aber auch einen anderen Textabschnitt der Seite wählen, wenn er besser zur Suche passt.</p><p>Ein hervorgehobenes Snippet, englisch Featured Snippet, ist eine Antwort, die Google über den normalen Ergebnissen in einem Kasten zeigt. Seit Google die KI-Übersicht einblendet, steht an dieser Stelle immer öfter eine von der KI geschriebene Antwort mit Quellen.</p><p>Für beides gilt dasselbe Handwerk: Eine Seite, die eine Frage in den ersten Sätzen klar beantwortet, wird eher als Ausschnitt gezeigt und eher als Quelle zitiert.</p><h2>Ein Beispiel</h2><p>Eine Zahnarztpraxis hat eine Seite zur professionellen Zahnreinigung, deren Beschreibung nur aus dem Praxisnamen besteht. Sie ersetzt sie durch einen Satz, der Dauer, Ablauf und Preisrahmen nennt. Im Suchergebnis steht danach genau die Auskunft, nach der Patienten suchen.</p><p>Welche Ihrer Seiten bei Google angezeigt, aber selten angeklickt werden, zeigt die <a href=\"/sichtbarkeits-analyse\">Sichtbarkeits-Analyse ab 990 €</a>.</p>"
+}

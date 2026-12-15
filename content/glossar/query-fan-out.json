@@ -1,0 +1,31 @@
+{
+ "slug": "query-fan-out",
+ "title": "Query Fan-out: einfach erklärt | Mango Studio",
+ "description": "Query Fan-out heißt, dass eine KI-Suche eine Frage in mehrere Teilfragen zerlegt, zu jeder eine eigene Suche startet und die Ergebnisse zu einer Antwort zusammenführt.",
+ "name": "Query Fan-out",
+ "def": "Query Fan-out heißt, dass eine KI-Suche eine Frage in mehrere Teilfragen zerlegt, zu jeder eine eigene Suche startet und die Ergebnisse zu einer Antwort zusammenführt.",
+ "updated": "15.12.2026",
+ "article": [
+  "/wissen/google-ki-uebersicht-erscheinen",
+  "Wie komme ich in die KI-Übersicht von Google?"
+ ],
+ "related": [
+  [
+   "/glossar/ki-modus",
+   "KI-Modus"
+  ],
+  [
+   "/glossar/ki-uebersicht",
+   "KI-Übersicht"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/zitierte-quelle",
+   "Zitierte Quelle"
+  ]
+ ],
+ "body": "<p>Google beschreibt dieses Verfahren für seinen KI-Modus. Aus einer Frage wie „Welcher Makler in Hamburg ist gut für eine geerbte Wohnung?“ werden im Hintergrund mehrere Suchen, etwa nach Maklern in Hamburg, nach Bewertungen, nach Erbimmobilien und nach Kosten. Die Antwort stützt sich dann auf Seiten aus allen diesen Suchen.</p><p>Für Ihr Unternehmen folgt daraus, dass eine einzige gute Startseite nicht reicht. Genannt wird eher, wer zu den Teilfragen eigene, klare Seiten hat: eine Seite pro Leistung, eine pro Ort oder Stadtteil und Antworten auf die Fragen, die Kunden vor dem Auftrag stellen.</p><h2>Ein Beispiel</h2><p>Ein Pilatesstudio in Wien hat bisher nur eine Seite mit allen Kursen. Es legt eigene Seiten für Reformer Pilates, für Einsteiger und für Preise an. Bei einer Frage nach „Reformer Pilates für Anfänger in Wien mit Probestunde“ findet die KI nun zu jeder Teilfrage eine passende Seite des Studios.</p><p>Welche Fragen Ihre Kunden stellen und wo Ihnen Seiten fehlen, zeigt die <a href=\"/sichtbarkeits-analyse\">Sichtbarkeits-Analyse ab 990 €</a>.</p>"
+}

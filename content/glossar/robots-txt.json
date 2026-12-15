@@ -1,0 +1,31 @@
+{
+ "slug": "robots-txt",
+ "title": "robots.txt: einfach erklärt | Mango Studio",
+ "description": "Die robots.txt ist eine kleine Textdatei auf Ihrer Website, die Suchmaschinen und KI-Crawlern sagt, welche Bereiche sie lesen dürfen und welche nicht.",
+ "name": "robots.txt",
+ "def": "Die robots.txt ist eine kleine Textdatei auf Ihrer Website, die Suchmaschinen und KI-Crawlern sagt, welche Bereiche sie lesen dürfen und welche nicht.",
+ "updated": "15.12.2026",
+ "article": [
+  "/wissen/bei-chatgpt-gefunden-werden",
+  "Wie wird mein Unternehmen bei ChatGPT gefunden?"
+ ],
+ "related": [
+  [
+   "/glossar/crawler",
+   "Crawler"
+  ],
+  [
+   "/glossar/llms-txt",
+   "llms.txt"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ]
+ ],
+ "body": "<p>Die Datei liegt immer unter derselben Adresse, zum Beispiel ihre-firma.de/robots.txt. Jeder Crawler ruft sie zuerst auf. Darin stehen Regeln für einzelne Programme: Googlebot für Google, Bingbot für Bing, OAI-SearchBot und GPTBot für OpenAI, ClaudeBot für Anthropic, PerplexityBot für Perplexity.</p><p>Für die Sichtbarkeit in KI-Antworten ist die Datei wichtig, weil manche Websites KI-Crawler aussperren, ohne es zu wissen, etwa durch eine Voreinstellung des Baukastens oder eines Sicherheits-Plugins. Eine KI, die Ihre Seiten nicht lesen darf, kann sich in ihrer Antwort nicht auf sie stützen.</p><p>Die robots.txt ist eine Bitte und kein Schloss. Seriöse Crawler halten sich daran, vertrauliche Inhalte schützt sie nicht.</p><h2>Ein Beispiel</h2><p>Ein Handwerksbetrieb wundert sich, dass ChatGPT seine Website nie als Quelle nennt. In der robots.txt steht eine Zeile, die GPTBot und OAI-SearchBot den Zugriff verbietet. Nachdem die Zeile entfernt ist, dürfen die Crawler die Leistungsseiten wieder lesen.</p><p>Ob Ihre Website für Suchmaschinen und KI lesbar ist, prüfen wir in der <a href=\"/sichtbarkeits-analyse\">Sichtbarkeits-Analyse ab 990 €</a>.</p>"
+}

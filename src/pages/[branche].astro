@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
+import { getArticles } from '../lib/articles.js';
 import Cta from '../components/Cta.astro';
 
 export function getStaticPaths() {
@@ -19,9 +20,17 @@ const services = [
   ['Google Ads', 'Anzeigen für die Suchen, bei denen Kunden sofort einen Anbieter brauchen.', 'ab 490 € im Monat', '/google-ads'],
   ['KI-Automatisierung', 'Abläufe und Radare, die Ihnen Arbeit abnehmen.', 'auf Anfrage', '/ki-automatisierung'],
 ];
+const articles = getArticles();
+const own = d.article ? d.article.split('/').pop() : null;
+const extra = { 'immobilienmakler': ['makler-in-chatgpt', 'webdesign-immobilienmakler', 'geo-marketing-immobilienmakler-anbieter'] }[d.slug] || [];
+const general = ['bei-chatgpt-gefunden-werden', 'google-unternehmensprofil-optimieren', 'wie-viele-google-bewertungen', 'in-meiner-stadt-bei-google-gefunden-werden', 'was-kostet-seo-im-monat', 'seo-oder-geo'];
+const reading = [...new Set([own, ...extra, ...general])].filter(Boolean).map((sl) => articles.find((a) => a.slug === sl)).filter(Boolean).slice(0, 6);
+const terms = [['GEO', 'geo'], ['SEO', 'seo'], ['KI-Übersicht', 'ki-uebersicht'], ['KI-Modus', 'ki-modus'], ['Google-Unternehmensprofil', 'google-unternehmensprofil'], ['Local Pack', 'local-pack'], ['Strukturierte Daten', 'strukturierte-daten'], ['Zitierte Quelle', 'zitierte-quelle']];
+const nav = [['ib-p', 'Woran es hängt'], ['ib-w', 'Was wir tun'], ...(d.proof ? [['ib-pr', 'Unsere Arbeit']] : []), ['ib-q', 'Kundenfragen'], ['ib-t', 'Werkzeuge'], ...(d.rules ? [['ib-r', 'Regeln']] : []), ['ib-f', 'Fragen'], ['ib-s', 'Leistungen']];
 const clean = (q) => q.replace(/[\u201E\u201C\u201D\u0022]/g, '');
 const note = d.q_note || 'In unserer KI-Empfehlungsstudie 2026 nannten ChatGPT und Google bei Fragen nach einem Anbieter in 174 von 182 Antworten konkrete Unternehmen. Bei Fragen zu einem Problem geschah das nur in 6 von 110 Antworten. Dort ist der Platz noch frei. <a href="/studien/ki-empfehlungsstudie-2026">Zur Studie</a>';
 const schema = [
+  { '@context': 'https://schema.org', '@type': 'Service', name: d.h1, description: d.description, url: `https://mangostudio.ai/${d.slug}`, serviceType: 'SEO, GEO, Websites und Google Ads', provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'], audience: { '@type': 'BusinessAudience', name: d.who } },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Branchen', item: 'https://mangostudio.ai/branchen' },
@@ -36,7 +45,8 @@ const schema = [
         <p class="sp-bc"><a href="/">Start</a> / <a href="/branchen">Branchen</a> / {d.crumb}</p>
         <h1 id="h1">{d.h1}</h1>
         <p class="sp-in">{d.intro}</p>
-        <div class="sp-cta"><a class="btn" href="/kostenloser-check">Kostenlos prüfen</a><a class="btn is-line" href="/kontakt">Gespräch buchen</a></div>
+        <div class="sp-cta"><a class="btn" href={`/kostenloser-check?branche=${d.slug}`}>Kostenlos prüfen</a><a class="btn is-line" href="/kontakt">Gespräch buchen</a></div>
+        <p class="ib-badge">{d.proof ? <a href="#ib-pr">Wir zeigen Ihnen Kunden aus dieser Branche, mit Namen und Zahlen.</a> : <span>Aus dieser Branche haben wir noch kein veröffentlichtes Kundenprojekt. Unten steht, was wir für Sie tun würden.</span>}</p>
       </div>
       <div class="ib-hero-v" aria-hidden="true">
         <div class="hx-card">
@@ -49,6 +59,8 @@ const schema = [
       </div>
     </div>
   </section>
+
+  <nav class="ib-nav" aria-label="Auf dieser Seite"><div>{nav.map(([id, t]) => <a href={`#${id}`}>{t}</a>)}</div></nav>
 
   <section class="m28 ib" aria-labelledby="ib-p">
     <div class="m28-w">
@@ -129,6 +141,23 @@ const schema = [
       <p class="m28-more"><a class="tlink" href="/leistungen">Alle Leistungen ansehen</a></p>
     </div>
   </section>
+
+  <section class="m28 ib is-paper ib-more" aria-labelledby="ib-m">
+    <div class="m28-w">
+      <div class="m28-top"><h2 class="m28-h" id="ib-m">Zum Weiterlesen</h2><p class="m28-lead">Artikel mit Quellen und Datum, und die Begriffe, die auf dieser Seite vorkommen.</p></div>
+      <ul class="hm-sv-l sv-art">{reading.map((a) => <li><a href={`/wissen/${a.slug}`}><h3>{a.name}</h3><p></p><span>{a.readingTime} Min. Lesezeit</span></a></li>)}</ul>
+      <ul class="gl-rel ib-terms">{terms.map(([n, sl]) => <li><a href={`/glossar/${sl}`}>{n}</a></li>)}</ul>
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const links = [...document.querySelectorAll('.ib-nav a')]; if (!links.length || !('IntersectionObserver' in window)) return;
+      const secs = links.map((a) => document.getElementById(a.getAttribute('href').slice(1))?.closest('section')).filter(Boolean);
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a, i) => a.classList.toggle('is-on', secs[i] === e.target)); }), { rootMargin: '-45% 0px -50% 0px' });
+      secs.forEach((s) => io.observe(s));
+    })();
+  </script>
 
   <Cta />
 </Base>

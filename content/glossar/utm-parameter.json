@@ -1,0 +1,31 @@
+{
+ "slug": "utm-parameter",
+ "title": "UTM-Parameter: einfach erklärt | Mango Studio",
+ "description": "UTM-Parameter sind kurze Zusätze am Ende eines Links, an denen Sie in Ihrer Statistik erkennen, über welche Anzeige, welchen Newsletter oder welches Profil ein Besucher gekommen ist.",
+ "name": "UTM-Parameter",
+ "def": "UTM-Parameter sind kurze Zusätze am Ende eines Links, an denen Sie in Ihrer Statistik erkennen, über welche Anzeige, welchen Newsletter oder welches Profil ein Besucher gekommen ist.",
+ "updated": "15.12.2026",
+ "article": [
+  "/wissen/lohnt-sich-google-ads",
+  "Lohnt sich Google Ads für kleine Unternehmen?"
+ ],
+ "related": [
+  [
+   "/glossar/google-unternehmensprofil",
+   "Google-Unternehmensprofil"
+  ],
+  [
+   "/glossar/search-console",
+   "Google Search Console"
+  ],
+  [
+   "/glossar/seo",
+   "SEO"
+  ],
+  [
+   "/glossar/local-pack",
+   "Local Pack"
+  ]
+ ],
+ "body": "<p>Ein Link mit UTM-Parametern sieht zum Beispiel so aus: ihre-firma.de/angebot?utm_source=google&amp;utm_medium=profil. Die Seite, die sich öffnet, ist dieselbe. Ihr Statistikprogramm liest aber die Zusätze mit und ordnet den Besuch der Quelle zu.</p><p>Üblich sind drei Angaben: utm_source für die Herkunft, utm_medium für die Art des Kanals und utm_campaign für die Aktion. Sinnvoll sind sie überall, wo Sie Links selbst setzen: im Google-Unternehmensprofil, in Anzeigen, in Newslettern und in Profilen auf Verzeichnissen.</p><p>So lässt sich beantworten, was eine Maßnahme gebracht hat, statt nur die Gesamtzahl der Besucher zu kennen.</p><h2>Ein Beispiel</h2><p>Ein Restaurant setzt im Google-Unternehmensprofil einen Link zur Reservierung mit UTM-Parametern. Nach einem Monat sieht es in der Statistik, wie viele Reservierungen über das Profil kamen und wie viele über die normale Suche.</p><p>Wie wir Anfragen ihrer Quelle zuordnen, steht bei <a href=\"/google-ads\">Google Ads</a> und in der <a href=\"/monatliche-betreuung\">Monatlichen Betreuung</a>.</p>"
+}
