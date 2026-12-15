@@ -73,7 +73,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
       <ul class="bc">
         {build.map((c) => (
           <li>
-            <div class:list={['bc-v', 'is-' + c.k]} aria-hidden="true"><Vis k={c.k} /></div>
+            <div class="bc-v is-ph"><img src={`/m/${c.img}.webp`} alt="" loading="lazy" /></div>
             <div class="bc-t"><h3>{c.h}</h3><p>{c.p}</p><p class="chips">{c.chips.map(([n, u]) => <a href={u}>{n}</a>)}</p></div>
           </li>
         ))}

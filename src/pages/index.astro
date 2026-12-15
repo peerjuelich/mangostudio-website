@@ -25,6 +25,14 @@ const logos = [
 ];
 
 
+const reviews = [
+  ['Das Team arbeitete strukturiert, transparent und auf Augenhöhe – ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.', 'Andreas Klose', 'Inhaber, Immobilien Klose'],
+  ['Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.', 'Timon Fischer', 'Geschäftsführer, Fischer & Geserich Real Estate'],
+  ['Zu jedem Punkt gab es eine klare Erklärung, warum er wichtig ist, und konkrete Schritte zur Umsetzung, sortiert nach Priorität. So wussten wir sofort, wo wir anfangen müssen.', 'Ilyes Ben Yaala', 'KI-Projekte, Michaelshof Sammatz'],
+  ['Peer und sein Team haben meine komplette Kampagnenwebsite von Grund auf aufgebaut. Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt.', 'Daniel Schütz', 'Bürgermeisterkandidat, Samtgemeinde Elbtalaue'],
+  ['Besonders beeindruckt hat uns die Tiefe der Analyse: strukturiert, verständlich aufbereitet und mit klaren Ansatzpunkten für die weitere Verbesserung.', 'Boris Griesshaber', 'Kunde, SEO- und GEO-Audit'],
+];
+
 const steps = [
   ['Gespräch', 'Sie erzählen uns, was Sie bremst. Wir sehen uns Ihre Abläufe, Ihre Software und Ihre Zahlen an.'],
   ['Plan und Festpreis', 'Sie bekommen einen klaren Plan, was wir bauen, bis wann und zu welchem Preis.'],
@@ -38,9 +46,9 @@ const why = [
   ['Sicher ab dem ersten Tag', 'Jedes System, das wir ausliefern, geht vorher durch eine Sicherheitsprüfung. Projekte liefern wir auf Deutsch, Englisch und Spanisch.'],
 ];
 const insights = [
-  ['ink', ['KI gegen', 'KI'], 'KI-Sicherheit', 'Wenn Angreifer KI nutzen: So schützen Sie Ihr Unternehmen', '/wissen/angreifer-nutzen-ki'],
-  ['sun', ['Eigenes', 'CRM'], 'Software', 'Wann sich ein eigenes CRM mehr lohnt als ein weiteres Abo', '/wissen/eigenes-crm-oder-abo'],
-  ['ember', ['ChatGPT', 'empfiehlt'], 'Sichtbarkeit', 'Wie wird mein Unternehmen bei ChatGPT gefunden?', '/wissen/bei-chatgpt-gefunden-werden'],
+  ['ink', ['KI gegen', 'KI'], 'KI-Sicherheit', 'Wenn Angreifer KI nutzen: So schützen Sie Ihr Unternehmen', '/wissen/angreifer-nutzen-ki', 'foto-server'],
+  ['sun', ['Eigenes', 'CRM'], 'Software', 'Wann sich ein eigenes CRM mehr lohnt als ein weiteres Abo', '/wissen/eigenes-crm-oder-abo', 'foto-code'],
+  ['ember', ['ChatGPT', 'empfiehlt'], 'Sichtbarkeit', 'Wie wird mein Unternehmen bei ChatGPT gefunden?', '/wissen/bei-chatgpt-gefunden-werden', 'foto-analyse'],
 ];
 const faq = [
   ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
@@ -54,7 +62,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 <Base title="Mango Studio: KI-Software, Automatisierung und Marketing für Unternehmen" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
 
   <section class="hr" data-hero aria-labelledby="h1">
-    <picture class="hr-art"><source media="(max-width: 767px)" srcset="/m/hero-speicherstadt-phone.webp" /><img src="/m/hero-speicherstadt-desktop.webp" alt="" aria-hidden="true" width="2400" height="1500" fetchpriority="high" /></picture>
+    <div class="hr-art" aria-hidden="true"><div class="hr-tower"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
     <div class="hr-in">
       <h1 id="h1">Wir bauen, womit Ihr Unternehmen <em>wächst.</em></h1>
       <p>KI-Software, Automatisierungen, Websites und Werbung aus einer Hand.</p>
@@ -125,9 +133,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <ul class="bc">
         {build.map((c) => (
           <li>
-            <div class:list={['bc-v', 'is-' + c.k]} aria-hidden="true">
-              <Vis k={c.k} />
-            </div>
+            <div class="bc-v is-ph"><img src={`/m/${c.img}.webp`} alt="" loading="lazy" /></div>
             <div class="bc-t">
               <h3>{c.h}</h3>
               <p>{c.p}</p>
@@ -192,11 +198,12 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="sx kq" aria-label="Kundenstimme">
+  <section class="sx kq" aria-label="Kundenstimmen">
     <div class="wx">
-      <blockquote>„Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote>
-      <p class="kq-n">Andreas Klose, Inhaber, Immobilien Klose</p>
-      <img class="kq-logo" src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" />
+      <div class="rv" data-rv>
+        {reviews.map(([t, n, r], i) => <figure class:list={['rv-i', i === 0 && 'is-on']}><blockquote>„{t}“</blockquote><figcaption><b>{n}</b>{r}</figcaption></figure>)}
+      </div>
+      <div class="rv-d" role="tablist" aria-label="Kundenstimme wählen">{reviews.map(([, n], i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} aria-label={`Kundenstimme von ${n}`}></button>)}</div>
       <p class="kq-g"><span aria-hidden="true">★★★★★</span> 4,9 von 5 Sternen bei Google</p>
     </div>
   </section>
@@ -208,7 +215,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         <a class="b b-line" href="/wissen">Alle Artikel</a>
       </div>
       <ul class="in">
-        {insights.map(([c, w, k, t, u]) => <li><a href={u}><div class:list={['in-c', 'is-' + c]} aria-hidden="true"><span>{w[0]}</span><span>{w[1]}</span></div><p class="in-k">{k}</p><h3>{t}</h3></a></li>)}
+        {insights.map(([c, w, k, t, u, ph]) => <li><a href={u}><div class:list={['in-c', 'is-' + c, 'has-ph']} style={`--ph:url(/m/${ph}.webp)`} aria-hidden="true"><span>{w[0]}</span><span>{w[1]}</span></div><p class="in-k">{k}</p><h3>{t}</h3></a></li>)}
       </ul>
     </div>
   </section>
@@ -223,6 +230,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <Cta />
   <script is:inline>
     (function () {
+      var rv = document.querySelector('[data-rv]');
+      if (rv) {
+        var it = rv.children, ds = document.querySelectorAll('.rv-d button'), n = 0, t;
+        var go = function (k) { n = (k + it.length) % it.length; [].forEach.call(it, function (x, i) { x.classList.toggle('is-on', i === n); }); [].forEach.call(ds, function (x, i) { x.setAttribute('aria-selected', i === n ? 'true' : 'false'); }); };
+        var play = function () { clearInterval(t); if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(function () { go(n + 1); }, 7000); };
+        [].forEach.call(ds, function (d, i) { d.addEventListener('click', function () { go(i); play(); }); });
+        rv.addEventListener('mouseenter', function () { clearInterval(t); }); rv.addEventListener('mouseleave', play); play();
+      }
       var r = document.querySelector('[data-swipe]'), d = document.querySelectorAll('.dots i'); if (!r || !d.length) return;
       r.addEventListener('scroll', function () {
         var w = r.firstElementChild.offsetWidth + 12, n = Math.round(r.scrollLeft / w);

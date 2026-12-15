@@ -1,9 +1,10 @@
 ---
 const { a, i = 0, big = false } = Astro.props;
 const col = ['ink', 'sun', 'ember'][i % 3];
+const ph = { 'ki-und-sicherheit': 'foto-server', 'software-und-automatisierung': 'foto-code', 'sichtbarkeit': 'foto-analyse', 'websites-und-werbung': 'foto-designer', 'branchen': 'foto-ladenstrasse' }[a.categorySlug] || 'foto-team';
 ---
 <a class:list={['ac', big && 'is-big']} href={`/wissen/${a.slug}`}>
-  <div class:list={['in-c', 'is-' + col]} aria-hidden="true"><span>{a.cover[0]}</span><span>{a.cover[1]}</span></div>
+  <div class:list={['in-c', 'is-' + col, 'has-ph']} style={`--ph:url(/m/${ph}.webp)`} aria-hidden="true"><span>{a.cover[0]}</span><span>{a.cover[1]}</span></div>
   <p class="in-k">{a.category} · {a.readingTime} Min. Lesezeit</p>
   <h3>{a.name}</h3>
 </a>

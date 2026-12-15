@@ -14,12 +14,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen<i aria-hidden="true">▾</i></button>
       <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen<i aria-hidden="true">▾</i></button>
       <a class:list={['hd-i', at('/ergebnisse') && 'is-on']} href="/ergebnisse">Kundenergebnisse</a>
-      <span class="hd-rel">
-        <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true">▾</i></button>
-        <div class="hd-drop" id="hd-m-i" hidden>
-          {insightLinks.map(([n, u]) => <a href={u}>{n}</a>)}
-        </div>
-      </span>
+      <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true">▾</i></button>
       <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
     </nav>
     <a class="hd-book" href="/kontakt">Gespräch buchen</a>
@@ -43,14 +38,37 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
   </div>
 
   <div class="hd-mega" id="hd-m-b" hidden>
-    <div class="hd-mg is-b">
-      <div class="hd-tiles">
-        {industries.map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}
-      </div>
+    <div class="hd-mg">
+      <div class="hd-col"><p class="hd-k">Branchen</p>{industries.slice(0, 5).map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}</div>
+      <div class="hd-col"><p class="hd-k">&nbsp;</p>{industries.slice(5).map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}</div>
+      <div class="hd-col"><p class="hd-k">Überblick</p><a href="/branchen"><b>Alle Branchen</b><span>Zehn Branchen auf einen Blick</span></a><a href="/ergebnisse"><b>Kundenergebnisse</b><span>Was wir für Kunden gebaut haben</span></a></div>
       <div class="hd-feat is-ink">
         <p class="hd-feat-h">Ihre Branche ist nicht dabei?</p>
         <p>Wir bauen für jedes Unternehmen, das wachsen will. Erzählen Sie uns, was Sie brauchen.</p>
         <a class="b b-ember" href="/kontakt">Gespräch buchen</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hd-mega" id="hd-m-i" hidden>
+    <div class="hd-mg">
+      <div class="hd-col"><p class="hd-k">Themen</p>
+        <a href="/kategorie/ki-und-sicherheit"><b>KI und Sicherheit</b><span>Schutz, wenn Angreifer KI nutzen</span></a>
+        <a href="/kategorie/software-und-automatisierung"><b>Software und Automatisierung</b><span>Eigene Software, CRM und Abläufe</span></a>
+        <a href="/kategorie/sichtbarkeit"><b>Sichtbarkeit in Google und KI</b><span>Empfohlen in Google und ChatGPT</span></a>
+      </div>
+      <div class="hd-col"><p class="hd-k">&nbsp;</p>
+        <a href="/kategorie/websites-und-werbung"><b>Websites und Werbung</b><span>Anfragen, Anzeigen und Kosten</span></a>
+        <a href="/kategorie/branchen"><b>Branchen</b><span>Antworten für Ihre Branche</span></a>
+      </div>
+      <div class="hd-col"><p class="hd-k">Überblick</p>
+        <a href="/wissen"><b>Alle Artikel</b><span>Alle Insights auf einer Seite</span></a>
+        <a href="/glossar"><b>Glossar</b><span>Begriffe, einfach erklärt</span></a>
+      </div>
+      <div class="hd-feat">
+        <p class="hd-feat-h">Wenn Angreifer KI nutzen</p>
+        <p>So schützen Sie Ihr Unternehmen: fünf Schritte für diesen Monat.</p>
+        <a class="b b-white" href="/wissen/angreifer-nutzen-ki">Artikel lesen</a>
       </div>
     </div>
   </div>

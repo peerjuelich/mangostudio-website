@@ -565,3 +565,24 @@ a.rk:hover h3 { color: var(--ember); }
 .hr-in > p { color: rgba(255,255,255,.86); }
 .rk-v.has-ph { background-size: cover; background-position: center; }
 @media (max-width: 767px) { .hr-art img { object-position: 50% 100%; } .hr::after { background: linear-gradient(180deg, rgba(18,18,18,.86) 0%, rgba(18,18,18,.7) 46%, rgba(18,18,18,.15) 78%, rgba(18,18,18,.4) 100%); } }
+
+/* Round of 16.12., early morning: dark hero again, photographs, one menu design, several reviews */
+.hr::after { content: none; }
+.hr-art { background: radial-gradient(58% 46% at 50% 100%, rgba(255,88,45,.30), transparent 70%), radial-gradient(34% 26% at 50% 80%, rgba(255,195,113,.16), transparent 70%); }
+.hr-in > p { color: rgba(255,255,255,.72); }
+.bc-v.is-ph { padding: 0; height: 280px; background: var(--ink); } .bc-v.is-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.in-c.has-ph { position: relative; overflow: hidden; isolation: isolate; color: #fff !important; }
+.in-c.has-ph::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--ph) center / cover; filter: grayscale(1) contrast(1.05); }
+.in-c.has-ph::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(18,18,18,.25), rgba(18,18,18,.86)); }
+.in-c.has-ph.is-sun::after { background: linear-gradient(180deg, rgba(255,195,113,.50), rgba(18,18,18,.84)); mix-blend-mode: normal; }
+.in-c.has-ph.is-ember::after { background: linear-gradient(180deg, rgba(255,88,45,.55), rgba(18,18,18,.84)); }
+.in-c.has-ph span + span { color: var(--sun) !important; font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; letter-spacing: -.02em; }
+.hd-mega .hd-col .hd-k { min-height: 18px; }
+.rv { position: relative; display: grid; }
+.rv-i { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity .5s; text-align: center; }
+.rv-i.is-on { opacity: 1; visibility: visible; }
+.rv-i blockquote { margin: 0 auto; max-width: 1040px; font-size: clamp(24px, 2.9vw, 38px); line-height: 1.25; letter-spacing: -.02em; font-weight: 500; text-wrap: balance; }
+.rv-i figcaption { margin-top: 28px; font-size: 15px; color: var(--graphite); } .rv-i figcaption b { display: block; font-size: 16px; color: var(--ink); font-weight: 600; margin-bottom: 2px; }
+.rv-d { display: flex; justify-content: center; gap: 8px; margin: 28px 0 0; }
+.rv-d button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; background: #cfcac2; cursor: pointer; transition: width .2s, background .2s; } .rv-d button[aria-selected="true"] { width: 28px; background: var(--ink); }
+.kq .kq-g { margin-top: 28px; }

@@ -28,7 +28,7 @@ written_on: 16.12.2026
 <p>Ein KI-Modell ersetzt keine Grundregeln. Ohne zweiten Faktor, aktuelle Software und geschulte Mitarbeiter hilft auch die beste Prüfung wenig. Und kein Anbieter kann versprechen, dass danach nichts mehr passiert. Eine Prüfung zeigt den Stand an einem Tag. Deshalb gehört sie regelmäßig wiederholt.</p>
 
 <h2>Wie wir damit arbeiten</h2>
-<p>Mango Studio hat Zugang zur Stufe Defense Access. Wir setzen ihn ausschließlich für Verteidigung ein: für Sicherheitsprüfungen der Systeme, die wir für Kunden bauen, und für Prüfungen von Websites, Konten und Software unserer Kunden, mit deren Erlaubnis.</p>
+<p>Mango Studio hat Zugang zu Claude Mythos. Wir nutzen ihn für die Sicherheitsprüfung von allem, was wir ausliefern.</p>
 
 ---SOURCES---
 <ul>
