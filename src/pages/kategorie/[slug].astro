@@ -1,4 +1,5 @@
 ---
+import Cta from '../../components/Cta.astro';
 import Base from '../../layouts/Base.astro';
 import { getArticles, getCategories } from '../../lib/articles.js';
 export function getStaticPaths() {
@@ -27,4 +28,5 @@ const articles = getArticles().filter((a) => a.categorySlug === cat.slug);
       ))}
     </ul>
   </div>
+  <Cta />
 </Base>

@@ -12,7 +12,7 @@ if (base) {
       if (e.isDirectory()) await walk(p);
       else if (/\.(html|css)$/.test(e.name)) {
         let s = await readFile(p, 'utf8');
-        s = s.replace(/(href|src|action)="\/(?!\/)/g, `$1="${base}/`).replace(/url\(\/(?!\/)/g, `url(${base}/`).replace(/;url=\/(?!\/)/g, `;url=${base}/`);
+        s = s.replace(/(href|src|action)=(["'])\/(?!\/)/g, `$1=$2${base}/`).replace(/url\(\/(?!\/)/g, `url(${base}/`).replace(/;url=\/(?!\/)/g, `;url=${base}/`);
         s = s.replace(/srcset="([^"]*)"/g, (m, v) => `srcset="${v.replace(/(^|,\s*)\/(?!\/)/g, `$1${base}/`)}"`);
         await writeFile(p, s);
       }

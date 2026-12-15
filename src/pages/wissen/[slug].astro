@@ -1,4 +1,5 @@
 ---
+import Cta from '../../components/Cta.astro';
 import Base from '../../layouts/Base.astro';
 import { getArticles } from '../../lib/articles.js';
 export function getStaticPaths() {
@@ -47,4 +48,5 @@ const schema = [
       <Fragment set:html={a.sources} />
     </section>
   </article>
+  <Cta />
 </Base>
