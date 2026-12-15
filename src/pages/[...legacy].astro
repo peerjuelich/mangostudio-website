@@ -32,4 +32,5 @@ const schemas = page.schemas.map((s) => { try { return JSON.parse(s); } catch { 
   </Fragment>
   <div class="legacy" set:html={page.html} />
   {page.js.map((src) => <script is:inline src={src} defer></script>)}
+  {page.path === '/kostenloser-check' && <script is:inline src="/js/check-form.js" defer></script>}
 </Base>

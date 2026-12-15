@@ -39,5 +39,9 @@ for (const f of fs.readdirSync('public/legacy').filter((x) => x.endsWith('.css')
 }
 fs.writeFileSync('src/styles/ms-header.css', '/* Extracted from the Webflow staging site by scripts/build-header.mjs: the header and menu. */\n' + out.toString());
 fs.mkdirSync('public/js', { recursive: true });
-fs.writeFileSync('public/js/ms-header.js', fs.readFileSync('content/staging-header/header.js', 'utf8'));
+// Booking: Peer's current Calendly link, and the button labels the coded site uses.
+const js = fs.readFileSync('content/staging-header/header.js', 'utf8')
+  .replace('https://calendly.com/peer-mangostudio/kostenlose-erstberatung', 'https://calendly.com/peer-mangostudio/let-s-talk-about-your-business')
+  .replace("var BOOK=['Gespräch mit Peer buchen',", "var BOOK=['Gespräch buchen','Website besprechen','Gespräch mit Peer buchen',");
+fs.writeFileSync('public/js/ms-header.js', js);
 console.log('html', html.length, 'css', out.toString().length);
