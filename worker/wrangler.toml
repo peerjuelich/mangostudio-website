@@ -4,5 +4,5 @@ compatibility_date = "2026-12-01"
 
 [vars]
 TELEGRAM_CHATS = "-1003521266812,-1004414301504"
-LOOP_URL = "https://loop.mangostudio.ai/v1/forms/Kostenloser%20Check"
+LOOP_URL = "https://loop.mangostudio.ai/v1/forms/ai-visibility"
 ALLOWED_ORIGINS = "https://mangostudio.ai,https://www.mangostudio.ai,https://peerjuelich.github.io"
