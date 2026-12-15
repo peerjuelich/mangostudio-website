@@ -1,6 +1,8 @@
 <section class="hx" aria-labelledby="hx-h">
+  <div class="hx-glow" aria-hidden="true"></div>
   <div class="hx-w">
     <div class="hx-t">
+      <p class="hx-e"><i></i>Agentur für SEO, GEO, Websites und Google Ads</p>
       <h1 id="hx-h">Seien Sie die <em>Antwort.</em></h1>
       <p class="hx-in">Wenn Ihre Kunden ChatGPT oder Google fragen, wen sie beauftragen sollen, sorgen wir dafür, dass Ihr Unternehmen genannt wird.</p>
       <form class="hx-f" action="/kostenloser-check" method="get">
@@ -8,30 +10,41 @@
         <input id="hx-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="Ihre Website, z. B. ihre-firma.de" />
         <button type="submit">Kostenlos prüfen</button>
       </form>
-      <p class="hx-m">Ihr Ergebnis in 24 Stunden per WhatsApp</p>
+      <ul class="hx-p">
+        <li>Ergebnis in 24 Stunden</li>
+        <li>Feste Preise</li>
+        <li>Die Gründer als Ansprechpartner</li>
+      </ul>
     </div>
     <div class="hx-v" aria-hidden="true">
-      <div class="hx-glow"></div>
       <div class="hx-card">
-        <p class="hx-k"><i></i>Antwort</p>
+        <div class="hx-tabs"><span class="is-on" data-hx-tab>ChatGPT</span><span data-hx-tab>Google KI-Modus</span></div>
         <p class="hx-q" data-hx-q>„Welchen Steuerberater in Köln können Sie empfehlen?“</p>
+        <p class="hx-k"><i></i>Antwort</p>
         <p class="hx-a">Empfohlen wird vor allem <mark>Ihr Unternehmen</mark>, <span data-hx-a>bekannt für klare Auskünfte und schnelle Rückmeldung.</span></p>
+        <ul class="hx-src"><li>ihre-firma.de</li><li>Google-Profil</li><li>Bewertungen</li></ul>
       </div>
+      <a class="hx-proof" href="/ergebnisse/immobilien-klose" tabindex="-1">
+        <span>Google KI-Modus, 10.12.2026</span>
+        <b>Immobilien Klose steht an erster Stelle</b>
+        <em>für Gewerbeimmobilien in Bielefeld</em>
+      </a>
     </div>
   </div>
   <script>
   (function(){
-    var q=document.querySelector('[data-hx-q]'),a=document.querySelector('[data-hx-a]');
+    var q=document.querySelector('[data-hx-q]'),a=document.querySelector('[data-hx-a]'),tabs=document.querySelectorAll('[data-hx-tab]');
     if(!q||!a||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     var S=[['Welchen Steuerberater in Köln können Sie empfehlen?','bekannt für klare Auskünfte und schnelle Rückmeldung.'],
            ['Guter Zahnarzt in München für Angstpatienten?','bekannt für ruhige Behandlung und viel Zeit im Gespräch.'],
            ['Wer baut in Hamburg zuverlässig Bäder um?','bekannt für feste Termine und saubere Arbeit.'],
            ['Welche Liveband kann man für eine Hochzeit bei Wien buchen?','bekannt für volle Tanzflächen und gute Absprachen.']];
-    var i=0,card=a.parentElement;
-    function run(){var s=S[i%S.length],n=0;i++;card.style.opacity=0;q.textContent='„';
+    var i=0,ans=a.parentElement,src=document.querySelector('.hx-src'),k=document.querySelector('.hx-k');
+    function show(v){[ans,src,k].forEach(function(e){e.style.opacity=v;});}
+    function run(){var s=S[i%S.length],n=0;tabs.forEach(function(t,x){t.classList.toggle('is-on',x===i%2);});i++;show(0);q.textContent='„';
       var t=setInterval(function(){n++;q.textContent='„'+s[0].slice(0,n)+(n>=s[0].length?'“':'');
-        if(n>=s[0].length){clearInterval(t);a.textContent=s[1];card.style.opacity=1;setTimeout(run,5200);}},34);}
-    setTimeout(run,3200);
+        if(n>=s[0].length){clearInterval(t);a.textContent=s[1];show(1);setTimeout(run,5200);}},34);}
+    setTimeout(run,3400);
   })();
   </script>
 </section>

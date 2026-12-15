@@ -34,20 +34,6 @@ const schema = [
     </div>
   </section>
 
-  <section class="m28 is-line" aria-labelledby="h-prob">
-    <div class="m28-w pb">
-      <div>
-        <h2 class="m28-h" id="h-prob">Ihre nächsten Kunden fragen zuerst ChatGPT.</h2>
-        <p class="pb-t">Wer einen Makler, eine Praxis oder einen Handwerker sucht, lässt sich heute Namen nennen. Die KI nennt zwei oder drei. Wer fehlt, bekommt den Anruf nie und erfährt auch nie davon.</p>
-      </div>
-      <div>
-        <p class="pb-n">174 von 182</p>
-        <p class="pb-t">Fragen nach einem Anbieter, bei denen ChatGPT und Google konkrete Firmen nannten. Die KI empfiehlt fast immer jemanden. Offen ist nur, ob Sie das sind.</p>
-        <p class="pb-s">KI-Empfehlungsstudie 2026, Mango Studio, 15.10.2026</p>
-      </div>
-    </div>
-  </section>
-
   <Fragment set:html={industries} />
 
   <Fragment set:html={services} />
@@ -87,20 +73,33 @@ const schema = [
     </div>
   </section>
 
-  <section class="m28 dk" aria-labelledby="h-st">
-    <div class="m28-w st">
-      <div>
-        <h2 class="m28-h" id="h-st">Die KI-Empfehlungsstudie 2026</h2>
-        <p class="pb-t">Wen ChatGPT und Google empfehlen, und warum: 932 Antworten ausgewertet.</p>
-        <p class="pb-n" style="margin-top:40px">1 von 3</p>
-        <p class="pb-t">Nur etwa jedes dritte Mal nennen ChatGPT und Google dieselbe Firma. Wer bei Google gut dasteht, fehlt deshalb oft bei ChatGPT.</p>
-        <p class="pb-s">KI-Empfehlungsstudie 2026, 91 Fragenpaare, 15.10.2026</p>
-        <a class="btn is-line" href="/studien/ki-empfehlungsstudie-2026">Studie lesen</a>
+  <section class="m28 dk rx" aria-labelledby="h-st">
+    <div class="m28-w">
+      <div class="m28-top">
+        <div>
+          <p class="kick"><i></i>KI-Empfehlungsstudie 2026</p>
+          <h2 class="m28-h" id="h-st">Ihre nächsten Kunden fragen zuerst ChatGPT.</h2>
+        </div>
+        <p class="m28-lead">Wir haben 932 Antworten von ChatGPT und Google ausgewertet, um zu sehen, wen die KI empfiehlt und worauf sie sich dabei stützt. Darauf bauen wir jede Empfehlung an unsere Kunden.</p>
       </div>
-      <div class="st-pair">
-        <figure><figcaption>ChatGPT</figcaption><img src={pairChatgpt.src} alt={pairChatgpt.alt} loading="lazy" /></figure>
-        <figure><figcaption>Google KI-Modus</figcaption><img src={pairGoogle.src} alt={pairGoogle.alt} loading="lazy" /></figure>
-        <p class="st-cap">Dieselbe Frage am selben Tag, 10.12.2026. Keine Firma steht in beiden Antworten. Unverändert.</p>
+      <ul class="rx-n">
+        <li><b>174<small> von 182</small></b><span>Fragen nach einem Anbieter, bei denen ChatGPT und Google konkrete Firmen nannten</span></li>
+        <li><b>1<small> von 3</small></b><span>So selten nennen ChatGPT und Google bei derselben Frage dieselbe Firma</span></li>
+        <li><b>61<small> %</small></b><span>der Quellen, auf die ChatGPT sich stützt, sind die Websites der Unternehmen selbst</span></li>
+      </ul>
+      <div class="rx-c">
+        <div class="rx-ch">
+          <p class="rx-t">Worauf sich die Antworten stützen</p>
+          <p class="rx-l"><span class="is-a">ChatGPT</span><span class="is-b">Google</span>Anteil der zitierten Quellen in Prozent</p>
+          {[['Eigene Website', 61, 51], ['Verzeichnisse', 16, 3], ['Bestenlisten', 6, 13], ['Artikel', 4, 11], ['YouTube', 0, 7], ['Bewertungsportale', 2, 1]].map(([n, a, b]) => (
+            <div class="rx-row"><span>{n}</span><div><i class="is-a" style={`width:${a}%`}></i><em>{a}</em></div><div><i class="is-b" style={`width:${b}%`}></i><em>{b}</em></div></div>
+          ))}
+          <p class="rx-s">KI-Empfehlungsstudie 2026, Mango Studio, Stand 20.10.2026</p>
+        </div>
+        <div class="rx-x">
+          <p>Wer bei Google gut dasteht, fehlt deshalb oft bei ChatGPT. Beide lesen zuerst Ihre eigene Website, und genau dort setzen wir an.</p>
+          <a class="btn is-line" href="/studien/ki-empfehlungsstudie-2026">Studie lesen</a>
+        </div>
       </div>
     </div>
   </section>
@@ -156,14 +155,27 @@ const schema = [
     </div>
   </section>
 
-  <section class="ct" aria-labelledby="h-ct">
-    <h2 id="h-ct">Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
-    <p>Website eingeben, Antwort in 24 Stunden per WhatsApp.</p>
-    <form action="/kostenloser-check" method="get">
-      <label class="sr" for="ct-url">Ihre Website</label>
-      <input id="ct-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />
-      <button class="btn is-ink" type="submit">Kostenlos prüfen</button>
-    </form>
-    <a class="ct-alt" href="/kontakt">Gespräch buchen</a>
+  <section class="ct cx" aria-labelledby="h-ct">
+    <div class="cx-w">
+      <div>
+        <h2 id="h-ct">Wen empfiehlt ChatGPT heute statt Ihnen?</h2>
+        <p>Geben Sie Ihre Website ein. Die Antwort kommt in 24 Stunden per WhatsApp und kostet nichts.</p>
+        <form action="/kostenloser-check" method="get">
+          <label class="sr" for="ct-url">Ihre Website</label>
+          <input id="ct-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-website.de" />
+          <button class="btn is-ink" type="submit">Kostenlos prüfen</button>
+        </form>
+        <a class="ct-alt" href="/kontakt">Gespräch buchen</a>
+      </div>
+      <div class="cx-card">
+        <p class="hx-k"><i></i>Ihr Check enthält</p>
+        <ol>
+          <li>Die Fragen, die Ihre Kunden ChatGPT stellen</li>
+          <li>Die Antworten im Wortlaut, mit Datum</li>
+          <li>Die Wettbewerber, die statt Ihnen genannt werden</li>
+          <li>Ihr Ergebnis auf einer Skala von 1 bis 5</li>
+        </ol>
+      </div>
+    </div>
   </section>
 </Base>
