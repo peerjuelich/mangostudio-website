@@ -45,9 +45,8 @@ const cur = {
       <a href="/ueber-uns" class:list={[cur.ueber && 'is-cur']}>Über uns</a>
     </nav>
     <div class="nx-act">
-      <a class="nx-talk" href="/kontakt">Gespräch buchen</a>
-      <a class="btn nx-cta" href="/kostenloser-check" data-nx-cta>Kostenlos prüfen</a>
-      <button class="nx-mt" type="button" aria-expanded="false" aria-controls="nx-mm"><span data-o>Menü</span><span data-c>Schließen</span></button>
+      <a class="nx-book" href="/kontakt">Gespräch buchen<i aria-hidden="true">→</i></a>
+      <button class="nx-mt" type="button" aria-expanded="false" aria-controls="nx-mm"><span data-o>Menü</span><span data-c>Schließen</span><i aria-hidden="true"></i></button>
     </div>
   </div>
 
@@ -110,10 +109,11 @@ const cur = {
     </div>
   </div>
 </header>
+<div class="nx-bar" data-nx-bar><span>Wen nennt ChatGPT statt Ihnen?</span><a href="/kostenloser-check">Prüfen</a></div>
 <script is:inline>
 (function () {
   var h = document.querySelector('[data-nx]'); if (!h) return;
-  var onS = function () { h.classList.toggle('is-s', (window.scrollY || 0) > 80); };
+  var onS = function () { h.classList.toggle('is-s', (window.scrollY || 0) > 8); };
   onS(); window.addEventListener('scroll', onS, { passive: true });
   var btns = [].slice.call(h.querySelectorAll('.nx-it > button')), timer;
   var panel = function (b) { return document.getElementById(b.getAttribute('aria-controls')); };
@@ -137,11 +137,16 @@ const cur = {
     if (open) { set(open, false); open.focus(); } else if (!mm.hidden) { setMM(false); mt.focus(); }
   });
   // On pages whose first screen has its own check form, the header button waits until that form is out of view.
+  // Phone bar: shown once the page's own check form is out of view, hidden while the closing band is on screen.
   document.addEventListener('DOMContentLoaded', function () {
-    var f = document.querySelector('.hx-f'), cta = h.querySelector('[data-nx-cta]');
-    if (f && cta && 'IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) { cta.classList.toggle('is-off', es[0].isIntersecting); }, { rootMargin: '-64px 0px 0px 0px' }).observe(f);
-    }
+    var bar = document.querySelector('[data-nx-bar]'); if (!bar || !('IntersectionObserver' in window)) return;
+    if (/kostenloser-check|kontakt/.test(location.pathname)) return;
+    var f = document.querySelector('.hx-f'), ct = document.querySelector('.ct'), fIn = !!f, cIn = false;
+    var upd = function () { bar.classList.toggle('is-on', !fIn && !cIn && (f || (window.scrollY || 0) > 400)); };
+    if (f) new IntersectionObserver(function (e) { fIn = e[0].isIntersecting; upd(); }).observe(f);
+    if (ct) new IntersectionObserver(function (e) { cIn = e[0].isIntersecting; upd(); }).observe(ct);
+    if (!f) window.addEventListener('scroll', upd, { passive: true });
+    if (f) bar.querySelector('a').addEventListener('click', function (e) { e.preventDefault(); f.scrollIntoView({ behavior: 'smooth', block: 'center' }); f.querySelector('input').focus({ preventScroll: true }); });
   });
 })();
 </script>
