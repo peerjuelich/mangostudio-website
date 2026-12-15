@@ -1,1 +1,37 @@
-<section class="m27" aria-labelledby="m27-h"><h1 id="m27-h">Seien Sie die <em>Antwort</em>.</h1><p class="m27-l">Wenn Ihre Kunden Google oder ChatGPT nach einem Anbieter fragen, fallen nur wenige Namen. Wir sorgen dafür, dass Ihrer dazugehört.</p><div class="m27-c"><a class="m27-b" href="/kostenloser-check">Kostenlos prüfen</a><a class="m27-b is-2" href="/ergebnisse">Ergebnisse ansehen</a></div><div class="m27-s"><span class="m27-k is-1" aria-hidden="true">„Welcher Makler in Hamburg verkauft schnell?“</span><span class="m27-k is-2" aria-hidden="true">„Steuerberater in Köln für Selbstständige?“</span><span class="m27-k is-3" aria-hidden="true">„Motorradwerkstatt in Berlin?“</span><img class="m27-ph" src="https://cdn.prod.website-files.com/6ad7721587e5991621ce3f73/6b21100ec506bf7b6ab27268_mango-hero-phones-v1.webp" width="1536" height="1024" alt="Drei Smartphones: Ein KI-Assistent empfiehlt auf die Frage nach einem Zahnarzt in München Ihre Praxis, die KI-Übersicht einer Suche nennt Ihr Studio, daneben eine Liste neuer Anfragen." fetchpriority="high"></div></section>
+<section class="hx" aria-labelledby="hx-h">
+  <div class="hx-w">
+    <div class="hx-t">
+      <h1 id="hx-h">Seien Sie die <em>Antwort.</em></h1>
+      <p class="hx-in">Wenn Ihre Kunden ChatGPT oder Google fragen, wen sie beauftragen sollen, sorgen wir dafür, dass Ihr Unternehmen genannt wird.</p>
+      <form class="hx-f" action="/kostenloser-check" method="get">
+        <label class="sr" for="hx-url">Ihre Website</label>
+        <input id="hx-url" name="website" type="text" inputmode="url" autocomplete="url" placeholder="Ihre Website, z. B. ihre-firma.de" />
+        <button type="submit">Kostenlos prüfen</button>
+      </form>
+      <p class="hx-m">Ihr Ergebnis in 24 Stunden per WhatsApp</p>
+    </div>
+    <div class="hx-v" aria-hidden="true">
+      <div class="hx-glow"></div>
+      <div class="hx-card">
+        <p class="hx-k"><i></i>Antwort</p>
+        <p class="hx-q" data-hx-q>„Welchen Steuerberater in Köln können Sie empfehlen?“</p>
+        <p class="hx-a">Empfohlen wird vor allem <mark>Ihr Unternehmen</mark>, <span data-hx-a>bekannt für klare Auskünfte und schnelle Rückmeldung.</span></p>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    var q=document.querySelector('[data-hx-q]'),a=document.querySelector('[data-hx-a]');
+    if(!q||!a||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var S=[['Welchen Steuerberater in Köln können Sie empfehlen?','bekannt für klare Auskünfte und schnelle Rückmeldung.'],
+           ['Guter Zahnarzt in München für Angstpatienten?','bekannt für ruhige Behandlung und viel Zeit im Gespräch.'],
+           ['Wer baut in Hamburg zuverlässig Bäder um?','bekannt für feste Termine und saubere Arbeit.'],
+           ['Welche Liveband kann man für eine Hochzeit bei Wien buchen?','bekannt für volle Tanzflächen und gute Absprachen.']];
+    var i=0,card=a.parentElement;
+    function run(){var s=S[i%S.length],n=0;i++;card.style.opacity=0;q.textContent='„';
+      var t=setInterval(function(){n++;q.textContent='„'+s[0].slice(0,n)+(n>=s[0].length?'“':'');
+        if(n>=s[0].length){clearInterval(t);a.textContent=s[1];card.style.opacity=1;setTimeout(run,5200);}},34);}
+    setTimeout(run,3200);
+  })();
+  </script>
+</section>

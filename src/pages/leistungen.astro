@@ -16,11 +16,11 @@ const rows = [
   { id: 'google-ads', n: 'Google Ads', href: '/google-ads', go: 'Mehr zu Google Ads',
     d: 'Anzeigen für die Suchen, bei denen jemand jetzt einen Anbieter braucht. Wir messen sie an Anrufen und Anfragen.',
     items: [['Betreuung', 'ab 490 € im Monat'], ['Werbebudget', 'geht direkt an Google'], ['Gemessen an', 'Anrufen und Anfragen']],
-    img: cdn + '6b211355e0e5f95549fb1df9_mango-svc-c1.webp' },
+    fig: ['ab 490 €', 'im Monat, zuzüglich Werbebudget'] },
   { id: 'ki-automatisierung', n: 'KI-Automatisierung und Radare', href: '/ki-automatisierung', go: 'Beispiele ansehen',
     d: 'Radare, die Ihnen neue Kunden früh melden, und Assistenten, die wiederkehrende Büroarbeit erledigen.',
     items: [['Radar', 'auf Anfrage'], ['Büro-Assistent', 'auf Anfrage'], ['Angebot', 'mit Festpreis']],
-    img: cdn + '6b211355bce5e6b5882ec76f_mango-svc-c2.webp' },
+    fig: ['Festpreis', 'vor dem Start, für jedes Projekt'] },
 ];
 const path = [
   ['Kostenloser Check', 'Sie geben Ihre Website ein. Wir stellen ChatGPT Fragen, wie Ihre Kunden sie stellen, und schicken Ihnen das Ergebnis in 24 Stunden per WhatsApp.'],
@@ -72,7 +72,7 @@ const schema = [
               <ul>{r.items.map(([a, b]) => <li>{a}<span>{b}</span></li>)}</ul>
               <p class="lv-go">{r.go}</p>
             </div>
-            <div class:list={['lv-v', r.shot && 'is-shot']} style={`background-image:url(${r.img})`} role="img" aria-label={`Beispiel: ${r.n}`}></div>
+{r.img ? <div class:list={['lv-v', r.shot && 'is-shot']} style={`background-image:url(${r.img})`} role="img" aria-label={`Beispiel: ${r.n}`}></div> : <div class="lv-v is-fig"><p><b>{r.fig[0]}</b>{r.fig[1]}</p></div>}
           </a>
         ))}
       </div>

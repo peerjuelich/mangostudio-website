@@ -8,9 +8,9 @@ const radar = cdn + '6b211355bce5e6b5882ec76f_mango-svc-c2.webp';
 const assistant = cdn + '6b211355bce5e6b5882ec78d_mango-svc-c3.webp';
 
 const builtTools = [
-  { k: 'Radar', n: 'Gastro Radar', img: radar, alt: 'Ein Radar auf einem Laptop: Liste neuer Betriebe mit Filter nach Region',
+  { k: 'Radar', n: 'Gastro Radar', img: null,
     d: 'Findet Restaurants, Cafés und Bars, bevor sie eröffnen. Lieferanten und Berater der Gastronomie sehen laufend, wer in ihrer Region neu aufmacht, und können als Erste anrufen.' },
-  { k: 'Assistent', n: 'Büro-Assistent', img: assistant, alt: 'Ein Büro-Assistent auf einem Tablet: Chat mit Aufträgen und Belegen',
+  { k: 'Assistent', n: 'Büro-Assistent', img: null,
     d: 'Ein Chat für die Büroarbeit: Aufträge aus einem Foto anlegen, Rechnungen und Kontoauszüge ordnen, Unterlagen für die Steuerberatung vorbereiten. Bei Berlin Bikelife, einer Motorradwerkstatt in Berlin-Lichtenberg, ist er im Einsatz.' },
   { k: 'Radar', n: 'Mango Radar', img: null,
     d: 'Unser eigenes Werkzeug. Es findet Unternehmen im deutschsprachigen Raum, die bei Google und in KI-Antworten kaum vorkommen, und zeigt sie auf einer Karte und als Liste. Die Version für Hamburg läuft seit November 2026.' },
@@ -56,7 +56,7 @@ const schema = [
 ];
 ---
 <Base title="KI-Automatisierung und Radare für Unternehmen | Mango Studio" description="Mango Studio baut Radare, die neue Kunden früh melden, und Assistenten, die Büroarbeit abnehmen. Jedes Projekt mit Festpreis vor dem Start." schema={schema}>
-  <section class="sp-hero" aria-labelledby="h1">
+  <section class="sp-hero is-flat" aria-labelledby="h1">
     <div class="m28-w">
       <div class="sp-txt">
         <p class="sp-bc"><a href="/">Start</a> / <a href="/leistungen">Leistungen</a> / KI-Automatisierung</p>
@@ -69,7 +69,6 @@ const schema = [
           <li><b>Sie geben frei</b>was rausgeht</li>
         </ul>
       </div>
-      <figure class="sp-vis"><img src={radar} alt="Ein Radar auf einem Laptop: Liste neuer Betriebe mit Filter nach Region" width="1200" height="900" /></figure>
     </div>
   </section>
 
@@ -79,10 +78,10 @@ const schema = [
         <h2 class="m28-h" id="h-b">Was wir gebaut haben</h2>
         <p class="m28-lead">Radare suchen für Sie. Assistenten arbeiten für Sie. Beides bauen wir für Kunden und für uns selbst.</p>
       </div>
-      <ul class="tl">
+      <ul class="tl is-text">
         {builtTools.map((t) => (
           <li class:list={[!t.img && 'is-plain']}>
-            {t.img ? <img src={t.img} alt={t.alt} loading="lazy" /> : <div class="tl-map" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>}
+            
             <div><p class="tl-k">{t.k}</p><h3>{t.n}</h3><p>{t.d}</p></div>
           </li>
         ))}
