@@ -422,3 +422,6 @@ h1, h2, h3, p { margin: 0; }
 .m28-t:not(:has(.m28-i)) { min-height: 0; padding-bottom: 32px; }
 @media (max-width: 640px) { .hx-f input { flex: none; width: 100%; } }
 .m28-br { padding-top: 96px; }
+.m28-steps { list-style: none; margin: auto 0 32px; padding: 0; border-top: 1px solid var(--line); max-width: 560px; }
+.m28-steps li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.m28-steps span { color: var(--graphite); white-space: nowrap; }
