@@ -6,7 +6,7 @@ const text = (h) => String(h || '').replace(/<\/(p|h[1-6]|li|tr|table|ul|ol)>/g,
 const load = (d) => fs.readdirSync(path.resolve(d)).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(path.resolve(d), f), 'utf8')));
 export function GET() {
   const base = 'https://mangostudio.ai';
-  const L = ['# Mango Studio: vollständige Inhalte', '', 'Mango Studio ist eine Agentur für SEO, GEO, Websites, Google Ads und KI-Automatisierung mit Sitz in Neu Darchau, Niedersachsen, gegründet 2025 von Peer Jülich und Jesús Agamez. Preise: kostenloser Check; Sichtbarkeits-Analyse ab 990 €; Umsetzung ab 1.900 €, begleitet 490 €; neue Website ab 3.500 €; monatliche Betreuung ab 690 € im Monat; Google Ads ab 490 € im Monat zuzüglich Werbebudget; KI-Automatisierung auf Anfrage.', ''];
+  const L = ['# Mango Studio: vollständige Inhalte', '', 'Mango Studio ist eine Agentur für SEO, GEO, Websites, Google Ads und KI-Automatisierung mit Sitz in Neu Darchau, Niedersachsen, gegründet 2025 von Peer Jülich und Jesús Agamez. Preise: kostenloser Check; Sichtbarkeits-Analyse ab 990 €; Umsetzung ab 1.900 €, begleitet 490 €; neue Website ab 3.500 €; monatliche Betreuung ab 690 € im Monat; Google Ads ab 490 € im Monat zuzüglich Werbebudget; KI-Automatisierung zum Festpreis, den Sie vor dem Start bekommen.', ''];
   const faq = JSON.parse(fs.readFileSync(path.resolve('src/data/faq.json'), 'utf8'));
   L.push('# Häufige Fragen', `Quelle: ${base}/fragen`, '');
   for (const g of faq) for (const q of g.q) L.push(`Frage: ${q[0]}`, `Antwort: ${q[1]}`, '');

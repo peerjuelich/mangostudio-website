@@ -49,4 +49,4 @@ jobs:
           urls=$(curl -s https://mangostudio.ai/sitemap-0.xml | grep -o '<loc>[^<]*</loc>' | sed 's/<loc>//;s/<\/loc>//' | sed 's/.*/"&"/' | paste -sd, -)
           code=$(curl -s -o /dev/null -w "%{http_code}" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" \
             -d "{\"host\":\"mangostudio.ai\",\"key\":\"584d72432460d16aad11800c32e74e4d\",\"keyLocation\":\"https://mangostudio.ai/584d72432460d16aad11800c32e74e4d.txt\",\"urlList\":[$urls]}")
-          echo "IndexNow answered $code"; [ "$code" = 200 ] || [ "$code" = 202 ]
+          echo "::notice title=IndexNow::Bing answered HTTP $code for the sitemap URLs"; [ "$code" = 200 ] || [ "$code" = 202 ]

@@ -36,7 +36,7 @@ const schema = [
     <p class="ar-bc"><a href="/wissen">Wissen</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
     <h1>{a.name}</h1>
     <p class="ar-ans">{a.answer}</p>
-    <p class="ar-meta"><span>Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a></span><span>Zuletzt aktualisiert: <time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
+    <p class="ar-meta"><span>Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a></span><span>Stand: <time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
     {toc.length > 2 && (
       <nav class="ar-toc" aria-label="In diesem Artikel">
         <p>In diesem Artikel</p>

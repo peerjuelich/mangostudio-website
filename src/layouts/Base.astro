@@ -9,7 +9,7 @@ import Footer from '../components/Footer.astro';
 
 const { title: rawTitle, description, schema = [], type = 'website' } = Astro.props;
 // Google cuts titles at about 60 characters, so long ones drop the brand suffix.
-const title = rawTitle.length > 62 ? rawTitle.replace(/\s*\|\s*Mango Studio$/, '') : rawTitle;
+const title = rawTitle.length > 62 ? rawTitle.replace(/\s*\|\s*Mango Studio$/, '') : (!rawTitle.includes('Mango Studio') && rawTitle.length <= 47 ? `${rawTitle} | Mango Studio` : rawTitle);
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '') || '/', 'https://mangostudio.ai').href;
 const preview = Boolean(process.env.SITE_BASE);
 const org = {
