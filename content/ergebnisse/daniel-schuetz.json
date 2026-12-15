@@ -1,0 +1,107 @@
+{
+ "slug": "daniel-schuetz",
+ "title": "Daniel Schütz: Kampagnen-Website | Mango Studio",
+ "description": "Für einen unabhängigen Kandidaten in der Samtgemeinde Elbtalaue haben wir eine Kampagnen-Website gebaut, die Wähler und KI-Assistenten verstehen.",
+ "label": "Kommunalwahl · Samtgemeinde Elbtalaue",
+ "status": "",
+ "h1": "Vom Nichts im Netz zu richtigen Antworten in KI-Assistenten",
+ "lead": "Daniel trat als unabhängiger Kandidat an. Wenn Wähler online nach ihm suchten, war fast nichts zu finden.",
+ "facts": [
+  [
+   "Kunde",
+   "Daniel Schütz"
+  ],
+  [
+   "Ort",
+   "Samtgemeinde Elbtalaue, Deutschland"
+  ],
+  [
+   "Leistung",
+   "Website + KI-Sichtbarkeit"
+  ],
+  [
+   "Zeitraum",
+   "Einige Wochen, dazu monatliche Betreuung"
+  ],
+  [
+   "Zuletzt aktualisiert",
+   "04.11.2026"
+  ],
+  [
+   "Website",
+   "https://danielschuetz.online"
+  ]
+ ],
+ "cover": "https://cdn.prod.website-files.com/6ad78982ff9ebe70fc788fc0/6af88f7f4ca5b691162d4ab0_6af881d2e0a393d4e2528d53_case17-daniel-schuetz-stage-2400.webp",
+ "coverAlt": "Daniel Schütz in der Samtgemeinde Elbtalaue: Startseite der Kampagnen-Website, gebaut von Mango Studio",
+ "stats": [
+  [
+   "7",
+   "Seiten auf seiner Kampagnen-Website"
+  ],
+  [
+   "12",
+   "Punkte im Plan für Sichtbarkeit bei Google und KI"
+  ],
+  [
+   "",
+   ""
+  ]
+ ],
+ "story": [
+  {
+   "h": "Ausgangslage",
+   "parts": [
+    [
+     "p",
+     "Daniel trat als unabhängiger Kandidat an. Wenn Wähler online nach ihm suchten, war fast nichts zu finden."
+    ]
+   ]
+  },
+  {
+   "h": "Was wir gemacht haben",
+   "parts": [
+    [
+     "li",
+     "Eine Kampagnen-Website unter danielschuetz.online: Startseite, Meine Geschichte, Themen, Kennenlern-Tour, Fragen & Antworten, Frage an Daniel, Kontakt, dazu Neuigkeiten und ein Hinweis zur Briefwahl"
+    ],
+    [
+     "li",
+     "Schema für Person und FAQPage"
+    ],
+    [
+     "li",
+     "Eine llms.txt"
+    ],
+    [
+     "li",
+     "Ein FAQ, geschrieben so, wie Wähler fragen"
+    ],
+    [
+     "li",
+     "Eine Sitemap"
+    ]
+   ]
+  },
+  {
+   "h": "Ergebnis",
+   "parts": [
+    [
+     "p",
+     "KI-Assistenten geben heute richtige Antworten über ihn."
+    ],
+    [
+     "quote",
+     "„Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt. Vorher gab es online praktisch nichts über mich, und plötzlich bekamen Menschen echte und korrekte Antworten, wenn sie nach mir gefragt haben.“",
+     "Daniel Schütz",
+     [
+      "Bürgermeisterkandidat, Samtgemeinde Elbtalaue 2026",
+      "Empfehlung für Peer Jülich auf LinkedIn, August 2026"
+     ]
+    ]
+   ]
+  }
+ ],
+ "quote": null,
+ "log": []
+}
