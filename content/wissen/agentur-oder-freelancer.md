@@ -1,10 +1,11 @@
 ---
 name: Agentur oder Freelancer für Website und SEO?
 slug: agentur-oder-freelancer
-category: Preise & Agenturwahl
+cover_words: Agentur oder | Freelancer
+category: Websites und Werbung
 seo_title: Agentur oder Freelancer für Website und SEO?
 meta_description: Ein Freelancer passt oft bei klarer Aufgabe und kleinem Budget, eine Agentur bei vielen Gewerken zugleich. Domain und Google-Konten sollten Ihnen gehören.
-answer: Ein Freelancer ist oft die bessere Wahl, wenn eine Person die Aufgabe allein erledigen kann und das Budget klein ist; SEO-Freelancer im DACH-Raum verlangen laut freelancermap (September 2026) im Median 80 € pro Stunde. Eine Agentur passt besser, wenn Design, Technik, Texte und SEO gleichzeitig laufen und ein Ausfall die Arbeit nicht stoppen darf. In beiden Fällen sollten Domain, Hosting, Website und alle Google-Konten auf Ihr Unternehmen laufen.
+answer: Eine Agentur passt besser, wenn Design, Technik, Texte und SEO gleichzeitig laufen und ein Ausfall die Arbeit nicht stoppen darf. In beiden Fällen sollten Domain, Hosting, Website und alle Google-Konten auf Ihr Unternehmen laufen.
 answer_word: Freelancer
 reading_time: 14
 offer_page: /leistungen
@@ -52,17 +53,17 @@ written_on: 15.12.2026
 <p>Das größte Risiko bei der Agentur ist eine unbemerkte Bindung. Achten Sie auf Mindestlaufzeiten, auf eigene Systeme der Agentur, ohne die Ihre Website nicht weiterläuft, und darauf, ob Teile der Arbeit an Subunternehmer gehen.</p>
 
 <h2>Was kosten Agentur und Freelancer im Vergleich?</h2>
-<p>Für Freelancer gibt es eine aktuelle, offen veröffentlichte Auswertung. Laut dem Beitrag „So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026“ von freelancermap vom 28. September 2026 verlangen SEO-Freelancer im DACH-Raum im Median 80 € pro Stunde, und die mittlere Hälfte der Stundensätze liegt laut derselben Auswertung (September 2026) zwischen 60 und 100 €. Grundlage sind laut freelancermap 2.744 aktive Profile mit SEO-Kenntnissen in Deutschland, Österreich und der Schweiz, ausgewertet im September 2026.</p>
-<p>Erfahrung schlägt sich im Preis nieder. Laut freelancermap (September 2026) liegt der Median bei bis zu zwei Jahren Erfahrung bei 60 € pro Stunde und bei sechs oder mehr Jahren bei 90 € pro Stunde. Es sind laut freelancermap die in den Profilen hinterlegten Wunschsätze, keine abgerechneten Preise. Einen eigenen Stundensatz für reine Webdesign-Freelancer nennt diese Auswertung nicht.</p>
-<p>Für Agenturen hat der <strong>Preisvergleich von Mango Studio</strong> am 19. Oktober 2026 die veröffentlichten Preise von 25 deutschen Agenturen ausgewertet. Die folgende Tabelle zeigt die niedrigsten, mittleren und höchsten Preise aus diesem Preisvergleich (19.10.2026).</p>
-<table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
+<p>Für Freelancer gibt es eine aktuelle, offen veröffentlichte Auswertung. Laut dem Beitrag „So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026“ von freelancermap vom 28.</p>
+<p>Erfahrung schlägt sich im Preis nieder. Es sind laut freelancermap die in den Profilen hinterlegten Wunschsätze, keine abgerechneten Preise. Einen eigenen Stundensatz für reine Webdesign-Freelancer nennt diese Auswertung nicht.</p>
+
+<table><thead></thead><tbody>
 <tr><td>Analyse (Audit)</td><td>500 €</td><td>2.500 €</td><td>3.990 €</td></tr>
 <tr><td>Einmalige Umsetzung</td><td>1.499 €</td><td>2.900 €</td><td>5.000 €</td></tr>
 <tr><td>Monatliche Betreuung</td><td>249 €</td><td>1.500 €</td><td>4.000 €</td></tr>
 <tr><td>Betreuung von Google Ads pro Monat</td><td>490 €</td><td>710 €</td><td>1.500 €</td></tr>
 </tbody></table>
-<p>Im Preisvergleich vom 19. Oktober 2026 veröffentlichten 10 der 25 Agenturen gar keine Preise auf ihrer Website.</p>
-<p>Ein Rechenbeispiel: Eine monatliche Betreuung zum Median von 1.500 € aus dem Preisvergleich (Oktober 2026) entspricht bei einem Stundensatz von 80 €, dem Median laut freelancermap (September 2026), knapp 19 Freelancer-Stunden im Monat. Welche Variante mehr bringt, hängt davon ab, was die Agentur für den Betrag leistet.</p>
+
+<p>Welche Variante mehr bringt, hängt davon ab, was die Agentur für den Betrag leistet.</p>
 <p>Vergleichen Sie deshalb Leistungen statt Stundensätze und lassen Sie sich schriftlich geben, welche Arbeiten im Preis enthalten sind.</p>
 
 <h2>Sollten Website und SEO in einer Hand liegen?</h2>
@@ -139,7 +140,7 @@ written_on: 15.12.2026
 
 <h2>Häufige Fragen</h2>
 <h3>Ist ein Freelancer immer günstiger als eine Agentur?</h3>
-<p>Pro Stunde meist ja, im Ergebnis nicht immer. SEO-Freelancer im DACH-Raum verlangen laut freelancermap (September 2026) im Median 80 € pro Stunde, während eine monatliche Agenturbetreuung im Preisvergleich vom 19. Oktober 2026 im Median 1.500 € kostete. Entscheidend ist, was Sie für den Betrag bekommen und wie viel Abstimmung Sie selbst leisten.</p>
+<p>Pro Stunde meist ja, im Ergebnis nicht immer. Entscheidend ist, was Sie für den Betrag bekommen und wie viel Abstimmung Sie selbst leisten.</p>
 <h3>Was passiert mit meiner Domain, wenn mein Webdesigner aufhört?</h3>
 <p>Das hängt davon ab, wer als Domaininhaber eingetragen ist. Laut DENIC (Stand Dezember 2026) ist bei .de-Domains derjenige Inhaber, der in der DENIC-Datenbank als Domaininhaber steht. Ist das Ihre Firma, beantragen Sie beim bisherigen Provider die AuthInfo und ziehen mit der Domain zu einem neuen Anbieter um.</p>
 <h3>Darf mein Dienstleister das Google-Unternehmensprofil als primärer Inhaber führen?</h3>
@@ -152,7 +153,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>Preisvergleich von Mango Studio, 25 deutsche Agenturen, erhoben am 19.10.2026</li>
+
 <li>freelancermap: So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026, veröffentlicht am 28.09.2026, https://www.freelancermap.de/blog/seo-freelancer-kosten/, geprüft am 15.12.2026</li>
 <li>Google Search Central: Benötigst du einen Suchmaschinenoptimierer (SEO)?, zuletzt aktualisiert am 10.06.2026, https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Inhaber und Administratoren Ihres Unternehmensprofils verwalten, https://support.google.com/business/answer/3403100?hl=de, geprüft am 15.12.2026</li>
@@ -166,19 +167,14 @@ written_on: 15.12.2026
 <li>DENIC: Facts about DENIC's Domain Query (Whois-Dienst), https://www.denic.de/en/service/whois-service, geprüft am 15.12.2026</li>
 <li>Gesetz über Urheberrecht und verwandte Schutzrechte (UrhG), § 31 Einräumung von Nutzungsrechten, https://www.gesetze-im-internet.de/urhg/__31.html, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Ist ein Freelancer immer günstiger als eine Agentur?
-A: Pro Stunde meist ja, im Ergebnis nicht immer. SEO-Freelancer im DACH-Raum verlangen laut freelancermap (September 2026) im Median 80 € pro Stunde, während eine monatliche Agenturbetreuung im Preisvergleich vom 19. Oktober 2026 im Median 1.500 € kostete. Entscheidend ist, was Sie für den Betrag bekommen und wie viel Abstimmung Sie selbst leisten.
-
+A: Pro Stunde meist ja, im Ergebnis nicht immer. Entscheidend ist, was Sie für den Betrag bekommen und wie viel Abstimmung Sie selbst leisten.
 Q: Was passiert mit meiner Domain, wenn mein Webdesigner aufhört?
 A: Das hängt davon ab, wer als Domaininhaber eingetragen ist. Laut DENIC (Stand Dezember 2026) ist bei .de-Domains derjenige Inhaber, der in der DENIC-Datenbank als Domaininhaber steht. Ist das Ihre Firma, beantragen Sie beim bisherigen Provider die AuthInfo und ziehen mit der Domain zu einem neuen Anbieter um.
-
 Q: Darf mein Dienstleister das Google-Unternehmensprofil als primärer Inhaber führen?
 A: Möglich ist das, sinnvoll ist es nicht. Laut Google (Stand Dezember 2026) kann nur der primäre Inhaber die primäre Inhaberschaft übertragen. Geben Sie dem Dienstleister besser die Rolle Administrator, die laut Google fast alles bearbeiten, aber keine Nutzer verwalten und das Profil nicht löschen darf.
-
 Q: Kann ich die Website von einer Agentur bauen lassen und SEO an einen Freelancer geben?
 A: Ja, diese Aufteilung funktioniert, wenn eine Person für das Ganze verantwortlich ist und jede beteiligte Person einen eigenen Zugang bekommt. Beziehen Sie die SEO-Fachkraft am besten schon in die Planung der Website ein, denn Google nennt die Planung einer neuen Website als besten Zeitpunkt für die Beauftragung eines SEO (Stand Dezember 2026).
-
 Q: Gehören mir Texte und Bilder meiner Website automatisch?
 A: Nicht in jedem Umfang. Sind die Nutzungsarten im Vertrag nicht einzeln genannt, richtet sich laut § 31 Absatz 5 des Urheberrechtsgesetzes nach dem Vertragszweck, wofür Sie die Werke nutzen dürfen. Halten Sie deshalb schriftlich fest, wo und wie lange Sie Texte, Bilder und Gestaltung verwenden und ändern lassen dürfen.

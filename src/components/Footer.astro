@@ -1,25 +1,23 @@
 ---
-import logo from '../partials/logo.svg?raw';
+import wordmark from '../partials/wordmark.svg?raw';
 const year = new Date().getFullYear();
 ---
-<footer class="ft">
-  <div class="ft-in">
-    <div class="ft-top">
-      <div>
-        <a class="ft-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={logo} /></a>
-        <p class="ft-tag">Wir machen Unternehmen bei Google und in KI-Antworten sichtbar.</p>
-        <address class="ft-nap">Mango Studio<br />Im Dorfe 11, 29490 Neu Darchau<br /><a href="tel:+4915783923929">+49 1578 3923929</a><br /><a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a></address>
+<footer class="fo">
+  <div class="fo-in">
+    <div class="fo-top">
+      <div class="fo-brand">
+        <a class="fo-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
+        <p>Wir bauen KI, Software und Marketing für Unternehmen, die wachsen wollen.</p>
       </div>
       <div>
         <h2>Leistungen</h2>
         <ul>
-          <li><a href="/leistungen">Alle Leistungen</a></li>
-          <li><a href="/websites">Websites</a></li>
-          <li><a href="/google-ads">Google Ads</a></li>
-          <li><a href="/ki-automatisierung">KI-Automatisierung</a></li>
-          <li><a href="/preise">Preise</a></li>
-          <li><a href="/so-arbeiten-wir">So arbeiten wir</a></li>
-          <li><a href="/fragen">Häufige Fragen</a></li>
+          <li><a href="/leistungen/ki-software">KI und Software</a></li>
+          <li><a href="/leistungen/backoffice-automatisierung">Automatisierung</a></li>
+          <li><a href="/leistungen/websites">Websites</a></li>
+          <li><a href="/leistungen/google-ads">Google Ads</a></li>
+          <li><a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeit</a></li>
+          <li><a href="/leistungen/ki-sicherheit">KI-Sicherheit</a></li>
         </ul>
       </div>
       <div>
@@ -27,38 +25,32 @@ const year = new Date().getFullYear();
         <ul>
           <li><a href="/immobilienmakler">Immobilienmakler</a></li>
           <li><a href="/aerzte-und-praxen">Ärzte und Praxen</a></li>
-          <li><a href="/handwerk-und-werkstaetten">Handwerk und Werkstätten</a></li>
-          <li><a href="/steuerberater-und-kanzleien">Steuerberater und Kanzleien</a></li>
-          <li><a href="/gastronomie-und-hotels">Gastronomie und Hotels</a></li>
-          <li><a href="/fitness-und-pilatesstudios">Fitness und Pilates</a></li>
-          <li><a href="/online-shops-und-marken">Online-Shops und Marken</a></li>
-          <li><a href="/logistik-und-b2b-dienstleister">Logistik und B2B</a></li>
-          <li><a href="/versicherungs-und-finanzberater">Versicherung und Finanzen</a></li>
-          <li><a href="/bands-kuenstler-und-events">Bands und Events</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Wissen</h2>
-        <ul>
-          <li><a href="/wissen">Alle Artikel</a></li>
-          <li><a href="/glossar">Glossar</a></li>
-          <li><a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026</a></li>
+          <li><a href="/handwerk-und-werkstaetten">Handwerk</a></li>
+          <li><a href="/gastronomie-und-hotels">Gastronomie</a></li>
+          <li><a href="/online-shops-und-marken">Online-Shops</a></li>
+          <li><a href="/branchen">Alle Branchen</a></li>
         </ul>
       </div>
       <div>
         <h2>Mango Studio</h2>
         <ul>
           <li><a href="/ueber-uns">Über uns</a></li>
-          <li><a href="/ergebnisse">Ergebnisse</a></li>
-          <li><a href="/was-die-ki-ueber-uns-sagt">Was die KI über uns sagt</a></li>
-          <li><a href="/daten-und-ki">Daten und KI</a></li>
-          <li><a href="/fakten">Fakten</a></li>
+          <li><a href="/ergebnisse">Kundenergebnisse</a></li>
+          <li><a href="/wissen">Insights</a></li>
+          <li><a href="/preise">Preise</a></li>
           <li><a href="/kontakt">Kontakt</a></li>
-          <li><a href="/kostenloser-check">Kostenloser Check</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li><a href="tel:+4915783923929">+49 1578 3923929</a></li>
+          <li><a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a></li>
+          <li>Neu Darchau</li>
         </ul>
       </div>
     </div>
-    <div class="ft-bot">
+    <div class="fo-bot">
       <span>© {year} Mango Studio</span>
       <span><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
     </div>

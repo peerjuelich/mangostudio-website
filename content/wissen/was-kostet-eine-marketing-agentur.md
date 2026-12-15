@@ -1,10 +1,11 @@
 ---
 name: Was kostet eine Marketing-Agentur im Monat?
 slug: was-kostet-eine-marketing-agentur
-category: Preise & Agenturwahl
+cover_words: Agentur | Kosten
+category: Websites und Werbung
 seo_title: Was kostet eine Marketing-Agentur im Monat?
-meta_description: Laufende Betreuung kostete bei 25 deutschen Agenturen 249 bis 4.000 € im Monat, im Median 1.500 €. So rechnen Sie Angebote um und prüfen den Vertrag.
-answer: Für die laufende monatliche Betreuung veröffentlichten deutsche Marketing-Agenturen laut dem Preisvergleich von Mango Studio (25 Agenturen, 19.10.2026) Preise von 249 € bis 4.000 €, im Median 1.500 € im Monat, die Betreuung von Werbeanzeigen kostete 490 € bis 1.500 € im Monat. Werbebudget, Software und Umsatzsteuer kommen je nach Angebot hinzu. Vergleichbar werden Angebote erst, wenn Sie das Monatshonorar durch den Stundensatz teilen und die enthaltenen Leistungen nebeneinanderlegen.
+meta_description: So rechnen Sie Angebote um und prüfen den Vertrag.
+answer: Werbebudget, Software und Umsatzsteuer kommen je nach Angebot hinzu. Vergleichbar werden Angebote erst, wenn Sie das Monatshonorar durch den Stundensatz teilen und die enthaltenen Leistungen nebeneinanderlegen.
 answer_word: kostet
 reading_time: 13
 offer_page: /preise
@@ -12,43 +13,20 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Eine Marketing-Agentur berechnet für laufende Arbeit meist einen festen Monatsbetrag. Im <strong>Preisvergleich von Mango Studio</strong> mit 25 deutschen Agenturen vom 19.10.2026 reichten die veröffentlichten Monatshonorare für die laufende Betreuung von 249 € bis 4.000 €, der Median lag bei 1.500 €. Der Median ist der mittlere Wert: Die Hälfte der Preise liegt darunter, die andere Hälfte darüber. Dieser Leitfaden zeigt, wie Sie ein Angebot in Stunden und Leistungen umrechnen und welche Vertragspunkte Sie prüfen.</p>
-<table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
-<tr><td>Was kostet die laufende Betreuung?</td><td>249 € bis 4.000 € im Monat, im Median 1.500 € (Preisvergleich vom 19.10.2026)</td></tr>
-<tr><td>Was kostet die Betreuung von Werbeanzeigen?</td><td>490 € bis 1.500 € im Monat, im Median 710 € (Preisvergleich vom 19.10.2026), das Werbebudget prüfen Sie getrennt</td></tr>
-<tr><td>Wie mache ich Angebote vergleichbar?</td><td>Monatshonorar geteilt durch Stundensatz ergibt die Stunden pro Monat, dazu kommt die Liste der Leistungen</td></tr>
-<tr><td>Was kommt zum Honorar hinzu?</td><td>Werbebudget, Software, 19 % Umsatzsteuer bei Nettopreisen (§ 12 Abs. 1 UStG, Stand Dezember 2026) und unter Umständen die Künstlersozialabgabe</td></tr>
-<tr><td>Was prüfe ich im Vertrag?</td><td>Laufzeit, Kündigungsfrist, Verlängerung, Inhaber der Konten, Nutzungsrechte, Berichte und Mehrarbeit</td></tr>
-<tr><td>Schützen mich die Verbraucherregeln zur Laufzeit?</td><td>Nicht, wenn Sie als Unternehmer abschließen: § 309 BGB gilt laut § 310 Abs. 1 BGB nicht für Geschäftsbedingungen gegenüber Unternehmern (Stand Dezember 2026)</td></tr>
-</tbody></table>
+<p>Eine Marketing-Agentur berechnet für laufende Arbeit meist einen festen Monatsbetrag. Dieser Leitfaden zeigt, wie Sie ein Angebot in Stunden und Leistungen umrechnen und welche Vertragspunkte Sie prüfen.</p>
 
-<h2>Welche Preise veröffentlichen Marketing-Agenturen in Deutschland?</h2>
-<p>Der Preisvergleich vom 19.10.2026 hat die veröffentlichten Preise von 25 deutschen Agenturen für vier typische Angebote ausgewertet. Die folgende Tabelle zeigt für jedes Angebot den niedrigsten Preis, den Median und den höchsten Preis laut dem Preisvergleich vom 19.10.2026.</p>
-<table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
-<tr><td>Analyse (Audit)</td><td>500 €</td><td>2.500 €</td><td>3.990 €</td></tr>
-<tr><td>Einmalige Umsetzung</td><td>1.499 €</td><td>2.900 €</td><td>5.000 €</td></tr>
-<tr><td>Monatliche Betreuung (Retainer)</td><td>249 €</td><td>1.500 €</td><td>4.000 €</td></tr>
-<tr><td>Betreuung von Werbeanzeigen pro Monat</td><td>490 €</td><td>710 €</td><td>1.500 €</td></tr>
-</tbody></table>
-<p>Die vier Angebote stehen für unterschiedliche Arten von Arbeit. Ein Audit ist eine Analyse des Ist-Zustands, etwa von Website, Google-Einträgen und Werbekonten, mit einer Liste der nötigen Arbeiten. Die einmalige Umsetzung erledigt diese Arbeiten in einem abgeschlossenen Auftrag. Ein Retainer ist ein festes Monatshonorar für laufende Arbeit, das Sie jeden Monat zahlen, unabhängig davon, welche Aufgaben gerade anstehen.</p>
-<p>Viele Agenturen nennen überhaupt keinen Preis. Laut dem Preisvergleich vom 19.10.2026 veröffentlichten 10 der 25 untersuchten Agenturen keinen Preis, die Spannen in der Tabelle stammen also von den Agenturen, die ihre Preise offenlegen.</p>
 
 <h2>Warum lassen sich Monatspreise von Agenturen so schwer vergleichen?</h2>
-<p>Ein Monatspreis beschreibt noch keine Leistung. Zwei Agenturen können beide 1.500 € im Monat verlangen, so viel wie der Median der monatlichen Betreuung im Preisvergleich vom 19.10.2026, und dafür sehr unterschiedlich viel Arbeitszeit einsetzen.</p>
+<p>Ein Monatspreis beschreibt noch keine Leistung.</p>
 <p>Der Begriff Marketing deckt außerdem verschiedene Arbeiten ab: Eine Agentur meint mit monatlicher Betreuung die Pflege von Werbeanzeigen, eine andere die Arbeit an Website und <a href="/glossar/seo">SEO</a>, eine dritte Beiträge für soziale Netzwerke. SEO steht für Suchmaschinenoptimierung, also die Arbeit an einer Website, damit Google sie findet, versteht und in den Ergebnissen zeigt.</p>
 <p>Damit ein Agenturangebot vergleichbar wird, brauchen Sie von jeder Agentur zwei Angaben: den Stundensatz und die Stunden oder Leistungen, die im Monatsbetrag enthalten sind. Mit diesen beiden Angaben lässt sich jedes Monatshonorar in Arbeitsstunden übersetzen, auch wenn eine Agentur pauschal und eine andere nach Stunden abrechnet.</p>
 
 <h2>Wie rechne ich ein Monatshonorar in Stunden und Leistungen um?</h2>
 <p>Die Umrechnung eines Monatshonorars braucht nur eine Division. Die Formel lautet: <strong>Monatshonorar netto geteilt durch Stundensatz netto ergibt die Arbeitsstunden pro Monat</strong>.</p>
 <p>Nennt eine Agentur statt des Stundensatzes nur die Stunden, die im Monatsbetrag stecken, drehen Sie die Rechnung um: <strong>Monatshonorar netto geteilt durch enthaltene Stunden ergibt den Stundensatz netto</strong>. So sehen Sie, welchen Stundensatz ein Pauschalpreis in Wahrheit bedeutet.</p>
-<p>Das folgende Rechenbeispiel zeigt die Methode. Der Monatsbetrag ist der Median der monatlichen Betreuung aus dem Preisvergleich vom 19.10.2026, der Stundensatz von 100 € ist <strong>angenommen</strong> und dient nur der Rechnung, er ist kein Marktwert.</p>
-<table><thead><tr><th>Rechenschritt</th><th>Wert im Beispiel</th><th>Herkunft</th></tr></thead><tbody>
-<tr><td>Monatshonorar netto</td><td>1.500 €</td><td>Median der monatlichen Betreuung, Preisvergleich vom 19.10.2026</td></tr>
-<tr><td>Stundensatz netto</td><td>100 € (angenommen)</td><td>Beispielwert, keine Marktdaten</td></tr>
-<tr><td>Arbeitsstunden pro Monat</td><td>15 Stunden</td><td>1.500 € geteilt durch 100 €</td></tr>
-<tr><td>Arbeitsstunden pro Woche</td><td>rund 3,5 Stunden</td><td>15 Stunden geteilt durch 4,33 Wochen (52 Wochen geteilt durch 12 Monate)</td></tr>
-</tbody></table>
-<p>Ein anderer Stundensatz verändert das Ergebnis deutlich. Mit einem angenommenen Stundensatz von 150 € ergäben dieselben 1.500 €, der Median aus dem Preisvergleich vom 19.10.2026, nur 10 Stunden Arbeit im Monat. Sie sollten deshalb vor der Unterschrift wissen, wie viele Stunden Sie für Ihr Geld bekommen.</p>
+<p>Das folgende Rechenbeispiel zeigt die Methode.</p>
+
+<p>Ein anderer Stundensatz verändert das Ergebnis deutlich. Sie sollten deshalb vor der Unterschrift wissen, wie viele Stunden Sie für Ihr Geld bekommen.</p>
 <p>Stunden sind nur die halbe Antwort, deshalb gehört zu jedem Agenturangebot eine Liste der Leistungen, die in einem Monat fertig werden. Bitten Sie die Agentur, die Stunden auf diese Leistungen aufzuteilen, auch auf Abstimmung und Berichte.</p>
 <p>Leistungen lassen sich am besten als prüfbare Ergebnisse formulieren. Statt „Pflege der Website“ steht im Angebot dann zum Beispiel „zwei überarbeitete Leistungsseiten pro Monat“, und statt „SEO-Betreuung“ steht dort „monatlicher Bericht mit Klicks aus der Google-Suche“.</p>
 <p>Ein Agenturangebot mit weniger Stunden kann das bessere sein, wenn es genau die Arbeiten enthält, die Ihr Unternehmen braucht. Vergleichen Sie deshalb zuerst die Ergebnisse und danach den Preis pro Stunde.</p>
@@ -64,7 +42,7 @@ written_on: 15.12.2026
 <p>Das Werbebudget ist das Geld, das an die Werbeplattform für Klicks oder Einblendungen geht, und es gehört nicht zum Honorar der Agentur. Ein Beispiel für die getrennte Angabe ist die Preisliste von Mango Studio vom Dezember 2026, die für Google Ads ab 490 € im Monat plus Werbebudget nennt. Fehlt diese Trennung in einem Angebot, fragen Sie nach, ob das Werbebudget im Preis steckt oder zusätzlich anfällt.</p>
 <p>Läuft das Werbebudget über die Agentur, lassen Sie sich jeden Monat die Rechnungen der Plattform oder einen Auszug aus dem Werbekonto zeigen. So sehen Sie, wie viel Geld an die Plattform ging und wie viel bei der Agentur blieb.</p>
 <p>Software meint die Programme, mit denen eine Agentur arbeitet, etwa für die Auswertung von Suchbegriffen oder für Newsletter. Das Angebot sollte sagen, ob diese Kosten im Honorar stecken oder zusätzlich berechnet werden.</p>
-<p>Auf ein Nettohonorar kommt die Umsatzsteuer. Der Regelsatz beträgt laut § 12 Abs. 1 UStG (Stand Dezember 2026) 19 %, aus einem Nettopreis von 1.500 €, dem Median der monatlichen Betreuung im Preisvergleich vom 19.10.2026, werden damit 1.785 € brutto. Ob die Umsatzsteuer für Ihr Unternehmen ein durchlaufender Posten ist, weil Sie sie als Vorsteuer abziehen können, klärt Ihre Steuerberatung.</p>
+<p>Auf ein Nettohonorar kommt die Umsatzsteuer. Ob die Umsatzsteuer für Ihr Unternehmen ein durchlaufender Posten ist, weil Sie sie als Vorsteuer abziehen können, klärt Ihre Steuerberatung.</p>
 <p>Ein weiterer möglicher Posten ist die Künstlersozialabgabe. Laut § 24 Abs. 2 des Künstlersozialversicherungsgesetzes (Stand Dezember 2026) müssen Unternehmen, die für ihr eigenes Unternehmen Werbung oder Öffentlichkeitsarbeit betreiben und dafür selbständige Künstler oder Publizisten beauftragen, die Abgabe zahlen, wenn die Entgelte dafür in einem Kalenderjahr 1.000 € übersteigen. Der Abgabesatz beträgt laut der Künstlersozialabgabe-Verordnung 2026 im Jahr 2026 4,9 % der Entgelte.</p>
 <p>Für das Jahr 2027 hat das Bundesministerium für Arbeit und Soziales in einer Pressemitteilung vom 3. Juli 2026 einen Abgabesatz von 5,0 % angekündigt, die Verordnung dazu war zu diesem Zeitpunkt noch in der Abstimmung.</p>
 <p>Ob die Künstlersozialabgabe anfällt, hängt von der Rechtsform des Auftragnehmers ab. Laut der Handlungshilfe Eigenwerbung der Künstlersozialkasse (Stand Dezember 2025) sind Zahlungen an juristische Personen wie eine GmbH oder AG sowie an eine KG oder OHG nicht abgabepflichtig, während Aufträge an selbständige Einzelpersonen wie Webdesigner oder Grafikdesigner darunter fallen können. Fragen Sie deshalb bei einer kleinen Agentur oder einem Freelancer nach der Rechtsform.</p>
@@ -106,27 +84,27 @@ written_on: 15.12.2026
 
 <h2>Brauche ich eine monatliche Betreuung oder reicht ein einzelner Auftrag?</h2>
 <p>Ein Monatshonorar passt vor allem zu Arbeit, die jeden Monat anfällt, etwa die laufende Pflege von Werbeanzeigen, regelmäßige Inhalte oder die Beobachtung von Zahlen. Arbeit mit einem klaren Ende, etwa eine Analyse oder eine neue Website, lässt sich dagegen oft als Einzelauftrag zu einem Festpreis vergeben.</p>
-<p>Die Medianwerte im Preisvergleich vom 19.10.2026 zeigen den Unterschied: Eine Analyse kostete im Median 2.500 €, eine einmalige Umsetzung im Median 2.900 € und die monatliche Betreuung im Median 1.500 € im Monat. Nach zwei Monaten Betreuung zum Median hätten Sie laut diesen Werten bereits mehr gezahlt als für eine einmalige Umsetzung zum Median.</p>
+
 <p>Ein möglicher Weg ist, mit einer Analyse zu beginnen und erst danach zu entscheiden, welche Arbeiten laufend nötig sind. Ob sich eine Agentur für Ihren Betrieb überhaupt rechnet, behandelt der Beitrag <a href="/wissen/lohnt-sich-marketing-agentur">Lohnt sich eine Marketing-Agentur?</a></p>
 <p>Für die Arbeit an der Sichtbarkeit in KI-Antworten wie ChatGPT gilt dieselbe Rechenmethode. <a href="/glossar/geo">GEO</a> steht für Generative Engine Optimization, also die Optimierung für Antworten von KI-Systemen, und was diese Arbeit kostet, erklärt der Beitrag <a href="/wissen/was-kostet-geo-optimierung">Was kostet GEO-Optimierung?</a></p>
 
 <h2>Häufige Fragen</h2>
 <h3>Ist eine Agentur für 249 € im Monat eine gute Wahl?</h3>
-<p>Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Der niedrigste veröffentlichte Monatspreis für laufende Betreuung lag im Preisvergleich vom 19.10.2026 bei 249 €, bei einem angenommenen Stundensatz von 100 € wären das knapp 2,5 Stunden Arbeit im Monat. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.</p>
+<p>Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.</p>
 <h3>Sind Agenturpreise netto oder brutto angegeben?</h3>
 <p>Das muss im Angebot eindeutig stehen. Bei einem Nettopreis kommt laut § 12 Absatz 1 UStG (Stand Dezember 2026) die Umsatzsteuer von 19 % hinzu. Fragen Sie im Zweifel nach, bevor Sie mehrere Angebote vergleichen.</p>
 <h3>Kann ich einen Agenturvertrag vorzeitig kündigen?</h3>
 <p>Das hängt vor allem davon ab, was im Vertrag steht, denn die Verbraucherregeln zu Laufzeit und Kündigung in § 309 Nummer 9 BGB gelten laut § 310 Absatz 1 BGB (Stand Dezember 2026) nicht für Geschäftsbedingungen gegenüber Unternehmern. Achten Sie deshalb vor der Unterschrift auf Mindestlaufzeit, Kündigungsfrist und automatische Verlängerung. Bei Streit über eine bestimmte Klausel hilft eine anwaltliche Beratung.</p>
 <h3>Gehört das Werbebudget zum Preis der Agentur?</h3>
-<p>Das Werbebudget geht an die Werbeplattform und ist vom Honorar der Agentur zu trennen. Ob ein Angebot das Werbebudget enthält, muss im Angebot stehen. Die Betreuung von Werbeanzeigen kostete im Preisvergleich vom 19.10.2026 zwischen 490 € und 1.500 € im Monat, und das Werbebudget rechnen Sie für Ihren Vergleich gesondert dazu.</p>
+<p>Das Werbebudget geht an die Werbeplattform und ist vom Honorar der Agentur zu trennen. Ob ein Angebot das Werbebudget enthält, muss im Angebot stehen.</p>
 <h3>Was passiert mit meinen Konten, wenn ich die Agentur wechsle?</h3>
 <p>Wenn Ihr Unternehmen selbst Admin des Google-Ads-Kontos und Inhaber des Google-Unternehmensprofils ist, entziehen Sie der bisherigen Agentur den Zugang selbst. Laut Google (Stand Dezember 2026) können in Google Ads nur Admins Zugriffe vergeben und ändern, und beim Unternehmensprofil können nur Inhaber andere Nutzer entfernen. Liegen die Konten bei der Agentur, brauchen Sie deren Mitwirkung, deshalb gehört die Übergabe aller Zugänge in den Vertrag.</p>
 <p>Mango Studio nennt seine Preise für Analyse, Umsetzung, monatliche Betreuung und Google Ads netto und für jeden einsehbar auf der Seite <a href="/preise">Preise</a>, damit Sie diese Angebote mit der Methode aus diesem Leitfaden neben andere Angebote legen und selbst nachrechnen können.</p>
 
 ---SOURCES---
 <ul>
-<li>Preisvergleich von Mango Studio, 25 deutsche Agenturen, 19.10.2026</li>
-<li>Preise von Mango Studio, Stand Dezember 2026, /preise</li>
+
+
 <li>Bürgerliches Gesetzbuch (BGB), § 307 Inhaltskontrolle, https://www.gesetze-im-internet.de/bgb/__307.html, geprüft am 15.12.2026</li>
 <li>Bürgerliches Gesetzbuch (BGB), § 309 Klauselverbote ohne Wertungsmöglichkeit, https://www.gesetze-im-internet.de/bgb/__309.html, geprüft am 15.12.2026</li>
 <li>Bürgerliches Gesetzbuch (BGB), § 310 Anwendungsbereich, https://www.gesetze-im-internet.de/bgb/__310.html, geprüft am 15.12.2026</li>
@@ -139,15 +117,14 @@ written_on: 15.12.2026
 <li>Google Ads Help: About access levels in your Google Ads account, https://support.google.com/google-ads/answer/9978556?hl=en, geprüft am 15.12.2026</li>
 <li>Google Business Profile Help: Manage your Business Profile owners &amp; managers, https://support.google.com/business/answer/3403100?hl=en, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Ist eine Agentur für 249 € im Monat eine gute Wahl?
-A: Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Der niedrigste veröffentlichte Monatspreis für laufende Betreuung lag im Preisvergleich vom 19.10.2026 bei 249 €, bei einem angenommenen Stundensatz von 100 € wären das knapp 2,5 Stunden Arbeit im Monat. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.
+A: Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.
 Q: Sind Agenturpreise netto oder brutto angegeben?
 A: Das muss im Angebot eindeutig stehen. Bei einem Nettopreis kommt laut § 12 Absatz 1 UStG (Stand Dezember 2026) die Umsatzsteuer von 19 % hinzu. Fragen Sie im Zweifel nach, bevor Sie mehrere Angebote vergleichen.
 Q: Kann ich einen Agenturvertrag vorzeitig kündigen?
 A: Das hängt vor allem davon ab, was im Vertrag steht, denn die Verbraucherregeln zu Laufzeit und Kündigung in § 309 Nummer 9 BGB gelten laut § 310 Absatz 1 BGB (Stand Dezember 2026) nicht für Geschäftsbedingungen gegenüber Unternehmern. Achten Sie deshalb vor der Unterschrift auf Mindestlaufzeit, Kündigungsfrist und automatische Verlängerung. Bei Streit über eine bestimmte Klausel hilft eine anwaltliche Beratung.
 Q: Gehört das Werbebudget zum Preis der Agentur?
-A: Das Werbebudget geht an die Werbeplattform und ist vom Honorar der Agentur zu trennen. Ob ein Angebot das Werbebudget enthält, muss im Angebot stehen. Die Betreuung von Werbeanzeigen kostete im Preisvergleich vom 19.10.2026 zwischen 490 € und 1.500 € im Monat, und das Werbebudget rechnen Sie für Ihren Vergleich gesondert dazu.
+A: Das Werbebudget geht an die Werbeplattform und ist vom Honorar der Agentur zu trennen. Ob ein Angebot das Werbebudget enthält, muss im Angebot stehen.
 Q: Was passiert mit meinen Konten, wenn ich die Agentur wechsle?
 A: Wenn Ihr Unternehmen selbst Admin des Google-Ads-Kontos und Inhaber des Google-Unternehmensprofils ist, entziehen Sie der bisherigen Agentur den Zugang selbst. Laut Google (Stand Dezember 2026) können in Google Ads nur Admins Zugriffe vergeben und ändern, und beim Unternehmensprofil können nur Inhaber andere Nutzer entfernen. Liegen die Konten bei der Agentur, brauchen Sie deren Mitwirkung, deshalb gehört die Übergabe aller Zugänge in den Vertrag.

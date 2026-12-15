@@ -1,0 +1,1670 @@
+[
+ {
+  "slug": "online-shops-und-marken",
+  "crumb": "Online-Shops und Marken",
+  "title": "Software, KI und Marketing für Online-Shops und Marken | Mango Studio",
+  "description": "Mango Studio baut KI-Kundenservice, Abo-Systeme, Dashboards und Marketing für Online-Shops und Marken, damit mehr Bestellungen im eigenen Shop ankommen.",
+  "h1": "Mehr Bestellungen im *eigenen* Shop.",
+  "lead": "Wir bauen die Software, die Abläufe und das Marketing, mit denen Ihr Shop wächst, ohne dass Ihr Team mehr arbeiten muss.",
+  "hero_cards": [
+   {
+    "t": "Bestellungen heute",
+    "b": "LIVE",
+    "rows": [
+     [
+      "Eigener Shop",
+      "68 %"
+     ],
+     [
+      "Marktplätze",
+      "32 %"
+     ],
+     [
+      "Kaffee-Abo, neue Abos",
+      "+ 9"
+     ]
+    ]
+   },
+   {
+    "t": "Kundenservice",
+    "b": "KI",
+    "chat": [
+     "Wann kommt meine Bestellung?",
+     "Ihr Paket ist unterwegs und kommt morgen. Hier ist die Sendungsnummer."
+    ]
+   },
+   {
+    "t": "Produktdaten",
+    "b": "GOOGLE",
+    "rows": [
+     [
+      "Produkte vollständig",
+      "✓ alle"
+     ],
+     [
+      "Abgelehnte Produkte",
+      "0"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Inhaber von Online-Shops und Marken",
+  "for_whom": [
+   "Sie verkaufen eigene Produkte über Shopify, WooCommerce oder Shopware",
+   "Ein großer Teil Ihres Umsatzes läuft über Amazon oder andere Marktplätze",
+   "Ihr Team verbringt zu viel Zeit mit Kundenanfragen, Listen und Daten"
+  ],
+  "heard_label": "Shop-Inhabern",
+  "heard": [
+   "Amazon nimmt uns bei jeder Bestellung einen Teil der Marge.",
+   "Sobald wir die Anzeigen pausieren, kommen keine Bestellungen mehr.",
+   "Die gleichen Fragen zur Lieferung beantworten wir jeden Tag von Hand.",
+   "Unsere Produktdaten sind in drei Systemen unterschiedlich.",
+   "Wir haben gute Bewertungen, aber im Shop sieht sie niemand.",
+   "ChatGPT empfiehlt unsere Konkurrenz, nicht uns."
+  ],
+  "build_label": "Was wir für Ihren Shop bauen",
+  "build": [
+   [
+    "KI-Kundenservice",
+    "Beantwortet Fragen zu Lieferung, Rückgabe und Produkten rund um die Uhr, im Shop und per WhatsApp.",
+    "Ihr Team bekommt nur noch die Fälle, die einen Menschen brauchen.",
+    "/leistungen/ki-rezeption"
+   ],
+   [
+    "Abo und Wiederkauf",
+    "Abos, Erinnerungen und Newsletter, die Kunden zurück in Ihren Shop holen.",
+    "Mehr Umsatz von Kunden, die Sie schon haben.",
+    "/leistungen/vertrieb-und-marketing"
+   ],
+   [
+    "Produktdaten an einem Ort",
+    "Shop, Google Shopping und Marktplätze zeigen überall dieselben, vollständigen Angaben.",
+    "Weniger abgelehnte Produkte, weniger Handarbeit.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Sichtbar in Google und ChatGPT",
+    "Ratgeber und Produktseiten, die Fragen Ihrer Kunden beantworten und empfohlen werden.",
+    "Bestellungen, die nicht vom Werbebudget abhängen.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "Google Ads und Shopping",
+    "Anzeigen für die Produkte mit der besten Marge, gemessen am Umsatz.",
+    "Jeder Euro Werbung zeigt, was er bringt.",
+    "/leistungen/google-ads"
+   ],
+   [
+    "Dashboard für Ihre Zahlen",
+    "Umsatz, Kanäle und Lagerbestand auf einen Blick, jeden Morgen aktuell.",
+    "Entscheidungen auf Grundlage von Zahlen, nicht von Bauchgefühl.",
+    "/leistungen/unternehmenssoftware"
+   ]
+  ],
+  "software": [
+   [
+    "Shopify, WooCommerce, Shopware",
+    "Shop und Kasse",
+    "Wir bauen direkt in Ihrem Shop",
+    "verbinden"
+   ],
+   [
+    "JTL, plentymarkets, Xentral",
+    "Warenwirtschaft",
+    "Produktdaten an einer Stelle pflegen",
+    "verbinden"
+   ],
+   [
+    "Helpdesk-Abos",
+    "Kundenanfragen",
+    "Eigener KI-Kundenservice statt Kosten pro Ticket",
+    "ersetzen"
+   ],
+   [
+    "Newsletter-Tools",
+    "E-Mails und Abos",
+    "Abläufe, die von selbst laufen",
+    "verbinden"
+   ],
+   [
+    "Google Merchant Center",
+    "Google Shopping",
+    "Vollständige Produktdaten",
+    "verbinden"
+   ]
+  ],
+  "work": [
+   {
+    "case": "juan-valdez-nz",
+    "built": "Shopify-Ausbau, Kaffee-Abo und Newsletter"
+   },
+   {
+    "case": "michaelshof-sammatz",
+    "built": "Online-Shop und Kassensystem für den Markt des Hofs",
+    "nogain": true
+   },
+   {
+    "case": "autorenexpress",
+    "built": "Seiten für jeden Anlass und ein Brief-Abo",
+    "gainText": "Für Geburtstage, Hochzeiten und andere Anlässe, auf denen Kunden direkt bestellen."
+   }
+  ],
+  "work_label": "Für Shops und Marken",
+  "faq": [
+   [
+    "Arbeiten Sie in unserem Shopsystem?",
+    "Ja. Wir arbeiten in Shopify, WooCommerce, Shopware und weiteren Systemen. Sie müssen nichts wechseln."
+   ],
+   [
+    "Was kostet ein KI-Kundenservice?",
+    "Das hängt davon ab, wie viele Anfragen Sie haben und welche Kanäle angebunden werden. Sie bekommen vor dem Start einen Festpreis."
+   ],
+   [
+    "Wie schnell ist der erste Teil fertig?",
+    "Ein erstes System, zum Beispiel der Kundenservice oder ein Dashboard, läuft meist nach wenigen Wochen."
+   ],
+   [
+    "Wir verkaufen gut über Amazon. Warum ein eigener Kanal?",
+    "Weil Ihnen die Kunden im eigenen Shop gehören. Sie können sie wieder anschreiben, ihnen Abos anbieten und zahlen keine Gebühr auf jede Bestellung."
+   ]
+  ],
+  "cta": "Bereit, Ihren Shop wachsen zu *lassen*?",
+  "logos": [
+   1,
+   6
+  ]
+ },
+ {
+  "slug": "immobilienmakler",
+  "crumb": "Immobilienmakler",
+  "title": "Software, KI und Marketing für Immobilienmakler | Mango Studio",
+  "description": "Mango Studio baut für Maklerbüros Websites, CRM-Anbindungen, KI-Rezeption und Sichtbarkeit in Google und ChatGPT, damit mehr Eigentümer direkt bei Ihnen anfragen.",
+  "h1": "Mehr Eigentümer, die *Sie* anrufen.",
+  "lead": "Wir bauen die Website, die Abläufe und die Sichtbarkeit, mit denen Eigentümer Ihr Büro finden, bevor ihr Objekt auf einem Portal steht.",
+  "hero_cards": [
+   {
+    "t": "Neue Eigentümer-Anfrage",
+    "b": "HEUTE",
+    "rows": [
+     [
+      "Einfamilienhaus",
+      "Bielefeld-Mitte"
+     ],
+     [
+      "Wunsch",
+      "Bewertung"
+     ],
+     [
+      "Im CRM angelegt",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "KI-Rezeption",
+    "b": "22:40",
+    "chat": [
+     "Was ist meine Wohnung wert?",
+     "Gern machen wir eine kostenlose Bewertung. Passt Ihnen Donnerstag um 17 Uhr?"
+    ]
+   },
+   {
+    "t": "Stadtteilseiten",
+    "b": "ONLINE",
+    "rows": [
+     [
+      "Seiten für Ihre Stadtteile",
+      "30"
+     ],
+     [
+      "Verkaufte Objekte als Referenz",
+      "✓"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Inhaber von Maklerbüros",
+  "for_whom": [
+   "Sie wollen mehr Aufträge von Eigentümern und weniger Abhängigkeit von Käuferportalen",
+   "Sie zahlen viel für Portale und stehen dort trotzdem nicht oben",
+   "Anfragen kommen abends und am Wochenende, wenn niemand im Büro ist"
+  ],
+  "heard_label": "Maklern",
+  "heard": [
+   "Auf den Portalen steht oben, wer am meisten zahlt.",
+   "Käufer finden wir. Eigentümer sind das Problem.",
+   "Unsere Website zeigt Objekte, aber nichts über uns.",
+   "Abends ruft ein Eigentümer an, und am nächsten Morgen hat er schon einen anderen Makler.",
+   "Jede Anfrage tippen wir von Hand ins CRM.",
+   "Wenn man ChatGPT nach einem Makler in unserer Stadt fragt, nennt es andere."
+  ],
+  "build_label": "Was wir für Ihr Maklerbüro bauen",
+  "build": [
+   [
+    "Website, die Eigentümer überzeugt",
+    "Ihr Büro, Ihre Erfolge und Ihre Stadtteile, so gezeigt, dass Eigentümer Ihnen vertrauen.",
+    "Mehr Bewertungsanfragen über die Website.",
+    "/leistungen/websites"
+   ],
+   [
+    "Seiten für jeden Stadtteil",
+    "Für jeden Stadtteil eine Seite mit Preisen, Lage und Ihren verkauften Objekten.",
+    "Gefunden, wenn Eigentümer in ihrem Viertel suchen.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "KI-Rezeption",
+    "Beantwortet Anrufe und WhatsApp rund um die Uhr und vereinbart Bewertungstermine.",
+    "Kein Eigentümer landet mehr bei der Konkurrenz, weil niemand abgehoben hat.",
+    "/leistungen/ki-rezeption"
+   ],
+   [
+    "Anfragen direkt ins CRM",
+    "Website, Telefon und WhatsApp schreiben direkt in onOffice, FLOWFACT oder Propstack.",
+    "Keine Abtipparbeit, kein vergessener Kontakt.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Sichtbar in Google und ChatGPT",
+    "Google-Profil, Bewertungen und Inhalte, mit denen Sie empfohlen werden.",
+    "Ihr Büro wird genannt, wenn Eigentümer fragen.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "Lead-Radar für Eigentümer",
+    "Meldet Ihnen Signale, dass in Ihrem Gebiet bald verkauft wird.",
+    "Sie sprechen Eigentümer an, bevor es andere tun.",
+    "/leistungen/lead-radare"
+   ]
+  ],
+  "software": [
+   [
+    "onOffice, FLOWFACT, Propstack",
+    "Kontakte, Objekte, Exposés",
+    "Anfragen landen direkt als Kontakt",
+    "verbinden"
+   ],
+   [
+    "Justimmo, CASAONE",
+    "Maklersoftware in Österreich und der Schweiz",
+    "Gleiche Anbindung für Büros in Österreich und der Schweiz",
+    "verbinden"
+   ],
+   [
+    "ImmoScout24, Immowelt",
+    "Portale",
+    "Eigener Weg zu Eigentümern daneben",
+    "verbinden"
+   ],
+   [
+    "Telefon und Anrufbeantworter",
+    "Erreichbarkeit",
+    "KI-Rezeption rund um die Uhr",
+    "ersetzen"
+   ],
+   [
+    "Google-Unternehmensprofil",
+    "Bewertungen und Suche",
+    "Vollständig und aktuell",
+    "verbinden"
+   ]
+  ],
+  "work": [
+   {
+    "case": "hanseherz-immobilien",
+    "built": "Seiten für 30 Hamburger Stadtteile"
+   },
+   {
+    "case": "fischer-geserich"
+   }
+  ],
+  "work_label": "Für Makler",
+  "faq": [
+   [
+    "Arbeiten Sie mit unserer Maklersoftware?",
+    "Ja. Wir verbinden Website und Anfragen mit onOffice, FLOWFACT, Propstack und weiteren Programmen."
+   ],
+   [
+    "Ersetzen Sie die Portale?",
+    "Nein. Portale bringen Käufer. Wir bauen daneben einen eigenen Weg zu Eigentümern, der Ihnen gehört."
+   ],
+   [
+    "Können Sie garantieren, dass ChatGPT uns empfiehlt?",
+    "Nein, das kann niemand seriös. Wir verbessern alles, was diese Empfehlung beeinflusst, und zeigen Ihnen, was sich verändert."
+   ],
+   [
+    "Wie schnell ist eine neue Website fertig?",
+    "Meist nach wenigen Wochen. Den Zeitplan kennen Sie vor dem Start."
+   ]
+  ],
+  "cta": "Mehr Eigentümer, die bei Ihnen *anfragen*.",
+  "logos": [
+   2,
+   3,
+   7
+  ]
+ },
+ {
+  "slug": "aerzte-und-praxen",
+  "crumb": "Ärzte und Praxen",
+  "title": "Software, KI und Website für Arztpraxen und Zahnarztpraxen | Mango Studio",
+  "description": "Mango Studio baut für Praxen KI-Rezeption, Online-Terminbuchung, Websites und Abläufe, die das Praxisteam am Telefon und im Büro entlasten.",
+  "h1": "Weniger Telefon, mehr Zeit für *Patienten*.",
+  "lead": "Wir bauen die Rezeption, die Abläufe und die Website, mit denen Ihre Praxis erreichbar ist, ohne dass Ihr Team den ganzen Tag telefoniert.",
+  "hero_cards": [
+   {
+    "t": "KI-Rezeption",
+    "b": "07:52",
+    "chat": [
+     "Kann ich heute noch einen Termin bekommen?",
+     "Heute ist leider alles belegt. Morgen um 8:30 Uhr ist frei. Soll ich ihn für Sie eintragen?"
+    ]
+   },
+   {
+    "t": "Anrufe heute",
+    "b": "LIVE",
+    "rows": [
+     [
+      "Beantwortet",
+      "41"
+     ],
+     [
+      "An das Team weitergegeben",
+      "6"
+     ]
+    ]
+   },
+   {
+    "t": "Rezept-Anfragen",
+    "b": "NEU",
+    "rows": [
+     [
+      "Eingegangen",
+      "12"
+     ],
+     [
+      "Für die Ärztin vorbereitet",
+      "✓"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Inhaber von Arzt- und Zahnarztpraxen",
+  "for_whom": [
+   "Ihr Praxistelefon ist morgens dauerbesetzt",
+   "Ihr Team verbringt mehr Zeit mit Verwaltung als mit Patienten",
+   "Sie suchen neue Patienten für bestimmte Behandlungen"
+  ],
+  "heard_label": "Praxisinhabern",
+  "heard": [
+   "Morgens kommt niemand durch, und die Patienten beschweren sich.",
+   "Die Hälfte der Anrufe sind Fragen nach Öffnungszeiten und Rezepten.",
+   "Wir finden kaum noch Personal für die Anmeldung.",
+   "Unser Google-Profil zeigt alte Sprechzeiten.",
+   "Die Website ist von 2015.",
+   "Neue Patienten finden uns nicht für die Behandlungen, die wir anbieten wollen."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "KI-Rezeption für die Praxis",
+    "Beantwortet Anrufe, nimmt Terminwünsche und Rezeptanfragen auf und leitet Dringendes an Ihr Team weiter.",
+    "Ihr Telefon ist entlastet, Patienten kommen durch.",
+    "/leistungen/ki-rezeption"
+   ],
+   [
+    "Online-Termine",
+    "Termine buchen über Website und Google, verbunden mit Doctolib oder Ihrem Kalender.",
+    "Weniger Anrufe für Terminvergabe.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Rezept- und Überweisungsanfragen",
+    "Patienten stellen die Anfrage online, Ihr Team bekommt sie fertig vorbereitet.",
+    "Weniger Unterbrechungen am Tresen.",
+    "/leistungen/backoffice-automatisierung"
+   ],
+   [
+    "Website, die Behandlungen erklärt",
+    "Für jede Behandlung eine Seite: für wen sie passt, wie sie abläuft und was die Kasse übernimmt.",
+    "Patienten kommen gut informiert.",
+    "/leistungen/websites"
+   ],
+   [
+    "Google-Profil und Bewertungen",
+    "Richtige Sprechzeiten, vollständige Leistungen, mehr Bewertungen.",
+    "Besser gefunden bei der Suche nach einer Praxis in der Nähe.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "KI-Schulung für das Praxisteam",
+    "Ihr Team nutzt KI sicher für Briefe, Dokumentation und Organisation, ohne Patientendaten preiszugeben.",
+    "Mehr Zeit, weniger Risiko.",
+    "/leistungen/ki-schulung"
+   ]
+  ],
+  "software": [
+   [
+    "Doctolib",
+    "Online-Terminbuchung",
+    "Buchung auf Ihrer Website und bei Google",
+    "verbinden"
+   ],
+   [
+    "Praxisverwaltungssystem",
+    "Patientenakte und Abrechnung",
+    "Wir bauen außen herum, Ihre Akte bleibt, wo sie ist",
+    "verbinden"
+   ],
+   [
+    "jameda",
+    "Bewertungen und Profil",
+    "Gleiche Angaben wie überall",
+    "verbinden"
+   ],
+   [
+    "Telefonanlage und Ansage",
+    "Erreichbarkeit",
+    "KI-Rezeption statt Warteschleife",
+    "ersetzen"
+   ],
+   [
+    "Google-Unternehmensprofil",
+    "Suche in der Nähe",
+    "Sprechzeiten und Leistungen aktuell",
+    "verbinden"
+   ]
+  ],
+  "work": [
+   {
+    "example": "Wir starten mit der KI-Rezeption für Ihre häufigsten Anrufe. Nach wenigen Wochen beantwortet sie Fragen zu Sprechzeiten, Terminen und Rezepten, und Ihr Team bekommt nur noch, was einen Menschen braucht."
+   }
+  ],
+  "work_label": "Für Praxen",
+  "faq": [
+   [
+    "Ist das mit dem Datenschutz vereinbar?",
+    "Wir legen vor dem Start fest, welche Daten die Rezeption verarbeitet und wo sie gespeichert werden, und stimmen das mit Ihnen und Ihrem Datenschutzbeauftragten ab."
+   ],
+   [
+    "Arbeiten Sie mit Doctolib?",
+    "Ja. Wir binden Doctolib oder Ihr Terminsystem in Website und Google ein."
+   ],
+   [
+    "Darf eine Praxis überhaupt werben?",
+    "Ja, mit Regeln. Wir halten uns an das Heilmittelwerbegesetz und das Berufsrecht und schreiben sachlich und informativ."
+   ],
+   [
+    "Was kostet eine KI-Rezeption für die Praxis?",
+    "Sie bekommen vor dem Start einen Festpreis für die Einrichtung und einen festen Monatspreis für den Betrieb."
+   ]
+  ],
+  "cta": "Machen Sie Ihr Praxistelefon *frei*.",
+  "logos": []
+ },
+ {
+  "slug": "handwerk-und-werkstaetten",
+  "crumb": "Handwerk und Werkstätten",
+  "title": "Software, KI und Website für Handwerksbetriebe | Mango Studio",
+  "description": "Mango Studio baut für Handwerker und Werkstätten Angebots-Assistenten, Büro-Automatisierung, Websites und Anfragen, die direkt in Ihrer Handwerkersoftware ankommen.",
+  "h1": "Mehr Aufträge, weniger *Papierkram*.",
+  "lead": "Wir bauen die Werkzeuge, mit denen Angebote schneller rausgehen, Anfragen vollständig ankommen und abends nicht mehr das Büro wartet.",
+  "hero_cards": [
+   {
+    "t": "Angebot",
+    "b": "ENTWURF",
+    "rows": [
+     [
+      "Badsanierung, 8 m²",
+      "3 Preisstufen"
+     ],
+     [
+      "Bereit zur Prüfung",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "Neue Anfrage",
+    "b": "FOTO",
+    "rows": [
+     [
+      "Heizung tropft",
+      "Lüneburg"
+     ],
+     [
+      "Fotos und Adresse vollständig",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "Büro-Assistent",
+    "b": "KI",
+    "chat": [
+     "Leg den Auftrag Müller an, Fotos sind im Chat.",
+     "Erledigt. Termin für Dienstag vorgeschlagen."
+    ]
+   }
+  ],
+  "for_whom_label": "Inhaber von Handwerksbetrieben und Werkstätten",
+  "for_whom": [
+   "Ihr Betrieb ist ausgelastet, aber das Büro hinkt hinterher",
+   "Sie schreiben Angebote abends und am Wochenende",
+   "Sie bekommen die falschen Anfragen für die Aufträge, die Sie wollen"
+  ],
+  "heard_label": "Handwerkern",
+  "heard": [
+   "Angebote schreibe ich nach Feierabend.",
+   "Kunden schicken drei Fotos ohne Adresse und wollen sofort einen Preis.",
+   "Wir wollen Badsanierungen, angefragt werden Kleinreparaturen.",
+   "Für die Website bleibt einfach keine Zeit.",
+   "Rechnungen und Belege stapeln sich bis zum Monatsende.",
+   "Gute Leute zu finden ist schwerer als Aufträge."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "Angebots-Assistent",
+    "Schreibt Angebote in drei Preisstufen aus Ihren Positionen, fertig zur Prüfung.",
+    "Angebote gehen am selben Tag raus.",
+    "/leistungen/ki-software"
+   ],
+   [
+    "Anfragen mit allen Angaben",
+    "Formular und WhatsApp fragen Adresse, Fotos und Wunschtermin direkt ab.",
+    "Kein Nachtelefonieren mehr.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Büro-Assistent",
+    "Aufträge aus Fotos oder Sprachnachrichten anlegen, Belege ordnen, Unterlagen für die Steuerberatung vorbereiten.",
+    "Das Büro ist abends fertig.",
+    "/leistungen/backoffice-automatisierung"
+   ],
+   [
+    "Website für die Aufträge, die Sie wollen",
+    "Eine Seite pro Leistung mit Ablauf, Preisrahmen und Fotos Ihrer Arbeiten.",
+    "Mehr passende Anfragen.",
+    "/leistungen/websites"
+   ],
+   [
+    "Google-Profil und Bewertungen",
+    "Nach jedem Auftrag geht die Bitte um eine Bewertung raus.",
+    "Mehr Vertrauen in Ihrer Region.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "Seite für Bewerber",
+    "Eine Karriereseite, die zeigt, warum man bei Ihnen arbeiten will.",
+    "Mehr Bewerbungen.",
+    "/leistungen/websites"
+   ]
+  ],
+  "software": [
+   [
+    "HERO, plancraft, Craftnote",
+    "Angebote, Rechnungen, Baustellen",
+    "Anfragen landen dort, wo Sie Angebote schreiben",
+    "verbinden"
+   ],
+   [
+    "TAIFUN, pds, Label",
+    "Auftragsabwicklung für größere Betriebe",
+    "Formulare liefern alle Angaben für die Kalkulation",
+    "verbinden"
+   ],
+   [
+    "WhatsApp",
+    "Kundenkontakt",
+    "Anfragen mit Fotos und Adresse vollständig",
+    "verbinden"
+   ],
+   [
+    "Zettel und Tabellen",
+    "Planung und Belege",
+    "Büro-Assistent statt Abtippen",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "own": "Angebots-Assistent für Sanitär, Heizung und Elektro: schreibt Angebote in drei Preisstufen. Als Prototyp fertig, bereit für Ihren Betrieb.",
+    "t": "Wir haben gebaut"
+   }
+  ],
+  "work_label": "Für Handwerker",
+  "faq": [
+   [
+    "Funktioniert das mit unserer Handwerkersoftware?",
+    "In den meisten Fällen ja. Wir prüfen im ersten Gespräch, wie wir Ihre Software anbinden."
+   ],
+   [
+    "Schickt der Assistent Angebote selbst raus?",
+    "Nein. Er bereitet vor, Sie prüfen und schicken ab."
+   ],
+   [
+    "Wir haben kaum Zeit. Wie viel Aufwand ist das für uns?",
+    "Wenig. Wir brauchen ein Gespräch und Ihre Unterlagen. Den Rest bauen wir."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Machen Sie Feierabend, wenn *Feierabend* ist.",
+  "logos": []
+ },
+ {
+  "slug": "steuerberater-und-kanzleien",
+  "crumb": "Steuerberater und Kanzleien",
+  "title": "Software, KI und Marketing für Steuerkanzleien | Mango Studio",
+  "description": "Mango Studio baut für Steuerkanzleien Mandantenportale, Beleg-Automatisierung, KI-Assistenten und Websites, die die passenden Mandanten bringen.",
+  "h1": "Mehr Zeit für *Beratung*, weniger für Belege.",
+  "lead": "Wir automatisieren, was Ihre Kanzlei jeden Monat Stunden kostet, und bringen Ihnen die Mandanten, die zu Ihnen passen.",
+  "hero_cards": [
+   {
+    "t": "Belege März",
+    "b": "AUTOMATISCH",
+    "rows": [
+     [
+      "Eingegangen",
+      "214"
+     ],
+     [
+      "Zugeordnet",
+      "208"
+     ],
+     [
+      "Rückfrage an Mandant",
+      "6"
+     ]
+    ]
+   },
+   {
+    "t": "Mandanten-Assistent",
+    "b": "KI",
+    "chat": [
+     "Welche Unterlagen brauchen Sie für meine Steuererklärung?",
+     "Hier ist Ihre persönliche Liste. Ich erinnere Sie im April."
+    ]
+   },
+   {
+    "t": "Fristen diese Woche",
+    "b": "3",
+    "rows": [
+     [
+      "Umsatzsteuer",
+      "Mandant Weber"
+     ],
+     [
+      "Lohn",
+      "Mandant Koch"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Inhaber von Steuerkanzleien",
+  "for_whom": [
+   "Ihr Team jagt jeden Monat fehlenden Belegen hinterher",
+   "Sie finden kaum neue Mitarbeiter",
+   "Sie wollen mehr Unternehmer als Mandanten, weniger Einzelerklärungen"
+  ],
+  "heard_label": "Kanzleiinhabern",
+  "heard": [
+   "Die Hälfte der Zeit geht für Belege drauf, die nicht da sind.",
+   "Wir nehmen kaum noch neue Mandanten an, weil das Personal fehlt.",
+   "Mandanten rufen an, um zu fragen, was sie schicken sollen.",
+   "Unsere Website sieht aus wie jede andere Kanzlei-Website.",
+   "Es fragen die falschen Mandanten an.",
+   "Wir wissen, dass KI helfen kann, aber nicht, was erlaubt ist."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "Beleg-Automatisierung",
+    "Belege werden erkannt, zugeordnet und fehlende automatisch beim Mandanten angefragt.",
+    "Weniger Nachlaufen.",
+    "/leistungen/backoffice-automatisierung"
+   ],
+   [
+    "Mandanten-Assistent",
+    "Beantwortet Standardfragen und schickt jedem Mandanten seine Unterlagenliste.",
+    "Weniger Anrufe.",
+    "/leistungen/ki-software"
+   ],
+   [
+    "Fristen-Dashboard",
+    "Alle Fristen und offenen Punkte der Kanzlei auf einen Blick.",
+    "Nichts geht durch.",
+    "/leistungen/unternehmenssoftware"
+   ],
+   [
+    "Website für Ihre Wunschmandanten",
+    "Inhalte für Unternehmer und Freiberufler, die zeigen, wofür Ihre Kanzlei steht.",
+    "Passendere Anfragen.",
+    "/leistungen/websites"
+   ],
+   [
+    "KI-Schulung für das Kanzleiteam",
+    "Sicherer Umgang mit KI, mit klaren Regeln zu Verschwiegenheit und Datenschutz.",
+    "KI nutzen, ohne Risiko.",
+    "/leistungen/ki-schulung"
+   ],
+   [
+    "Karriereseite",
+    "Zeigt Bewerbern, warum Ihre Kanzlei ein guter Arbeitsplatz ist.",
+    "Mehr Bewerbungen.",
+    "/leistungen/websites"
+   ]
+  ],
+  "software": [
+   [
+    "DATEV, ADDISON, Agenda",
+    "Rechnungswesen und Lohn",
+    "Wir bauen um Ihre Kanzleisoftware herum",
+    "verbinden"
+   ],
+   [
+    "DATEV Unternehmen online, Mandantenportale",
+    "Belegaustausch",
+    "Automatische Erinnerungen an Mandanten",
+    "verbinden"
+   ],
+   [
+    "BMD, Abacus",
+    "Kanzleisoftware in Österreich und der Schweiz",
+    "Gleiche Vorgehensweise",
+    "verbinden"
+   ],
+   [
+    "E-Mail-Postfach",
+    "Mandantenfragen",
+    "Mandanten-Assistent für Standardfragen",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "example": "Wir starten mit der Beleg-Erinnerung. Mandanten bekommen ihre Liste automatisch, und Ihr Team sieht auf einen Blick, was fehlt."
+   }
+  ],
+  "work_label": "Für Kanzleien",
+  "faq": [
+   [
+    "Ist das mit der Verschwiegenheitspflicht vereinbar?",
+    "Wir legen vor dem Start fest, welche Daten verarbeitet werden und wo, und wählen Werkzeuge, die zu den Anforderungen einer Kanzlei passen."
+   ],
+   [
+    "Arbeiten Sie mit DATEV?",
+    "Ja. Wir bauen um DATEV und andere Kanzleisoftware herum, statt sie zu ersetzen."
+   ],
+   [
+    "Darf eine Kanzlei werben?",
+    "Ja, sachlich und informativ. Wir halten uns an das Berufsrecht."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Geben Sie Ihrer Kanzlei *Zeit* zurück.",
+  "logos": []
+ },
+ {
+  "slug": "gastronomie-und-hotels",
+  "crumb": "Gastronomie und Hotels",
+  "title": "Software, KI und Marketing für Restaurants und Hotels | Mango Studio",
+  "description": "Mango Studio baut für Restaurants und Hotels KI-Rezeption, Direktbuchung, Bewertungsabläufe und Websites, damit mehr Gäste direkt bei Ihnen reservieren.",
+  "h1": "Mehr Gäste, die *direkt* buchen.",
+  "lead": "Wir bauen die Rezeption, die Buchungswege und die Sichtbarkeit, mit denen Gäste bei Ihnen reservieren statt über Portale.",
+  "hero_cards": [
+   {
+    "t": "Reservierung",
+    "b": "WHATSAPP",
+    "chat": [
+     "Haben Sie Samstag um 19 Uhr einen Tisch für vier?",
+     "Ja. Ich habe den Tisch für Sie reserviert. Bis Samstag!"
+    ]
+   },
+   {
+    "t": "Buchungen diese Woche",
+    "b": "LIVE",
+    "rows": [
+     [
+      "Direkt",
+      "64 %"
+     ],
+     [
+      "Portale",
+      "36 %"
+     ]
+    ]
+   },
+   {
+    "t": "Bewertungen",
+    "b": "NEU",
+    "rows": [
+     [
+      "Bitte nach dem Besuch gesendet",
+      "✓"
+     ],
+     [
+      "Neue Bewertungen",
+      "+ 11"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Gastronomen und Hoteliers",
+  "for_whom": [
+   "Portale verdienen an jeder Buchung mit",
+   "Das Telefon klingelt im Service, wenn niemand Zeit hat",
+   "Ihr Google-Profil zeigt alte Zeiten oder eine alte Karte"
+  ],
+  "heard_label": "Gastronomen und Hoteliers",
+  "heard": [
+   "Für jede Portalbuchung geben wir einen Teil des Zimmerpreises ab.",
+   "Im Service hat niemand Zeit, ans Telefon zu gehen.",
+   "Auf den Portalen vergleicht der Gast nur noch den Preis.",
+   "Die Speisekarte auf Google ist vom letzten Jahr.",
+   "Gute Gäste kommen einmal und dann nie wieder.",
+   "Wir bekommen zu wenige Bewertungen, obwohl die Gäste zufrieden sind."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "KI-Rezeption für Reservierungen",
+    "Nimmt Reservierungen per Telefon und WhatsApp an, auch wenn der Service voll ist.",
+    "Kein verpasster Tisch mehr.",
+    "/leistungen/ki-rezeption"
+   ],
+   [
+    "Direktbuchung auf Website und Google",
+    "Reservierung und Zimmerbuchung direkt bei Ihnen.",
+    "Weniger Provision an Portale.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Gäste-Newsletter",
+    "Gäste bekommen Einladungen zu Anlässen, Saison und Angeboten.",
+    "Mehr Stammgäste.",
+    "/leistungen/vertrieb-und-marketing"
+   ],
+   [
+    "Bewertungsablauf",
+    "Nach dem Besuch geht eine freundliche Bitte um eine Bewertung raus.",
+    "Mehr Bewertungen, bessere Sichtbarkeit.",
+    "/leistungen/backoffice-automatisierung"
+   ],
+   [
+    "Website mit Karte und Stimmung",
+    "Fotos, Speisekarte und Angebote, immer aktuell.",
+    "Gäste wissen, was sie erwartet.",
+    "/leistungen/websites"
+   ],
+   [
+    "Sichtbar in Google und ChatGPT",
+    "Gefunden, wenn Gäste nach einem Restaurant oder Hotel in Ihrer Gegend fragen.",
+    "Mehr neue Gäste.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ]
+  ],
+  "software": [
+   [
+    "gastronovi, resmio, OpenTable",
+    "Reservierungen",
+    "Reservierung auf Website und Google",
+    "verbinden"
+   ],
+   [
+    "orderbird",
+    "Kasse",
+    "Speisekarte und Preise überall gleich",
+    "verbinden"
+   ],
+   [
+    "Mews, CASABLANCA, DIRS21, SiteMinder",
+    "Hotelsoftware und Buchung",
+    "Direktbuchung auf Ihrer Website",
+    "verbinden"
+   ],
+   [
+    "Telefon im Service",
+    "Reservierungen",
+    "KI-Rezeption statt verpasster Anrufe",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "own": "Gastro Radar: findet Restaurants, Cafés und Bars, bevor sie eröffnen, für Lieferanten und Berater der Gastronomie.",
+    "t": "Wir haben gebaut"
+   },
+   {
+    "example": "Wir starten mit der KI-Rezeption für Reservierungen und dem Bewertungsablauf."
+   }
+  ],
+  "work_label": "Für Gastronomie und Hotels",
+  "faq": [
+   [
+    "Ersetzt das die Portale?",
+    "Nein. Portale bringen neue Gäste. Wir sorgen dafür, dass mehr Gäste danach direkt bei Ihnen buchen."
+   ],
+   [
+    "Spricht die Rezeption mehrere Sprachen?",
+    "Ja, Deutsch, Englisch und weitere Sprachen Ihrer Gäste."
+   ],
+   [
+    "Arbeiten Sie mit unserem Reservierungssystem?",
+    "In den meisten Fällen ja. Wir prüfen das im ersten Gespräch."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Mehr Gäste, die *wiederkommen*.",
+  "logos": []
+ },
+ {
+  "slug": "fitness-und-pilatesstudios",
+  "crumb": "Fitness und Studios",
+  "title": "Software, KI und Marketing für Fitness- und Pilatesstudios | Mango Studio",
+  "description": "Mango Studio baut für Fitness- und Pilatesstudios Probetrainings-Abläufe, KI-Rezeption, Websites und Sichtbarkeit, damit aus Interessenten Mitglieder werden.",
+  "h1": "Aus Probetrainings werden *Mitglieder*.",
+  "lead": "Wir bauen die Abläufe, die Website und die Sichtbarkeit, mit denen neue Kunden Ihr Studio finden, buchen und bleiben.",
+  "hero_cards": [
+   {
+    "t": "Probetraining",
+    "b": "GEBUCHT",
+    "rows": [
+     [
+      "Reformer Pilates",
+      "Do 18:00"
+     ],
+     [
+      "Erinnerung gesendet",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "Studio-Assistent",
+    "b": "KI",
+    "chat": [
+     "Gibt es Kurse für Anfänger?",
+     "Ja, jeden Dienstag und Donnerstag. Soll ich Ihnen ein Probetraining buchen?"
+    ]
+   },
+   {
+    "t": "Mitglieder",
+    "b": "MONAT",
+    "rows": [
+     [
+      "Neue Mitglieder",
+      "+ 14"
+     ],
+     [
+      "Nach Probetraining geblieben",
+      "✓"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Inhaber von Fitness-, Yoga- und Pilatesstudios",
+  "for_whom": [
+   "Interessenten fragen an und melden sich nie wieder",
+   "Ihr Kursplan steckt in der Buchungssoftware, Google sieht ihn nicht",
+   "Plattformen bringen Gäste, aber wenig Marge"
+  ],
+  "heard_label": "Studioinhabern",
+  "heard": [
+   "Viele kommen zum Probetraining und dann nie wieder.",
+   "Wir beantworten jeden Tag dieselben Fragen zu Preisen und Kursen.",
+   "Urban Sports Club füllt die Kurse, aber verdient wird wenig.",
+   "Die KI nennt Preise, die es bei uns gar nicht gibt.",
+   "Im Januar ist es voll, im Sommer leer.",
+   "Wir wissen nicht, woher unsere neuen Mitglieder kommen."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "Probetraining bis Mitgliedschaft",
+    "Erinnerungen, Nachfassen und ein Angebot zur richtigen Zeit.",
+    "Mehr Probetrainings werden zu Mitgliedschaften.",
+    "/leistungen/crm"
+   ],
+   [
+    "Studio-Assistent",
+    "Beantwortet Fragen zu Kursen, Preisen und Zeiten und bucht direkt.",
+    "Weniger Fragen am Tresen.",
+    "/leistungen/ki-rezeption"
+   ],
+   [
+    "Kursplan lesbar für Google und KI",
+    "Kurse, Zeiten und Preise als lesbare Seiten neben Ihrer Buchung.",
+    "Gefunden bei Suchen nach Ihrem Kursangebot.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "Website mit Buchung",
+    "Jede Kursseite führt direkt zur passenden Buchung.",
+    "Kürzerer Weg vom Interesse zur Buchung.",
+    "/leistungen/websites"
+   ],
+   [
+    "Kampagnen für ruhige Monate",
+    "Anzeigen und Newsletter für Sommer und Neustarts.",
+    "Gleichmäßiger gefüllte Kurse.",
+    "/leistungen/vertrieb-und-marketing"
+   ],
+   [
+    "Dashboard für Ihre Zahlen",
+    "Neue Mitglieder, Kündigungen und Quellen auf einen Blick.",
+    "Sie wissen, was wirkt.",
+    "/leistungen/unternehmenssoftware"
+   ]
+  ],
+  "software": [
+   [
+    "Eversports, bsport, Mindbody",
+    "Kursplan und Buchung",
+    "Jede Kursseite führt zur Buchung",
+    "verbinden"
+   ],
+   [
+    "Magicline, Virtuagym, SportsNow",
+    "Mitglieder und Verträge",
+    "Interessenten landen direkt im System",
+    "verbinden"
+   ],
+   [
+    "Urban Sports Club, ClassPass",
+    "Plattformen",
+    "Eigener Weg zu Mitgliedern daneben",
+    "verbinden"
+   ],
+   [
+    "Tabellen für Probetrainings",
+    "Nachfassen",
+    "Automatischer Ablauf",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "card": {
+     "client": "Calla REF",
+     "country": "Österreich",
+     "logo": "/m/6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg",
+     "panel": "sun",
+     "ui": {
+      "t": "Antworten",
+      "b": "3 SPRACHEN",
+      "rows": [
+       [
+        "Deutsch",
+        "",
+        1
+       ],
+       [
+        "Englisch",
+        "",
+        1
+       ],
+       [
+        "Rumänisch",
+        "",
+        1
+       ]
+      ]
+     },
+     "built": "Sichtbarkeit in Google und KI für ein Reformer-Pilates-Studio in Wien, auf Deutsch, Englisch und Rumänisch",
+     "chips": [
+      "Sichtbarkeit in Google und KI"
+     ]
+    }
+   }
+  ],
+  "work_label": "Für Studios",
+  "faq": [
+   [
+    "Arbeiten Sie mit Eversports oder Magicline?",
+    "Ja. Wir verbinden Website und Abläufe mit Ihrer Studiosoftware."
+   ],
+   [
+    "Ersetzt das Urban Sports Club?",
+    "Nein. Wir sorgen dafür, dass mehr Gäste von dort zu eigenen Mitgliedern werden."
+   ],
+   [
+    "Wie schnell sehen wir neue Mitglieder?",
+    "Der Ablauf für Probetrainings läuft meist nach wenigen Wochen. Wie viele Mitglieder daraus werden, sehen Sie im Dashboard."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Machen Sie aus Besuchern *Mitglieder*.",
+  "logos": [
+   8
+  ]
+ },
+ {
+  "slug": "logistik-und-b2b-dienstleister",
+  "crumb": "Logistik und B2B",
+  "title": "Software, KI und Vertrieb für Logistik und B2B-Dienstleister | Mango Studio",
+  "description": "Mango Studio baut für Speditionen und B2B-Dienstleister Lead-Radare, Angebotsrechner, CRM und Anfragen, die direkt in Ihrer Disposition ankommen.",
+  "h1": "Neue Kunden, *bevor* sie ausschreiben.",
+  "lead": "Wir bauen die Radare, Rechner und Abläufe, mit denen Ihr Vertrieb neue Kunden früh findet und Anfragen schneller beantwortet.",
+  "hero_cards": [
+   {
+    "t": "Lead-Radar",
+    "b": "HEUTE",
+    "rows": [
+     [
+      "Neues Lager eröffnet",
+      "Hamburg"
+     ],
+     [
+      "Standort erweitert",
+      "Bremen"
+     ],
+     [
+      "Neue Firma im Handelsregister",
+      "Hannover"
+     ]
+    ]
+   },
+   {
+    "t": "Anfrage",
+    "b": "VOLLSTÄNDIG",
+    "rows": [
+     [
+      "Express, 3 Paletten",
+      "Berlin → Wien"
+     ],
+     [
+      "Angebot vorbereitet",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "Vertrieb",
+    "b": "CRM",
+    "rows": [
+     [
+      "Offene Angebote",
+      "12"
+     ],
+     [
+      "Nachfassen heute",
+      "4"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Speditionen, Logistiker und B2B-Dienstleister",
+  "for_whom": [
+   "Ihr Geschäft hängt an wenigen großen Kunden",
+   "Aufträge kommen fast nur über Empfehlungen",
+   "Angebote dauern, weil Angaben fehlen"
+  ],
+  "heard_label": "Logistikern und Dienstleistern",
+  "heard": [
+   "Fällt ein großer Kunde weg, fehlt uns ein Viertel vom Umsatz.",
+   "Verlader fragen nur bei denen an, die sie schon kennen.",
+   "Über die Frachtenbörse entscheidet nur der Preis.",
+   "Anfragen kommen ohne Maße und Gewicht, und wir telefonieren hinterher.",
+   "Unser Vertrieb weiß nicht, wen er als Nächstes anrufen soll.",
+   "Angebote gehen raus, und dann hört man nichts mehr."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "Lead-Radar",
+    "Meldet neue Lager, Standorte und Firmen in Ihrer Region.",
+    "Ihr Vertrieb ruft als Erster an.",
+    "/leistungen/lead-radare"
+   ],
+   [
+    "Anfrageformular mit allen Angaben",
+    "Maße, Gewicht, Strecke und Termin werden direkt abgefragt.",
+    "Angebote am selben Tag.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Angebots-Rechner",
+    "Ein Rechner, der aus den Angaben einen Preisvorschlag macht.",
+    "Schnellere Angebote, weniger Rechnen.",
+    "/leistungen/ki-software"
+   ],
+   [
+    "CRM für Ihren Vertrieb",
+    "Jede Anfrage und jedes Angebot an einem Ort, mit Erinnerungen.",
+    "Mehr Angebote werden zu Aufträgen.",
+    "/leistungen/crm"
+   ],
+   [
+    "Website für Verlader",
+    "Leistungen, Strecken und Branchen klar erklärt.",
+    "Gefunden, wenn Verlader einen neuen Partner suchen.",
+    "/leistungen/websites"
+   ],
+   [
+    "Google Ads für Ihre Strecken",
+    "Anzeigen für die Leistungen mit der besten Marge.",
+    "Planbare Anfragen.",
+    "/leistungen/google-ads"
+   ]
+  ],
+  "software": [
+   [
+    "CarLo, WinSped, CargoSoft",
+    "Disposition und Abrechnung",
+    "Anfragen kommen mit allen Angaben an",
+    "verbinden"
+   ],
+   [
+    "TIMOCOM, Trans.eu",
+    "Frachtenbörsen",
+    "Eigener Weg zu Direktkunden daneben",
+    "verbinden"
+   ],
+   [
+    "Transporeon, Cargoclix",
+    "Ausschreibungen",
+    "Bleibt, wie es ist",
+    "verbinden"
+   ],
+   [
+    "Excel-Listen im Vertrieb",
+    "Kontakte und Angebote",
+    "CRM nach Maß",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "own": "Mango Radar: unser eigenes Radar findet jeden Tag Unternehmen in einer Region. Dasselbe Prinzip bauen wir für Ihren Vertrieb.",
+    "t": "Wir haben gebaut"
+   },
+   {
+    "case": "cargobolt"
+   }
+  ],
+  "work_label": "Für Logistik und B2B",
+  "faq": [
+   [
+    "Woher kommen die Daten des Radars?",
+    "Aus öffentlichen Quellen wie dem Handelsregister, Stellenanzeigen und Google Maps."
+   ],
+   [
+    "Arbeiten Sie mit unserer Speditionssoftware?",
+    "In den meisten Fällen ja. Wir prüfen das im ersten Gespräch."
+   ],
+   [
+    "Wir arbeiten nur B2B. Passt das?",
+    "Ja. Radare und CRM sind genau für den Vertrieb an Unternehmen gebaut."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Finden Sie Ihren nächsten *Großkunden*.",
+  "logos": [
+   5
+  ]
+ },
+ {
+  "slug": "versicherungs-und-finanzberater",
+  "crumb": "Versicherung und Finanzen",
+  "title": "Software, KI und Marketing für Versicherungsmakler und Finanzberater | Mango Studio",
+  "description": "Mango Studio baut für Versicherungsmakler und Finanzberater Terminbuchung, Kundenportale, KI-Assistenten und eine eigene Website, die Vertrauen schafft.",
+  "h1": "Mehr Beratungstermine, mehr *Vertrauen*.",
+  "lead": "Wir bauen die Website, die Abläufe und die Sichtbarkeit, mit denen Kunden Sie finden, Ihnen vertrauen und direkt einen Termin buchen.",
+  "hero_cards": [
+   {
+    "t": "Beratungstermin",
+    "b": "GEBUCHT",
+    "rows": [
+     [
+      "Altersvorsorge",
+      "Mi 17:00"
+     ],
+     [
+      "Unterlagen vorab angefragt",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "Kunden-Assistent",
+    "b": "KI",
+    "chat": [
+     "Ich bin umgezogen. Was muss ich tun?",
+     "Danke für die Info. Ich habe Ihre neue Adresse an Ihren Berater weitergegeben."
+    ]
+   },
+   {
+    "t": "Jahresgespräche",
+    "b": "MONAT",
+    "rows": [
+     [
+      "Fällig",
+      "18"
+     ],
+     [
+      "Einladung gesendet",
+      "✓"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Versicherungsmakler und Finanzberater",
+  "for_whom": [
+   "Vergleichsportale stehen in der Suche vor Ihnen",
+   "Ihre Website kommt aus dem Baukasten Ihres Pools",
+   "Bestandskunden melden sich nur, wenn etwas passiert"
+  ],
+  "heard_label": "Maklern und Beratern",
+  "heard": [
+   "CHECK24 steht überall vor uns.",
+   "Unsere Website sieht aus wie die von fünfzig Kollegen.",
+   "Kunden schauen sich erst Bewertungen an, dann rufen sie an.",
+   "Jahresgespräche vergessen wir, wenn viel los ist.",
+   "Für jede Adressänderung wird angerufen.",
+   "Junge Kunden wollen online buchen, nicht telefonieren."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "Eigene Website statt Baukasten",
+    "Ihre Person, Ihre Schwerpunkte und Ihre Kunden im Mittelpunkt.",
+    "Kunden wissen, warum sie zu Ihnen kommen.",
+    "/leistungen/websites"
+   ],
+   [
+    "Online-Terminbuchung",
+    "Kunden buchen Beratungstermine direkt, mit Unterlagenliste vorab.",
+    "Besser vorbereitete Gespräche.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Kunden-Assistent",
+    "Nimmt Adressänderungen, Schadensmeldungen und Fragen auf und gibt sie weiter.",
+    "Weniger Routine-Anrufe.",
+    "/leistungen/ki-rezeption"
+   ],
+   [
+    "Erinnerungen für Jahresgespräche",
+    "Jeder Kunde bekommt zur richtigen Zeit seine Einladung.",
+    "Mehr Gespräche mit Bestandskunden.",
+    "/leistungen/crm"
+   ],
+   [
+    "Bewertungen sammeln",
+    "Nach jedem Gespräch geht die Bitte um eine Bewertung raus.",
+    "Mehr Vertrauen bei neuen Kunden.",
+    "/leistungen/backoffice-automatisierung"
+   ],
+   [
+    "Sichtbar in Google und ChatGPT",
+    "Inhalte zu den Fragen, die Ihre Kunden stellen.",
+    "Gefunden neben den Portalen.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ]
+  ],
+  "software": [
+   [
+    "AMEISE, Professional works, AMS, Keasy",
+    "Maklerverwaltung",
+    "Anfragen landen in der Kundenakte",
+    "verbinden"
+   ],
+   [
+    "VEMAoffice, SMART ADMIN",
+    "Verwaltung und Vergleich",
+    "Rechner auf Ihrer eigenen Website",
+    "verbinden"
+   ],
+   [
+    "meetergo",
+    "Terminbuchung",
+    "Buchung auf Website und Google",
+    "verbinden"
+   ],
+   [
+    "Pool-Baukasten-Website",
+    "Auftritt",
+    "Eigene Website",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "example": "Wir starten mit der eigenen Website und der Online-Terminbuchung. Danach folgen die Erinnerungen für Jahresgespräche."
+   }
+  ],
+  "work_label": "Für Berater",
+  "faq": [
+   [
+    "Dürfen Sie für uns werben?",
+    "Wir schreiben sachlich und informativ und halten uns an die Regeln für Vermittler und Berater. Produktempfehlungen machen wir nicht."
+   ],
+   [
+    "Arbeiten Sie mit unserer Maklersoftware?",
+    "In den meisten Fällen ja. Wir prüfen das im ersten Gespräch."
+   ],
+   [
+    "Was passiert mit Kundendaten?",
+    "Wir legen vor dem Start fest, welche Daten wo verarbeitet werden, und stimmen das mit Ihnen ab."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Mehr Kunden, die *Ihnen* vertrauen.",
+  "logos": []
+ },
+ {
+  "slug": "bands-kuenstler-und-events",
+  "crumb": "Bands, Künstler und Events",
+  "title": "Website, Buchungsanfragen und Marketing für Bands und Eventdienstleister | Mango Studio",
+  "description": "Mango Studio baut für Bands, Künstler und Eventdienstleister Websites, Buchungsanfragen und Sichtbarkeit, damit mehr passende Anfragen direkt bei Ihnen ankommen.",
+  "h1": "Mehr Buchungen, die zu *Ihnen* passen.",
+  "lead": "Wir bauen die Website, die Anfragewege und die Sichtbarkeit, mit denen Veranstalter und Brautpaare Sie direkt buchen.",
+  "hero_cards": [
+   {
+    "t": "Neue Anfrage",
+    "b": "HOCHZEIT",
+    "rows": [
+     [
+      "Sa, 12. September",
+      "Wien"
+     ],
+     [
+      "Gäste",
+      "120"
+     ],
+     [
+      "Budget angegeben",
+      "✓"
+     ]
+    ]
+   },
+   {
+    "t": "Kalender",
+    "b": "SAISON",
+    "rows": [
+     [
+      "Mai bis September",
+      "fast voll"
+     ],
+     [
+      "Firmenfeiern Winter",
+      "offen"
+     ]
+    ]
+   },
+   {
+    "t": "Videos",
+    "b": "NEU",
+    "rows": [
+     [
+      "Live-Ausschnitt",
+      "online"
+     ],
+     [
+      "Setlist-Seite",
+      "online"
+     ]
+    ]
+   }
+  ],
+  "for_whom_label": "Bands, Künstler und Eventdienstleister",
+  "for_whom": [
+   "Portale bringen Anfragen, die nicht zu Ihnen passen",
+   "Im Sommer ist jeder Samstag voll, im Winter ist es still",
+   "Anfragen kommen ohne Datum, Ort und Budget"
+  ],
+  "heard_label": "Bands und Künstlern",
+  "heard": [
+   "Über Portale kommen Anfragen für Musik, die wir gar nicht spielen.",
+   "Von Oktober bis März ist es ruhig.",
+   "Jede zweite Anfrage hat kein Datum und kein Budget.",
+   "Unsere Videos sind auf drei Plattformen verstreut.",
+   "Firmenkunden finden uns nicht.",
+   "Wir verbringen mehr Zeit mit Mails als mit Proben."
+  ],
+  "build_label": "Was wir für Sie bauen",
+  "build": [
+   [
+    "Website, die nach Ihnen klingt",
+    "Videos, Setlist, Referenzen und Pakete an einem Ort.",
+    "Veranstalter sehen sofort, ob Sie passen.",
+    "/leistungen/websites"
+   ],
+   [
+    "Anfrage mit allen Angaben",
+    "Datum, Ort, Anlass, Gästezahl und Budget werden direkt abgefragt.",
+    "Sie antworten nur noch auf passende Anfragen.",
+    "/leistungen/software-verbinden"
+   ],
+   [
+    "Seiten für Firmenfeiern und Winter",
+    "Angebote für Weihnachtsfeiern, Firmenevents und Wintermonate.",
+    "Ein volleres Jahr.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ],
+   [
+    "Automatische Antworten und Angebote",
+    "Jede Anfrage bekommt sofort eine Antwort mit Verfügbarkeit und Paketen.",
+    "Weniger Mails, schnellere Zusagen.",
+    "/leistungen/backoffice-automatisierung"
+   ],
+   [
+    "Kurzvideos und Social Media",
+    "Ein Ablauf, mit dem jede Woche Ausschnitte online gehen.",
+    "Mehr Reichweite.",
+    "/leistungen/vertrieb-und-marketing"
+   ],
+   [
+    "Sichtbar in Google und ChatGPT",
+    "Gefunden, wenn jemand eine Band für ein Event in Ihrer Region sucht.",
+    "Mehr direkte Anfragen.",
+    "/leistungen/sichtbarkeit-google-ki"
+   ]
+  ],
+  "software": [
+   [
+    "GigPlanner, BandHelper, Gigwell",
+    "Kalender und Buchungen",
+    "Anfragen landen mit Datum und Anlass",
+    "verbinden"
+   ],
+   [
+    "Bandsintown, Eventbrite, pretix",
+    "Termine und Tickets",
+    "Termine auf Ihrer Website",
+    "verbinden"
+   ],
+   [
+    "sevdesk, Lexware Office",
+    "Rechnungen",
+    "Angebote und Rechnungen aus einem Ablauf",
+    "verbinden"
+   ],
+   [
+    "Vermittlungsportale",
+    "Anfragen",
+    "Eigener Weg zu Veranstaltern",
+    "ersetzen"
+   ]
+  ],
+  "work": [
+   {
+    "card": {
+     "client": "The Jetset Society",
+     "country": "Österreich",
+     "logo": "/m/6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg",
+     "panel": "ember",
+     "ui": {
+      "t": "Anfragen",
+      "b": "NEU",
+      "rows": [
+       [
+        "Hochzeit",
+        "",
+        1
+       ],
+       [
+        "Firmenfeier",
+        "",
+        1
+       ],
+       [
+        "Gala",
+        "",
+        1
+       ]
+      ]
+     },
+     "built": "Liveband aus Wien: Website und Sichtbarkeit für Events im Raum Wien",
+     "chips": [
+      "Website",
+      "Sichtbarkeit in Google und KI"
+     ]
+    }
+   }
+  ],
+  "work_label": "Für Bands und Künstler",
+  "faq": [
+   [
+    "Arbeiten Sie auch für Solo-Künstler und DJs?",
+    "Ja. Für Bands, Solo-Künstler, DJs und Eventdienstleister."
+   ],
+   [
+    "Wie bekommen wir mehr Firmenkunden?",
+    "Mit eigenen Seiten für Firmenfeiern, passenden Paketen und Sichtbarkeit bei den Suchen von Veranstaltern."
+   ],
+   [
+    "Brauchen wir neue Videos?",
+    "Nicht unbedingt. Oft reicht es, Ihre besten Ausschnitte richtig zu zeigen."
+   ],
+   [
+    "Was kostet das?",
+    "Sie bekommen vor dem Start einen Festpreis."
+   ]
+  ],
+  "cta": "Mehr Bühnen, die zu Ihnen *passen*.",
+  "logos": [
+   9
+  ]
+ }
+]

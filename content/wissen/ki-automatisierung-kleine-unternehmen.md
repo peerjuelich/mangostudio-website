@@ -1,7 +1,8 @@
 ---
 name: Was kann ein kleines Unternehmen mit KI automatisieren?
 slug: ki-automatisierung-kleine-unternehmen
-category: Automatisierung
+cover_words: KI im | Alltag
+category: Software und Automatisierung
 seo_title: KI-Automatisierung im kleinen Unternehmen: 10 Aufgaben
 meta_description: Zehn Aufgaben, die kleine Unternehmen mit KI automatisieren können, mit Aufwand, Risiko und den Fällen, in denen die DSGVO einen AV-Vertrag verlangt.
 answer: Ein kleines Unternehmen kann mit KI vor allem wiederkehrende Text- und Sortierarbeit automatisieren, etwa Antwortentwürfe auf E-Mails, die Vorsortierung von Anfragen, Gesprächsprotokolle, Angebotsentwürfe, die Belegerfassung und Website-Texte. Laut Statistischem Bundesamt nutzten im Jahr 2026 bereits 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten KI (Pressemitteilung vom November 2026). Was Kunden erreicht oder über Menschen entscheidet, sollte ein Mensch prüfen, und sobald Kundendaten in ein externes KI-Werkzeug gehen, braucht es in der Regel einen Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO.
@@ -154,7 +155,6 @@ written_on: 15.12.2026
 <li>Microsoft: Microsoft 365 Copilot, Preise, https://www.microsoft.com/de-de/microsoft-365-copilot/pricing?market=de, geprüft am 15.12.2026 (abgerufene Fassung der Seite vom 14.10.2026)</li>
 <li>Zapier: Pricing, aktualisiert am 15.12.2026, https://zapier.com/pricing, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Darf ich Kundendaten in ChatGPT eingeben?
 A: Kundendaten gehören nur in ein KI-Werkzeug, mit dessen Anbieter Ihr Unternehmen einen Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO geschlossen hat. OpenAI bietet einen solchen Vertrag laut seiner Seite „Enterprise privacy“ (Stand Januar 2026) für ChatGPT Business, ChatGPT Enterprise und die API an. In privaten Konten und in den Tarifen Free, Go, Plus und Pro sollten deshalb keine Kundendaten landen.

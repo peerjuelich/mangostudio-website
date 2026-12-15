@@ -1,10 +1,11 @@
 ---
 name: Wie werde ich als Experte in meiner Branche online sichtbar?
 slug: als-experte-online-sichtbar-werden
-category: KI-Sichtbarkeit
+cover_words: Als Experte | sichtbar
+category: Sichtbarkeit in Google und KI
 seo_title: Als Experte in Ihrer Branche online sichtbar werden
 meta_description: Als Experte werden Sie sichtbar mit Personenseite, Ihrem Namen unter jedem Fachbeitrag, eigenen Daten und Erwähnungen in Fachmedien. So gehen Sie vor.
-answer: Sie werden als Experte sichtbar, wenn Google und KI-Antworten Ihren Namen mit Ihrem Fachgebiet verbinden können: über eine Personenseite mit nachprüfbaren Qualifikationen, Ihren Namen unter jedem Fachbeitrag, eigene Daten und Erwähnungen in Fachmedien und Listen. Laut der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten bei Google 13 % der zitierten Quellen aus Bestenlisten und 11 % aus Artikeln, die eigene Website blieb mit 51 % aber die größte Quelle.
+answer: Sie werden als Experte sichtbar, wenn Google und KI-Antworten Ihren Namen mit Ihrem Fachgebiet verbinden können: über eine Personenseite mit nachprüfbaren Qualifikationen, Ihren Namen unter jedem Fachbeitrag, eigene Daten und Erwähnungen in Fachmedien und Listen.
 answer_word: sichtbar
 reading_time: 13
 offer_page: /monatliche-betreuung
@@ -12,16 +13,8 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Als Experte sichtbar sind Sie, wenn Suchmaschinen und KI-Antworten erkennen, wer Sie sind, worin Sie sich auskennen und wer außer Ihnen das bestätigt. Die Gründe in der rechten Spalte stammen aus der Dokumentation von Google und OpenAI und aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026).</p>
-<table><thead><tr><th>Signal</th><th>Wo es sichtbar wird</th><th>Aufwand</th><th>Quelle für den Grund</th></tr></thead><tbody>
-<tr><td>Personenseite mit nachprüfbaren Qualifikationen</td><td>Eigene Website, verknüpft mit allen Fachbeiträgen</td><td>Einmalig, gering</td><td>Google, „Creating helpful, reliable, people-first content“ (Stand Dezember 2026)</td></tr>
-<tr><td>Ihr Name unter jedem Ratgeber</td><td>Jede Fachseite der Website</td><td>Laufend, gering</td><td>Google empfiehlt genaue Autorenangaben (Stand Dezember 2026)</td></tr>
-<tr><td>Gleicher Name und gleiches Foto in allen Profilen</td><td>Website, LinkedIn, <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, Verzeichnisse</td><td>Einmalig, gering</td><td>Google-Dokumentation zu Artikel-Markup, Felder author.url und sameAs (Stand Dezember 2026)</td></tr>
-<tr><td>Eigene Daten mit offengelegter Methode</td><td>Website, Zitate in fremden Artikeln</td><td>Mittel</td><td>Google rät zu eigenen Einschätzungen jenseits des Allgemeinwissens (Stand Dezember 2026)</td></tr>
-<tr><td>Fachmedien und Bestenlisten</td><td>Fremde Websites, KI-Antworten von Google</td><td>Laufend, hoch</td><td>Bei Google 13 % Bestenlisten und 11 % Artikel unter den Quellen (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
-<tr><td>Vorträge, Podcasts und Videos</td><td>Veranstalterseiten, YouTube</td><td>Mittel</td><td>Bei Google 7 % YouTube unter den Quellen (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
-<tr><td>Monatlicher Test ohne Anmeldung</td><td>Google und ChatGPT</td><td>Gering</td><td>OpenAI: Eine Platzierung ist nicht zugesichert (Stand Dezember 2026)</td></tr>
-</tbody></table>
+<p>Als Experte sichtbar sind Sie, wenn Suchmaschinen und KI-Antworten erkennen, wer Sie sind, worin Sie sich auskennen und wer außer Ihnen das bestätigt.</p>
+
 
 <h2>Woran erkennen Google und KI-Antworten, dass jemand Experte ist?</h2>
 <p>Google empfiehlt auf der Seite <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">„Creating helpful, reliable, people-first content“</a> (Stand Dezember 2026, zuletzt aktualisiert am 5. Oktober 2026), eigene Inhalte mit den Fragen Wer, Wie und Warum zu prüfen. Zur Frage nach dem Wer schreibt Google dort: Besucher sollen erkennen, wer einen Inhalt geschrieben hat, Beiträge sollen einen Autorennamen tragen, wo Leser ihn erwarten, und dieser Name soll zu weiteren Informationen über die Person führen. Google empfiehlt ausdrücklich genaue Autorenangaben.</p>
@@ -32,7 +25,7 @@ written_on: 15.12.2026
 <p>Erfundene Expertise erkennt Google als Täuschung. Auf der Seite „Creating helpful, reliable, people-first content“ (Stand Dezember 2026) nennt Google erfundene Autorenprofile, etwa mit KI-erzeugten Porträtfotos, ausgedachten Namen oder falschen Qualifikationen, als Täuschung und als Zeichen einer Seite geringer Qualität. Schreiben Sie deshalb nur auf, was Sie mit einem Zeugnis, einer Urkunde oder einem Link belegen können.</p>
 
 <h2>Warum reicht ein guter Fachbeitrag auf der eigenen Website nicht aus?</h2>
-<p>Für die KI-Empfehlungsstudie 2026 wurden am 15. und 20. Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt und 932 Antworten ausgewertet. Die Tabelle zeigt, woher die zitierten Quellen stammten.</p>
+<p>Die Tabelle zeigt, woher die zitierten Quellen stammten.</p>
 <table><thead><tr><th>Art der Quelle</th><th>ChatGPT, Oktober 2026</th><th>KI-Antworten von Google, Oktober 2026</th></tr></thead><tbody>
 <tr><td>Die eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
 <tr><td>Verzeichnisse und Kartenlisten</td><td>16 %</td><td>3 %</td></tr>
@@ -41,9 +34,9 @@ written_on: 15.12.2026
 <tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody></table>
-<p>Die eigene Website bleibt die Grundlage, mit 61 % der von ChatGPT und 51 % der von Google zitierten Quellen laut der KI-Empfehlungsstudie 2026 (Oktober 2026). Ihre Personenseite und Ihre Fachbeiträge stehen also dort, wo beide Systeme am häufigsten zitieren.</p>
-<p>Bei Google kommt ein großer Teil der Belege von fremden Seiten. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten bei den KI-Antworten von Google 13 % der zitierten Quellen aus Bestenlisten, 11 % aus Artikeln und 7 % von YouTube, zusammen 31 %. Bei ChatGPT lagen dieselben Quellenarten laut derselben Studie (Oktober 2026) bei 6 %, 4 % und 0 %, zusammen 10 %. Erwähnungen in Fachmedien, Listen und Videos zählen deshalb vor allem für die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung über den Google-Treffern, und für den <a href="/glossar/ki-modus">KI-Modus</a>, den Suchbereich im Gesprächsstil.</p>
-<p>Auch die Art der Frage zählt. Fragten Menschen nach einem Anbieter, nannte die KI laut der KI-Empfehlungsstudie 2026 (Oktober 2026) in 174 von 182 Antworten konkrete Unternehmen, beschrieben sie dagegen ein Problem, laut derselben Studie nur in 6 von 110 Antworten. Auf Problemfragen antwortet die KI also vor allem mit Erklärungen. Fachbeiträge unter Ihrem Namen liefern Stoff für solche Erklärungen, wie oft sie dabei zitiert werden, hat die Studie aber nicht gemessen.</p>
+<p>Ihre Personenseite und Ihre Fachbeiträge stehen also dort, wo beide Systeme am häufigsten zitieren.</p>
+<p>Bei Google kommt ein großer Teil der Belege von fremden Seiten. Erwähnungen in Fachmedien, Listen und Videos zählen deshalb vor allem für die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung über den Google-Treffern, und für den <a href="/glossar/ki-modus">KI-Modus</a>, den Suchbereich im Gesprächsstil.</p>
+<p>Auch die Art der Frage zählt. Auf Problemfragen antwortet die KI also vor allem mit Erklärungen.</p>
 
 <h2>Wie baue ich eine Autoren- und Personenseite, die Suchmaschinen verstehen?</h2>
 <p>Eine Personenseite ist eine Seite Ihrer Website, die nur von Ihnen als Fachperson handelt, etwa unter /ueber-mich. Auf sie verweisen jeder Autorenname, jedes Profil und jede Erwähnung. Die Rater-Richtlinien von Google (Fassung vom 10. Dezember 2026) nennen genau diese Profilseite als Ausgangspunkt für die Prüfung einer Person.</p>
@@ -87,8 +80,8 @@ written_on: 15.12.2026
 </ol>
 
 <h2>Wie komme ich in Fachmedien, Bestenlisten, Vorträge und Podcasts?</h2>
-<p>Erwähnungen auf fremden Seiten sind der Teil, den Sie nicht allein auf Ihrer Website erledigen können. Die Rater-Richtlinien von Google (Fassung vom 10. Dezember 2026) lassen den Ruf einer Person anhand unabhängiger Quellen wie Nachrichten- und Zeitschriftenartikeln prüfen, und laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten bei Google 13 % der zitierten Quellen aus Bestenlisten und 11 % aus Artikeln.</p>
-<p>So gehen Sie vor:</p>
+<p>Erwähnungen auf fremden Seiten sind der Teil, den Sie nicht allein auf Ihrer Website erledigen können. Die Rater-Richtlinien von Google (Fassung vom 10.</p>
+
 <ol>
 <li>Schreiben Sie eine Liste der Fachzeitschriften, Verbandsmagazine, Branchenportale und Lokalzeitungen, die Ihre Kunden lesen.</li>
 <li>Stellen Sie Ihre wichtigste Kundenfrage bei Google und notieren Sie, welche Bestenlisten und Artikel in der KI-Übersicht verlinkt sind.</li>
@@ -97,7 +90,7 @@ written_on: 15.12.2026
 <li>Bieten Sie Kammern, Verbänden, Messen und Podcasts Ihrer Branche einen Vortrag oder ein Gespräch zu Ihrer Auswertung an.</li>
 <li>Bitten Sie bei jeder Erwähnung um Ihren Namen in der Schreibweise Ihrer Website und um einen Link auf Ihre Personenseite, und tragen Sie die Erwähnung dort mit Datum nach.</li>
 </ol>
-<p>Laden Sie die Aufzeichnung eines Vortrags, wenn der Veranstalter zustimmt, auf YouTube hoch, mit Ihrem Namen in der Beschreibung und einem Link auf Ihre Personenseite. YouTube stellte laut der KI-Empfehlungsstudie 2026 (Oktober 2026) bei Google 7 % der zitierten Quellen, bei ChatGPT 0 %.</p>
+<p>Laden Sie die Aufzeichnung eines Vortrags, wenn der Veranstalter zustimmt, auf YouTube hoch, mit Ihrem Namen in der Beschreibung und einem Link auf Ihre Personenseite.</p>
 <p>Bezahlte Erwähnungen haben klare Grenzen. Laut Googles <a href="https://developers.google.com/search/docs/essentials/spam-policies">Spam-Richtlinien</a> (Stand Dezember 2026, zuletzt aktualisiert am 23. November 2026) gilt der Austausch von Geld gegen Links oder gegen Beiträge mit Links als Linkspam, es sei denn, die Links sind mit rel="sponsored" oder rel="nofollow" gekennzeichnet. Im Leitfaden zu den generativen KI-Funktionen (Stand Dezember 2026) schreibt Google außerdem, dass die Jagd nach nicht authentischen Erwähnungen im Web weniger hilft, als es scheinen mag.</p>
 
 <h2>Wie prüfe ich jeden Monat, ob meine Expertensignale ankommen?</h2>
@@ -115,7 +108,7 @@ written_on: 15.12.2026
 
 <h2>Häufige Fragen</h2>
 <h3>Reicht ein gutes LinkedIn-Profil, um als Experte gefunden zu werden?</h3>
-<p>Ein LinkedIn-Profil ist ein wichtiges Signal, ersetzt aber nicht die eigene Website. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google zitierten Quellen von der Website des Anbieters. Verlinken Sie das Profil deshalb mit Ihrer Personenseite und verwenden Sie in beiden denselben Namen.</p>
+<p>Ein LinkedIn-Profil ist ein wichtiges Signal, ersetzt aber nicht die eigene Website. Verlinken Sie das Profil deshalb mit Ihrer Personenseite und verwenden Sie in beiden denselben Namen.</p>
 <h3>Ist E-E-A-T ein Rankingfaktor bei Google?</h3>
 <p>Nein, laut Google ist E-E-A-T kein einzelner Rankingfaktor (Stand Dezember 2026). Googles Systeme nutzen aber eine Mischung von Faktoren, um Inhalte mit guter Erfahrung, Fachwissen, Autorität und Vertrauenswürdigkeit zu erkennen. Das Vertrauen nennt Google dabei als wichtigsten Teil.</p>
 <h3>Darf ich Fachbeiträge schreiben lassen und unter meinem Namen veröffentlichen?</h3>
@@ -124,11 +117,11 @@ written_on: 15.12.2026
 <p>Ein bezahlter Eintrag ist Werbung, und Google behandelt Links darin entsprechend. Laut Googles Spam-Richtlinien (Stand Dezember 2026) verstoßen bezahlte Links nur dann nicht gegen die Regeln, wenn sie mit rel="sponsored" oder rel="nofollow" gekennzeichnet sind. Laut Googles Leitfaden zu den KI-Funktionen (Stand Dezember 2026) hilft die Jagd nach nicht authentischen Erwähnungen außerdem weniger, als es scheinen mag.</p>
 <h3>Wie schnell werde ich als Experte sichtbar?</h3>
 <p>Einen festen Zeitraum nennt weder Google noch OpenAI, und OpenAI schreibt ausdrücklich, dass eine Platzierung in ChatGPT nicht zugesichert ist (Stand Dezember 2026). Personenseite, Autorennamen und einheitliche Profile können Sie selbst und mit überschaubarem Aufwand umsetzen. Erwähnungen in Fachmedien und Listen wachsen langsamer, deshalb lohnt der monatliche Test, um Veränderungen zu sehen.</p>
-<p>Personenseite, Fachbeiträge, Profile und Medienarbeit brauchen jeden Monat etwas Zeit. Wer diese Pflege abgeben möchte, findet unter <a href="/monatliche-betreuung">Monatliche Betreuung</a> das laufende Angebot von Mango Studio ab 690 € im Monat netto, bei dem die beiden Gründer selbst mitarbeiten und Ihnen offen zeigen, was sich im monatlichen Test verändert.</p>
+<p>Personenseite, Fachbeiträge, Profile und Medienarbeit brauchen jeden Monat etwas Zeit. Wer diese Pflege abgeben möchte, findet unter <a href="/leistungen/laufende-betreuung">Monatliche Betreuung</a> das laufende Angebot von Mango Studio ab 690 € im Monat netto, bei dem die beiden Gründer selbst mitarbeiten und Ihnen offen zeigen, was sich im monatlichen Test verändert.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>Google Search Central: Creating helpful, reliable, people-first content (zuletzt aktualisiert 05.10.2026), https://developers.google.com/search/docs/fundamentals/creating-helpful-content, geprüft am 15.12.2026</li>
 <li>Google: Search Quality Rater Guidelines (Fassung vom 10.12.2026), https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf, geprüft am 15.12.2026</li>
 <li>Google Search Central: Article (Article, NewsArticle, BlogPosting) structured data (zuletzt aktualisiert 08.09.2026), https://developers.google.com/search/docs/appearance/structured-data/article, geprüft am 15.12.2026</li>
@@ -140,19 +133,14 @@ written_on: 15.12.2026
 <li>OpenAI Help Center: Searching the web with ChatGPT, https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt, geprüft am 15.12.2026</li>
 <li>OpenAI Help Center: Publishers and Developers FAQ, https://help.openai.com/en/articles/12627856-publishers-and-developers-faq, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Reicht ein gutes LinkedIn-Profil, um als Experte gefunden zu werden?
-A: Ein LinkedIn-Profil ist ein wichtiges Signal, ersetzt aber nicht die eigene Website. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google zitierten Quellen von der Website des Anbieters. Verlinken Sie das Profil deshalb mit Ihrer Personenseite und verwenden Sie in beiden denselben Namen.
-
+A: Ein LinkedIn-Profil ist ein wichtiges Signal, ersetzt aber nicht die eigene Website. Verlinken Sie das Profil deshalb mit Ihrer Personenseite und verwenden Sie in beiden denselben Namen.
 Q: Ist E-E-A-T ein Rankingfaktor bei Google?
 A: Nein, laut Google ist E-E-A-T kein einzelner Rankingfaktor (Stand Dezember 2026). Googles Systeme nutzen aber eine Mischung von Faktoren, um Inhalte mit guter Erfahrung, Fachwissen, Autorität und Vertrauenswürdigkeit zu erkennen. Das Vertrauen nennt Google dabei als wichtigsten Teil.
-
 Q: Darf ich Fachbeiträge schreiben lassen und unter meinem Namen veröffentlichen?
 A: Entscheidend ist, dass die Angaben zum Autor stimmen. Google fragt auf der Seite zu hilfreichen Inhalten (Stand Dezember 2026), ob ein Inhalt von einer Fachperson geschrieben oder geprüft wurde, und wertet erfundene Autoren oder falsche Qualifikationen als Täuschung. Prüfen Sie jeden Beitrag selbst und ergänzen Sie ihn um Ihre eigenen Erfahrungen und Zahlen.
-
 Q: Soll ich für einen Platz in einer Bestenliste bezahlen?
 A: Ein bezahlter Eintrag ist Werbung, und Google behandelt Links darin entsprechend. Laut Googles Spam-Richtlinien (Stand Dezember 2026) verstoßen bezahlte Links nur dann nicht gegen die Regeln, wenn sie mit rel="sponsored" oder rel="nofollow" gekennzeichnet sind. Laut Googles Leitfaden zu den KI-Funktionen (Stand Dezember 2026) hilft die Jagd nach nicht authentischen Erwähnungen außerdem weniger, als es scheinen mag.
-
 Q: Wie schnell werde ich als Experte sichtbar?
 A: Einen festen Zeitraum nennt weder Google noch OpenAI, und OpenAI schreibt ausdrücklich, dass eine Platzierung in ChatGPT nicht zugesichert ist (Stand Dezember 2026). Personenseite, Autorennamen und einheitliche Profile können Sie selbst und mit überschaubarem Aufwand umsetzen. Erwähnungen in Fachmedien und Listen wachsen langsamer, deshalb lohnt der monatliche Test, um Veränderungen zu sehen.

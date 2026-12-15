@@ -1,80 +1,112 @@
 ---
-// About: the company as a fact sheet first, then the story, the founders and how we work.
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import home from '../data/home.json';
-const founders = home.why[0];
-const facts = [
-  ['Unternehmen', 'Mango Studio, Inhaber Peer Jülich'],
-  ['Gegründet', '2025'],
-  ['Gründer', 'Peer Jülich und Jesús Agamez'],
-  ['Sitz', 'Neu Darchau, Niedersachsen'],
-  ['Was wir machen', 'SEO und GEO, Websites, Google Ads und KI-Automatisierung'],
-  ['Für wen', 'Unternehmen in Deutschland, Österreich und der Schweiz'],
-  ['Kunden in', 'Deutschland, Österreich und Neuseeland'],
-  ['Arbeitssprachen', 'Deutsch, Englisch und Spanisch'],
-  ['Eigene Studie', 'KI-Empfehlungsstudie 2026 mit 932 ausgewerteten KI-Antworten'],
-];
+import Vis from '../components/Vis.astro';
+import LogoRow from '../components/LogoRow.astro';
+import { build } from '../data/build.js';
 const story = [
-  ['2022 bis 2026', 'Gemeinsam beim Michaelshof Sammatz', 'Beim Michaelshof Sammatz in Norddeutschland haben wir gemeinsam Marketing und Technik für eine Organisation mit 300 Menschen aufgebaut. Jesús hat dort das Marketing geleitet und jedes Jahr rund 450 Freiwillige aus über 70 Ländern gewonnen. Peer hat die Technik verantwortet, von den Dashboards bis zu den Systemen, mit denen das Team jeden Tag arbeitet.'],
-  ['2025', 'Mango Studio entsteht', 'Dabei haben wir gesehen, wie viele gute Betriebe online fast unsichtbar sind, und dann kam die KI dazu. Heute fragen Kunden ChatGPT, bevor sie anrufen, und die Antwort nennt nur wenige Namen. 2025 haben wir Mango Studio gegründet, um Unternehmen in diese Antworten zu bringen.'],
-  ['Heute', 'Erst selbst testen, dann empfehlen', 'Bevor wir Kunden etwas empfehlen, testen wir es selbst. Deshalb haben wir für die KI-Empfehlungsstudie 2026 932 Antworten von ChatGPT und Google ausgewertet, und deshalb messen wir bei jedem Kunden jeden Monat nach.'],
+  ['Der Anfang', 'Gemeinsam beim Michaelshof Sammatz', 'Beim Michaelshof Sammatz, einem Biohof und einer Gemeinschaft mit über 300 Menschen, haben wir gemeinsam Marketing und Technik aufgebaut. Jesús hat dort das Marketing geleitet, Peer die Technik. Wir haben gelernt, was ein Betrieb braucht, damit Arbeit leichter wird und neue Menschen ihn finden.'],
+  ['Die Idee', 'Gute Unternehmen verdienen gute Werkzeuge', 'Wir haben gesehen, wie viele gute Betriebe mit veralteten Websites, verstreuten Tabellen und zu viel Handarbeit kämpfen. Mit KI lässt sich das heute ändern, wenn jemand die Lösung baut, die zum Betrieb passt. Deshalb haben wir Mango Studio gegründet.'],
+  ['Heute', 'Ein Wachstumspartner, der baut', 'Heute bauen wir KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien. Viele Kunden bleiben lange bei uns, weil wir mit ihnen weiterbauen, wenn sie wachsen.'],
 ];
-const team = [
-  ['Peer Jülich', 'Mitgründer', 'Websites, Technik und KI-Sichtbarkeit', 'Deutsch, Englisch', '/team/peer-juelich', '/m/c14dcfe74d487dd2c0-6aef2094223a7f469d871ebc-peer-juelich-960-57aa65.webp'],
-  ['Jesús Agamez', 'Mitgründer', 'Strategie, Marke und Texte', 'Spanisch, Englisch', '/team/jesus-agamez', '/m/c14dcfe74d487dd2bd-6aef2094223a7f469d871edf-jesus-agamez-810-7c0abd.webp'],
+const founders = [
+  { n: 'Jesús Agamez', r: 'Mitgründer · Strategie, Marketing und Marke', chips: ['Strategie', 'Marketing', 'Marke und Texte'], l: 'Spanisch, Englisch', p: 'Jesús verantwortet Strategie und Marketing bei Mango Studio. Er entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/c14dcfe74d487dd2bd-6aef2094223a7f469d871edf-jesus-agamez-810-7c0abd.webp', u: '/team/jesus-agamez' },
+  { n: 'Peer Jülich', r: 'Mitgründer · Technik, Software und KI', chips: ['KI-Software', 'Automatisierung', 'Websites'], l: 'Deutsch, Englisch', p: 'Peer verantwortet die Technik bei Mango Studio. Er baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/c14dcfe74d487dd2c0-6aef2094223a7f469d871ebc-peer-juelich-960-57aa65.webp', u: '/team/peer-juelich' },
 ];
-const how = [
-  'Wir bauen nichts, was Ihnen keine Kunden bringt, auch wenn die Rechnung dadurch kleiner wird.',
-  'Die ersten Änderungen gehen innerhalb von zwei Wochen online.',
-  'Sie bekommen jeden Monat die Antworten von ChatGPT und Google im Wortlaut, mit Datum.',
-  'Einer von uns beiden antwortet Ihnen innerhalb von 24 Stunden.',
+const values = [
+  ['Ergebnisse statt Stunden', 'Sie kennen den Preis vor dem Start. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.'],
+  ['Wir bauen nur, was Ihnen etwas bringt', 'Wenn eine einfachere oder günstigere Lösung reicht, sagen wir Ihnen das, auch wenn unsere Rechnung dadurch kleiner wird.'],
+  ['Sicherheit ab dem ersten Tag', 'Jedes System geht vor dem Start durch eine Sicherheitsprüfung. Ihre Daten bleiben Ihre Daten.'],
+  ['Wir nutzen selbst, was wir bauen', 'Unsere Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen.'],
 ];
-const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEntity: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai', foundingDate: '2025',
-  address: { '@type': 'PostalAddress', streetAddress: 'Im Dorfe 11', postalCode: '29490', addressLocality: 'Neu Darchau', addressCountry: 'DE' },
-  founder: [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }],
-  knowsLanguage: ['de', 'en', 'es'], areaServed: ['DE', 'AT', 'CH'] } }];
+const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Mango Studio', url: 'https://mangostudio.ai/ueber-uns', mainEntity: { '@id': 'https://mangostudio.ai/#organization' } }];
 ---
-<Base title="Über Mango Studio: Peer Jülich und Jesús Agamez" description="Mango Studio wurde 2025 von Peer Jülich und Jesús Agamez gegründet und macht Unternehmen in Deutschland, Österreich und der Schweiz bei Google und in ChatGPT sichtbar." schema={schema}>
-  <section class="sp-hero" aria-labelledby="h1">
-    <div class="m28-w">
-      <div class="sp-txt">
-        <p class="sp-bc"><a href="/">Start</a> / Über uns</p>
-        <h1 id="h1">Wir sind Peer und Jesús.</h1>
-        <p class="sp-in">Wir haben Mango Studio 2025 gegründet, nachdem wir beim Michaelshof Sammatz gemeinsam Marketing und Technik für 300 Menschen aufgebaut hatten. Heute arbeiten wir für Unternehmen in Deutschland, Österreich und Neuseeland, direkt und ohne Projektmanager dazwischen.</p>
+<Base title="Über Mango Studio: Wachstumspartner für KI, Software und Marketing" description="Mango Studio wurde von Peer Jülich und Jesús Agamez gegründet. Wir bauen KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien." schema={schema}>
+  <section class="ph is-c" aria-labelledby="h1">
+    <div class="wx">
+      <p class="eyebrow">Über uns</p>
+      <h1 id="h1">Wir bauen, womit Unternehmen <em>wachsen</em>.</h1>
+      <p class="ph-l">Mango Studio ist ein Wachstumspartner für Unternehmen. Wir beraten, bauen KI-Software, Automatisierungen, Websites und Marketing und bleiben an der Seite unserer Kunden, solange sie uns brauchen.</p>
+      <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="/ergebnisse">Kundenergebnisse ansehen</a></div>
+    </div>
+  </section>
+
+  <section class="sx is-tight" style="padding-top:0" aria-label="Mango Studio in Zahlen">
+    <div class="wx"><ul class="nm">
+      <li><b>7 Länder</b><p>Kunden in Deutschland, Österreich, der Slowakei, den USA, Kolumbien, Neuseeland und Australien</p></li>
+      <li><b>3 Sprachen</b><p>Wir arbeiten auf Deutsch, Englisch und Spanisch</p></li>
+      <li><b>1 Team</b><p>Für Marketing und Technik, von der Idee bis zum laufenden System</p></li>
+    </ul></div>
+  </section>
+
+  <section class="dk3-s" aria-labelledby="h-st">
+    <div class="dk3 is-3">
+      <h2 class="h2" id="h-st">Woher <em>Mango</em> kommt</h2>
+      <ul>{story.map(([k, t, p]) => <li><span>{k}</span><h3>{t}</h3><p>{p}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="sx" aria-labelledby="h-fo">
+    <div class="wx">
+      <h2 class="h2" id="h-fo" style="margin-bottom:40px">Die <em>Gründer</em></h2>
+      <ul class="fd">
+        {founders.map((f) => (
+          <li>
+            <img src={f.img} alt={f.n} loading="lazy" />
+            <div>
+              <h3>{f.n}</h3>
+              <p class="fd-r">{f.r}</p>
+              <p class="chips is-s">{f.chips.map((c) => <span>{c}</span>)}</p>
+              <p>{f.p}</p>
+              <p class="fd-l">Sprachen: {f.l}</p>
+              <a class="b b-line" href={f.u}>Zum Profil</a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-wb">
+    <div class="wx">
+      <h2 class="h2" id="h-wb" style="margin-bottom:40px">Was wir <em>bauen</em></h2>
+      <ul class="bc">
+        {build.map((c) => (
+          <li>
+            <div class:list={['bc-v', 'is-' + c.k]} aria-hidden="true"><Vis k={c.k} /></div>
+            <div class="bc-t"><h3>{c.h}</h3><p>{c.p}</p><p class="chips">{c.chips.map(([n, u]) => <a href={u}>{n}</a>)}</p></div>
+          </li>
+        ))}
+      </ul>
+      <p class="ctr"><a class="b b-line" href="/leistungen">Alle Leistungen ansehen</a></p>
+    </div>
+  </section>
+
+  <section class="vl-s" aria-labelledby="h-vl">
+    <div class="vl">
+      <h2 class="h2" id="h-vl">Wofür wir <em>stehen</em></h2>
+      <ul>{values.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="sx kq" style="padding-bottom:40px" aria-label="Kunden">
+    <div class="wx">
+      <blockquote>„Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote>
+      <p class="kq-n">Andreas Klose, Inhaber, Immobilien Klose</p>
+    </div>
+  </section>
+  <LogoRow centre n={10} label="Unternehmen in sieben Ländern arbeiten mit uns" />
+
+  <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-wo">
+    <div class="wx"><div class="wo">
+      <div>
+        <h2 id="h-wo">Zuhause im Wendland, unterwegs für Kunden weltweit</h2>
+        <p>Unser Sitz ist Neu Darchau in Niedersachsen. Wir arbeiten mit Kunden vor Ort und per Video, auf Deutsch, Englisch und Spanisch.</p>
+        <p class="wo-a">Mango Studio · Im Dorfe 11 · 29490 Neu Darchau</p>
       </div>
-      <figure class="sp-vis ab-ph"><img src={founders.src} alt={founders.alt} /></figure>
-    </div>
+      <div class="wo-v" aria-hidden="true"><div class="uc"><p class="uc-h"><b>Mango Studio</b><span>WENDLAND</span></p><p class="uc-l">Sitz<b>Neu Darchau</b></p><p class="uc-l">Kunden<b>7 Länder</b></p><p class="uc-l">Gespräche<b>vor Ort und per Video</b></p></div></div>
+    </div></div>
   </section>
 
-  <section class="m28" aria-labelledby="h-k">
-    <div class="m28-w fx-g" style="border-top:0;padding-top:0">
-      <h2 id="h-k">Mango Studio in Kürze</h2>
-      <dl class="ab-f">{facts.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
-    </div>
-  </section>
-
-  <section class="m28 is-paper" aria-labelledby="h-s">
-    <div class="m28-w">
-      <div class="m28-top"><h2 class="m28-h" id="h-s">Woher Mango kommt</h2></div>
-      <ol class="stp is-3">{story.map(([k, a, b]) => <li><span class="ab-y">{k}</span><h3>{a}</h3><p>{b}</p></li>)}</ol>
-    </div>
-  </section>
-
-  <section class="m28" aria-labelledby="h-t">
-    <div class="m28-w">
-      <div class="m28-top"><h2 class="m28-h" id="h-t">Das Team</h2></div>
-      <div class="two">
-        {team.map(([n, r, w, l, href, ph]) => <div class="ab-p"><img src={ph} alt={n} width="96" height="96" loading="lazy" /><h3>{n}</h3><ul><li>{r}</li><li>{w}</li><li>{l}</li></ul><p style="margin-top:18px"><a class="tlink" href={href}>Zum Profil</a></p></div>)}
-      </div>
-    </div>
-  </section>
-
-  <div class="mb">
-    <section class="mb-sec" aria-labelledby="h-w"><div class="mb-w mb-g">
-      <div><h2 id="h-w">Wie wir arbeiten</h2><p class="mb-sub"><a href="/so-arbeiten-wir">Der Ablauf Schritt für Schritt</a></p></div>
-      <div><ul class="mb-list">{how.map((a) => <li><h3>{a}</h3></li>)}</ul></div>
-    </div></section>
-  </div>
-  <Cta />
+  <Cta h="Lernen wir uns <em>kennen</em>." />
 </Base>

@@ -1,0 +1,16 @@
+---
+const base = [
+  ['Gespräch', 'Sie erzählen uns, was Sie bremst. Wir sehen uns Ihre Abläufe, Ihre Software und Ihre Zahlen an.'],
+  ['Plan und Festpreis', 'Sie bekommen einen klaren Plan, was wir bauen, bis wann und zu welchem Preis.'],
+  ['Bauen und einführen', 'Wir bauen, testen und schulen Ihr Team, bis alles im Alltag läuft.'],
+  ['Betreuen und verbessern', 'Wir bleiben da, passen an und bauen weiter, wenn Ihr Unternehmen wächst.'],
+];
+const { steps, h = 'So <em>arbeiten</em> wir', id = 'h-steps', lead } = Astro.props;
+---
+<section class="sx is-tight" aria-labelledby={id}>
+  <div class="wx">
+    <h2 class="h2" id={id} set:html={h} />
+    {lead && <p class="lead is-under">{lead}</p>}
+    <ol class:list={["sw", (steps || base).length === 3 && "is-3"]}>{(steps || base).map(([t, d], i) => <li><span>0{i + 1}</span><h3>{t}</h3><p>{d}</p></li>)}</ol>
+  </div>
+</section>

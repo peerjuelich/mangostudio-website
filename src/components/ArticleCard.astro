@@ -1,0 +1,9 @@
+---
+const { a, i = 0, big = false } = Astro.props;
+const col = ['ink', 'sun', 'ember'][i % 3];
+---
+<a class:list={['ac', big && 'is-big']} href={`/wissen/${a.slug}`}>
+  <div class:list={['in-c', 'is-' + col]} aria-hidden="true"><span>{a.cover[0]}</span><span>{a.cover[1]}</span></div>
+  <p class="in-k">{a.category} · {a.readingTime} Min. Lesezeit</p>
+  <h3>{a.name}</h3>
+</a>

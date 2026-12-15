@@ -13,7 +13,15 @@ export default defineConfig({
   site: 'https://mangostudio.ai',
   trailingSlash: 'never',
   build: { format: 'file' },
-  redirects: { '/individuelle-projekte': '/ki-automatisierung', '/contact': '/kontakt', '/social-media': '/leistungen', '/linkedin': '/leistungen' },
+  redirects: {
+    '/individuelle-projekte': '/leistungen/ki-software', '/contact': '/kontakt', '/social-media': '/leistungen/vertrieb-und-marketing', '/linkedin': '/leistungen',
+    '/websites': '/leistungen/websites', '/google-ads': '/leistungen/google-ads', '/ki-automatisierung': '/leistungen/backoffice-automatisierung',
+    '/sichtbarkeits-analyse': '/leistungen/sichtbarkeit-google-ki', '/umsetzung': '/leistungen/sichtbarkeit-google-ki', '/monatliche-betreuung': '/leistungen/laufende-betreuung',
+    '/so-arbeiten-wir': '/#so-arbeiten-wir', '/studien/ki-empfehlungsstudie-2026': '/wissen', '/fakten': '/ueber-uns', '/daten-und-ki': '/ueber-uns', '/was-die-ki-ueber-uns-sagt': '/ueber-uns',
+    '/wissen/geo-marketing-immobilienmakler-anbieter': '/immobilienmakler',
+    '/kategorie/ki-sichtbarkeit': '/kategorie/sichtbarkeit', '/kategorie/google-seo': '/kategorie/sichtbarkeit', '/kategorie/preise-agenturwahl': '/kategorie/websites-und-werbung',
+    '/kategorie/website-anfragen': '/kategorie/websites-und-werbung', '/kategorie/google-ads': '/kategorie/websites-und-werbung', '/kategorie/automatisierung': '/kategorie/software-und-automatisierung',
+  },
   integrations: [sitemap({ serialize(item) { const m = item.url.match(/\/wissen\/([^/]+)$/); if (m && articleDates[m[1]]) item.lastmod = articleDates[m[1]]; return item; } })],
   vite: { build: { rollupOptions: { output: { assetFileNames: '_astro/[name][extname]' } } } },
 });

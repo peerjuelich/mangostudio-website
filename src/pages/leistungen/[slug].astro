@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cta from '../../components/Cta.astro';
+import Vis from '../../components/Vis.astro';
+import Steps from '../../components/Steps.astro';
+import LogoRow from '../../components/LogoRow.astro';
+import Faq from '../../components/Faq.astro';
+import ResultCard from '../../components/ResultCard.astro';
+import services from '../../../content/services.json';
+import { byslug, own } from '../../data/cases.js';
+import { serviceGroups } from '../../data/nav.js';
+
+export function getStaticPaths() { return services.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
+const { s } = Astro.props;
+const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
+const flat = serviceGroups.flatMap((g) => g.items);
+const info = (slug) => flat.find(([, , u]) => u.endsWith('/' + slug));
+const cards = s.results.map((r) => (typeof r === 'string' ? byslug[r] : own(r.own, r.t)));
+const url = `https://mangostudio.ai/leistungen/${s.slug}`;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Leistungen', item: 'https://mangostudio.ai/leistungen' }, { '@type': 'ListItem', position: 2, name: s.name, item: url }] },
+];
+---
+<Base title={s.title} description={s.lead} schema={schema}>
+  <section class="ph" aria-labelledby="h1">
+    <div class="wx ph-g">
+      <div>
+        <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
+        <h1 id="h1" set:html={em(s.h1)} />
+        <p class="ph-l">{s.lead}</p>
+        <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="#ergebnisse">Beispiele ansehen</a></div>
+      </div>
+      <div class:list={['ph-v', 'is-' + s.group]} aria-hidden="true"><Vis k={s.vis} /></div>
+    </div>
+  </section>
+  <LogoRow />
+
+  <section class="sx is-tight" aria-labelledby="h-fw" style="padding-top:0">
+    <div class="wx fw">
+      <h2 class="h2" id="h-fw">Für wen ist das?</h2>
+      <ul>{s.who.map((w) => <li>{w}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="dk3-s" aria-labelledby="h-bu">
+    <div class="dk3">
+      <h2 class="h2" id="h-bu">Was wir für Sie <em>bauen</em></h2>
+      <ul>{s.build.map(([t, d, g], i) => <li><span>0{i + 1}</span><h3>{t}</h3><p>{d}</p><p class="g">Ihr Gewinn: {g}</p></li>)}</ul>
+    </div>
+  </section>
+
+  <Steps steps={s.steps} h="So <em>läuft</em> es" />
+
+  <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
+    <div class="wx">
+      <div class="hrow is-btn"><h2 class="h2" id="h-er">Für <em>Kunden</em> gebaut</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
+      <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2', cards.length === 4 && 'is-4']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
+    </div>
+  </section>
+
+  <Faq faq={s.faq} h="Fragen" />
+
+  <section class="sx is-tight" aria-labelledby="h-rel" style="padding-top:0">
+    <div class="wx">
+      <h2 class="h2" id="h-rel" style="font-size:32px">Passt dazu</h2>
+      <div class="rel">{s.related.map((r) => { const [n, d, u] = info(r); return <a href={u}><div><b>{n}</b><span>{d}</span></div><i aria-hidden="true">→</i></a>; })}</div>
+    </div>
+  </section>
+
+  <Cta h={em(s.cta)} />
+</Base>

@@ -1,88 +1,64 @@
 ---
-// One case study. Data in content/ergebnisse/<slug>.json (taken over from the earlier site, text unchanged).
-import fs from 'node:fs';
-import path from 'node:path';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
-
-export function getStaticPaths() {
-  const dir = path.resolve('content/ergebnisse');
-  const all = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
-  return all.map((d) => ({ params: { slug: d.slug }, props: { d, others: all.filter((o) => o.slug !== d.slug).slice(0, 3) } }));
-}
-const { d, others } = Astro.props;
-const isUrl = (v) => /^https?:\/\//.test(v);
-const groups = d.story.map((s) => {
-  const out = []; let list = null;
-  for (const p of s.parts) {
-    if (p[0] === 'li') { if (!list) { list = { t: 'ul', items: [] }; out.push(list); } list.items.push(p[1]); }
-    else { list = null; out.push(p[0] === 'img' ? { t: 'img', src: p[1], alt: p[2] } : p[0] === 'quote' ? { t: 'quote', text: p[1], name: p[2], by: p[3] || [] } : { t: p[0], text: p[1] }); }
-  }
-  return { h: s.h, blocks: out };
-});
-const showLog = d.slug === 'immobilien-klose' && d.log.length > 1;
+import Steps from '../../components/Steps.astro';
+import ResultCard from '../../components/ResultCard.astro';
+import { cases } from '../../data/cases.js';
+export function getStaticPaths() { return cases.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const i = cases.indexOf(c);
+const more = [1, 2, 3].map((k) => cases[(i + k) % cases.length]);
+const plain = c.h1.replace(/<[^>]+>/g, '');
+const url = `https://mangostudio.ai${c.href}`;
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: d.h1, description: d.description, image: d.cover, author: { '@type': 'Organization', name: 'Mango Studio' }, publisher: { '@type': 'Organization', name: 'Mango Studio' }, mainEntityOfPage: `https://mangostudio.ai/ergebnisse/${d.slug}` },
-  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Ergebnisse', item: 'https://mangostudio.ai/ergebnisse' },
-    { '@type': 'ListItem', position: 2, name: d.facts[0]?.[1] || d.h1, item: `https://mangostudio.ai/ergebnisse/${d.slug}` } ] },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: plain, description: c.lead, url, author: { '@id': 'https://mangostudio.ai/#organization' }, publisher: { '@id': 'https://mangostudio.ai/#organization' }, about: c.client },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kundenergebnisse', item: 'https://mangostudio.ai/ergebnisse' }, { '@type': 'ListItem', position: 2, name: c.client, item: url }] },
 ];
 ---
-<Base title={d.title} description={d.description} schema={schema}>
-  <section class="cs-h" aria-labelledby="h1">
-    <div class="cs-w">
+<Base title={`${c.client}: ${c.built} | Mango Studio`} description={c.lead} schema={schema} type="article">
+  <section class="ph" aria-labelledby="h1">
+    <div class="wx ph-g">
       <div>
-        <p class="sp-bc"><a href="/">Start</a> / <a href="/ergebnisse">Ergebnisse</a></p>
-        <p class="kick"><i></i>{d.label}{d.status && <span class="cs-st">{d.status}</span>}</p>
-        <h1 id="h1">{d.h1}</h1>
-        <p class="cs-in">{d.lead}</p>
+        <p class="crumb"><a href="/ergebnisse">Kundenergebnisse</a> / {c.client} · {c.country}</p>
+        {c.logo && <img class="ph-logo" src={c.logo} alt={c.client} />}
+        <h1 id="h1" set:html={c.h1} />
+        <p class="ph-l">{c.lead}</p>
       </div>
-      <dl class="cs-f">
-        <p class="kick"><i></i>Auf einen Blick</p>
-        {d.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{isUrl(v) ? <a href={v} rel="noopener" target="_blank">{v.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a> : v}</dd></div>)}
-      </dl>
+      <div class:list={['ph-v', 'rk-v', 'is-' + c.panel]} aria-hidden="true">
+        <div class="uc">
+          <p class="uc-h"><b>{c.ui.t}</b><span>{c.ui.b}</span></p>
+          {c.ui.rows.map(([l, r, ok]) => <p class="uc-l">{l}{ok === 1 && !r ? <span class="tick">✓</span> : ok ? <span class:list={['ok', ok === 2 && 'is-plain']}>{r}</span> : r ? <span>{r}</span> : null}</p>)}
+        </div>
+      </div>
     </div>
-    {d.cover && <figure class="cs-cov"><img src={d.cover} alt={d.coverAlt} /></figure>}
   </section>
 
-  {d.stats.length > 0 && (
-    <section class="m28" aria-label="In Zahlen">
-      <div class="m28-w">
-        <ul class="cs-n">{d.stats.map(([n, t]) => <li><b>{n}</b><span>{t}</span></li>)}</ul>
-      </div>
-    </section>
+  {c.gain && c.slug === 'michaelshof-sammatz' && (
+    <section class="sx is-tight" style="padding-top:0" aria-label="Ergebnis"><div class="wx"><div class="cs-g"><b>{c.gain}</b><p>{c.gainText}</p></div></div></section>
   )}
 
-  <section class="m28 is-tight">
-    <div class="m28-w">
-      {groups.map((g) => (
-        <div class="fx-g cs-g">
-          <h2>{g.h}</h2>
-          <div class="cs-b">
-            {g.blocks.map((b) => b.t === 'ul' ? <ul class="cs-ul">{b.items.map((i) => <li>{i}</li>)}</ul>
-              : b.t === 'img' ? <figure class="cs-im"><img src={b.src} alt={b.alt} loading="lazy" /></figure>
-              : b.t === 'quote' ? <figure class="cs-q"><blockquote>{b.text}</blockquote><figcaption><b>{b.name}</b>{b.by.map((x) => <span>{x}</span>)}</figcaption></figure>
-              : b.t === 'h3' ? <h3>{b.text}</h3> : <p>{b.text}</p>)}
-          </div>
-        </div>
-      ))}
-      {showLog && (
-        <div class="fx-g cs-g">
-          <h2>Messprotokoll</h2>
-          <div class="cs-b"><div class="cmp-wrap"><table class="cmp">
-            <thead><tr>{d.log[0].map((c) => <th>{c}</th>)}</tr></thead>
-            <tbody>{d.log.slice(1).map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
-          </table></div><p class="rs-src">Alle Werte aus unseren Messungen.</p></div>
-        </div>
-      )}
+  <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-t">
+    <div class="wx cs-t"><h2 class="h2" id="h-t">Die Aufgabe</h2><p>{c.task}</p></div>
+  </section>
+
+  <section class="dk3-s" aria-labelledby="h-bu">
+    <div class:list={['dk3', c.items.length === 3 && 'is-3', c.items.length <= 2 && 'is-2', c.items.length === 5 && 'is-3']}>
+      <h2 class="h2" id="h-bu">Was wir <em>gebaut</em> haben</h2>
+      <ul>{c.items.map(([t, d], k) => <li><span>0{k + 1}</span><h3>{t}</h3><p>{d}</p></li>)}</ul>
     </div>
   </section>
 
-  <section class="m28 is-line" aria-labelledby="h-o">
-    <div class="m28-w">
-      <div class="m28-top"><h2 class="m28-h" id="h-o">Weitere Ergebnisse</h2><p class="m28-lead"><a class="tlink" href="/ergebnisse">Alle Ergebnisse ansehen</a></p></div>
-      <div class="cs-o">{others.map((o) => <a href={`/ergebnisse/${o.slug}`}><img src={o.cover} alt="" loading="lazy" /><span class="kick"><i></i>{o.label}</span><b>{o.h1}</b></a>)}</div>
+  <Steps steps={c.steps} h="So <em>lief</em> es" />
+
+  {c.quote && (
+    <section class="sx is-tight" style="padding-top:0" aria-label="Kundenstimme"><div class="wx"><figure class="qs" style="margin:0"><blockquote>„{c.quote[0]}“</blockquote><p><b>{c.quote[1]}</b>, {c.quote[2]}</p></figure></div></section>
+  )}
+
+  <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-m">
+    <div class="wx">
+      <div class="hrow is-btn"><h2 class="h2" id="h-m">Weitere Ergebnisse</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
+      <ul class="rc">{more.map((m) => <li><ResultCard c={m} /></li>)}</ul>
     </div>
   </section>
-  <Cta />
+  <Cta h="Was sollen wir für Sie <em>bauen</em>?" />
 </Base>

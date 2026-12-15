@@ -1,10 +1,11 @@
 ---
 name: Wie gewinnt eine Steuerkanzlei neue Mandanten über Google und ChatGPT?
 slug: steuerkanzlei-mandanten-google-chatgpt
+cover_words: Neue | Mandanten
 category: Branchen
 seo_title: Steuerkanzlei: neue Mandanten über Google und ChatGPT
 meta_description: Steuerkanzleien gewinnen online Mandanten über ein gepflegtes Google-Profil, eine Seite je Schwerpunkt und faire Bewertungen, im Rahmen von § 57a StBerG.
-answer: Eine Steuerkanzlei gewinnt über Google und ChatGPT neue Mandanten, wenn beide Systeme sie einer konkreten Anfrage zuordnen können: mit einem vollständigen Google-Unternehmensprofil, einer eigenen Seite für jeden Schwerpunkt und regelmäßigen Bewertungen. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der Website des Anbieters selbst. Was auf diesen Seiten stehen darf, regeln § 57a StBerG und § 9 der Berufsordnung der Bundessteuerberaterkammer.
+answer: Eine Steuerkanzlei gewinnt über Google und ChatGPT neue Mandanten, wenn beide Systeme sie einer konkreten Anfrage zuordnen können: mit einem vollständigen Google-Unternehmensprofil, einer eigenen Seite für jeden Schwerpunkt und regelmäßigen Bewertungen. Was auf diesen Seiten stehen darf, regeln § 57a StBerG und § 9 der Berufsordnung der Bundessteuerberaterkammer.
 answer_word: gewinnt
 reading_time: 14
 offer_page: /kostenloser-check
@@ -28,9 +29,9 @@ written_on: 15.12.2026
 
 <h2>Wo suchen neue Mandanten heute nach einer Steuerkanzlei?</h2>
 <p>Die Auswahl ist groß: Laut Berufsstatistik 2025 der Bundessteuerberaterkammer waren zum Stichtag 1. Januar 2026 insgesamt 89.549 Steuerberaterinnen und Steuerberater Mitglied einer Steuerberaterkammer. Wer online eine Kanzlei sucht, bekommt bei Google eine Karte mit Einträgen und darüber oft eine KI-Antwort, bei ChatGPT eine kurze Liste mit Namen. Beide Wege führen zu wenigen Kanzleien, und die Kanzlei, die dort nicht vorkommt, wird gar nicht erst verglichen.</p>
-<p>Entscheidend ist, wie die Frage gestellt wird. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a>, erhoben am 15. und 20. Oktober 2026, nannte die KI in 174 von 182 Antworten konkrete Unternehmen, wenn nach einem Anbieter gefragt wurde. Beschrieben die Fragenden dagegen nur ihr Problem, nannte die KI laut derselben Studie nur in 6 von 110 Antworten einen Anbieter.</p>
+<p>Entscheidend ist, wie die Frage gestellt wird.</p>
 <p>Für eine Steuerkanzlei heißt das: Eine Frage wie „Kann ich mein Arbeitszimmer absetzen?“ bringt eine allgemeine Steuerauskunft, aber keinen Kanzleinamen. Eine Frage wie „Steuerberater für Ärzte in Köln“ bringt Namen. Ihre Website und Ihr Google-Profil müssen deshalb die Anbieterfrage beantworten: wer Sie sind, für wen Sie arbeiten, was Sie übernehmen und in welcher Stadt.</p>
-<p>Woher die KI ihr Wissen über Anbieter holt, zeigt die folgende Tabelle. Sie gibt an, welche Quellentypen ChatGPT und die KI-Antworten von Google in der KI-Empfehlungsstudie 2026 (Oktober 2026) zitiert haben.</p>
+<p>Woher die KI ihr Wissen über Anbieter holt, zeigt die folgende Tabelle.</p>
 <table>
 <thead>
 <tr><th>Quellentyp</th><th>ChatGPT</th><th>KI-Antworten von Google</th></tr>
@@ -44,7 +45,7 @@ written_on: 15.12.2026
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody>
 </table>
-<p>Die eigene Kanzlei-Website ist damit die wichtigste einzelne Quelle. Laut KI-Empfehlungsstudie 2026 (Oktober 2026) stellte ChatGPT Anbieterantworten zudem aus Karteneinträgen in der Nähe der fragenden Person zusammen: Alle 17 Agenturen, die in kartenbasierten Antworten genannt wurden, zeigten eine vollständige Straßenadresse in der jeweiligen Stadt. Eine vollständige Adresse auf Website und Google-Profil gehört deshalb zu den Grundlagen. Wie <a href="/glossar/seo">SEO</a> für Google und <a href="/glossar/geo">GEO</a> für KI-Antworten zusammenhängen, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
+<p>Die eigene Kanzlei-Website ist damit die wichtigste einzelne Quelle. Eine vollständige Adresse auf Website und Google-Profil gehört deshalb zu den Grundlagen. Wie <a href="/glossar/seo">SEO</a> für Google und <a href="/glossar/geo">GEO</a> für KI-Antworten zusammenhängen, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 
 <h2>Was darf eine Steuerkanzlei laut Berufsrecht online sagen?</h2>
 <p>Der Ausgangspunkt steht in <a href="https://www.gesetze-im-internet.de/stberg/__57.html">§ 57 Abs. 1 StBerG</a>: „Steuerberater und Steuerbevollmächtigte haben ihren Beruf unabhängig, eigenverantwortlich, gewissenhaft, verschwiegen und unter Verzicht auf berufswidrige Werbung auszuüben.“ Verboten ist also berufswidrige Werbung, nicht Werbung an sich.</p>
@@ -67,7 +68,7 @@ written_on: 15.12.2026
 <p>Dieser Abschnitt gibt die Gesetzestexte wieder und ist keine Rechtsberatung: Ob eine konkrete Formulierung zulässig ist, entscheidet im Einzelfall die zuständige Steuerberaterkammer oder ein Rechtsanwalt.</p>
 
 <h2>Wie sieht eine Schwerpunktseite aus, die Mandanten und KI verstehen?</h2>
-<p>Eine Schwerpunktseite beantwortet eine einzige Anbieterfrage, zum Beispiel „Steuerberatung für Zahnärzte in Münster“ oder „Erbschaftsteuer bei Immobilien in Hamburg“. Die allgemeine Leistungsseite mit einer langen Liste von Stichworten reicht dafür nicht, weil sie keine dieser Fragen vollständig beantwortet. Weil die Website des Anbieters laut KI-Empfehlungsstudie 2026 (Oktober 2026) bei ChatGPT 61 % und bei Google 51 % der zitierten Quellen stellte, entscheidet diese Seite oft, ob die Kanzlei in einer Antwort vorkommt.</p>
+<p>Eine Schwerpunktseite beantwortet eine einzige Anbieterfrage, zum Beispiel „Steuerberatung für Zahnärzte in Münster“ oder „Erbschaftsteuer bei Immobilien in Hamburg“. Die allgemeine Leistungsseite mit einer langen Liste von Stichworten reicht dafür nicht, weil sie keine dieser Fragen vollständig beantwortet.</p>
 <p>Google beschreibt den Maßstab in seiner Anleitung zu hilfreichen Inhalten (Stand Dezember 2026): „Die automatisierten Ranking-Systeme von Google sind darauf ausgelegt, hilfreichen, vertrauenswürdigen Informationen für Nutzer Vorrang zu geben“. Zu den Fragen, mit denen Seitenbetreiber ihre Inhalte prüfen sollen, gehört: „Ist es für deine Besucher offensichtlich, wer deine Inhalte erstellt hat?“</p>
 <p>Für eine Steuerkanzlei passt das gut zum Berufsrecht, weil sachliche Information gefragt ist und Anpreisung nicht. Eine gute Schwerpunktseite enthält diese Bausteine:</p>
 <ul>
@@ -105,8 +106,8 @@ written_on: 15.12.2026
 <h2>Was muss technisch stimmen, damit Google und ChatGPT die Kanzlei-Website lesen?</h2>
 <p>Für die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> und die anderen KI-Funktionen der Google-Suche gilt laut Google Search Central, Stand Dezember 2026: Damit eine Seite dort angezeigt werden kann, „muss sie indexiert und für die Anzeige in der Google Suche mit einem Snippet geeignet sein“. Zusätzlich muss die Website in der Search Console in die generativen KI-Funktionen der Google-Suche einbezogen sein. Laut der Search-Console-Hilfe ist das die Standardeinstellung für alle Properties; es lohnt sich trotzdem, unter „Einstellungen“ nachzusehen, dass niemand die Website ausgeschlossen hat.</p>
 <p>Für ChatGPT ist der Crawler OAI-SearchBot zuständig. OpenAI schreibt dazu: „OAI-SearchBot is used to surface websites in search results in ChatGPT’s search features.“ Und weiter: „Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers“. Prüfen Sie deshalb in der Datei robots.txt Ihrer Website oder lassen Sie Ihren Webdienstleister prüfen, dass OAI-SearchBot nicht gesperrt ist.</p>
-<p>Google und ChatGPT kommen oft zu unterschiedlichen Ergebnissen. In der KI-Empfehlungsstudie 2026 (Oktober 2026) nannten beide nur in 32 von 91 Fragepaaren mindestens ein identisches Unternehmen. Wer nur bei Google nachsieht, weiß also wenig darüber, was ChatGPT zur eigenen Kanzlei sagt, und umgekehrt.</p>
-<p>Laut derselben Studie (Oktober 2026) gab die KI in rund 146 von 884 Antworten selbst an, dass ihre Empfehlungen ungeprüft sind. Stehen Name, Adresse, Telefonnummer und Schwerpunkte auf Website, Google-Profil und in Verzeichnissen gleich, muss eine KI weniger raten.</p>
+<p>Google und ChatGPT kommen oft zu unterschiedlichen Ergebnissen. Wer nur bei Google nachsieht, weiß also wenig darüber, was ChatGPT zur eigenen Kanzlei sagt, und umgekehrt.</p>
+<p>Stehen Name, Adresse, Telefonnummer und Schwerpunkte auf Website, Google-Profil und in Verzeichnissen gleich, muss eine KI weniger raten.</p>
 
 <h2>Welche Schritte kann eine Kanzlei ohne Agentur sofort erledigen?</h2>
 <p>Diese Schritte schafft eine Kanzlei ohne fremde Hilfe, mit einem Zugang zu Website und Google-Profil.</p>
@@ -138,7 +139,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026 (erhoben am 15. und 20.10.2026)</li>
+
 <li>Steuerberatungsgesetz (StBerG), § 57 Allgemeine Berufspflichten, https://www.gesetze-im-internet.de/stberg/__57.html, geprüft am 15.12.2026</li>
 <li>Steuerberatungsgesetz (StBerG), § 57a Werbung, https://www.gesetze-im-internet.de/stberg/__57a.html, geprüft am 15.12.2026</li>
 <li>Steuerberatungsgesetz (StBerG), § 43 Berufsbezeichnung, https://www.gesetze-im-internet.de/stberg/__43.html, geprüft am 15.12.2026</li>
@@ -155,7 +156,6 @@ written_on: 15.12.2026
 <li>Google Search Console-Hilfe, Einstellung für generative KI-Funktionen der Google Suche, https://support.google.com/webmasters/answer/16908024, geprüft am 15.12.2026</li>
 <li>OpenAI, Overview of OpenAI Crawlers (OAI-SearchBot), https://developers.openai.com/api/docs/bots, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Darf ich als Steuerberater mit Schwerpunkten werben?
 A: § 57a StBerG erlaubt Werbung, die sachlich über die berufliche Tätigkeit informiert, und Seiten zu bestimmten Mandantengruppen tun genau das. Hinweise auf besondere Kenntnisse müssen nach § 9 Abs. 2 und 3 BOStB räumlich getrennt von Name und Berufsbezeichnung stehen, dürfen nicht mit einer Fachberaterbezeichnung verwechselbar sein und müssen belegbar sein. Die konkrete Formulierung klären Sie im Zweifel mit Ihrer Steuerberaterkammer.

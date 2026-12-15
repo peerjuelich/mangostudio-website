@@ -1,0 +1,9 @@
+---
+const { faq, h = 'Häufige Fragen', id = 'h-faq' } = Astro.props;
+---
+<section class="sx is-tight" aria-labelledby={id}>
+  <div class="wx fa">
+    <h2 class="h2" id={id}>{h}</h2>
+    <div>{faq.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>
+  </div>
+</section>

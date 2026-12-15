@@ -1,10 +1,11 @@
 ---
 name: Wie optimiere ich mein Google-Unternehmensprofil?
 slug: google-unternehmensprofil-optimieren
-category: Google & SEO
+cover_words: Google- | Profil
+category: Sichtbarkeit in Google und KI
 seo_title: Google-Unternehmensprofil optimieren für lokales SEO
 meta_description: Profil bestätigen, Name und Adresse nach Googles Regeln, genaue Hauptkategorie, vollständige Angaben, Rezensionen beantworten: die Checkliste nach Wirkung.
-answer: Bestätigen Sie Ihr Profil, tragen Sie Name, Adresse und Telefonnummer genau nach den Richtlinien von Google ein und füllen Sie Kategorie, Öffnungszeiten, Leistungen und Fotos vollständig aus, denn Google ordnet lokale Ergebnisse laut eigener Hilfe nach Relevanz, Entfernung und Bekanntheit. Antworten Sie außerdem auf Rezensionen und halten Sie dieselben Daten auf Ihrer Website und anderen Kartendiensten gleich. Laut der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 16 % der von ChatGPT zitierten Quellen aus Verzeichnissen und Kartenlisten.
+answer: Bestätigen Sie Ihr Profil, tragen Sie Name, Adresse und Telefonnummer genau nach den Richtlinien von Google ein und füllen Sie Kategorie, Öffnungszeiten, Leistungen und Fotos vollständig aus, denn Google ordnet lokale Ergebnisse laut eigener Hilfe nach Relevanz, Entfernung und Bekanntheit. Antworten Sie außerdem auf Rezensionen und halten Sie dieselben Daten auf Ihrer Website und anderen Kartendiensten gleich.
 answer_word: optimiere
 reading_time: 17
 offer_page: /umsetzung
@@ -12,17 +13,8 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Das <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a> ist der kostenlose Eintrag eines Betriebs in der Google-Suche und in Google Maps, mit Adresse, Öffnungszeiten, Fotos und Bewertungen. Optimieren heißt hier, die Regeln von Google einzuhalten und alle Felder vollständig und richtig auszufüllen. Alle Regeln in diesem Beitrag stammen aus der Unternehmensprofil-Hilfe von Google (Stand Dezember 2026), die Zahlen zu KI-Antworten aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026).</p>
-<table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
-<tr><td>Wonach ordnet Google lokale Ergebnisse?</td><td>Nach Relevanz, Entfernung und Bekanntheit (Google, Stand Dezember 2026)</td></tr>
-<tr><td>Was gehört in den Firmennamen?</td><td>Nur der Name, der auch auf Schild, Website und Briefpapier steht (Google, Stand Dezember 2026)</td></tr>
-<tr><td>Wie viele Kategorien sind möglich?</td><td>Eine Hauptkategorie und bis zu 9 weitere (Google, Stand Dezember 2026)</td></tr>
-<tr><td>Wie lang darf die Beschreibung sein?</td><td>Höchstens 750 Zeichen, ohne Links und HTML (Google, Stand Dezember 2026)</td></tr>
-<tr><td>Kann ich ein besseres Ranking kaufen?</td><td>Nein, laut Google gibt es keinen Weg, dafür zu bezahlen (Stand Dezember 2026)</td></tr>
-<tr><td>Verbindet Google das Profil mit seinen KI-Antworten?</td><td>Ja, laut Google kann das Profil helfen, Leistungen in KI-Antworten sichtbar zu machen (Leitfaden, Stand 02.12.2026)</td></tr>
-<tr><td>Bezieht ChatGPT lokale Daten aus Bing?</td><td>Das dokumentieren weder OpenAI noch Microsoft auf den geprüften Seiten (Stand Dezember 2026)</td></tr>
-<tr><td>Spielt das Profil für KI-Antworten eine Rolle?</td><td>Verzeichnisse und Kartenlisten stellten 16 % der Quellen von ChatGPT und 3 % der Quellen von Google (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
-</tbody></table>
+<p>Das <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a> ist der kostenlose Eintrag eines Betriebs in der Google-Suche und in Google Maps, mit Adresse, Öffnungszeiten, Fotos und Bewertungen. Optimieren heißt hier, die Regeln von Google einzuhalten und alle Felder vollständig und richtig auszufüllen.</p>
+
 
 <h2>Wonach ordnet Google die Unternehmensprofile in der lokalen Suche?</h2>
 <p>Google nennt auf der Hilfeseite <a href="https://support.google.com/business/answer/7091?hl=de">„Ranking in lokalen Suchergebnissen auf Google verbessern“</a> (Stand Dezember 2026) drei Hauptfaktoren für die lokalen Ergebnisse: Relevanz, Entfernung und Bekanntheit. Gemeint sind die Firmeneinträge mit Karte, die Google bei Suchen nach Betrieben in der Nähe zeigt.</p>
@@ -71,25 +63,19 @@ written_on: 15.12.2026
 <p>Beiträge ohne selbst gewählten Zeitraum archiviert Google laut derselben Seite (Stand Dezember 2026) nach sechs Monaten. Beiträge mit einer Telefonnummer im Text, die Google nicht dem Unternehmen zuordnen kann, werden unter Umständen abgelehnt, ebenso Inhalte von geringer Qualität wie Texte voller Rechtschreibfehler oder ohne Mehrwert. Einen Einfluss von Beiträgen auf das Ranking nennt Google auf den hier zitierten Seiten nicht.</p>
 
 <h2>Warum zählt das Unternehmensprofil auch für ChatGPT und die KI-Antworten von Google?</h2>
-<p>Ein Kartenprofil ist eine der Quellen, aus denen KI-Antworten Anbieter nennen. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen 16 % der von ChatGPT zitierten Quellen aus Verzeichnissen und Kartenlisten, bei den KI-Antworten von Google waren es 3 %. Gefragt wurde auf Deutsch, bei ChatGPT ohne Anmeldung und bei Google in der <a href="/glossar/ki-uebersicht">KI-Übersicht</a> und weiteren KI-Antworten.</p>
-<p>ChatGPT baute Antworten nach Anbietern laut der KI-Empfehlungsstudie 2026 (Oktober 2026) aus Kartenlisten in der Nähe der fragenden Person auf. Alle 17 Agenturen, die in solchen kartenbasierten Antworten genannt wurden, zeigten laut derselben Studie (Oktober 2026) eine vollständige Straßenadresse in dieser Stadt. Unter diesen Nennungen war also kein Profil mit ausgeblendeter Adresse, was für Betriebe mit Kundenempfang vor Ort ein Grund ist, die Adresse vollständig zu zeigen.</p>
+<p>Ein Kartenprofil ist eine der Quellen, aus denen KI-Antworten Anbieter nennen. Gefragt wurde auf Deutsch, bei ChatGPT ohne Anmeldung und bei Google in der <a href="/glossar/ki-uebersicht">KI-Übersicht</a> und weiteren KI-Antworten.</p>
+<p>Unter diesen Nennungen war also kein Profil mit ausgeblendeter Adresse, was für Betriebe mit Kundenempfang vor Ort ein Grund ist, die Adresse vollständig zu zeigen.</p>
 <p>Für die eigenen KI-Antworten hat Google den Zusammenhang selbst beschrieben. Im <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Leitfaden zur Optimierung für generative KI-Funktionen in der Google Suche</a> (zuletzt aktualisiert am 02.12.2026) schreibt Google, dass generative KI-Antworten Informationen über lokale Unternehmen enthalten können und dass Unternehmensprofile helfen können, Produkte und Leistungen in KI-Antworten und in den übrigen Suchergebnissen sichtbar zu machen. Google nennt das Unternehmensprofil damit ausdrücklich als einen Weg, in seinen KI-Antworten sichtbar zu werden, sagt aber keine Nennung zu.</p>
 <p>OpenAI beschreibt im Hilfeartikel <a href="https://help.openai.com/en/articles/9237897-searching-the-web">„Searching the web with ChatGPT“</a> (Stand Dezember 2026), dass ChatGPT einen ungefähren Standort aus der IP-Adresse nutzen kann, um passende lokale Ergebnisse zu liefern. Diesen Standort kann ChatGPT laut OpenAI mit vertrauenswürdigen Drittanbietern teilen, etwa für Firmeneinträge in der Nähe oder Wetterberichte. Welche Anbieter die Firmeneinträge liefern, nennt OpenAI auf dieser Seite nicht.</p>
 <p>Auf derselben Seite (Stand Dezember 2026) schreibt OpenAI, dass die Suche in ChatGPT teilweise mit anderen Suchanbietern zusammenarbeitet, und verweist für deren Umgang mit Suchanfragen auf die Datenschutzerklärungen von Microsoft und Shopify. Dass ChatGPT lokale Firmendaten aus Bing oder aus Bing Places bezieht, steht weder dort noch im Bing-Blog zu Bing Places, den wir am 15.12.2026 geprüft haben. Diese Verbindung wird oft behauptet, ist aber auf den geprüften Seiten der beiden Unternehmen nicht dokumentiert.</p>
-<p>Weil nicht bekannt ist, aus welchem Kartendienst ChatGPT einen Eintrag bezieht, ist es sinnvoll, Name, Adresse und Telefonnummer überall gleich zu halten. Dazu gehört die eigene Website, die laut der KI-Empfehlungsstudie 2026 (Oktober 2026) 61 % der Quellen von ChatGPT und 51 % der Quellen von Google stellte. Wie die Website dabei zusammenspielt, erklärt der Beitrag <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>.</p>
+<p>Weil nicht bekannt ist, aus welchem Kartendienst ChatGPT einen Eintrag bezieht, ist es sinnvoll, Name, Adresse und Telefonnummer überall gleich zu halten. Wie die Website dabei zusammenspielt, erklärt der Beitrag <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>.</p>
 
 <h2>Wo sollten dieselben Firmendaten außerhalb von Google stehen?</h2>
 <p>Neben Google betreiben Microsoft und Apple eigene Kartendienste mit eigenen Firmeneinträgen, und beide sind kostenlos. Die folgende Tabelle zeigt, was die Anbieter selbst zu diesen Einträgen dokumentieren und was zu KI-Antworten belegt ist, jeweils mit Quelle und Stand.</p>
-<table><thead><tr><th>Ort der Daten</th><th>Was der Anbieter oder die Quelle dokumentiert</th><th>Bezug zu KI-Antworten</th></tr></thead><tbody>
-<tr><td>Google-Unternehmensprofil</td><td>Eintrag in Google-Suche und Google Maps (Google-Hilfe, Stand Dezember 2026)</td><td>Laut Google kann das Profil helfen, Leistungen in KI-Antworten sichtbar zu machen (Leitfaden, 02.12.2026)</td></tr>
-<tr><td>Bing Places for Business</td><td>Kostenlose Einträge für Bing-Suche und Bing Maps, Übernahme aus Google möglich (Bing-Blog, 03.10.2025)</td><td>Copilot nennt Microsoft nur als künftige Verbindung, ChatGPT erwähnt der Beitrag nicht</td></tr>
-<tr><td>Apple Business</td><td>Kostenlose Ortskarten in Apple Maps, Safari und Spotlight (Apple, 24.03.2026)</td><td>Die Mitteilung nennt Siri als einen der Orte, an denen Betriebe Kunden erreichen, beschreibt aber keine KI-Antworten</td></tr>
-<tr><td>Eigene Website</td><td>Name, Adresse und Telefonnummer in derselben Form wie im Profil</td><td>61 % der Quellen von ChatGPT und 51 % der Quellen von Google (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
-<tr><td>Verzeichnisse und Kartenlisten</td><td>Branchenverzeichnisse und weitere Kartendienste</td><td>16 % der Quellen von ChatGPT und 3 % der Quellen von Google (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
-</tbody></table>
+
 <p>Bei Microsoft heißt der Eintrag Bing Places for Business. Laut dem <a href="https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research">Bing-Blog vom 3. Oktober 2025</a> ist Bing Places eine kostenlose Plattform für Einträge in der Bing-Suche und in Bing Maps, und die Übernahme von Einträgen aus Google wurde verbessert, sodass Name, Öffnungszeiten und Kontaktdaten besser erhalten bleiben. Wenn Ihr Google-Profil bereits stimmt, ist die Übernahme deshalb der schnellste Weg, dieselben Daten zu Bing zu bringen.</p>
 <p>Bei Apple heißt das Werkzeug seit dem 14. April 2026 Apple Business. Laut der <a href="https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/">Apple-Pressemitteilung vom 24. März 2026</a> ersetzt es das frühere Apple Business Connect, ist kostenlos und steuert die Ortskarten eines Betriebs in Apple Maps, Safari und Spotlight mit Fotos, Standortangaben und Öffnungszeiten. Bereits beanspruchte Standorte, Ortskarten und Fotos sollten laut Apple beim Start automatisch übernommen werden.</p>
-<p>Ob ein bestimmter KI-Dienst Ihren Eintrag bei Bing, Apple oder einem Verzeichnis liest, lässt sich mit den Angaben der Anbieter vom Dezember 2026 nicht sagen. Belegt ist, dass Google sein eigenes Profil mit seinen KI-Antworten verbindet und dass ChatGPT laut der KI-Empfehlungsstudie 2026 (Oktober 2026) lokale Antworten aus Kartenlisten aufbaute. Gleiche Daten an allen Orten schützen Sie davor, dass irgendwo eine alte Adresse oder Telefonnummer weitergegeben wird.</p>
+<p>Ob ein bestimmter KI-Dienst Ihren Eintrag bei Bing, Apple oder einem Verzeichnis liest, lässt sich mit den Angaben der Anbieter vom Dezember 2026 nicht sagen. Gleiche Daten an allen Orten schützen Sie davor, dass irgendwo eine alte Adresse oder Telefonnummer weitergegeben wird.</p>
 <p>So prüfen Sie den Stand Ihrer Einträge in einer halben Stunde selbst:</p>
 <ol>
 <li>Schreiben Sie Name, Adresse, Telefonnummer, Website und Öffnungszeiten aus Ihrem Google-Profil in eine Tabelle, das ist Ihre Vorlage.</li>
@@ -107,7 +93,7 @@ written_on: 15.12.2026
 <tr><td>3. Hauptkategorie und weitere Kategorien</td><td>Kategorien beeinflussen laut Google das lokale Ranking</td><td>Google, answer 7249669, Stand Dezember 2026</td></tr>
 <tr><td>4. Öffnungszeiten, Leistungen, Attribute, Beschreibung</td><td>Vollständige und korrekte Angaben erscheinen laut Google eher in lokalen Ergebnissen</td><td>Google, answer 7091, Stand Dezember 2026</td></tr>
 <tr><td>5. Rezensionen erbitten und beantworten</td><td>Zahl der Rezensionen und Bewertungen zählt zur Bekanntheit</td><td>Google, answer 7091, Stand Dezember 2026</td></tr>
-<tr><td>6. Gleiche Daten auf Website, Bing und Apple</td><td>Verlinkende Websites zählen zur Bekanntheit, die Abstimmung mit anderen Kartendiensten ist unsere Einschätzung</td><td>Google, answer 7091, und KI-Empfehlungsstudie 2026</td></tr>
+
 <tr><td>7. Fotos und Videos</td><td>Google beschreibt keinen Rankingeinfluss, Fotos helfen beim Wiedererkennen</td><td>Unsere Einschätzung</td></tr>
 <tr><td>8. Beiträge</td><td>Google beschreibt keinen Rankingeinfluss, Beiträge zeigen Neuigkeiten</td><td>Unsere Einschätzung</td></tr>
 </tbody></table>
@@ -139,11 +125,11 @@ written_on: 15.12.2026
 <p>Laut der Google-Hilfe zur Bestätigung (Stand Dezember 2026) dauert die Prüfung bis zu 5 Werktage, in seltenen Fällen länger. Welche Wege zur Bestätigung Ihnen offenstehen, etwa Videoaufnahme, Telefon, E-Mail oder Postkarte, legt Google selbst fest. Eine Postkarte kommt laut Google meist innerhalb von 14 Tagen an.</p>
 <h3>Was tue ich, wenn mein Profil gesperrt wurde?</h3>
 <p>Legen Sie über das Einspruchsformular von Google Einspruch ein, was laut der Google-Hilfe (Stand Dezember 2026) nur einmal möglich ist. Fügen Sie Nachweise bei, die zu Name und Adresse im Profil passen, etwa die Gewerbeanmeldung. Legen Sie für denselben Betrieb kein neues Profil an, davon rät Google ausdrücklich ab.</p>
-<p>Wenn Sie Ihr Profil, Ihre Website und Ihre Einträge bei Bing und Apple lieber in einem Durchgang in Ordnung bringen lassen möchten, finden Sie unter <a href="/umsetzung">Umsetzung</a> das passende Angebot von Mango Studio. Sie bekommen eine verständliche Liste dessen, was geändert wurde, und keine Zusage zu einer bestimmten Position in Google Maps oder einer Nennung in ChatGPT.</p>
+<p>Wenn Sie Ihr Profil, Ihre Website und Ihre Einträge bei Bing und Apple lieber in einem Durchgang in Ordnung bringen lassen möchten, finden Sie unter <a href="/leistungen/sichtbarkeit-google-ki">Umsetzung</a> das passende Angebot von Mango Studio. Sie bekommen eine verständliche Liste dessen, was geändert wurde, und keine Zusage zu einer bestimmten Position in Google Maps oder einer Nennung in ChatGPT.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>Google Unternehmensprofil-Hilfe: Ranking in lokalen Suchergebnissen auf Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Richtlinien für die Darstellung Ihres Unternehmens auf Google, https://support.google.com/business/answer/3038177?hl=de, geprüft am 15.12.2026</li>
 <li>Google Business Profile Help: Overview of Google Business Profile policies, https://support.google.com/business/answer/13762416?hl=en, geprüft am 15.12.2026</li>
@@ -164,7 +150,6 @@ written_on: 15.12.2026
 <li>Bing Blogs: Introducing the New Bing Places for Business, 03.10.2025, https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research, geprüft am 15.12.2026</li>
 <li>Apple Newsroom: Introducing Apple Business, 24.03.2026, https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Darf ich Suchbegriffe in den Firmennamen schreiben?
 A: Nein, laut den Richtlinien von Google (Stand Dezember 2026) sind unnötige Angaben im Namen nicht erlaubt und können zur Sperrung des Profils führen. Dazu zählen Beschreibungen von Leistungen, Ortsangaben und Slogans. Tragen Sie den Namen ein, der auch auf Ihrem Schild und Ihrem Briefpapier steht.

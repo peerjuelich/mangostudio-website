@@ -1,10 +1,11 @@
 ---
 name: Wie gewinnt ein B2B-Dienstleister oder Logistiker Anfragen über Google und ChatGPT?
 slug: b2b-dienstleister-anfragen-google-chatgpt
+cover_words: B2B | Anfragen
 category: Branchen
 seo_title: SEO für B2B und Logistik: Anfragen über Google und ChatGPT
 meta_description: B2B-Dienstleister und Logistiker gewinnen Anfragen mit eigenen Seiten je Leistung und Strecke, prüfbaren Belegen und einem sauberen Google-Profil.
-answer: Ein B2B-Dienstleister oder Logistiker gewinnt Anfragen mit einer eigenen Seite für jede Leistung und jede Strecke oder Region, die er regelmäßig bedient, gefüllt mit Angaben und Belegen, die nur dort gelten. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der Quellen, die ChatGPT zitierte, von den Websites der Anbieter selbst. Viele fast gleiche Stadtseiten schaden dagegen, weil Google sie in seinen Spamrichtlinien als Brückenseiten einordnet.
+answer: Ein B2B-Dienstleister oder Logistiker gewinnt Anfragen mit einer eigenen Seite für jede Leistung und jede Strecke oder Region, die er regelmäßig bedient, gefüllt mit Angaben und Belegen, die nur dort gelten. Viele fast gleiche Stadtseiten schaden dagegen, weil Google sie in seinen Spamrichtlinien als Brückenseiten einordnet.
 answer_word: gewinnt
 reading_time: 15
 offer_page: /sichtbarkeits-analyse
@@ -29,15 +30,15 @@ written_on: 15.12.2026
 
 <h2>Wie suchen Geschäftskunden heute nach einem Dienstleister oder Logistiker?</h2>
 <p>Künstliche Intelligenz gehört in vielen Unternehmen inzwischen zum Arbeitsalltag: Laut einer repräsentativen Befragung des Digitalverbands Bitkom unter 603 Unternehmen ab 20 Beschäftigten, veröffentlicht am 14.09.2026, setzen 57 Prozent der Unternehmen in Deutschland KI ein. Für Speditionen und technische Dienstleister heißt das, dass ein Teil der ersten Recherche ihrer Kunden in ChatGPT oder in der <a href="/glossar/ki-uebersicht">KI-Übersicht</a> von Google stattfindet, bevor jemand eine Website öffnet.</p>
-<p>Wie ein Einkäufer seine Frage stellt, entscheidet darüber, ob überhaupt Firmen genannt werden. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (erhoben im Oktober 2026) nannte die KI in 174 von 182 Antworten konkrete Firmen, wenn nach einem Anbieter gefragt wurde, und nur in 6 von 110 Antworten, wenn jemand ein Problem beschrieb. Ein Disponent, der nach einer „Spedition für Kühltransporte von Bayern nach Österreich“ fragt, stellt genau so eine Anbieterfrage.</p>
-<p>Solche Anbieterfragen verbinden fast immer eine Leistung mit einem Ort oder einer Strecke. Eine Website, die alle Leistungen auf einer einzigen Seite aufzählt, liefert für diese Kombination keine passende Antwort, die Google oder ChatGPT zitieren könnte.</p>
-<p>Geschäftskunden verlassen sich dabei nicht blind auf die KI. Das Analysehaus Forrester schreibt in seiner Pressemitteilung zur Studie „The State of Business Buying, 2026“ vom 21.01.2026, dass KI-Suchwerkzeuge oft unvollständige oder unzuverlässige Informationen liefern und Einkäufer das ausgleichen, indem sie Bestätigung bei vertrauenswürdigen Quellen suchen. Ihre Website muss deshalb gefunden werden und der Prüfung danach standhalten.</p>
+<p>Wie ein Einkäufer seine Frage stellt, entscheidet darüber, ob überhaupt Firmen genannt werden. Ein Disponent, der nach einer „Spedition für Kühltransporte von Bayern nach Österreich“ fragt, stellt genau so eine Anbieterfrage.</p>
+<p>Eine Website, die alle Leistungen auf einer einzigen Seite aufzählt, liefert für diese Kombination keine passende Antwort, die Google oder ChatGPT zitieren könnte.</p>
+<p>Geschäftskunden verlassen sich dabei nicht blind auf die KI. Ihre Website muss deshalb gefunden werden und der Prüfung danach standhalten.</p>
 
 <h2>Woher nehmen ChatGPT und Google die Firmen, die sie nennen?</h2>
-<p>Die KI-Empfehlungsstudie 2026 hat für deutsche Fragen ausgewertet, welche Arten von Quellen ChatGPT und die KI-Antworten von Google zitieren. Die folgende Tabelle zeigt die Anteile.</p>
+<p>Die folgende Tabelle zeigt die Anteile.</p>
 <table>
 <thead>
-<tr><th>Art der Quelle (KI-Empfehlungsstudie 2026, Oktober 2026)</th><th>ChatGPT</th><th>Google KI</th></tr>
+
 </thead>
 <tbody>
 <tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
@@ -48,7 +49,7 @@ written_on: 15.12.2026
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody>
 </table>
-<p>Die eigene Website war laut KI-Empfehlungsstudie 2026 (Oktober 2026) mit 61 Prozent bei ChatGPT und 51 Prozent bei Google die häufigste Quelle. Wenn auf Ihrer Website keine Seite zu Ihrer Leistung auf Ihrer Strecke existiert, findet die KI dort nichts, das sie über Sie zitieren kann. Den Unterschied zwischen klassischem <a href="/glossar/seo">SEO</a> und <a href="/glossar/geo">GEO</a>, also der Arbeit für Suchergebnisse und der Arbeit für KI-Antworten, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
+<p>Wenn auf Ihrer Website keine Seite zu Ihrer Leistung auf Ihrer Strecke existiert, findet die KI dort nichts, das sie über Sie zitieren kann. Den Unterschied zwischen klassischem <a href="/glossar/seo">SEO</a> und <a href="/glossar/geo">GEO</a>, also der Arbeit für Suchergebnisse und der Arbeit für KI-Antworten, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Google schreibt in seinem Leitfaden zu KI-Funktionen in der Google-Suche (zuletzt aktualisiert am 02.12.2026), dass für die KI-Übersicht und den <a href="/glossar/ki-modus">KI-Modus</a> keine eigenen KI-Textdateien, kein besonderes Markup und keine llms.txt nötig sind. Eine Seite muss laut demselben Leitfaden indexiert sein und mit Textauszug in der Suche erscheinen dürfen. Den größten Einfluss hat nach Googles Angaben Inhalt mit eigenem Blickwinkel, etwa ein Erfahrungsbericht aus erster Hand, statt einer Zusammenfassung dessen, was ohnehin überall steht.</p>
 <p>In der Google Search Console gibt es laut Google-Hilfe seit dem 31.08.2026 für alle Websites weltweit eine Einstellung, mit der Sie Ihre Website von generativen KI-Funktionen wie KI-Übersicht und KI-Modus ausschließen können. Standardmäßig ist jede Website einbezogen. Ein kurzer Blick in diese Einstellung lohnt sich trotzdem, falls jemand sie früher geändert hat.</p>
 <p>Für ChatGPT ist die Datei <a href="/glossar/robots-txt">robots.txt</a> entscheidend, in der eine Website Suchprogrammen bestimmte Bereiche erlaubt oder verbietet. Laut OpenAIs Dokumentation zu seinen Crawlern (abgerufen im Dezember 2026) erscheinen Websites, die den Crawler OAI-SearchBot aussperren, nicht in den Suchantworten von ChatGPT. Das Sperren von GPTBot, den OpenAI für das Training seiner Modelle nutzt, ist laut derselben Dokumentation davon unabhängig.</p>
@@ -69,7 +70,7 @@ written_on: 15.12.2026
 <tr><td>Öffentliche Ausschreibungen</td><td>Bekanntmachungsservice, TED für EU-weite Verfahren, Vergabeplattformen von Bund und Ländern</td><td>Ausschreibungen öffentlich einsehbar, Teilnahme nach den Regeln des jeweiligen Verfahrens</td></tr>
 </tbody>
 </table>
-<p>Frachtenbörsen sind auf einzelne Ladungen ausgerichtet: Verlader und Speditionen finden dort Frachtführer für konkrete Transporte. Für die Suche nach einem dauerhaften Logistikpartner passen Verzeichnisse wie wlw, die Google-Suche und KI-Antworten besser. In der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen, bei Google 3 %. Einzelne Verzeichnisse wie wlw hat die Studie nicht gesondert ausgewertet.</p>
+<p>Frachtenbörsen sind auf einzelne Ladungen ausgerichtet: Verlader und Speditionen finden dort Frachtführer für konkrete Transporte. Für die Suche nach einem dauerhaften Logistikpartner passen Verzeichnisse wie wlw, die Google-Suche und KI-Antworten besser.</p>
 <p>Bei privaten Ausschreibungen von Industrie und Handel kommt es darauf an, eingeladen zu werden. TIMOCOM schreibt in seinem Ratgeber zu Ausschreibungen für Speditionen vom 19.11.2026: „Häufig erhalten nur registrierte oder gezielt eingeladene Dienstleister Zugang.“ Öffentliche Aufträge werden dagegen bekannt gemacht. Die IHK Freiburg schreibt auf ihrer Seite zum Finden öffentlicher Ausschreibungen: „Für nationale Ausschreibungen stellt der Bekanntmachungsservice eine zentrale Anlaufstelle dar.“ EU-weite Ausschreibungen erscheinen laut derselben Seite in TED, dazu kommen die Vergabeplattform des Bundes und Plattformen der Länder wie Bayern oder Berlin.</p>
 <p>Wer Einkäufer, die er in einem Verzeichnis gefunden hat, direkt anschreiben will, muss das UWG beachten. Nach § 7 Abs. 2 Nr. 2 UWG braucht Werbung per E-Mail die vorherige ausdrückliche Einwilligung des Empfängers, und der Wortlaut macht für Unternehmen keine Ausnahme. Ein Werbeanruf bei einem Unternehmen ist nach § 7 Abs. 2 Nr. 1 UWG nur mit zumindest mutmaßlicher Einwilligung zulässig. Eine gute Website, die bei der Recherche gefunden wird, ist deshalb der sicherere Weg zu neuen Anfragen.</p>
 <p>So nutzen Sie die drei Wege:</p>
@@ -117,7 +118,7 @@ written_on: 15.12.2026
 <p>Sprache und Aufbau entscheiden mit darüber, ob aus einem Besuch eine Anfrage wird. Wenn Ihre Website bereits Besucher hat, aber kaum Anfragen bringt, finden Sie im Artikel <a href="/wissen/website-keine-anfragen">Website ohne Anfragen</a> die häufigsten Ursachen.</p>
 
 <h2>Welche Belege überzeugen Einkäufer in Unternehmen?</h2>
-<p>Im Geschäftskundenbereich entscheidet selten eine einzelne Person. Laut Forresters Pressemitteilung zur Studie „The State of Business Buying, 2026“ vom 21.01.2026 sind an einer typischen Kaufentscheidung 13 interne Beteiligte und neun externe Einflussgeber beteiligt. Ihre Seite muss deshalb Menschen überzeugen, die nie mit Ihnen telefonieren, zum Beispiel das Qualitätsmanagement oder die Geschäftsführung.</p>
+<p>Im Geschäftskundenbereich entscheidet selten eine einzelne Person. Ihre Seite muss deshalb Menschen überzeugen, die nie mit Ihnen telefonieren, zum Beispiel das Qualitätsmanagement oder die Geschäftsführung.</p>
 <p>Google fragt in seiner Anleitung zu hilfreichen, zuverlässigen Inhalten (zuletzt aktualisiert am 05.10.2026), ob ein Inhalt eigene Informationen, Recherchen oder Analysen liefert und ob klar erkennbar ist, wer ihn erstellt hat. Für einen B2B-Anbieter bedeutet das: Belege aus der eigenen Arbeit wiegen mehr als allgemeine Beschreibungen der Branche.</p>
 <p>Diese Belege helfen Einkäufern bei der Prüfung:</p>
 <ul>
@@ -128,12 +129,12 @@ written_on: 15.12.2026
 <li>Bewertungen von Geschäftskunden auf Google, auf die Sie sachlich antworten.</li>
 </ul>
 <p>Ein Probeauftrag senkt die Hürde zusätzlich. Laut Forresters Pressemitteilung vom 21.01.2026 nutzen mehr als 60 Prozent der Geschäftskunden inzwischen eine Testphase, bevor sie kaufen. Für einen Logistiker kann das eine einzelne Testsendung sein, für einen Dienstleister ein klar begrenzter erster Auftrag. Schreiben Sie dieses Angebot auf die Leistungsseiten.</p>
-<p>Belege sind auch deshalb wichtig, weil die KI selbst zur Vorsicht rät. In etwa 146 von 884 Antworten der KI-Empfehlungsstudie 2026 (Oktober 2026) wies die KI selbst darauf hin, dass ihre Empfehlungen nicht geprüft sind. Wer danach Ihre Seite öffnet, sucht nach Bestätigung, und die sollte dort in Form prüfbarer Nachweise stehen.</p>
+<p>Belege sind auch deshalb wichtig, weil die KI selbst zur Vorsicht rät. Wer danach Ihre Seite öffnet, sucht nach Bestätigung, und die sollte dort in Form prüfbarer Nachweise stehen.</p>
 
 <h2>Wie richte ich das Google-Unternehmensprofil ohne Laufkundschaft ein?</h2>
 <p>Viele Logistiker und B2B-Dienstleister empfangen keine Kunden an ihrer Adresse. Google verlangt in seinen Richtlinien für die Darstellung von Unternehmen auf Google (abgerufen im Dezember 2026), dass Unternehmen mit Einzugsgebiet ihre Adresse ausblenden, wenn sie Kunden dort nicht empfangen. Virtuelle Büros sind laut denselben Richtlinien nur erlaubt, wenn sie während der Geschäftszeiten mit Personal besetzt sind.</p>
 <p>Im Profil legen Sie stattdessen Ihr Einzugsgebiet fest. Laut der Google-Hilfe zu Einzugsgebieten (abgerufen im Dezember 2026) können Sie bis zu 20 Gebiete nach Städten, Postleitzahlen oder Regionen angeben, und das gesamte Gebiet sollte nicht mehr als etwa 2 Stunden Fahrzeit vom Standort des Unternehmens entfernt liegen. Fernverkehr und internationale Strecken zeigen Sie deshalb auf Ihrer Website, nicht im Einzugsgebiet des Profils.</p>
-<p>Wenn Sie an Ihrem Standort Kunden empfangen, etwa an einer Warenannahme oder in einem Büro mit Beschilderung, dürfen Sie laut derselben Google-Hilfe als sogenanntes Hybridunternehmen Adresse und Einzugsgebiet zugleich zeigen. Das kann bei ChatGPT einen Unterschied machen: In der KI-Empfehlungsstudie 2026 (Oktober 2026) zeigten alle 17 Agenturen, die ChatGPT in kartenbasierten Antworten nannte, eine vollständige Straßenadresse in der jeweiligen Stadt. Eine Adresse, an der niemand Kunden empfängt, sollten Sie dafür trotzdem nicht angeben.</p>
+<p>Wenn Sie an Ihrem Standort Kunden empfangen, etwa an einer Warenannahme oder in einem Büro mit Beschilderung, dürfen Sie laut derselben Google-Hilfe als sogenanntes Hybridunternehmen Adresse und Einzugsgebiet zugleich zeigen. Eine Adresse, an der niemand Kunden empfängt, sollten Sie dafür trotzdem nicht angeben.</p>
 <p>Laut Googles Richtlinien (abgerufen im Dezember 2026) gibt es pro Unternehmen nur ein Profil, und zusätzliche Angaben wie Leistungen oder Orte im Firmennamen sind nicht erlaubt. Ihre Leistungen tragen Sie in den Kategorien und im Bereich für Dienstleistungen ein.</p>
 <p>Bewertungen dürfen Sie aktiv erbitten. Google erlaubt laut seiner Hilfeseite „Tipps für mehr Rezensionen“ (abgerufen im Dezember 2026), Kunden einen Link oder QR-Code zum Bewerten zu schicken. Gegenleistungen wie Rabatte für Bewertungen verbietet Googles Richtlinie zu verbotenen und eingeschränkten Inhalten (abgerufen im Dezember 2026). Bitten Sie Geschäftskunden nach jedem abgeschlossenen Auftrag um eine Bewertung. Mehr dazu steht im Artikel <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen bekommen</a>.</p>
 
@@ -155,7 +156,7 @@ written_on: 15.12.2026
 <h3>Wie viele Strecken- oder Regionsseiten sind zu viele?</h3>
 <p>Google nennt keine Höchstzahl. Entscheidend ist laut Googles Spamrichtlinien (zuletzt aktualisiert am 23.11.2026), ob jede Seite einen eigenen Nutzen hat oder nur für ähnliche Suchanfragen erstellt wurde. Bauen Sie nur Seiten für Strecken und Regionen, die Sie regelmäßig bedienen und zu denen Sie eigene Angaben haben.</p>
 <h3>Reicht ein Profil auf LinkedIn oder in einem Branchenverzeichnis statt einer Website?</h3>
-<p>Als Ergänzung helfen solche Profile, als Ersatz reichen sie nicht. In der KI-Empfehlungsstudie 2026 (Oktober 2026) war die eigene Website mit 61 Prozent bei ChatGPT und 51 Prozent bei Google die häufigste Quelle. Verzeichnisse und Karteneinträge lagen bei Google laut derselben Studie (Oktober 2026) nur bei 3 Prozent.</p>
+<p>Als Ergänzung helfen solche Profile, als Ersatz reichen sie nicht.</p>
 <h3>Muss ich strukturierte Daten einbauen, damit KI meine Seiten versteht?</h3>
 <p>Laut Googles Leitfaden zu KI-Funktionen (zuletzt aktualisiert am 02.12.2026) sind strukturierte Daten für die KI-Antworten in der Google-Suche nicht nötig. Sie können aber weiterhin für erweiterte Suchergebnisse nützlich sein. Wichtiger sind klare Seiten mit eigenen Angaben und Belegen.</p>
 <h3>Darf ich Einkäufer per E-Mail anschreiben, die ich in einem Verzeichnis gefunden habe?</h3>
@@ -164,11 +165,11 @@ written_on: 15.12.2026
 <p>Ja, wenn Sie dort während der angegebenen Zeiten Kunden empfangen, Personal vor Ort ist und eine dauerhafte Beschilderung mit Ihrem Firmennamen hängt. Empfangen Sie dort keine Kunden, verlangen Googles Richtlinien (abgerufen im Dezember 2026), die Adresse auszublenden und nur das Einzugsgebiet zu zeigen.</p>
 <h3>Kann eine Agentur garantieren, dass ChatGPT mein Unternehmen empfiehlt?</h3>
 <p>Nein. Welche Firmen ChatGPT oder Google nennen, entscheiden diese Systeme selbst, und die Antworten ändern sich je nach Frage und Zeitpunkt. Eine seriöse Agentur sagt Ihnen, welche Arbeit sie übernimmt und was sie in vergleichbaren Fällen verändert hat. Woran Sie das erkennen, steht im Artikel <a href="/wissen/gute-agentur-erkennen">Gute Agentur erkennen</a>.</p>
-<p>Wenn Sie wissen möchten, bei welchen Ihrer Leistungen und Strecken Ihr Unternehmen heute in ChatGPT und Google auftaucht und welche Seiten und Belege Ihnen fehlen, prüft die <a href="/sichtbarkeits-analyse">Sichtbarkeits-Analyse</a> von Mango Studio genau das und gibt Ihnen eine Reihenfolge für die Umsetzung, verständlich und ohne leere Versprechen.</p>
+<p>Wenn Sie wissen möchten, bei welchen Ihrer Leistungen und Strecken Ihr Unternehmen heute in ChatGPT und Google auftaucht und welche Seiten und Belege Ihnen fehlen, prüft die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> von Mango Studio genau das und gibt Ihnen eine Reihenfolge für die Umsetzung, verständlich und ohne leere Versprechen.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio (erhoben am 15. und 20.10.2026), /studien/ki-empfehlungsstudie-2026, geprüft am 15.12.2026</li>
+
 <li>Bitkom, Presseinformation „Erstmals nutzt Mehrheit der Unternehmen KI“, 14.09.2026, https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI, geprüft am 15.12.2026</li>
 <li>Forrester, Pressemitteilung zu „The State of Business Buying, 2026“, 21.01.2026, https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/, geprüft am 15.12.2026</li>
 <li>Google Search Central, Spamrichtlinien für die Google-Websuche (Abschnitt Missbrauch von Brückenseiten), zuletzt aktualisiert am 23.11.2026, https://developers.google.com/search/docs/essentials/spam-policies, geprüft am 15.12.2026</li>
@@ -191,22 +192,16 @@ written_on: 15.12.2026
 <li>IHK Freiburg, Öffentliche Ausschreibungen finden, https://www.ihk.de/freiburg/unternehmen-beraten/recht-steuern/vergaberecht/oeffentliche-ausschreibungen-finden-7138276, geprüft am 15.12.2026</li>
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7, https://www.gesetze-im-internet.de/uwg_2004/__7.html, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Wie viele Strecken- oder Regionsseiten sind zu viele?
 A: Google nennt keine Höchstzahl. Entscheidend ist laut Googles Spamrichtlinien (zuletzt aktualisiert am 23.11.2026), ob jede Seite einen eigenen Nutzen hat oder nur für ähnliche Suchanfragen erstellt wurde. Bauen Sie nur Seiten für Strecken und Regionen, die Sie regelmäßig bedienen und zu denen Sie eigene Angaben haben.
-
 Q: Reicht ein Profil auf LinkedIn oder in einem Branchenverzeichnis statt einer Website?
-A: Als Ergänzung helfen solche Profile, als Ersatz reichen sie nicht. In der KI-Empfehlungsstudie 2026 (Oktober 2026) war die eigene Website mit 61 Prozent bei ChatGPT und 51 Prozent bei Google die häufigste Quelle. Verzeichnisse und Karteneinträge lagen bei Google laut derselben Studie (Oktober 2026) nur bei 3 Prozent.
-
+A: Als Ergänzung helfen solche Profile, als Ersatz reichen sie nicht.
 Q: Muss ich strukturierte Daten einbauen, damit KI meine Seiten versteht?
 A: Laut Googles Leitfaden zu KI-Funktionen (zuletzt aktualisiert am 02.12.2026) sind strukturierte Daten für die KI-Antworten in der Google-Suche nicht nötig. Sie können aber weiterhin für erweiterte Suchergebnisse nützlich sein. Wichtiger sind klare Seiten mit eigenen Angaben und Belegen.
-
 Q: Darf ich Einkäufer per E-Mail anschreiben, die ich in einem Verzeichnis gefunden habe?
 A: Nur mit deren vorheriger ausdrücklicher Einwilligung. Nach § 7 Abs. 2 Nr. 2 UWG gilt das für Werbung per E-Mail, und der Wortlaut macht für Unternehmen keine Ausnahme. Ein Werbeanruf bei einem Unternehmen ist nach § 7 Abs. 2 Nr. 1 UWG nur mit zumindest mutmaßlicher Einwilligung zulässig.
-
 Q: Darf ich die Adresse meines Lagers im Google-Profil zeigen?
 A: Ja, wenn Sie dort während der angegebenen Zeiten Kunden empfangen, Personal vor Ort ist und eine dauerhafte Beschilderung mit Ihrem Firmennamen hängt. Empfangen Sie dort keine Kunden, verlangen Googles Richtlinien (abgerufen im Dezember 2026), die Adresse auszublenden und nur das Einzugsgebiet zu zeigen.
-
 Q: Kann eine Agentur garantieren, dass ChatGPT mein Unternehmen empfiehlt?
 A: Nein. Welche Firmen ChatGPT oder Google nennen, entscheiden diese Systeme selbst, und die Antworten ändern sich je nach Frage und Zeitpunkt. Eine seriöse Agentur sagt Ihnen, welche Arbeit sie übernimmt und was sie in vergleichbaren Fällen verändert hat. Woran Sie das erkennen, steht im Artikel Gute Agentur erkennen.

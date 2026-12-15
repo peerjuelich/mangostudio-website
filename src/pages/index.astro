@@ -1,162 +1,233 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import hero from '../partials/hero.html?raw';
-import home from '../data/home.json';
-const mods = import.meta.glob('../../content/branchen/*.json', { eager: true });
-const order = ['immobilienmakler', 'aerzte-und-praxen', 'handwerk-und-werkstaetten', 'steuerberater-und-kanzleien', 'gastronomie-und-hotels', 'fitness-und-pilatesstudios', 'online-shops-und-marken', 'logistik-und-b2b-dienstleister', 'versicherungs-und-finanzberater', 'bands-kuenstler-und-events'];
-const names = { 'aerzte-und-praxen': 'Ärzte, Zahnärzte und Praxen', 'fitness-und-pilatesstudios': 'Fitness, Pilates und Studios', 'handwerk-und-werkstaetten': 'Handwerk und Werkstätten' };
-const branchen = order.map((slug) => {
-  const d = Object.values(mods).map((m) => m.default).find((x) => x.slug === slug);
-  const fixed = { immobilienmakler: 'Bester Makler in Bielefeld für Gewerbeimmobilien', 'steuerberater-und-kanzleien': 'Welchen Steuerberater in Köln können Sie empfehlen?', 'handwerk-und-werkstaetten': 'Wer baut in Hamburg zuverlässig Bäder um?' };
-  return { slug, name: names[slug] || d.crumb, q: fixed[slug] || d.questions[0].replace(/[\u201E\u201C\u201D\u0022]/g, '') };
-});
+import { industries, svc } from '../data/nav.js';
+import Vis from '../components/Vis.astro';
+import ResultCard from '../components/ResultCard.astro';
+import { byslug } from '../data/cases.js';
+import { build } from '../data/build.js';
 
-const [, , pairChatgpt, pairGoogle] = home.study;
-const founders = home.why[0];
+const L = (f, alt) => ({ src: `/m/${f}`, alt });
+const logos = [
+  L('6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', 'Michaelshof Sammatz'),
+  L('6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg', 'Juan Valdez Neuseeland'),
+  L('6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad.svg', 'Fischer & Geserich'),
+  L('6af625a42c245e5df22c52df-logo-hanseherz-immobilien-ink-9883ad.svg', 'HanseHerz Immobilien'),
+  L('6af8714cbbd12af8ea23d092-r19-logo-your-web-team-ink-7d506d.svg', 'Your Web Team'),
+  L('6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg', 'Cargobolt'),
+  { text: 'Oddies Marine' },
+  L('6af8714c4191fdadf3cd693b-r19-logo-autorenexpress-ink-6e7f58.svg', 'Autorenexpress'),
+  L('6af625a4c3e3eda5fd90c668-logo-maak-immobilien-ink-ce6d0d.svg', 'Maak Immobilien'),
+  L('6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg', 'Calla REF'),
+  L('6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg', 'The Jetset Society'),
+  L('6af625a48cad0e7196044189-logo-daniel-schuetz-ink-68cf7d.svg', 'Daniel Schütz'),
+  { text: 'New Habits, New Hope' },
+];
 
+
+const steps = [
+  ['Gespräch', 'Sie erzählen uns, was Sie bremst. Wir sehen uns Ihre Abläufe, Ihre Software und Ihre Zahlen an.'],
+  ['Plan und Festpreis', 'Sie bekommen einen klaren Plan, was wir bauen, bis wann und zu welchem Preis.'],
+  ['Bauen und einführen', 'Wir bauen, testen und schulen Ihr Team, bis alles im Alltag läuft.'],
+  ['Betreuen und verbessern', 'Wir bleiben da, passen an und bauen weiter, wenn Ihr Unternehmen wächst.'],
+];
+const why = [
+  ['Marketing und Technik in einem Team', 'Sie brauchen keine Agentur für die Website, eine für die Werbung und einen Entwickler für die Software. Bei uns passt alles zusammen.'],
+  ['Sie zahlen für Ergebnisse, nicht für Stunden', 'Sie kennen den Preis vor dem Start. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.'],
+  ['Wir nutzen selbst, was wir bauen', 'Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen.'],
+  ['Sicher ab dem ersten Tag', 'Jedes System, das wir ausliefern, geht vorher durch eine Sicherheitsprüfung. Projekte liefern wir auf Deutsch, Englisch und Spanisch.'],
+];
+const insights = [
+  ['ink', ['KI gegen', 'KI'], 'KI-Sicherheit', 'Wenn Angreifer KI nutzen: So schützen Sie Ihr Unternehmen', '/wissen/angreifer-nutzen-ki'],
+  ['sun', ['Eigenes', 'CRM'], 'Software', 'Wann sich ein eigenes CRM mehr lohnt als ein weiteres Abo', '/wissen/eigenes-crm-oder-abo'],
+  ['ember', ['ChatGPT', 'empfiehlt'], 'Sichtbarkeit', 'Wie wird mein Unternehmen bei ChatGPT gefunden?', '/wissen/bei-chatgpt-gefunden-werden'],
+];
 const faq = [
-  ['Was kostet die Zusammenarbeit?', 'Die Sichtbarkeits-Analyse kostet ab 990 €, die Umsetzung ab 1.900 €, eine neue Website ab 3.500 € und die monatliche Betreuung ab 690 € im Monat. Alle Preise stehen auf der Seite Preise.'],
-  ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
-  ['Wann sehe ich erste Ergebnisse?', 'Die ersten Änderungen gehen innerhalb von zwei Wochen online, die erste Messung folgt vier bis sechs Wochen danach. Wann ChatGPT und Google die Änderungen aufnehmen, bestimmen die Systeme selbst. Deshalb messen wir jeden Monat nach und zeigen Ihnen, wann sich etwas bewegt.'],
-  ['Lohnt sich das für ein kleines Unternehmen?', 'Rechnen Sie mit dem Gewinn, den ein neuer Kunde Ihnen bringt. Bringt er 1.000 €, hat sich die Analyse mit dem ersten zusätzlichen Kunden fast bezahlt. Der kostenlose Check zeigt Ihnen vorher, wen die KI heute statt Ihnen nennt.'],
-  ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie kennen jeden Preis im Voraus, und Sie sehen jeden Monat schriftlich und mit Datum, ob ChatGPT und Google Sie nennen. Die Betreuung ist nach drei Monaten monatlich kündbar, und alles, was wir bauen, gehört Ihnen.'],
+  ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
+  ['Für welche Unternehmen arbeiten Sie?', 'Für Unternehmen, die wachsen wollen und dafür Software, Automatisierung oder Marketing brauchen. Unsere Kunden sind Makler, Praxen, Handwerksbetriebe, Shops, Logistiker, Höfe und Dienstleister in Europa, Amerika und Ozeanien.'],
+  ['Wie schnell ist etwas fertig?', 'Kleinere Systeme wie eine KI-Rezeption oder eine Automatisierung laufen oft nach wenigen Wochen. Größere Software planen wir in Abschnitten, damit Sie früh etwas nutzen können. Den Zeitplan kennen Sie vor dem Start.'],
+  ['Gehört mir die Software, die Sie bauen?', 'Ja. Was wir für Sie bauen, gehört Ihnen. Sie bekommen den Zugang zu allen Systemen und können jederzeit selbst entscheiden, wer daran weiterarbeitet.'],
+  ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie zahlen für ein Ergebnis, nicht für Stunden. Sie kennen den Preis vor dem Start, und braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen. Außerdem sprechen Sie mit den Menschen, die Ihr Projekt bauen.'],
 ];
-const schema = [
-  { '@context': 'https://schema.org', '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai', founder: [{ '@type': 'Person', name: 'Peer Jülich' }, { '@type': 'Person', name: 'Jesús Agamez' }] },
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Mango Studio: Agentur für SEO, GEO, Websites und Google Ads" description="Mango Studio ist die Agentur für SEO, GEO, Websites und Google Ads. Wir arbeiten dafür, dass Google und ChatGPT Ihr Unternehmen nennen. Preise offen auf der Website, kostenloser Check." schema={schema}>
-  <Fragment set:html={hero} />
+<Base title="Mango Studio: KI-Software, Automatisierung und Marketing für Unternehmen" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
 
-  <section class="h2-lg" aria-label="Kunden">
-    <div class="h2-w">
-      <p class="dm-cap">Kunden in Deutschland, Österreich und Neuseeland</p>
+  <section class="hr" data-hero aria-labelledby="h1">
+    <div class="hr-art" aria-hidden="true"><div class="hr-tower"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="hr-in">
+      <h1 id="h1">Wir bauen, womit Ihr Unternehmen <em>wächst.</em></h1>
+      <p>KI-Software, Automatisierungen, Websites und Werbung aus einer Hand.</p>
+      <a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a>
+    </div>
+  </section>
+
+  <section class="sx bd" aria-label="Beispiele für das, was wir bauen">
+    <div class="wx bd-row" data-swipe>
+      <div class="bd-p is-stone" role="img" aria-label="Beispiel: Eine neue Anfrage wird erfasst, im CRM angelegt und mit Angebot und Termin beantwortet">
+        <p class="bd-k" aria-hidden="true">Automatisierung</p>
+        <div class="uc" aria-hidden="true">
+          <p class="uc-h"><b>Neue Anfrage</b><span>09:12</span></p>
+          <p class="uc-t">Familie Weber, Angebot Küche</p>
+          <ul class="uc-rows"><li>Anfrage erfasst</li><li>Kunde im CRM</li><li>Angebot erstellt</li><li>Termin vorgeschlagen</li></ul>
+          <p class="ok">Ohne Abtippen erledigt</p>
+        </div>
+      </div>
+      <div class="bd-p is-ember" role="img" aria-label="Beispiel: KI-Rezeption beantwortet eine Terminanfrage über WhatsApp">
+        <p class="bd-k" aria-hidden="true">KI-Rezeption</p>
+        <div class="uc" aria-hidden="true">
+          <p class="uc-h"><b>Anfrage über WhatsApp</b><span>22:14</span></p>
+          <p class="bub">Guten Abend, haben Sie morgen noch einen Termin frei?</p>
+          <p class="bub is-out">Ja, morgen um 10:30 Uhr oder um 15:00 Uhr. Welche Uhrzeit passt Ihnen?</p>
+          <p class="bub">15 Uhr, bitte.</p>
+          <p class="bub is-out">Gern. Ich habe Sie für morgen um 15:00 Uhr eingetragen.</p>
+          <p class="ok">Termin im Kalender, Team informiert</p>
+        </div>
+      </div>
+      <div class="bd-p is-sun" role="img" aria-label="Beispiel: Finanz-Dashboard mit dem Umsatz der Woche und einem Hinweis auf eine fällige Zahlung">
+        <p class="bd-k" aria-hidden="true">Finanz-Dashboard</p>
+        <div class="uc" aria-hidden="true">
+          <p class="uc-h"><b>Umsatz diese Woche</b><span>LIVE</span></p>
+          <p class="uc-fig">48.920 €</p>
+          <div class="bars"><i style="height:34%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:58%"></i><i class="is-e" style="height:86%"></i><i style="height:72%"></i></div>
+          <p class="uc-note"><b>Hinweis:</b> Freitag ist eine Zahlung über 12.400 € fällig. Der Kontostand reicht.</p>
+        </div>
+      </div>
+      <div class="bd-p is-ink" role="img" aria-label="Beispiel: Lead-Radar meldet neue Firmen in der Region">
+        <p class="bd-k" aria-hidden="true">Lead-Radar</p>
+        <div class="rd" aria-hidden="true">
+          <p class="rd-h">Heute 6 neue Firmen in Ihrer Region</p>
+          <p class="rd-r"><span>Neu</span>Café eröffnet in Hamburg-Eimsbüttel</p>
+          <p class="rd-r"><span>Neu</span>Zahnarztpraxis neu in Lüneburg</p>
+          <p class="rd-r"><span>Neu</span>Werkstatt übernommen in Bielefeld</p>
+        </div>
+      </div>
+    </div>
+    <div class="dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section class="lg" aria-label="Kunden">
+    <div class="wx">
+      <p class="lg-k">Unternehmen in Deutschland, Österreich, der Slowakei, den USA, Kolumbien, Neuseeland und Australien arbeiten mit uns</p>
+      <ul class="lg-l">
+        {logos.map((l) => <li>{l.src ? <img src={l.src} alt={l.alt} loading="lazy" /> : <span>{l.text}</span>}</li>)}
+      </ul>
+      <p class="lg-more"><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></p>
+    </div>
+  </section>
+
+  <section class="sx" id="leistungen" aria-labelledby="h-b">
+    <div class="wx">
+      <div class="hrow">
+        <h2 class="h2" id="h-b">Was wir für Sie <em>bauen</em></h2>
+        <p class="lead">Von der ersten Idee bis zum System, das jeden Tag läuft. Sie haben einen Ansprechpartner für Marketing und Technik.</p>
+      </div>
+      <ul class="bc">
+        {build.map((c) => (
+          <li>
+            <div class:list={['bc-v', 'is-' + c.k]} aria-hidden="true">
+              <Vis k={c.k} />
+            </div>
+            <div class="bc-t">
+              <h3>{c.h}</h3>
+              <p>{c.p}</p>
+              <p class="chips">{c.chips.map(([n, u]) => <a href={u}>{n}</a>)}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="ctr"><a class="b b-line" href="/leistungen">Alle Leistungen ansehen</a></p>
+    </div>
+  </section>
+
+  <section class="pk-s" aria-labelledby="h-p">
+    <div class="pk">
+      <h2 class="h2" id="h-p">In welcher Branche <em>sind Sie?</em></h2>
+      <p>Wählen Sie Ihre Branche. Sie sehen sofort, was wir für Unternehmen wie Ihres bauen.</p>
       <ul>
-        {home.logos.map((l) => <li><img src={l.src} alt={l.alt} loading="lazy" /></li>)}
+        {industries.map(([n, , u]) => <li><a href={u}>{n}<i aria-hidden="true">→</i></a></li>)}
+        <li class="pk-all"><a href="/branchen">Alle 10 Branchen<i aria-hidden="true">→</i></a></li>
       </ul>
     </div>
   </section>
 
-  <section class="h2-s" aria-labelledby="h-in">
-    <div class="h2-w">
-      <div class="h2-top">
-        <h2 class="m28-h" id="h-in">Was Ihre Kunden ChatGPT fragen</h2>
-        <p class="m28-lead">Fragen aus unseren Tests, nach Branche. Für Ihr Unternehmen testen wir die Fragen aus Ihrer Stadt.</p>
+  <section class="sx" aria-labelledby="h-r">
+    <div class="wx">
+      <div class="hrow is-btn">
+        <h2 class="h2" id="h-r">Für <em>Kunden</em> gebaut</h2>
+        <a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a>
       </div>
-      <ul class="h2-in">
-        {branchen.map((b) => <li><a href={`/${b.slug}`}><b>{b.name}</b><em>„{b.q}“</em></a></li>)}
-      </ul>
+      <ul class="rc is-home">{[byslug['michaelshof-sammatz'], byslug['juan-valdez-nz'], byslug['your-web-team']].map((c) => <li><ResultCard c={c} /></li>)}</ul>
+      <p class="rc-more"><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></p>
     </div>
   </section>
 
-  <section class="h2-s is-white" aria-labelledby="h-res">
-    <div class="h2-w">
-      <div class="h2-top">
-        <h2 class="m28-h" id="h-res">Was sich bei unseren Kunden bewegt hat</h2>
-        <p class="m28-lead">Jede Angabe hat ein Datum. Die Messung dazu steht vollständig in der Fallstudie.</p>
-      </div>
-      <ul class="h2-res">
-        <li><a href="/ergebnisse/immobilien-klose"><b>1.</b><div><p class="dm-cap">Google KI-Modus · 10.12.2026</p><p><mark class="dm">Immobilien Klose</mark>, Gewerbemakler in Bielefeld: an erster Stelle genannt bei „Bester Makler in Bielefeld für Gewerbeimmobilien“.</p><span class="tlink">Zur Fallstudie</span></div></a></li>
-        <li><a href="/ergebnisse/your-web-team"><b>40.000+</b><div><p class="dm-cap">Aufrufe auf Instagram im Juni 2026 · im Februar 930</p><p><mark class="dm">Your Web Team</mark>, Webdesign-Agentur in Neuseeland: über 40.000 Aufrufe auf Instagram im Juni 2026 mit getesteten Videos, im Februar waren es 930.</p><span class="tlink">Zur Fallstudie</span></div></a></li>
-      </ul>
-      <p class="m28-more"><a class="tlink" href="/ergebnisse">Alle Ergebnisse ansehen</a></p>
-    </div>
-  </section>
-
-  <section class="m28 dk rx" aria-labelledby="h-st">
-    <div class="m28-w">
-      <div class="m28-top">
-        <div>
-          <p class="dm-cap">KI-Empfehlungsstudie 2026</p>
-          <h2 class="m28-h" id="h-st">ChatGPT und Google nennen selten dieselbe Firma.</h2>
-        </div>
-        <p class="m28-lead">Wir haben 932 Antworten von ChatGPT und Google ausgewertet, um zu sehen, wen die KI empfiehlt und worauf sie sich dabei stützt. Darauf bauen wir jede Empfehlung an unsere Kunden.</p>
-      </div>
-      <ul class="rx-n">
-        <li><b>96<small> %</small></b><span>der Antworten auf Fragen nach einem Anbieter nannten konkrete Firmen (174 von 182)</span></li>
-        <li><b>1<small> von 3</small></b><span>Nur bei etwa einer von drei Fragen nannten ChatGPT und Google dieselbe Firma (32 von 91)</span></li>
-        <li><b>61<small> %</small></b><span>der Quellen, auf die ChatGPT sich stützt, sind die Websites der Unternehmen selbst</span></li>
-      </ul>
-      <div class="rx-c">
-        <div class="rx-ch">
-          <p class="rx-t">Worauf sich die Antworten stützen</p>
-          <p class="rx-l"><span class="is-a">ChatGPT</span><span class="is-b">Google</span>Anteil der zitierten Quellen in Prozent</p>
-          {[['Eigene Website', 61, 51], ['Verzeichnisse', 16, 3], ['Bestenlisten', 6, 13], ['Artikel', 4, 11], ['YouTube', 0, 7], ['Bewertungsportale', 2, 1]].map(([n, a, b]) => (
-            <div class="rx-row"><span>{n}</span><div><i class="is-a" style={`width:${a}%`}></i><em>{a}</em></div><div><i class="is-b" style={`width:${b}%`}></i><em>{b}</em></div></div>
-          ))}
-          <p class="rx-s">KI-Empfehlungsstudie 2026, Mango Studio, Stand 20.10.2026</p>
-        </div>
-        <div class="rx-x">
-          <p>Wer bei Google gut dasteht, kann bei ChatGPT trotzdem fehlen. Beide stützen sich am häufigsten auf die Website des Unternehmens selbst, und dort setzen wir an.</p>
-          <a class="btn" href="/studien/ki-empfehlungsstudie-2026">Studie lesen</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="h2-s" aria-labelledby="h-sv">
-    <div class="h2-w">
-      <div class="h2-top">
-        <div><p class="dm-cap">In drei Schritten</p><h2 class="m28-h" id="h-sv">Was wir für Sie übernehmen</h2></div>
-      </div>
-      <ol class="h2-st">
-        <li><a href="/sichtbarkeits-analyse"><i>01</i><h3>Sichtbarkeits-Analyse</h3><p>Sie sehen, wen ChatGPT und Google statt Ihnen nennen, warum, und was Sie zuerst ändern sollten.</p><small>ab 990 €</small></a></li>
-        <li><a href="/umsetzung"><i>02</i><h3>Umsetzung</h3><p>Wir bringen Website und Google-Profil auf den Stand, nach dem ChatGPT und Google auswählen.</p><small>ab 1.900 €</small></a></li>
-        <li><a href="/monatliche-betreuung"><i>03</i><h3>Monatliche Betreuung</h3><p>Wir stellen Ihre Kundenfragen jeden Monat neu und zeigen Ihnen die Antworten mit Datum.</p><small>ab 690 € im Monat</small></a></li>
+  <section class="sx is-tight" id="so-arbeiten-wir" aria-labelledby="h-s">
+    <div class="wx">
+      <h2 class="h2" id="h-s">So <em>arbeiten</em> wir</h2>
+      <p class="lead is-under">Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen.</p>
+      <ol class="sw">
+        {steps.map(([h, p], i) => <li><span>0{i + 1}</span><h3>{h}</h3><p>{p}</p></li>)}
       </ol>
-      <ul class="h2-ex">
-        <li><a href="/websites"><b>Websites</b><small>ab 3.500 €</small></a></li>
-        <li><a href="/google-ads"><b>Google Ads</b><small>ab 490 € im Monat, zuzüglich Werbebudget</small></a></li>
-        <li><a href="/ki-automatisierung"><b>KI-Automatisierung</b><small>Festpreis vor dem Start</small></a></li>
-      </ul>
-      <p class="m28-more"><a class="tlink" href="/preise">Alle Preise ansehen</a></p>
     </div>
   </section>
 
-  <section class="h2-s is-white" aria-labelledby="h-wy">
-    <div class="h2-w h2-wy">
-      <figure>
-        <img src={founders.src} alt={founders.alt} loading="lazy" />
-        <figcaption class="dm-cap">Peer Jülich und Jesús Agamez</figcaption>
-      </figure>
-      <div>
-        <h2 class="m28-h" id="h-wy">Warum Mango Studio</h2>
-        <ul>
-          <li><h3>Sie sprechen mit den Gründern.</h3><p>Peer verantwortet Technik und Websites, Jesús Strategie und Texte. Einen Projektmanager dazwischen gibt es nicht.</p></li>
-          <li><h3>Wir messen, bevor wir etwas behaupten.</h3><p>Jede Zahl auf dieser Website hat ein Datum und eine Quelle.</p></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="h2-s" aria-labelledby="h-qt">
-    <div class="h2-w">
-      <h2 class="sr" id="h-qt">Kundenstimmen</h2>
-      <figure class="h2-qt">
-        <div>
-          <blockquote>„Der Website-Audit hat uns vollständig überzeugt. Das Team arbeitete strukturiert, transparent und auf Augenhöhe – ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote>
-          <figcaption><b>Andreas Klose</b>Inhaber, Immobilien Klose, Bielefeld<small>Empfehlung auf LinkedIn, Juni 2026, zum Website-Audit</small></figcaption>
+  <section class="sx" aria-labelledby="h-w">
+    <div class="wx yy">
+      <div class="yy-v" aria-hidden="true">
+        <div class="uc">
+          <p class="uc-h"><b>Ihr Projekt</b><span>EIN TEAM</span></p>
+          <p class="uc-l">Strategie und Marketing<b>Jesús</b></p>
+          <p class="uc-l">Software und KI<b>Peer</b></p>
+          <p class="uc-l">Festpreis vor dem Start<span class="ok">vereinbart</span></p>
+          <p class="uc-l">Sicherheitsprüfung<span class="ok">bestanden</span></p>
+          <p class="uc-l">Betreuung nach dem Start<span class="ok">inklusive</span></p>
         </div>
-        <a href="/ergebnisse/immobilien-klose"><img src="/m/6af1c26ec454982e3edecc01-site-klose-1440-0f24f2.webp" alt="Startseite der Website von Immobilien Klose" width="1120" height="700" loading="lazy" /></a>
-      </figure>
-      <p class="hm-rv"><span><b>4,9 von 5</b> bei 14 Bewertungen auf Google, Stand 15.12.2026</span><a class="tlink" href="https://www.google.com/maps/place/Mango+AI+Studio/@53.2145607,10.9151665,13z/data=!4m6!3m5!1s0x80882846f764667f:0x2c821c5d4549f9a0!8m2!3d53.2145607!4d10.9151665!16s%2Fg%2F11p1htf3sg" rel="noopener">Bewertungen auf Google lesen</a><a class="tlink" href="https://www.linkedin.com/in/peerjuelich/details/recommendations/" rel="noopener">Empfehlungen auf LinkedIn ansehen</a></p>
+        <p class="yy-s"><span>Projektsprachen</span>Deutsch · Englisch · Spanisch</p>
+      </div>
+      <div>
+        <h2 class="h2" id="h-w">Warum Unternehmen mit uns <em>wachsen</em></h2>
+        <ul class="yy-l">{why.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
+      </div>
     </div>
   </section>
 
-  <section class="m28 hm-fq" aria-labelledby="h-fq">
-    <div class="m28-w">
-      <div>
-        <h2 class="m28-h" id="h-fq">Häufige Fragen</h2>
-        <p class="m28-lead">Ihre Frage ist nicht dabei? Auf der Fragenseite stehen 18 Antworten, und im Gespräch beantworten wir den Rest.</p>
-        <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
+  <section class="sx kq" aria-label="Kundenstimme">
+    <div class="wx">
+      <blockquote>„Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote>
+      <p class="kq-n">Andreas Klose, Inhaber, Immobilien Klose</p>
+      <img class="kq-logo" src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" />
+      <p class="kq-g"><span aria-hidden="true">★★★★★</span> 4,9 von 5 Sternen bei Google</p>
+    </div>
+  </section>
+
+  <section class="sx is-tight" aria-labelledby="h-i">
+    <div class="wx">
+      <div class="hrow is-btn">
+        <h2 class="h2" id="h-i">Insights</h2>
+        <a class="b b-line" href="/wissen">Alle Artikel</a>
       </div>
-      <div class="fq">
-        {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-      </div>
+      <ul class="in">
+        {insights.map(([c, w, k, t, u]) => <li><a href={u}><div class:list={['in-c', 'is-' + c]} aria-hidden="true"><span>{w[0]}</span><span>{w[1]}</span></div><p class="in-k">{k}</p><h3>{t}</h3></a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="sx is-tight" aria-labelledby="h-f">
+    <div class="wx fa">
+      <h2 class="h2" id="h-f">Häufige Fragen</h2>
+      <div>{faq.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>
     </div>
   </section>
 
   <Cta />
+  <script is:inline>
+    (function () {
+      var r = document.querySelector('[data-swipe]'), d = document.querySelectorAll('.dots i'); if (!r || !d.length) return;
+      r.addEventListener('scroll', function () {
+        var w = r.firstElementChild.offsetWidth + 12, n = Math.round(r.scrollLeft / w);
+        [].forEach.call(d, function (x, i) { x.classList.toggle('is-on', i === n); });
+      }, { passive: true });
+    })();
+  </script>
 </Base>

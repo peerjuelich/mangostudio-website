@@ -1,10 +1,11 @@
 ---
 name: Wie wird meine Arztpraxis oder Zahnarztpraxis bei Google und ChatGPT gefunden?
 slug: praxis-bei-google-und-chatgpt-gefunden-werden
+cover_words: Praxis | gefunden
 category: Branchen
 seo_title: SEO für Arzt- und Zahnarztpraxen: Google und ChatGPT
 meta_description: Praxen werden über ein vollständiges Google-Profil, faire Bewertungen und sachliche Leistungsseiten gefunden, im Rahmen von HWG und Berufsordnung.
-answer: Eine Arzt- oder Zahnarztpraxis wird bei Google und ChatGPT gefunden, wenn ihr Google-Unternehmensprofil vollständig ist, Patienten regelmäßig Bewertungen schreiben und die eigene Website jede Leistung sachlich auf einer eigenen Seite erklärt. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der Website des Anbieters selbst. Was dort stehen darf, regeln das Heilmittelwerbegesetz, das Gesetz gegen den unlauteren Wettbewerb und die Berufsordnung Ihrer Kammer, auch für Texte, die ChatGPT zitieren soll.
+answer: Eine Arzt- oder Zahnarztpraxis wird bei Google und ChatGPT gefunden, wenn ihr Google-Unternehmensprofil vollständig ist, Patienten regelmäßig Bewertungen schreiben und die eigene Website jede Leistung sachlich auf einer eigenen Seite erklärt. Was dort stehen darf, regeln das Heilmittelwerbegesetz, das Gesetz gegen den unlauteren Wettbewerb und die Berufsordnung Ihrer Kammer, auch für Texte, die ChatGPT zitieren soll.
 answer_word: gefunden
 reading_time: 18
 offer_page: /kostenloser-check
@@ -28,9 +29,9 @@ written_on: 15.12.2026
 </table>
 
 <h2>Wie finden Patienten eine Praxis über Google und ChatGPT?</h2>
-<p>Für die Sichtbarkeit einer Praxis zählt vor allem die Frage nach einem Anbieter, etwa „Zahnarzt in Lüneburg für Angstpatienten“ oder „Hautarzt in Hannover mit freien Terminen“. In der KI-Empfehlungsstudie 2026 von Mango Studio, erhoben am 15. und 20. Oktober 2026, nannten ChatGPT und Google bei Fragen nach einem Anbieter in 174 von 182 Antworten konkrete Unternehmen. Wer dagegen nur ein Problem beschrieb, bekam laut KI-Empfehlungsstudie 2026 (Oktober 2026) nur in 6 von 110 Antworten einen Anbieter genannt. Für Praxen zeigt die Studie vor allem, aus welchen Quellen die KI ihre Anbieterantworten zusammensetzt.</p>
-<p>ChatGPT baute Anbieterantworten in der KI-Empfehlungsstudie 2026 (Oktober 2026) aus Karteneinträgen in der Nähe der fragenden Person, und alle 17 Agenturen, die ChatGPT dort in kartenbasierten Antworten nannte, hatten eine vollständige Straßenadresse in der jeweiligen Stadt. OpenAI schreibt in seiner Hilfe zur Websuche in ChatGPT (Stand Dezember 2026), dass ChatGPT einen ungefähren Standort aus der IP-Adresse nutzen kann, um passende lokale Ergebnisse zu zeigen. Eine genaue Adresse im Google-Unternehmensprofil und auf der Website ist deshalb die Grundlage für Antworten auf Fragen aus der Umgebung.</p>
-<p>Die Quellen, die ChatGPT und die KI-Antworten von Google zitierten, verteilten sich in der KI-Empfehlungsstudie 2026 (Oktober 2026) so:</p>
+<p>Für die Sichtbarkeit einer Praxis zählt vor allem die Frage nach einem Anbieter, etwa „Zahnarzt in Lüneburg für Angstpatienten“ oder „Hautarzt in Hannover mit freien Terminen“.</p>
+<p>OpenAI schreibt in seiner Hilfe zur Websuche in ChatGPT (Stand Dezember 2026), dass ChatGPT einen ungefähren Standort aus der IP-Adresse nutzen kann, um passende lokale Ergebnisse zu zeigen. Eine genaue Adresse im Google-Unternehmensprofil und auf der Website ist deshalb die Grundlage für Antworten auf Fragen aus der Umgebung.</p>
+
 <table>
 <thead>
 <tr><th>Art der Quelle</th><th>ChatGPT</th><th>Google KI</th></tr>
@@ -44,7 +45,7 @@ written_on: 15.12.2026
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody>
 </table>
-<p>Die eigene Website war laut KI-Empfehlungsstudie 2026 (Oktober 2026) bei beiden Systemen die häufigste Quelle, mit 61 % bei ChatGPT und 51 % bei Google. Wie sich klassische <a href="/glossar/seo">SEO</a> und die Optimierung für KI-Antworten, kurz <a href="/glossar/geo">GEO</a>, unterscheiden, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
+<p>Wie sich klassische <a href="/glossar/seo">SEO</a> und die Optimierung für KI-Antworten, kurz <a href="/glossar/geo">GEO</a>, unterscheiden, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Gesundheit ist für Google ein Thema mit besonderem Anspruch. In der Dokumentation „Creating helpful, reliable, people-first content“ (zuletzt aktualisiert am 5. Oktober 2026) schreibt Google, dass seine Systeme bei Themen, die die Gesundheit von Menschen erheblich beeinflussen können, Inhalten mit starkem E-E-A-T noch mehr Gewicht geben. E-E-A-T steht für Erfahrung, Fachwissen, Autorität und Vertrauenswürdigkeit, und Google nennt das Vertrauen dort ausdrücklich als wichtigsten Teil. Für eine Praxis heißt das: Auf der Website soll klar erkennbar sein, wer mit welcher Qualifikation behandelt.</p>
 
 <h2>Was darf eine Arztpraxis oder Zahnarztpraxis online über sich sagen?</h2>
@@ -131,11 +132,11 @@ written_on: 15.12.2026
 
 <h2>Wie gehe ich mit Bewertungen auf Google und Jameda um?</h2>
 <p>Google verbietet in seinen Richtlinien zu verbotenen und eingeschränkten Inhalten für Maps (Stand Dezember 2026) Anreize für Bewertungen, etwa Geld, Rabatte oder kostenlose Leistungen. Ebenso untersagt ist es, negative Bewertungen zu verhindern oder gezielt nur zufriedene Patienten um eine positive Bewertung zu bitten. Bewertungen von Mitarbeitenden oder Familienangehörigen gelten laut Google als Interessenkonflikt und sind nicht erlaubt.</p>
-<p>Neben den Regeln von Google gilt das UWG. Nach Nr. 23c des Anhangs zum UWG ist es stets unzulässig, gefälschte Bewertungen abzugeben oder in Auftrag zu geben oder Bewertungen in sozialen Medien falsch darzustellen. Gekaufte Bewertungen über eine Agentur scheiden damit aus. Zeigen Sie Bewertungen auf Ihrer eigenen Website, verlangt § 5b Abs. 3 UWG, dass Sie angeben, ob und wie Sie sicherstellen, dass sie von Personen stammen, die Ihre Leistung genutzt haben. Nach Nr. 23b des Anhangs ist es unzulässig, das zu behaupten, ohne es angemessen zu prüfen. Ein kurzer Satz unter den Bewertungen genügt, zum Beispiel „Auszüge aus Bewertungen in unserem Google-Unternehmensprofil. Wir prüfen nicht, ob die Verfasser bei uns in Behandlung waren.“</p>
+<p>Neben den Regeln von Google gilt das UWG. Nach Nr. 23c des Anhangs zum UWG ist es stets unzulässig, gefälschte Bewertungen abzugeben oder in Auftrag zu geben oder Bewertungen in sozialen Medien falsch darzustellen. Gekaufte Bewertungen über eine Agentur scheiden damit aus. Zeigen Sie Bewertungen auf Ihrer eigenen Website, verlangt § 5b Abs. 3 UWG, dass Sie angeben, ob und wie Sie sicherstellen, dass sie von Personen stammen, die Ihre Leistung genutzt haben. Nach Nr. 23b des Anhangs ist es unzulässig, das zu behaupten, ohne es angemessen zu prüfen. Wir prüfen nicht, ob die Verfasser bei uns in Behandlung waren.“</p>
 <p>Daraus folgt eine einfache Regel für den Praxisalltag: Bitten Sie alle Patienten auf dieselbe Weise um eine Bewertung, zum Beispiel mit einer Karte am Empfang oder einem Hinweis in der Terminbestätigung. Den passenden Link und einen QR-Code erzeugen Sie laut Google-Hilfe im Unternehmensprofil im Bereich der Rezensionen, der QR-Code lässt sich dort nur im Browser am Computer abrufen. Mehr zum Vorgehen steht im Artikel <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen bekommen</a>.</p>
 <p>Auf Bewertungen dürfen Sie antworten. Google prüft Antworten auf seine Inhaltsrichtlinien, zeigt sie im Namen der Praxis und benachrichtigt die Person, die bewertet hat. Für Ärztinnen und Ärzte gilt dabei die Schweigepflicht nach § 9 Abs. 1 MBO-Ä, die alles umfasst, was ihnen in ihrer Eigenschaft als Ärztin oder Arzt anvertraut oder bekannt geworden ist. Bestätigen Sie in einer Antwort deshalb nicht, dass jemand bei Ihnen in Behandlung war, und nennen Sie keine Diagnose oder Behandlungsdetails. Eine gute Antwort dankt sachlich und lädt bei Kritik zu einem Gespräch in der Praxis ein.</p>
 <p>Jameda ist ein Bewertungsportal für Ärztinnen, Ärzte und Zahnärzte. Prüfen Sie Ihren Eintrag dort, ob Adresse, Sprechzeiten und Fachrichtung stimmen und mit Ihrem Google-Profil übereinstimmen. Die Regeln für Bewertungen und Antworten legt jedes Portal selbst fest. Lesen Sie die Regeln von Jameda deshalb auf der Website des Portals, bevor Sie Patienten dorthin schicken oder auf eine Bewertung antworten.</p>
-<p>Für KI-Antworten spielen Bewertungsportale als direkte Quelle eine kleinere Rolle: In der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen 2 % der von ChatGPT und 1 % der von Google zitierten Quellen von Bewertungsportalen. Ein gepflegter Eintrag ist trotzdem sinnvoll, weil Patienten ihn direkt lesen und weil gleiche Daten über alle Einträge hinweg Widersprüche vermeiden.</p>
+<p>Ein gepflegter Eintrag ist trotzdem sinnvoll, weil Patienten ihn direkt lesen und weil gleiche Daten über alle Einträge hinweg Widersprüche vermeiden.</p>
 
 <h2>Welche Seiten braucht die Praxis-Website, damit Google und ChatGPT sie verstehen?</h2>
 <p>Eine Praxis-Website wird für Suchmaschinen und KI-Antworten verständlich, wenn jede Leistung eine eigene Seite hat. Eine Seite „Leistungen“ mit einer langen Liste von Stichpunkten beantwortet keine Frage. Eine eigene Seite zur Parodontitisbehandlung, zur Kinderzahnheilkunde oder zur Hautkrebsvorsorge kann dagegen genau die Frage beantworten, die ein Patient stellt, und genau diese Seite kann eine KI zitieren.</p>
@@ -159,7 +160,7 @@ written_on: 15.12.2026
 <li>Wiederholen Sie den Test an mehreren Tagen und mit anderen Formulierungen.</li>
 <li>Vergleichen Sie die genannten Praxen mit Ihrer: Vollständigkeit des Google-Profils, Zahl der Bewertungen, eigene Seiten zu den Leistungen.</li>
 </ol>
-<p>Rechnen Sie damit, dass ChatGPT und Google unterschiedliche Praxen nennen. In der KI-Empfehlungsstudie 2026 (Oktober 2026) nannten beide Systeme nur in 32 von 91 Fragepaaren mindestens ein identisches Unternehmen. In etwa 146 von 884 Antworten wies die KI laut KI-Empfehlungsstudie 2026 (Oktober 2026) selbst darauf hin, dass ihre Vorschläge nicht geprüft sind. Ein einzelner Test sagt deshalb wenig, erst mehrere Durchläufe zeigen ein Muster.</p>
+<p>Rechnen Sie damit, dass ChatGPT und Google unterschiedliche Praxen nennen. Ein einzelner Test sagt deshalb wenig, erst mehrere Durchläufe zeigen ein Muster.</p>
 
 <h2>Häufige Fragen</h2>
 <h3>Darf ich Google-Bewertungen meiner Patienten auf der Praxis-Website zeigen?</h3>
@@ -178,7 +179,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026 (erhoben am 15. und 20.10.2026)</li>
+
 <li>Gesetz über die Werbung auf dem Gebiete des Heilwesens (Heilmittelwerbegesetz, HWG), § 1, https://www.gesetze-im-internet.de/heilmwerbg/__1.html, geprüft am 15.12.2026</li>
 <li>Heilmittelwerbegesetz, § 3, https://www.gesetze-im-internet.de/heilmwerbg/__3.html, geprüft am 15.12.2026</li>
 <li>Heilmittelwerbegesetz, § 11, https://www.gesetze-im-internet.de/heilmwerbg/__11.html, geprüft am 15.12.2026</li>
@@ -204,7 +205,6 @@ written_on: 15.12.2026
 <li>Landesärztekammer Hessen, Hessisches Ärzteblatt 03/2026, Keine Werbung mit Vorher-nachher-Bildern für Hyaluron-Injektionen (BGH, 31.07.2025, I ZR 170/24), https://www.laekh.de/fileadmin/user_upload/Heftarchiv/Einzelartikel/2026/03_2026/Recht_Keine_Werbung_Hyaluron_Injektionen.pdf, geprüft am 15.12.2026</li>
 <li>Bundeszahnärztekammer, Urteilsdatenbank Berufsrecht, Werbung mit Pauschalpreisen und Unterschreitung des Mindestsatzes der GOZ (KG Berlin, 09.08.2013, 5 U 88/12), https://www.bzaek.de/recht/urteiledatenbank-berufsrecht/urteil/werbung-mit-pauschalpreisen-fuer-zahnaerztliche-leistungen-und-unterschreitung-des-mindestsatzes-der-goz.html, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Darf ich Google-Bewertungen meiner Patienten auf der Praxis-Website zeigen?
 A: Das HWG verbietet in § 11 Abs. 1 Nr. 11 Werbung mit Äußerungen Dritter dann, wenn sie missbräuchlich, abstoßend oder irreführend erfolgt. Zusätzlich verbietet die Berufsordnung anpreisende Werbung. Ob Ihre konkrete Darstellung zulässig ist, klären Sie am besten mit Ihrer Kammer.

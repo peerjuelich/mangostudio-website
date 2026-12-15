@@ -1,10 +1,11 @@
 ---
 name: Lohnt sich SEO noch, wenn alle ChatGPT nutzen?
 slug: lohnt-sich-seo-noch
-category: Google & SEO
+cover_words: SEO | heute
+category: Sichtbarkeit in Google und KI
 seo_title: Lohnt sich SEO noch, wenn alle ChatGPT nutzen?
 meta_description: Ja, SEO lohnt sich weiter: ChatGPT und Google bauen ihre KI-Antworten aus Websites im Suchindex. Was das für Ihre Website heißt und was Sie selbst prüfen.
-answer: Ja, denn ChatGPT und die KI-Funktionen von Google bauen ihre Antworten aus Websites, die sie über eine Websuche oder den Google-Suchindex finden. Laut der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google zitierten Quellen von der eigenen Website des Anbieters. Die SEO-Arbeit an dieser Website wirkt damit in den normalen Suchergebnissen und in den KI-Antworten.
+answer: Ja, denn ChatGPT und die KI-Funktionen von Google bauen ihre Antworten aus Websites, die sie über eine Websuche oder den Google-Suchindex finden. Die SEO-Arbeit an dieser Website wirkt damit in den normalen Suchergebnissen und in den KI-Antworten.
 answer_word: Lohnt
 reading_time: 18
 offer_page: /leistungen
@@ -12,14 +13,14 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>SEO lohnt sich weiterhin, weil ChatGPT und die KI-Antworten von Google ihre Inhalte aus Websites beziehen, die eine Suchmaschine gefunden und eingeordnet hat. <a href="/glossar/seo">SEO</a> steht für Suchmaschinenoptimierung, also die Arbeit an einer Website, damit Google sie findet, versteht und in den Ergebnissen zeigt. Die Zahlen zu den Quellen stammen aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026), die Nutzungszahlen direkt von OpenAI, Google, dem Statistischen Bundesamt und dem Digitalverband Bitkom, die Zahlen zur lokalen Suche von SOCi und BrightLocal.</p>
+<p>SEO lohnt sich weiterhin, weil ChatGPT und die KI-Antworten von Google ihre Inhalte aus Websites beziehen, die eine Suchmaschine gefunden und eingeordnet hat. <a href="/glossar/seo">SEO</a> steht für Suchmaschinenoptimierung, also die Arbeit an einer Website, damit Google sie findet, versteht und in den Ergebnissen zeigt.</p>
 <table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
 <tr><td>Wie viele Menschen nutzen ChatGPT?</td><td>Mehr als 1 Milliarde pro Woche weltweit, laut OpenAI am 31. August 2026</td></tr>
 <tr><td>Wie viele Menschen in Deutschland nutzen generative KI?</td><td>42 % der 16- bis 74-Jährigen im Jahr 2026, laut Statistischem Bundesamt am 2. Dezember 2026</td></tr>
 <tr><td>Wie viele Menschen in Deutschland fragen eine KI statt der Suchmaschine?</td><td>50 % zumindest manchmal, 47 % nutzen weiterhin ausschließlich die klassische Suche, laut Bitkom am 20. November 2025</td></tr>
 <tr><td>Wie oft nennt ChatGPT Betriebe vor Ort im Vergleich zu Google?</td><td>ChatGPT empfahl 1,2 % der untersuchten Standorte, im Kartenteil von Google erschienen sie zu 35,9 % (SOCi, Daten aus den USA, Januar 2026; Werte für Deutschland nennt SOCi nicht)</td></tr>
 <tr><td>Woher nehmen die KI-Antworten ihre Inhalte?</td><td>Google aus dem eigenen Suchindex, ChatGPT teilweise über andere Suchanbieter (Google und OpenAI, Stand Dezember 2026)</td></tr>
-<tr><td>Welche Rolle spielt die eigene Website?</td><td>Sie stellte 61 % der Quellen von ChatGPT und 51 % der Quellen von Google (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
+
 <tr><td>Gelten die bekannten SEO-Regeln noch?</td><td>Ja, laut Google bleiben sie für die KI-Funktionen der Suche relevant (Stand Dezember 2026)</td></tr>
 <tr><td>Braucht meine Website eine besondere KI-Datei?</td><td>Nein, laut Google sind keine KI-Textdateien und kein besonderes Markup nötig (Stand Dezember 2026)</td></tr>
 </tbody></table>
@@ -41,17 +42,17 @@ written_on: 15.12.2026
 <p>Auch wer eine KI-Zusammenfassung liest, bleibt oft in der Suchmaschine. Laut der Bitkom-Befragung vom November 2025 nutzen 24 % häufig die KI-Zusammenfassung, ohne die Suchergebnisse darunter anzusehen. Diese Zusammenfassung baut Google laut seiner Seite „AI features and your website“ (Stand Dezember 2026) aus Seiten seines Suchindex, sodass SEO auch für diese Leserinnen und Leser die Grundlage ist.</p>
 <p>Wie schnell die KI-Suche nach Betrieben vor Ort wächst, zeigt eine Befragung aus den USA. Laut der Auswertung <a href="https://www.brightlocal.com/research/lcrs-ai-trust/">„Half of consumers are asking AI for business recommendations“</a> von BrightLocal (Local Consumer Review Survey 2026, Stand 3. November 2026), die auf 1.002 erwachsenen Verbraucherinnen und Verbrauchern in den USA beruht, stieg der Anteil derer, die KI für Empfehlungen zu lokalen Betrieben nutzen, von 6 % im Jahr 2025 auf 45 % im Jahr 2026. Eine Zahl für Deutschland nennt BrightLocal nicht.</p>
 <p>Welche Betriebe Google im Kartenteil zeigt, erklärt Google selbst. Laut der Unternehmensprofil-Hilfe <a href="https://support.google.com/business/answer/7091?hl=de">„Ranking in lokalen Suchergebnissen auf Google verbessern“</a> (Stand Dezember 2026) basieren lokale Suchergebnisse hauptsächlich auf Relevanz, Entfernung und Bekanntheit, und die Bekanntheit stützt sich unter anderem auf die Zahl der Websites, die auf ein Unternehmen verweisen, und auf Rezensionen. Ein besseres lokales Ranking lässt sich laut derselben Google-Hilfe (Stand Dezember 2026) nicht gegen Bezahlung erreichen.</p>
-<p>Für deutsche Fragen liefert die KI-Empfehlungsstudie 2026 die passenden Beobachtungen. ChatGPT baute laut der Studie (Oktober 2026) Antworten nach Anbietern aus Kartenlisten in der Nähe der fragenden Person auf, und alle 17 in solchen Antworten genannten Agenturen zeigten eine vollständige Straßenadresse in der jeweiligen Stadt. Bei den Immobilienmaklern hatte der Makler, den ChatGPT zuerst nannte, laut derselben Studie (Oktober 2026) im Median über alle sechs Städte 150 Google-Bewertungen, in Lüneburg etwa 88 und in Berlin 1.360.</p>
+
 <p>Die folgende Tabelle fasst die Zahlen zusammen und zeigt, aus welchem Land sie stammen.</p>
 <table><thead><tr><th>Quelle</th><th>Daten aus</th><th>Ergebnis</th><th>Was es für einen kleinen Betrieb heißt</th></tr></thead><tbody>
 <tr><td>SOCi, Local Visibility Index 2026 (Januar 2026)</td><td>USA, 2.751 Marken mit mehreren Standorten</td><td>ChatGPT empfahl 1,2 % der Standorte, im Kartenteil von Google erschienen sie zu 35,9 %</td><td>Der Kartenteil von Google erreicht weit mehr Betriebe als die Empfehlungen von ChatGPT</td></tr>
 <tr><td>Bitkom (20. November 2025)</td><td>Deutschland, 1.156 Befragte ab 16 Jahren</td><td>50 % nutzen zumindest manchmal KI-Chats statt der Suche, 47 % nur die klassische Suche</td><td>Ihre Kunden suchen auf beiden Wegen</td></tr>
 <tr><td>BrightLocal, Local Consumer Review Survey 2026 (Stand 3. November 2026)</td><td>USA, 1.002 Erwachsene</td><td>45 % nutzen KI für Empfehlungen zu lokalen Betrieben, 2025 waren es 6 %</td><td>Die KI-Suche nach Betrieben vor Ort wächst, deutsche Werte fehlen</td></tr>
-<tr><td>KI-Empfehlungsstudie 2026 (Oktober 2026)</td><td>Deutsche Fragen an ChatGPT und Google</td><td>Alle 17 Agenturen aus kartenbasierten ChatGPT-Antworten zeigten eine vollständige Straßenadresse in der Stadt</td><td>Ein gepflegter Eintrag mit Adresse zählt bei Google und bei ChatGPT</td></tr>
-</tbody></table>
-<p>Für einen kleinen Betrieb in Deutschland heißt das: Website, Google-Unternehmensprofil, vollständige Adresse und Bewertungen sind dieselbe Grundlage für den Kartenteil von Google und für die Kartenlisten, aus denen ChatGPT laut der KI-Empfehlungsstudie 2026 (Oktober 2026) seine Anbieterantworten baute. Eine Nennung durch ChatGPT sichert diese Arbeit nicht zu, sie verbessert aber die Belege, die beide Systeme lesen.</p>
 
-<h3>Was wir am 15.12.2026 bei 20 deutschen Anbieterfragen gesehen haben</h3><p>Wir haben 20 Fragen nach Anbietern in acht Städten bei Google gestellt, abgemeldet, von „Steuerberater in München“ bis „Liveband für Hochzeit in Wien“. Bei 18 der 20 Fragen zeigte Google eine KI-Übersicht, bei 17 einen Kartenblock mit drei Betrieben. Die klassische lokale Suche und die KI-Antwort stehen also meist auf derselben Seite, und beide stützen sich auf dieselben Grundlagen: In der KI-Übersicht waren 70 von 150 Quellenangaben die Websites der Firmen selbst, 16 waren Google-Profile.</p><p>Von den 51 Betrieben in den Kartenblöcken nannte ChatGPT 24 in mindestens einem von drei Durchläufen. Der Test lief an einem Tag und zeigt eine Richtung, keine Statistik für ganz Deutschland.</p><h2>Woher nehmen ChatGPT und Google die Inhalte ihrer Antworten?</h2>
+</tbody></table>
+<p>Eine Nennung durch ChatGPT sichert diese Arbeit nicht zu, sie verbessert aber die Belege, die beide Systeme lesen.</p>
+
+<h2>Woher nehmen ChatGPT und Google die Inhalte ihrer Antworten?</h2>
 <p>Die KI-Funktionen der Google-Suche bauen auf demselben Suchindex auf wie die normalen Suchergebnisse. Google schreibt auf der Seite <a href="https://developers.google.com/search/docs/appearance/ai-features">„AI features and your website“</a> (Stand Dezember 2026, zuletzt aktualisiert am 2. Dezember 2026), dass die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> und der KI-Modus in den zentralen Ranking- und Qualitätssystemen der Suche verwurzelt sind. Die KI-Übersicht ist die von einer KI geschriebene Zusammenfassung, die Google bei manchen Suchanfragen oberhalb der normalen Treffer zeigt.</p>
 <p>Google beschreibt auf derselben Seite (Stand Dezember 2026) auch, wie eine KI-Antwort entsteht: Die Rankingsysteme holen passende und aktuelle Seiten aus dem Suchindex, die KI wertet sie aus und schreibt eine Antwort mit anklickbaren Links zu den Seiten, die ihre Aussagen stützen. Oft erzeugt das Modell dabei laut Google mehrere verwandte Suchanfragen gleichzeitig.</p>
 <p>Für die Aufnahme in diese Antworten nennt Google klare Bedingungen. Laut der Seite „AI features and your website“ (Stand Dezember 2026) muss eine Seite im Google-Index stehen und mit einem Textausschnitt in der Suche angezeigt werden dürfen, und die Website muss in der <a href="/glossar/search-console">Search Console</a> für die generativen KI-Funktionen der Suche freigegeben sein. Die Search Console ist das kostenlose Werkzeug von Google, in dem Betreiber sehen, wie ihre Website in der Suche erscheint.</p>
@@ -61,8 +62,8 @@ written_on: 15.12.2026
 <p>Beide Systeme greifen damit auf Seiten zu, die eine Suchmaschine gefunden, gelesen und eingeordnet hat. Eine Website, die sich technisch gut lesen lässt und klar sagt, was das Unternehmen wo anbietet, ist deshalb die gemeinsame Grundlage für die Google-Treffer, die KI-Übersicht und die Antworten von ChatGPT.</p>
 
 <h2>Welche Rolle spielt die eigene Website in KI-Antworten?</h2>
-<p>Für die KI-Empfehlungsstudie 2026 wurden am 15. und 20. Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt. Ausgewertet wurden laut der KI-Empfehlungsstudie 2026 (Oktober 2026) insgesamt 932 Antworten.</p>
-<p>Die folgende Tabelle zeigt die Herkunft der zitierten Quellen laut der KI-Empfehlungsstudie 2026 (Oktober 2026), getrennt nach ChatGPT und den KI-Antworten von Google.</p>
+<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
+
 <table><thead><tr><th>Art der Quelle</th><th>ChatGPT, Oktober 2026</th><th>Google KI-Antworten, Oktober 2026</th></tr></thead><tbody>
 <tr><td>Die eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr>
 <tr><td>Verzeichnisse und Kartenlisten</td><td>16 %</td><td>3 %</td></tr>
@@ -71,27 +72,22 @@ written_on: 15.12.2026
 <tr><td>YouTube</td><td>0 %</td><td>7 %</td></tr>
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody></table>
-<p>Die eigene Website war bei beiden Systemen mit Abstand die häufigste Quelle. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen und 51 % der von Google zitierten Quellen direkt von der Website des Anbieters. Wer seine Website für die Suche pflegt, arbeitet also am größten Teil der Belege, die KI-Antworten zitieren.</p>
-<p>Welche Seiten einer Website gebraucht werden, hängt von der Art der Frage ab. Wurde nach einem Anbieter gefragt, nannte die KI laut der KI-Empfehlungsstudie 2026 (Oktober 2026) in 174 von 182 Antworten konkrete Unternehmen, während sie bei der Beschreibung eines Problems laut derselben Studie (Oktober 2026) nur in 6 von 110 Antworten einen Anbieter nannte. Seiten, die eine Leistung mit Ort klar benennen, passen zur ersten Art von Frage, Ratgebertexte zu typischen Problemen Ihrer Kunden zur zweiten.</p>
-<p>ChatGPT und Google kommen dabei oft zu unterschiedlichen Ergebnissen. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) nannten beide Systeme nur in etwa 1 von 3 Fällen mindestens ein gleiches Unternehmen, genau in 32 von 91 Fragepaaren. Die eigene Website ist der Teil der Arbeit, der beiden Systemen zugutekommt.</p>
+<p>Die eigene Website war bei beiden Systemen mit Abstand die häufigste Quelle. Wer seine Website für die Suche pflegt, arbeitet also am größten Teil der Belege, die KI-Antworten zitieren.</p>
+<p>Welche Seiten einer Website gebraucht werden, hängt von der Art der Frage ab. Seiten, die eine Leistung mit Ort klar benennen, passen zur ersten Art von Frage, Ratgebertexte zu typischen Problemen Ihrer Kunden zur zweiten.</p>
+<p>ChatGPT und Google kommen dabei oft zu unterschiedlichen Ergebnissen. Die eigene Website ist der Teil der Arbeit, der beiden Systemen zugutekommt.</p>
 
 <h2>Welche SEO-Arbeit zählt für Google und für KI-Antworten gleichermaßen?</h2>
 <p>Google beantwortet diese Frage auf seiner eigenen Seite recht deutlich. In „AI features and your website“ (Stand Dezember 2026) heißt es, dass die bewährten Regeln für SEO weiterhin relevant sind und die KI-Funktionen keine besondere Optimierung verlangen, weil sie auf den zentralen Systemen der Suche aufbauen.</p>
 <p>Auch technische Sonderwege sind laut Google nicht nötig. Auf derselben Seite (Stand Dezember 2026) schreibt Google, dass strukturierte Daten für die generative KI-Suche nicht erforderlich sind und dass es keine neuen maschinenlesbaren Dateien, KI-Textdateien oder besonderes Markup braucht. Strukturierte Daten sind zusätzliche Angaben im Quelltext einer Seite, die einer Suchmaschine etwa Adresse oder Öffnungszeiten in fester Form mitteilen.</p>
 <p>Die folgende Übersicht zeigt, was die wichtigsten Arbeiten an der Website für die normalen Suchergebnisse und für KI-Antworten bewirken.</p>
-<table><thead><tr><th>Arbeit an der Website</th><th>Nutzen in den normalen Suchergebnissen</th><th>Nutzen in KI-Antworten</th></tr></thead><tbody>
-<tr><td>Wichtige Seiten im Google-Index halten</td><td>Nur gefundene Seiten können als Treffer erscheinen</td><td>Google nutzt für KI-Antworten nur indexierte Seiten, die einen Textausschnitt zeigen dürfen (Google, Stand Dezember 2026)</td></tr>
-<tr><td>Crawler nicht aussperren</td><td>Die Suchmaschine kann neue und geänderte Seiten lesen</td><td>ChatGPT braucht freien Zugang für OAI-SearchBot (OpenAI, Stand Dezember 2026)</td></tr>
-<tr><td>Eine eigene Seite pro Leistung mit Ort</td><td>Die Seite passt zu Suchanfragen aus Leistung und Stadt</td><td>Fragen nach einem Anbieter führten in 174 von 182 Antworten zu konkreten Firmen (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
-<tr><td>Antworten auf typische Kundenfragen</td><td>Die Seite deckt Suchanfragen in Alltagssprache ab</td><td>Google erzeugt zu einer Frage mehrere verwandte Suchanfragen (Google, Stand Dezember 2026)</td></tr>
-</tbody></table>
+
 
 <h2>Was kommt für KI-Antworten zur klassischen SEO-Arbeit hinzu?</h2>
 <p>Die Arbeit an der Sichtbarkeit in KI-Antworten heißt <a href="/glossar/geo">GEO</a>, kurz für Generative Engine Optimization, also die Optimierung für Antworten von KI-Systemen. Sie baut auf SEO auf und kümmert sich zusätzlich um die Quellen außerhalb der eigenen Website, die ChatGPT und Google zitieren. Wie beides zusammenhängt, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
-<p>Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen 16 % der von ChatGPT zitierten Quellen aus Verzeichnissen und Kartenlisten, bei Google waren es 3 %. ChatGPT baute laut derselben Studie (Oktober 2026) Antworten nach Anbietern aus Kartenlisten in der Nähe der fragenden Person auf.</p>
+
 <p>Ein zentraler Eintrag dafür ist das <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, also der kostenlose Eintrag eines Betriebs in der Google-Suche und in Google Maps mit Adresse, Öffnungszeiten und Bewertungen. Name, Adresse und Telefonnummer sollten dort genauso lauten wie auf der Website und in allen weiteren Branchenverzeichnissen.</p>
-<p>Bewertungen gehören ebenfalls zu diesem Bereich. Bei den Immobilienmaklern hatten laut der KI-Empfehlungsstudie 2026 (Oktober 2026) alle Makler, die ChatGPT zuerst nannte, 4,9 bis 5,0 Google-Sterne und mindestens 104 Bewertungen. Wie Sie dabei vorgehen, lesen Sie im Beitrag <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen bekommen</a>.</p>
-<p>Google zitiert häufiger Inhalte von Dritten. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen bei Google 13 % der zitierten Quellen aus Bestenlisten, 11 % aus Artikeln und 7 % von YouTube, während dieselben Quellenarten bei ChatGPT auf 6 %, 4 % und 0 % kamen. Erwähnungen in regionalen Artikeln, in Bestenlisten Ihrer Branche und in eigenen Videos ergänzen deshalb die Arbeit an der Website, wenn Sie in den KI-Antworten von Google vorkommen möchten.</p>
+<p>Bewertungen gehören ebenfalls zu diesem Bereich. Wie Sie dabei vorgehen, lesen Sie im Beitrag <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen bekommen</a>.</p>
+<p>Google zitiert häufiger Inhalte von Dritten. Erwähnungen in regionalen Artikeln, in Bestenlisten Ihrer Branche und in eigenen Videos ergänzen deshalb die Arbeit an der Website, wenn Sie in den KI-Antworten von Google vorkommen möchten.</p>
 
 <h2>Welche Schritte kann ich ohne Agentur selbst erledigen?</h2>
 <p>Die folgenden Schritte brauchen keine Fachkenntnisse und wirken für Google und für KI-Antworten zugleich.</p>
@@ -122,18 +118,18 @@ written_on: 15.12.2026
 <h3>Wird SEO durch ChatGPT überflüssig?</h3>
 <p>Nein, denn Google schreibt auf der Seite „AI features and your website“ (Stand Dezember 2026), dass die bewährten SEO-Regeln für seine KI-Funktionen relevant bleiben. ChatGPT arbeitet laut OpenAI (Stand Dezember 2026) für seine Websuche teilweise mit anderen Suchanbietern zusammen und zeigt die gefundenen Seiten als Quellen.</p>
 <h3>Sollte ich meine Website aus den KI-Antworten von Google ausschließen?</h3>
-<p>Das können Sie in der Search Console unter „Search generative AI“ tun, laut Google wirkt sich der Ausschluss nicht auf andere Bereiche der Suche aus (Stand Dezember 2026). Ihre Seiten erscheinen dann aber nicht mehr als Links in der KI-Übersicht und im KI-Modus. Da die eigene Website laut der KI-Empfehlungsstudie 2026 (Oktober 2026) 51 % der von Google zitierten Quellen stellte, verzichten Sie damit auf einen großen Teil der möglichen Erwähnungen.</p>
+<p>Das können Sie in der Search Console unter „Search generative AI“ tun, laut Google wirkt sich der Ausschluss nicht auf andere Bereiche der Suche aus (Stand Dezember 2026). Ihre Seiten erscheinen dann aber nicht mehr als Links in der KI-Übersicht und im KI-Modus.</p>
 <h3>Braucht meine Website eine spezielle KI-Datei?</h3>
 <p>Laut Google (Stand Dezember 2026) sind für die KI-Funktionen der Suche keine neuen maschinenlesbaren Dateien, KI-Textdateien oder besonderes Markup nötig. OpenAI nennt in seiner Publisher-FAQ (Stand Dezember 2026) als Voraussetzung, dass der Crawler OAI-SearchBot nicht gesperrt ist. Wichtiger als eine Zusatzdatei sind klare Inhalte auf den Seiten selbst.</p>
 <h3>Lohnt sich SEO auch für einen kleinen Betrieb vor Ort?</h3>
-<p>Ja, gerade bei Fragen nach Anbietern in der Nähe zählen die Grundlagen. ChatGPT baute laut der KI-Empfehlungsstudie 2026 (Oktober 2026) solche Antworten aus Kartenlisten auf, und alle 17 dort genannten Agenturen zeigten eine vollständige Straßenadresse in der Stadt. Eine gepflegte Website und ein vollständiges Google-Unternehmensprofil sind dafür der Anfang.</p>
+<p>Ja, gerade bei Fragen nach Anbietern in der Nähe zählen die Grundlagen. Eine gepflegte Website und ein vollständiges Google-Unternehmensprofil sind dafür der Anfang.</p>
 <h3>Empfiehlt ChatGPT Betriebe vor Ort so oft, wie Google sie im Kartenteil zeigt?</h3>
 <p>Nein, in der Messung von SOCi nicht. Laut dem Local Visibility Index 2026 von SOCi (Januar 2026) empfahl ChatGPT 1,2 % der untersuchten Standorte, während sie im Kartenteil von Google zu 35,9 % erschienen. Die Daten stammen von Ketten in den USA, für Deutschland nennt SOCi keine Werte.</p>
 <p>Wenn Sie die Arbeit an Website, Einträgen und Messung nicht allein übernehmen möchten, finden Sie unter <a href="/leistungen">Leistungen</a> die einzelnen Angebote von Mango Studio, von der Analyse bis zur monatlichen Betreuung. Beide Gründer arbeiten selbst an jedem Projekt und sagen weder eine Nennung in ChatGPT noch eine bestimmte Position bei Google zu.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>OpenAI: A milestone in expanding access to AI, 31.08.2026, https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/, geprüft am 15.12.2026</li>
 <li>OpenAI: Scaling AI for everyone, 27.02.2026, https://openai.com/index/scaling-ai-for-everyone/, geprüft am 15.12.2026</li>
 <li>Google Blog: Q2 2026 earnings call, Remarks from our CEO (Sundar Pichai), 22.07.2026, https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/, geprüft am 15.12.2026</li>
@@ -150,16 +146,15 @@ written_on: 15.12.2026
 <li>Bitkom: Presseinformation vom 20. November 2025, Internet-Suche im Wandel: Die Hälfte nutzt bereits KI-Chats, https://www.bitkom.org/Presse/Presseinformation/Internet-Suche-Wandel-Haelfte-nutzt-KI-Chats, geprüft am 15.12.2026</li>
 <li>BrightLocal: Half of consumers are asking AI for business recommendations (Local Consumer Review Survey 2026), Stand 03.11.2026, https://www.brightlocal.com/research/lcrs-ai-trust/, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Ranking in lokalen Suchergebnissen auf Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
-<li>Mango Studio: eigener Test mit 20 Anbieterfragen in acht Städten, ChatGPT (60 Antworten), Google KI-Übersicht, KI-Modus und Kartenblock, erhoben am 15.12.2026.</li></ul>
-
+</ul>
 ---FAQ---
 Q: Wird SEO durch ChatGPT überflüssig?
 A: Nein, denn Google schreibt auf der Seite „AI features and your website“ (Stand Dezember 2026), dass die bewährten SEO-Regeln für seine KI-Funktionen relevant bleiben. ChatGPT arbeitet laut OpenAI (Stand Dezember 2026) für seine Websuche teilweise mit anderen Suchanbietern zusammen und zeigt die gefundenen Seiten als Quellen.
 Q: Sollte ich meine Website aus den KI-Antworten von Google ausschließen?
-A: Das können Sie in der Search Console unter „Search generative AI“ tun, laut Google wirkt sich der Ausschluss nicht auf andere Bereiche der Suche aus (Stand Dezember 2026). Ihre Seiten erscheinen dann aber nicht mehr als Links in der KI-Übersicht und im KI-Modus. Da die eigene Website laut der KI-Empfehlungsstudie 2026 (Oktober 2026) 51 % der von Google zitierten Quellen stellte, verzichten Sie damit auf einen großen Teil der möglichen Erwähnungen.
+A: Das können Sie in der Search Console unter „Search generative AI“ tun, laut Google wirkt sich der Ausschluss nicht auf andere Bereiche der Suche aus (Stand Dezember 2026). Ihre Seiten erscheinen dann aber nicht mehr als Links in der KI-Übersicht und im KI-Modus.
 Q: Braucht meine Website eine spezielle KI-Datei?
 A: Laut Google (Stand Dezember 2026) sind für die KI-Funktionen der Suche keine neuen maschinenlesbaren Dateien, KI-Textdateien oder besonderes Markup nötig. OpenAI nennt in seiner Publisher-FAQ (Stand Dezember 2026) als Voraussetzung, dass der Crawler OAI-SearchBot nicht gesperrt ist. Wichtiger als eine Zusatzdatei sind klare Inhalte auf den Seiten selbst.
 Q: Lohnt sich SEO auch für einen kleinen Betrieb vor Ort?
-A: Ja, gerade bei Fragen nach Anbietern in der Nähe zählen die Grundlagen. ChatGPT baute laut der KI-Empfehlungsstudie 2026 (Oktober 2026) solche Antworten aus Kartenlisten auf, und alle 17 dort genannten Agenturen zeigten eine vollständige Straßenadresse in der Stadt. Eine gepflegte Website und ein vollständiges Google-Unternehmensprofil sind dafür der Anfang.
+A: Ja, gerade bei Fragen nach Anbietern in der Nähe zählen die Grundlagen. Eine gepflegte Website und ein vollständiges Google-Unternehmensprofil sind dafür der Anfang.
 Q: Empfiehlt ChatGPT Betriebe vor Ort so oft, wie Google sie im Kartenteil zeigt?
 A: Nein, in der Messung von SOCi nicht. Laut dem Local Visibility Index 2026 von SOCi (Januar 2026) empfahl ChatGPT 1,2 % der untersuchten Standorte, während sie im Kartenteil von Google zu 35,9 % erschienen. Die Daten stammen von Ketten in den USA, für Deutschland nennt SOCi keine Werte.

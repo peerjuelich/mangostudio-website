@@ -1,7 +1,8 @@
 ---
 name: Wie finde ich automatisch neue Kunden für mein Unternehmen?
 slug: automatisch-neue-kunden-finden
-category: Automatisierung
+cover_words: Neue | Kunden
+category: Software und Automatisierung
 seo_title: Automatisch neue Kunden finden: was erlaubt ist
 meta_description: Die Suche nach passenden Firmen lässt sich automatisieren, die erste Ansprache nur in Grenzen: Werbe-E-Mails brauchen eine Einwilligung, auch bei Firmen.
 answer: Automatisieren lässt sich vor allem die Suche: Ein Lead-Radar prüft jeden Tag öffentliche Quellen wie Handelsregister-Bekanntmachungen, Stellenanzeigen und Ausschreibungen und listet Firmen, die zu Ihrem Kundenprofil passen. Die erste Ansprache bleibt an das Gesetz gebunden, denn Werbung per E-Mail braucht nach § 7 UWG (Stand Dezember 2026) die vorherige ausdrückliche Einwilligung des Empfängers, auch wenn er ein Unternehmen ist. Die zweite automatische Route sind Anfragen, die über Google und KI-Antworten von selbst zu Ihnen kommen.
@@ -89,9 +90,9 @@ written_on: 15.12.2026
 
 <h2>Wie kommen Kunden automatisch von selbst auf mich zu?</h2>
 <p>Die zweite automatische Route braucht keine Ansprache, weil die Kunden selbst suchen. Wer bei Google, in Google Maps oder in einer KI-Antwort als passender Anbieter erscheint, bekommt Anfragen von Menschen, die sich aus eigenem Antrieb melden. Diese Route ergänzt den Lead-Radar: Sie erreicht Menschen, die bereits suchen, der Radar dagegen Firmen mit einem Anlass, die noch nicht von selbst suchen.</p>
-<p>KI-Antworten nennen Anbieter vor allem dann, wenn direkt nach ihnen gefragt wird. Laut der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026) nannte die KI in 174 von 182 Antworten konkrete Unternehmen, wenn nach einem Anbieter gefragt wurde, und nur in 6 von 110 Antworten, wenn ein Problem beschrieben wurde. Seiten, die Leistung und Ort klar benennen, passen deshalb zu Fragen, in denen jemand gezielt einen Anbieter sucht.</p>
-<p>Die eigene Website ist dabei die wichtigste Quelle. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen und 51 % der Quellen in den KI-Antworten von Google von der Website des Anbieters selbst. Die Arbeit an dieser Website heißt <a href="/glossar/seo">SEO</a> für die Google-Suche und <a href="/glossar/geo">GEO</a> für die Antworten von KI-Systemen wie ChatGPT oder der <a href="/glossar/ki-uebersicht">KI-Übersicht</a> von Google.</p>
-<p>Für Betriebe mit Kunden vor Ort zählt zusätzlich das <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, also der kostenlose Eintrag in der Google-Suche und in Google Maps. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) baute ChatGPT Antworten nach Anbietern aus Kartenlisten in der Nähe der fragenden Person auf, und alle 17 in solchen Antworten genannten Agenturen zeigten eine vollständige Straßenadresse in der jeweiligen Stadt.</p>
+<p>KI-Antworten nennen Anbieter vor allem dann, wenn direkt nach ihnen gefragt wird. Seiten, die Leistung und Ort klar benennen, passen deshalb zu Fragen, in denen jemand gezielt einen Anbieter sucht.</p>
+<p>Die eigene Website ist dabei die wichtigste Quelle. Die Arbeit an dieser Website heißt <a href="/glossar/seo">SEO</a> für die Google-Suche und <a href="/glossar/geo">GEO</a> für die Antworten von KI-Systemen wie ChatGPT oder der <a href="/glossar/ki-uebersicht">KI-Übersicht</a> von Google.</p>
+<p>Für Betriebe mit Kunden vor Ort zählt zusätzlich das <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, also der kostenlose Eintrag in der Google-Suche und in Google Maps.</p>
 <p>Weiter geht es mit den Beiträgen <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>, <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen bekommen</a> und, falls Besucher kommen, aber nicht anfragen, <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a>.</p>
 
 <h2>Häufige Fragen</h2>
@@ -109,7 +110,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026, erhoben am 15. und 20.10.2026</li>
+
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7 Unzumutbare Belästigungen, https://www.gesetze-im-internet.de/uwg_2004/__7.html, geprüft am 15.12.2026</li>
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7a Einwilligung in Telefonwerbung, https://www.gesetze-im-internet.de/uwg_2004/__7a.html, geprüft am 15.12.2026</li>
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 20 Bußgeldvorschriften, https://www.gesetze-im-internet.de/uwg_2004/__20.html, geprüft am 15.12.2026</li>
@@ -121,7 +122,6 @@ written_on: 15.12.2026
 <li>Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung), Amtsblatt vom 04.05.2016, Erwägungsgrund 47, https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu/pdf, geprüft am 15.12.2026</li>
 <li>Richtlinie 2002/58/EG (Datenschutzrichtlinie für elektronische Kommunikation), Amtsblatt vom 31.07.2002, Art. 2 Buchst. h und Erwägungsgrund 40, https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2002:201:0037:0047:de:PDF, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Darf ich einer Firma eine Werbe-E-Mail schicken, wenn ihre Adresse im Impressum steht?
 A: Nein, eine veröffentlichte Adresse ist keine Einwilligung. Nach § 7 Absatz 2 Nummer 2 UWG (Stand Dezember 2026) braucht Werbung per E-Mail die vorherige ausdrückliche Einwilligung des Adressaten, und das Gesetz macht dabei keinen Unterschied zwischen Verbrauchern und Unternehmen. Die Ausnahme in Absatz 3 gilt nur für eigene Kunden, deren Adresse Sie beim Verkauf erhalten haben.

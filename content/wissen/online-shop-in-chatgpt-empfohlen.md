@@ -1,10 +1,11 @@
 ---
 name: Wie wird mein Online-Shop in ChatGPT und Google empfohlen?
 slug: online-shop-in-chatgpt-empfohlen
+cover_words: Shop | empfohlen
 category: Branchen
 seo_title: SEO für Online-Shops: in ChatGPT und Google empfohlen
 meta_description: ChatGPT und Google wählen Produkte aus Produktdaten, Shopseiten und Testberichten. So bereiten Sie Ihren Online-Shop vor, Stand Dezember 2026.
-answer: ChatGPT und Google stellen Produkte aus Produktdaten der Händler, aus den Shopseiten selbst und aus Quellen wie Testberichten und Bestenlisten zusammen; einen Platz in diesen Antworten kann niemand kaufen oder garantieren. Wer seinen Shop für die Crawler beider Anbieter offen hält, vollständige Produktdaten über das Google Merchant Center und den Produkt-Feed von OpenAI liefert und jede Produktseite sauber beschreibt, erfüllt die Voraussetzungen, die OpenAI und Google im Dezember 2026 dokumentieren. In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der Quellen, die ChatGPT bei Fragen nach Anbietern zitierte, von der eigenen Website des Anbieters.
+answer: ChatGPT und Google stellen Produkte aus Produktdaten der Händler, aus den Shopseiten selbst und aus Quellen wie Testberichten und Bestenlisten zusammen; einen Platz in diesen Antworten kann niemand kaufen oder garantieren. Wer seinen Shop für die Crawler beider Anbieter offen hält, vollständige Produktdaten über das Google Merchant Center und den Produkt-Feed von OpenAI liefert und jede Produktseite sauber beschreibt, erfüllt die Voraussetzungen, die OpenAI und Google im Dezember 2026 dokumentieren.
 answer_word: empfohlen
 reading_time: 16
 offer_page: /sichtbarkeits-analyse
@@ -72,7 +73,7 @@ written_on: 15.12.2026
 <p>Die Einträge selbst sind laut Merchant-Center-Hilfe (geprüft am 15.12.2026) kostenlos und können unter anderem in der Google-Suche, in Google Maps, in Gemini, auf YouTube, im Shopping-Tab sowie in Google Bilder und Google Lens erscheinen. Eine Anzeige garantiert Google auch hier nicht.</p>
 
 <h2>Welche Quellen außerhalb meines Shops zählen?</h2>
-<p>Produktdaten erklären, was Sie verkaufen. Ob eine KI gerade Ihren Shop nennt, hängt auch davon ab, was andere über Sie schreiben. Die Arbeit an diesen Quellen nennt man <a href="/glossar/geo">GEO</a>, die klassische Arbeit an Google-Rankings <a href="/glossar/seo">SEO</a>. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026, Mango Studio</a> wurden am 15. und 20.10.2026 insgesamt 932 KI-Antworten auf deutsche Fragen ausgewertet, und dabei zeigte sich, woher die zitierten Quellen kamen.</p>
+<p>Produktdaten erklären, was Sie verkaufen. Ob eine KI gerade Ihren Shop nennt, hängt auch davon ab, was andere über Sie schreiben. Die Arbeit an diesen Quellen nennt man <a href="/glossar/geo">GEO</a>, die klassische Arbeit an Google-Rankings <a href="/glossar/seo">SEO</a>.</p>
 <table>
 <thead>
 <tr><th>Art der Quelle</th><th>ChatGPT</th><th>KI von Google</th></tr>
@@ -86,14 +87,14 @@ written_on: 15.12.2026
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody>
 </table>
-<p>Laut dieser Studie vom Oktober 2026 war die eigene Website bei beiden Systemen die wichtigste Quelle, bei ChatGPT mit 61 % und bei Google mit 51 % der zitierten Quellen. Für einen Shop heißt das: Ratgeberseiten, Größentabellen, Materialangaben und Antworten auf typische Kauffragen gehören auf die eigene Domain, damit die KI sie dort findet und zitieren kann.</p>
+<p>Für einen Shop heißt das: Ratgeberseiten, Größentabellen, Materialangaben und Antworten auf typische Kauffragen gehören auf die eigene Domain, damit die KI sie dort findet und zitieren kann.</p>
 <p>Bei Google spielten in derselben Auswertung vom Oktober 2026 Bestenlisten mit 13 %, Artikel mit 11 % und YouTube mit 7 % der Quellen eine größere Rolle als bei ChatGPT. Ein Shop, dessen Produkte in Testberichten, Vergleichsartikeln oder Videos vorkommen, hat bei Google deshalb mehr Anknüpfungspunkte. Muster an Fachmagazine oder an YouTube-Kanäle aus Ihrer Nische sind ein naheliegender Weg dorthin.</p>
-<p>Dieselbe Studie zeigte im Oktober 2026, dass ChatGPT und Google nur in 32 von 91 Fragepaaren mindestens ein gleiches Unternehmen nannten. Wer nur auf einen der beiden Anbieter achtet, sieht also nur einen Teil des Bildes. Wie sich die Arbeit für Google und für KI-Antworten unterscheidet, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
+<p>Wer nur auf einen der beiden Anbieter achtet, sieht also nur einen Teil des Bildes. Wie sich die Arbeit für Google und für KI-Antworten unterscheidet, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 
 <h2>Was unterscheidet eine Produktempfehlung von einer Shop-Empfehlung?</h2>
 <p>Kauffragen an ChatGPT und Google gibt es in zwei Formen, und für einen kleinen Shop ist der Unterschied wichtig. „Welche Laufschuhe eignen sich für breite Füße?“ fragt nach einem Produkt. Die Antwort nennt Modelle und Marken, Ihr Shop erscheint dabei höchstens als einer der Händler, bei denen man das Produkt kaufen kann. „Wo kaufe ich Laufschuhe für breite Füße online?“ fragt nach einem Händler. Hier geht es um Ihren Shop als Anbieter.</p>
 <p>Für die Produktfrage zählen die Produktdaten aus den Abschnitten oben: Feed, Merchant Center und strukturierte Daten. Verkaufen mehrere Händler dasselbe Produkt, ordnet ChatGPT sie laut OpenAI-Hilfe (geprüft am 15.12.2026) unter anderem nach Verfügbarkeit, Preis und Qualität und danach, ob der Händler das Produkt selbst herstellt. Ein Shop mit Eigenmarke hat hier einen Vorteil, weil sein Produkt nur bei ihm erhältlich ist. Ein Shop mit Markenware steht dagegen neben großen Händlern, die dasselbe Modell führen.</p>
-<p>Für die Händlerfrage zählt, was über den Shop selbst zu lesen ist: wer ihn betreibt, worauf er spezialisiert ist, wie Versand und Rückgabe geregelt sind und wer anderswo über ihn schreibt. Die KI-Empfehlungsstudie 2026 (Oktober 2026) zeigt, wie stark die Art der Frage zählt. Fragte jemand nach einem Anbieter, nannte die KI in 174 von 182 Antworten konkrete Unternehmen. Beschrieb die Person nur ihr Problem, nannte die KI in 6 von 110 Antworten einen Anbieter. Eine eigene Auswertung für Online-Shops enthält die Studie nicht.</p>
+<p>Für die Händlerfrage zählt, was über den Shop selbst zu lesen ist: wer ihn betreibt, worauf er spezialisiert ist, wie Versand und Rückgabe geregelt sind und wer anderswo über ihn schreibt. Beschrieb die Person nur ihr Problem, nannte die KI in 6 von 110 Antworten einen Anbieter.</p>
 <p>Die Tabelle ordnet drei typische Fragen zu. Die Spalte zur Antwort beschreibt, was die Dokumentationen von OpenAI und Google erwarten lassen, gemessen ist sie nicht.</p>
 <table>
 <thead>
@@ -102,10 +103,10 @@ written_on: 15.12.2026
 <tbody>
 <tr><td>Produktfrage</td><td>„Welche Laufschuhe eignen sich für breite Füße?“</td><td>Produkte und Marken, Händler als Kaufoption</td><td>Vollständige Produktdaten, eine Seite pro Produkt, bei Eigenmarke den Hinweis, dass Sie Hersteller sind</td></tr>
 <tr><td>Händlerfrage</td><td>„Wo kaufe ich Laufschuhe für breite Füße online?“</td><td>Shops</td><td>Über-uns-Seite, Ratgeberseiten, Versand- und Rückgabeseite als Text, Erwähnungen in Artikeln und Bestenlisten</td></tr>
-<tr><td>Preisfrage</td><td>„Wo gibt es Modell X am günstigsten?“</td><td>Händler mit Preis</td><td>Aktueller Preis und Lagerstand im Feed, gegebenenfalls ein Eintrag in Preisvergleichsportalen</td></tr>
+
 </tbody>
 </table>
-<p>Bei Bewertungen lohnt ein Blick auf die Kosten. Trusted Shops nennt auf seiner Preisseite (geprüft am 15.12.2026) das Paket START ab 119 Euro im Monat, PRO ab 199 Euro, eine Einrichtungsgebühr von 99 Euro und eine Mindestlaufzeit von 12 Monaten. Trustpilot bietet ein kostenloses Unternehmenskonto an. Was es genau umfasst, ließ sich auf der Seite nicht prüfen. Bewertungsportale machten in der KI-Empfehlungsstudie 2026 (Oktober 2026) nur 2 % der von ChatGPT und 1 % der von Google zitierten Quellen aus. Für Kunden, die Ihren Shop noch nicht kennen, bleiben Bewertungen trotzdem ein Grund zum Kauf.</p>
+<p>Bei Bewertungen lohnt ein Blick auf die Kosten. Trusted Shops nennt auf seiner Preisseite (geprüft am 15.12.2026) das Paket START ab 119 Euro im Monat, PRO ab 199 Euro, eine Einrichtungsgebühr von 99 Euro und eine Mindestlaufzeit von 12 Monaten. Trustpilot bietet ein kostenloses Unternehmenskonto an. Was es genau umfasst, ließ sich auf der Seite nicht prüfen. Für Kunden, die Ihren Shop noch nicht kennen, bleiben Bewertungen trotzdem ein Grund zum Kauf.</p>
 <h3>Was kann ein kleiner Shopify- oder WooCommerce-Shop in einer Woche erledigen?</h3>
 <p>Die folgende Liste verteilt die wichtigsten Schritte auf sieben Arbeitstage. Sie passt für Shopify, WooCommerce und andere Shop-Systeme, nur der Weg zu einzelnen Einstellungen unterscheidet sich.</p>
 <ol>
@@ -149,7 +150,7 @@ written_on: 15.12.2026
 <h3>Wie schnell wirken Änderungen?</h3>
 <p>Eine geänderte robots.txt berücksichtigt ChatGPT laut OpenAI (geprüft am 15.12.2026) nach rund 24 Stunden. Für Produktdaten und Inhalte nennen weder OpenAI noch Google eine feste Frist. Planen Sie deshalb wiederholte Tests ein, statt nach einem Tag ein Urteil zu fällen.</p>
 
-<p>Wenn Sie wissen möchten, wie Ihr Shop heute in ChatGPT und bei Google dasteht und welche Produktdaten, Seiten und Quellen fehlen, prüfen wir das in der <a href="/sichtbarkeits-analyse">Sichtbarkeits-Analyse von Mango Studio</a>: ab 990 € netto, fertig in 5 Arbeitstagen, mit einer klaren Liste der Schritte in der Reihenfolge ihrer Wirkung und ohne Versprechen, die niemand halten kann.</p>
+<p>Wenn Sie wissen möchten, wie Ihr Shop heute in ChatGPT und bei Google dasteht und welche Produktdaten, Seiten und Quellen fehlen, prüfen wir das in der <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a>: ab 990 € netto, fertig in 5 Arbeitstagen, mit einer klaren Liste der Schritte in der Reihenfolge ihrer Wirkung und ohne Versprechen, die niemand halten kann.</p>
 
 ---SOURCES---
 <ul>
@@ -170,24 +171,18 @@ written_on: 15.12.2026
 <li>Google Merchant Center Hilfe: Produkteinträge, https://support.google.com/merchants/answer/9199328?hl=de, geprüft am 15.12.2026</li>
 <li>Trusted Shops: Preise, https://business.trustedshops.de/preise, geprüft am 15.12.2026</li>
 <li>Trustpilot Business, https://business.trustpilot.com/, geprüft am 15.12.2026</li>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026</li>
-</ul>
 
+</ul>
 ---FAQ---
 Q: Kann ich dafür bezahlen, dass ChatGPT meine Produkte empfiehlt?
 A: Nein. Laut OpenAI-Hilfe (geprüft am 15.12.2026) sind Produktergebnisse in ChatGPT keine Anzeigen, und Werbung beeinflusst die unabhängigen Antworten nicht. Sie können nur die Voraussetzungen schaffen, also offene Crawler-Regeln, gute Produktdaten und eine aussagekräftige Website.
-
 Q: Brauche ich als Shopify-Händler einen eigenen Feed für ChatGPT?
 A: Laut OpenAI-Hilfe (geprüft am 15.12.2026) sind Shopify-Händler automatisch über den Shopify Catalog eingebunden. Ein zusätzlicher Feed ist danach nicht nötig. Prüfen Sie trotzdem, ob Ihre Produktdaten in Shopify vollständig und aktuell sind, denn ChatGPT nutzt Angaben wie Preis und Beschreibung.
-
 Q: Muss ich für Einträge im Google Merchant Center bezahlen?
 A: Kostenlose Einträge kosten laut Merchant-Center-Hilfe (geprüft am 15.12.2026) nichts. Google garantiert allerdings nicht, dass die Produkte angezeigt werden. Bezahlte Anzeigen sind ein getrenntes Angebot und können neben den kostenlosen Einträgen laufen.
-
 Q: Reichen strukturierte Daten ohne Merchant Center?
 A: Strukturierte Daten machen Ihre Produktseiten für Händlereinträge in der Google-Suche geeignet. Laut Google (geprüft am 15.12.2026) erhöht die Kombination aus Feed und strukturierten Daten die Eignung, und das Merchant Center wird ausdrücklich als Hilfe für die Sichtbarkeit in KI-Antworten genannt. Für einen Shop lohnen sich daher beide Wege.
-
 Q: Warum nennt eine KI mein Produkt, aber nicht meinen Shop?
 A: Weil Produktfragen und Händlerfragen auf unterschiedlichen Grundlagen beruhen. Für Produktfragen nutzt ChatGPT laut OpenAI strukturierte Produktdaten, für die Frage nach einem Händler zählt, was über den Shop selbst zu lesen ist. Eine Über-uns-Seite, Ratgeberseiten und Erwähnungen in Artikeln helfen bei der zweiten Art.
-
 Q: Wie schnell wirken Änderungen?
 A: Eine geänderte robots.txt berücksichtigt ChatGPT laut OpenAI (geprüft am 15.12.2026) nach rund 24 Stunden. Für Produktdaten und Inhalte nennen weder OpenAI noch Google eine feste Frist. Planen Sie deshalb wiederholte Tests ein, statt nach einem Tag ein Urteil zu fällen.

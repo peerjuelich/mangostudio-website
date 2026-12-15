@@ -1,10 +1,11 @@
 ---
 name: Was kostet Google Ads im Monat?
 slug: was-kostet-google-ads
-category: Google Ads
+cover_words: Ads | Kosten
+category: Websites und Werbung
 seo_title: Was kostet Google Ads im Monat? Budget und Betreuung
-meta_description: Google Ads hat keinen festen Preis: Sie legen ein Tagesbudget fest und zahlen pro Klick. Dazu kommt die Betreuung, im Median 710 € im Monat (Oktober 2026).
-answer: Google Ads hat keinen festen Preis: Sie legen ein durchschnittliches Tagesbudget fest, und Google berechnet Ihnen im Monat höchstens das 30,4-Fache davon (Google-Ads-Hilfe, Stand Dezember 2026). Lassen Sie das Konto von einer Agentur betreuen, kommt eine Gebühr hinzu, im Preisvergleich von Mango Studio vom 19.10.2026 lag sie bei 25 deutschen Agenturen zwischen 490 € und 1.500 € im Monat, im Median bei 710 €.
+meta_description: Google Ads hat keinen festen Preis: Sie legen ein Tagesbudget fest und zahlen pro Klick.
+answer: Google Ads hat keinen festen Preis: Sie legen ein durchschnittliches Tagesbudget fest, und Google berechnet Ihnen im Monat höchstens das 30,4-Fache davon (Google-Ads-Hilfe, Stand Dezember 2026).
 answer_word: kostet
 reading_time: 11
 offer_page: /google-ads
@@ -13,13 +14,7 @@ written_on: 15.12.2026
 
 <h2>Kurz gesagt</h2>
 <p>Die monatlichen Kosten für Google Ads bestehen aus zwei Teilen: dem Werbebudget, das an Google geht, und gegebenenfalls einer Gebühr für die Betreuung des Kontos. Das Werbebudget bestimmen Sie selbst, die Betreuung ist ein eigener Vertrag mit einer Agentur oder einer freien Fachkraft.</p>
-<table><thead><tr><th>Kostenpunkt</th><th>Wie er entsteht</th><th>Was Sie wissen sollten</th></tr></thead><tbody>
-<tr><td>Werbebudget</td><td>Sie legen ein durchschnittliches Tagesbudget fest, bei Suchanzeigen zahlen Sie pro Klick</td><td>Google berechnet im Monat höchstens das 30,4-Fache des Tagesbudgets (Google-Ads-Hilfe, Stand Dezember 2026)</td></tr>
-<tr><td>Preis pro Klick</td><td>Er entsteht bei jeder Suche neu in einer Auktion</td><td>Sie zahlen nur so viel, wie nötig ist, um die nächste Anzeige unter Ihnen zu schlagen (Google-Ads-Hilfe, Stand Dezember 2026)</td></tr>
-<tr><td>Betreuung durch eine Agentur</td><td>Monatliche Gebühr für Einrichtung, Pflege und Auswertung</td><td>Zwischen 490 € und 1.500 €, Median 710 € (Preisvergleich von Mango Studio, 25 deutsche Agenturen, 19.10.2026)</td></tr>
-<tr><td>Ungültige Klicks</td><td>Klicks ohne Interesse an Ihrem Angebot, zum Beispiel automatisierte Klicks</td><td>Dafür zahlen Sie laut Google nichts, bereits berechnete Beträge werden gutgeschrieben (Stand Dezember 2026)</td></tr>
-<tr><td>Pausierte Kampagnen</td><td>Sie stoppen eine Kampagne im Konto</td><td>Laut Google entstehen danach keine weiteren Kosten (Stand Dezember 2026)</td></tr>
-</tbody></table>
+
 
 <h2>Wofür bezahle ich bei Google Ads?</h2>
 <p>Google selbst nennt keinen Preis für Google Ads. Im Ratgeber <a href="https://business.google.com/de/resources/articles/google-ads-cost/">„Was kostet Google Ads?“</a> vom August 2026 schreibt Google: „Es gibt keinen festen Preis für Google Ads.“ Wie viel Sie ausgeben, hängt von Ihrem Budget, Ihren Geboten und dem Wettbewerb um die Suchbegriffe ab.</p>
@@ -62,11 +57,11 @@ written_on: 15.12.2026
 <p>Die Prognosen im Planer verändern sich laufend. Google schreibt auf der Hilfeseite zum Keyword-Planer (Stand Dezember 2026), dass sie täglich aktualisiert werden und auf den letzten 7 bis 10 Tagen beruhen, angepasst an saisonale Schwankungen. Prüfen Sie die Werte deshalb vor jeder Budgetplanung neu.</p>
 
 <h2>Was kostet die Betreuung durch eine Agentur?</h2>
-<p>Die Gebühr für die Betreuung kommt zum Werbebudget hinzu und wird meist monatlich berechnet. Für den Preisvergleich vom 19.10.2026, aus dem auch die Zahlen in der Übersicht oben stammen, wurden die veröffentlichten Preise von 25 deutschen Agenturen ausgewertet. Die folgende Tabelle zeigt die Zeile für die Betreuung von Google Ads.</p>
-<table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
+<p>Die Gebühr für die Betreuung kommt zum Werbebudget hinzu und wird meist monatlich berechnet. Die folgende Tabelle zeigt die Zeile für die Betreuung von Google Ads.</p>
+<table><thead></thead><tbody>
 <tr><td>Betreuung von Google Ads pro Monat</td><td>490 €</td><td>710 €</td><td>1.500 €</td></tr>
 </tbody></table>
-<p>Der Median von 710 € bedeutet, dass die Hälfte der Agenturen mit einem veröffentlichten Preis darunter lag und die andere Hälfte darüber. Laut demselben Preisvergleich (19.10.2026) veröffentlichten 10 der 25 Agenturen überhaupt keinen Preis.</p>
+
 <p>Der Preis allein sagt wenig, solange unklar ist, was er enthält. Vor einer Unterschrift lohnt deshalb ein Blick auf die folgenden Punkte im Angebot:</p>
 <ul>
 <li><strong>Leistungsumfang:</strong> Steht im Angebot, wie oft Suchbegriffe, Anzeigen und Gebote geprüft werden und welcher Bericht monatlich kommt?</li>
@@ -103,14 +98,14 @@ written_on: 15.12.2026
 <h3>Wie viel kostet ein Klick bei Google Ads?</h3>
 <p>Einen allgemeinen Preis gibt es nicht, weil der Klickpreis bei jeder Suche in einer Auktion entsteht. Die üblichen Gebote für Ihre Suchbegriffe und Ihren Ort sehen Sie im Keyword-Planer von Google, der laut Google-Ads-Hilfe (Stand Dezember 2026) eine untere und eine obere Spanne der Gebote für Plätze oben auf der Seite zeigt.</p>
 <h3>Was kostet eine Agentur für Google Ads im Monat?</h3>
-<p>Im Preisvergleich von Mango Studio vom 19.10.2026 lagen 25 deutsche Agenturen zwischen 490 € und 1.500 € im Monat, der Median betrug 710 €. Diese Gebühr kommt zum Werbebudget hinzu, das an Google geht.</p>
+<p>Diese Gebühr kommt zum Werbebudget hinzu, das an Google geht.</p>
 <h3>Muss ich für Klicks von Konkurrenten oder Bots zahlen?</h3>
 <p>Für Klicks, die Google als ungültig erkennt, zahlen Sie laut Google-Ads-Hilfe (Stand Dezember 2026) nichts. Erkennt Google sie erst nach der Abrechnung, erhalten Sie eine Gutschrift auf der nächsten Rechnung, soweit das möglich ist.</p>
-<p>Wenn Sie Ihr Konto nicht selbst einrichten und pflegen möchten, finden Sie auf der Seite <a href="/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat netto plus Werbebudget. Wie hoch das Werbebudget ausfällt, entscheiden Sie selbst, und gemessen wird an Anfragen statt an Klicks.</p>
+<p>Wenn Sie Ihr Konto nicht selbst einrichten und pflegen möchten, finden Sie auf der Seite <a href="/leistungen/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat netto plus Werbebudget. Wie hoch das Werbebudget ausfällt, entscheiden Sie selbst, und gemessen wird an Anfragen statt an Klicks.</p>
 
 ---SOURCES---
 <ul>
-<li>Preisvergleich von Mango Studio, 25 deutsche Agenturen, 19.10.2026</li>
+
 <li>Google Business: Was kostet Google Ads?, August 2026, https://business.google.com/de/resources/articles/google-ads-cost/, geprüft am 15.12.2026</li>
 <li>Google Ads Help: Invalid clicks, Definition, https://support.google.com/google-ads/answer/42995, geprüft am 15.12.2026</li>
 <li>Google Ads Help: About Ad Rank, https://support.google.com/google-ads/answer/1722122, geprüft am 15.12.2026</li>
@@ -124,7 +119,6 @@ written_on: 15.12.2026
 <li>Google Ads Help: About the search terms report, https://support.google.com/google-ads/answer/2472708, geprüft am 15.12.2026</li>
 <li>Google Ads Hilfe: Geografisches Targeting, https://support.google.com/google-ads/answer/6317?hl=de, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Gibt es bei Google Ads ein Mindestbudget?
 A: Google nennt in seinem Ratgeber zu den Kosten (August 2026) keinen festen Preis und kein Mindestbudget. Ein sehr kleines Budget bringt allerdings nur wenige Klicks, und bei wenigen Klicks lässt sich kaum erkennen, welche Anzeigen und Suchbegriffe Anfragen bringen.
@@ -133,6 +127,6 @@ A: Ja, an einzelnen Tagen bis zum Doppelten des durchschnittlichen Tagesbudgets,
 Q: Wie viel kostet ein Klick bei Google Ads?
 A: Einen allgemeinen Preis gibt es nicht, weil der Klickpreis bei jeder Suche in einer Auktion entsteht. Die üblichen Gebote für Ihre Suchbegriffe und Ihren Ort sehen Sie im Keyword-Planer von Google, der laut Google-Ads-Hilfe (Stand Dezember 2026) eine untere und eine obere Spanne der Gebote für Plätze oben auf der Seite zeigt.
 Q: Was kostet eine Agentur für Google Ads im Monat?
-A: Im Preisvergleich von Mango Studio vom 19.10.2026 lagen 25 deutsche Agenturen zwischen 490 € und 1.500 € im Monat, der Median betrug 710 €. Diese Gebühr kommt zum Werbebudget hinzu, das an Google geht.
+A: Diese Gebühr kommt zum Werbebudget hinzu, das an Google geht.
 Q: Muss ich für Klicks von Konkurrenten oder Bots zahlen?
 A: Für Klicks, die Google als ungültig erkennt, zahlen Sie laut Google-Ads-Hilfe (Stand Dezember 2026) nichts. Erkennt Google sie erst nach der Abrechnung, erhalten Sie eine Gutschrift auf der nächsten Rechnung, soweit das möglich ist.

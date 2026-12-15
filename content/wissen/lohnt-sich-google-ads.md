@@ -1,7 +1,8 @@
 ---
 name: Lohnt sich Google Ads für kleine Unternehmen?
 slug: lohnt-sich-google-ads
-category: Google Ads
+cover_words: Google | Ads
+category: Websites und Werbung
 seo_title: Lohnt sich Google Ads für kleine Unternehmen?
 meta_description: Google Ads lohnt sich, wenn Kunden Ihre Leistung aktiv suchen und ein Auftrag mehr einbringt, als die Klicks bis dahin kosten. So rechnen Sie das vorab.
 answer: Google Ads lohnt sich für ein kleines Unternehmen, wenn Kunden die Leistung aktiv bei Google suchen und ein neuer Auftrag mehr Gewinn bringt, als die Klicks bis zu diesem Auftrag kosten. Ob das zutrifft, lässt sich vor dem ersten Euro ausrechnen: aus dem Gewinn pro Auftrag, der Abschlussquote und den Klickpreisen, die der Keyword-Planer von Google für Ihre Region zeigt. Liegt der Klickpreis, den Sie sich leisten können, unter dem, was Google dort anzeigt, lohnt sich Werbung bei Google für diese Leistung derzeit nicht.
@@ -99,15 +100,13 @@ written_on: 15.12.2026
 <h2>Häufige Fragen</h2>
 <h3>Ist Google Ads für sehr kleine Betriebe zu teuer?</h3>
 <p>Das hängt vom Verhältnis zwischen Klickpreis und Gewinn pro Auftrag ab, nicht von der Größe des Betriebs. Google nennt in seinem Ratgeber zu den Kosten (August 2026) keinen festen Preis, und das Budget legen Sie selbst fest. Entscheidend ist, ob Ihr leistbarer Klickpreis über den Geboten liegt, die der Keyword-Planer für Ihre Region zeigt.</p>
-<h3>Wie lange sollte ein Test mit Google Ads laufen?</h3>
-<p>Eine feste Dauer nennt Google nicht. Lassen Sie einen Test so lange laufen, bis genug Klicks zusammengekommen sind, um die Anfragequote Ihrer Zielseite zu messen, und ändern Sie in dieser Zeit möglichst wenig. Wie viele Klicks Ihr Budget bringt, rechnen Sie vorab aus Tagesbudget, dem Faktor 30,4 und dem Klickpreis aus.</p>
 <h3>Bringt Google Ads auch Kunden, die nicht auf die Anzeige klicken?</h3>
 <p>Das ist möglich, etwa wenn jemand Ihren Namen in einer Anzeige sieht und später direkt anruft. Messen lässt sich das im Konto nicht vollständig. Fragen Sie deshalb jeden neuen Kunden, wie er auf Sie aufmerksam geworden ist.</p>
 <h3>Zahle ich für Klicks von Konkurrenten?</h3>
 <p>Für Klicks, die Google als ungültig erkennt, berechnet Google laut seiner Hilfeseite zu ungültigen Klicks (Stand Dezember 2026) nichts, und bereits berechnete Beträge werden gutgeschrieben. Eine Garantie, dass jeder Klick von einem möglichen Kunden stammt, gibt es nicht.</p>
 <h3>Kann ich Google Ads jederzeit stoppen?</h3>
 <p>Ja, eine pausierte Kampagne verursacht laut Google-Ads-Hilfe (Stand Dezember 2026) keine weiteren Kosten und lässt sich später mit allen Einstellungen fortsetzen. Ein Vertrag mit einer Agentur kann eigene Laufzeiten haben, die Sie vor der Unterschrift prüfen sollten.</p>
-<p>Wenn Sie die Rechnung, den Test und die laufende Pflege der Kampagnen nicht allein übernehmen möchten, finden Sie auf der Seite <a href="/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat netto plus Werbebudget. Bevor Geld in Anzeigen fließt, steht dort dieselbe Prüfung, ob sich die Werbung für Ihre Leistung rechnet.</p>
+<p>Wenn Sie die Rechnung, den Test und die laufende Pflege der Kampagnen nicht allein übernehmen möchten, finden Sie auf der Seite <a href="/leistungen/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat netto plus Werbebudget. Bevor Geld in Anzeigen fließt, steht dort dieselbe Prüfung, ob sich die Werbung für Ihre Leistung rechnet.</p>
 
 ---SOURCES---
 <ul>
@@ -124,7 +123,6 @@ written_on: 15.12.2026
 <li>Google Ads Help: Invalid clicks, Definition, https://support.google.com/google-ads/answer/42995, geprüft am 15.12.2026</li>
 <li>Google Business: Was kostet Google Ads?, August 2026, https://business.google.com/de/resources/articles/google-ads-cost/, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Ist Google Ads für sehr kleine Betriebe zu teuer?
 A: Das hängt vom Verhältnis zwischen Klickpreis und Gewinn pro Auftrag ab, nicht von der Größe des Betriebs. Google nennt in seinem Ratgeber zu den Kosten (August 2026) keinen festen Preis, und das Budget legen Sie selbst fest. Entscheidend ist, ob Ihr leistbarer Klickpreis über den Geboten liegt, die der Keyword-Planer für Ihre Region zeigt.

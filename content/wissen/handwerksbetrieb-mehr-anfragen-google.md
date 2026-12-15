@@ -1,6 +1,7 @@
 ---
 name: Wie bekommt mein Handwerksbetrieb mehr Anfragen über Google?
 slug: handwerksbetrieb-mehr-anfragen-google
+cover_words: Mehr | Aufträge
 category: Branchen
 seo_title: SEO für Handwerker: mehr Anfragen über Google
 meta_description: Mehr Google-Anfragen für Handwerksbetriebe: Profil mit Einzugsgebiet nach Googles Regeln, eine Referenzseite pro Leistung und laufend neue Bewertungen.
@@ -135,7 +136,7 @@ written_on: 15.12.2026
 <tr><td>Gelbe Seiten und Das Örtliche</td><td>Kostenfreier Eintrag beziehungsweise kostenfreies Firmenprofil</td><td>Verzeichniseintrag mit Kontaktdaten und Leistungen</td></tr>
 </tbody>
 </table>
-<p>Ein Portal kann Anfragen bringen, solange Ihre eigene Website noch wenig gefunden wird. Jede Anfrage kostet dort aber je nach Portal Geld, und der Kunde vergleicht Sie auf derselben Seite mit anderen Betrieben. Anfragen über das eigene Unternehmensprofil und die eigene Website kosten keine Vermittlungsgebühr. Für KI-Antworten bleibt die eigene Website die wichtigere Quelle: In der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten bei ChatGPT 61 % der zitierten Quellen von den Websites der Anbieter und 16 % aus Verzeichnissen und Karteneinträgen, bei Googles KI-Antworten waren es 51 % und 3 %. Ein Portalprofil ist damit eine sinnvolle Ergänzung, ersetzt aber weder Website noch Google-Profil.</p>
+<p>Ein Portal kann Anfragen bringen, solange Ihre eigene Website noch wenig gefunden wird. Jede Anfrage kostet dort aber je nach Portal Geld, und der Kunde vergleicht Sie auf derselben Seite mit anderen Betrieben. Anfragen über das eigene Unternehmensprofil und die eigene Website kosten keine Vermittlungsgebühr. Ein Portalprofil ist damit eine sinnvolle Ergänzung, ersetzt aber weder Website noch Google-Profil.</p>
 <p>So prüfen Sie Vertrauenssignale und Portale selbst:</p>
 <ol>
 <li>Klären Sie, ob Ihr Gewerk in Anlage A der HwO steht, und halten Sie die Angaben zu Ihrem Eintrag in die Handwerksrolle bereit.</li>
@@ -146,9 +147,9 @@ written_on: 15.12.2026
 </ol>
 
 <h2>Spielt ChatGPT für Handwerksbetriebe schon eine Rolle?</h2>
-<p>Neben der klassischen Suche beantworten heute ChatGPT und die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den Google-Ergebnissen Fragen nach Handwerkern. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a>, erhoben am 15. und 20. Oktober 2026, nannte die KI in 174 von 182 Antworten konkrete Betriebe, wenn nach einem Anbieter gefragt wurde. Wer also „Welcher Dachdecker in Hannover repariert Sturmschäden?“ fragt, bekommt in der Regel Namen.</p>
-<p>Woher die KI diese Namen nimmt, zeigt die KI-Empfehlungsstudie 2026 mit Daten vom Oktober 2026: Die eigene Website des Anbieters war bei ChatGPT in 61 % und bei Googles KI-Antworten in 51 % der Fälle die zitierte Quelle. Die Referenzseiten aus dem vorigen Abschnitt sind damit auch das Material, aus dem KI-Antworten entstehen. Eine Seite, die eine Leistung mit Ort, Ablauf und abgeschlossenen Aufträgen beschreibt, lässt sich leichter zitieren als ein allgemeiner Werbetext.</p>
-<p>Ein Ergebnis der Studie betrifft Handwerker ohne sichtbare Adresse direkt: ChatGPT baute Anbieterantworten aus Kartenergebnissen in der Nähe des Fragenden, und alle 17 Agenturen, die in solchen kartenbasierten Antworten im Oktober 2026 genannt wurden, zeigten eine vollständige Straßenadresse in der jeweiligen Stadt. Das heißt nicht, dass Sie eine Adresse anzeigen sollten, an der Sie keine Kunden empfangen, denn Googles Regeln verlangen dann das Ausblenden. Wenn Sie aber eine Werkstatt oder Ausstellung mit festen Zeiten haben, in die Kunden kommen können, ist das Profil als Hybridunternehmen mit sichtbarer Adresse erlaubt und kann sich lohnen.</p>
+<p>Neben der klassischen Suche beantworten heute ChatGPT und die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den Google-Ergebnissen Fragen nach Handwerkern. Wer also „Welcher Dachdecker in Hannover repariert Sturmschäden?“ fragt, bekommt in der Regel Namen.</p>
+<p>Die Referenzseiten aus dem vorigen Abschnitt sind damit auch das Material, aus dem KI-Antworten entstehen. Eine Seite, die eine Leistung mit Ort, Ablauf und abgeschlossenen Aufträgen beschreibt, lässt sich leichter zitieren als ein allgemeiner Werbetext.</p>
+<p>Das heißt nicht, dass Sie eine Adresse anzeigen sollten, an der Sie keine Kunden empfangen, denn Googles Regeln verlangen dann das Ausblenden. Wenn Sie aber eine Werkstatt oder Ausstellung mit festen Zeiten haben, in die Kunden kommen können, ist das Profil als Hybridunternehmen mit sichtbarer Adresse erlaubt und kann sich lohnen.</p>
 <p>Niemand kann zusagen, dass ChatGPT oder Google Ihren Betrieb nennt. Was Sie beeinflussen können, sind die Quellen, aus denen diese Antworten entstehen. Wie Sie das prüfen und angehen, erklärt der Artikel <a href="/wissen/bei-chatgpt-gefunden-werden">Wie werde ich bei ChatGPT gefunden?</a> Der Teil der Arbeit, der sich um KI-Antworten dreht, heißt <a href="/glossar/geo">GEO</a>, der Teil für die klassische Google-Suche <a href="/glossar/seo">SEO</a>.</p>
 
 <h2>Häufige Fragen</h2>
@@ -169,7 +170,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026, erhoben am 15. und 20.10.2026</li>
+
 <li>Google Unternehmensprofil-Hilfe: Einzugsgebiete für Unternehmen ohne festen Standort und Hybridunternehmen verwalten, https://support.google.com/business/answer/9157481?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Richtlinien für die Darstellung Ihres Unternehmens auf Google, https://support.google.com/business/answer/3038177?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Lokales Ranking bei Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
@@ -188,22 +189,16 @@ written_on: 15.12.2026
 <li>Gelbe Seiten, Eintragsservice, https://www.gelbeseiten.de/eintragsservice, geprüft am 15.12.2026</li>
 <li>Das Örtliche, Eintragsservice, https://www.dasoertliche.de/eintragsservice/, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Muss ich meine Privatadresse bei Google anzeigen, wenn ich von zu Hause arbeite?
 A: Nein. Wenn an Ihrer Adresse keine Kunden empfangen werden, verlangt Google, sie aus dem Profil zu entfernen und nur das Einzugsgebiet anzugeben. So erscheint Ihr Betrieb in der Suche, ohne dass Ihre Wohnadresse öffentlich zu sehen ist.
-
 Q: Wie viele Orte kann ich als Einzugsgebiet eintragen?
 A: Laut Googles Hilfeseite sind es Stand Dezember 2026 höchstens 20 Einzugsgebiete, angegeben als Städte, Postleitzahlen oder andere Gebiete. Einen Radius um den Betrieb können Sie nicht wählen. Google empfiehlt auf derselben Seite, Stand Dezember 2026, dass das gesamte Gebiet nicht weiter als etwa zwei Autostunden vom Standort reicht.
-
 Q: Schaden mir Seiten für jede Stadt in meiner Umgebung?
 A: Wenn sich diese Seiten nur im Ortsnamen unterscheiden, ja. Google nennt Seiten, die auf einzelne Regionen oder Städte ausgerichtet sind und alle zum selben Ziel führen, in seinen Spam-Richtlinien als Beispiel für Brückenseiten. Besser ist eine eigene Seite pro Leistung mit Referenzen und einer Liste der Orte, in denen Sie arbeiten.
-
 Q: Darf ich Kunden einen Rabatt geben, wenn sie mich bewerten?
 A: Nein. Googles Richtlinien verbieten Anreize wie Zahlungen, Rabatte oder kostenlose Leistungen für eine Rezension. Erlaubt ist, jeden Kunden nach dem Auftrag mit einem Link oder QR-Code um eine Bewertung zu bitten.
-
 Q: Lohnen sich Portale wie MyHammer oder CHECK24 Profis für meinen Betrieb?
 A: Das zeigt die Rechnung aus Kosten und gewonnenen Aufträgen. Beide Portale verlangen laut ihren Anbieterseiten (geprüft am 15.12.2026) keine Anmeldegebühr, berechnen aber Gebühren für vermittelte Kundenkontakte. Teilen Sie die Kosten eines Jahres durch die Zahl der Aufträge, die daraus entstanden sind, und vergleichen Sie das Ergebnis mit Ihrem Gewinn je Auftrag.
-
 Q: Kann ich mir einen besseren Platz in der Google-Kartensuche kaufen?
 A: Nein. Google schreibt auf seiner Hilfeseite zum lokalen Ranking, dass ein besseres Ranking nicht eingefordert werden kann, auch nicht gegen Bezahlung. Was Sie beeinflussen können, sind vollständige Angaben im Profil, passende Seiten und Ihre Bewertungen.

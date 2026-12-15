@@ -1,10 +1,11 @@
 ---
 name: GEO-Agentur oder SEO-Agentur: Wen brauche ich?
 slug: geo-agentur-oder-seo-agentur
-category: Preise & Agenturwahl
+cover_words: GEO oder | SEO
+category: Sichtbarkeit in Google und KI
 seo_title: GEO-Agentur oder SEO-Agentur: Wen brauche ich?
 meta_description: Kleine Firmen brauchen zuerst SEO mit Google-Profil und Website, GEO baut darauf auf. Was beide Agenturen tun, was Sie selbst tun und wie Sie prüfen.
-answer: Ein kleines Unternehmen braucht zuerst die Grundlagen, auf denen beide Arten von Agenturen arbeiten: ein vollständiges Google-Unternehmensprofil und eine Website, die Google findet und versteht. Google schreibt im Dezember 2026, dass die Optimierung für die generative KI-Suche weiterhin SEO ist, und laut der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der eigenen Website des Anbieters. Eine Agentur mit GEO-Schwerpunkt lohnt sich erst, wenn diese Grundlagen stehen und Ihr Unternehmen in KI-Antworten trotzdem fehlt.
+answer: Ein kleines Unternehmen braucht zuerst die Grundlagen, auf denen beide Arten von Agenturen arbeiten: ein vollständiges Google-Unternehmensprofil und eine Website, die Google findet und versteht. Eine Agentur mit GEO-Schwerpunkt lohnt sich erst, wenn diese Grundlagen stehen und Ihr Unternehmen in KI-Antworten trotzdem fehlt.
 answer_word: brauche
 reading_time: 14
 offer_page: /leistungen
@@ -12,7 +13,7 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Eine GEO-Agentur und eine SEO-Agentur arbeiten an derselben Grundlage, an Ihrer Website und an Ihren Einträgen, und unterscheiden sich vor allem darin, wofür sie messen. Für die meisten kleinen Unternehmen vor Ort steht am Anfang deshalb keine Agenturwahl, sondern ein gepflegtes Google-Profil und eine lesbare Website. Die Übersicht stützt sich auf Google und OpenAI (Stand Dezember 2026) und auf die <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026).</p>
+<p>Eine GEO-Agentur und eine SEO-Agentur arbeiten an derselben Grundlage, an Ihrer Website und an Ihren Einträgen, und unterscheiden sich vor allem darin, wofür sie messen. Für die meisten kleinen Unternehmen vor Ort steht am Anfang deshalb keine Agenturwahl, sondern ein gepflegtes Google-Profil und eine lesbare Website.</p>
 <table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
 <tr><td>Was ist der Unterschied?</td><td>SEO zielt auf die normalen Treffer der Google-Suche, GEO auf die Antworten von ChatGPT und den KI-Funktionen von Google.</td></tr>
 <tr><td>Was sollte eine kleine Firma zuerst tun?</td><td>Google-Unternehmensprofil bestätigen und vollständig ausfüllen, Search Console einrichten, eine Seite pro Leistung mit Ort anlegen.</td></tr>
@@ -25,7 +26,7 @@ written_on: 15.12.2026
 <p><a href="/glossar/seo">SEO</a> steht für Suchmaschinenoptimierung, also die Arbeit an einer Website und an den Einträgen eines Unternehmens, damit Google sie findet, versteht und in den normalen Suchergebnissen zeigt. Das Ziel der SEO-Arbeit ist ein Klick aus der Trefferliste oder aus Google Maps.</p>
 <p><a href="/glossar/geo">GEO</a> steht für Generative Engine Optimization, also die Arbeit daran, dass KI-Systeme ein Unternehmen in ihren Antworten nennen und als Quelle verlinken. Gemeint sind ChatGPT, die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> von Google, also die KI-Zusammenfassung über den normalen Treffern, und der <a href="/glossar/ki-modus">KI-Modus</a>, eine eigene Ansicht der Google-Suche mit Antworten im Gesprächsstil. Manche Anbieter sagen statt GEO auch AEO, kurz für Answer Engine Optimization.</p>
 <p>Google selbst trennt die beiden Begriffe nicht. Im <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Leitfaden zur Optimierung für generative KI-Funktionen</a> (zuletzt aktualisiert am 2. Dezember 2026) schreibt Google, dass die Optimierung für die generative KI-Suche weiterhin SEO ist. Auf der Seite <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo">„Do you need an SEO?“</a> (zuletzt aktualisiert am 5. Juni 2026) zählt Google die Optimierung für generative KI ausdrücklich zu den Leistungen von SEO-Anbietern, neben technischer Beratung, Inhalten und der Recherche von Suchbegriffen.</p>
-<p>Im Alltag liegt der Unterschied zwischen beiden Arten von Agenturen vor allem im Blickwinkel. Eine SEO-Agentur fragt, auf welcher Position eine Seite für einen Suchbegriff steht. Eine Agentur mit GEO-Schwerpunkt fragt, ob ein Unternehmen in der Antwort auf eine ganze Frage vorkommt und welche Quellen die KI dafür zitiert. Dieser zweite Blickwinkel hat einen Grund: Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) nannten ChatGPT und Google nur in 32 von 91 Fragepaaren mindestens ein gleiches Unternehmen. Mehr dazu erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
+<p>Im Alltag liegt der Unterschied zwischen beiden Arten von Agenturen vor allem im Blickwinkel. Eine SEO-Agentur fragt, auf welcher Position eine Seite für einen Suchbegriff steht. Eine Agentur mit GEO-Schwerpunkt fragt, ob ein Unternehmen in der Antwort auf eine ganze Frage vorkommt und welche Quellen die KI dafür zitiert. Mehr dazu erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 
 <h2>Was tut eine SEO-Agentur im Arbeitsalltag und was eine GEO-Agentur?</h2>
 <p>Die folgende Tabelle zeigt den üblichen Zuschnitt der Arbeit: was eine SEO-Agentur tut, was eine Agentur mit GEO-Schwerpunkt zusätzlich übernimmt und was beiden als Grundlage dient.</p>
@@ -37,8 +38,8 @@ written_on: 15.12.2026
 <tr><td>Quellen außerhalb der Website</td><td>Verweise von anderen Websites gewinnen</td><td>Erwähnungen in Artikeln, Bestenlisten, Videos und Bewertungen prüfen und ergänzen</td><td>Ehrliche Bewertungen und Erwähnungen statt gekaufter</td></tr>
 <tr><td>Messung</td><td>Positionen, Klicks und Impressionen in der Search Console</td><td>Wiederholte Tests mit festen Fragen, KI-Bericht der Search Console, Besuche aus ChatGPT</td><td>Anfragen und Aufträge als eigentliches Ziel</td></tr>
 </tbody></table>
-<p>Der größte Teil dieser Arbeit überschneidet sich. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen und 51 % der von Google zitierten Quellen von der eigenen Website des Anbieters, also von dem Ort, an dem jede SEO-Agentur arbeitet.</p>
-<p>Bei den Quellen außerhalb der Website gehen die Systeme auseinander. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) kamen 16 % der von ChatGPT zitierten Quellen aus Verzeichnissen und Kartenlisten, bei Google nur 3 %, während Google laut derselben Studie (Oktober 2026) häufiger Bestenlisten (13 %) und Artikel (11 %) zitierte. In diesem Bereich leistet eine Agentur mit GEO-Schwerpunkt mehr als eine reine SEO-Agentur.</p>
+<p>Der größte Teil dieser Arbeit überschneidet sich.</p>
+<p>Bei den Quellen außerhalb der Website gehen die Systeme auseinander. In diesem Bereich leistet eine Agentur mit GEO-Schwerpunkt mehr als eine reine SEO-Agentur.</p>
 <p>Gekaufte oder gestellte Erwähnungen gehören nicht zu dieser Arbeit. Google schreibt in seinem Leitfaden zu generativen KI-Funktionen (Stand Dezember 2026), dass gestellte Erwähnungen im Web weniger helfen, als es scheinen mag, weil die KI-Funktionen auf denselben Qualitäts- und Spamschutzsystemen aufbauen wie die normale Suche.</p>
 
 <h2>Welche Agentur brauche ich in welcher Situation?</h2>
@@ -53,7 +54,7 @@ written_on: 15.12.2026
 <p>Für ein Geschäft vor Ort ist das <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a> der erste Schritt, also der kostenlose Eintrag in der Google-Suche und in Google Maps mit Adresse, Öffnungszeiten und Bewertungen. Laut der Google-Hilfe <a href="https://support.google.com/business/answer/7091?hl=de">„Ranking in lokalen Suchergebnissen auf Google verbessern“</a> (Stand Dezember 2026) beruhen lokale Ergebnisse hauptsächlich auf Relevanz, Entfernung und Bekanntheit, und ein besseres lokales Ranking kann nicht eingefordert werden, auch nicht gegen Bezahlung. Vollständige Angaben und Antworten auf Rezensionen empfiehlt Google auf derselben Seite, und beides schafft ein Inhaber ohne Agentur.</p>
 <p>Ein Unternehmen, das bei Google gut dasteht und in KI-Antworten trotzdem fehlt, ist der typische Fall für eine Agentur mit GEO-Schwerpunkt, die auf der vorhandenen SEO-Grundlage an den Fragen der Kunden und den zitierten Quellen arbeitet.</p>
 <p>Für Online-Shops nennt Google einen eigenen Hebel. Im Leitfaden zu generativen KI-Funktionen (Stand Dezember 2026) schreibt Google, dass das Merchant Center und Unternehmensprofile helfen können, Produkte und Dienstleistungen in KI-Antworten und in anderen Suchergebnissen sichtbar zu machen. Das Merchant Center ist das kostenlose Werkzeug von Google für die Produktdaten von Händlern.</p>
-<p>B2B-Firmen mit langen Entscheidungswegen brauchen Inhalte für zwei Arten von Fragen. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) nannte die KI konkrete Unternehmen in 174 von 182 Antworten, wenn nach einem Anbieter gefragt wurde, aber nur in 6 von 110 Antworten, wenn jemand ein Problem beschrieb. Seiten pro Leistung bedienen die erste Art von Frage, Ratgeberseiten zu den Problemen Ihrer Kunden die zweite.</p>
+<p>B2B-Firmen mit langen Entscheidungswegen brauchen Inhalte für zwei Arten von Fragen. Seiten pro Leistung bedienen die erste Art von Frage, Ratgeberseiten zu den Problemen Ihrer Kunden die zweite.</p>
 
 <h2>Was kann ich erledigen, bevor ich überhaupt eine Agentur bezahle?</h2>
 <p>Die folgenden Schritte brauchen keine Fachkenntnisse und wirken für die Google-Suche und für KI-Antworten zugleich, ohne dass Sie dafür eine Agentur bezahlen.</p>
@@ -102,7 +103,7 @@ written_on: 15.12.2026
 <li>Halten Sie in einer Tabelle fest: Datum, Frage, System, ob Ihr Unternehmen genannt wurde, wer sonst genannt wurde und welche Quellen verlinkt waren.</li>
 <li>Wiederholen Sie den ganzen Test einmal im Monat am gleichen Tag und legen Sie die Tabellen nebeneinander.</li>
 </ol>
-<p>Einzelne KI-Antworten sind Stichproben und kein Urteil. In etwa 146 von 884 Antworten sagte die KI laut der KI-Empfehlungsstudie 2026 (Oktober 2026) selbst, dass ihre Auswahl ungeprüft war. Eine ausführliche Anleitung steht im Beitrag <a href="/wissen/bei-chatgpt-gefunden-werden">Wie werde ich bei ChatGPT gefunden?</a></p>
+<p>Einzelne KI-Antworten sind Stichproben und kein Urteil. Eine ausführliche Anleitung steht im Beitrag <a href="/wissen/bei-chatgpt-gefunden-werden">Wie werde ich bei ChatGPT gefunden?</a></p>
 
 <h2>Woran erkenne ich ein Angebot, das zu viel verspricht?</h2>
 <p>Die Anbieter der Suchsysteme sagen selbst, was niemand zusagen kann. Google schreibt auf der Seite „Do you need an SEO?“ (Stand Juni 2026), dass niemand eine Position ganz oben bei Google garantieren kann, und OpenAI schreibt im Hilfeartikel zur Websuche (Stand Dezember 2026), dass eine Platzierung in ChatGPT nicht garantiert ist.</p>
@@ -118,7 +119,7 @@ written_on: 15.12.2026
 
 <h2>Häufige Fragen</h2>
 <h3>Brauche ich zwei verschiedene Agenturen für SEO und GEO?</h3>
-<p>In der Regel nicht, denn beide Arbeiten setzen an derselben Website und denselben Einträgen an. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google zitierten Quellen von der eigenen Website des Anbieters. Zwei Agenturen, die an denselben Seiten arbeiten, verursachen leicht doppelte Kosten und widersprüchliche Änderungen.</p>
+<p>In der Regel nicht, denn beide Arbeiten setzen an derselben Website und denselben Einträgen an. Zwei Agenturen, die an denselben Seiten arbeiten, verursachen leicht doppelte Kosten und widersprüchliche Änderungen.</p>
 <h3>Ist GEO nur ein neues Wort für SEO?</h3>
 <p>Aus Sicht von Google ja: Im Leitfaden zu generativen KI-Funktionen (Stand Dezember 2026) schreibt Google, dass die Optimierung für die generative KI-Suche weiterhin SEO ist. In der Praxis kommt bei GEO die Prüfung von Antworten auf ganze Fragen und von Quellen außerhalb der Website hinzu, vor allem für ChatGPT.</p>
 <h3>Kann ich GEO ohne SEO machen?</h3>
@@ -131,7 +132,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>Google Search Central: Google's Guide to Optimizing for Generative AI Features on Google Search, zuletzt aktualisiert am 02.12.2026, https://developers.google.com/search/docs/fundamentals/ai-optimization-guide, geprüft am 15.12.2026</li>
 <li>Google Search Central: AI features and your website, zuletzt aktualisiert am 02.12.2026, https://developers.google.com/search/docs/appearance/ai-features, geprüft am 15.12.2026</li>
 <li>Google Search Central: Do you need an SEO?, zuletzt aktualisiert am 05.06.2026, https://developers.google.com/search/docs/fundamentals/do-i-need-seo, geprüft am 15.12.2026</li>
@@ -141,19 +142,14 @@ written_on: 15.12.2026
 <li>OpenAI Help Center: Searching the web with ChatGPT, https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt, geprüft am 15.12.2026</li>
 <li>OpenAI Help Center: Publishers and Developers FAQ, https://help.openai.com/en/articles/12627856-publishers-and-developers-faq, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Brauche ich zwei verschiedene Agenturen für SEO und GEO?
-A: In der Regel nicht, denn beide Arbeiten setzen an derselben Website und denselben Einträgen an. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google zitierten Quellen von der eigenen Website des Anbieters. Zwei Agenturen, die an denselben Seiten arbeiten, verursachen leicht doppelte Kosten und widersprüchliche Änderungen.
-
+A: In der Regel nicht, denn beide Arbeiten setzen an derselben Website und denselben Einträgen an. Zwei Agenturen, die an denselben Seiten arbeiten, verursachen leicht doppelte Kosten und widersprüchliche Änderungen.
 Q: Ist GEO nur ein neues Wort für SEO?
 A: Aus Sicht von Google ja: Im Leitfaden zu generativen KI-Funktionen (Stand Dezember 2026) schreibt Google, dass die Optimierung für die generative KI-Suche weiterhin SEO ist. In der Praxis kommt bei GEO die Prüfung von Antworten auf ganze Fragen und von Quellen außerhalb der Website hinzu, vor allem für ChatGPT.
-
 Q: Kann ich GEO ohne SEO machen?
 A: Kaum, denn Google nutzt für seine KI-Antworten laut „AI features and your website“ (Stand Dezember 2026) nur Seiten, die indexiert sind und einen Textausschnitt zeigen dürfen. ChatGPT setzt laut OpenAI (Stand Dezember 2026) voraus, dass der OAI-SearchBot Ihre Website lesen darf.
-
 Q: Woran merke ich, dass ich eine Agentur mit GEO-Schwerpunkt brauche?
 A: Ein Zeichen ist, wenn Ihr Unternehmen bei Google gut gefunden wird, im Test ohne Anmeldung bei ChatGPT und in der KI-Übersicht aber fehlt. Ein zweites Zeichen ist ein KI-Bericht in der Search Console, der kaum Impressionen zeigt, obwohl Ihre normalen Suchergebnisse stabil sind. Fehlen dagegen schon Google-Profil oder Seiten im Index, steht zuerst die SEO-Grundlage an.
-
 Q: Wie schnell sehe ich Ergebnisse von SEO oder GEO?
 A: Einen festen Zeitpunkt kann niemand seriös zusagen, weil Google und OpenAI selbst schreiben (Stand Dezember 2026), dass Ausspielung und Platzierung nicht garantiert sind. Messen Sie deshalb vor Beginn mit dem Test und der Search Console und wiederholen Sie beides einmal im Monat. So sehen Sie die Entwicklung selbst, statt auf eine Prognose zu vertrauen.

@@ -1,7 +1,8 @@
 ---
 name: Google Ads oder SEO: Womit sollte ich anfangen?
 slug: google-ads-oder-seo
-category: Google Ads
+cover_words: Ads oder | SEO
+category: Websites und Werbung
 seo_title: Google Ads oder SEO: Womit sollte ich anfangen?
 meta_description: Für schnelle Anfragen starten Sie mit Google Ads, für dauerhafte Sichtbarkeit und KI-Antworten mit SEO. Eine Tabelle zeigt die Reihenfolge je nach Lage.
 answer: Brauchen Sie schnell Anfragen und rechnet sich der Klickpreis, fangen Sie mit Google Ads an, denn Anzeigen erscheinen, sobald die Kampagne läuft. Für Sichtbarkeit ohne laufende Klickkosten und für Nennungen in ChatGPT und der KI-Übersicht von Google brauchen Sie SEO, bei der laut Google manche Änderungen nach Stunden und andere erst nach mehreren Monaten wirken (Stand Dezember 2026). In beiden Fällen kommt zuerst eine Zielseite, die genau Ihre Leistung zeigt und Anfragen messbar macht.
@@ -18,7 +19,7 @@ written_on: 15.12.2026
 <tr><td>Was kostet es laufend?</td><td>Jeden Klick, solange die Anzeigen laufen</td><td>Arbeitszeit für Inhalte und Pflege, keine Klickkosten</td></tr>
 <tr><td>Was passiert, wenn Sie aufhören?</td><td>Die Anzeigen verschwinden sofort</td><td>Die Seiten bleiben im Index und können weiter gefunden werden</td></tr>
 <tr><td>Hilft es den unbezahlten Treffern?</td><td>Nein, laut Google verbessern Anzeigen das organische Ranking nicht</td><td>Ja, darauf zielt die Arbeit</td></tr>
-<tr><td>Hilft es bei Nennungen in ChatGPT?</td><td>Nein, laut OpenAI beeinflusst Werbung die Antworten nicht (August 2026)</td><td>Die eigene Website stellte 61 % der Quellen von ChatGPT (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
+
 </tbody></table>
 
 <h2>Was ist der Unterschied zwischen Google Ads und SEO?</h2>
@@ -50,8 +51,8 @@ written_on: 15.12.2026
 <p>Fragen nach einem Anbieter beantworten ChatGPT und Google heute auch mit KI-Antworten, in denen Unternehmen namentlich genannt werden. Für diese Antworten gelten andere Regeln als für Anzeigen, und das verschiebt die Entscheidung zwischen Ads und SEO.</p>
 <p>In der <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, der von einer KI geschriebenen Zusammenfassung über den normalen Treffern, können Anzeigen erscheinen, aber getrennt von der Antwort. Laut der Google-Ads-Hilfe <a href="https://support.google.com/google-ads/answer/16297775?hl=de">„About ads in AI-powered experiences in Google Search“</a> (Stand Dezember 2026) können Standardanzeigen in allen über 200 Ländern, in denen es KI-Übersichten gibt, über oder unter der KI-Übersicht erscheinen. Anzeigen direkt in der KI-Übersicht und im <a href="/glossar/ki-modus">KI-Modus</a> sind laut derselben Seite in den USA und ausgewählten englischsprachigen Märkten auf Englisch verfügbar. Deutschland ist dort nicht aufgeführt, wobei Google darauf hinweist, dass die Liste möglicherweise nicht vollständig ist, und alle diese Anzeigen sind als „Gesponsert“ gekennzeichnet.</p>
 <p>Bei ChatGPT trennt OpenAI Werbung und Antwort ausdrücklich. Im Beitrag <a href="https://openai.com/index/our-approach-to-advertising-and-expanding-access/">„Our approach to advertising and expanding access to ChatGPT“</a> vom 16. Januar 2026 schreibt OpenAI, dass Anzeigen die Antworten von ChatGPT nicht beeinflussen und immer getrennt und deutlich gekennzeichnet sind. Im Beitrag <a href="https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/">„A milestone in expanding access to AI“</a> vom 31. August 2026 bekräftigt OpenAI das. Ob und für wen Anzeigen in ChatGPT in Deutschland erscheinen, geht aus diesen Beiträgen nicht hervor.</p>
-<p>Welche Seiten ChatGPT und Google in ihren Antworten zitieren, hat die <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> untersucht, für die am 15. und 20. Oktober 2026 insgesamt 932 Antworten auf deutsche Fragen ausgewertet wurden. Laut der Studie (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen und 51 % der von Google zitierten Quellen von der eigenen Website des Anbieters.</p>
-<p>Die Studie zeigt auch, wie oft überhaupt Namen fallen. Wurde nach einem Anbieter gefragt, nannte die KI laut der KI-Empfehlungsstudie 2026 (Oktober 2026) in 174 von 182 Antworten konkrete Unternehmen. Wer in diesen Antworten vorkommen möchte, braucht also eine Website, die Leistung und Ort klar benennt, und das ist SEO-Arbeit. Wie sich SEO und GEO, die Arbeit an der Sichtbarkeit in KI-Antworten, zueinander verhalten, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
+
+<p>Wer in diesen Antworten vorkommen möchte, braucht also eine Website, die Leistung und Ort klar benennt, und das ist SEO-Arbeit. Wie sich SEO und GEO, die Arbeit an der Sichtbarkeit in KI-Antworten, zueinander verhalten, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Für die Entscheidung heißt das: Anzeigen kaufen einen Platz neben der KI-Antwort, soweit sie in Ihrem Markt angeboten werden. Einen Platz in der Antwort selbst gibt es nur über die Quellen, und die bauen Sie mit SEO auf. Eine Nennung kann dabei niemand zusichern.</p>
 
 <h2>Was brauche ich, bevor ich mit Ads oder SEO anfange?</h2>
@@ -81,7 +82,7 @@ written_on: 15.12.2026
 <h3>Verbessert Google Ads mein Ranking bei Google?</h3>
 <p>Nein, laut Google verbessert bezahlte Werbung das Ranking in der organischen Suche nicht (Ratgeber „SEO und PPC im Vergleich“, Stand Dezember 2026). Google schreibt außerdem, dass es nie Geld annimmt, um Websites in den unbezahlten Ergebnissen höher einzustufen.</p>
 <h3>Kann ich mit Anzeigen in ChatGPT empfohlen werden?</h3>
-<p>Laut OpenAI beeinflussen Anzeigen die Antworten von ChatGPT nicht und erscheinen getrennt und gekennzeichnet (Beiträge vom 16. Januar und 31. August 2026). Für eine Nennung in der Antwort zählen die Quellen, und laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der Website des Anbieters.</p>
+<p>Laut OpenAI beeinflussen Anzeigen die Antworten von ChatGPT nicht und erscheinen getrennt und gekennzeichnet (Beiträge vom 16. Januar und 31. August 2026).</p>
 <h3>Wie lange dauert es, bis SEO wirkt?</h3>
 <p>Google schreibt im SEO-Leitfaden (Stand Dezember 2026), dass manche Änderungen in wenigen Stunden wirken und andere mehrere Monate brauchen. Eine feste Frist gibt es nicht, und eine bestimmte Position kann laut Google niemand garantieren.</p>
 <h3>Sollte ich Google Ads stoppen, sobald SEO wirkt?</h3>
@@ -92,7 +93,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>Google Search Central: Do you need an SEO?, zuletzt aktualisiert am 05.06.2026, https://developers.google.com/search/docs/fundamentals/do-i-need-seo, geprüft am 15.12.2026</li>
 <li>Google Business: SEO und PPC im Vergleich, März 2023, zuletzt geändert 01.12.2026, https://business.google.com/de/resources/articles/seo-vs-ppc/, geprüft am 15.12.2026</li>
 <li>Google Search Central: SEO Starter Guide, zuletzt aktualisiert am 01.12.2026, https://developers.google.com/search/docs/fundamentals/seo-starter-guide, geprüft am 15.12.2026</li>
@@ -105,12 +106,11 @@ written_on: 15.12.2026
 <li>Google Ads Help: About the search terms report, https://support.google.com/google-ads/answer/2472708, geprüft am 15.12.2026</li>
 <li>Google Ads Help: Use Keyword Planner, https://support.google.com/google-ads/answer/7337243, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Verbessert Google Ads mein Ranking bei Google?
 A: Nein, laut Google verbessert bezahlte Werbung das Ranking in der organischen Suche nicht (Ratgeber „SEO und PPC im Vergleich“, Stand Dezember 2026). Google schreibt außerdem, dass es nie Geld annimmt, um Websites in den unbezahlten Ergebnissen höher einzustufen.
 Q: Kann ich mit Anzeigen in ChatGPT empfohlen werden?
-A: Laut OpenAI beeinflussen Anzeigen die Antworten von ChatGPT nicht und erscheinen getrennt und gekennzeichnet (Beiträge vom 16. Januar und 31. August 2026). Für eine Nennung in der Antwort zählen die Quellen, und laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von der Website des Anbieters.
+A: Laut OpenAI beeinflussen Anzeigen die Antworten von ChatGPT nicht und erscheinen getrennt und gekennzeichnet (Beiträge vom 16. Januar und 31. August 2026).
 Q: Wie lange dauert es, bis SEO wirkt?
 A: Google schreibt im SEO-Leitfaden (Stand Dezember 2026), dass manche Änderungen in wenigen Stunden wirken und andere mehrere Monate brauchen. Eine feste Frist gibt es nicht, und eine bestimmte Position kann laut Google niemand garantieren.
 Q: Sollte ich Google Ads stoppen, sobald SEO wirkt?

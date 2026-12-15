@@ -1,5 +1,6 @@
 ---
 import Cta from '../../components/Cta.astro';
+import services from '../../../content/services.json';
 import Base from '../../layouts/Base.astro';
 import { getArticles } from '../../lib/articles.js';
 export function getStaticPaths() {
@@ -13,19 +14,15 @@ const toc = [];
 const body = a.body.replace(/<h2>(.*?)<\/h2>/g, (m, t) => { const id = 'a-' + (toc.length + 1); toc.push([id, t.replace(/<[^>]+>/g, '')]); return `<h2 id="${id}">${t}</h2>`; })
   .replace(/(<h2 id="a-1">Kurz gesagt<\/h2>)([\s\S]*?)(?=<h2 )/, '<section class="ar-key">$1$2</section>');
 const url = `https://mangostudio.ai/wissen/${a.slug}`;
-const offers = {
-  '/kostenloser-check': ['Sehen Sie, wen ChatGPT heute statt Ihnen empfiehlt', 'Wir fragen ChatGPT, was Ihre Kunden fragen würden, und schicken Ihnen die Antworten innerhalb von 24 Stunden.', 'Kostenlos prüfen'],
-  '/sichtbarkeits-analyse': ['Die Sichtbarkeits-Analyse, ab 990 €', 'Sie sehen, wen ChatGPT und Google statt Ihnen empfehlen, warum, und was Sie zuerst ändern sollten.', 'Zur Analyse'],
-  '/leistungen': ['Alles, was Sie brauchen, um gefunden zu werden', 'Analyse, Umsetzung und Betreuung, jede Leistung mit offenem Preis.', 'Leistungen ansehen'],
-  '/monatliche-betreuung': ['Monatliche Betreuung, ab 690 € im Monat', 'Jeden Monat neue Inhalte, ein gepflegtes Google-Profil und ein Bericht, ob ChatGPT und Google Sie nennen.', 'Zur Betreuung'],
-};
-const offer = offers[a.offerPage] || offers['/kostenloser-check'];
+const svcOf = services.find((x) => a.offerPage === `/leistungen/${x.slug}`);
+const offer = svcOf ? [svcOf.name, svcOf.lead, 'Zur Leistung'] : a.offerPage === '/leistungen' ? ['Alles, was Ihr Unternehmen zum Wachsen braucht', 'KI und Software, Automatisierung, Websites und Werbung aus einem Team.', 'Leistungen ansehen'] : ['Wen empfiehlt ChatGPT statt Ihnen?', 'Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.', 'Kostenlos prüfen'];
+const offerUrl = svcOf || a.offerPage === '/leistungen' ? a.offerPage : '/kostenloser-check';
 const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
   ...(a.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Wissen', item: 'https://mangostudio.ai/wissen' },
+    { '@type': 'ListItem', position: 1, name: 'Insights', item: 'https://mangostudio.ai/wissen' },
     { '@type': 'ListItem', position: 2, name: a.category, item: `https://mangostudio.ai/kategorie/${a.categorySlug}` },
     { '@type': 'ListItem', position: 3, name: a.name, item: url },
   ] },
@@ -33,10 +30,10 @@ const schema = [
 ---
 <Base title={`${a.seoTitle} | Mango Studio`} description={a.description} schema={schema} type="article">
   <article class="ar">
-    <p class="ar-bc"><a href="/wissen">Wissen</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
+    <p class="ar-bc"><a href="/wissen">Insights</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
     <h1>{a.name}</h1>
     <p class="ar-ans">{a.answer}</p>
-    <p class="ar-meta"><span>Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a></span><span>Stand: <time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
+    <p class="ar-meta"><span>Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a></span><span><time datetime={a.date}>{a.writtenOn}</time></span><span>{a.readingTime} Min. Lesezeit</span></p>
     {toc.length > 2 && (
       <nav class="ar-toc" aria-label="In diesem Artikel">
         <p>In diesem Artikel</p>
@@ -47,7 +44,7 @@ const schema = [
     <aside class="ar-offer">
       <h2>{offer[0]}</h2>
       <p>{offer[1]}</p>
-      <a class="btn" href={a.offerPage}>{offer[2]}</a>
+      <a class="b b-ink" href={offerUrl}>{offer[2]}</a>
     </aside>
     {a.faq.length > 0 && (
       <section>

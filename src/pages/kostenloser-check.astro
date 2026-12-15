@@ -1,45 +1,39 @@
 ---
 import Base from '../layouts/Base.astro';
-import home from '../data/home.json';
-const [kloseLogo] = home.results;
+import Faq from '../components/Faq.astro';
+import Steps from '../components/Steps.astro';
+import LogoRow from '../components/LogoRow.astro';
 const inside = [
-  ['Ihr Ergebnis von 1 bis 5, in einem Satz erklärt', 'So sehen Sie auf einen Blick, wie gut die KI Sie kennt.'],
-  ['Die Antworten von ChatGPT im Wortlaut, mit Datum', 'Genau das, was Ihre Kunden lesen, wenn sie fragen.'],
+  ['Ihr Ergebnis von 1 bis 5, in einem Satz erklärt', 'Sie sehen auf einen Blick, wie gut die KI Sie kennt.'],
+  ['Die Antworten von ChatGPT im Wortlaut', 'Genau das, was Ihre Kunden lesen, wenn sie fragen.'],
   ['Die Wettbewerber, die statt Ihnen genannt werden', 'Mit Namen, damit Sie wissen, gegen wen Sie antreten.'],
   ['Der wichtigste Grund, warum die KI sie nennt', 'Der erste Hebel, an dem Sie selbst ansetzen können.'],
 ];
 const steps = [
-  ['1 Minute', 'Sie geben Ihre Website ein', 'Dazu Ihren Vornamen, Ihre Firma und Ihre WhatsApp-Nummer.'],
-  ['Drei Fragen', 'Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
-  ['Innerhalb von 24 Stunden', 'Sie bekommen Ihr Ergebnis', 'Per WhatsApp, mit den Antworten im Wortlaut und mit Datum.'],
+  ['Sie geben Ihre Website ein', 'Dazu Ihren Vornamen, Ihre Firma und Ihre WhatsApp-Nummer. Das dauert eine Minute.'],
+  ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
+  ['Sie bekommen Ihr Ergebnis', 'Per WhatsApp, mit den Antworten im Wortlaut.'],
 ];
 const faq = [
-  ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche buchen die Analyse. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
+  ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche lassen uns bauen. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
   ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp. Wenn Sie Fragen haben, antworten Sie einfach dort oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
   ['Welche Daten brauchen Sie?', 'Ihre Website, Ihren Vornamen, Ihre Firma, Ihre WhatsApp-Nummer und Ihre E-Mail-Adresse. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
-  ['Was ist der Unterschied zur Sichtbarkeits-Analyse?', 'Der kostenlose Check stellt ChatGPT zwei typische Kundenfragen und eine Frage zu Ihrem Unternehmen. Die Analyse stellt alle wichtigen Kundenfragen in ChatGPT und Google, vergleicht Sie mit drei Wettbewerbern, prüft Website, Google-Profil und Bewertungen und gibt Ihnen eine Liste der Änderungen mit Festpreis.'],
-  ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir versprechen die Arbeit, einen festen Preis und jeden Monat einen Bericht, an dem Sie sehen, was sich bewegt.'],
-  ['Ist KI-Sichtbarkeit nur ein Hype?', 'Immer mehr Kunden fragen ChatGPT und Google, bevor sie anrufen, und die KI antwortet mit Namen. In unserer KI-Empfehlungsstudie 2026 (Oktober 2026) nannte sie bei 174 von 182 Fragen nach einem Anbieter konkrete Firmen.'],
+  ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir bauen das, worauf sich solche Antworten stützen, und zeigen Ihnen, was sich bewegt.'],
 ];
-const schema = [
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, mit Antworten im Wortlaut, Ergebnis in 24 Stunden per WhatsApp." schema={schema}>
-  <section class="sp-hero ck-hero" aria-labelledby="h1">
-    <div class="m28-w">
-      <div class="ck-t">
-        <p class="sp-bc"><a href="/">Start</a> / Kostenloser Check</p>
-        <h1 id="h1">Wen empfiehlt ChatGPT, wenn Ihre Kunden fragen?</h1>
-        <p class="sp-in">Geben Sie Ihre Website ein. Innerhalb von 24 Stunden sehen Sie auf WhatsApp, was ChatGPT Ihren Kunden antwortet und wen es statt Ihnen empfiehlt.</p>
-        <ul class="ck-in">
-          {inside.map(([a]) => <li>{a}</li>)}
-        </ul>
-        <p class="ck-dm"><span class="dm-cap">Google KI-Modus · 10.12.2026</span><mark class="dm">Immobilien Klose</mark> an erster Stelle bei „Bester Makler in Bielefeld für Gewerbeimmobilien“. <a class="tlink" href="/ergebnisse/immobilien-klose">Zur Fallstudie</a></p>
+<Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, mit den Antworten im Wortlaut, Ergebnis per WhatsApp." schema={schema}>
+  <section class="ph" aria-labelledby="h1">
+    <div class="wx ph-g ck3">
+      <div>
+        <p class="eyebrow">Kostenloser Check</p>
+        <h1 id="h1">Wen empfiehlt ChatGPT statt <em>Ihnen?</em></h1>
+        <p class="ph-l">Geben Sie Ihre Website ein. Wir fragen ChatGPT das, was Ihre Kunden fragen, und schicken Ihnen das Ergebnis kostenlos per WhatsApp.</p>
+        <ul class="ck3-l">{inside.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ul>
       </div>
-      <div class="ck-f">
+      <div class="ck-f ph-v is-1 ck3-v">
         <div class="ck-card">
-          <p class="hx-k"><i></i>Ihr Check, kostenlos</p>
+          <p class="ck-k">Ihr Check, kostenlos</p>
           <form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
             <div class="ck-row is-full"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
             <div class="ck-row"><label for="ck-vorname">Vorname</label><input id="ck-vorname" name="Vorname" type="text" autocomplete="given-name" maxlength="256" placeholder="Ihr Vorname" required /></div>
@@ -57,64 +51,8 @@ const schema = [
       </div>
     </div>
   </section>
-
-  <section class="m28 ib" aria-labelledby="ck-in">
-    <div class="m28-w">
-      <div class="m28-top">
-        <h2 class="m28-h" id="ck-in">Das steht in Ihrem Check</h2>
-        <p class="m28-lead">Sie sehen, was ChatGPT antwortet, wenn Ihre Kunden nach einem Anbieter wie Ihnen fragen, wen die KI stattdessen nennt und was diese Firmen anders machen.</p>
-      </div>
-      <ul class="ib-grid is-4">{inside.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
-    </div>
-  </section>
-
-  <section class="m28 ib is-paper" aria-labelledby="ck-st">
-    <div class="m28-w">
-      <h2 class="m28-h" id="ck-st">So funktioniert der Check</h2>
-      <ol class="sv-tl is-3">{steps.map(([l, a, b]) => <li><span>{l}</span><h3>{a}</h3><p>{b}</p></li>)}</ol>
-    </div>
-  </section>
-
-  <section class="m28 ib sv-case" aria-labelledby="ck-case">
-    <div class="m28-w">
-      <p class="kick"><i></i>Was danach für unsere Kunden passiert ist</p>
-      <div class="sv-case-g">
-        <a class="sv-case-c" href="/ergebnisse/immobilien-klose">
-          <span class="sv-case-l">Gewerbemakler, Bielefeld</span>
-          <h2 id="ck-case">Immobilien Klose</h2>
-          <p class="sv-case-n">1.</p>
-          <p class="sv-case-t">Am 10.12.2026 nannte der KI-Modus von Google das Büro bei „Bester Makler in Bielefeld für Gewerbeimmobilien“ an erster Stelle. Die Messung mit Datum steht in der Fallstudie.</p>
-          <span class="sv-case-go">Fallstudie lesen</span>
-        </a>
-        <figure class="sv-case-q">
-          <blockquote>„Der Website-Audit hat uns vollständig überzeugt. Das Team arbeitete strukturiert, transparent und auf Augenhöhe – ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote>
-          <figcaption><b>Andreas Klose</b>Inhaber, Immobilien Klose, Bielefeld</figcaption>
-        </figure>
-      </div>
-      <p class="m28-more"><a class="tlink" href="/ergebnisse">Alle Ergebnisse ansehen</a></p>
-    </div>
-  </section>
-
-  <section class="m28 ib is-paper" aria-labelledby="ck-fq">
-    <div class="m28-w ib-two is-faq">
-      <div>
-        <h2 class="m28-h" id="ck-fq">Fragen zum kostenlosen Check</h2>
-        <p class="m28-more"><a class="tlink" href="/fragen">Alle Fragen ansehen</a></p>
-      </div>
-      <ul class="ib-faq">{faq.map(([a, b]) => <li><h3>{a}</h3><p>{b}</p></li>)}</ul>
-    </div>
-    <div class="m28-w"><p class="m28-more"><a class="btn" href="#wf-form-Kostenloser-Check">Zum Formular</a></p></div>
-  </section>
-
-  <script is:inline>
-    (function () {
-      var f = document.getElementById('ck-branche'); if (!f) return;
-      var M = { 'immobilienmakler': 'Immobilienmakler', 'aerzte-und-praxen': 'Ärzte und Praxen', 'handwerk-und-werkstaetten': 'Handwerk und Werkstätten', 'steuerberater-und-kanzleien': 'Steuerberater und Kanzleien', 'gastronomie-und-hotels': 'Gastronomie und Hotels', 'fitness-und-pilatesstudios': 'Fitness- und Pilatesstudios', 'online-shops-und-marken': 'Online-Shops und Marken', 'logistik-und-b2b-dienstleister': 'Logistik und B2B', 'versicherungs-und-finanzberater': 'Versicherungs- und Finanzberater', 'bands-kuenstler-und-events': 'Bands, Künstler und Events' };
-      var v = '';
-      try { v = M[(new URLSearchParams(location.search).get('branche') || '').toLowerCase()] || ''; } catch (e) {}
-      if (!v) { try { var seg = new URL(document.referrer).pathname.split('/').filter(Boolean).pop() || ''; v = M[seg.replace(/\.html$/, '')] || ''; } catch (e) {} }
-      f.value = v;
-    })();
-  </script>
+  <LogoRow />
+  <Steps steps={steps} h="So <em>läuft</em> der Check" />
+  <Faq faq={faq} h="Fragen zum Check" />
   <script is:inline src="/js/check-form.js" defer></script>
 </Base>

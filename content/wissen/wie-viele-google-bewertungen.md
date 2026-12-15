@@ -1,10 +1,11 @@
 ---
 name: Wie viele Google-Bewertungen braucht mein Unternehmen?
 slug: wie-viele-google-bewertungen
-category: Google & SEO
+cover_words: Wie viele | Bewertungen?
+category: Sichtbarkeit in Google und KI
 seo_title: Wie viele Google-Bewertungen braucht ein Unternehmen?
 meta_description: Google nennt keine Mindestzahl an Bewertungen. Ihr Ziel ergibt sich aus der Konkurrenz in Stadt und Branche. So ermitteln Sie es und bitten regelkonform.
-answer: Eine feste Zahl gibt es nicht, denn Google veröffentlicht keine Mindestzahl an Bewertungen und nennt Anzahl und Bewertung nur als einen Teil der Bekanntheit eines Unternehmens (Stand Dezember 2026). In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) hatte der Immobilienmakler, den ChatGPT zuerst nannte, im Mittel 150 Google-Bewertungen, je nach Stadt zwischen rund 88 und 1.360. Ihr eigenes Ziel ergibt sich aus den Profilen der stärksten Mitbewerber in Ihrer Stadt und Branche.
+answer: Eine feste Zahl gibt es nicht, denn Google veröffentlicht keine Mindestzahl an Bewertungen und nennt Anzahl und Bewertung nur als einen Teil der Bekanntheit eines Unternehmens (Stand Dezember 2026). Ihr eigenes Ziel ergibt sich aus den Profilen der stärksten Mitbewerber in Ihrer Stadt und Branche.
 answer_word: Bewertungen
 reading_time: 15
 offer_page: /umsetzung
@@ -12,10 +13,10 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Für Google-Bewertungen gibt es keine offizielle Mindestzahl, ab der ein Unternehmen sichtbar wird. Entscheidend ist, wie Ihr Profil im Vergleich zu den anderen Anbietern in Ihrer Stadt und Branche dasteht, und wie Sie neue Bewertungen sammeln, ohne gegen die Regeln von Google oder das deutsche Wettbewerbsrecht zu verstoßen. Die Zahlen zu Immobilienmaklern stammen aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026), die Regeln direkt aus den Hilfeseiten von Google und aus dem Gesetzestext auf gesetze-im-internet.de.</p>
+<p>Für Google-Bewertungen gibt es keine offizielle Mindestzahl, ab der ein Unternehmen sichtbar wird. Entscheidend ist, wie Ihr Profil im Vergleich zu den anderen Anbietern in Ihrer Stadt und Branche dasteht, und wie Sie neue Bewertungen sammeln, ohne gegen die Regeln von Google oder das deutsche Wettbewerbsrecht zu verstoßen.</p>
 <table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
 <tr><td>Gibt es eine Mindestzahl?</td><td>Nein, Google nennt keine. Laut Google zählen Anzahl der Rezensionen und positive Bewertungen zur Bekanntheit eines Unternehmens (Stand Dezember 2026)</td></tr>
-<tr><td>Was hatten die zuerst genannten Makler?</td><td>4,9 bis 5,0 Sterne und mindestens 104 Bewertungen, im Mittel 150 (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
+
 <tr><td>Wie finde ich mein Ziel?</td><td>Die stärksten Profile in Ihrer Stadt und Branche auf Google Maps vergleichen</td></tr>
 <tr><td>Wie viele neue Bewertungen pro Tag?</td><td>Kein belegter Wert, auch Google nennt keinen (Stand Dezember 2026). Ihr Tempo ergibt sich aus Ihren Kunden und dem Zuwachs der Mitbewerber</td></tr>
 <tr><td>Wie bitte ich um Bewertungen?</td><td>Mit dem Link oder QR-Code aus dem Unternehmensprofil (Google, Stand Dezember 2026)</td></tr>
@@ -31,9 +32,9 @@ written_on: 15.12.2026
 <p>Die Bewertungen erscheinen in Ihrem <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, also dem kostenlosen Eintrag Ihres Betriebs in der Google-Suche und in Google Maps mit Adresse, Öffnungszeiten, Fotos und Rezensionen. Dort sehen Interessenten neben der Durchschnittsnote auch die Zahl der Bewertungen und wie lange jede einzelne Rezension zurückliegt.</p>
 
 <h2>Wie viele Bewertungen hatten die Makler, die ChatGPT zuerst nannte?</h2>
-<p>Für die KI-Empfehlungsstudie 2026 wurden am 15. und 20. Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt. Ein Teil davon waren laut der KI-Empfehlungsstudie 2026 (Oktober 2026) 48 Antworten zu Immobilienmaklern in 6 Städten, bei denen auch die Google-Bewertungen der genannten Makler erfasst wurden.</p>
-<p>Die folgende Tabelle zeigt laut der KI-Empfehlungsstudie 2026 (Oktober 2026) den Median der Google-Bewertungen des Maklers, den ChatGPT in der jeweiligen Stadt zuerst nannte. Der Median ist der mittlere Wert: Die Hälfte der Fälle lag darunter, die andere Hälfte darüber.</p>
-<table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Oktober 2026</th></tr></thead><tbody>
+<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
+
+<table><thead></thead><tbody>
 <tr><td>Lüneburg</td><td>rund 88</td></tr>
 <tr><td>Hannover</td><td>106</td></tr>
 <tr><td>Hamburg</td><td>175</td></tr>
@@ -42,8 +43,8 @@ written_on: 15.12.2026
 <tr><td>Berlin</td><td>1.360</td></tr>
 <tr><td>Alle sechs Städte</td><td>150</td></tr>
 </tbody></table>
-<p>Die Durchschnittsnoten lagen dabei eng beieinander. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) hatten alle Makler, die ChatGPT zuerst nannte, 4,9 bis 5,0 Google-Sterne und mindestens 104 Bewertungen.</p>
-<p>Die Spanne zwischen den Städten ist groß. In Berlin lag der Median laut der KI-Empfehlungsstudie 2026 (Oktober 2026) bei 1.360 Bewertungen, in Lüneburg bei rund 88. Eine Zahl, die in einer kleineren Stadt weit vorne liegt, kann in einer Großstadt unter dem Niveau der Mitbewerber bleiben. Das ist der wichtigste Grund, warum es keine allgemeine Antwort auf die Frage im Titel gibt.</p>
+<p>Die Durchschnittsnoten lagen dabei eng beieinander.</p>
+<p>Die Spanne zwischen den Städten ist groß. Eine Zahl, die in einer kleineren Stadt weit vorne liegt, kann in einer Großstadt unter dem Niveau der Mitbewerber bleiben. Das ist der wichtigste Grund, warum es keine allgemeine Antwort auf die Frage im Titel gibt.</p>
 <p>Die Grenzen dieser Daten sollten Sie kennen, bevor Sie daraus ein Ziel ableiten. Die Werte betreffen eine Branche, nämlich Immobilienmakler, in 6 Städten, nur die Antworten von ChatGPT und nur den Erhebungszeitraum im Oktober 2026. Sie zeigen, welche Profile die zuerst genannten Makler hatten, und belegen nicht, dass diese Zahl der Grund für die Nennung war. Für andere Branchen, andere Städte und die Google-Suche selbst liefern sie keinen Wert.</p>
 <p>Wie Makler bei ChatGPT insgesamt vorkommen, beschreibt der Beitrag <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>. Für Maklerbüros gibt es zudem eine eigene Seite zu <a href="/immobilienmakler">Sichtbarkeit für Immobilienmakler</a>.</p>
 
@@ -54,8 +55,8 @@ written_on: 15.12.2026
 <li>Notieren Sie die ersten fünf Unternehmen in der Ergebnisliste, die dieselbe Leistung anbieten wie Sie, und lassen Sie Anzeigen dabei aus.</li>
 <li>Schreiben Sie zu jedem dieser Unternehmen drei Werte auf: die Zahl der Bewertungen, die Durchschnittsnote in Sternen und wann die neueste Bewertung geschrieben wurde. Das sehen Sie, wenn Sie die Rezensionen öffnen und nach „Neueste“ sortieren.</li>
 <li>Zählen Sie bei jedem Mitbewerber zusätzlich, wie viele Bewertungen in den letzten drei Monaten dazugekommen sind. So sehen Sie, wie schnell die anderen Profile wachsen.</li>
-<li>Sortieren Sie die fünf Zahlen der Größe nach und nehmen Sie den mittleren Wert. Dieser Median ist ein vernünftiges erstes Ziel für Ihre Gesamtzahl.</li>
-<li>Vergleichen Sie Ihr eigenes Profil mit diesen Werten und rechnen Sie aus, wie viele Bewertungen Ihnen bis zum Median fehlen.</li>
+
+
 <li>Teilen Sie diese Lücke durch die Zahl der Monate, in denen Sie aufholen möchten, und vergleichen Sie das Ergebnis mit Ihrer Zahl an Kunden pro Monat. Wenn nur ein Teil Ihrer Kunden eine Bewertung schreibt, brauchen Sie entsprechend mehr Anfragen.</li>
 <li>Wiederholen Sie den Vergleich alle drei Monate, denn die Profile Ihrer Mitbewerber verändern sich ebenfalls.</li>
 </ol>
@@ -63,7 +64,7 @@ written_on: 15.12.2026
 <p>Die Durchschnittsnote verdient denselben Blick wie die Anzahl. Liegen alle Mitbewerber nahe an fünf Sternen, fällt ein Profil mit deutlich niedrigerer Note auch mit vielen Bewertungen auf. Das Datum der neuesten Bewertung zeigt Ihnen, ob bei der Konkurrenz laufend neue Rezensionen eingehen oder ob ein Profil seit Monaten ruht.</p>
 
 <h2>Wie viele neue Bewertungen pro Monat sollte ich anstreben?</h2>
-<p>Ein festes Tempo für neue Bewertungen nennt Google nicht. Weder die Hilfeseite zum lokalen Ranking noch die Seite „Tipps für mehr Rezensionen“ noch die Richtlinie für Beiträge auf Google Maps geben eine Zahl pro Tag, Woche oder Monat an (alle Stand Dezember 2026). Auch die KI-Empfehlungsstudie 2026 (Oktober 2026) hat nur die Gesamtzahl der Bewertungen erfasst und nicht, wie schnell sie hinzukamen.</p>
+<p>Ein festes Tempo für neue Bewertungen nennt Google nicht. Weder die Hilfeseite zum lokalen Ranking noch die Seite „Tipps für mehr Rezensionen“ noch die Richtlinie für Beiträge auf Google Maps geben eine Zahl pro Tag, Woche oder Monat an (alle Stand Dezember 2026).</p>
 <p>Ein Richtwert wie „ein bis zwei neue Bewertungen pro Tag“ hat keine belegte Quelle. Die KI-Übersicht von Google nannte diese Zahl bei einer Abfrage der Frage „Wie viele Google-Bewertungen braucht mein Unternehmen?“ am 15.12.2026, eine Primärquelle dafür haben wir bei der Recherche am selben Tag nicht gefunden. Für die meisten kleinen Betriebe wäre ein solcher Wert schon deshalb kein sinnvolles Ziel, weil jede Bewertung einen Kunden braucht, der Ihre Leistung genutzt hat.</p>
 <p>Ein starres Tagesziel kann sogar gegen die Regeln von Google arbeiten. Laut der Richtlinie für Beiträge auf Google Maps (Stand Dezember 2026) werden Inhalte entfernt, die ungewöhnliche Mengen oder Muster von Rezensionen aufweisen und auf einen Manipulationsversuch hindeuten. Dieselbe Richtlinie verbietet, Mitarbeitende anzuweisen, von Kunden eine bestimmte Anzahl von Rezensionen zu erbitten.</p>
 <p>Ihr passendes Tempo ergibt sich deshalb aus zwei Werten, die Sie selbst ermitteln können: dem Zuwachs bei Ihren Mitbewerbern und der Zahl Ihrer eigenen Kunden. Die folgende Tabelle zeigt, wo Sie jeden Wert finden.</p>
@@ -71,9 +72,9 @@ written_on: 15.12.2026
 <tr><td>Neue Bewertungen der fünf stärksten Mitbewerber in den letzten drei Monaten</td><td>Google Maps, Rezensionen nach „Neueste“ sortiert und gezählt</td><td>Zeigt, wie schnell die Profile wachsen, an denen Kunden Sie messen</td></tr>
 <tr><td>Ihre abgeschlossenen Aufträge oder Kunden pro Monat</td><td>Rechnungen, Kassensystem oder Terminkalender</td><td>Obergrenze, denn mehr Kundenbewertungen als Kunden kann es nicht geben</td></tr>
 <tr><td>Anteil Ihrer Kunden, die nach einer Bitte bewerten</td><td>Versendete Links eines Monats gegen neue Bewertungen vier Wochen später</td><td>Rechnet Ihre Kundenzahl in erwartbare Bewertungen um</td></tr>
-<tr><td>Lücke zum Median Ihrer Mitbewerber</td><td>Schritt 6 der Anleitung oben</td><td>Zeigt, wie viele Bewertungen Ihnen insgesamt fehlen</td></tr>
+
 </tbody></table>
-<p>Aus diesen Werten ergibt sich eine einfache Rechnung. Teilen Sie die Lücke zum Median durch die Zahl der Monate, in denen Sie aufholen möchten, und vergleichen Sie das Ergebnis mit Ihren Kunden pro Monat mal Ihrem Anteil an Bewertenden. Liegt der nötige Zuwachs darüber, verlängern Sie den Zeitraum, statt mehr Druck auf Kunden auszuüben oder Bewertungen zu sammeln, die gegen die Regeln verstoßen.</p>
+<p>Aus diesen Werten ergibt sich eine einfache Rechnung. Liegt der nötige Zuwachs darüber, verlängern Sie den Zeitraum, statt mehr Druck auf Kunden auszuüben oder Bewertungen zu sammeln, die gegen die Regeln verstoßen.</p>
 
 <h2>Wie bitte ich Kunden um eine Google-Bewertung?</h2>
 <p>Google stellt für Bewertungsanfragen einen eigenen Link und einen QR-Code bereit. Laut der Hilfeseite <a href="https://support.google.com/business/answer/16816815?hl=de">„Link oder QR-Code zum Anfordern von Rezensionen erstellen“</a> (Stand Dezember 2026) erhalten Sie beides direkt in Ihrem Unternehmensprofil:</p>
@@ -128,11 +129,11 @@ written_on: 15.12.2026
 <p>Google nennt als Beispiele für einen Interessenkonflikt eine aktuelle oder frühere Beschäftigung und familiäre Beziehungen (Stand Dezember 2026), und Inhalte mit Interessenkonflikt sind nach der Richtlinie nicht zulässig. Verzichten Sie deshalb auf Bewertungen aus Ihrem Team und Ihrer Familie. Die Bewertungen sollten von Kunden stammen, die Ihre Leistung genutzt haben.</p>
 <h3>Wie bekomme ich den Link für Google-Bewertungen?</h3>
 <p>Öffnen Sie Ihr Unternehmensprofil und wählen Sie „Rezensionen lesen“ und danach „Mehr Rezensionen erhalten“. Dort können Sie den Link kopieren oder den QR-Code speichern, den QR-Code laut Google derzeit nur in einem Computerbrowser (Stand Dezember 2026).</p>
-<p>Wenn Sie Ihr Google-Unternehmensprofil, die Bitte um Bewertungen und die Seiten Ihrer Website nicht allein aufbauen möchten, beschreibt die Seite <a href="/umsetzung">Umsetzung</a>, wie Mango Studio diese Arbeit gemeinsam mit Ihnen erledigt. Eine bestimmte Position bei Google oder eine Nennung in ChatGPT sagen die beiden Gründer dabei nicht zu, wohl aber eine Arbeit nach den Regeln, die dieser Beitrag beschreibt.</p>
+<p>Wenn Sie Ihr Google-Unternehmensprofil, die Bitte um Bewertungen und die Seiten Ihrer Website nicht allein aufbauen möchten, beschreibt die Seite <a href="/leistungen/sichtbarkeit-google-ki">Umsetzung</a>, wie Mango Studio diese Arbeit gemeinsam mit Ihnen erledigt. Eine bestimmte Position bei Google oder eine Nennung in ChatGPT sagen die beiden Gründer dabei nicht zu, wohl aber eine Arbeit nach den Regeln, die dieser Beitrag beschreibt.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>Google Unternehmensprofil-Hilfe: Ranking in lokalen Suchergebnissen auf Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
 <li>Google-Suche (google.de, abgemeldet, ohne Standort), KI-Übersicht zur Frage „Wie viele Google-Bewertungen braucht mein Unternehmen?“, abgefragt am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Link oder QR-Code zum Anfordern von Rezensionen erstellen, https://support.google.com/business/answer/16816815?hl=de, geprüft am 15.12.2026</li>
@@ -142,7 +143,6 @@ written_on: 15.12.2026
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), Anhang (zu § 3 Absatz 3), Nummern 23b und 23c, https://www.gesetze-im-internet.de/uwg_2004/anhang.html, geprüft am 15.12.2026</li>
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 5b Wesentliche Informationen, https://www.gesetze-im-internet.de/uwg_2004/__5b.html, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Reichen ein paar Dutzend Google-Bewertungen für ein kleines Unternehmen?
 A: Das hängt von Ihrer Stadt und Ihrer Branche ab, denn Google nennt keine Mindestzahl (Stand Dezember 2026). Vergleichen Sie Ihr Profil mit den ersten fünf Anbietern Ihrer Leistung in Google Maps und nehmen Sie deren mittlere Bewertungszahl als Ziel. In einer kleinen Stadt kann diese Zahl vorne liegen, in einer Großstadt dagegen deutlich darunter.

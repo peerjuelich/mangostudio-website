@@ -25,9 +25,9 @@ function parse(file) {
   // Tables scroll sideways on phones instead of breaking the page.
   const body = bodyPart.trim().replace(/<table>/g, '<div class="ar-tbl"><table>').replace(/<\/table>/g, '</table></div>');
   return {
-    slug: data.slug, name: data.name, category: data.category, categorySlug: slugify(data.category),
+    slug: data.slug, name: data.name, category: data.category, categorySlug: (categories.find((c) => c.name === data.category) || {}).slug || slugify(data.category),
     seoTitle: data.seo_title, description: data.meta_description, answer: data.answer,
-    readingTime: data.reading_time, offerPage: data.offer_page, writtenOn: String(data.written_on), date: iso(data.written_on),
+    readingTime: data.reading_time, offerPage: data.offer_page, writtenOn: String(data.written_on), date: iso(data.written_on), cover: String(data.cover_words || '').split('|').map((x) => x.trim()),
     body, sources: sources.trim(), faq,
   };
 }
@@ -37,8 +37,11 @@ export function getArticles() {
     .sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.name.localeCompare(b.name, 'de'));
 }
 
-export function getCategories() {
-  const map = new Map();
-  for (const a of getArticles()) map.set(a.categorySlug, a.category);
-  return [...map].map(([slug, name]) => ({ slug, name })).sort((a, b) => a.name.localeCompare(b.name, 'de'));
-}
+export const categories = [
+  { slug: 'ki-und-sicherheit', name: 'KI und Sicherheit' },
+  { slug: 'software-und-automatisierung', name: 'Software und Automatisierung' },
+  { slug: 'sichtbarkeit', name: 'Sichtbarkeit in Google und KI' },
+  { slug: 'websites-und-werbung', name: 'Websites und Werbung' },
+  { slug: 'branchen', name: 'Branchen' },
+];
+export function getCategories() { return categories; }

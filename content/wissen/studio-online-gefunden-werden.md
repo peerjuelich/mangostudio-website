@@ -1,10 +1,11 @@
 ---
 name: Wie wird mein Fitness- oder Pilatesstudio online gefunden?
 slug: studio-online-gefunden-werden
+cover_words: Studio | gefunden
 category: Branchen
 seo_title: SEO für Fitness- und Pilatesstudios: online gefunden
 meta_description: Ein Studio wird online über ein gepflegtes Google-Profil, einen Kursplan als Text, den Stadtteil auf der Website und passende Buchungsplattformen gefunden.
-answer: Ein Fitness- oder Pilatesstudio wird online gefunden, wenn das Google-Unternehmensprofil vollständig gepflegt ist, Kursplan und Probetraining als lesbarer Text auf der eigenen Website stehen und regelmäßig neue Bewertungen dazukommen. Die eigene Website ist dabei die wichtigste Quelle: In der KI-Empfehlungsstudie 2026 von Mango Studio (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von den Websites der Anbieter selbst.
+answer: Ein Fitness- oder Pilatesstudio wird online gefunden, wenn das Google-Unternehmensprofil vollständig gepflegt ist, Kursplan und Probetraining als lesbarer Text auf der eigenen Website stehen und regelmäßig neue Bewertungen dazukommen.
 answer_word: gefunden
 reading_time: 17
 offer_page: /kostenloser-check
@@ -29,9 +30,9 @@ written_on: 15.12.2026
 
 <h2>Wo suchen Interessenten nach einem neuen Studio?</h2>
 <p>Wer ein Studio sucht, beschreibt meist, was er trainieren möchte und wo: „Reformer Pilates Leipzig“, „Fitnessstudio mit Kinderbetreuung in der Nähe“ oder „Yoga für Anfänger Hamburg Altona“. Google beantwortet solche Suchen mit Kartenergebnissen, die aus den Unternehmensprofilen stammen, und mit normalen Suchergebnissen, die auf Websites führen. Für beides gelten die Regeln der klassischen Suchmaschinenoptimierung, kurz <a href="/glossar/seo">SEO</a>.</p>
-<p>Dieselben Fragen lassen sich auch ChatGPT oder Googles <a href="/glossar/ki-uebersicht">KI-Übersicht</a> stellen. Die Sichtbarkeit in solchen KI-Antworten heißt <a href="/glossar/geo">GEO</a>. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a>, erhoben am 15. und 20. Oktober 2026, nannte die KI in 174 von 182 Antworten konkrete Unternehmen, wenn nach einem Anbieter gefragt wurde. Beschrieb die fragende Person dagegen nur ein Problem, nannte die KI laut derselben Studie (Oktober 2026) nur in 6 von 110 Antworten einen Anbieter.</p>
+<p>Dieselben Fragen lassen sich auch ChatGPT oder Googles <a href="/glossar/ki-uebersicht">KI-Übersicht</a> stellen. Die Sichtbarkeit in solchen KI-Antworten heißt <a href="/glossar/geo">GEO</a>.</p>
 <p>Für Studios heißt das: Wer gezielt nach „Pilates in [Stadt]“ fragt, bekommt in der Regel Namen genannt. Wer „Was hilft gegen Rückenschmerzen?“ fragt, bekommt meist Übungen und keine Adresse. Deshalb lohnt es sich, die Website so zu schreiben, dass sie beide Fragen abdeckt: das Angebot mit Ort und die Beschwerden, bei denen ein Kurs hilft.</p>
-<p>Woher die KI ihre Empfehlungen nimmt, zeigt die Auswertung der zitierten Quellen in der KI-Empfehlungsstudie 2026 (Oktober 2026, über alle Branchen der Studie, keine eigene Auswertung für Studios):</p>
+
 <table>
 <thead>
 <tr><th>Quelle</th><th>ChatGPT</th><th>Google KI</th></tr>
@@ -45,7 +46,7 @@ written_on: 15.12.2026
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody>
 </table>
-<p>Die Adresse spielt dabei eine eigene Rolle. Laut KI-Empfehlungsstudie 2026 (Oktober 2026) baute ChatGPT Anbieterantworten aus Karteneinträgen in der Nähe der fragenden Person, und alle 17 Agenturen, die in solchen kartenbasierten Antworten genannt wurden, zeigten eine vollständige Straßenadresse in der jeweiligen Stadt. Ein Studio sollte seine Adresse deshalb vollständig und überall gleich angeben: im Profil, im Impressum, auf der Kontaktseite und in Verzeichnissen. Mehr zu den Unterschieden zwischen Google und ChatGPT lesen Sie im <a href="/wissen/bei-chatgpt-gefunden-werden">Artikel darüber, wie man bei ChatGPT gefunden wird</a>.</p>
+<p>Die Adresse spielt dabei eine eigene Rolle. Ein Studio sollte seine Adresse deshalb vollständig und überall gleich angeben: im Profil, im Impressum, auf der Kontaktseite und in Verzeichnissen. Mehr zu den Unterschieden zwischen Google und ChatGPT lesen Sie im <a href="/wissen/bei-chatgpt-gefunden-werden">Artikel darüber, wie man bei ChatGPT gefunden wird</a>.</p>
 <h3>Wie werde ich bei Suchen nach Stadtteil gefunden, etwa „Reformer Pilates Eimsbüttel“?</h3>
 <p>Bei Suchen mit Ort zeigt Google vor allem Kartenergebnisse aus den Unternehmensprofilen. Auf seiner Hilfeseite zum lokalen Ranking schreibt Google: „Lokale Suchergebnisse basieren hauptsächlich auf Relevanz, Entfernung und Beliebtheit.“ Zur Entfernung heißt es dort: „Bei der Entfernung wird berücksichtigt, wie weit ein Unternehmen vom suchenden Kunden entfernt ist.“ Laut derselben Seite kann ein besseres lokales Ranking nicht eingefordert werden, auch nicht gegen Bezahlung.</p>
 <p>Die Entfernung zu Ihrem Studio können Sie nicht ändern, die Relevanz für einen Stadtteil schon. Nennen Sie den Stadtteil überall dort, wo er stimmt: in der Adresse, auf der Kontaktseite, in der Anfahrtsbeschreibung und auf den Seiten Ihrer Kursarten, zum Beispiel „Reformer Pilates in Hamburg-Eimsbüttel, wenige Gehminuten von der U-Bahn-Station [Name]“. Eine Seite, die nur „Pilates in Hamburg“ sagt, passt schlechter zu einer Suche nach Eimsbüttel als eine Seite, die den Stadtteil und den Weg dorthin beschreibt.</p>
@@ -101,7 +102,7 @@ written_on: 15.12.2026
 <p>Halten Sie die Angaben an allen Stellen gleich. Steht im Profil „kostenloses Probetraining“ und auf der Website eine kostenpflichtige Probestunde, verliert das Studio Vertrauen, bevor jemand den Raum betreten hat. Wenn Ihre Website schon Besucher hat, aber kaum Buchungen bringt, finden Sie weitere Ansatzpunkte im <a href="/wissen/website-keine-anfragen">Artikel über Websites ohne Anfragen</a>.</p>
 
 <h2>Welche Rolle spielen Bewertungen für ein Studio?</h2>
-<p>Bewertungen sind für Studios ein besonderer Hebel, weil Interessenten vor allem wissen wollen, wie Atmosphäre und Betreuung sind. Das kann keine Website so glaubwürdig beschreiben wie andere Mitglieder. Eine eigene Auswertung für Studios gibt es in der KI-Empfehlungsstudie 2026 nicht. Bei Immobilienmaklern hatten die von ChatGPT zuerst genannten Anbieter laut derselben Studie (Oktober 2026) alle 4,9 bis 5,0 Sterne bei Google und mindestens 104 Rezensionen.</p>
+<p>Bewertungen sind für Studios ein besonderer Hebel, weil Interessenten vor allem wissen wollen, wie Atmosphäre und Betreuung sind. Das kann keine Website so glaubwürdig beschreiben wie andere Mitglieder.</p>
 <p>Beim Einholen von Bewertungen gelten klare Regeln. In den Google-Richtlinien für Inhalte auf Maps ist es nicht gestattet, „Anreize zu bieten, etwa Zahlungen, Rabatte, kostenlose Produkte und/oder Dienstleistungen“ für das Veröffentlichen einer Rezension. Ebenso untersagt ist es, Kundinnen und Kunden „gezielt um positive Rezensionen zu bitten“. Eine Gratisstunde für eine Fünf-Sterne-Bewertung verstößt also gegen beide Regeln.</p>
 <p>Erlaubt und wirksam ist eine feste Routine: Bitten Sie alle Teilnehmenden nach dem Probetraining und nach einer abgeschlossenen Kursreihe um eine ehrliche Bewertung, zum Beispiel mit einem QR-Code am Empfang und einem Link in der Bestätigungsmail. Antworten Sie auf jede Rezension, auch auf kritische. Wie Sie dauerhaft mehr Bewertungen bekommen, beschreibt der <a href="/wissen/mehr-google-bewertungen">Artikel über mehr Google-Bewertungen</a>.</p>
 
@@ -122,7 +123,7 @@ written_on: 15.12.2026
 </tbody>
 </table>
 <p>Die Kosten stecken also meist im Betrag pro Besuch und nicht in einer Gebühr für den Eintrag. Berliner Yogalehrerinnen und Studiobetreiber berichteten dem Stadtmagazin tipBerlin am 21.03.2022, dass Kurse über Urban Sports Club spürbar weniger einbringen und dass sie sich zunehmend von der Plattform abhängig fühlen. Urban Sports Club antwortete laut demselben Artikel, die Auszahlungen richteten sich nach den Preisen des jeweiligen Studios. Ein dpa-Bericht von der Messe FIBO vom 16.04.2026 beschreibt eine zweite Sorge der Betreiber: Stammmitglieder könnten kündigen, um flexibel über eine Plattform zu trainieren.</p>
-<p>Für die Sichtbarkeit in Google und ChatGPT ersetzt ein Plattformprofil die eigene Website nicht. In der KI-Empfehlungsstudie 2026 (Oktober 2026) entfielen 16 % der von ChatGPT zitierten Quellen auf Verzeichnisse und Karteneinträge und 61 % auf die eigenen Websites der Anbieter. Ob ChatGPT oder Google gerade die Profilseiten von Urban Sports Club, ClassPass oder Eversports als Quelle für Studioempfehlungen nutzen, hat die Studie nicht gesondert ausgewertet. Nennen Sie auf Ihrer Website, über welche Plattformen man Ihr Studio buchen kann. Wer bereits Mitglied einer Plattform ist und etwa „Pilates Zürich Urban Sports Club“ sucht, kann dann auch Ihre eigene Seite finden.</p>
+<p>Für die Sichtbarkeit in Google und ChatGPT ersetzt ein Plattformprofil die eigene Website nicht. Nennen Sie auf Ihrer Website, über welche Plattformen man Ihr Studio buchen kann. Wer bereits Mitglied einer Plattform ist und etwa „Pilates Zürich Urban Sports Club“ sucht, kann dann auch Ihre eigene Seite finden.</p>
 <p>So entscheiden Sie, ob und wie Sie eine Plattform nutzen:</p>
 <ol>
 <li>Lassen Sie sich vor dem Vertrag den Betrag pro Besuch nennen und vergleichen Sie ihn mit dem Preis einer Einzelstunde aus Ihrer Zehnerkarte.</li>
@@ -152,7 +153,7 @@ written_on: 15.12.2026
 <h3>Soll ich für jede Kursart eine eigene Google-Kategorie wählen?</h3>
 <p>Nein. Google schreibt in seiner Hilfe zu Kategorien, dass nicht für jedes Produkt und jede Leistung eine Kategorie gewählt werden soll. Wählen Sie eine Hauptkategorie für Ihr Kerngeschäft und tragen Sie Kursarten wie Reformer, Mat Pilates oder Rückenkurs im Leistungsbereich des Profils ein.</p>
 <h3>Reicht ein Eintrag auf einer Buchungsplattform statt einer eigenen Website?</h3>
-<p>Für Buchungen kann eine Plattform gut funktionieren, für die Auffindbarkeit fehlt dann die wichtigste Quelle. In der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google KI zitierten Quellen von den eigenen Websites der Anbieter. Eine eigene Seite pro Kursart und ein Kursplan als Text bleiben deshalb wichtig.</p>
+<p>Für Buchungen kann eine Plattform gut funktionieren, für die Auffindbarkeit fehlt dann die wichtigste Quelle. Eine eigene Seite pro Kursart und ein Kursplan als Text bleiben deshalb wichtig.</p>
 <h3>Kostet ein Eintrag bei Urban Sports Club oder ClassPass Geld?</h3>
 <p>Laut den Partnerseiten (geprüft am 15.12.2026) ist die Anmeldung bei Urban Sports Club kostenlos, bezahlt wird das Studio pro Check-in. ClassPass verlangt keine Vorauszahlung und zahlt pro gebuchtem Platz, nennt auf seiner Partnerseite aber keine Listungsgebühr oder Provision. Die Kosten für das Studio liegen damit im Betrag pro Besuch, den Sie vor dem Vertrag erfragen sollten.</p>
 <h3>Darf ich eine Gratisstunde gegen eine Google-Bewertung anbieten?</h3>
@@ -166,7 +167,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, <a href="/studien/ki-empfehlungsstudie-2026">/studien/ki-empfehlungsstudie-2026</a>, erhoben am 15. und 20.10.2026</li>
+
 <li>Google Unternehmensprofil-Hilfe: Richtlinien für die Präsentation Ihres Unternehmens auf Google, <a href="https://support.google.com/business/answer/3038177?hl=de">https://support.google.com/business/answer/3038177?hl=de</a>, geprüft am 15.12.2026</li>
 <li>Google Business Profile Help: Manage your business category, <a href="https://support.google.com/business/answer/7249669?hl=en">https://support.google.com/business/answer/7249669?hl=en</a>, geprüft am 15.12.2026</li>
 <li>Google Business Profile Help: Manage your services on your Business Profile, <a href="https://support.google.com/business/answer/9455399?hl=en">https://support.google.com/business/answer/9455399?hl=en</a>, geprüft am 15.12.2026</li>
@@ -194,22 +195,16 @@ written_on: 15.12.2026
 <li>tipBerlin, „Urban Sports Club: Warum Yoga-Studios den Anbieter kritisieren“, 21.03.2022, <a href="https://www.tip-berlin.de/lifestyle/sport/urban-sports-club-warum-yoga-studios-den-anbieter-kritisieren/">https://www.tip-berlin.de/lifestyle/sport/urban-sports-club-warum-yoga-studios-den-anbieter-kritisieren/</a>, geprüft am 15.12.2026</li>
 <li>Nordkurier (dpa), „Fitnessstudio-Boom: Das sind die wichtigsten Trends“, 16.04.2026, <a href="https://www.nordkurier.de/wirtschaft/fitnessstudio-boom-das-sind-die-wichtigsten-trends-4508584">https://www.nordkurier.de/wirtschaft/fitnessstudio-boom-das-sind-die-wichtigsten-trends-4508584</a>, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Soll ich für jede Kursart eine eigene Google-Kategorie wählen?
 A: Nein. Google schreibt in seiner Hilfe zu Kategorien, dass nicht für jedes Produkt und jede Leistung eine Kategorie gewählt werden soll. Wählen Sie eine Hauptkategorie für Ihr Kerngeschäft und tragen Sie Kursarten wie Reformer, Mat Pilates oder Rückenkurs im Leistungsbereich des Profils ein.
-
 Q: Reicht ein Eintrag auf einer Buchungsplattform statt einer eigenen Website?
-A: Für Buchungen kann eine Plattform gut funktionieren, für die Auffindbarkeit fehlt dann die wichtigste Quelle. In der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT und 51 % der von Google KI zitierten Quellen von den eigenen Websites der Anbieter. Eine eigene Seite pro Kursart und ein Kursplan als Text bleiben deshalb wichtig.
-
+A: Für Buchungen kann eine Plattform gut funktionieren, für die Auffindbarkeit fehlt dann die wichtigste Quelle. Eine eigene Seite pro Kursart und ein Kursplan als Text bleiben deshalb wichtig.
 Q: Kostet ein Eintrag bei Urban Sports Club oder ClassPass Geld?
 A: Laut den Partnerseiten (geprüft am 15.12.2026) ist die Anmeldung bei Urban Sports Club kostenlos, bezahlt wird das Studio pro Check-in. ClassPass verlangt keine Vorauszahlung und zahlt pro gebuchtem Platz, nennt auf seiner Partnerseite aber keine Listungsgebühr oder Provision. Die Kosten für das Studio liegen damit im Betrag pro Besuch, den Sie vor dem Vertrag erfragen sollten.
-
 Q: Darf ich eine Gratisstunde gegen eine Google-Bewertung anbieten?
 A: Nein. Die Google-Richtlinien verbieten Anreize wie Rabatte oder kostenlose Dienstleistungen für das Veröffentlichen einer Rezension. Erlaubt ist, alle Teilnehmenden ohne Gegenleistung um eine ehrliche Bewertung zu bitten.
-
 Q: Brauche ich Event-Markup für meinen Kursplan?
 A: Meist nicht. Googles Dokumentation zu Veranstaltungen schließt Öffnungszeiten als Veranstaltung aus und nennt Termine, die eine Mitgliedschaft voraussetzen, als nicht geeignet. Für das Studio selbst passt das LocalBusiness-Markup mit dem genauesten Untertyp, für offene Workshops mit eigenem Ticket kann Event-Markup in Frage kommen.
-
 Q: Wie lange dauert es, bis ein Buchungsanbieter in meinem Google-Profil erscheint?
 A: Laut Google-Hilfe (Stand Dezember 2026) erscheinen Buchungsanbieter, die über Reserve with Google verbunden sind, innerhalb einer Woche im Profil. Google weist außerdem darauf hin, dass der Anbieter für Buchungen über Google Gebühren verlangen kann. Einen eigenen Buchungslink können Sie jederzeit selbst im Profil hinterlegen.

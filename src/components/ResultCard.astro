@@ -1,0 +1,21 @@
+---
+// One result card for the whole site: colour panel with a small product card, logo plate, what we built, chips, gain.
+import { chipUrl } from '../data/cases.js';
+const { c, link = true } = Astro.props;
+const Tag = link && c.href ? 'a' : 'div';
+---
+<Tag class="rk" href={link && c.href ? c.href : undefined} data-tags={(c.tags || []).join('|')}>
+  <div class:list={['rk-v', 'is-' + c.panel]} aria-hidden="true">
+    <div class="uc is-s">
+      <p class="uc-h"><b>{c.ui.t}</b><span>{c.ui.b}</span></p>
+      {c.ui.rows.map(([l, r, ok]) => <p class="uc-l">{l}{ok === 1 && !r ? <span class="tick">✓</span> : ok ? <span class:list={['ok', ok === 2 && 'is-plain']}>{r}</span> : r ? <span>{r}</span> : null}</p>)}
+    </div>
+    <span class:list={['rk-logo', c.sq && 'is-sq']}>{c.logo ? <img src={c.logo} alt="" loading="lazy" /> : <b>{c.word}</b>}</span>
+  </div>
+  <div class="rk-t">
+    <p class="rk-m">{c.client} · {c.country}</p>
+    <h3>{c.built}</h3>
+    {c.chips.length > 0 && <p class="chips is-s">{c.chips.map((n) => <span>{n}</span>)}</p>}
+    {(c.gain || c.gainText) && <p class="rk-g">{c.gain && <b>{c.gain}</b>}{c.gainText}</p>}
+  </div>
+</Tag>

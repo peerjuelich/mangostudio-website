@@ -1,7 +1,8 @@
 ---
 name: Wie werde ich in meiner Stadt bei Google gefunden?
 slug: in-meiner-stadt-bei-google-gefunden-werden
-category: Google & SEO
+cover_words: In Ihrer | Stadt
+category: Sichtbarkeit in Google und KI
 seo_title: Lokales SEO: In Ihrer Stadt bei Google gefunden werden
 meta_description: Google ordnet lokale Treffer nach Relevanz, Entfernung und Bekanntheit. So richten Sie Profil, Einzugsgebiet und Website für Stadt und Nachbarorte ein.
 answer: Google ordnet lokale Treffer laut seiner Unternehmensprofil-Hilfe (Stand Dezember 2026) nach Relevanz, Entfernung und Bekanntheit, und ein besseres lokales Ranking lässt sich nicht kaufen. Sie werden in Ihrer Stadt gefunden, wenn Ihr Google-Unternehmensprofil die Regeln einhält, Ihre Website Leistung und Ort klar nennt und für Nachbarorte Seiten mit Aufträgen aus diesen Orten statt kopierter Stadtseiten bestehen. Betriebe, die zu ihren Kunden fahren, blenden die Adresse aus und legen ein Einzugsgebiet von höchstens 20 Gebieten fest.
@@ -12,7 +13,7 @@ written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Gefunden werden Sie in Ihrer Stadt über ein Unternehmensprofil nach Googles Regeln und eine Website, die Leistung und Ort klar nennt. Die Regeln stammen aus den Hilfeseiten und der Dokumentation von Google, geprüft im Dezember 2026, die Zahlen zu ChatGPT aus der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026 von Mango Studio</a> (Oktober 2026).</p>
+<p>Gefunden werden Sie in Ihrer Stadt über ein Unternehmensprofil nach Googles Regeln und eine Website, die Leistung und Ort klar nennt.</p>
 <table><thead><tr><th>Frage</th><th>Kurze Antwort</th></tr></thead><tbody>
 <tr><td>Wonach ordnet Google lokale Treffer?</td><td>Nach Relevanz, Entfernung und Bekanntheit, ein besseres lokales Ranking ist auch gegen Bezahlung nicht zu haben (Google-Hilfe, Stand Dezember 2026)</td></tr>
 <tr><td>Was ist die Grundlage?</td><td>Ein Google-Unternehmensprofil mit korrekter Adresse oder korrektem Einzugsgebiet und ein Profil pro Standort (Google-Richtlinien, Stand Dezember 2026)</td></tr>
@@ -20,7 +21,7 @@ written_on: 15.12.2026
 <tr><td>Darf ich ein virtuelles Büro oder ein Postfach angeben?</td><td>Ein virtuelles Büro nur, wenn es während der Öffnungszeiten besetzt ist, ein Postfach gar nicht (Google-Richtlinien, Stand Dezember 2026)</td></tr>
 <tr><td>Wie erreiche ich Nachbarorte?</td><td>Mit Seiten über Aufträge, die Sie dort erledigt haben, statt mit fast gleichen Stadtseiten, die Google in seinen Spamrichtlinien als Brückenseiten beschreibt (Stand Dezember 2026)</td></tr>
 <tr><td>Was gehört auf die Website?</td><td>Leistung und Ort in Titel und Überschrift, Adresse als Text und auf Wunsch strukturierte Daten für lokale Unternehmen (Google Search Central, Dezember 2026)</td></tr>
-<tr><td>Und ChatGPT?</td><td>ChatGPT baute Antworten nach Anbietern aus Kartenlisten in der Nähe der fragenden Person (KI-Empfehlungsstudie 2026, Oktober 2026)</td></tr>
+
 </tbody></table>
 
 <h2>Wie entscheidet Google, welche Betriebe in meiner Stadt angezeigt werden?</h2>
@@ -79,11 +80,11 @@ written_on: 15.12.2026
 <p>Strukturierte Daten sind eine Ergänzung und keine Bedingung. Google schreibt in seinen <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=de">allgemeinen Richtlinien für strukturierte Daten</a> (zuletzt aktualisiert am 8. Dezember 2026), dass die Verwendung strukturierter Daten eine Funktion ermöglicht, aber nicht garantiert. Wenn Ihre Website zwar Besucher bringt, aber kaum Anfragen, finden Sie im Beitrag <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a> weitere Ansatzpunkte.</p>
 
 <h2>Wie finden ChatGPT und die KI-Antworten von Google Anbieter in meiner Stadt?</h2>
-<p>Für die KI-Empfehlungsstudie 2026 wurden am 15. und 20. Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt, darunter die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung oberhalb der normalen Treffer. Ausgewertet wurden laut der KI-Empfehlungsstudie 2026 (Oktober 2026) insgesamt 932 Antworten.</p>
-<p>ChatGPT baute laut der KI-Empfehlungsstudie 2026 (Oktober 2026) Antworten nach Anbietern aus Kartenlisten in der Nähe der fragenden Person auf. Alle 17 Agenturen, die ChatGPT in solchen kartenbasierten Antworten nannte, zeigten laut derselben Studie eine vollständige Straßenadresse in der jeweiligen Stadt.</p>
-<p>Verzeichnisse und Kartenlisten spielen bei ChatGPT eine deutlich größere Rolle als bei Google. Laut der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 16 % der von ChatGPT zitierten Quellen aus Verzeichnissen und Kartenlisten, bei den KI-Antworten von Google waren es 3 %. Gepflegte Einträge wirken also in der Karte von Google und bei ChatGPT.</p>
-<p>Die Studie zeigt keine Daten zu Betrieben, die ihre Adresse im Profil ausblenden. Ob ChatGPT solche Betriebe seltener nennt, lässt sich aus der KI-Empfehlungsstudie 2026 (Oktober 2026) nicht ablesen, und die Regel von Google zum Ausblenden der Adresse gilt unabhängig davon. Umso wichtiger ist es, dass Ort und Einzugsgebiet klar auf der eigenen Website stehen.</p>
-<p>Auch die Art der Frage entscheidet. Wenn Menschen nach einem Anbieter fragten, nannte die KI laut der KI-Empfehlungsstudie 2026 (Oktober 2026) in 174 von 182 Antworten konkrete Unternehmen, bei der Beschreibung eines Problems laut derselben Studie nur in 6 von 110 Antworten. Seiten, die eine Leistung mit Ort benennen, passen zur ersten Art von Frage. Mehr dazu lesen Sie im Beitrag <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>.</p>
+<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt, darunter die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung oberhalb der normalen Treffer.</p>
+
+<p>Verzeichnisse und Kartenlisten spielen bei ChatGPT eine deutlich größere Rolle als bei Google. Gepflegte Einträge wirken also in der Karte von Google und bei ChatGPT.</p>
+<p>Umso wichtiger ist es, dass Ort und Einzugsgebiet klar auf der eigenen Website stehen.</p>
+<p>Auch die Art der Frage entscheidet. Seiten, die eine Leistung mit Ort benennen, passen zur ersten Art von Frage. Mehr dazu lesen Sie im Beitrag <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>.</p>
 
 <h2>In welcher Reihenfolge gehe ich am besten vor?</h2>
 <p>Die folgenden Schritte können Sie ohne Agentur erledigen, zuerst die Regelverstöße, dann die Grundlagen, danach neue Seiten.</p>
@@ -109,11 +110,11 @@ written_on: 15.12.2026
 <p>Nein, fast gleiche Seiten mit wechselndem Ortsnamen beschreibt Google in seinen Spamrichtlinien (Stand Dezember 2026) als Missbrauch von Brückenseiten. Eine eigene Seite lohnt sich für Orte, in denen Sie Aufträge vorzeigen und Besuchern etwas Eigenes sagen können. Die übrigen Orte nennen Sie auf der Seite zu Ihrem Einzugsgebiet.</p>
 <h3>Darf ich den Namen meiner Stadt in den Firmennamen im Profil schreiben?</h3>
 <p>Nur wenn er zu dem Namen gehört, den Sie auch außerhalb von Google verwenden, etwa auf Schild und Briefpapier. Ortsangaben und Leistungen als Zusatz zum Namen sind laut den Google-Richtlinien (Stand Dezember 2026) nicht erlaubt. Den Ort nennen Sie stattdessen in der Adresse, im Einzugsgebiet und auf Ihrer Website.</p>
-<p>Wenn Sie wissen möchten, wo Ihr Betrieb in Ihrer Stadt und in den Nachbarorten heute bei Google und in KI-Antworten steht, prüft die <a href="/sichtbarkeits-analyse">Sichtbarkeits-Analyse</a> Profil, Website, Einträge und Antworten von ChatGPT in fünf Arbeitstagen ab 990 €. Beide Gründer von Mango Studio führen sie selbst durch und sagen Ihnen, was zuerst zu tun ist, ohne eine Position bei Google oder eine Nennung in ChatGPT zuzusagen.</p>
+<p>Wenn Sie wissen möchten, wo Ihr Betrieb in Ihrer Stadt und in den Nachbarorten heute bei Google und in KI-Antworten steht, prüft die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> Profil, Website, Einträge und Antworten von ChatGPT in fünf Arbeitstagen ab 990 €. Beide Gründer von Mango Studio führen sie selbst durch und sagen Ihnen, was zuerst zu tun ist, ohne eine Position bei Google oder eine Nennung in ChatGPT zuzusagen.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, erhoben am 15. und 20. Oktober 2026, /studien/ki-empfehlungsstudie-2026</li>
+
 <li>Google Unternehmensprofil-Hilfe: Ranking in lokalen Suchergebnissen auf Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Richtlinien für die Präsentation Ihres Unternehmens auf Google, https://support.google.com/business/answer/3038177?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Einzugsgebiete für Unternehmen ohne festen Standort und Hybridunternehmen verwalten, https://support.google.com/business/answer/9157481?hl=de, geprüft am 15.12.2026</li>
@@ -122,7 +123,6 @@ written_on: 15.12.2026
 <li>Google Search Central: Strukturierte Daten für lokale Unternehmen (LocalBusiness), zuletzt aktualisiert am 08.12.2026, https://developers.google.com/search/docs/appearance/structured-data/local-business?hl=de, geprüft am 15.12.2026</li>
 <li>Google Search Central: Allgemeine Richtlinien für strukturierte Daten, zuletzt aktualisiert am 08.12.2026, https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=de, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Kann ich für ein besseres lokales Ranking bei Google bezahlen?
 A: Nein, laut Google-Hilfe zum lokalen Ranking (Stand Dezember 2026) kann ein besseres lokales Ranking nicht eingefordert werden, auch nicht gegen Bezahlung. Anzeigen über Google Ads sind Werbeplätze und keine bessere Position in den unbezahlten lokalen Treffern. Wer eine feste Position in der Karte verspricht, verspricht etwas, das Google ausschließt.

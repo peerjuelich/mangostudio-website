@@ -1,0 +1,14 @@
+---
+// Small product illustrations built in HTML. They show what we build; they are not client screenshots.
+const { k } = Astro.props;
+const code = '<b>neue_anfrage</b>(kunde) →\n  prüfe <b>verfügbarkeit</b>()\n  trage_ein(<b>kalender</b>)\n  sende(<b>whatsapp</b>, bestätigung)\n  lege_an(<b>crm</b>, kontakt)\n→ erledigt, ohne dass jemand tippen muss';
+---
+{k === 'code' && <pre class="v-code" set:html={code} />}
+{k === 'pipe' && <div class="pp"><div><p>Neu</p><span>Anfrage Website</span><span>Anruf, 09:12</span></div><div><p>Angebot</p><span>Angebot versendet</span><span>Nachfassen morgen</span></div><div><p>Gewonnen</p><span>Auftrag bestätigt</span></div></div>}
+{k === 'chat' && <div class="qa"><p class="qa-q">Welche Agentur in Hamburg baut gute Websites für Makler?</p><p>Für Makler in Hamburg werden häufig diese Anbieter empfohlen: <mark>Ihr Unternehmen</mark> mit Schwerpunkt auf Immobilien, schneller Website und guten Bewertungen …</p></div>}
+{k === 'safe' && <div class="sf"><span>Zugriffe geprüft</span><span>Daten verschlüsselt</span><span>Mitarbeiter geschult</span><i></i></div>}
+{k === 'wa' && <div class="uc"><p class="uc-h"><b>Anfrage über WhatsApp</b><span>22:14</span></p><p class="bub">Guten Abend, haben Sie morgen noch einen Termin frei?</p><p class="bub is-out">Ja, morgen um 10:30 Uhr oder um 15:00 Uhr. Welche Uhrzeit passt Ihnen?</p><p class="bub">15 Uhr, bitte.</p><p class="ok">Termin im Kalender, Team informiert</p></div>}
+{k === 'trans' && <div class="uc"><p class="uc-h"><b>KI-Übersetzer</b><span>FERTIG</span></p><p class="uc-l">Buch, 214 Seiten<span class="ok">übersetzt</span></p><p class="uc-l">Englisch → Deutsch<span>59 Min.</span></p></div>}
+{k === 'dash' && <div class="uc"><p class="uc-h"><b>Umsatz diese Woche</b><span>LIVE</span></p><p class="uc-fig">48.920 €</p><div class="bars"><i style="height:34%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:58%"></i><i class="is-e" style="height:86%"></i><i style="height:72%"></i></div></div>}
+{k === 'radar' && <div class="rd is-card"><p class="rd-h">Heute 6 neue Firmen in Ihrer Region</p><p class="rd-r"><span>Neu</span>Café eröffnet in Hamburg-Eimsbüttel</p><p class="rd-r"><span>Neu</span>Zahnarztpraxis neu in Lüneburg</p></div>}
+{k === 'shop' && <div class="uc"><p class="uc-h"><b>Bestellungen heute</b><span>LIVE</span></p><p class="uc-fig">37</p><p class="uc-l">Warenkorb erinnert<span class="ok">3 zurück</span></p><p class="uc-l">Abo verlängert<span class="ok is-plain">12</span></p></div>}

@@ -1,10 +1,11 @@
 ---
 name: Wie wird mein Restaurant bei Google und ChatGPT empfohlen?
 slug: restaurant-bei-google-und-chatgpt
+cover_words: Restaurant | empfohlen
 category: Branchen
 seo_title: SEO für Restaurants: bei Google und ChatGPT sichtbar
 meta_description: Google und ChatGPT empfehlen Restaurants aus Google-Profil, Website und Bewertungen. So pflegen Sie Profil, Speisekarte als Text, Reservierung und Portale.
-answer: Google und ChatGPT bauen Restaurant-Empfehlungen aus dem Google-Unternehmensprofil, der eigenen Website und Bewertungen. In der KI-Empfehlungsstudie 2026 (Oktober 2026) stammten 61 % der von ChatGPT zitierten Quellen von den Websites der Anbieter selbst. Wer Profil, Speisekarte als Text, regelkonform gesammelte Bewertungen und einen Reservierungslink pflegt, liefert beiden Systemen das Material, eine Garantie auf eine Nennung gibt es nicht.
+answer: Google und ChatGPT bauen Restaurant-Empfehlungen aus dem Google-Unternehmensprofil, der eigenen Website und Bewertungen. Wer Profil, Speisekarte als Text, regelkonform gesammelte Bewertungen und einen Reservierungslink pflegt, liefert beiden Systemen das Material, eine Garantie auf eine Nennung gibt es nicht.
 answer_word: empfohlen
 reading_time: 16
 offer_page: /kostenloser-check
@@ -21,19 +22,19 @@ written_on: 15.12.2026
 <tr><td>Speisekarte als Text</td><td>Eine eigene Seite mit allen Gerichten und Preisen anlegen und im Profil verlinken</td><td>Google übernimmt Speisekarten von Websites, und KI-Antworten zitieren am häufigsten die Website des Anbieters</td></tr>
 <tr><td>Bewertungen</td><td>Alle Gäste ohne Gegenleistung um eine Bewertung bitten und jede beantworten</td><td>Mehr und positive Bewertungen können das lokale Ranking verbessern</td></tr>
 <tr><td>Reservierungslinks</td><td>Im Profil einen Reservierungslink hinterlegen und als bevorzugt markieren</td><td>Gäste buchen direkt aus dem Suchergebnis heraus</td></tr>
-<tr><td>Restaurantführer und Portale</td><td>Einträge bei Tripadvisor, Yelp und regionalen Verzeichnissen beanspruchen und mit dem Google-Profil abgleichen</td><td>Google zitierte in der KI-Empfehlungsstudie 2026 Bestenlisten und Artikel häufiger als ChatGPT, ChatGPT dagegen Verzeichnisse</td></tr>
+
 <tr><td>Selbsttest</td><td>Regelmäßig abgemeldet bei ChatGPT und Google nachfragen und mitschreiben</td><td>Sie sehen, welche Quellen gelesen werden und wo Angaben fehlen</td></tr>
 </tbody>
 </table>
 
 <h2>Woher nehmen Google und ChatGPT ihre Restaurant-Empfehlungen?</h2>
-<p>Eine Frage wie „Wo kann ich in Lüneburg gut italienisch essen?“ ist für eine KI eine Frage nach einem Anbieter, und auf solche Fragen antwortet sie meist mit Namen. In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026</a> von Mango Studio (erhoben im Oktober 2026) nannten ChatGPT und Google in 174 von 182 Antworten konkrete Betriebe, wenn nach einem Anbieter gefragt wurde. Beschrieben die Fragenden dagegen nur ein Problem, fiel laut der KI-Empfehlungsstudie 2026 (Oktober 2026) nur in 6 von 110 Antworten ein Anbietername.</p>
+<p>Eine Frage wie „Wo kann ich in Lüneburg gut italienisch essen?“ ist für eine KI eine Frage nach einem Anbieter, und auf solche Fragen antwortet sie meist mit Namen.</p>
 <p>ChatGPT nutzt für lokale Fragen den ungefähren Standort der fragenden Person. Laut OpenAIs Hilfeseite „Searching the web with ChatGPT“ (Stand Dezember 2026) kann ChatGPT einen ungefähren Standort aus der IP-Adresse verwenden, um passende lokale Ergebnisse zu liefern, und auf iOS und Android kann die Antwort eine Karte enthalten. Ein genauer Gerätestandort wird laut derselben Seite nur genutzt, wenn die Person ihn freigibt.</p>
-<p>Für Antworten auf Kartenbasis zählt eine vollständige Adresse. In der KI-Empfehlungsstudie 2026 (Oktober 2026) zeigten alle 17 Agenturen, die ChatGPT in kartenbasierten Antworten nannte, eine vollständige Straßenadresse in der jeweiligen Stadt. Für ein Restaurant heißt das: Straße, Hausnummer und Ort müssen im Google-Profil, auf der Website und in Verzeichnissen gleich lauten.</p>
-<p>Die KI-Empfehlungsstudie 2026 hat außerdem ausgezählt, aus welchen Arten von Quellen die zitierten Belege stammten. Die folgende Tabelle zeigt die Anteile aus der Erhebung vom Oktober 2026, getrennt nach ChatGPT und Googles KI-Antworten.</p>
+<p>Für Antworten auf Kartenbasis zählt eine vollständige Adresse. Für ein Restaurant heißt das: Straße, Hausnummer und Ort müssen im Google-Profil, auf der Website und in Verzeichnissen gleich lauten.</p>
+<p>Die folgende Tabelle zeigt die Anteile aus der Erhebung vom Oktober 2026, getrennt nach ChatGPT und Googles KI-Antworten.</p>
 <table>
 <thead>
-<tr><th>Art der Quelle (KI-Empfehlungsstudie 2026, Oktober 2026)</th><th>Anteil bei ChatGPT</th><th>Anteil bei Googles KI-Antworten</th></tr>
+
 </thead>
 <tbody>
 <tr><td>Website des Anbieters selbst</td><td>61 %</td><td>51 %</td></tr>
@@ -44,9 +45,9 @@ written_on: 15.12.2026
 <tr><td>Bewertungsportale</td><td>2 %</td><td>1 %</td></tr>
 </tbody>
 </table>
-<p>Ihre eigene Website ist laut der KI-Empfehlungsstudie 2026 (Oktober 2026) bei beiden Systemen die größte Quelle, mit 61 % bei ChatGPT und 51 % bei Google. Danach unterscheiden sich die beiden laut derselben KI-Empfehlungsstudie 2026 (Oktober 2026): ChatGPT griff zu 16 % auf Verzeichnisse und Karteneinträge zurück, Google zu 13 % auf „Beste“-Listen und zu 11 % auf Artikel. Ein Restaurant, das in der Lokalpresse oder in einer Liste der besten Lokale seiner Stadt vorkommt, hat damit bei Google eine zusätzliche Chance, zitiert zu werden.</p>
+<p>Ein Restaurant, das in der Lokalpresse oder in einer Liste der besten Lokale seiner Stadt vorkommt, hat damit bei Google eine zusätzliche Chance, zitiert zu werden.</p>
 <p>Google beschreibt die Rolle des Profils selbst. In Googles Leitfaden zur Optimierung für generative KI-Funktionen in der Google Suche (zuletzt aktualisiert am 2. Dezember 2026) steht, dass Unternehmensprofile helfen können, Produkte und Dienstleistungen in KI-Antworten und in anderen Suchergebnissen sichtbar zu machen. Gemeint sind damit die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den normalen Suchergebnissen und der <a href="/glossar/ki-modus">KI-Modus</a>, eine eigene Suchansicht, in der Google ganze Antworten formuliert und den Google laut seinem deutschen Blog am 8. Oktober 2025 in Deutschland, Österreich und der Schweiz gestartet hat.</p>
-<p>Beide Systeme empfehlen oft unterschiedliche Betriebe. In der KI-Empfehlungsstudie 2026 (Oktober 2026) nannten ChatGPT und Google nur in 32 von 91 Fragenpaaren mindestens einen identischen Betrieb. Die Arbeit für Google heißt <a href="/glossar/seo">SEO</a>, die Arbeit für KI-Antworten <a href="/glossar/geo">GEO</a>, und für ein Restaurant überschneiden sich beide stark, wie der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a> genauer erklärt.</p>
+<p>Beide Systeme empfehlen oft unterschiedliche Betriebe. Die Arbeit für Google heißt <a href="/glossar/seo">SEO</a>, die Arbeit für KI-Antworten <a href="/glossar/geo">GEO</a>, und für ein Restaurant überschneiden sich beide stark, wie der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a> genauer erklärt.</p>
 
 <h2>Was muss im Google-Profil meines Restaurants stehen?</h2>
 <p>Laut der Google-Hilfeseite „Ranking in lokalen Suchergebnissen auf Google verbessern“ (Stand Dezember 2026) wählt Google lokale Ergebnisse nach drei Faktoren aus: Relevanz, also wie gut ein Profil zur Suchanfrage passt, Entfernung zum Suchenden und Bekanntheit, die Google unter anderem an Links von anderen Websites und an Rezensionen misst. Dieselbe Seite stellt klar, dass sich ein besseres lokales Ranking nicht kaufen lässt.</p>
@@ -109,7 +110,7 @@ written_on: 15.12.2026
 </table>
 
 <h2>Welche Restaurantführer und Portale sollte mein Restaurant pflegen?</h2>
-<p>Neben dem Google-Profil und der eigenen Website lesen Google und ChatGPT auch, was andere über ein Restaurant schreiben. In der KI-Empfehlungsstudie 2026 (Oktober 2026, über alle Branchen der Studie, ohne eigene Auswertung für Gastronomie) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen, bei Google nur 3 %. Google zitierte dafür häufiger „Beste“-Listen mit 13 % und Artikel mit 11 %, ChatGPT nur 6 % und 4 %. Für ein Restaurant heißt das: Verzeichnisse und Portale zählen eher für ChatGPT, Restaurantführer, Stadtmagazine und Bestenlisten eher für Google.</p>
+<p>Neben dem Google-Profil und der eigenen Website lesen Google und ChatGPT auch, was andere über ein Restaurant schreiben. Google zitierte dafür häufiger „Beste“-Listen mit 13 % und Artikel mit 11 %, ChatGPT nur 6 % und 4 %. Für ein Restaurant heißt das: Verzeichnisse und Portale zählen eher für ChatGPT, Restaurantführer, Stadtmagazine und Bestenlisten eher für Google.</p>
 <p>Die Portale unterscheiden sich darin, ob Sie selbst etwas eintragen können. Die Tabelle fasst zusammen, was die Seiten der Anbieter am 15.12.2026 dazu sagten:</p>
 <table>
 <thead>
@@ -149,7 +150,7 @@ written_on: 15.12.2026
 <li>Wiederholen Sie den Test an einem anderen Tag, denn KI-Antworten können sich auch bei gleicher Frage ändern.</li>
 <li>Öffnen Sie die verlinkten Quellen und prüfen Sie, ob dort über Ihr Restaurant etwas fehlt oder veraltet ist.</li>
 </ol>
-<p>Rechnen Sie mit Antworten, die Fehler enthalten. In der KI-Empfehlungsstudie 2026 (Oktober 2026) wies die KI in etwa 146 von 884 Antworten selbst darauf hin, dass ihre Empfehlungen nicht überprüft seien. Wenn ChatGPT falsche Öffnungszeiten oder eine alte Adresse nennt, suchen Sie die Ursache zuerst in den verlinkten Quellen und korrigieren die Angabe dort. Eine ausführliche Anleitung für den Test steht im Artikel <a href="/wissen/bei-chatgpt-gefunden-werden">Wie werde ich bei ChatGPT gefunden?</a></p>
+<p>Rechnen Sie mit Antworten, die Fehler enthalten. Wenn ChatGPT falsche Öffnungszeiten oder eine alte Adresse nennt, suchen Sie die Ursache zuerst in den verlinkten Quellen und korrigieren die Angabe dort. Eine ausführliche Anleitung für den Test steht im Artikel <a href="/wissen/bei-chatgpt-gefunden-werden">Wie werde ich bei ChatGPT gefunden?</a></p>
 
 <h2>Häufige Fragen</h2>
 <h3>Kann ich dafür bezahlen, dass Google mein Restaurant weiter oben zeigt?</h3>
@@ -161,14 +162,14 @@ written_on: 15.12.2026
 <h3>Muss mein Restaurant bei OpenTable sein, damit ChatGPT es empfiehlt?</h3>
 <p>Für eine Nennung ist das nicht nötig. OpenTable ist laut OpenAIs Hilfeseite (Stand Dezember 2026) nur dafür nötig, dass ChatGPT in Deutschland freie Reservierungszeiten anzeigen und eine Reservieren-Schaltfläche einblenden kann. Ob ein Restaurant genannt wird, hängt an den Quellen, die ChatGPT über das Lokal findet.</p>
 <h3>Bringt ein Eintrag bei Tripadvisor etwas für ChatGPT?</h3>
-<p>Einzelne Portale hat die KI-Empfehlungsstudie 2026 nicht ausgewertet. Laut der Studie (Oktober 2026) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen. Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.</p>
+<p>Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.</p>
 <h3>Wie schnell erscheinen Änderungen an der Speisekarte bei Google?</h3>
 <p>Laut der Google-Hilfeseite „Der Menüeditor“ (Stand Dezember 2026) kann es 24 bis 48 Stunden dauern, bis Änderungen in Google Maps und der Google Suche sichtbar sind. Ändern Sie Website und Profil am selben Tag, damit beide Fassungen übereinstimmen.</p>
 <p>Wenn Sie wissen möchten, wie Ihr Restaurant heute bei Google und in KI-Antworten dasteht, nutzen Sie den <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a>: Sie geben die Adresse Ihrer Website ein und erhalten das Ergebnis innerhalb eines Tages per WhatsApp.</p>
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026, erhoben am 15. und 20.10.2026</li>
+
 <li>Google Unternehmensprofil-Hilfe: Ranking in lokalen Suchergebnissen auf Google verbessern, https://support.google.com/business/answer/7091?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Unternehmenskategorie verwalten, https://support.google.com/business/answer/7249669?hl=de, geprüft am 15.12.2026</li>
 <li>Google Unternehmensprofil-Hilfe: Der Menüeditor, https://support.google.com/business/answer/9455840?hl=de, geprüft am 15.12.2026</li>
@@ -190,22 +191,16 @@ written_on: 15.12.2026
 <li>localsearch: Ihr Eintrag auf local.ch und search.ch, https://www.localsearch.ch/de/ihr-eintrag, geprüft am 15.12.2026</li>
 <li>HEROLD: Firmeneintrag, https://www.herold.at/firmeneintrag/, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Kann ich dafür bezahlen, dass Google mein Restaurant weiter oben zeigt?
 A: Für das unbezahlte lokale Ranking ist das nicht möglich. Laut der Google-Hilfeseite „Ranking in lokalen Suchergebnissen auf Google verbessern“ (Stand Dezember 2026) lässt sich ein besseres lokales Ranking nicht einfordern, auch nicht gegen Bezahlung. Was Sie steuern, sind vollständige Angaben, Fotos und Bewertungen.
-
 Q: Reicht eine Speisekarte als PDF auf der Website?
 A: Als Zusatz zum Herunterladen ist ein PDF in Ordnung. Als einzige Fassung verschenken Sie die Möglichkeit, dass jedes Gericht als Text auf einer eigenen Seite steht, die Google ins Profil übernehmen und eine KI zitieren kann. Legen Sie die Karte deshalb als Textseite an und bieten Sie das PDF daneben an.
-
 Q: Darf ich Gästen etwas schenken, wenn sie eine Bewertung schreiben?
 A: Nein, das ist nicht erlaubt. Die Richtlinie für von Nutzern erstellte Inhalte in Google Maps (Stand Dezember 2026) verbietet Anreize wie Rabatte, kostenlose Waren oder Geld im Austausch für Rezensionen. Erlaubt und von Google empfohlen ist die Bitte an alle Gäste über Link oder QR-Code.
-
 Q: Muss mein Restaurant bei OpenTable sein, damit ChatGPT es empfiehlt?
 A: Für eine Nennung ist das nicht nötig. OpenTable ist laut OpenAIs Hilfeseite (Stand Dezember 2026) nur dafür nötig, dass ChatGPT in Deutschland freie Reservierungszeiten anzeigen und eine Reservieren-Schaltfläche einblenden kann. Ob ein Restaurant genannt wird, hängt an den Quellen, die ChatGPT über das Lokal findet.
-
 Q: Bringt ein Eintrag bei Tripadvisor etwas für ChatGPT?
-A: Einzelne Portale hat die KI-Empfehlungsstudie 2026 nicht ausgewertet. Laut der Studie (Oktober 2026) kamen bei ChatGPT 16 % der zitierten Quellen aus Verzeichnissen und Karteneinträgen. Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.
-
+A: Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.
 Q: Wie schnell erscheinen Änderungen an der Speisekarte bei Google?
 A: Laut der Google-Hilfeseite „Der Menüeditor“ (Stand Dezember 2026) kann es 24 bis 48 Stunden dauern, bis Änderungen in Google Maps und der Google Suche sichtbar sind. Ändern Sie Website und Profil am selben Tag, damit beide Fassungen übereinstimmen.

@@ -1,22 +1,18 @@
 {
  "slug": "jesus-agamez",
  "title": "Jesús Agamez, Mitgründer von Mango Studio",
- "description": "Jesús Agamez verantwortet Strategie, Marke und Texte bei Mango Studio. Seit 2019 im digitalen Marketing, Mitautor der KI-Empfehlungsstudie 2026.",
+ "description": "Jesús Agamez verantwortet Strategie, Marke und Texte bei Mango Studio.",
  "name": "Jesús Agamez",
- "lead": "Mitgründer von Mango Studio. Verantwortet Strategie, Marke und jeden Text, den wir veröffentlichen.",
+ "lead": "Mitgründer von Mango Studio. Verantwortet Strategie, Marketing und Marke, damit das, was wir bauen, Umsatz bringt.",
  "photo": "/m/c14dcfe74d487dd2bd-6aef2094223a7f469d871edf-jesus-agamez-810-7c0abd.webp",
  "photo_alt": "Jesús Agamez",
  "focus": [
-  "Positionierung",
-  "Website-Texte",
-  "Inhalte für KI-Suche",
-  "Kampagnen"
+  "Strategie",
+  "Marketing und Vertrieb",
+  "Marke und Texte",
+  "KI-Beratung"
  ],
  "articles": [
-  [
-   "/studien/ki-empfehlungsstudie-2026",
-   "KI-Empfehlungsstudie 2026: Wen ChatGPT und Google empfehlen"
-  ],
   [
    "/wissen/gute-agentur-erkennen",
    "Woran erkenne ich eine gute SEO- und GEO-Agentur?"
@@ -49,5 +45,5 @@
  ],
  "quotes": [],
  "videos": [],
- "bio": "<p>Jesús Agamez ist Mitgründer von Mango Studio (mangostudio.ai) und verantwortet Strategie, Marke und Texte. Jede Website, jeder Artikel und jede Kampagne, die wir für Kunden schreiben, geht über seinen Tisch.</p><p>Jesús arbeitet seit 2019 im digitalen Marketing, für Unternehmen in mehreren Ländern. Von 2022 bis 2026 war er Head of Marketing beim Michaelshof Sammatz in Norddeutschland. Er hat dort die Website und den Onlineshop betreut, jedes Jahr rund 450 Freiwillige aus mehr als 70 Ländern gewonnen und den Bereich KI-Projekte geleitet.</p><p>Bei Mango macht er aus dem, was die Daten zeigen, Texte, die Kunden verstehen und die KI zitieren kann: die Antwort in den ersten zwei Sätzen, Zahlen mit Quelle und Seiten, die genau die Fragen beantworten, die Kunden stellen. Gemeinsam mit Peer Jülich hat er die <a href=\"/studien/ki-empfehlungsstudie-2026\">KI-Empfehlungsstudie 2026</a> ausgewertet.</p>"
+ "bio": "<p>Jesús Agamez ist Mitgründer von Mango Studio (mangostudio.ai) und verantwortet Strategie, Marke und Texte. Jede Website, jeder Artikel und jede Kampagne, die wir für Kunden schreiben, geht über seinen Tisch.</p><p>Jesús arbeitet seit 2019 im digitalen Marketing, für Unternehmen in mehreren Ländern. Von 2022 bis 2026 war er Head of Marketing beim Michaelshof Sammatz in Norddeutschland. Er hat dort die Website und den Onlineshop betreut, jedes Jahr rund 450 Freiwillige aus mehr als 70 Ländern gewonnen und den Bereich KI-Projekte geleitet.</p><p>Bei Mango macht er aus dem, was die Daten zeigen, Texte, die Kunden verstehen und die KI zitieren kann: die Antwort in den ersten zwei Sätzen, Zahlen mit Quelle und Seiten, die genau die Fragen beantworten, die Kunden stellen.</p>"
 }

@@ -1,10 +1,11 @@
 ---
 name: Wie finden Kunden einen Versicherungsmakler oder Finanzberater online?
 slug: versicherungsmakler-finanzberater-online-finden
+cover_words: Berater | finden
 category: Branchen
 seo_title: SEO für Versicherungsmakler und Finanzberater
 meta_description: Kunden finden Makler und Finanzberater über Google, ChatGPT und Portale. Entscheidend sind Ihre Website, Ihr Google-Profil und die Pflichtangaben.
-answer: Kunden suchen Makler und Finanzberater über Google, über ChatGPT und über Bewertungs- und Vergleichsportale, und im Vermittlerregister können sie prüfen, ob der Berater registriert ist. In der KI-Empfehlungsstudie 2026 (Oktober 2026) nannte die KI in 174 von 182 Antworten konkrete Firmen, wenn nach einem Anbieter gefragt wurde, und am häufigsten stützte sie sich auf die eigene Website der Anbieter. Wer gefunden werden will, braucht deshalb eine Website mit klaren Leistungsseiten und vollständigen Pflichtangaben, ein gepflegtes Google-Unternehmensprofil und ehrliche Bewertungen.
+answer: Kunden suchen Makler und Finanzberater über Google, über ChatGPT und über Bewertungs- und Vergleichsportale, und im Vermittlerregister können sie prüfen, ob der Berater registriert ist. Wer gefunden werden will, braucht deshalb eine Website mit klaren Leistungsseiten und vollständigen Pflichtangaben, ein gepflegtes Google-Unternehmensprofil und ehrliche Bewertungen.
 answer_word: finden
 reading_time: 18
 offer_page: /kostenloser-check
@@ -28,9 +29,9 @@ written_on: 15.12.2026
 
 <h2>Wo suchen Kunden heute nach einem Versicherungsmakler oder Finanzberater?</h2>
 <p>Eine typische Suche beginnt bei Google: Der Kunde tippt eine Frage wie „Versicherungsmakler Hannover“ oder „Berater für Altersvorsorge in der Nähe“ und landet in der Kartenansicht und den Suchergebnissen oder in der <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, die Google über die Ergebnisse setzt. Andere stellen dieselbe Frage an ChatGPT. Dazu kommen Vergleichsportale, auf denen Kunden Tarife vergleichen, und Bewertungsportale, auf denen sie Berater nach Erfahrungen anderer Kunden aussuchen.</p>
-<p>Für KI-Antworten gibt es eigene Zahlen: In der <a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026, Mango Studio</a> (Daten vom 15. und 20. Oktober 2026) nannte die KI in 174 von 182 Antworten konkrete Firmen, wenn ein Unternehmer ausdrücklich nach einem Anbieter fragte. Beschrieb er dagegen nur ein Problem, nannte die KI laut derselben Studie (Oktober 2026) nur in 6 von 110 Antworten einen Anbieter.</p>
+
 <p>Für Makler und Berater ist dieser Unterschied wichtig, weil viele Kunden mit einer Sachfrage beginnen, etwa welche Berufsunfähigkeitsversicherung sinnvoll ist oder wie man fürs Alter vorsorgt. Auf solche Fragen antwortet die KI meist mit Erklärungen und nicht mit Namen. Erst wenn der Kunde fragt, wer ihn in seiner Stadt dazu beraten kann, kommen Firmen ins Spiel, und dann zählt, welche Quellen die KI über Sie findet.</p>
-<p>ChatGPT und Google empfehlen dabei nicht dieselben Firmen. Laut KI-Empfehlungsstudie 2026 (Oktober 2026) nannten beide nur in 32 von 91 Fragepaaren mindestens ein identisches Unternehmen. Wer nur bei Google gut dasteht, ist deshalb in ChatGPT nicht automatisch sichtbar, und umgekehrt. Mehr dazu, wie ChatGPT Firmen auswählt, lesen Sie im Artikel <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>.</p>
+<p>ChatGPT und Google empfehlen dabei nicht dieselben Firmen. Wer nur bei Google gut dasteht, ist deshalb in ChatGPT nicht automatisch sichtbar, und umgekehrt. Mehr dazu, wie ChatGPT Firmen auswählt, lesen Sie im Artikel <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>.</p>
 
 <h2>Welche Angaben schreibt das Gesetz für Vermittler nach § 34d und § 34f GewO vor?</h2>
 <p>Wer Versicherungen vermittelt, braucht in der Regel eine Erlaubnis. § 34d Abs. 1 der Gewerbeordnung beginnt mit den Worten „Wer gewerbsmäßig den Abschluss von Versicherungs- oder Rückversicherungsverträgen vermitteln will“ und verlangt dafür die Erlaubnis der zuständigen Industrie- und Handelskammer. Dieselbe Vorschrift unterscheidet den Versicherungsvertreter, der im Auftrag von Versicherern arbeitet, vom Versicherungsmakler, der für den Kunden tätig wird.</p>
@@ -61,7 +62,7 @@ written_on: 15.12.2026
 <p>Das Vermittlerregister wird nach § 11a Abs. 1 GewO von den Industrie- und Handelskammern als Registerbehörde geführt. Sein Zweck ist laut Gesetz insbesondere, dass die Allgemeinheit sowie Versicherungsunternehmen und Anleger überprüfen können, ob jemand registriert ist und wie weit seine Erlaubnis reicht. Nach § 11a Abs. 2 GewO erfolgt die Auskunft unter anderem im Wege des „automatisierten Abrufs über das Internet“.</p>
 <p>Dieser Abruf läuft über vermittlerregister.info. Auf der Suchseite kann jeder mit der Registrierungsnummer suchen oder mit Name, Firmenname, Straße, Postleitzahl und Ort (Stand Dezember 2026). Das Register führt Versicherungsvermittler und Versicherungsberater, Finanzanlagenvermittler und Honorar-Finanzanlagenberater sowie Immobiliardarlehensvermittler und Darlehensvermittler.</p>
 <p>Für Ihre Sichtbarkeit hat das Register eine klare Grenze: Es ist ein Prüfwerkzeug und kein Verzeichnis zur Kundengewinnung. Die Startseite des Registers sagt ausdrücklich: „Die Nutzung der Daten zu werblichen Zwecken ist untersagt.“ Kunden finden Sie dort also kaum zufällig, sie bestätigen dort nur, was sie vorher auf Ihrer Website oder bei Google gesehen haben.</p>
-<p>Genau deshalb lohnt es sich, die Registrierungsnummer auf der Website so zu zeigen, dass ein Kunde sie in Sekunden kopieren kann. Auch KI-Systeme sind bei ihren eigenen Empfehlungen vorsichtig: Laut KI-Empfehlungsstudie 2026 (Oktober 2026) sagte die KI in etwa 146 von 884 Antworten selbst, dass ihre Vorschläge ungeprüft seien. Eine Registrierungsnummer, die jeder nachprüfen kann, gibt dem Kunden die Sicherheit, die ihm die KI-Antwort allein nicht gibt.</p>
+<p>Genau deshalb lohnt es sich, die Registrierungsnummer auf der Website so zu zeigen, dass ein Kunde sie in Sekunden kopieren kann. Eine Registrierungsnummer, die jeder nachprüfen kann, gibt dem Kunden die Sicherheit, die ihm die KI-Antwort allein nicht gibt.</p>
 
 <h2>Was darf ich in Werbung und auf Portalen über mich sagen?</h2>
 <p>Eine eigene Berufsordnung mit Werberegeln wie bei Ärzten oder Steuerberatern hat sich für Makler und Finanzberater bei der Recherche für diesen Artikel nicht gefunden. Die Grenzen stehen in der Gewerbeordnung und ihren Verordnungen, im Versicherungsaufsichtsgesetz, im Gesetz gegen den unlauteren Wettbewerb, kurz UWG, und in der Preisangabenverordnung. Sie gelten für Ihre Website, Ihr Google-Profil und Ihre Profile auf Bewertungsportalen gleichermaßen, ebenso für Ratgebertexte, die ChatGPT zitieren soll.</p>
@@ -106,8 +107,8 @@ written_on: 15.12.2026
 <tr><td>CHECK24 Versicherungsvergleich</td><td>Die Gesellschaft ist laut eigener Erstinformation als Versicherungsmakler nach § 34d Abs. 1 GewO tätig und erhält eine Provision, die in der Prämie enthalten ist</td><td>Ein Mitbewerber um denselben Abschluss, kein Verzeichnis für Ihr Büro</td></tr>
 </tbody>
 </table>
-<p>Die Zahlen zur Quellenwahl der KI sprechen dafür, die eigene Website vor jedes Portal zu stellen. Laut KI-Empfehlungsstudie 2026 (Oktober 2026) stammten bei Anbieterempfehlungen 61 Prozent der zitierten Quellen in ChatGPT und 51 Prozent in den KI-Antworten von Google von der eigenen Website der Anbieter. Bewertungsseiten machten laut derselben Studie (Oktober 2026) nur 2 Prozent der Quellen in ChatGPT und 1 Prozent bei Google aus.</p>
-<p>Bewertungen wirken trotzdem, nur auf einem anderen Weg. Sie überzeugen den Kunden, der Ihren Namen schon gefunden hat, und sie stehen in Ihrem Karteneintrag bei Google. Verzeichnisse und Karteneinträge machten laut KI-Empfehlungsstudie 2026 (Oktober 2026) 16 Prozent der Quellen in ChatGPT aus, aber nur 3 Prozent bei Google.</p>
+<p>Die Zahlen zur Quellenwahl der KI sprechen dafür, die eigene Website vor jedes Portal zu stellen.</p>
+<p>Bewertungen wirken trotzdem, nur auf einem anderen Weg. Sie überzeugen den Kunden, der Ihren Namen schon gefunden hat, und sie stehen in Ihrem Karteneintrag bei Google.</p>
 <p>Bei der Bitte um Bewertungen gelten Googles eigene Regeln. In der Richtlinie zu verbotenen Inhalten im Unternehmensprofil (Stand Dezember 2026) untersagt Google Rabatte oder Geschenke als Gegenleistung für Rezensionen. Ebenso verboten ist es, „Kundinnen und Kunden gezielt um positive Rezensionen zu bitten“. Erlaubt ist, jeden Kunden nach einer abgeschlossenen Beratung um eine ehrliche Bewertung zu bitten. Wie Sie das im Alltag einbauen, beschreibt der Artikel <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen</a>.</p>
 
 <h2>Was muss auf meiner Website stehen, damit Google und ChatGPT sie als Quelle nutzen?</h2>
@@ -120,7 +121,7 @@ written_on: 15.12.2026
 <li><strong>Eine Seite „So arbeiten wir“</strong>, die erklärt, wie ein Termin abläuft und wie Sie vergütet werden, in einfachen Worten.</li>
 <li><strong>Eine Kontaktseite</strong> mit vollständiger Adresse, Telefonnummer und Öffnungszeiten, genau wie im Google-Unternehmensprofil.</li>
 </ul>
-<p>Die Adresse verdient besondere Aufmerksamkeit. Laut KI-Empfehlungsstudie 2026 (Oktober 2026) baute ChatGPT Anbieterempfehlungen aus Karteneinträgen in der Nähe des Fragenden, und alle 17 Agenturen, die in solchen kartenbasierten Antworten genannt wurden, zeigten eine vollständige Straßenadresse in der jeweiligen Stadt. Die Studie hat Agenturen untersucht und keine Makler, ob es bei Maklern genauso ist, zeigt sie also nicht. Wer Kunden im Büro empfängt, sollte die Adresse trotzdem überall vollständig und gleichlautend angeben.</p>
+<p>Die Adresse verdient besondere Aufmerksamkeit. Wer Kunden im Büro empfängt, sollte die Adresse trotzdem überall vollständig und gleichlautend angeben.</p>
 <p>Der Unterschied zwischen <a href="/glossar/seo">SEO</a> und <a href="/glossar/geo">GEO</a> ist für Makler und Berater kleiner, als die beiden Begriffe vermuten lassen. SEO sorgt dafür, dass Google Ihre Seiten findet und gut einordnet. GEO sorgt dafür, dass KI-Systeme Ihre Seiten als Quelle verwenden. Beides beginnt mit denselben klaren Leistungsseiten. Eine ausführliche Gegenüberstellung finden Sie im Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Wenn Ihre Website zwar besucht wird, aber kaum Anfragen bringt, kann es am Weg zum Termin liegen: Der Kunde findet keine Möglichkeit, direkt einen Termin zu buchen, oder er versteht nicht, was das erste Gespräch kostet. Typische Ursachen und Lösungen beschreibt der Artikel <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a>.</p>
 
@@ -169,7 +170,7 @@ written_on: 15.12.2026
 
 ---SOURCES---
 <ul>
-<li>KI-Empfehlungsstudie 2026, Mango Studio, /studien/ki-empfehlungsstudie-2026 (Daten vom 15. und 20.10.2026)</li>
+
 <li>§ 34d GewO, Gewerbeordnung, Bundesministerium der Justiz, https://www.gesetze-im-internet.de/gewo/__34d.html, geprüft am 15.12.2026</li>
 <li>§ 34f GewO, Gewerbeordnung, https://www.gesetze-im-internet.de/gewo/__34f.html, geprüft am 15.12.2026</li>
 <li>§ 11a GewO, Vermittlerregister, https://www.gesetze-im-internet.de/gewo/__11a.html, geprüft am 15.12.2026</li>
@@ -193,22 +194,16 @@ written_on: 15.12.2026
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7, https://www.gesetze-im-internet.de/uwg_2004/__7.html, geprüft am 15.12.2026</li>
 <li>Gesetz gegen den unlauteren Wettbewerb (UWG), § 7a, https://www.gesetze-im-internet.de/uwg_2004/__7a.html, geprüft am 15.12.2026</li>
 </ul>
-
 ---FAQ---
 Q: Muss die Erstinformation auf meiner Website stehen?
 A: Die VersVermV verlangt die Angaben „beim ersten Geschäftskontakt“, nicht ausdrücklich auf der Website. Eine Website genügt nach § 16 Abs. 2 VersVermV nur, wenn der Kunde zugestimmt hat und die Fundstelle elektronisch mitgeteilt bekommen hat. Eine eigene Seite mit der Erstinformation ist trotzdem sinnvoll, weil Kunden dort Ihren Status prüfen.
-
 Q: Kann ich mich auf Vergleichsportalen als Makler eintragen?
 A: Manche Versicherungsvergleiche arbeiten selbst als Makler. CHECK24 nennt sich in seiner Erstinformation (Stand Oktober 2026) Versicherungsmakler nach § 34d Abs. 1 GewO. Für Ihre Sichtbarkeit sind deshalb Bewertungsportale und Ihr Google-Unternehmensprofil der passendere Ort.
-
 Q: Darf ich Neukunden einen Gutschein für den Abschluss einer Versicherung schenken?
 A: Nur in engen Grenzen. Nach § 48b VAG dürfen Versicherungsvermittler keine Sondervergütungen wie Rabatte oder Geschenke gewähren, ausgenommen sind kleine Zuwendungen bis 15 Euro pro Vertrag und Kalenderjahr. Erlaubt sind außerdem Vorteile, die dauerhaft die Leistung des vermittelten Vertrags erhöhen oder seine Prämie senken.
-
 Q: Darf ich Kunden für eine Google-Bewertung etwas schenken?
 A: Nein. Google untersagt in seiner Richtlinie zu verbotenen Inhalten (Stand Dezember 2026) Rabatte oder Geschenke als Gegenleistung für Rezensionen. Bewertungen, die so entstanden sind, entfernt Google.
-
 Q: Hilft der Eintrag im Vermittlerregister bei Google?
 A: Das Register ist ein Prüfwerkzeug, und seine Daten dürfen laut vermittlerregister.info nicht für Werbung genutzt werden. Es bringt Ihnen keine neuen Kunden, schafft aber Vertrauen, wenn Kunden Ihre Nummer dort bestätigt finden.
-
 Q: Brauche ich als Finanzberater ohne Büro ein Google-Profil?
 A: Wenn Sie Kunden persönlich betreuen und während Ihrer Zeiten erreichbar sind, ist ein Profil mit Einzugsgebiet möglich. Die Adresse blenden Sie laut Google aus, wenn Kunden Sie nicht vor Ort besuchen. Ein Angestellter einer Bank oder eines Vertriebs darf laut Google kein eigenes Profil anlegen.

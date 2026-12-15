@@ -1,153 +1,140 @@
 ---
-// Native header and menus. Paper background, three mega menus, a full-screen phone menu.
+// Site header: five menu items, three menus, one button. The phone menu is a full-screen panel.
 import wordmark from '../partials/wordmark.svg?raw';
-import { getArticles, getCategories } from '../lib/articles.js';
-const mods = import.meta.glob('../../content/branchen/*.json', { eager: true });
-const order = ['immobilienmakler', 'aerzte-und-praxen', 'handwerk-und-werkstaetten', 'steuerberater-und-kanzleien', 'gastronomie-und-hotels', 'fitness-und-pilatesstudios', 'online-shops-und-marken', 'logistik-und-b2b-dienstleister', 'versicherungs-und-finanzberater', 'bands-kuenstler-und-events'];
-const names = { 'aerzte-und-praxen': 'Ärzte und Praxen', 'fitness-und-pilatesstudios': 'Fitness- und Pilatesstudios' };
-const branchen = order.map((slug) => {
-  const d = Object.values(mods).map((m) => m.default).find((x) => x.slug === slug);
-  return { slug, name: names[slug] || d.crumb };
-});
-const articles = getArticles();
-const cats = getCategories().map((c) => ({ ...c, n: articles.filter((a) => a.categorySlug === c.slug).length }));
-const latest = ['chatgpt-google-unterschiedliche-empfehlungen', 'welche-quellen-nutzt-chatgpt', 'bei-chatgpt-gefunden-werden'].map((s) => articles.find((a) => a.slug === s)).filter(Boolean);
-const core = [
-  ['/sichtbarkeits-analyse', '01', 'Sichtbarkeits-Analyse', 'Wer statt Ihnen genannt wird, und warum.', 'ab 990 €'],
-  ['/umsetzung', '02', 'Umsetzung', 'Website und Google-Profil auf den Stand, nach dem ausgewählt wird.', 'ab 1.900 €'],
-  ['/monatliche-betreuung', '03', 'Monatliche Betreuung', 'Jeden Monat neu gemessen, mit Datum.', 'ab 690 € / Monat'],
-];
-const extra = [
-  ['/websites', '', 'Websites', 'Neu gebaut oder überarbeitet, für Suche und Anfragen.', 'ab 3.500 €'],
-  ['/google-ads', '', 'Google Ads', 'Anzeigen, gemessen an Anrufen und Anfragen.', 'ab 490 € / Monat'],
-  ['/ki-automatisierung', '', 'KI-Automatisierung', 'Radare und Abläufe, die Büroarbeit abnehmen.', 'Festpreis vor dem Start'],
-];
+import { serviceGroups, industries, insightLinks } from '../data/nav.js';
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
-const isIn = (list) => list.some((p) => path === p || path.startsWith(p + '/'));
-const cur = {
-  leistungen: isIn(['/leistungen', '/sichtbarkeits-analyse', '/umsetzung', '/monatliche-betreuung', '/websites', '/google-ads', '/ki-automatisierung', '/so-arbeiten-wir']),
-  ergebnisse: isIn(['/ergebnisse']),
-  branchen: isIn(['/branchen', ...order.map((s) => '/' + s)]),
-  preise: isIn(['/preise']),
-  wissen: isIn(['/wissen', '/glossar', '/kategorie', '/studien']),
-  ueber: isIn(['/ueber-uns', '/team']),
-};
+const home = path === '/' || path.endsWith('/index');
+const at = (p) => path === p || path.startsWith(p + '/');
+const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 ---
-<header class="nx" data-nx>
-  <div class="nx-in">
-    <a class="nx-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
-    <nav class="nx-nav" aria-label="Hauptnavigation">
-      <div class="nx-it"><button type="button" aria-expanded="false" aria-controls="nx-m-l" class:list={[cur.leistungen && 'is-cur']}>Leistungen</button></div>
-      <a href="/ergebnisse" class:list={[cur.ergebnisse && 'is-cur']}>Ergebnisse</a>
-      <div class="nx-it"><button type="button" aria-expanded="false" aria-controls="nx-m-b" class:list={[cur.branchen && 'is-cur']}>Branchen</button></div>
-      <a href="/preise" class:list={[cur.preise && 'is-cur']}>Preise</a>
-      <div class="nx-it"><button type="button" aria-expanded="false" aria-controls="nx-m-w" class:list={[cur.wissen && 'is-cur']}>Wissen</button></div>
-      <a href="/ueber-uns" class:list={[cur.ueber && 'is-cur']}>Über uns</a>
+<header class:list={['hd', home && 'is-home is-over']} data-hd>
+  <div class="hd-in">
+    <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
+    <nav class="hd-nav" aria-label="Hauptmenü">
+      <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen<i aria-hidden="true">▾</i></button>
+      <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen<i aria-hidden="true">▾</i></button>
+      <a class:list={['hd-i', at('/ergebnisse') && 'is-on']} href="/ergebnisse">Kundenergebnisse</a>
+      <span class="hd-rel">
+        <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true">▾</i></button>
+        <div class="hd-drop" id="hd-m-i" hidden>
+          {insightLinks.map(([n, u]) => <a href={u}>{n}</a>)}
+        </div>
+      </span>
+      <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
     </nav>
-    <div class="nx-act">
-      <a class="nx-book" href="/kontakt">Gespräch buchen<i aria-hidden="true">→</i></a>
-      <button class="nx-mt" type="button" aria-expanded="false" aria-controls="nx-mm"><span data-o>Menü</span><span data-c>Schließen</span><i aria-hidden="true"></i></button>
-    </div>
+    <a class="hd-book" href="/kontakt">Gespräch buchen</a>
+    <button type="button" class="hd-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hd-mm" data-hd-burger><i></i><i></i></button>
   </div>
 
-  <div class="nx-mega" id="nx-m-l" hidden>
-    <div class="nx-mg">
-      <div><p class="nx-cap">Die Mango-Methode</p>{core.map(([href, n, name, desc, price]) => <a class="nx-row" href={href}>{n && <i>{n}</i>}<span><b>{name}</b><em>{desc}</em></span><small>{price}</small></a>)}</div>
-      <div><p class="nx-cap">Erweiterungen</p>{extra.map(([href, n, name, desc, price]) => <a class="nx-row" href={href}>{n && <i>{n}</i>}<span><b>{name}</b><em>{desc}</em></span><small>{price}</small></a>)}</div>
-      <div><p class="nx-cap">Aktuelles Ergebnis</p>
-        <a class="nx-res" href="/ergebnisse/immobilien-klose">
-          <img src="/m/klose-ki-modus-frage.webp" alt="Frage im KI-Modus von Google: Bester Makler in Bielefeld für Gewerbeimmobilien" width="805" height="114" loading="lazy" />
-          <img src="/m/klose-ki-modus-nennung.webp" alt="Erstes genanntes Büro: immobilien-klose, Immobilienmakler Bielefeld" width="778" height="100" loading="lazy" />
-          <small>Google KI-Modus · 10.12.2026</small>
-          <span><mark>Immobilien Klose</mark> an erster Stelle bei dieser Frage.</span>
-          <u>Zur Fallstudie</u>
-        </a>
+  <div class="hd-mega" id="hd-m-l" hidden>
+    <div class="hd-mg">
+      {serviceGroups.map((g) => (
+        <div class="hd-col">
+          <p class="hd-k">{g.h}</p>
+          {g.items.map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}
+        </div>
+      ))}
+      <div class="hd-feat">
+        <p class="hd-feat-h">Wen empfiehlt ChatGPT statt Ihnen?</p>
+        <p>Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.</p>
+        <a class="b b-white" href="/kostenloser-check">Kostenlos prüfen</a>
       </div>
     </div>
-    <div class="nx-foot"><a href="/leistungen">Alle Leistungen</a><a href="/preise">Alle Preise</a></div>
   </div>
 
-  <div class="nx-mega" id="nx-m-b" hidden>
-    <div class="nx-mg">
-      <div class="nx-two"><p class="nx-cap">Branchen</p><ul>{branchen.map((b) => <li><a href={`/${b.slug}`}>{b.name}</a></li>)}</ul></div>
-      <div><p class="nx-cap">Ihre Branche fehlt?</p>
-        <p class="nx-txt">Wir testen jede Branche im kostenlosen Check, mit den Fragen aus Ihrer Stadt.</p>
-        <a class="nx-lnk" href="/kostenloser-check">Kostenlos prüfen</a>
+  <div class="hd-mega" id="hd-m-b" hidden>
+    <div class="hd-mg is-b">
+      <div class="hd-tiles">
+        {industries.map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}
+      </div>
+      <div class="hd-feat is-ink">
+        <p class="hd-feat-h">Ihre Branche ist nicht dabei?</p>
+        <p>Wir bauen für jedes Unternehmen, das wachsen will. Erzählen Sie uns, was Sie brauchen.</p>
+        <a class="b b-ember" href="/kontakt">Gespräch buchen</a>
       </div>
     </div>
-    <div class="nx-foot"><a href="/branchen">Alle Branchen</a></div>
   </div>
 
-  <div class="nx-mega" id="nx-m-w" hidden>
-    <div class="nx-mg">
-      <div><p class="nx-cap">Themen</p><ul class="nx-cats">{cats.map((c) => <li><a href={`/kategorie/${c.slug}`}>{c.name}<small>{String(c.n).padStart(2, '0')}</small></a></li>)}</ul></div>
-      <div><p class="nx-cap">Neu</p>{latest.map((a) => <a class="nx-art" href={`/wissen/${a.slug}`}><b>{a.name}</b><small>Stand {a.writtenOn}</small></a>)}</div>
-      <div><p class="nx-cap">Studie</p>
-        <a class="nx-study" href="/studien/ki-empfehlungsstudie-2026">
-          <span class="nx-bars" aria-hidden="true"><i style="width:61%"></i><i style="width:16%"></i><i style="width:6%"></i><i style="width:4%"></i></span>
-          <span>KI-Empfehlungsstudie 2026, 932 ausgewertete Antworten</span>
-          <u>Studie lesen</u>
-        </a>
-      </div>
+  <div class="hd-mm" id="hd-mm" hidden>
+    <div class="hd-mm-top">
+      <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
+      <button type="button" class="hd-x" aria-label="Menü schließen" data-hd-burger>×</button>
     </div>
-    <div class="nx-foot"><a href="/wissen">Alle Artikel</a><a href="/glossar">Glossar</a></div>
-  </div>
-
-  <div class="nx-mm" id="nx-mm" hidden>
-    <nav aria-label="Hauptnavigation">
-      <details><summary>Leistungen</summary><div>{[...core, ...extra].map(([href, , name, , price]) => <a href={href}>{name}<small>{price}</small></a>)}<a href="/leistungen">Alle Leistungen</a></div></details>
-      <a href="/ergebnisse">Ergebnisse</a>
-      <details><summary>Branchen</summary><div>{branchen.map((b) => <a href={`/${b.slug}`}>{b.name}</a>)}<a href="/branchen">Alle Branchen</a></div></details>
-      <a href="/preise">Preise</a>
-      <details><summary>Wissen</summary><div>{cats.map((c) => <a href={`/kategorie/${c.slug}`}>{c.name}<small>{String(c.n).padStart(2, '0')}</small></a>)}<a href="/wissen">Alle Artikel</a><a href="/studien/ki-empfehlungsstudie-2026">KI-Empfehlungsstudie 2026</a><a href="/glossar">Glossar</a></div></details>
-      <a href="/ueber-uns">Über uns</a>
-    </nav>
-    <div class="nx-mm-b">
-      <a class="btn" href="/kostenloser-check">Kostenlos prüfen</a>
-      <a class="btn is-line" href="/kontakt">Gespräch buchen</a>
-      <p><a href="tel:+4915783923929">+49 1578 3923929</a> · <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a></p>
+    <div class="hd-mm-list">
+      <details>
+        <summary>Branchen<i aria-hidden="true"></i></summary>
+        <div>{industries.map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/branchen">Alle 10 Branchen →</a></div>
+      </details>
+      <details>
+        <summary>Leistungen<i aria-hidden="true"></i></summary>
+        <div>{serviceGroups.flatMap((g) => g.items).map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/leistungen">Alle Leistungen →</a></div>
+      </details>
+      <a class="hd-mm-a" href="/ergebnisse">Kundenergebnisse<i aria-hidden="true">→</i></a>
+      <details>
+        <summary>Insights<i aria-hidden="true"></i></summary>
+        <div>{insightLinks.map(([n, u]) => <a href={u}>{n}</a>)}</div>
+      </details>
+      <a class="hd-mm-a" href="/ueber-uns">Über uns<i aria-hidden="true">→</i></a>
+    </div>
+    <div class="hd-mm-end">
+      <a class="b b-ember" href="/kontakt">Gespräch buchen</a>
+      <a class="b b-white" href="/kostenloser-check">Kostenlos prüfen</a>
+      <p>Lieber schreiben? <a href="https://wa.me/4915783923929">WhatsApp an +49 1578 3923929</a></p>
     </div>
   </div>
 </header>
-<div class="nx-bar" data-nx-bar><span>Wen nennt ChatGPT statt Ihnen?</span><a href="/kostenloser-check">Prüfen</a></div>
 <script is:inline>
-(function () {
-  var h = document.querySelector('[data-nx]'); if (!h) return;
-  var onS = function () { h.classList.toggle('is-s', (window.scrollY || 0) > 8); };
-  onS(); window.addEventListener('scroll', onS, { passive: true });
-  var btns = [].slice.call(h.querySelectorAll('.nx-it > button')), timer;
-  var panel = function (b) { return document.getElementById(b.getAttribute('aria-controls')); };
-  var set = function (b, o) { b.setAttribute('aria-expanded', o ? 'true' : 'false'); panel(b).hidden = !o; };
-  var closeAll = function (x) { btns.forEach(function (b) { if (b !== x) set(b, false); }); };
-  var hover = matchMedia('(hover: hover) and (min-width: 1001px)');
-  btns.forEach(function (b) {
-    b.addEventListener('click', function () { var o = b.getAttribute('aria-expanded') !== 'true'; closeAll(b); set(b, o); });
-    b.parentNode.addEventListener('mouseenter', function () { if (!hover.matches) return; clearTimeout(timer); timer = setTimeout(function () { closeAll(b); set(b, true); }, 120); });
-  });
-  h.addEventListener('mouseleave', function () { if (!hover.matches) return; clearTimeout(timer); timer = setTimeout(function () { closeAll(); }, 160); });
-  h.addEventListener('mouseenter', function () { clearTimeout(timer); });
-  [].forEach.call(h.querySelectorAll('.nx-nav > a'), function (a) { a.addEventListener('mouseenter', function () { if (hover.matches) { clearTimeout(timer); closeAll(); } }); });
-  document.addEventListener('click', function (e) { if (!h.contains(e.target)) closeAll(); });
-  var mt = h.querySelector('.nx-mt'), mm = document.getElementById('nx-mm');
-  var setMM = function (o) { mt.setAttribute('aria-expanded', o ? 'true' : 'false'); mm.hidden = !o; h.classList.toggle('is-mm', o); document.documentElement.style.overflow = o ? 'hidden' : ''; };
-  mt.addEventListener('click', function () { setMM(mt.getAttribute('aria-expanded') !== 'true'); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Escape') return;
-    var open = btns.filter(function (b) { return b.getAttribute('aria-expanded') === 'true'; })[0];
-    if (open) { set(open, false); open.focus(); } else if (!mm.hidden) { setMM(false); mt.focus(); }
-  });
-  // On pages whose first screen has its own check form, the header button waits until that form is out of view.
-  // Phone bar: shown once the page's own check form is out of view, hidden while the closing band is on screen.
-  document.addEventListener('DOMContentLoaded', function () {
-    var bar = document.querySelector('[data-nx-bar]'); if (!bar || !('IntersectionObserver' in window)) return;
-    if (/kostenloser-check|kontakt/.test(location.pathname)) return;
-    var f = document.querySelector('.hx-f'), ct = document.querySelector('.ct'), fIn = !!f, cIn = false;
-    var upd = function () { bar.classList.toggle('is-on', !fIn && !cIn && (f || (window.scrollY || 0) > 400)); };
-    if (f) new IntersectionObserver(function (e) { fIn = e[0].isIntersecting; upd(); }).observe(f);
-    if (ct) new IntersectionObserver(function (e) { cIn = e[0].isIntersecting; upd(); }).observe(ct);
-    if (!f) window.addEventListener('scroll', upd, { passive: true });
-    if (f) bar.querySelector('a').addEventListener('click', function (e) { e.preventDefault(); f.scrollIntoView({ behavior: 'smooth', block: 'center' }); f.querySelector('input').focus({ preventScroll: true }); });
-  });
-})();
+  (function () {
+    var h = document.querySelector('[data-hd]'); if (!h) return;
+    var open = null, timer;
+    var btn = function (id) { return h.querySelector('[data-hd-open="' + id + '"]'); };
+    var hide = function () {
+      if (!open) return; document.getElementById(open).hidden = true; btn(open).setAttribute('aria-expanded', 'false'); open = null; h.classList.remove('is-open');
+    };
+    var show = function (id) {
+      clearTimeout(timer); if (open === id) return; hide();
+      var m = document.getElementById(id); if (!m) return;
+      m.hidden = false; btn(id).setAttribute('aria-expanded', 'true'); open = id; h.classList.add('is-open');
+    };
+    var later = function () { clearTimeout(timer); timer = setTimeout(hide, 180); };
+    var fine = window.matchMedia('(hover: hover) and (min-width: 1024px)');
+    [].forEach.call(h.querySelectorAll('[data-hd-open]'), function (b) {
+      var id = b.getAttribute('data-hd-open'), m = document.getElementById(id);
+      b.addEventListener('click', function () { open === id ? hide() : show(id); });
+      b.addEventListener('mouseenter', function () { if (fine.matches) show(id); });
+      b.addEventListener('mouseleave', function () { if (fine.matches) later(); });
+      m.addEventListener('mouseenter', function () { clearTimeout(timer); });
+      m.addEventListener('mouseleave', function () { if (fine.matches) later(); });
+    });
+    var panel = document.getElementById('hd-mm');
+    var mm = function (on) {
+      panel.hidden = !on; document.documentElement.classList.toggle('hd-lock', on);
+      [].forEach.call(h.querySelectorAll('[data-hd-burger]'), function (b) { b.setAttribute('aria-expanded', on ? 'true' : 'false'); });
+    };
+    [].forEach.call(h.querySelectorAll('[data-hd-burger]'), function (b) { b.addEventListener('click', function () { mm(panel.hidden); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { hide(); mm(false); } });
+    document.addEventListener('click', function (e) { if (open && !h.contains(e.target)) hide(); });
+    // "Gespräch buchen" opens the booking calendar on top of the page. Calendly loads only on that click.
+    var CAL = 'https://calendly.com/peer-mangostudio/kostenlose-erstberatung', calS = null;
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href$="/kontakt"]');
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey || !/Gespräch (mit Peer )?buchen\s*$/.test(a.textContent)) return;
+      if (/\/kontakt$/.test(location.pathname.replace(/\.html$/, ''))) return;
+      e.preventDefault(); mm(false);
+      var go = function () { window.Calendly.initPopupWidget({ url: CAL }); };
+      if (window.Calendly) return go();
+      if (calS) return;
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://assets.calendly.com/assets/external/widget.css'; document.head.appendChild(l);
+      calS = document.createElement('script'); calS.src = 'https://assets.calendly.com/assets/external/widget.js'; calS.async = true;
+      calS.onload = go; calS.onerror = function () { location.href = a.href; }; document.head.appendChild(calS);
+    });
+    // On the homepage the header is dark while it sits over the hero.
+    var watch = function () {
+      var hero = document.querySelector('[data-hero]');
+      if (hero && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { h.classList.toggle('is-over', es[0].isIntersecting); }, { rootMargin: '-76px 0px 0px 0px' }).observe(hero);
+      } else { h.classList.remove('is-over'); }
+    };
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', watch) : watch();
+  })();
 </script>
-<script is:inline src="/js/ms-header.js" defer></script>

@@ -1,49 +1,45 @@
 ---
-// All case studies.
-import fs from 'node:fs';
-import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-const dir = path.resolve('content/ergebnisse');
-const order = ['immobilien-klose', 'Immobilien Klose · hanseherz-immobilien', 'fischer-geserich', 'daniel-schuetz', 'autorenexpress', 'your-web-team', 'juan-valdez-nz', 'michaelshof-sammatz'];
-const all = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))).sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
-const rows = [
-  ['immobilien-klose', 'Immobilien Klose · Google KI-Modus · 10.12.2026', 'Gewerbemakler in Bielefeld, im KI-Modus von Google zuerst genannt', 'Bei „Bester Makler in Bielefeld für Gewerbeimmobilien“ an erster Stelle.', '1.'],
-  ['hanseherz-immobilien', 'HanseHerz Immobilien · Website · Hamburg', 'Ein Hamburger Maklerbüro mit einer Seite für jeden seiner Stadtteile', 'Website überarbeitet und um Seiten für 30 Stadtteile erweitert. Die erste Messung folgt.'],
-  ['fischer-geserich', 'Fischer & Geserich · 12 Wochen Sichtbarkeit · Berlin', 'Ein Berliner Maklerbüro, dessen Bezirksseiten Google nicht fand', '16 fertige Bezirksseiten waren für Google unsichtbar. Wir verlinken sie, die erste Messung folgt Anfang 2027.'],
-  ['daniel-schuetz', 'Daniel Schütz · Bürgermeisterwahl · Elbtalaue', 'Ein Kandidat, über den KI-Assistenten jetzt das Richtige sagen', 'Kampagnen-Website mit sieben Seiten, gebaut für Wähler und für KI-Assistenten.'],
-  ['autorenexpress', 'Autorenexpress · Ausgangslage · 9 von 120 Antworten', 'Ein Geschenk-Abo, das die KI bei Geschenkfragen nie nannte', 'Vor unserer Arbeit nannten ChatGPT, Perplexity, Claude und Google das Unternehmen in 9 von 120 Antworten, bei Geschenkfragen in keiner.'],
-  ['your-web-team', 'Your Web Team · Aufrufe auf Instagram im Juni 2026 · im Februar 930', 'Eine Webdesign-Agentur holt sich unseren Rat für ihre eigenen Kunden', 'Videos mit getesteten Varianten für den Kanal der Agentur.', '40.000+'],
-  ['juan-valdez-nz', 'Juan Valdez NZ · Kampagnen und SEO · Neuseeland', 'Saisonale Kampagnen und ein technisches SEO-Fundament für einen Online-Kaffeeshop', 'Newsletter zu jeder Saison und die technische Grundlage für die Suche.'],
-  ['michaelshof-sammatz', 'Michaelshof Sammatz · Audit · Wendland', 'Ein technisches Audit für eine Organisation mit 300 Menschen', '25 technische Probleme, nach Wichtigkeit sortiert, mit Plan für die Behebung.'],
-].map(([slug, mono, h, t, big]) => ({ slug, mono, h, t, big, d: all.find((x) => x.slug === slug) }));
-const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Ergebnisse von Mango Studio', hasPart: all.map((d) => ({ '@type': 'Article', headline: d.h1, url: `https://mangostudio.ai/ergebnisse/${d.slug}` })) }];
+import LogoRow from '../components/LogoRow.astro';
+import ResultCard from '../components/ResultCard.astro';
+import { cases, byslug } from '../data/cases.js';
+const tags = ['KI und Software', 'Websites', 'Sichtbarkeit', 'Marketing'];
+const quotes = ['immobilien-klose', 'fischer-geserich'].map((s) => byslug[s].quote);
+const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: `${c.client}: ${c.built}`, url: `https://mangostudio.ai${c.href}` })) }];
 ---
-<Base title="Ergebnisse: Kundenprojekte mit Zahlen | Mango Studio" description="Acht Kundenprojekte von Mango Studio mit Ausgangslage, Arbeit und Ergebnis: von der ersten Nennung im KI-Modus von Google bis zu 30 neuen Stadtteilseiten." schema={schema}>
-  <section class="sp-hero is-flat er-hero" aria-labelledby="h1">
-    <div class="m28-w">
-      <p class="sp-bc"><a href="/">Start</a> / Ergebnisse</p>
-      <h1 id="h1">Ergebnisse</h1>
-      <p class="sp-in">Acht Kundenprojekte, jedes mit Ausgangslage, unserer Arbeit und dem Stand heute. Jede Angabe hat ein Datum.</p>
+<Base title="Kundenergebnisse: Was wir gebaut haben | Mango Studio" description="Software, Automatisierungen, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien. Hier sehen Sie, was wir gebaut haben und was es gebracht hat." schema={schema}>
+  <section class="ph is-c" aria-labelledby="h1">
+    <div class="wx">
+      <p class="eyebrow">Kundenergebnisse</p>
+      <h1 id="h1">Was wir für unsere Kunden <em>gebaut</em> haben.</h1>
+      <p class="ph-l">Software, Automatisierungen, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien. Hier sehen Sie, was wir gebaut haben und was es gebracht hat.</p>
     </div>
   </section>
-  <section class="m28 er-sec">
-    <div class="m28-w">
-      <ul class="er">
-        {rows.map((r) => (
-          <li><a href={`/ergebnisse/${r.slug}`}>
-            <div>
-              <p class="dm-cap">{r.mono}</p>
-              {r.big && <b>{r.big}</b>}
-              <h2>{r.h}</h2>
-              <p>{r.t}</p>
-              <span class="tlink">Zur Fallstudie</span>
-            </div>
-            <img src={r.d.cover} alt={r.d.coverAlt} loading="lazy" />
-          </a></li>
-        ))}
-      </ul>
+  <LogoRow centre n={10} label="Unternehmen in sieben Ländern arbeiten mit uns" />
+  <section class="sx" style="padding-top:0" aria-label="Alle Kundenergebnisse">
+    <div class="wx">
+      <div class="pl is-c" role="group" aria-label="Ergebnisse filtern" data-filter>
+        <button type="button" aria-pressed="true" data-t="">Alle</button>
+        {tags.map((t) => <button type="button" aria-pressed="false" data-t={t}>{t}</button>)}
+      </div>
+      <ul class="rc" data-grid>{cases.map((c) => <li data-tags={c.tags.join('|')}><ResultCard c={c} /></li>)}</ul>
     </div>
   </section>
-  <Cta />
+  <section class="sx is-tight" style="padding-top:0" aria-label="Kundenstimmen">
+    <div class="wx">
+      {quotes.map(([t, n, r]) => <figure class="qs" style="margin:0"><blockquote>„{t}“</blockquote><p><b>{n}</b>, {r}</p></figure>)}
+    </div>
+  </section>
+  <Cta h="Was sollen wir für Sie <em>bauen</em>?" />
+  <script is:inline>
+    (function () {
+      var f = document.querySelector('[data-filter]'), g = document.querySelector('[data-grid]'); if (!f || !g) return;
+      f.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return; var t = b.getAttribute('data-t');
+        [].forEach.call(f.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        [].forEach.call(g.children, function (li) { li.hidden = !!t && li.getAttribute('data-tags').split('|').indexOf(t) < 0; });
+      });
+    })();
+  </script>
 </Base>
