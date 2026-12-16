@@ -4,7 +4,7 @@ import { chipUrl } from '../data/cases.js';
 const { c, link = true } = Astro.props;
 const Tag = link && c.href ? 'a' : 'div';
 ---
-<Tag class="rk" href={link && c.href ? c.href : undefined} data-tags={(c.tags || []).join('|')}>
+<Tag class:list={['rk', c.own && 'is-own']} href={link && c.href ? c.href : undefined} data-tags={(c.tags || []).join('|')}>
   <div class:list={['rk-v', 'is-' + c.panel, c.photo && 'has-ph']} style={c.photo ? `background-image:linear-gradient(180deg,rgba(18,18,18,.10),rgba(18,18,18,.45)),url(${c.photo})` : undefined} aria-hidden="true">
     <div class="uc is-s">
       <p class="uc-h"><b>{c.ui.t}</b><span>{c.ui.b}</span></p>

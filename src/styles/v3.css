@@ -731,3 +731,4 @@ h3 { font-weight: 500; }
 .rk { border: 0; }
 .pk { padding: 80px 24px; }
 .hs ~ .lg { padding-top: 72px; }
+.rk.is-own { border: 1px solid var(--line); } .rk.is-own .rk-t { padding: 28px 32px; } .rk.is-own .rk-g { display: block; padding-top: 10px; }
