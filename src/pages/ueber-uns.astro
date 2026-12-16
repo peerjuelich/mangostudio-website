@@ -80,7 +80,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
         {build.map((c) => (
           <li>
             <h3>{c.h}</h3>
-            <p>{c.p}</p>
             <ul>{c.chips.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
           </li>
         ))}

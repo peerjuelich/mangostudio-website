@@ -57,18 +57,42 @@ const faq = [
   ['Gehört mir die Software, die Sie bauen?', 'Ja. Was wir für Sie bauen, gehört Ihnen. Sie bekommen den Zugang zu allen Systemen und können jederzeit selbst entscheiden, wer daran weiterarbeitet.'],
   ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie zahlen für ein Ergebnis, nicht für Stunden. Sie kennen den Preis vor dem Start, und braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen. Außerdem sprechen Sie mit den Menschen, die Ihr Projekt bauen.'],
 ];
+const slides = [
+  { k: 'KI und Software', h: 'Software, die genau zu Ihrem Betrieb passt.', img: 'hero-1' },
+  { k: 'Automatisierung', h: 'Anfragen, Termine und Rechnungen laufen von selbst.', img: 'hero-2' },
+  { k: 'Wachstum und Sichtbarkeit', h: 'Kunden finden Sie bei Google und in ChatGPT.', img: 'hero-3' },
+  { k: 'KI-Sicherheit', h: 'KI einführen, ohne Ihre Daten zu riskieren.', img: 'hero-4' },
+];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
 <Base title="Mango Studio: KI-Software, Automatisierung und Marketing für Unternehmen" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
 
-  <section class="hr" data-hero aria-labelledby="h1">
-    <div class="hr-art is-img" aria-hidden="true"><img src="/m/hero-turm.webp" alt="" fetchpriority="high" /></div>
-    <div class="hr-in">
-      <h1 id="h1">Wir bauen, womit Ihr Unternehmen <em>wächst.</em></h1>
-      <p>KI-Software, Automatisierungen, Websites und Werbung aus einer Hand.</p>
-      <a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a>
-    </div>
+  <section class="hs" data-hero data-hs aria-label="Leistungen von Mango Studio">
+    {slides.map((x, i) => (
+      <div class:list={['hs-s', i === 0 && 'is-on']} data-hs-s aria-hidden={i === 0 ? undefined : 'true'}>
+        <div class="hs-bg" style={`background-image:url(/m/${x.img}.webp)`}></div>
+        <div class="wx hs-in">
+          <p class="hs-k">{x.k}</p>
+          {i === 0 ? <h1 class="hs-h" id="h1">{x.h}</h1> : <p class="hs-h">{x.h}</p>}
+          <a class="b b-white b-lg" href="/kontakt">Gespräch buchen</a>
+        </div>
+      </div>
+    ))}
+    <div class="hs-tabs"><div class="wx">
+      {slides.map((x, i) => <button type="button" class:list={[i === 0 && 'is-on']} data-hs-t aria-label={x.k}><i></i><span>{x.k}</span></button>)}
+    </div></div>
   </section>
+  <script is:inline>
+  (function () {
+    var r = document.querySelector('[data-hs]'); if (!r) return;
+    var s = r.querySelectorAll('[data-hs-s]'), t = r.querySelectorAll('[data-hs-t]'), n = 0, timer;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function go(i) { n = (i + s.length) % s.length; s.forEach(function (e, k) { e.classList.toggle('is-on', k === n); if (k === n) e.removeAttribute('aria-hidden'); else e.setAttribute('aria-hidden', 'true'); }); t.forEach(function (e, k) { e.classList.remove('is-on'); void e.offsetWidth; e.classList.toggle('is-on', k === n); }); }
+    function play() { clearInterval(timer); if (!still) timer = setInterval(function () { go(n + 1); }, 7000); }
+    t.forEach(function (e, k) { e.addEventListener('click', function () { go(k); play(); }); });
+    play();
+  })();
+  </script>
 
 
   <section class="lg" aria-label="Kunden">
@@ -84,14 +108,12 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <section class="sx" id="leistungen" aria-labelledby="h-b">
     <div class="wx">
       <div class="hrow">
-        <h2 class="h2" id="h-b">Unsere vier Leistungsbereiche</h2>
-        <p class="lead">Alles, was wir für Unternehmen bauen, gehört zu einem dieser vier Bereiche. Für alle haben Sie einen Ansprechpartner.</p>
+        <h2 class="h2" id="h-b">Leistungen</h2>
       </div>
       <ul class="a4">
         {build.map((c) => (
           <li>
             <h3>{c.h}</h3>
-            <p>{c.p}</p>
             <ul>{c.chips.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
           </li>
         ))}
@@ -103,7 +125,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <section class="pk-s" aria-labelledby="h-p">
     <div class="pk">
       <h2 class="h2" id="h-p">In welcher Branche <em>sind Sie?</em></h2>
-      <p>Wählen Sie Ihre Branche. Sie sehen sofort, was wir für Unternehmen wie Ihres bauen.</p>
       <ul>
         {industries.map(([n, , u]) => <li><a href={u}>{n}</a></li>)}
         <li class="pk-all"><a href="/branchen">Alle 10 Branchen</a></li>
@@ -125,7 +146,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <section class="sx is-tight" id="so-arbeiten-wir" aria-labelledby="h-s">
     <div class="wx">
       <h2 class="h2" id="h-s">So <em>arbeiten</em> wir</h2>
-      <p class="lead is-under">Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen.</p>
       <ol class="sw">
         {steps.map(([h, p], i) => <li><span>0{i + 1}</span><h3>{h}</h3><p>{p}</p></li>)}
       </ol>
