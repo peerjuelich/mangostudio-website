@@ -644,3 +644,11 @@ h3 { font-weight: 500; }
 .vl li, .dk3 li { border: 0; }
 .ab > .ar-body { padding-left: 0; padding-right: 0; }
 .bd-p.is-ember, .bd-p.is-sun { background: var(--stone); }
+
+/* Founders portrait */
+.gp-s { padding: 0 0 88px; }
+.gp { position: relative; margin: 0; height: 640px; overflow: hidden; }
+.gp img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.gp figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 80px 32px 28px; background: linear-gradient(180deg, transparent, rgba(18,18,18,.6)); color: #fff; font-size: 16px; }
+.fd img { object-position: center 15%; }
+@media (max-width: 767px) { .gp { height: 520px; } .gp-s { padding-bottom: 56px; } .gp figcaption { padding: 60px 20px 20px; font-size: 14px; } }
