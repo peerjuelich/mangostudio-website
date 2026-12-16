@@ -65,15 +65,16 @@ const slides = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Mango Studio: KI-Software, Automatisierung und Marketing für Unternehmen" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
+<Base preloadImg="/m/hero-1.webp" title="Mango Studio: KI-Software, Automatisierung und Marketing" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
 
-  <section class="hs" data-hero data-hs aria-label="Leistungen von Mango Studio">
+  <section class="hs" data-hero data-hs aria-labelledby="h1">
+    <h1 class="sr" id="h1">Mango Studio: KI-Software, Automatisierung, Websites und Werbung für Unternehmen</h1>
     {slides.map((x, i) => (
       <div class:list={['hs-s', i === 0 && 'is-on']} data-hs-s aria-hidden={i === 0 ? undefined : 'true'}>
-        <div class="hs-bg" style={`background-image:url(/m/${x.img}.webp)`}></div>
+        <div class="hs-bg" style={i === 0 ? `background-image:url(/m/${x.img}.webp)` : undefined} data-bg={i === 0 ? undefined : `/m/${x.img}.webp`}></div>
         <div class="wx hs-in">
           <p class="hs-k">{x.k}</p>
-          {i === 0 ? <h1 class="hs-h" id="h1">{x.h}</h1> : <p class="hs-h">{x.h}</p>}
+          <p class="hs-h">{x.h}</p>
           <a class="b b-white b-lg" href="/kontakt">Gespräch buchen</a>
         </div>
       </div>
@@ -90,6 +91,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     function go(i) { n = (i + s.length) % s.length; s.forEach(function (e, k) { e.classList.toggle('is-on', k === n); if (k === n) e.removeAttribute('aria-hidden'); else e.setAttribute('aria-hidden', 'true'); }); t.forEach(function (e, k) { e.classList.remove('is-on'); void e.offsetWidth; e.classList.toggle('is-on', k === n); }); }
     function play() { clearInterval(timer); if (!still) timer = setInterval(function () { go(n + 1); }, 7000); }
     t.forEach(function (e, k) { e.addEventListener('click', function () { go(k); play(); }); });
+    window.addEventListener('load', function () { r.querySelectorAll('[data-bg]').forEach(function (e) { e.style.backgroundImage = 'url(' + e.getAttribute('data-bg') + ')'; }); });
     play();
   })();
   </script>

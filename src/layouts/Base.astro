@@ -8,7 +8,11 @@ import '../styles/v3.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
-const { title: rawTitle, description, schema = [], type = 'website' } = Astro.props;
+import { serviceGroups } from '../data/nav.js';
+const { title: rawTitle, description: rawDesc, schema = [], type = 'website', preloadImg } = Astro.props;
+const services = serviceGroups.flatMap((g) => g.items).map(([n, , u]) => [n, u]);
+const clamp = (t = '') => { if (t.length <= 160) return t; const c = t.slice(0, 158); const d = c.lastIndexOf('. '); return d > 90 ? c.slice(0, d + 1) : c.slice(0, c.lastIndexOf(' ')) + '…'; };
+const description = clamp(rawDesc);
 // Google cuts titles at about 60 characters, so long ones drop the brand suffix.
 const title = rawTitle.length > 62 ? rawTitle.replace(/\s*\|\s*Mango Studio$/, '') : (!rawTitle.includes('Mango Studio') && rawTitle.length <= 47 ? `${rawTitle} | Mango Studio` : rawTitle);
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '') || '/', 'https://mangostudio.ai').href;
@@ -16,12 +20,13 @@ const preview = Boolean(process.env.SITE_BASE);
 const org = {
   '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': 'https://mangostudio.ai/#organization',
   name: 'Mango Studio', alternateName: 'Mango AI Studio', url: 'https://mangostudio.ai', image: 'https://mangostudio.ai/og.png', logo: 'https://mangostudio.ai/apple-touch-icon.png',
-  description: 'Agentur für SEO, GEO, Websites, Google Ads und KI-Automatisierung. Mango Studio macht Unternehmen bei Google und in KI-Antworten wie ChatGPT sichtbar.',
+  description: 'Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen in Deutschland, Österreich und der Schweiz und macht sie bei Google und in KI-Antworten wie ChatGPT sichtbar.',
+  makesOffer: services.map(([n, u]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, url: 'https://mangostudio.ai' + u } })),
   foundingDate: '2025', email: 'peer@mangostudio.ai', telephone: '+4915783923929', priceRange: 'ab 490 €',
   address: { '@type': 'PostalAddress', streetAddress: 'Im Dorfe 11', postalCode: '29490', addressLocality: 'Neu Darchau', addressRegion: 'Niedersachsen', addressCountry: 'DE' },
   areaServed: [{ '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }],
   founder: [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich', sameAs: ['https://www.linkedin.com/in/peerjuelich/'] }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez', sameAs: ['https://www.linkedin.com/in/jesus-a-02a074115/'] }],
-  knowsAbout: ['SEO', 'GEO (Generative Engine Optimization)', 'KI-Sichtbarkeit', 'Webdesign', 'Google Ads', 'KI-Automatisierung'],
+  knowsAbout: ['KI-Software', 'KI-Automatisierung', 'KI-Beratung', 'KI-Sicherheit', 'CRM-Systeme', 'Unternehmenssoftware', 'Webdesign', 'Google Ads', 'SEO', 'GEO (Generative Engine Optimization)', 'KI-Sichtbarkeit'],
   knowsLanguage: ['de', 'en', 'es'],
   sameAs: ['https://www.linkedin.com/company/mango-studio-ai', 'https://www.youtube.com/@peerjuelic', 'https://www.google.com/maps/place/Mango+AI+Studio/@53.2145607,10.9151665,13z/data=!4m6!3m5!1s0x80882846f764667f:0x2c821c5d4549f9a0!8m2!3d53.2145607!4d10.9151665!16s%2Fg%2F11p1htf3sg'],
 };
@@ -34,6 +39,8 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <script is:inline>document.documentElement.classList.add('ms-js');</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+    {preloadImg && <link rel="preload" as="image" href={preloadImg} fetchpriority="high" />}
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
