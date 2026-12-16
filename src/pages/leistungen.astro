@@ -17,7 +17,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
 <Base title="Leistungen: KI, Software, Websites und Marketing | Mango Studio" description="Wir beraten, bauen und betreuen. KI und Software, Automatisierung, Websites und Werbung aus einem Team, damit alles zusammenpasst." schema={schema}>
   <section class="ph is-c" aria-labelledby="h1">
     <div class="wx">
-      <p class="eyebrow">Leistungen</p>
       <h1 id="h1">Alles, was Ihr Unternehmen zum <em>Wachsen</em> braucht.</h1>
       <p class="ph-l">Wir beraten, bauen und betreuen. KI und Software, Automatisierung, Websites und Werbung aus einem Team, damit alles zusammenpasst.</p>
       <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="/ergebnisse">Kundenergebnisse ansehen</a></div>
@@ -32,7 +31,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
             {g.items.map(([n, d, u]) => (
               <li><a href={u}>
                 <div class="hc-v has-ph" style={`background-image:url(/m/svc-${u.split('/').pop()}.webp)`} aria-hidden="true"></div>
-                <div class="hc-t"><h3>{n}</h3><p>{d}</p><span>Mehr erfahren →</span></div>
+                <div class="hc-t"><h3>{n}</h3><p>{d}</p><span>Mehr erfahren</span></div>
               </a></li>
             ))}
           </ul>

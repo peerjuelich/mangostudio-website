@@ -36,7 +36,7 @@ const schema = [
         <p class="crumb"><a href="/wissen">Insights</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
         <h1>{a.name}</h1>
         <p class="ph-l">{a.answer}</p>
-        <p class="ah-m">Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a> · <time datetime={a.date}>{a.writtenOn}</time> · {a.readingTime} Min. Lesezeit</p>
+        <p class="ah-m">Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a>, <time datetime={a.date}>{a.writtenOn}</time>, {a.readingTime} Min. Lesezeit</p>
       </div>
     </header>
     <div class="ab">

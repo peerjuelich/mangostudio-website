@@ -19,7 +19,7 @@ const schema = [
   <section class="ph" aria-labelledby="h1">
     <div class="wx ph-g">
       <div>
-        <p class="crumb"><a href="/ergebnisse">Kundenergebnisse</a> / {c.client} · {c.country}</p>
+        <p class="crumb"><a href="/ergebnisse">Kundenergebnisse</a> / {c.client}, {c.country}</p>
         {c.logo && <img class="ph-logo" src={c.logo} alt={c.client} />}
         <h1 id="h1" set:html={c.h1} />
         <p class="ph-l">{c.lead}</p>

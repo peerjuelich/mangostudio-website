@@ -17,11 +17,10 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ContactPage', name
   <section class="ph" aria-labelledby="h1">
     <div class="wx ph-g">
       <div>
-        <p class="eyebrow">Kontakt</p>
         <h1 id="h1">Erzählen Sie uns, was Sie <em>bauen</em> wollen.</h1>
         <p class="ph-l">Buchen Sie 30 Minuten mit einem Gründer oder schreiben Sie uns. Danach entscheiden Sie.</p>
-        <ul class="kw">{ways.map(([t, d, l, u]) => <li><a href={u}><div><b>{t}</b><span>{d}</span></div><i>{l} →</i></a></li>)}</ul>
-        <p class="kw-a">Mango Studio · Im Dorfe 11 · 29490 Neu Darchau</p>
+        <ul class="kw">{ways.map(([t, d, l, u]) => <li><a href={u}><div><b>{t}</b><span>{d}</span></div><i>{l}</i></a></li>)}</ul>
+        <p class="kw-a">Mango Studio, Im Dorfe 11, 29490 Neu Darchau</p>
       </div>
       <div class="ph-v is-1 kc-v">
         <div class="uc kc">

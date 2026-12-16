@@ -151,8 +151,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <h2 class="h2" id="h-p">In welcher Branche <em>sind Sie?</em></h2>
       <p>Wählen Sie Ihre Branche. Sie sehen sofort, was wir für Unternehmen wie Ihres bauen.</p>
       <ul>
-        {industries.map(([n, , u]) => <li><a href={u}>{n}<i aria-hidden="true">→</i></a></li>)}
-        <li class="pk-all"><a href="/branchen">Alle 10 Branchen<i aria-hidden="true">→</i></a></li>
+        {industries.map(([n, , u]) => <li><a href={u}>{n}</a></li>)}
+        <li class="pk-all"><a href="/branchen">Alle 10 Branchen</a></li>
       </ul>
     </div>
   </section>
@@ -189,7 +189,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
           <p class="uc-l">Sicherheitsprüfung<span class="ok">bestanden</span></p>
           <p class="uc-l">Betreuung nach dem Start<span class="ok">inklusive</span></p>
         </div>
-        <p class="yy-s"><span>Projektsprachen</span>Deutsch · Englisch · Spanisch</p>
+        <p class="yy-s"><span>Projektsprachen</span>Deutsch, Englisch und Spanisch</p>
       </div>
       <div>
         <h2 class="h2" id="h-w">Warum Unternehmen mit uns <em>wachsen</em></h2>

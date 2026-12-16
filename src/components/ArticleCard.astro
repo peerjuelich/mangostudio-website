@@ -16,6 +16,6 @@ const ph = hit ? hit[1] : pool[h % pool.length];
 ---
 <a class:list={['ac', big && 'is-big']} href={`/wissen/${a.slug}`}>
   <div class:list={['in-c', 'is-' + col, 'has-ph']} style={`--ph:url(/m/${ph}.webp)`} aria-hidden="true"><span>{a.cover[0]}</span><span>{a.cover[1]}</span></div>
-  <p class="in-k">{a.category} · {a.readingTime} Min. Lesezeit</p>
+  <p class="in-k">{a.category}, {a.readingTime} Min. Lesezeit</p>
   <h3>{a.name}</h3>
 </a>

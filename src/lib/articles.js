@@ -3,6 +3,7 @@ import path from 'node:path';
 
 const dir = path.resolve('content/wissen');
 
+const desc = (t = '') => { const c = String(t).replace(/\s+/g, ' ').trim(); if (c.length <= 158) return c; const cut = c.slice(0, 158); const dot = cut.lastIndexOf('. '); return dot > 90 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(' ')) + '…'; };
 export const slugify = (s) =>
   s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .replace(/&/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -26,7 +27,7 @@ function parse(file) {
   const body = bodyPart.trim().replace(/<table>/g, '<div class="ar-tbl"><table>').replace(/<\/table>/g, '</table></div>');
   return {
     slug: data.slug, name: data.name, category: data.category, categorySlug: (categories.find((c) => c.name === data.category) || {}).slug || slugify(data.category),
-    seoTitle: data.seo_title, description: data.meta_description, answer: data.answer,
+    seoTitle: data.seo_title, description: data.meta_description || desc(data.answer), answer: data.answer,
     readingTime: data.reading_time, offerPage: data.offer_page, writtenOn: String(data.written_on), date: iso(data.written_on), cover: String(data.cover_words || '').split('|').map((x) => x.trim()),
     body, sources: sources.trim(), faq,
   };

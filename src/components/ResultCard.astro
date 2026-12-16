@@ -13,7 +13,7 @@ const Tag = link && c.href ? 'a' : 'div';
     <span class:list={['rk-logo', c.sq && 'is-sq']}>{c.logo ? <img src={c.logo} alt="" loading="lazy" /> : <b>{c.word}</b>}</span>
   </div>
   <div class="rk-t">
-    <p class="rk-m">{c.client} · {c.country}</p>
+    <p class="rk-m">{c.client}, {c.country}</p>
     <h3>{c.built}</h3>
     {c.chips.length > 0 && <p class="chips is-s">{c.chips.map((n) => <span>{n}</span>)}</p>}
     {(c.gain || c.gainText) && <p class="rk-g">{c.gain && <b>{c.gain}</b>}{c.gainText}</p>}

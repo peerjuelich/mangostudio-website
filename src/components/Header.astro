@@ -81,18 +81,18 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
     <div class="hd-mm-list">
       <details>
         <summary>Branchen<i aria-hidden="true"></i></summary>
-        <div>{industries.map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/branchen">Alle 10 Branchen →</a></div>
+        <div>{industries.map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/branchen">Alle 10 Branchen</a></div>
       </details>
       <details>
         <summary>Leistungen<i aria-hidden="true"></i></summary>
-        <div>{serviceGroups.flatMap((g) => g.items).map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/leistungen">Alle Leistungen →</a></div>
+        <div>{serviceGroups.flatMap((g) => g.items).map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/leistungen">Alle Leistungen</a></div>
       </details>
-      <a class="hd-mm-a" href="/ergebnisse">Kundenergebnisse<i aria-hidden="true">→</i></a>
+      <a class="hd-mm-a" href="/ergebnisse">Kundenergebnisse</a>
       <details>
         <summary>Insights<i aria-hidden="true"></i></summary>
         <div>{insightLinks.map(([n, u]) => <a href={u}>{n}</a>)}</div>
       </details>
-      <a class="hd-mm-a" href="/ueber-uns">Über uns<i aria-hidden="true">→</i></a>
+      <a class="hd-mm-a" href="/ueber-uns">Über uns</a>
     </div>
     <div class="hd-mm-end">
       <a class="b b-ember" href="/kontakt">Gespräch buchen</a>
