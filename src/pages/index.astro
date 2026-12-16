@@ -170,7 +170,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         {reviews.map(([t, n, r], i) => <figure class:list={['rv-i', i === 0 && 'is-on']}><blockquote>„{t}“</blockquote><figcaption><b>{n}</b>{r}</figcaption></figure>)}
       </div>
       <div class="rv-d" role="tablist" aria-label="Kundenstimme wählen">{reviews.map(([, n], i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} aria-label={`Kundenstimme von ${n}`}></button>)}</div>
-      <p class="kq-g"><span aria-hidden="true">★★★★★</span> 4,9 von 5 Sternen bei Google</p>
+      <p class="kq-g"><span aria-hidden="true">★★★★★</span> 4,9 von 5 Sternen aus 14 Google-Rezensionen</p>
     </div>
   </section>
 
