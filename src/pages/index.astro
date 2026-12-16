@@ -1,4 +1,5 @@
 ---
+import { cover } from '../data/covers.js';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import { industries, svc } from '../data/nav.js';
@@ -181,7 +182,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         <a class="b b-line" href="/wissen">Alle Artikel</a>
       </div>
       <ul class="in">
-        {insights.map(([c, w, k, t, u, ph]) => <li><a href={u}><div class:list={['in-c', 'is-' + c, 'has-ph']} style={`--ph:url(/m/${ph}.webp)`} aria-hidden="true"><span>{w[0]}</span><span>{w[1]}</span></div><p class="in-k">{k}</p><h3>{t}</h3></a></li>)}
+        {insights.map(([c, w, k, t, u]) => <li><a class="ac" href={u}><img class="ac-img" src={cover(u.split('/').pop())} alt="" loading="lazy" decoding="async" width="1400" height="933" /><p class="ac-k">{k}</p><h3>{t}</h3></a></li>)}
       </ul>
     </div>
   </section>
