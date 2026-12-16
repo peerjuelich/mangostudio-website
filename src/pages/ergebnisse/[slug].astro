@@ -44,7 +44,7 @@ const schema = [
   <section class="dk3-s" aria-labelledby="h-bu">
     <div class:list={['dk3', c.items.length === 3 && 'is-3', c.items.length <= 2 && 'is-2', c.items.length === 5 && 'is-3']}>
       <h2 class="h2" id="h-bu">Was wir <em>gebaut</em> haben</h2>
-      <ul>{c.items.map(([t, d], k) => <li><span>0{k + 1}</span><h3>{t}</h3><p>{d}</p></li>)}</ul>
+      <ul>{c.items.map(([t, d], k) => <li><h3>{t}</h3><p>{d}</p></li>)}</ul>
     </div>
   </section>
 

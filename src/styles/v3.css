@@ -678,3 +678,15 @@ h3 { font-weight: 500; }
 .a4 a { font-size: 16px; color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
 .a4 a:hover { text-decoration-color: var(--ember); color: var(--ember); }
 @media (max-width: 900px) { .a4 > li { grid-template-columns: 1fr; gap: 14px; padding: 28px 0; } .a4 h3 { font-size: 24px; } }
+
+/* 16.12. Self-review: last loud colours and leftovers */
+.dk3 li p.g, .yy-s span, .v-code b { color: rgba(255,255,255,.72); }
+.dk3-a:hover h3 { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.dk3 .sq { display: none; }
+.hq li::before { font-family: inherit; font-style: normal; font-size: 40px; line-height: 1; height: 30px; color: var(--ink); }
+.rk-g b, .cs-g b { color: var(--ink); font-weight: 500; }
+.cs-g b { font-size: clamp(34px, 4vw, 52px); }
+.hc-t span { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
+.ck3-v, .ph-v.ck3-v { background: var(--stone); }
+.rk.is-own .rk-v, .rk-v:not(.has-ph) { display: none; }
+.hq li::before { content: none; } .hq li { padding-top: 28px; }
