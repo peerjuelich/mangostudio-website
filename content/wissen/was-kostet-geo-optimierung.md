@@ -4,7 +4,7 @@ slug: was-kostet-geo-optimierung
 cover_words: GEO | Kosten
 category: Sichtbarkeit in Google und KI
 seo_title: Was kostet GEO-Optimierung? Preise 2026
-meta_description: 
+meta_description: Was GEO-Optimierung kostet, von der Bestandsaufnahme über die Umsetzung bis zur laufenden Betreuung, und wovon der Preis für Ihr Unternehmen abhängt.
 answer: 
 answer_word: kostet
 reading_time: 11
