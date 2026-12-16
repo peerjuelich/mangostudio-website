@@ -2,17 +2,17 @@
 const { a, i = 0, big = false } = Astro.props;
 const col = ['ink', 'sun', 'ember'][i % 3];
 const pools = {
-  'ki-und-sicherheit': ['foto-server', 'svc-ki-sicherheit', 'svc-ki-beratung', 'svc-ki-schulung', 'svc-ki-einfuehrung', 'svc-ki-rezeption'],
-  'software-und-automatisierung': ['foto-code', 'svc-crm', 'svc-software-verbinden', 'svc-ki-software', 'svc-backoffice-automatisierung', 'svc-lead-radare', 'svc-unternehmenssoftware'],
-  'sichtbarkeit': ['foto-analyse', 'svc-sichtbarkeit-google-ki', 'svc-vertrieb-und-marketing', 'foto-team', 'svc-google-ads', 'svc-laufende-betreuung'],
-  'websites-und-werbung': ['foto-designer', 'svc-websites', 'svc-google-ads', 'svc-laufende-betreuung', 'svc-vertrieb-und-marketing'],
+  'ki-und-sicherheit': ['foto-server', 'svc-ki-sicherheit', 'svc-ki-beratung', 'svc-ki-schulung', 'svc-ki-einfuehrung', 'svc-ki-rezeption', 'svc-software-verbinden', 'foto-team'],
+  'software-und-automatisierung': ['foto-code', 'svc-crm', 'svc-software-verbinden', 'svc-ki-software', 'svc-backoffice-automatisierung', 'svc-lead-radare', 'svc-unternehmenssoftware', 'svc-ki-einfuehrung', 'svc-ki-beratung'],
+  'sichtbarkeit': ['foto-analyse', 'svc-sichtbarkeit-google-ki', 'svc-vertrieb-und-marketing', 'foto-team', 'svc-google-ads', 'svc-laufende-betreuung', 'svc-ki-beratung', 'svc-websites', 'svc-ki-schulung', 'foto-designer'],
+  'websites-und-werbung': ['foto-designer', 'svc-websites', 'svc-google-ads', 'svc-laufende-betreuung', 'svc-vertrieb-und-marketing', 'svc-ki-einfuehrung', 'svc-sichtbarkeit-google-ki', 'foto-team', 'svc-backoffice-automatisierung'],
   'branchen': ['foto-ladenstrasse'],
 };
 const bySlug = [['makler', 'br-immobilienmakler'], ['band-', 'br-bands-kuenstler-und-events'], ['handwerk', 'br-handwerk-und-werkstaetten'], ['online-shop', 'br-online-shops-und-marken'], ['praxis', 'br-aerzte-und-praxen'], ['restaurant', 'br-gastronomie-und-hotels'], ['steuer', 'br-steuerberater-und-kanzleien'], ['studio-', 'br-fitness-und-pilatesstudios'], ['versicherung', 'br-versicherungs-und-finanzberater'], ['b2b-', 'br-logistik-und-b2b-dienstleister'], ['ki-rezeption', 'svc-ki-rezeption'], ['crm', 'svc-crm'], ['software-verbinden', 'svc-software-verbinden'], ['lead-radar', 'svc-lead-radare'], ['neue-kunden-finden', 'svc-lead-radare'], ['schulung', 'svc-ki-schulung'], ['google-ads', 'svc-google-ads'], ['website', 'svc-websites'], ['webdesign', 'br-immobilienmakler']];
 const hit = bySlug.find(([k]) => a.slug.includes(k));
 const pool = pools[a.categorySlug] || ['foto-team'];
 let h = 0; for (const ch of a.slug) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-const ph = hit ? hit[1] : pool[h % pool.length];
+const ph = hit ? hit[1] : pool[(a.coverIndex ?? h) % pool.length];
 ---
 <a class:list={['ac', big && 'is-big']} href={`/wissen/${a.slug}`}>
   <div class:list={['in-c', 'is-' + col, 'has-ph']} style={`--ph:url(/m/${ph}.webp)`} aria-hidden="true"><span>{a.cover[0]}</span><span>{a.cover[1]}</span></div>

@@ -34,8 +34,10 @@ function parse(file) {
 }
 
 export function getArticles() {
+  const n = {};
   return fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map(parse)
-    .sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.name.localeCompare(b.name, 'de'));
+    .sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.name.localeCompare(b.name, 'de'))
+    .map((a) => { n[a.categorySlug] = (n[a.categorySlug] ?? -1) + 1; return { ...a, coverIndex: n[a.categorySlug] }; });
 }
 
 export const categories = [

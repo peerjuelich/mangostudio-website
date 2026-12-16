@@ -70,49 +70,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="sx bd" aria-label="Beispiele für das, was wir bauen">
-    <div class="wx bd-row" data-swipe>
-      <div class="bd-p is-stone" role="img" aria-label="Beispiel: Eine neue Anfrage wird erfasst, im CRM angelegt und mit Angebot und Termin beantwortet">
-        <p class="bd-k" aria-hidden="true">Automatisierung</p>
-        <div class="uc" aria-hidden="true">
-          <p class="uc-h"><b>Neue Anfrage</b><span>09:12</span></p>
-          <p class="uc-t">Familie Weber, Angebot Küche</p>
-          <ul class="uc-rows"><li>Anfrage erfasst</li><li>Kunde im CRM</li><li>Angebot erstellt</li><li>Termin vorgeschlagen</li></ul>
-          <p class="ok">Ohne Abtippen erledigt</p>
-        </div>
-      </div>
-      <div class="bd-p is-ember" role="img" aria-label="Beispiel: KI-Rezeption beantwortet eine Terminanfrage über WhatsApp">
-        <p class="bd-k" aria-hidden="true">KI-Rezeption</p>
-        <div class="uc" aria-hidden="true">
-          <p class="uc-h"><b>Anfrage über WhatsApp</b><span>22:14</span></p>
-          <p class="bub">Guten Abend, haben Sie morgen noch einen Termin frei?</p>
-          <p class="bub is-out">Ja, morgen um 10:30 Uhr oder um 15:00 Uhr. Welche Uhrzeit passt Ihnen?</p>
-          <p class="bub">15 Uhr, bitte.</p>
-          <p class="bub is-out">Gern. Ich habe Sie für morgen um 15:00 Uhr eingetragen.</p>
-          <p class="ok">Termin im Kalender, Team informiert</p>
-        </div>
-      </div>
-      <div class="bd-p is-sun" role="img" aria-label="Beispiel: Finanz-Dashboard mit dem Umsatz der Woche und einem Hinweis auf eine fällige Zahlung">
-        <p class="bd-k" aria-hidden="true">Finanz-Dashboard</p>
-        <div class="uc" aria-hidden="true">
-          <p class="uc-h"><b>Umsatz diese Woche</b><span>LIVE</span></p>
-          <p class="uc-fig">48.920 €</p>
-          <div class="bars"><i style="height:34%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:58%"></i><i class="is-e" style="height:86%"></i><i style="height:72%"></i></div>
-          <p class="uc-note"><b>Hinweis:</b> Freitag ist eine Zahlung über 12.400 € fällig. Der Kontostand reicht.</p>
-        </div>
-      </div>
-      <div class="bd-p is-ink" role="img" aria-label="Beispiel: Lead-Radar meldet neue Firmen in der Region">
-        <p class="bd-k" aria-hidden="true">Lead-Radar</p>
-        <div class="rd" aria-hidden="true">
-          <p class="rd-h">Heute 6 neue Firmen in Ihrer Region</p>
-          <p class="rd-r"><span>Neu</span>Café eröffnet in Hamburg-Eimsbüttel</p>
-          <p class="rd-r"><span>Neu</span>Zahnarztpraxis neu in Lüneburg</p>
-          <p class="rd-r"><span>Neu</span>Werkstatt übernommen in Bielefeld</p>
-        </div>
-      </div>
-    </div>
-    <div class="dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></div>
-  </section>
 
   <section class="lg" aria-label="Kunden">
     <div class="wx">
@@ -127,18 +84,15 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <section class="sx" id="leistungen" aria-labelledby="h-b">
     <div class="wx">
       <div class="hrow">
-        <h2 class="h2" id="h-b">Was wir für Sie <em>bauen</em></h2>
-        <p class="lead">Von der ersten Idee bis zum System, das jeden Tag läuft. Sie haben einen Ansprechpartner für Marketing und Technik.</p>
+        <h2 class="h2" id="h-b">Unsere vier Leistungsbereiche</h2>
+        <p class="lead">Alles, was wir für Unternehmen bauen, gehört zu einem dieser vier Bereiche. Für alle haben Sie einen Ansprechpartner.</p>
       </div>
-      <ul class="bc">
+      <ul class="a4">
         {build.map((c) => (
           <li>
-            <div class="bc-v is-ph"><img src={`/m/${c.img}.webp`} alt="" loading="lazy" /></div>
-            <div class="bc-t">
-              <h3>{c.h}</h3>
-              <p>{c.p}</p>
-              <p class="chips">{c.chips.map(([n, u]) => <a href={u}>{n}</a>)}</p>
-            </div>
+            <h3>{c.h}</h3>
+            <p>{c.p}</p>
+            <ul>{c.chips.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
           </li>
         ))}
       </ul>
@@ -180,17 +134,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="sx" aria-labelledby="h-w">
     <div class="wx yy">
-      <div class="yy-v" aria-hidden="true">
-        <div class="uc">
-          <p class="uc-h"><b>Ihr Projekt</b><span>EIN TEAM</span></p>
-          <p class="uc-l">Strategie und Marketing<b>Jesús</b></p>
-          <p class="uc-l">Software und KI<b>Peer</b></p>
-          <p class="uc-l">Festpreis vor dem Start<span class="ok">vereinbart</span></p>
-          <p class="uc-l">Sicherheitsprüfung<span class="ok">bestanden</span></p>
-          <p class="uc-l">Betreuung nach dem Start<span class="ok">inklusive</span></p>
-        </div>
-        <p class="yy-s"><span>Projektsprachen</span>Deutsch, Englisch und Spanisch</p>
-      </div>
+      <div class="yy-v is-ph" style="background-image:url(/m/svc-ki-beratung.webp)" aria-hidden="true"></div>
       <div>
         <h2 class="h2" id="h-w">Warum Unternehmen mit uns <em>wachsen</em></h2>
         <ul class="yy-l">{why.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>

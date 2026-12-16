@@ -76,11 +76,12 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
   <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-wb">
     <div class="wx">
       <h2 class="h2" id="h-wb" style="margin-bottom:40px">Was wir <em>bauen</em></h2>
-      <ul class="bc">
+      <ul class="a4">
         {build.map((c) => (
           <li>
-            <div class="bc-v is-ph"><img src={`/m/${c.img}.webp`} alt="" loading="lazy" /></div>
-            <div class="bc-t"><h3>{c.h}</h3><p>{c.p}</p><p class="chips">{c.chips.map(([n, u]) => <a href={u}>{n}</a>)}</p></div>
+            <h3>{c.h}</h3>
+            <p>{c.p}</p>
+            <ul>{c.chips.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
           </li>
         ))}
       </ul>
