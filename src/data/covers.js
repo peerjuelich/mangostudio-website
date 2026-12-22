@@ -12,6 +12,7 @@ const reuse = {
   'lead-radar': 'svc-lead-radare',
   'google-ads-oder-seo': 'svc-google-ads',
   'was-kostet-eine-website': 'svc-websites',
+  'was-kostet-geo-optimierung': 'foto-team',
   'website-relaunch-seo': 'foto-designer',
   'b2b-dienstleister-anfragen-google-chatgpt': 'br-logistik-und-b2b-dienstleister',
   'band-event-online-gebucht-werden': 'br-bands-kuenstler-und-events',

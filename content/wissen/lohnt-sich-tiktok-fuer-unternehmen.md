@@ -8,7 +8,7 @@ meta_description:
 answer: TikTok lohnt sich für ein Unternehmen, wenn Ihre Kunden dort sind und Sie regelmäßig posten können. TikTok ersetzt keine Website und kein Google-Profil. Es bringt Menschen dorthin, und dort entscheiden sie, ob sie anfragen.
 answer_word: TikTok
 reading_time: 10
-offer_page: /leistungen
+offer_page: /leistungen/vertrieb-und-marketing
 written_on: 13.11.2026
 ---
 

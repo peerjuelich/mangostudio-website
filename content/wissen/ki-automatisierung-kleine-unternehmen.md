@@ -8,7 +8,7 @@ meta_description: Zehn Aufgaben, die kleine Unternehmen mit KI automatisieren k�
 answer: Ein kleines Unternehmen kann mit KI vor allem wiederkehrende Text- und Sortierarbeit automatisieren, etwa Antwortentw체rfe auf E-Mails, die Vorsortierung von Anfragen, Gespr채chsprotokolle, Angebotsentw체rfe, die Belegerfassung und Website-Texte. Laut Statistischem Bundesamt nutzten im Jahr 2026 bereits 33 % der kleinen Unternehmen mit 10 bis 49 Besch채ftigten KI (Pressemitteilung vom November 2026). Was Kunden erreicht oder 체ber Menschen entscheidet, sollte ein Mensch pr체fen, und sobald Kundendaten in ein externes KI-Werkzeug gehen, braucht es in der Regel einen Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO.
 answer_word: automatisieren
 reading_time: 16
-offer_page: /leistungen
+offer_page: /leistungen/backoffice-automatisierung
 written_on: 15.12.2026
 ---
 

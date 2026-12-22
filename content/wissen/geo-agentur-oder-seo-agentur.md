@@ -8,7 +8,7 @@ meta_description: Kleine Firmen brauchen zuerst SEO mit Google-Profil und Websit
 answer: Ein kleines Unternehmen braucht zuerst die Grundlagen, auf denen beide Arten von Agenturen arbeiten: ein vollständiges Google-Unternehmensprofil und eine Website, die Google findet und versteht. Eine Agentur mit GEO-Schwerpunkt lohnt sich erst, wenn diese Grundlagen stehen und Ihr Unternehmen in KI-Antworten trotzdem fehlt.
 answer_word: brauche
 reading_time: 14
-offer_page: /leistungen
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 

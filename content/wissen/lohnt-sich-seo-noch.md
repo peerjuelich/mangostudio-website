@@ -8,7 +8,7 @@ meta_description: Ja, SEO lohnt sich weiter: ChatGPT und Google bauen ihre KI-An
 answer: Ja, denn ChatGPT und die KI-Funktionen von Google bauen ihre Antworten aus Websites, die sie über eine Websuche oder den Google-Suchindex finden. Die SEO-Arbeit an dieser Website wirkt damit in den normalen Suchergebnissen und in den KI-Antworten.
 answer_word: Lohnt
 reading_time: 18
-offer_page: /leistungen
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 

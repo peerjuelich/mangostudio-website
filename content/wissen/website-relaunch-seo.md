@@ -8,7 +8,7 @@ meta_description:
 answer: Sie behalten Ihre Besucher und Anfragen, wenn Sie die Adressen, die heute Besucher bringen, unverändert lassen oder jede geänderte Adresse mit einer 301-Weiterleitung auf die passende neue Seite leiten. Messen Sie vorher und nachher, damit Sie Verluste in den ersten Wochen sofort sehen und beheben können.
 answer_word: behalten
 reading_time: 10
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/websites
 written_on: 13.11.2026
 ---
 

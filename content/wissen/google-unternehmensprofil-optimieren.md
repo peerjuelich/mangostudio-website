@@ -8,7 +8,7 @@ meta_description: Profil bestätigen, Name und Adresse nach Googles Regeln, gena
 answer: Bestätigen Sie Ihr Profil, tragen Sie Name, Adresse und Telefonnummer genau nach den Richtlinien von Google ein und füllen Sie Kategorie, Öffnungszeiten, Leistungen und Fotos vollständig aus, denn Google ordnet lokale Ergebnisse laut eigener Hilfe nach Relevanz, Entfernung und Bekanntheit. Antworten Sie außerdem auf Rezensionen und halten Sie dieselben Daten auf Ihrer Website und anderen Kartendiensten gleich.
 answer_word: optimiere
 reading_time: 17
-offer_page: /umsetzung
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 

@@ -8,7 +8,7 @@ meta_description: ChatGPT stützt Anbieterempfehlungen vor allem auf die Website
 answer: ChatGPT sucht dafür über Suchanbieter von Drittfirmen und erfasst Websites für die Suche mit dem Crawler OAI-SearchBot, so beschreibt es OpenAI im Dezember 2026.
 answer_word: Quellen
 reading_time: 15
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 

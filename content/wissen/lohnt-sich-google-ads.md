@@ -8,7 +8,7 @@ meta_description: Google Ads lohnt sich, wenn Kunden Ihre Leistung aktiv suchen 
 answer: Google Ads lohnt sich für ein kleines Unternehmen, wenn Kunden die Leistung aktiv bei Google suchen und ein neuer Auftrag mehr Gewinn bringt, als die Klicks bis zu diesem Auftrag kosten. Ob das zutrifft, lässt sich vor dem ersten Euro ausrechnen: aus dem Gewinn pro Auftrag, der Abschlussquote und den Klickpreisen, die der Keyword-Planer von Google für Ihre Region zeigt. Liegt der Klickpreis, den Sie sich leisten können, unter dem, was Google dort anzeigt, lohnt sich Werbung bei Google für diese Leistung derzeit nicht.
 answer_word: Lohnt
 reading_time: 10
-offer_page: /google-ads
+offer_page: /leistungen/google-ads
 written_on: 15.12.2026
 ---
 
@@ -106,7 +106,7 @@ written_on: 15.12.2026
 <p>Für Klicks, die Google als ungültig erkennt, berechnet Google laut seiner Hilfeseite zu ungültigen Klicks (Stand Dezember 2026) nichts, und bereits berechnete Beträge werden gutgeschrieben. Eine Garantie, dass jeder Klick von einem möglichen Kunden stammt, gibt es nicht.</p>
 <h3>Kann ich Google Ads jederzeit stoppen?</h3>
 <p>Ja, eine pausierte Kampagne verursacht laut Google-Ads-Hilfe (Stand Dezember 2026) keine weiteren Kosten und lässt sich später mit allen Einstellungen fortsetzen. Ein Vertrag mit einer Agentur kann eigene Laufzeiten haben, die Sie vor der Unterschrift prüfen sollten.</p>
-<p>Wenn Sie die Rechnung, den Test und die laufende Pflege der Kampagnen nicht allein übernehmen möchten, finden Sie auf der Seite <a href="/leistungen/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat netto plus Werbebudget. Bevor Geld in Anzeigen fließt, steht dort dieselbe Prüfung, ob sich die Werbung für Ihre Leistung rechnet.</p>
+<p>Wenn Sie die Rechnung, den Test und die laufende Pflege der Kampagnen nicht allein übernehmen möchten, finden Sie auf der Seite <a href="/leistungen/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat plus Werbebudget. Bevor Geld in Anzeigen fließt, steht dort dieselbe Prüfung, ob sich die Werbung für Ihre Leistung rechnet.</p>
 
 ---SOURCES---
 <ul>

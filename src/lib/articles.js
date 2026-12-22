@@ -23,8 +23,16 @@ function parse(file) {
   const [sources = '', faqPart = ''] = rest.split('---FAQ---');
   const faq = [];
   for (const m of faqPart.matchAll(/Q:\s*(.+?)\s*\nA:\s*([\s\S]+?)(?=\nQ:|$)/g)) faq.push({ q: m[1].trim(), a: m[2].trim() });
+  // Many texts end with the same questions that open in the list below. Keep them once and keep any closing paragraph.
+  const plain = (t) => t.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const qs = new Set(faq.map((x) => plain(x.q)));
+  const once = bodyPart.replace(/<h2>\s*Häufige Fragen[^<]*<\/h2>([\s\S]*?)(?=<h2|$)/, (all, sec) => {
+    const parts = sec.split(/(?=<h3>)/); const lead = parts.shift(); const keep = [];
+    for (const x of parts) { const m = /<h3>([\s\S]*?)<\/h3>([\s\S]*)/.exec(x); if (!qs.has(plain(m[1]))) return all; const ps = m[2].match(/<(p|ul|ol)>[\s\S]*?<\/\1>/g) || []; keep.push(...ps.slice(1).filter((t) => /Mango Studio|href="\/(leistungen|kostenloser-check|preise)/.test(t))); }
+    return parts.length ? (keep.length ? `<h2>So helfen wir Ihnen</h2>${keep.join('')}` : '') : all;
+  });
   // Tables scroll sideways on phones instead of breaking the page.
-  const body = bodyPart.trim().replace(/<table>/g, '<div class="ar-tbl"><table>').replace(/<\/table>/g, '</table></div>');
+  const body = once.trim().replace(/<table>/g, '<div class="ar-tbl"><table>').replace(/<\/table>/g, '</table></div>');
   return {
     slug: data.slug, name: data.name, category: data.category, categorySlug: (categories.find((c) => c.name === data.category) || {}).slug || slugify(data.category),
     seoTitle: data.seo_title, description: data.meta_description || desc(data.answer), answer: data.answer,

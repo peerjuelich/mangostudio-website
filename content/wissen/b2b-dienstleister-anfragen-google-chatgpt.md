@@ -8,7 +8,7 @@ meta_description: B2B-Dienstleister und Logistiker gewinnen Anfragen mit eigenen
 answer: Ein B2B-Dienstleister oder Logistiker gewinnt Anfragen mit einer eigenen Seite für jede Leistung und jede Strecke oder Region, die er regelmäßig bedient, gefüllt mit Angaben und Belegen, die nur dort gelten. Viele fast gleiche Stadtseiten schaden dagegen, weil Google sie in seinen Spamrichtlinien als Brückenseiten einordnet.
 answer_word: gewinnt
 reading_time: 15
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 

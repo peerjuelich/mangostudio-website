@@ -8,7 +8,7 @@ meta_description: Die sechs häufigen Ursachen, warum eine Website keine Anfrage
 answer: Meist liegt es an einer von sechs Ursachen: Der erste Bildschirm sagt nicht klar, was Sie anbieten, es fehlen Preis und nächster Schritt, die Seite lädt auf dem Handy langsam, es fehlen Belege, Google und die KI finden Sie nicht, oder das Kontaktformular funktioniert nicht. Prüfen Sie die Punkte der Reihe nach, denn oft trifft mehr als einer zu.
 answer_word: Warum
 reading_time: 8
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/websites
 written_on: 15.12.2026
 ---
 

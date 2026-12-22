@@ -8,7 +8,7 @@ meta_description: ChatGPT und Google wählen Produkte aus Produktdaten, Shopseit
 answer: ChatGPT und Google stellen Produkte aus Produktdaten der Händler, aus den Shopseiten selbst und aus Quellen wie Testberichten und Bestenlisten zusammen; einen Platz in diesen Antworten kann niemand kaufen oder garantieren. Wer seinen Shop für die Crawler beider Anbieter offen hält, vollständige Produktdaten über das Google Merchant Center und den Produkt-Feed von OpenAI liefert und jede Produktseite sauber beschreibt, erfüllt die Voraussetzungen, die OpenAI und Google im Dezember 2026 dokumentieren.
 answer_word: empfohlen
 reading_time: 16
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 
@@ -138,7 +138,7 @@ written_on: 15.12.2026
 <h3>Wie schnell wirken Änderungen?</h3>
 <p>Eine geänderte robots.txt berücksichtigt ChatGPT laut OpenAI (geprüft am 15.12.2026) nach rund 24 Stunden. Für Produktdaten und Inhalte nennen weder OpenAI noch Google eine feste Frist. Planen Sie deshalb wiederholte Tests ein, statt nach einem Tag ein Urteil zu fällen.</p>
 
-<p>Wenn Sie wissen möchten, wie Ihr Shop heute in ChatGPT und bei Google dasteht und welche Produktdaten, Seiten und Quellen fehlen, prüfen wir das in der <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a>: ab 990 € netto, fertig in 5 Arbeitstagen, mit einer klaren Liste der Schritte in der Reihenfolge ihrer Wirkung und ohne Versprechen, die niemand halten kann.</p>
+<p>Wenn Sie wissen möchten, wie Ihr Shop heute in ChatGPT und bei Google dasteht und welche Produktdaten, Seiten und Quellen fehlen, prüfen wir das in der <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a>: ab 990 €, fertig in 5 Arbeitstagen, mit einer klaren Liste der Schritte in der Reihenfolge ihrer Wirkung und ohne Versprechen, die niemand halten kann.</p>
 
 ---SOURCES---
 <ul>

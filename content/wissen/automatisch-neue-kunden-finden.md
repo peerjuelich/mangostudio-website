@@ -8,7 +8,7 @@ meta_description: Die Suche nach passenden Firmen lässt sich automatisieren, di
 answer: Automatisieren lässt sich vor allem die Suche: Ein Lead-Radar prüft jeden Tag öffentliche Quellen wie Handelsregister-Bekanntmachungen, Stellenanzeigen und Ausschreibungen und listet Firmen, die zu Ihrem Kundenprofil passen. Die erste Ansprache bleibt an das Gesetz gebunden, denn Werbung per E-Mail braucht nach § 7 UWG (Stand Dezember 2026) die vorherige ausdrückliche Einwilligung des Empfängers, auch wenn er ein Unternehmen ist. Die zweite automatische Route sind Anfragen, die über Google und KI-Antworten von selbst zu Ihnen kommen.
 answer_word: automatisch
 reading_time: 14
-offer_page: /leistungen
+offer_page: /leistungen/lead-radare
 written_on: 15.12.2026
 ---
 

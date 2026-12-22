@@ -8,7 +8,7 @@ meta_description: Google nennt keine Mindestzahl an Bewertungen. Ihr Ziel ergibt
 answer: Eine feste Zahl gibt es nicht, denn Google veröffentlicht keine Mindestzahl an Bewertungen und nennt Anzahl und Bewertung nur als einen Teil der Bekanntheit eines Unternehmens (Stand Dezember 2026). Ihr eigenes Ziel ergibt sich aus den Profilen der stärksten Mitbewerber in Ihrer Stadt und Branche.
 answer_word: Bewertungen
 reading_time: 15
-offer_page: /umsetzung
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 
@@ -34,7 +34,7 @@ written_on: 15.12.2026
 <h2>Wie viele Bewertungen hatten die Makler, die ChatGPT zuerst nannte?</h2>
 <p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
 
-<table><thead></thead><tbody>
+<table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Oktober 2026</th></tr></thead><tbody>
 <tr><td>Lüneburg</td><td>rund 88</td></tr>
 <tr><td>Hannover</td><td>106</td></tr>
 <tr><td>Hamburg</td><td>175</td></tr>

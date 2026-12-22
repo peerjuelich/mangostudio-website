@@ -8,7 +8,7 @@ meta_description: Google Ads hat keinen festen Preis: Sie legen ein Tagesbudget 
 answer: Google Ads hat keinen festen Preis: Sie legen ein durchschnittliches Tagesbudget fest, und Google berechnet Ihnen im Monat höchstens das 30,4-Fache davon (Google-Ads-Hilfe, Stand Dezember 2026).
 answer_word: kostet
 reading_time: 11
-offer_page: /google-ads
+offer_page: /leistungen/google-ads
 written_on: 15.12.2026
 ---
 
@@ -58,7 +58,7 @@ written_on: 15.12.2026
 
 <h2>Was kostet die Betreuung durch eine Agentur?</h2>
 <p>Die Gebühr für die Betreuung kommt zum Werbebudget hinzu und wird meist monatlich berechnet. Die folgende Tabelle zeigt die Zeile für die Betreuung von Google Ads.</p>
-<table><thead></thead><tbody>
+<table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
 <tr><td>Betreuung von Google Ads pro Monat</td><td>490 €</td><td>710 €</td><td>1.500 €</td></tr>
 </tbody></table>
 
@@ -101,7 +101,7 @@ written_on: 15.12.2026
 <p>Diese Gebühr kommt zum Werbebudget hinzu, das an Google geht.</p>
 <h3>Muss ich für Klicks von Konkurrenten oder Bots zahlen?</h3>
 <p>Für Klicks, die Google als ungültig erkennt, zahlen Sie laut Google-Ads-Hilfe (Stand Dezember 2026) nichts. Erkennt Google sie erst nach der Abrechnung, erhalten Sie eine Gutschrift auf der nächsten Rechnung, soweit das möglich ist.</p>
-<p>Wenn Sie Ihr Konto nicht selbst einrichten und pflegen möchten, finden Sie auf der Seite <a href="/leistungen/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat netto plus Werbebudget. Wie hoch das Werbebudget ausfällt, entscheiden Sie selbst, und gemessen wird an Anfragen statt an Klicks.</p>
+<p>Wenn Sie Ihr Konto nicht selbst einrichten und pflegen möchten, finden Sie auf der Seite <a href="/leistungen/google-ads">Google Ads</a> die Betreuung durch Mango Studio, ab 490 € im Monat plus Werbebudget. Wie hoch das Werbebudget ausfällt, entscheiden Sie selbst, und gemessen wird an Anfragen statt an Klicks.</p>
 
 ---SOURCES---
 <ul>

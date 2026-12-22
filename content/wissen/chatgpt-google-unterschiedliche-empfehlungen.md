@@ -8,7 +8,7 @@ meta_description: ChatGPT und Google holen ihre Quellen auf verschiedenen Wegen 
 answer: ChatGPT und Google suchen ihre Quellen auf verschiedenen Wegen und zitieren andere Arten von Seiten, deshalb nennen sie oft verschiedene Firmen. ChatGPT stützte sich häufiger auf Verzeichnisse und Kartenlisten, Google häufiger auf Bestenlisten, Artikel und YouTube.
 answer_word: empfehlen
 reading_time: 19
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 

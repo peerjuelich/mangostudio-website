@@ -8,7 +8,7 @@ meta_description: Für die KI-Übersicht verlangt Google kein Sonder-Markup: Ihr
 answer: Laut Googles Search-Central-Dokumentation (Stand Dezember 2026) braucht die KI-Übersicht keine eigene Technik: Ihre Seite muss indexiert sein, mit einem Snippet angezeigt werden dürfen und in der Search Console für die KI-Funktionen zugelassen sein, was die Voreinstellung ist.
 answer_word: KI-Übersicht
 reading_time: 18
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
 ---
 
@@ -66,7 +66,7 @@ written_on: 15.12.2026
 
 <h2>Welche Quellen zitiert Googles KI bei deutschen Fragen?</h2>
 <p>Googles Dokumentation sagt, welche Seiten zugelassen sind, aber nicht, welche am Ende verlinkt werden. Oktober 2026 Antworten von ChatGPT ohne Anmeldung und Antworten der KI in der Google Suche auf deutsche Fragen gesammelt und die darin zitierten Quellen nach Typ sortiert. Die folgende Tabelle zeigt die Spalte für Googles KI.</p>
-<table><thead></thead><tbody><tr><td>Website des Anbieters selbst</td><td>51 %</td><td>Ihre eigenen Seiten sind der größte Hebel</td></tr><tr><td>„Beste“-Listen</td><td>13 %</td><td>Vergleichslisten Ihrer Branche kommen häufiger als Quelle vor</td></tr><tr><td>Artikel</td><td>11 %</td><td>Fachbeiträge und Presseberichte kommen ebenfalls als Quelle vor</td></tr><tr><td>YouTube</td><td>7 %</td><td>Erklärvideos zu Ihren Leistungen können als Quelle dienen</td></tr><tr><td>Verzeichnisse und Karteneinträge</td><td>3 %</td><td>Als verlinkte Quelle selten, das Google-Profil bleibt trotzdem wichtig</td></tr><tr><td>Bewertungsportale</td><td>1 %</td><td>Werden als Quelle im Antworttext kaum verlinkt</td></tr></tbody></table>
+<table><thead><tr><th>Quellentyp</th><th>Anteil bei Googles KI, KI-Empfehlungsstudie 2026 (Oktober 2026)</th><th>Was das für Ihre Arbeit heißt</th></tr></thead><tbody><tr><td>Website des Anbieters selbst</td><td>51 %</td><td>Ihre eigenen Seiten sind der größte Hebel</td></tr><tr><td>„Beste“-Listen</td><td>13 %</td><td>Vergleichslisten Ihrer Branche kommen häufiger als Quelle vor</td></tr><tr><td>Artikel</td><td>11 %</td><td>Fachbeiträge und Presseberichte kommen ebenfalls als Quelle vor</td></tr><tr><td>YouTube</td><td>7 %</td><td>Erklärvideos zu Ihren Leistungen können als Quelle dienen</td></tr><tr><td>Verzeichnisse und Karteneinträge</td><td>3 %</td><td>Als verlinkte Quelle selten, das Google-Profil bleibt trotzdem wichtig</td></tr><tr><td>Bewertungsportale</td><td>1 %</td><td>Werden als Quelle im Antworttext kaum verlinkt</td></tr></tbody></table>
 <p>Eine klare, aktuelle Seite zu jeder Leistung, die Sie anbieten, ist deshalb der erste Schritt, bevor Sie sich um Einträge auf fremden Seiten kümmern.</p>
 <p>Google verlinkt in seinen KI-Antworten also auch Inhalte, die andere über Sie veröffentlichen, und Videos spielen eine sichtbare Rolle.</p>
 <p>Das Google-Unternehmensprofil verliert damit nicht an Bedeutung, denn Google selbst nennt es in seiner Dokumentation vom Dezember 2026 als Hilfe für lokale Betriebe in KI-Antworten. Wie Sie dort an mehr Bewertungen kommen, steht im Ratgeber <a href="/wissen/mehr-google-bewertungen">Mehr Google-Bewertungen</a>.</p>
@@ -118,7 +118,7 @@ written_on: 15.12.2026
 <p>Google nennt das Unternehmensprofil in seiner Dokumentation vom Dezember 2026 als Hilfe dafür, dass lokale Betriebe in KI-Antworten und anderen Suchergebnissen erscheinen. Vollständige Angaben, aktuelle Fotos und Bewertungen zufriedener Kunden gehören deshalb zur Grundarbeit.</p>
 <h3>Woran erkenne ich, dass meine Seite in KI-Antworten verlinkt wird?</h3>
 <p>Das zeigt der Bericht zur Leistung in generativer KI in der Search Console, der laut Google seit dem 31. August 2026 für alle Properties verfügbar ist. Er zeigt Impressionen und Klicks aus der KI-Übersicht und dem KI-Modus, und wenn er fehlt, hatte Ihre Website bisher zu wenige solcher Impressionen.</p>
-<p>Wer diese Prüfung nicht allein machen möchte, kann die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a> beauftragen: Sie zeigt, wo Ihre Website bei Google und in KI-Antworten steht und was zuerst zu tun ist, kostet laut Preisliste vom Dezember 2026 ab 990 € netto und ist in 5 Arbeitstagen fertig. Eine Platzierung oder eine Nennung in der KI-Übersicht verspricht dabei niemand, weil Google das allein entscheidet.</p>
+<p>Wer diese Prüfung nicht allein machen möchte, kann die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a> beauftragen: Sie zeigt, wo Ihre Website bei Google und in KI-Antworten steht und was zuerst zu tun ist, kostet laut Preisliste vom Dezember 2026 ab 990 € und ist in 5 Arbeitstagen fertig. Eine Platzierung oder eine Nennung in der KI-Übersicht verspricht dabei niemand, weil Google das allein entscheidet.</p>
 
 ---SOURCES---
 <ul>

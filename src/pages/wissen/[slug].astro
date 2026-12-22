@@ -3,6 +3,7 @@ import Cta from '../../components/Cta.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import services from '../../../content/services.json';
 import Base from '../../layouts/Base.astro';
+import { cover } from '../../data/covers.js';
 import { getArticles } from '../../lib/articles.js';
 export function getStaticPaths() {
   return getArticles().map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -20,7 +21,7 @@ const offer = svcOf ? [svcOf.name, svcOf.lead, 'Zur Leistung'] : a.offerPage ===
 const offerUrl = svcOf || a.offerPage === '/leistungen' ? a.offerPage : '/kostenloser-check';
 const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, image: `https://mangostudio.ai${cover(a.slug)}`, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
   ...(a.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Insights', item: 'https://mangostudio.ai/wissen' },
@@ -39,7 +40,9 @@ const schema = [
         <p class="ah-m">Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a>, <time datetime={a.date}>{a.writtenOn}</time>, {a.readingTime} Min. Lesezeit</p>
       </div>
     </header>
+    <div class="wx"><img class="ah-img" src={cover(a.slug)} alt="" width="1400" height="933" fetchpriority="high" /></div>
     <div class="ab">
+      {toc.length > 6 && <nav class="ar-in" aria-label="Inhalt"><p>In diesem Artikel</p><ol>{toc.filter(([, t]) => t !== 'Kurz gesagt').map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ol></nav>}
       <div class="ar-body" set:html={body} />
       <aside class="ao">
         <div><h2>{offer[0]}</h2><p>{offer[1]}</p></div>

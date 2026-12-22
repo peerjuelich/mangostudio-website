@@ -8,7 +8,7 @@ meta_description: Welche Seiten eine Makler-Website braucht, was sie laut veröf
 answer: Eine Makler-Website bringt Eigentümer-Anfragen, wenn sie die Fragen von Eigentümern beantwortet: mit einer Seite pro Stadtteil, einer Seite zur Immobilienbewertung, einem ehrlichen Ratgeber zur Maklerwahl, eigenen Teamfotos statt Bildern aus einer Datenbank und sichtbaren Bewertungen. Dazu kommen ein vollständiges Google-Profil und strukturierte Daten vom Typ RealEstateAgent.
 answer_word: Eigentümer-Anfragen
 reading_time: 11
-offer_page: /sichtbarkeits-analyse
+offer_page: /leistungen/websites
 written_on: 13.11.2026
 ---
 

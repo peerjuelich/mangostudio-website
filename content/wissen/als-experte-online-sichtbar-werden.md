@@ -8,7 +8,7 @@ meta_description: Als Experte werden Sie sichtbar mit Personenseite, Ihrem Namen
 answer: Sie werden als Experte sichtbar, wenn Google und KI-Antworten Ihren Namen mit Ihrem Fachgebiet verbinden können: über eine Personenseite mit nachprüfbaren Qualifikationen, Ihren Namen unter jedem Fachbeitrag, eigene Daten und Erwähnungen in Fachmedien und Listen.
 answer_word: sichtbar
 reading_time: 13
-offer_page: /monatliche-betreuung
+offer_page: /leistungen/laufende-betreuung
 written_on: 15.12.2026
 ---
 
@@ -110,7 +110,7 @@ written_on: 15.12.2026
 <p>Ein bezahlter Eintrag ist Werbung, und Google behandelt Links darin entsprechend. Laut Googles Spam-Richtlinien (Stand Dezember 2026) verstoßen bezahlte Links nur dann nicht gegen die Regeln, wenn sie mit rel="sponsored" oder rel="nofollow" gekennzeichnet sind. Laut Googles Leitfaden zu den KI-Funktionen (Stand Dezember 2026) hilft die Jagd nach nicht authentischen Erwähnungen außerdem weniger, als es scheinen mag.</p>
 <h3>Wie schnell werde ich als Experte sichtbar?</h3>
 <p>Einen festen Zeitraum nennt weder Google noch OpenAI, und OpenAI schreibt ausdrücklich, dass eine Platzierung in ChatGPT nicht zugesichert ist (Stand Dezember 2026). Personenseite, Autorennamen und einheitliche Profile können Sie selbst und mit überschaubarem Aufwand umsetzen. Erwähnungen in Fachmedien und Listen wachsen langsamer, deshalb lohnt der monatliche Test, um Veränderungen zu sehen.</p>
-<p>Personenseite, Fachbeiträge, Profile und Medienarbeit brauchen jeden Monat etwas Zeit. Wer diese Pflege abgeben möchte, findet unter <a href="/leistungen/laufende-betreuung">Monatliche Betreuung</a> das laufende Angebot von Mango Studio ab 690 € im Monat netto, bei dem die beiden Gründer selbst mitarbeiten und Ihnen offen zeigen, was sich im monatlichen Test verändert.</p>
+<p>Personenseite, Fachbeiträge, Profile und Medienarbeit brauchen jeden Monat etwas Zeit. Wer diese Pflege abgeben möchte, findet unter <a href="/leistungen/laufende-betreuung">Monatliche Betreuung</a> das laufende Angebot von Mango Studio ab 690 € im Monat, bei dem die beiden Gründer selbst mitarbeiten und Ihnen offen zeigen, was sich im monatlichen Test verändert.</p>
 
 ---SOURCES---
 <ul>

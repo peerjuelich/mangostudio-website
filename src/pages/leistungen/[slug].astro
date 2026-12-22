@@ -1,14 +1,16 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
-import Vis from '../../components/Vis.astro';
 import Steps from '../../components/Steps.astro';
-import LogoRow from '../../components/LogoRow.astro';
 import Faq from '../../components/Faq.astro';
 import ResultCard from '../../components/ResultCard.astro';
 import services from '../../../content/services.json';
 import { byslug, own } from '../../data/cases.js';
 import { serviceGroups } from '../../data/nav.js';
+import { cover } from '../../data/covers.js';
+import { extra } from '../../data/services-own.js';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getArticles } from '../../lib/articles.js';
 
 export function getStaticPaths() { return services.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
 const { s } = Astro.props;
@@ -16,17 +18,14 @@ const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
 const flat = serviceGroups.flatMap((g) => g.items);
 const info = (slug) => flat.find(([, , u]) => u.endsWith('/' + slug));
 const cards = s.results.map((r) => (typeof r === 'string' ? byslug[r] : own(r.own, r.t)));
-const hc = {
-  'ki-beratung': ['Ihr KI-Fahrplan', 'ENTWURF', [['Angebote schreiben', 'zuerst'], ['Anfragen beantworten', 'danach'], ['Rechnungen vorbereiten', 'später']]],
-  'ki-einfuehrung': ['Einführung', 'WOCHE 3', [['Werkzeuge eingerichtet', '', 1], ['Mit Ihrer Software verbunden', '', 1], ['Team geschult', 'läuft']]],
-  'ki-schulung': ['Schulung', 'HEUTE', [['Angebote mit KI schreiben', '', 1], ['Was nicht in die KI gehört', '', 1], ['Eigene Aufgaben üben', 'läuft']]],
-  'software-verbinden': ['Verbindungen', 'AKTIV', [['Shop → Buchhaltung', '', 1], ['Website → CRM', '', 1], ['Kalender → WhatsApp', '', 1]]],
-  'backoffice-automatisierung': ['Heute erledigt', 'AUTOMATISCH', [['Rechnungen sortiert', '', 1], ['Aufträge angelegt', '', 1], ['Unterlagen für die Steuerberatung', '', 1]]],
-  'vertrieb-und-marketing': ['Diese Woche', 'GEPLANT', [['Newsletter', 'Di'], ['Kurzvideo', 'Do'], ['Offene Angebote nachfassen', 'Fr']]],
-  'websites': ['Neue Website', 'ONLINE', [['Lädt schnell', '', 1], ['Formular kommt bei Ihnen an', '', 1], ['Für Google und ChatGPT lesbar', '', 1]]],
-  'google-ads': ['Anzeigen', 'LIVE', [['Suchbegriffe mit Kaufabsicht', '', 1], ['Eigene Seite je Anzeige', '', 1], ['Bericht am Monatsende', '', 1]]],
-  'laufende-betreuung': ['Betreuung', 'DIESEN MONAT', [['Systeme gewartet', '', 1], ['Zwei Anpassungen umgesetzt', '', 1], ['Nächster Termin', 'geplant']]],
-}[s.slug];
+const x = extra[s.slug];
+const o = x.own;
+const first = o.type === 'flow'; // pages with an example open with it, the others open with who it is for
+const arts = getArticles(); const all = x.read.map((r) => arts.find((a) => a.slug === r)).filter(Boolean);
+// The guide that shares this page's photo becomes a text link, so no photo appears twice on the page.
+const main = all.find((a) => cover(a.slug) === `/m/svc-${s.slug}.webp`);
+const read = all.filter((a) => a !== main).slice(0, 3);
+const onlyOwn = s.results.every((r) => typeof r !== 'string');
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'] },
@@ -41,44 +40,57 @@ const schema = [
         <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
         <h1 id="h1" set:html={em(s.h1)} />
         <p class="ph-l">{s.lead}</p>
-        <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="#ergebnisse">Beispiele ansehen</a></div>
+        <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a></div>
       </div>
-      <div class="ph-v has-ph" style={`background-image:linear-gradient(180deg,rgba(18,18,18,0) 40%,rgba(18,18,18,.5)),url(/m/svc-${s.slug}.webp)`} aria-hidden="true"><div class="ph-c">{hc ? <div class="uc"><p class="uc-h"><b>{hc[0]}</b><span>{hc[1]}</span></p>{hc[2].map(([l, r, ok]) => <p class="uc-l">{l}{ok ? <span class="tick">✓</span> : <span>{r}</span>}</p>)}</div> : <Vis k={s.vis} />}</div></div>
-    </div>
-  </section>
-  <LogoRow />
-
-  <section class="sx is-tight" aria-labelledby="h-fw" style="padding-top:0">
-    <div class="wx fw">
-      <h2 class="h2" id="h-fw">Für wen ist das?</h2>
-      <ul>{s.who.map((w) => <li>{w}</li>)}</ul>
+      <div class="ph-v has-ph" style={`background-image:url(/m/svc-${s.slug}.webp)`} aria-hidden="true"></div>
     </div>
   </section>
 
-  <section class="dk3-s" aria-labelledby="h-bu">
-    <div class="dk3">
-      <h2 class="h2" id="h-bu">Was wir für Sie <em>bauen</em></h2>
-      <ul>{s.build.map(([t, d, g], i) => <li><h3>{t}</h3><p>{d}</p><p class="g">Ihr Gewinn: {g}</p></li>)}</ul>
-    </div>
-  </section>
+  <div class:list={['sv', first && 'is-first']}>
+    <section class="sx is-tight sv-w" aria-labelledby="h-fw">
+      <div class="wx sv-g">
+        <h2 class="h2" id="h-fw">Wann sich das für Sie lohnt</h2>
+        <ul class="sv-wl">{x.who.map((w) => <li>{w}</li>)}</ul>
+      </div>
+    </section>
 
-  <Steps steps={s.steps} h="So <em>läuft</em> es" />
+    <section class:list={['sv-o', 'is-' + o.type]} aria-labelledby="h-ow">
+      <div class="wx">
+        <h2 class="h2" id="h-ow">{o.h}</h2>
+        {o.p && <p class="sv-p">{o.p}</p>}
+        {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
+        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t]) => <li><h3>{k}</h3><p>{t}</p></li>)}</ul>}
+        {o.type === 'table' && <div class="sv-t"><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{a}</td><td data-l={o.b}>{b}</td></tr>)}</tbody></table></div>}
+      </div>
+    </section>
+
+    <section class="sx sv-b" aria-labelledby="h-bu">
+      <div class="wx">
+        <h2 class="h2" id="h-bu">Was wir für Sie bauen</h2>
+        <ul class="sv-bl">{s.build.map(([t, d, g]) => <li><h3>{t}</h3><p>{d}</p><p class="g">{g}</p></li>)}</ul>
+      </div>
+    </section>
+  </div>
+
+  <Steps steps={x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]))} h="So läuft es" />
 
   <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">
-      <div class="hrow is-btn"><h2 class="h2" id="h-er">Für <em>Kunden</em> gebaut</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
+      <div class="hrow is-btn"><h2 class="h2" id="h-er">{onlyOwn ? 'Bei uns selbst im Einsatz' : 'Für Kunden gebaut'}</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2', cards.length === 4 && 'is-4']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
     </div>
   </section>
 
   <Faq faq={s.faq} h="Fragen" />
 
-  <section class="sx is-tight" aria-labelledby="h-rel" style="padding-top:0">
+  <section class="sx is-tight" aria-labelledby="h-rd" style="padding-top:0">
     <div class="wx">
-      <h2 class="h2" id="h-rel" style="font-size:32px">Passt dazu</h2>
-      <div class="rel">{s.related.map((r) => { const [n, d, u] = info(r); return <a href={u}><div><b>{n}</b><span>{d}</span></div></a>; })}</div>
+      <h2 class="h2" id="h-rd">Mehr zum Thema</h2>
+      <ul class="in is-grid">{read.map((a) => <li><ArticleCard a={a} /></li>)}</ul>
+      {main && <p class="sv-r">Ausführlich erklärt: <a href={`/wissen/${main.slug}`}>{main.name}</a></p>}
+      <p class:list={["sv-r", main && "is-2"]}>Passende Leistungen: {s.related.map((r, i) => { const [n, , u] = info(r); return <>{i > 0 && (i === s.related.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>; })}</p>
     </div>
   </section>
 
-  <Cta h={em(s.cta)} />
+  <Cta h={em(x.cta || s.cta)} />
 </Base>

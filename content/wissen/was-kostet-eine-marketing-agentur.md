@@ -4,8 +4,8 @@ slug: was-kostet-eine-marketing-agentur
 cover_words: Agentur | Kosten
 category: Websites und Werbung
 seo_title: Was kostet eine Marketing-Agentur im Monat?
-meta_description: So rechnen Sie Angebote um und prüfen den Vertrag.
-answer: Werbebudget, Software und Umsatzsteuer kommen je nach Angebot hinzu. Vergleichbar werden Angebote erst, wenn Sie das Monatshonorar durch den Stundensatz teilen und die enthaltenen Leistungen nebeneinanderlegen.
+meta_description: Was eine Marketing-Agentur im Monat kostet, wie Sie Angebote in Stunden umrechnen und was im Vertrag stehen sollte. Mit Preisen von Mango Studio.
+answer: Die laufende Betreuung kostet bei Mango Studio ab 690 € im Monat, Google Ads ab 490 € im Monat plus Werbebudget. Andere Agenturen rechnen nach Stunden oder Paketen. Vergleichbar werden Angebote erst, wenn Sie das Monatshonorar durch den Stundensatz teilen und die enthaltenen Leistungen nebeneinanderlegen.
 answer_word: kostet
 reading_time: 13
 offer_page: /preise
@@ -99,7 +99,7 @@ written_on: 15.12.2026
 <p>Das Werbebudget geht an die Werbeplattform und ist vom Honorar der Agentur zu trennen. Ob ein Angebot das Werbebudget enthält, muss im Angebot stehen.</p>
 <h3>Was passiert mit meinen Konten, wenn ich die Agentur wechsle?</h3>
 <p>Wenn Ihr Unternehmen selbst Admin des Google-Ads-Kontos und Inhaber des Google-Unternehmensprofils ist, entziehen Sie der bisherigen Agentur den Zugang selbst. Laut Google (Stand Dezember 2026) können in Google Ads nur Admins Zugriffe vergeben und ändern, und beim Unternehmensprofil können nur Inhaber andere Nutzer entfernen. Liegen die Konten bei der Agentur, brauchen Sie deren Mitwirkung, deshalb gehört die Übergabe aller Zugänge in den Vertrag.</p>
-<p>Mango Studio nennt seine Preise für Analyse, Umsetzung, monatliche Betreuung und Google Ads netto und für jeden einsehbar auf der Seite <a href="/preise">Preise</a>, damit Sie diese Angebote mit der Methode aus diesem Leitfaden neben andere Angebote legen und selbst nachrechnen können.</p>
+<p>Mango Studio nennt seine Preise für Analyse, Umsetzung, monatliche Betreuung und Google Ads und für jeden einsehbar auf der Seite <a href="/preise">Preise</a>, damit Sie diese Angebote mit der Methode aus diesem Leitfaden neben andere Angebote legen und selbst nachrechnen können.</p>
 
 ---SOURCES---
 <ul>

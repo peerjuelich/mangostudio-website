@@ -56,7 +56,7 @@ written_on: 15.12.2026
 <p>Für Freelancer gibt es eine aktuelle, offen veröffentlichte Auswertung. Laut dem Beitrag „So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026“ von freelancermap vom 28.</p>
 <p>Erfahrung schlägt sich im Preis nieder. Es sind laut freelancermap die in den Profilen hinterlegten Wunschsätze, keine abgerechneten Preise. Einen eigenen Stundensatz für reine Webdesign-Freelancer nennt diese Auswertung nicht.</p>
 
-<table><thead></thead><tbody>
+<table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
 <tr><td>Analyse (Audit)</td><td>500 €</td><td>2.500 €</td><td>3.990 €</td></tr>
 <tr><td>Einmalige Umsetzung</td><td>1.499 €</td><td>2.900 €</td><td>5.000 €</td></tr>
 <tr><td>Monatliche Betreuung</td><td>249 €</td><td>1.500 €</td><td>4.000 €</td></tr>
@@ -149,7 +149,7 @@ written_on: 15.12.2026
 <p>Ja, diese Aufteilung funktioniert, wenn eine Person für das Ganze verantwortlich ist und jede beteiligte Person einen eigenen Zugang bekommt. Beziehen Sie die SEO-Fachkraft am besten schon in die Planung der Website ein, denn Google nennt die Planung einer neuen Website als besten Zeitpunkt für die Beauftragung eines SEO (Stand Dezember 2026).</p>
 <h3>Gehören mir Texte und Bilder meiner Website automatisch?</h3>
 <p>Nicht in jedem Umfang. Sind die Nutzungsarten im Vertrag nicht einzeln genannt, richtet sich laut § 31 Absatz 5 des Urheberrechtsgesetzes nach dem Vertragszweck, wofür Sie die Werke nutzen dürfen. Halten Sie deshalb schriftlich fest, wo und wie lange Sie Texte, Bilder und Gestaltung verwenden und ändern lassen dürfen.</p>
-<p>Für Betriebe, die Website, SEO und Google-Konten bei einem Ansprechpartner bündeln möchten, beschreibt die Seite <a href="/leistungen">Leistungen</a> die Angebote von Mango Studio, von der Analyse bis zur neuen Website ab 3.500 € netto. Dabei arbeiten die beiden Gründer selbst an Ihrem Projekt, und Domain, Website und Konten laufen auf Ihr Unternehmen, wie in diesem Beitrag empfohlen.</p>
+<p>Für Betriebe, die Website, SEO und Google-Konten bei einem Ansprechpartner bündeln möchten, beschreibt die Seite <a href="/leistungen">Leistungen</a> die Angebote von Mango Studio, von der Analyse bis zur neuen Website ab 3.500 €. Dabei arbeiten die beiden Gründer selbst an Ihrem Projekt, und Domain, Website und Konten laufen auf Ihr Unternehmen, wie in diesem Beitrag empfohlen.</p>
 
 ---SOURCES---
 <ul>

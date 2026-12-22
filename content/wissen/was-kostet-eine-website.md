@@ -4,16 +4,16 @@ slug: was-kostet-eine-website
 cover_words: Website | Kosten
 category: Websites und Werbung
 seo_title: Was kostet eine Website für kleine Unternehmen?
-meta_description: Ein Baukasten kostet laut STRATO 9 € im Monat plus 15 € Einrichtung. Dazu kommen Domain, Pflege und Pflichtposten wie Impressum und Cookie-Einwilligung.
-answer: Zum Budget gehören außerdem Domain, Pflege, Impressum, Datenschutzerklärung, Cookie-Einwilligung und je nach Angebot die Barrierefreiheit nach dem BFSG.
+meta_description: Ein Baukasten kostet laut STRATO 9 € im Monat, eine neue Website von Mango Studio ab 3.500 €. Was dazukommt und wie Sie Angebote vergleichen.
+answer: Selbst gebaut mit einem Baukasten kostet eine Website rund 9 € im Monat plus Ihre Zeit. Eine neue Website von Mango Studio gibt es ab 3.500 €, die Überarbeitung einer bestehenden ab 1.900 €, jeweils zum Festpreis.
 answer_word: kostet
 reading_time: 15
-offer_page: /umsetzung
+offer_page: /leistungen/websites
 written_on: 15.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
-<p>Was eine Website kostet, entscheidet zuerst der Weg: selbst bauen mit einem Baukasten, selbst bauen mit WordPress bei einem Hoster, oder bauen lassen von einem Freelancer oder einer Agentur. Die Preise in diesem Beitrag stammen von den Preisseiten der Anbieter selbst und wurden am 15.12.2026 geprüft. Für Website-Projekte von Freelancern und Agenturen gibt es keine unabhängige Preisliste, deshalb nennt dieser Beitrag dafür keine Spanne, sondern zeigt, wie Sie ein Angebot nachrechnen.</p>
+<p>Was eine Website kostet, entscheidet zuerst der Weg: selbst bauen mit einem Baukasten, selbst bauen mit WordPress bei einem Hoster, oder bauen lassen von einem Freelancer oder einer Agentur. Die Preise in diesem Beitrag stammen von den Preisseiten der Anbieter selbst und wurden am 15.12.2026 geprüft. Für Website-Projekte von Agenturen gibt es keine unabhängige Preisliste. Als Anhaltspunkt nennen wir unsere eigenen Preise: Eine neue Website kostet bei Mango Studio ab 3.500 €, die Überarbeitung einer bestehenden ab 1.900 €. Zum Budget gehören außerdem Domain, Pflege, Impressum, Datenschutzerklärung und Cookie-Einwilligung.</p>
 
 
 <h2>Welche Wege gibt es, und was kosten sie einmalig und im Monat?</h2>
@@ -111,7 +111,7 @@ written_on: 15.12.2026
 <p>Nein, laut § 25 TDDDG ist eine Einwilligung nur nötig, wenn Informationen auf dem Gerät gespeichert oder ausgelesen werden, die nicht unbedingt erforderlich sind. Nutzt Ihre Website keine Statistik-, Werbe- oder Fremddienste dieser Art, kann das Banner entfallen. Prüfen Sie dafür jeden eingebundenen Dienst einzeln.</p>
 <h3>Wie viel kostet ein Freelancer pro Stunde?</h3>
 <p>Laut Freelancer-Kompass 2026 von freelancermap lag der durchschnittliche Stundensatz im deutschsprachigen Raum 2026 bei 103 €. Die Zahl gilt für alle befragten Fachgebiete und ist kein eigener Wert für Webdesign. Entscheidend ist, wie viele Stunden das Angebot für Ihre Website ansetzt.</p>
-<p>Wenn Sie Ihre neue Website nicht selbst bauen möchten, zeigt die Seite <a href="/leistungen/sichtbarkeit-google-ki">Umsetzung</a>, was Mango Studio dabei übernimmt: mit neuer Website ab 3.500 € netto, beide Gründer arbeiten selbst am Projekt. Wer lieber selbst baut und dabei Anleitung möchte, findet dort auch die Begleitete Umsetzung für 490 € netto.</p>
+<p>Wenn Sie Ihre neue Website nicht selbst bauen möchten, zeigt die Seite <a href="/leistungen/websites">Websites</a>, was Mango Studio für Sie übernimmt. Den Festpreis kennen Sie vor dem Start, und die Gründer arbeiten selbst an Ihrem Projekt.</p>
 
 ---SOURCES---
 <ul>
