@@ -9,7 +9,7 @@ const reuse = {
   'individuelle-software-oder-standard': 'svc-unternehmenssoftware',
   'eigenes-crm-oder-abo': 'svc-crm',
   'software-verbinden': 'svc-software-verbinden',
-  'lead-radar': 'svc-lead-radare',
+  'lead-radar': 'svc-lead-radare-berlin',
   'google-ads-oder-seo': 'svc-google-ads',
   'was-kostet-eine-website': 'svc-websites',
   'was-kostet-geo-optimierung': 'foto-team',
@@ -25,4 +25,5 @@ const reuse = {
   'studio-online-gefunden-werden': 'br-fitness-und-pilatesstudios',
   'versicherungsmakler-finanzberater-online-finden': 'br-versicherungs-und-finanzberater',
 };
+export const svcPhoto = (slug) => `/m/svc-${slug === 'lead-radare' ? 'lead-radare-berlin' : slug}.webp`;
 export const cover = (slug) => `/m/${reuse[slug] || 'art-' + slug}.webp`;

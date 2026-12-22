@@ -7,7 +7,7 @@ import ResultCard from '../../components/ResultCard.astro';
 import services from '../../../content/services.json';
 import { byslug, own } from '../../data/cases.js';
 import { serviceGroups } from '../../data/nav.js';
-import { cover } from '../../data/covers.js';
+import { cover, svcPhoto } from '../../data/covers.js';
 import { extra } from '../../data/services-own.js';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getArticles } from '../../lib/articles.js';
@@ -23,7 +23,7 @@ const o = x.own;
 const first = o.type === 'flow'; // pages with an example open with it, the others open with who it is for
 const arts = getArticles(); const all = x.read.map((r) => arts.find((a) => a.slug === r)).filter(Boolean);
 // The guide that shares this page's photo becomes a text link, so no photo appears twice on the page.
-const main = all.find((a) => cover(a.slug) === `/m/svc-${s.slug}.webp`);
+const main = all.find((a) => cover(a.slug) === svcPhoto(s.slug));
 const read = all.filter((a) => a !== main).slice(0, 3);
 const onlyOwn = s.results.every((r) => typeof r !== 'string');
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
@@ -42,7 +42,7 @@ const schema = [
         <p class="ph-l">{s.lead}</p>
         <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a></div>
       </div>
-      <div class="ph-v has-ph" style={`background-image:url(/m/svc-${s.slug}.webp)`} aria-hidden="true"></div>
+      <div class="ph-v has-ph" style={`background-image:url(${svcPhoto(s.slug)})`} aria-hidden="true"></div>
     </div>
   </section>
 
@@ -66,7 +66,7 @@ const schema = [
 
     <section class="sx sv-b" aria-labelledby="h-bu">
       <div class="wx">
-        <h2 class="h2" id="h-bu">Was wir für Sie bauen</h2>
+        <h2 class="h2" id="h-bu">{['ki-beratung', 'ki-schulung', 'laufende-betreuung'].includes(s.slug) ? 'Was Sie bekommen' : 'Was wir für Sie bauen'}</h2>
         <ul class="sv-bl">{s.build.map(([t, d, g]) => <li><h3>{t}</h3><p>{d}</p><p class="g">{g}</p></li>)}</ul>
       </div>
     </section>

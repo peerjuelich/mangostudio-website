@@ -5,6 +5,7 @@ import Vis from '../components/Vis.astro';
 import Steps from '../components/Steps.astro';
 import LogoRow from '../components/LogoRow.astro';
 import services from '../../content/services.json';
+import { svcPhoto } from '../data/covers.js';
 import { serviceGroups } from '../data/nav.js';
 const intro = [
   'Wir zeigen Ihnen, wo KI in Ihrem Unternehmen Zeit und Geld spart, führen sie ein und sorgen dafür, dass Ihr Team sicher damit arbeitet.',
@@ -30,7 +31,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
           <ul class="hc">
             {g.items.map(([n, d, u]) => (
               <li><a href={u}>
-                <div class="hc-v has-ph" style={`background-image:url(/m/svc-${u.split('/').pop()}.webp)`} aria-hidden="true"></div>
+                <div class="hc-v has-ph" style={`background-image:url(${svcPhoto(u.split('/').pop())})`} aria-hidden="true"></div>
                 <div class="hc-t"><h3>{n}</h3><p>{d}</p><span>Mehr erfahren</span></div>
               </a></li>
             ))}
