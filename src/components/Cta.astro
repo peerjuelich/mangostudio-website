@@ -2,7 +2,7 @@
 // Closing block on every page: talk to us, or type in a website for the free check.
 const { id = 'h-ct', h = 'Was sollen wir für Sie bauen?', check = true } = Astro.props;
 ---
-<section class="ct2" aria-labelledby={id}>
+<section class:list={['ct2', !check && 'is-solo']} aria-labelledby={id}>
   <div class="ct2-in">
     <h2 id={id} set:html={h} />
     <div class="ct2-g">

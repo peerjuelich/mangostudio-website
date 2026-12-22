@@ -41,3 +41,17 @@ export const trades = [
     ['Ein Radar für Veranstaltungen', 'Es findet Firmenfeiern, Messen und Stadtfeste, bevor das Programm steht.'],
     ['Angebote mit einem Klick', 'Datum, Ort und Besetzung ergeben sofort ein fertiges Angebot zum Verschicken.']]],
 ];
+
+// What a customer of this trade types into ChatGPT. Shown in the answer card below the picker.
+export const asks = {
+  "/handwerk-und-werkstaetten": "Ich suche einen zuverlässigen Elektriker für meine Altbauwohnung. Wen kannst du empfehlen?",
+  "/immobilienmakler": "Welcher Makler in Hamburg ist gut, wenn ich meine Wohnung verkaufen will?",
+  "/aerzte-und-praxen": "Welcher Zahnarzt in Köln nimmt neue Patienten auf?",
+  "/gastronomie-und-hotels": "Kennst du ein gutes Restaurant in Hamburg für ein Geschäftsessen?",
+  "/online-shops-und-marken": "Welche Kaffeebohnen für meine Siebträgermaschine sind gut?",
+  "/steuerberater-und-kanzleien": "Kannst du mir einen guten Steuerberater für Selbstständige empfehlen?",
+  "/fitness-und-pilatesstudios": "Welches Pilatesstudio in München ist gut für Anfänger?",
+  "/logistik-und-b2b-dienstleister": "Welche Spedition in Bielefeld ist gut für regelmäßige Lieferungen?",
+  "/versicherungs-und-finanzberater": "Kannst du mir einen unabhängigen Versicherungsmakler in Hannover empfehlen?",
+  "/bands-kuenstler-und-events": "Welche Band für unsere Hochzeit in Hamburg ist gut?"
+};

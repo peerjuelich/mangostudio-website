@@ -2,7 +2,7 @@
  {
   "slug": "online-shops-und-marken",
   "crumb": "Online-Shops und Marken",
-  "title": "Software, KI und Marketing für Online-Shops und Marken | Mango Studio",
+  "title": "SEO für Online-Shops, Marketing und KI | Mango Studio",
   "description": "Mango Studio baut KI-Kundenservice, Abo-Systeme, Dashboards und Marketing für Online-Shops und Marken, damit mehr Bestellungen im eigenen Shop ankommen.",
   "h1": "Mehr Bestellungen im *eigenen* Shop.",
   "lead": "Wir bauen die Software, die Abläufe und das Marketing, mit denen Ihr Shop wächst, ohne dass Ihr Team mehr arbeiten muss.",
@@ -173,12 +173,29 @@
   "logos": [
    1,
    6
+  ],
+  "named": [
+   [
+    "Ihre Produktseite",
+    "Bei Produkten liest ChatGPT vor allem die Shops selbst, viel mehr als Testberichte.",
+    "Wir schreiben Produktseiten, die sagen, wofür und für wen ein Produkt gut ist."
+   ],
+   [
+    "Preis und Verfügbarkeit",
+    "Preis und Packungsgröße stehen oft direkt in der Antwort.",
+    "Wir zeichnen Ihre Produkte so aus, dass diese Angaben immer stimmen."
+   ],
+   [
+    "Listen und Foren",
+    "Bestenlisten und Reddit fließen vor allem bei Google mit ein.",
+    "Wir bringen Ihre Produkte dorthin, wo über Ihre Kategorie gesprochen wird."
+   ]
   ]
  },
  {
   "slug": "immobilienmakler",
   "crumb": "Immobilienmakler",
-  "title": "Software, KI und Marketing für Immobilienmakler | Mango Studio",
+  "title": "Marketing für Immobilienmakler: Website, KI und Software",
   "description": "Mango Studio baut für Maklerbüros Websites, CRM-Anbindungen, KI-Rezeption und Sichtbarkeit in Google und ChatGPT, damit mehr Eigentümer direkt bei Ihnen anfragen.",
   "h1": "Mehr Eigentümer, die *Sie* anrufen.",
   "lead": "Wir bauen die Website, die Abläufe und die Sichtbarkeit, mit denen Eigentümer Ihr Büro finden, bevor ihr Objekt auf einem Portal steht.",
@@ -346,12 +363,29 @@
    2,
    3,
    7
+  ],
+  "named": [
+   [
+    "Bewertungen",
+    "ChatGPT nennt zuerst Büros mit 4,9 oder 5 Sternen und meist mehr als 100 Google-Bewertungen.",
+    "Wir bauen den Ablauf, der jeden zufriedenen Kunden zur richtigen Zeit fragt."
+   ],
+   [
+    "Maklerlisten",
+    "Seiten wie MaklerRank oder Deutschlands Experten werden ständig gelesen, Portale wie ImmoScout24 kaum.",
+    "Wir legen Ihre Profile dort an und halten alle Angaben gleich."
+   ],
+   [
+    "Seiten für Ihre Orte",
+    "Google zitiert Makler, die Fragen zu ihrem Stadtteil und zur Bewertung selbst beantworten.",
+    "Wir bauen Ihnen eine Seite je Stadtteil und eine zur Immobilienbewertung."
+   ]
   ]
  },
  {
   "slug": "aerzte-und-praxen",
   "crumb": "Ärzte und Praxen",
-  "title": "Software, KI und Website für Arztpraxen und Zahnarztpraxen | Mango Studio",
+  "title": "Praxismarketing, Website und KI für Ärzte und Zahnärzte",
   "description": "Mango Studio baut für Praxen KI-Rezeption, Online-Terminbuchung, Websites und Abläufe, die das Praxisteam am Telefon und im Büro entlasten.",
   "h1": "Weniger Telefon, mehr Zeit für *Patienten*.",
   "lead": "Wir bauen die Rezeption, die Abläufe und die Website, mit denen Ihre Praxis erreichbar ist, ohne dass Ihr Team den ganzen Tag telefoniert.",
@@ -504,12 +538,29 @@
    ]
   ],
   "cta": "Machen Sie Ihr Praxistelefon *frei*.",
-  "logos": []
+  "logos": [],
+  "named": [
+   [
+    "Nehmen Sie neue Patienten auf?",
+    "ChatGPT empfiehlt Praxen, bei denen dieser Satz deutlich auf der Website steht.",
+    "Wir schreiben ihn dorthin, wo ihn Patienten und Google sofort finden."
+   ],
+   [
+    "Ihre eigene Website",
+    "Sie ist die wichtigste Quelle, weit vor jeder Bewertungsseite.",
+    "Wir bauen eine Seite für jede Behandlung, mit Kassen, Zeiten und Terminbuchung."
+   ],
+   [
+    "Arztportale",
+    "Jameda und Doctolib tauchen in den Antworten regelmäßig auf.",
+    "Wir bringen Ihre Profile dort auf denselben Stand wie Ihre Website."
+   ]
+  ]
  },
  {
   "slug": "handwerk-und-werkstaetten",
   "crumb": "Handwerk und Werkstätten",
-  "title": "Software, KI und Website für Handwerksbetriebe | Mango Studio",
+  "title": "Website für Handwerker, Software und KI | Mango Studio",
   "description": "Mango Studio baut für Handwerker und Werkstätten Angebots-Assistenten, Büro-Automatisierung, Websites und Anfragen, die direkt in Ihrer Handwerkersoftware ankommen.",
   "h1": "Mehr Aufträge, weniger *Papierkram*.",
   "lead": "Wir bauen die Werkzeuge, mit denen Angebote schneller rausgehen, Anfragen vollständig ankommen und abends nicht mehr das Büro wartet.",
@@ -657,12 +708,29 @@
    ]
   ],
   "cta": "Machen Sie Feierabend, wenn *Feierabend* ist.",
-  "logos": []
+  "logos": [],
+  "named": [
+   [
+    "Ihr Spezialgebiet",
+    "Wer nach Altbau fragt, bekommt Betriebe genannt, die Altbau auf ihrer Website zeigen.",
+    "Wir bauen eine Seite für jede Arbeit, für die Sie angerufen werden wollen."
+   ],
+   [
+    "Bewertungen",
+    "Fast alle genannten Betriebe haben zwischen 4,8 und 5 Sterne. Die Zahl der Bewertungen darf kleiner sein, als viele denken.",
+    "Wir bauen die Nachfrage nach jeder fertigen Baustelle ein."
+   ],
+   [
+    "Betriebslisten",
+    "Deutschlands Experten, Handwerksratgeber und in Österreich Herold werden mitgelesen.",
+    "Wir tragen Sie ein und halten Adresse und Telefon überall gleich."
+   ]
+  ]
  },
  {
   "slug": "steuerberater-und-kanzleien",
   "crumb": "Steuerberater und Kanzleien",
-  "title": "Software, KI und Marketing für Steuerkanzleien | Mango Studio",
+  "title": "Marketing, KI und Software für Steuerberater und Kanzleien",
   "description": "Mango Studio baut für Steuerkanzleien Mandantenportale, Beleg-Automatisierung, KI-Assistenten und Websites, die die passenden Mandanten bringen.",
   "h1": "Mehr Zeit für *Beratung*, weniger für Belege.",
   "lead": "Wir automatisieren, was Ihre Kanzlei jeden Monat Stunden kostet, und bringen Ihnen die Mandanten, die zu Ihnen passen.",
@@ -813,12 +881,29 @@
    ]
   ],
   "cta": "Geben Sie Ihrer Kanzlei *Zeit* zurück.",
-  "logos": []
+  "logos": [],
+  "named": [
+   [
+    "Für wen Sie arbeiten",
+    "Fragt ein Selbstständiger, gewinnt die Kanzlei, die Selbstständige auf ihrer Website nennt.",
+    "Wir bauen eine Seite für jede Mandantengruppe, die Sie wollen."
+   ],
+   [
+    "Ihre eigene Website",
+    "Rund die Hälfte der Quellen sind Websites von Kanzleien.",
+    "Wir schreiben klar auf, welche Fälle Sie annehmen und wie ein Mandat beginnt."
+   ],
+   [
+    "Kammer und Verzeichnisse",
+    "Die Suche der Steuerberaterkammer und Seiten wie Trustlocal stützen die Empfehlung.",
+    "Wir gleichen Ihre Einträge dort mit Ihrer Website ab."
+   ]
+  ]
  },
  {
   "slug": "gastronomie-und-hotels",
   "crumb": "Gastronomie und Hotels",
-  "title": "Software, KI und Marketing für Restaurants und Hotels | Mango Studio",
+  "title": "Restaurant- und Hotelmarketing, Software und KI",
   "description": "Mango Studio baut für Restaurants und Hotels KI-Rezeption, Direktbuchung, Bewertungsabläufe und Websites, damit mehr Gäste direkt bei Ihnen reservieren.",
   "h1": "Mehr Gäste, die *direkt* buchen.",
   "lead": "Wir bauen die Rezeption, die Buchungswege und die Sichtbarkeit, mit denen Gäste bei Ihnen reservieren statt über Portale.",
@@ -969,12 +1054,29 @@
    ]
   ],
   "cta": "Mehr Gäste, die *wiederkommen*.",
-  "logos": []
+  "logos": [],
+  "named": [
+   [
+    "Restaurantführer",
+    "Beim Essen verlässt sich ChatGPT vor allem auf andere: Falstaff, Michelin, OpenTable und Tripadvisor.",
+    "Wir pflegen Ihre Einträge und liefern Bilder, Karte und Angaben, die überzeugen."
+   ],
+   [
+    "Der Anlass",
+    "Gäste fragen nach Geschäftsessen, Geburtstag oder einem besonderen Abend.",
+    "Wir bauen eine Seite für jeden Anlass, mit Karte, Räumen und Reservierung."
+   ],
+   [
+    "Preise und Zeiten",
+    "ChatGPT zeigt Preisniveau und Lage direkt neben dem Namen, auch wenn sie veraltet sind.",
+    "Wir sorgen dafür, dass überall dieselben, aktuellen Angaben stehen."
+   ]
+  ]
  },
  {
   "slug": "fitness-und-pilatesstudios",
   "crumb": "Fitness und Studios",
-  "title": "Software, KI und Marketing für Fitness- und Pilatesstudios | Mango Studio",
+  "title": "Marketing für Fitnessstudios und Pilatesstudios, mit KI",
   "description": "Mango Studio baut für Fitness- und Pilatesstudios Probetrainings-Abläufe, KI-Rezeption, Websites und Sichtbarkeit, damit aus Interessenten Mitglieder werden.",
   "h1": "Aus Probetrainings werden *Mitglieder*.",
   "lead": "Wir bauen die Abläufe, die Website und die Sichtbarkeit, mit denen neue Kunden Ihr Studio finden, buchen und bleiben.",
@@ -1124,12 +1226,29 @@
   "cta": "Machen Sie aus Besuchern *Mitglieder*.",
   "logos": [
    8
+  ],
+  "named": [
+   [
+    "Kursportale",
+    "ClassPass, Studiomaps und Eversports gehören zu den meistgelesenen Quellen.",
+    "Wir halten Ihre Profile dort vollständig und führen Interessenten auf Ihre eigene Buchung."
+   ],
+   [
+    "Für wen der Kurs ist",
+    "Wer als Anfänger fragt, bekommt Studios genannt, die Anfänger ausdrücklich ansprechen.",
+    "Wir bauen Seiten für Einsteiger, Schwangere, Rücken und jede Gruppe, die Sie suchen."
+   ],
+   [
+    "Gute Bewertungen",
+    "Schon Studios mit wenigen Dutzend Bewertungen werden empfohlen, wenn die Sterne stimmen.",
+    "Wir fragen Ihre Mitglieder im richtigen Moment."
+   ]
   ]
  },
  {
   "slug": "logistik-und-b2b-dienstleister",
   "crumb": "Logistik und B2B",
-  "title": "Software, KI und Vertrieb für Logistik und B2B-Dienstleister | Mango Studio",
+  "title": "B2B-Leadgenerierung, Software und KI für Logistik",
   "description": "Mango Studio baut für Speditionen und B2B-Dienstleister Lead-Radare, Angebotsrechner, CRM und Anfragen, die direkt in Ihrer Disposition ankommen.",
   "h1": "Neue Kunden, *bevor* sie ausschreiben.",
   "lead": "Wir bauen die Radare, Rechner und Abläufe, mit denen Ihr Vertrieb neue Kunden früh findet und Anfragen schneller beantwortet.",
@@ -1292,12 +1411,29 @@
   "cta": "Finden Sie Ihren nächsten *Großkunden*.",
   "logos": [
    5
+  ],
+  "named": [
+   [
+    "Ihre eigene Website",
+    "Sieben von zehn Quellen in ChatGPT sind hier Websites von Anbietern, so viele wie in kaum einer anderen Branche.",
+    "Wir bauen eine Seite für jede Leistung und jede Strecke, die Sie verkaufen wollen."
+   ],
+   [
+    "Das Wort Geschäftskunden",
+    "ChatGPT hebt Anbieter hervor, die feste Touren und Firmenkunden ausdrücklich ansprechen.",
+    "Wir schreiben Ihre Website für den Einkäufer, der Sie sucht."
+   ],
+   [
+    "Ein direkter Kontakt",
+    "ChatGPT zeigt Telefonnummer und Adresse gleich mit an.",
+    "Wir sorgen dafür, dass jede Anfrage in Minuten beantwortet wird."
+   ]
   ]
  },
  {
   "slug": "versicherungs-und-finanzberater",
   "crumb": "Versicherung und Finanzen",
-  "title": "KI und Marketing für Versicherungs- und Finanzberater",
+  "title": "Marketing für Versicherungsmakler und Finanzberater",
   "description": "Mango Studio baut für Versicherungsmakler und Finanzberater Terminbuchung, Kundenportale, KI-Assistenten und eine eigene Website, die Vertrauen schafft.",
   "h1": "Mehr Beratungstermine, mehr *Vertrauen*.",
   "lead": "Wir bauen die Website, die Abläufe und die Sichtbarkeit, mit denen Kunden Sie finden, Ihnen vertrauen und direkt einen Termin buchen.",
@@ -1444,12 +1580,29 @@
    ]
   ],
   "cta": "Mehr Kunden, die *Ihnen* vertrauen.",
-  "logos": []
+  "logos": [],
+  "named": [
+   [
+    "Das Wort unabhängig",
+    "Wer einen unabhängigen Makler sucht, bekommt Büros genannt, die ihre Unabhängigkeit erklären.",
+    "Wir schreiben auf, wie Sie arbeiten und wer Sie bezahlt, in einfachen Worten."
+   ],
+   [
+    "Bewertungen",
+    "Fast alle genannten Büros haben 4,9 oder 5 Sterne.",
+    "Wir fragen Ihre Kunden nach jedem geregelten Schaden und jedem Abschluss."
+   ],
+   [
+    "Verzeichnisse",
+    "Das Vermittlerregister und Das Örtliche werden mitgelesen.",
+    "Wir gleichen Name, Adresse und Telefon überall ab."
+   ]
+  ]
  },
  {
   "slug": "bands-kuenstler-und-events",
   "crumb": "Bands, Künstler und Events",
-  "title": "Website und Buchungsanfragen für Bands und Eventdienstleister",
+  "title": "Marketing und Website für Bands, Künstler und Events",
   "description": "Mango Studio baut für Bands, Künstler und Eventdienstleister Websites, Buchungsanfragen und Sichtbarkeit, damit mehr passende Anfragen direkt bei Ihnen ankommen.",
   "h1": "Mehr Buchungen, die zu *Ihnen* passen.",
   "lead": "Wir bauen die Website, die Anfragewege und die Sichtbarkeit, mit denen Veranstalter und Brautpaare Sie direkt buchen.",
@@ -1609,6 +1762,23 @@
   "cta": "Mehr Bühnen, die zu Ihnen *passen*.",
   "logos": [
    9
+  ],
+  "named": [
+   [
+    "Buchungsportale",
+    "Eventpeppers und Eventzone sind die wichtigsten Quellen, noch vor den Websites der Bands.",
+    "Wir füllen Ihre Profile mit Videos, Besetzung und Bewertungen."
+   ],
+   [
+    "Ein sichtbarer Preis",
+    "Wo ein Preis ab einer Summe steht, übernimmt ihn ChatGPT in die Antwort.",
+    "Wir bauen eine Preisseite, die Anfragen bringt, die zu Ihnen passen."
+   ],
+   [
+    "Anlass und Stadt",
+    "Brautpaare fragen nach Hochzeit und Ort zusammen.",
+    "Wir bauen eine Seite für jede Stadt und jeden Anlass, für den Sie gebucht werden wollen."
+   ]
   ]
  }
 ]

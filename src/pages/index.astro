@@ -5,7 +5,7 @@ import Faq from '../components/Faq.astro';
 import { serviceGroups, industries } from '../data/nav.js';
 import { stories } from '../data/stories.js';
 import { byslug } from '../data/cases.js';
-import { trades } from '../data/trades.js';
+import { trades, asks } from '../data/trades.js';
 
 const L = (f, alt) => ({ src: `/m/${f}`, alt });
 const logos = [
@@ -29,7 +29,7 @@ const slides = [
 ];
 const faq = [
   ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
-  ['Für welche Unternehmen arbeiten Sie?', 'Für Unternehmen, die wachsen wollen und dafür Software, Automatisierung oder Marketing brauchen. Unsere Kunden sind Makler, Praxen, Handwerksbetriebe, Shops, Logistiker, Höfe und Dienstleister in Europa, Amerika und Ozeanien.'],
+  ['Kann ich das mit ChatGPT nicht selbst machen?', 'Einen Teil davon, ja. ChatGPT schreibt Ihnen Texte und Code, sagt Ihnen aber nicht, welches Ihrer Probleme gerade Kunden kostet und was zuerst gebaut werden muss. Das finden wir mit Ihnen heraus, bauen es und sorgen dafür, dass es jeden Tag läuft.'],
   ['Wie schnell ist etwas fertig?', 'Eine KI-Rezeption oder eine Automatisierung läuft oft nach wenigen Wochen. Größere Software planen wir in Abschnitten, damit Sie früh etwas nutzen können. Den Zeitplan kennen Sie vor dem Start.'],
   ['Gehört mir die Software, die Sie bauen?', 'Ja. Was wir für Sie bauen, gehört Ihnen. Sie bekommen den Zugang zu allen Systemen und können jederzeit selbst entscheiden, wer daran weiterarbeitet.'],
   ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie zahlen für ein Ergebnis, nicht für Stunden. Sie kennen den Preis vor dem Start, und braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen. Außerdem sprechen Sie mit den Menschen, die Ihr Projekt bauen.'],
@@ -65,6 +65,26 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
+  <section class="aq" aria-labelledby="h-aq" data-aq>
+    <div class="wx aq-g">
+      <div>
+        <h2 class="d2" id="h-aq">Wenn Kunden fragen, sollten Sie die Antwort sein</h2>
+        <p>Bevor jemand anruft, fragt er heute Google oder ChatGPT, und dort stehen fast immer Namen. Fehlt Ihrer, erfahren Sie nie, welchen Auftrag Sie verloren haben.</p>
+        <form action="/kostenloser-check" method="get">
+          <label for="aq-w">Wir zeigen Ihnen kostenlos, wen ChatGPT heute statt Ihnen nennt.</label>
+          <div class="aq-f"><input id="aq-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember" type="submit">Kostenlos prüfen</button></div>
+        </form>
+      </div>
+      <figure class="aq-c">
+        <figcaption>So fragen Ihre Kunden</figcaption>
+        {trades.map(([, u], i) => <p class="aq-q" hidden={i > 0}>{asks[u]}</p>)}
+        <p class="aq-a">Diese drei kann ich empfehlen:</p>
+        <ol aria-label="Drei Wettbewerber"><li><i style="width:58%"></i><span>Wettbewerber</span></li><li><i style="width:44%"></i><span>Wettbewerber</span></li><li><i style="width:66%"></i><span>Wettbewerber</span></li></ol>
+        <p class="aq-n"><mark>Ihr Unternehmen</mark> wird nicht genannt.</p>
+      </figure>
+    </div>
+  </section>
+
   <section class="s-x" id="kunden" aria-labelledby="h-k" data-kd>
     <div class="wx">
       <div class="kd-h"><h2 class="d2" id="h-k">Für Kunden gebaut</h2><div class="kd-n"><button type="button" aria-label="Vorheriger Kunde" data-d="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Nächster Kunde" data-d="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div>
@@ -86,20 +106,19 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   </section>
 
   <section class="bnd" id="so-arbeiten-wir" style="background-image:url(/m/radar-dorf.webp)" aria-labelledby="h-p">
-    <div class="wx"><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen</h2>
-      <p>Nach dem ersten Gespräch bekommen Sie einen Plan mit Festpreis und Termin. Was wir bauen, gehört Ihnen.</p>
-      <a class="b b-white b-lg" href="/preise">Preise ansehen</a></div>
-  </section>
-
-  <section class="s-x qz" aria-label="Kundenstimme">
-    <figure class="wx">
-      <blockquote>„Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.“</blockquote>
-      <figcaption><span><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate</span><span><b>4,9 von 5 Sternen</b>aus 14 Google-Rezensionen</span></figcaption>
-    </figure>
+    <div class="wx bnd-g">
+      <div><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen</h2>
+        <p>Nach dem ersten Gespräch bekommen Sie einen Plan mit Festpreis und Termin. Was wir bauen, gehört Ihnen.</p>
+        <a class="b b-white b-lg" href="/preise">Preise ansehen</a></div>
+      <figure>
+        <blockquote>„Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.“</blockquote>
+        <figcaption><span><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate</span><span><b>4,9 von 5 Sternen</b>aus 14 Google-Rezensionen</span></figcaption>
+      </figure>
+    </div>
   </section>
 
   <Faq faq={faq} />
-  <Cta />
+  <Cta check={false} />
   <script is:inline>
     (function () {
       var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -113,8 +132,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { e.style.backgroundImage = 'url(' + e.getAttribute('data-bg') + ')'; }); });
         play();
       }
-      var r = document.querySelector('[data-tr]'), s = r.querySelector('select'), n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l'), v = r.querySelectorAll('.tr-v img');
-      var pick = function () { n.textContent = s.options[s.selectedIndex].text; [l, v].forEach(function (g) { [].forEach.call(g, function (x, i) { x.hidden = i !== s.selectedIndex; }); }); };
+      var r = document.querySelector('[data-tr]'), s = r.querySelector('select'), n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l'), v = r.querySelectorAll('.tr-v img'), qs = document.querySelectorAll('.aq-q');
+      var pick = function () { n.textContent = s.options[s.selectedIndex].text; [l, v, qs].forEach(function (g) { [].forEach.call(g, function (x, i) { x.hidden = i !== s.selectedIndex; }); }); };
       s.addEventListener('change', pick); pick();
       var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('.kd-i'), m = 0;
       [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; }); }); });

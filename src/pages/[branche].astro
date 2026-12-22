@@ -38,7 +38,7 @@ const schema = [
     <div class="fr">{scene ? <Scene of={scene} /> : <img class="sn sn-img" src={`/m/br-${d.slug}.webp`} alt="" />}</div>
   </section>
 
-  <nav class="ib-bar" aria-label="Auf dieser Seite"><div class="wx"><a href="#fuer-wen">Für wen</a><a href="#hoeren">Was wir hören</a><a href="#bauen">Was wir bauen</a><a href="#software">Ihre Software</a><a href="#ergebnisse">Ergebnisse</a><a href="#fragen">Fragen</a></div></nav>
+  <nav class="ib-bar" aria-label="Auf dieser Seite"><div class="wx"><a href="#fuer-wen">Für wen</a><a href="#hoeren">Was wir hören</a><a href="#bauen">Was wir bauen</a><a href="#empfohlen">ChatGPT</a><a href="#software">Ihre Software</a><a href="#ergebnisse">Ergebnisse</a><a href="#fragen">Fragen</a></div></nav>
 
   <section class="sx is-tight" id="fuer-wen" aria-labelledby="h-fw">
     <div class="wx fw">
@@ -59,6 +59,18 @@ const schema = [
       <h2 class="h2" id="h-bu" set:html={d.build_label.replace(/bauen$/, '<em>bauen</em>')} />
       <p>Jedes System passt zu Ihrem Betrieb und Ihrer Software. Sie wählen, womit wir anfangen.</p>
       <ul>{d.build.map(([t, x, g, u], i) => <li><a class="dk3-a" href={u}><span class:list={['sq', 'is-' + (i % 3)]}></span><h3>{t}</h3><p>{x}</p><p class="g">{g}</p></a></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="s-x wn" id="empfohlen" aria-labelledby="h-wn">
+    <div class="wx">
+      <h2 class="h2" id="h-wn">Was entscheidet, wen ChatGPT in Ihrer Branche nennt</h2>
+      <ol>{d.named.map(([t, w, we]) => <li><h3>{t}</h3><p>{w}</p><p class="wn-w">{we}</p></li>)}</ol>
+      {d.slug === 'immobilienmakler' && <div class="wn-t">
+        <div><h3>Wie viele Bewertungen brauchen Sie in Ihrer Stadt?</h3><p>So viele Google-Bewertungen hat das Maklerbüro, das ChatGPT dort zuerst nennt.</p><a class="tl-a" href="/wissen/makler-in-chatgpt">Den ganzen Vergleich lesen</a></div>
+        <table><caption class="vh-x">Google-Bewertungen des zuerst genannten Maklerbüros je Stadt</caption><tbody>{[['Lüneburg', '88'], ['Hannover', '106'], ['Hamburg', '175'], ['München', '214'], ['Bielefeld', '405'], ['Berlin', '1.360']].map(([c, n]) => <tr><th scope="row">{c}</th><td>{n}</td></tr>)}</tbody></table>
+      </div>}
+      <p class="wn-c"><a class="b b-ink b-lg" href="/kostenloser-check">Werden Sie genannt? Prüfen</a></p>
     </div>
   </section>
 

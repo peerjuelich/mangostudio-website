@@ -6,7 +6,7 @@ const plans = [
   { k: 'Kostenloser Check', n: '0 €', m: 'Ergebnis per WhatsApp', href: '/kostenloser-check', cta: 'Kostenlos prüfen',
     li: ['ChatGPT bekommt Fragen, wie Ihre Kunden sie stellen', 'Die Antworten im Wortlaut', 'Die Wettbewerber, die statt Ihnen genannt werden', 'Ihr Ergebnis auf einer Skala von 1 bis 5'] },
   { k: 'Sichtbarkeits-Analyse', n: '990 €', ab: true, m: 'einmalig', href: '/leistungen/sichtbarkeit-google-ki', cta: 'Zur Leistung',
-    li: ['Alle wichtigen Kundenfragen in ChatGPT und Google', 'Vergleich mit 3 Wettbewerbern', 'Prüfung von Website, Google-Profil und Bewertungen', 'Liste der Änderungen mit Festpreis'] },
+    li: ['Alle wichtigen Kundenfragen in ChatGPT und Google', 'Vergleich mit 3 Wettbewerbern', 'Prüfung von Website, Google-Profil und Bewertungen', 'Liste der Änderungen mit Festpreis', 'Wird voll angerechnet, wenn Sie innerhalb von 30 Tagen die Umsetzung buchen'] },
   { k: 'Umsetzung', n: '1.900 €', ab: true, m: 'einmalig', href: '/leistungen/sichtbarkeit-google-ki', cta: 'Zur Leistung', hot: true,
     li: ['Wir setzen jede Änderung aus der Analyse um', 'Website, Google-Profil, Bewertungen und Einträge', '1 Monat Betreuung inklusive', 'Sie setzen lieber selbst um? Begleitung für einmalig 490 €'] },
   { k: 'Laufende Betreuung', n: '690 €', ab: true, m: 'im Monat, nach 3 Monaten monatlich kündbar', href: '/kontakt', cta: 'Gespräch buchen',
@@ -16,6 +16,14 @@ const more = [
   ['Websites', 'ab 3.500 €', 'Neue Websites, die Anfragen bringen. Überarbeitung einer bestehenden Website ab 1.900 €.', '/leistungen/websites'],
   ['Google Ads', 'ab 490 € im Monat', 'Anzeigen, gemessen an Anfragen. Das Werbebudget kommt dazu und läuft über Ihr eigenes Google-Konto.', '/leistungen/google-ads'],
   ['KI, Software und Automatisierung', 'Festpreis vor dem Start', 'Der Preis richtet sich danach, was wir für Sie bauen. Sie kennen ihn, bevor wir anfangen.', '/leistungen'],
+];
+const versus = [
+  ['Mit wem Sie sprechen', 'Mit den Menschen, die bauen', 'Mit einem Account Manager', 'Mit niemandem'],
+  ['Preis', 'Offen, fest vor dem Start', 'Oft erst auf Anfrage', 'Ihre eigenen Stunden'],
+  ['Website, Software und Werbung', 'Aus einer Hand', 'Meist ein Bereich', 'Viele Werkzeuge'],
+  ['Google und ChatGPT', 'Beides zusammen', 'Meist Google', 'Wenn Sie es lernen'],
+  ['Wenn mehr Arbeit nötig ist', 'Wir arbeiten weiter, zum selben Preis', 'Oft wird nachberechnet', 'Noch ein Wochenende'],
+  ['Wenn Sie aufhören', 'Alles gehört Ihnen', 'Oft an die Agentur gebunden', 'Alles gehört Ihnen'],
 ];
 const faq = [
   ['Warum steht überall „ab“?', 'Weil der Umfang von Ihrem Unternehmen abhängt, zum Beispiel von der Zahl der Standorte oder Seiten. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt.'],
@@ -48,6 +56,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <ul class="pm">{more.map(([t, n, d, u]) => <li><a href={u}><h2>{t}</h2><p class="pm-n">{n}</p><p>{d}</p></a></li>)}</ul>
     </div>
   </section>
+  <section class="s-x" aria-labelledby="h-vs">
+    <div class="wx">
+      <h2 class="h2" id="h-vs">Was Sie für Ihr Geld bekommen</h2>
+      <table class="vs"><thead><tr><td></td><th scope="col">Mango Studio</th><th scope="col">Klassische Agentur</th><th scope="col">Selbst machen</th></tr></thead>
+        <tbody>{versus.map(([k, a, b, c]) => <tr><th scope="row">{k}</th><td data-l="Mango Studio">{a}</td><td data-l="Klassische Agentur">{b}</td><td data-l="Selbst machen">{c}</td></tr>)}</tbody></table>
+    </div>
+  </section>
+
   <Faq faq={faq} h="Fragen zu den Preisen" />
   <Cta />
 </Base>
