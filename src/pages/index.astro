@@ -5,6 +5,11 @@ import Faq from '../components/Faq.astro';
 import { serviceGroups, industries } from '../data/nav.js';
 import { stories } from '../data/stories.js';
 import { byslug } from '../data/cases.js';
+import Scene from '../components/Scene.astro';
+import Growth from '../components/Growth.astro';
+import Work from '../components/Work.astro';
+import { reviews } from '../data/reviews.js';
+import { storyOf } from '../data/stories.js';
 import { trades, asks } from '../data/trades.js';
 
 const L = (f, alt) => ({ src: `/m/${f}`, alt });
@@ -22,11 +27,19 @@ const logos = [
 ];
 const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
 const slides = [
-  { k: 'Software nach Maß', img: 'hero-handwerk', p: 'Wir bauen Software, die genau zu Ihrem Betrieb passt, vom ersten Anruf bis zur bezahlten Rechnung.' },
+  { k: 'Sichtbarkeit', img: 'hero-strasse', p: 'Wir machen Sie bei Google und ChatGPT sichtbar und bauen die Website, die aus Besuchern Kunden macht.' },
   { k: 'Automatisierung', img: 'hero-empfang', p: 'Wir bauen Assistenten, die Anfragen beantworten, Termine eintragen und Angebote schreiben, auch nach Feierabend.' },
-  { k: 'Neue Kunden', img: 'hero-strasse', p: 'Wir bauen Websites, die Google und ChatGPT empfehlen, und Radare, die neue Aufträge für Sie finden.' },
+  { k: 'Software nach Maß', img: 'hero-handwerk', p: 'Wir bauen Software, die genau zu Ihrem Betrieb passt, vom ersten Anruf bis zur bezahlten Rechnung.' },
   { k: 'KI-Sicherheit', img: 'hero-tresor', p: 'Wir prüfen Ihre Systeme und schützen Ihr Unternehmen vor Angriffen mit und auf KI.' },
 ];
+const shows = [
+  ['Gefunden werden', 'Kunden fragen Google und ChatGPT. Wir sorgen dafür, dass dort Ihr Name steht. So oft erscheinen zwei unserer Kunden heute jeden Tag bei Google.', '/leistungen/sichtbarkeit-google-ki', 'Ihrer Sichtbarkeit'],
+  ['Besucher zu Kunden machen', 'Eine Website, die auf dem Handy so gut verkauft wie am Schreibtisch. Diese hier haben wir für Fischer & Geserich in Berlin gebaut.', '/leistungen/websites', 'Websites'],
+  ['Aufträge vor allen anderen finden', 'Ein Radar zeigt Ihnen, wer bald Bedarf hat. Tippen Sie auf ein Haus und sehen Sie, was sein altes Dach als Auftrag wert ist.', '/leistungen/lead-radare', 'Lead-Radaren'],
+  ['Keine Anfrage mehr verpassen', 'Ihr Kunde schreibt um 21:47 Uhr. Die KI-Rezeption antwortet sofort, und morgens liegt das Angebot zur Freigabe bereit.', '/leistungen/ki-rezeption', 'unserer KI-Rezeption'],
+];
+const rest = serviceGroups.flatMap((g) => g.items).filter(([, , u]) => !shows.some((x) => x[2] === u));
+const voices = reviews.filter((r) => r.home);
 const faq = [
   ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
   ['Kann ich das mit ChatGPT nicht selbst machen?', 'Einen Teil davon, ja. ChatGPT schreibt Ihnen Texte und Code, sagt Ihnen aber nicht, welches Ihrer Probleme gerade Kunden kostet und was zuerst gebaut werden muss. Das finden wir mit Ihnen heraus, bauen es und sorgen dafür, dass es jeden Tag läuft.'],
@@ -36,12 +49,12 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base preloadImg="/m/hero-handwerk.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur für Unternehmen, die wachsen wollen. Wir bauen Software, die Aufträge findet und Anfragen beantwortet, und Websites, die Google und ChatGPT empfehlen." schema={schema}>
+<Base preloadImg="/m/hero-strasse.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
 
   <section class="vh" data-hero data-vh aria-labelledby="h1">
     {slides.map((x, i) => <div class:list={['vh-p', i === 0 && 'is-on']} style={i === 0 ? `background-image:url(/m/${x.img}.webp)` : undefined} data-bg={i ? `/m/${x.img}.webp` : undefined} aria-hidden="true"></div>)}
     <div class="wx vh-in">
-      <h1 id="h1">Die KI-Agentur für Unternehmen, die wachsen wollen</h1>
+      <h1 id="h1">Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt</h1>
       <div class="vh-l">{slides.map((x, i) => <p class:list={[i === 0 && 'is-on']}>{x.p}</p>)}</div>
       <p class="vh-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg b-gl" href="#kunden">Kunden ansehen</a></p>
     </div>
@@ -98,10 +111,21 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="s-x" id="leistungen" aria-labelledby="h-l">
+  <section class="s-x sw2" id="leistungen" aria-labelledby="h-l" data-sw>
     <div class="wx">
-      <h2 class="d2" id="h-l">Leistungen</h2>
-      <div class="sl3">{serviceGroups.map((g) => <div><h3>{g.h}</h3><ul>{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>)}</div>
+      <h2 class="d2" id="h-l">Was wir für Sie bauen</h2>
+      <div class="sw2-g">
+        <div class="sw2-t" role="tablist" aria-label="Leistungen">
+          {shows.map(([h, p, u, n], i) => <div class:list={['sw2-i', i === 0 && 'is-on']}><button type="button" role="tab" id={`sw-t${i}`} aria-controls={`sw-p${i}`} aria-selected={i === 0 ? 'true' : 'false'}>{h}</button><div class="sw2-x"><div><p>{p}</p><a class="tl-a" href={u}>Mehr zu {n}</a></div></div></div>)}
+        </div>
+        <div class="sw2-s">
+          <div role="tabpanel" id="sw-p0" aria-labelledby="sw-t0"><div class="sw2-gr"><Growth id="fg" name="Fischer & Geserich, Berlin" small /><Growth id="jv" name="Juan Valdez, Neuseeland" small /></div></div>
+          <div role="tabpanel" id="sw-p1" aria-labelledby="sw-t1" hidden><Work w={storyOf['fischer-geserich'].work} /></div>
+          <div role="tabpanel" id="sw-p2" aria-labelledby="sw-t2" hidden><Scene of="lead-radare" label={false} lazy /></div>
+          <div role="tabpanel" id="sw-p3" aria-labelledby="sw-t3" hidden><Scene of="ki-rezeption" label={false} /></div>
+        </div>
+      </div>
+      <p class="sw2-r">Außerdem bauen wir {rest.map(([n, , u], i) => <>{i > 0 && (i === rest.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>)}.</p>
     </div>
   </section>
 
@@ -110,10 +134,10 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <div><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen</h2>
         <p>Nach dem ersten Gespräch bekommen Sie einen Plan mit Festpreis und Termin. Was wir bauen, gehört Ihnen.</p>
         <a class="b b-white b-lg" href="/preise">Preise ansehen</a></div>
-      <figure>
-        <blockquote>„Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.“</blockquote>
-        <figcaption><span><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate</span><span><b>4,9 von 5 Sternen</b>aus 14 Google-Rezensionen</span></figcaption>
-      </figure>
+      <div class="vo" data-vo>
+        <div class="vo-l">{voices.map((r, i) => <figure class:list={[i === 0 && 'is-on']} aria-hidden={i ? 'true' : undefined}><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure>)}</div>
+        <div class="vo-b"><p><b>4,9 von 5 Sternen</b> aus 14 Google-Rezensionen</p><div class="kd-n"><button type="button" aria-label="Vorherige Kundenstimme" data-v="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Nächste Kundenstimme" data-v="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div>
+      </div>
     </div>
   </section>
 
@@ -135,6 +159,10 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       var r = document.querySelector('[data-tr]'), s = r.querySelector('select'), n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l'), v = r.querySelectorAll('.tr-v img'), qs = document.querySelectorAll('.aq-q');
       var pick = function () { n.textContent = s.options[s.selectedIndex].text; [l, v, qs].forEach(function (g) { [].forEach.call(g, function (x, i) { x.hidden = i !== s.selectedIndex; }); }); };
       s.addEventListener('change', pick); pick();
+      var w = document.querySelector('[data-sw]'), wt = w.querySelectorAll('.sw2-i'), wp = w.querySelectorAll('[role=tabpanel]');
+      [].forEach.call(wt, function (x, i) { x.querySelector('button').addEventListener('click', function () { [].forEach.call(wt, function (y, j) { y.classList.toggle('is-on', j === i); y.querySelector('button').setAttribute('aria-selected', j === i); wp[j].hidden = j !== i; }); }); });
+      var o = document.querySelector('[data-vo]'), of = o.querySelectorAll('figure'), z = 0;
+      [].forEach.call(o.querySelectorAll('[data-v]'), function (x) { x.addEventListener('click', function () { z = (z + +x.getAttribute('data-v') + of.length) % of.length; [].forEach.call(of, function (f, i) { f.classList.toggle('is-on', i === z); if (i === z) f.removeAttribute('aria-hidden'); else f.setAttribute('aria-hidden', 'true'); }); }); });
       var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('.kd-i'), m = 0;
       [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; }); }); });
     })();

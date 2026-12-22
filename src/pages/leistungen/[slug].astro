@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Scene from '../../components/Scene.astro';
 import Cta from '../../components/Cta.astro';
-import Steps from '../../components/Steps.astro';
+import { review } from '../../data/reviews.js';
 import Faq from '../../components/Faq.astro';
 import ResultCard from '../../components/ResultCard.astro';
 import services from '../../../content/services.json';
@@ -25,10 +25,26 @@ const first = o.type === 'flow'; // pages with an example open with it, the othe
 const arts = getArticles(); const all = x.read.map((r) => arts.find((a) => a.slug === r)).filter(Boolean);
 const read = all.slice(0, 3);
 const onlyOwn = s.results.every((r) => typeof r !== 'string');
+const FP = 'Festpreis, den Sie vor dem Start kennen';
+const glance = ({
+  'sichtbarkeit-google-ki': ['Analyse ab 990 €, Umsetzung ab 1.900 €', 'Erste Änderungen nach wenigen Wochen', 'Alle Seiten, Texte und Zugänge'],
+  websites: ['ab 3.500 €, Überarbeitung ab 1.900 €', 'Meist wenige Wochen', 'Website, Domain und Texte'],
+  'google-ads': ['ab 490 € im Monat, plus Werbebudget', 'Nach 3 Monaten monatlich kündbar', 'Das Google-Konto mit allen Daten'],
+  'lead-radare': ['Einmaliger Aufbau, danach fester Monatspreis', 'Den Zeitplan kennen Sie vor dem Start', 'Alle gefundenen Kontakte'],
+  'ki-rezeption': [FP, 'Oft nach wenigen Wochen am Telefon', 'Rezeption, Regeln und Zugänge'],
+  'ki-software': [FP, 'Früh eine erste Version zum Ausprobieren', 'Die Software mit allen Zugängen'],
+  crm: [FP, 'Früh eine erste Version zum Ausprobieren', 'Das CRM und Ihre Kundendaten'],
+  'backoffice-automatisierung': [FP, 'Oft nach wenigen Wochen im Einsatz', 'Jede Automatisierung mit Zugängen'],
+  'ki-beratung': [FP, 'Erste Werkzeuge nach wenigen Wochen', 'Der Fahrplan und alle Vorlagen'],
+  'ki-sicherheit': [FP, 'Umfang und Termin vorab vereinbart', 'Der Bericht und alle Änderungen'],
+})[s.slug];
+const voice = review[{ websites: 'timon', 'sichtbarkeit-google-ki': 'kim', 'ki-beratung': 'ilyes', 'google-ads': 'gary' }[s.slug]];
+const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
+const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'] },
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Leistungen', item: 'https://mangostudio.ai/leistungen' }, { '@type': 'ListItem', position: 2, name: s.name, item: url }] },
 ];
 ---
@@ -47,9 +63,9 @@ const schema = [
 
   <div class:list={['sv', first && 'is-first']}>
     <section class="sx is-tight sv-w" aria-labelledby="h-fw">
-      <div class="wx sv-g">
-        <h2 class="h2" id="h-fw">Wann sich das für Sie lohnt</h2>
-        <ul class="sv-wl">{x.who.map((w) => <li>{w}</li>)}</ul>
+      <div class="wx gl">
+        <div><h2 class="h2" id="h-fw">Auf einen Blick</h2><dl>{['Preis', 'Zeitplan', 'Gehört Ihnen'].map((k, i) => <div><dt>{k}</dt><dd>{glance[i]}</dd></div>)}</dl></div>
+        <div><h3>Wann sich das für Sie lohnt</h3><ul>{x.who.map((w) => <li>{w}</li>)}</ul></div>
       </div>
     </section>
 
@@ -71,16 +87,15 @@ const schema = [
     </section>
   </div>
 
-  <Steps steps={x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]))} h="So läuft es" />
-
   <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">
       <div class="hrow is-btn"><h2 class="h2" id="h-er">{onlyOwn ? 'Bei uns selbst im Einsatz' : 'Für Kunden gebaut'}</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2', cards.length === 4 && 'is-4']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
+      {voice && <figure class="vq"><blockquote>„{voice.q}“</blockquote><figcaption><b>{voice.n}</b>{voice.r}</figcaption></figure>}
     </div>
   </section>
 
-  <Faq faq={s.faq} h="Fragen" />
+  <Faq faq={faq} h="Fragen" />
 
   <section class="sx is-tight" aria-labelledby="h-rd">
     <div class="wx">

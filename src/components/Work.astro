@@ -1,0 +1,8 @@
+---
+// Finished work on screen: one desktop capture, one phone capture, on the client's own colour.
+const { w } = Astro.props;
+---
+<div class="wk" style={`--wk:${w.bg}`}>
+  <img class="wk-d" src={`/m/${w.d}.webp`} alt={w.alt} width="1280" height="800" loading="lazy" />
+  {w.p && <img class="wk-p" src={`/m/${w.p}.webp`} alt="" width="520" height="1126" loading="lazy" />}
+</div>

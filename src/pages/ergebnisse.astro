@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import StoryTile from '../components/StoryTile.astro';
 import { stories, storyOf } from '../data/stories.js';
+import { reviews } from '../data/reviews.js';
 import { cases } from '../data/cases.js';
 const others = cases.filter((c) => !storyOf[c.slug]);
 const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: stories.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.h, url: `https://mangostudio.ai/ergebnisse/${s.slug}` })) }];
@@ -17,6 +18,12 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
   <section class="sx ks" aria-label="Kundengeschichten">
     <div class="wx">
       <ul class="tk">{stories.map((s) => <li><StoryTile s={s} h="h2" /></li>)}</ul>
+    </div>
+  </section>
+  <section class="s-x" aria-labelledby="h-rv">
+    <div class="wx">
+      <div class="rv2-h"><h2 class="h2" id="h-rv">Was Kunden über uns sagen</h2><p><b>4,9 von 5 Sternen</b> aus 14 Google-Rezensionen</p></div>
+      <ul class="rv2">{reviews.map((r) => <li><figure><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure></li>)}</ul>
     </div>
   </section>
   <section class="sx is-tight" aria-labelledby="h-o">

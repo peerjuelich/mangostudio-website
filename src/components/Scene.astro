@@ -2,14 +2,16 @@
 // The picture for a service: our own interface at work, on a photograph or a plain ground. Sample data throughout.
 import { growth } from '../data/growth.js';
 import Growth from './Growth.astro';
-const { of: k, label = true } = Astro.props;
+import Work from './Work.astro';
+import { storyOf } from '../data/stories.js';
+const { of: k, label = true, lazy = false } = Astro.props;
 const photo = { 'ki-software': 'dachdecker', 'ki-sicherheit': 'hero-tresor', crm: 'svc-lead-radare-berlin', 'google-ads': 'hero-strasse' }[k];
 const pins = [[35.9, 50, 'Lindenweg 4', '1971', '412', '38.400'], [61.3, 64.6, 'Dorfstraße 18', '1968', '356', '33.900'], [38.8, 20.8, 'Kirchplatz 2', '1974', '298', '27.800'], [66.6, 43.8, 'Am Anger 9', '1979', '241', '22.600'], [23.4, 21.5, 'Mühlgasse 11', '1976', '187', '18.200'], [90.6, 45, 'Sonnenhang 3', '1981', '264', '24.100'], [54.4, 76, 'Dorfstraße 23', '1965', '203', '19.500']];
 ---
 {k === 'lead-radare' ? (
   <div class="sn sn-radar" data-radar>
     <div class="rdr-in">
-      <img src="/m/radar-dorf.webp" srcset="/m/radar-dorf-s.webp 1200w, /m/radar-dorf.webp 2400w" sizes="(max-width: 767px) 1200px, 100vw" alt="Luftbild eines Dorfs, auf dem das Dach-Radar Häuser mit alten Dächern markiert" width="2400" height="1080" fetchpriority="high" />
+      <img src="/m/radar-dorf.webp" srcset="/m/radar-dorf-s.webp 1200w, /m/radar-dorf.webp 2400w" sizes="(max-width: 767px) 1200px, 100vw" alt="Luftbild eines Dorfs, auf dem das Dach-Radar Häuser mit alten Dächern markiert" width="2400" height="1080" fetchpriority={lazy ? undefined : 'high'} loading={lazy ? 'lazy' : undefined} />
       {pins.map(([x, y, a, j, q, e], i) => <button type="button" class:list={['pin', i === 0 && 'is-on']} style={`left:${x}%;top:${y}%`} data-a={a} data-j={j} data-q={q} data-e={e} aria-label={`${a}, Dach von ${j}`}></button>)}
     </div>
     <div class="u rdr-c" aria-live="polite">
@@ -33,6 +35,8 @@ const pins = [[35.9, 50, 'Lindenweg 4', '1971', '412', '38.400'], [61.3, 64.6, '
   </div>
 ) : k === 'sichtbarkeit-google-ki' ? (
   <div class="sn sn-ember"><Growth id="fg" name="Fischer & Geserich" /></div>
+) : k === 'websites' ? (
+  <Work w={storyOf['fischer-geserich'].work} />
 ) : (
   <div class:list={['sn', 'sn-' + k, photo && 'has-p']} style={photo ? `background-image:url(/m/${photo}.webp)` : undefined}>
     {k === 'ki-rezeption' && <div class="ab2">
@@ -67,7 +71,6 @@ const pins = [[35.9, 50, 'Lindenweg 4', '1971', '412', '38.400'], [61.3, 64.6, '
         <p class="u-r"><span>Lieferant</span><b>Baustoffe Nord</b></p><p class="u-r"><span>Betrag</span><b>412,10 €</b></p><p class="u-r"><span>Auftrag</span><b>Familie Petersen</b></p><p class="u-r"><span>Steuerberatung</span><b>übergeben</b></p>
       </div>
     </>}
-    {k === 'websites' && <><img class="w1" src="/m/6af1c26e27b2345935a489a5-site-hanseherz-1440-ecfc0c.webp" alt="Website von HanseHerz Immobilien, gebaut von Mango Studio" /><img class="w2" src="/m/6af1c26eae4dafae6a11a8e5-site-schuetz-390-c033cc.webp" alt="Website von Daniel Schütz auf dem Handy, gebaut von Mango Studio" /></>}
     {k === 'google-ads' && <div class="u u-w" role="img" aria-label="Beispiel: eine Google-Anzeige und der Anruf, der daraus wird">
       <p class="u-q">dachdecker notdienst lüneburg</p>
       <p class="u-s">Gesponsert</p><p class="anz">Dach undicht? Heute noch vor Ort in Lüneburg</p><p class="anz-t">Festpreis nach Besichtigung, 24 Stunden erreichbar. Rufen Sie an oder schicken Sie ein Foto per WhatsApp.</p>

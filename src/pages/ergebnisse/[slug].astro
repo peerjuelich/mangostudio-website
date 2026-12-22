@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
+import Work from '../../components/Work.astro';
 import StoryVis from '../../components/StoryVis.astro';
 import services from '../../../content/services.json';
 import StoryTile from '../../components/StoryTile.astro';
@@ -27,7 +28,7 @@ const schema = [
       <p class="ph-l">{s.lead}</p>
       <dl class="st-g">{s.glance.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u} target="_blank" rel="noopener">{v}</a> : v}</dd></div>)}</dl>
     </div>
-    <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /><img class:list={['stl-l', c.sq && 'is-sq']} src={c.logo} alt="" /></div>
+    {s.work ? <div class="fr"><Work w={s.work} /></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /><img class:list={['stl-l', c.sq && 'is-sq']} src={c.logo} alt="" /></div>}
     {(s.growth || s.time) && <div class="fr" style="margin-top:var(--gap)"><StoryVis s={s} /></div>}
   </section>
 
@@ -37,6 +38,7 @@ const schema = [
       <section id="kunde"><h2>Der Kunde</h2><p>{s.who}</p></section>
       <section id="warum"><h2>Warum es das brauchte</h2><p>{s.why}</p></section>
       <section id="gebaut"><h2>Was wir gebaut haben</h2><ol class="st-p">{s.parts.map(([t, d], k) => <li><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol></section>
+      {s.detail && <figure class="wk-f"><img src={`/m/${s.detail[0]}.webp`} alt={s.detail[1]} loading="lazy" /><figcaption>{s.detail[1]}</figcaption></figure>}
       <section id="gehoert"><h2>Was dem Kunden gehört</h2><ul class="st-o">{s.owns.map((o) => <li>{o}</li>)}</ul></section>
       {s.quote && <figure class="st-q"><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}</figcaption></figure>}
       <p class="st-s">Passende Leistungen: {s.services.map((x, k) => <>{k > 0 && (k === s.services.length - 1 ? ' und ' : ', ')}<a href={`/leistungen/${x}`}>{names[x]}</a></>)}</p>

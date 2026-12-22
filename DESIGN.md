@@ -8,12 +8,17 @@ Read this before changing anything visual. The direction is fixed. Change one se
 - The homepage opens with a full-screen photograph from our clients' world, one fixed sentence saying what Mango is, one main button.
 - "Ich führe ..." stays: a picture of the trade and three things we would build.
 - One client at a time, large: picture with the client's logo, what we built, link to the story.
-- Homepage at most about 6,300 px tall on a 1440 px screen. To add a section, remove one.
+- Homepage at most about 6,500 px tall on a 1440 px screen. To add a section, remove one.
 - Headings: Geist 500, up to 50 px, homepage first screen up to 78 px. No giant numbers.
-- White, ink #111113, grey #F3F3F3. Orange #FF582D only for the main button and small details. No orange panels, no glows.
+- White, ink #111113, grey #F3F3F3. Orange #FF582D only for the main button and small details. One warm light per page, in the closing block only. No orange panels.
 - Every screen needs a picture or a clear task. No empty white screens.
 
 - "Wenn Kunden fragen, sollten Sie die Antwort sein" with the answer card stays on the homepage. It is why Mango exists (Be the answer). The card is drawn by us, names no company and follows the trade picker.
+- First screen: "Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt". Visibility is always the first slide and the first tab, because it is our core.
+- "Was wir für Sie bauen" is a showcase: visibility, website, radar, reception. Client stories with a finished website open with that website on screen (`work` in stories.js), captured from the public page, never from a preview.
+- Pictures and panels have three round corners and one sharp corner, bottom left (Brand Book p. 69).
+- Reviews live in src/data/reviews.js, word for word. English ones are marked as translated.
+- Service pages open with "Auf einen Blick" (price, time, what the client owns). Do not cut their text: they are the pages ChatGPT quotes most.
 - One dark section plus the photo band, everything else light.
 
 **What the research decided (884 answers in October, 20 questions in 10 trades and 296 keywords in December)**

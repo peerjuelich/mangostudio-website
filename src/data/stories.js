@@ -2,7 +2,7 @@
 const M = '/m/';
 export const stories = [
   {
-    slug: 'fischer-geserich', client: 'Fischer & Geserich', growth: 'fg', photo: M + 'case-fischer-geserich.webp', alt: 'Wohnhaus in Berlin',
+    slug: 'fischer-geserich', work: { d: 'work-fg-start', p: 'work-fg-phone', bg: '#0B0C33', alt: 'Startseite von Fischer & Geserich, gebaut von Mango Studio' }, detail: ['work-fg-gebiet', 'Eine von 30 Gebietsseiten: Charlottenburg-Wilmersdorf'], client: 'Fischer & Geserich', growth: 'fg', photo: M + 'case-fischer-geserich.webp', alt: 'Wohnhaus in Berlin',
     h: 'Fischer & Geserich erscheint bei Google fast 24-mal so oft wie im Oktober.',
     lead: 'Das inhabergeführte Maklerbüro verkauft, vermietet und finanziert Immobilien von Berlin bis Dresden. Wir haben die Website neu gebaut, sie für 30 Gebiete geöffnet und bauen jede Woche weiter.',
     glance: [['Branche', 'Immobilien'], ['Ort', 'Berlin'], ['Status', 'Laufende Betreuung'], ['Website', 'fg-realestate.de', 'https://fg-realestate.de']],
@@ -19,7 +19,7 @@ export const stories = [
     built: ['Neue Website', '30 Gebietsseiten', 'Cockpit für das Büro'], services: ['websites', 'sichtbarkeit-google-ki', 'ki-software'],
   },
   {
-    slug: 'juan-valdez-nz', client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
+    slug: 'juan-valdez-nz', work: { d: 'work-jv-start', p: 'work-jv-phone', bg: '#2A1512', alt: 'Online-Shop von Juan Valdez Neuseeland, gebaut von Mango Studio' }, detail: ['work-jv-shop', 'Der Einstieg in den Shop nach Kaffeesorten'], client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
     h: 'Juan Valdez verkauft in Neuseeland mit neuem Online-Shop und Kaffee-Abo.',
     lead: 'Die bekannteste Kaffeemarke Kolumbiens beliefert ganz Neuseeland online. Wir haben den Shop neu gebaut und sorgen dafür, dass Kaffeetrinker ihn bei Google finden.',
     glance: [['Branche', 'Online-Handel'], ['Ort', 'Neuseeland'], ['Status', 'Laufende Betreuung'], ['Website', 'nz.juanvaldez.com', 'https://nz.juanvaldez.com']],
@@ -70,7 +70,7 @@ export const stories = [
     built: ['Prüfung mit 72 Punkten', 'Seiten für Praxisimmobilien', 'Neue Texte'], services: ['websites', 'sichtbarkeit-google-ki'],
   },
   {
-    slug: 'hanseherz-immobilien', client: 'HanseHerz Immobilien', photo: M + 'foto-hamburg-rathaus.webp', alt: 'Hamburger Rathaus am Abend',
+    slug: 'hanseherz-immobilien', work: { d: 'work-hh-start', bg: '#8ED462', alt: 'Startseite von HanseHerz Immobilien, gebaut von Mango Studio' }, client: 'HanseHerz Immobilien', photo: M + 'foto-hamburg-rathaus.webp', alt: 'Hamburger Rathaus am Abend',
     h: 'HanseHerz Immobilien tritt online endlich unter dem eigenen Namen auf.',
     lead: 'Henrike Hoppmanns begleitet Menschen in Hamburg beim Verkauf ihrer Immobilie. Wir haben dafür gesorgt, dass Google und KI-Assistenten sie als Maklerin kennen.',
     glance: [['Branche', 'Immobilien'], ['Ort', 'Hamburg'], ['Status', 'Online seit Oktober 2026'], ['Website', 'hanseherz-immobilien.de', 'https://www.hanseherz-immobilien.de']],
