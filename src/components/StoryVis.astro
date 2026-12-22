@@ -1,0 +1,7 @@
+---
+import Growth from './Growth.astro';
+const { s } = Astro.props;
+---
+{s.growth ? <div class="nt"><Growth id={s.growth} name={s.client} /></div>
+: s.time ? <div class="nt tb"><p class="gr-n"><b>1 Stunde</b><span>rund, für ein ganzes Buch</span></p><p class="gr-b">Vorher waren es 15 Stunden.</p><ul>{s.time.map(([l, w, t], i) => <li class:list={[i === 1 && 'is-e']}><span>{l}</span><i style={`width:${w}%`}></i><b>{t}</b></li>)}</ul></div>
+: <div class="sph" style={`background-image:url(${s.photo})`} role="img" aria-label={s.alt}></div>}

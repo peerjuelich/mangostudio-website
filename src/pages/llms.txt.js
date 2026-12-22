@@ -1,7 +1,7 @@
 // A plain map of the site for language models: every main page with one line on what it holds.
 import { getArticles } from '../lib/articles.js';
 import services from '../../content/services.json';
-import { cases } from '../data/cases.js';
+import { stories } from '../data/stories.js';
 import { industries } from '../data/nav.js';
 
 export function GET() {
@@ -12,7 +12,7 @@ export function GET() {
   L.push('## Start', `- [Startseite](${base}/): was wir bauen, für welche Branchen und für welche Kunden`, `- [Kostenloser Check](${base}/kostenloser-check): Wen empfiehlt ChatGPT statt Ihnen? Ergebnis kostenlos per WhatsApp`, `- [Preise](${base}/preise): Einstiegspreise der häufigsten Leistungen`, `- [Häufige Fragen](${base}/fragen)`, '');
   L.push('## Leistungen', `- [Alle Leistungen](${base}/leistungen)`, ...services.map((s) => `- [${s.name}](${base}/leistungen/${s.slug}): ${s.lead}`), '');
   L.push('## Branchen', ...industries.map(([n, d, u]) => `- [${n}](${base}${u}): ${d}`), '');
-  L.push('## Kundenergebnisse', `- [Kundenergebnisse](${base}/ergebnisse)`, ...cases.map((c) => `- [${c.client}, ${c.country}](${base}${c.href}): ${c.built}`), '');
+  L.push('## Kundenergebnisse', `- [Kundenergebnisse](${base}/ergebnisse)`, ...stories.map((s) => `- [${s.client}](${base}/ergebnisse/${s.slug}): ${s.h}`), '');
   L.push('## Insights', ...getArticles().map((a) => `- [${a.name}](${base}/wissen/${a.slug}): ${a.answer || ''}`.trim()), '');
   L.push('## Glossar', `- [Glossar](${base}/glossar): Begriffe rund um KI, Software und Sichtbarkeit, einfach erklärt`, '');
   L.push('## Vollständige Inhalte', `- [llms-full.txt](${base}/llms-full.txt): alle Texte der Website in einer Datei`, '');

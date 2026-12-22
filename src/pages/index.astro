@@ -4,8 +4,7 @@ import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import { industries, svc } from '../data/nav.js';
 import Vis from '../components/Vis.astro';
-import ResultCard from '../components/ResultCard.astro';
-import { byslug } from '../data/cases.js';
+import Showcase from '../components/Showcase.astro';
 import { build } from '../data/build.js';
 
 const L = (f, alt) => ({ src: `/m/${f}`, alt });
@@ -141,7 +140,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         <h2 class="h2" id="h-r">Für <em>Kunden</em> gebaut</h2>
         <a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a>
       </div>
-      <ul class="rc is-home">{[byslug['michaelshof-sammatz'], byslug['juan-valdez-nz'], byslug['your-web-team']].map((c) => <li><ResultCard c={c} /></li>)}</ul>
+      <Showcase />
       <p class="rc-more"><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></p>
     </div>
   </section>

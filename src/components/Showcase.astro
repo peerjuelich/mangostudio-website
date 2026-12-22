@@ -1,0 +1,31 @@
+---
+// Homepage: one client at a time, chosen with the tabs.
+import StoryVis from './StoryVis.astro';
+import { stories } from '../data/stories.js';
+---
+<div class="sw1" data-sw1>
+  <div class="sw1-t" role="tablist" aria-label="Kunde wählen">{stories.map((s, i) => <button type="button" role="tab" id={`sw1-t${i}`} aria-controls={`sw1-p${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{s.client}</button>)}</div>
+  {stories.map((s, i) => (
+    <article class="sw1-p" role="tabpanel" id={`sw1-p${i}`} aria-labelledby={`sw1-t${i}`} hidden={i > 0}>
+      <StoryVis s={s} />
+      <div class="sw1-x">
+        <p class="sw1-k">{s.glance[0][1]}, {s.glance[1][1]}</p>
+        <h3>{s.h}</h3>
+        <p class="sw1-l">Was wir gebaut haben</p>
+        <ul>{s.built.map((b) => <li>{b}</li>)}</ul>
+        <a class="b b-ink" href={`/ergebnisse/${s.slug}`}>Geschichte lesen</a>
+      </div>
+    </article>
+  ))}
+</div>
+<script is:inline>
+  (function () {
+    var r = document.querySelector('[data-sw1]'); if (!r) return;
+    var t = [].slice.call(r.querySelectorAll('[role=tab]')), p = r.querySelectorAll('[role=tabpanel]');
+    var go = function (n, f) { t.forEach(function (b, i) { b.setAttribute('aria-selected', i === n ? 'true' : 'false'); b.tabIndex = i === n ? 0 : -1; p[i].hidden = i !== n; }); if (f) t[n].focus(); };
+    t.forEach(function (b, i) {
+      b.addEventListener('click', function () { go(i); });
+      b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); go((i + d + t.length) % t.length, true); } });
+    });
+  })();
+</script>

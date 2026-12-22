@@ -4,6 +4,7 @@ import path from 'node:path';
 import { getArticles } from '../lib/articles.js';
 import services from '../../content/services.json';
 import { cases } from '../data/cases.js';
+import { stories, storyOf } from '../data/stories.js';
 const text = (h) => String(h || '').replace(/<\/(p|h[1-6]|li|tr|table|ul|ol)>/g, '\n').replace(/<(td|th)[^>]*>/g, ' | ').replace(/<h2[^>]*>/g, '\n## ').replace(/<h3[^>]*>/g, '\n### ').replace(/<li[^>]*>/g, '- ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
 const load = (d) => fs.readdirSync(path.resolve(d)).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(path.resolve(d), f), 'utf8')));
 export function GET() {
@@ -17,7 +18,8 @@ export function GET() {
   L.push('# Branchen', '');
   for (const b of JSON.parse(fs.readFileSync(path.resolve('content/industries.json'), 'utf8'))) L.push(`## ${text(b.h1)}`, `Quelle: ${base}/${b.slug}`, b.lead || b.intro || '', '', ...(b.build || []).map(([t, d, g]) => `- ${t}: ${d} ${g || ''}`), '', ...(b.faq || []).flatMap(([q, a]) => [`Frage: ${q}`, `Antwort: ${a}`]), '');
   L.push('# Kundenergebnisse', '');
-  for (const c of cases) L.push(`## ${c.client}: ${c.built}`, `Quelle: ${base}${c.href}`, c.lead, '', ...c.items.map(([t, d]) => `- ${t}: ${d}`), '');
+  for (const s of stories) L.push(`## ${s.client}: ${s.h}`, `Quelle: ${base}/ergebnisse/${s.slug}`, s.lead, '', s.who, s.why, '', ...s.parts.map(([t, d]) => `- ${t}: ${d}`), '');
+  L.push('## Weitere Kunden', ...cases.filter((c) => !storyOf[c.slug]).map((c) => `- ${c.client}, ${c.country}: ${c.built}`), '');
   L.push('# Glossar', '');
   for (const t of load('content/glossar')) L.push(`## ${t.name}`, `Quelle: ${base}/glossar/${t.slug}`, t.def, text(t.body), '');
   L.push('# Insights', '');

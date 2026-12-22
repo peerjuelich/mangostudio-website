@@ -14,6 +14,7 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file' },
   redirects: {
+    '/ergebnisse/your-web-team': '/ergebnisse', '/ergebnisse/autorenexpress': '/ergebnisse', '/ergebnisse/daniel-schuetz': '/ergebnisse', '/ergebnisse/new-habits-new-hope': '/ergebnisse', '/ergebnisse/oddies-marine': '/ergebnisse', '/ergebnisse/cargobolt': '/ergebnisse', '/ergebnisse/maak-immobilien': '/ergebnisse', '/ergebnisse/the-jetset-society': '/ergebnisse',
     '/individuelle-projekte': '/leistungen/ki-software', '/contact': '/kontakt', '/social-media': '/leistungen/vertrieb-und-marketing', '/linkedin': '/leistungen',
     '/websites': '/leistungen/websites', '/google-ads': '/leistungen/google-ads', '/ki-automatisierung': '/leistungen/backoffice-automatisierung',
     '/sichtbarkeits-analyse': '/leistungen/sichtbarkeit-google-ki', '/umsetzung': '/leistungen/sichtbarkeit-google-ki', '/monatliche-betreuung': '/leistungen/laufende-betreuung',
