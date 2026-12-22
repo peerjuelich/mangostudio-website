@@ -48,7 +48,7 @@ export default {
 
     const lead = {
       website: clean(body.Website), first_name: clean(body.Vorname, 80), company: clean(body.Firmenname, 160),
-      whatsapp: clean(body.WhatsApp, 40), email: clean(body['E-Mail'], 160),
+      whatsapp: clean(body.WhatsApp, 40), email: clean(body['E-Mail'], 160).replace(/^.*@mangostudio\.invalid$/, ''), // placeholder of the short form
       follow_up: body['Follow-up-E-Mails'] === true || body['Follow-up-E-Mails'] === 'true',
       branche: clean(body.Branche, 80), page: clean(body.pageUrl, 300),
     };
