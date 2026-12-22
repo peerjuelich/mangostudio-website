@@ -7,7 +7,7 @@ const home = path === '/' || path.endsWith('/index');
 const at = (p) => path === p || path.startsWith(p + '/');
 const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 ---
-<header class:list={['hd']} data-hd>
+<header class:list={['hd', home && 'is-home is-over']} data-hd>
   <div class="hd-in">
     <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
     <nav class="hd-nav" aria-label="Hauptmenü">
@@ -146,5 +146,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       calS = document.createElement('script'); calS.src = 'https://assets.calendly.com/assets/external/widget.js'; calS.async = true;
       calS.onload = go; calS.onerror = function () { location.href = a.href; }; document.head.appendChild(calS);
     });
+    // On the homepage the header is clear while it sits over the hero picture.
+    if (h.classList.contains('is-home')) { var over = function () { h.classList.toggle('is-over', window.scrollY < window.innerHeight - 140); }; addEventListener('scroll', over, { passive: true }); over(); }
   })();
 </script>
