@@ -59,14 +59,14 @@ const faq = [
   ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie zahlen für ein Ergebnis, nicht für Stunden. Sie kennen den Preis vor dem Start, und braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen. Außerdem sprechen Sie mit den Menschen, die Ihr Projekt bauen.'],
 ];
 const slides = [
-  { k: 'KI und Software', h: 'Software, die genau zu Ihrem Betrieb passt.', img: 'hero-1' },
-  { k: 'Automatisierung', h: 'Anfragen, Termine und Rechnungen laufen von selbst.', img: 'hero-2' },
-  { k: 'Wachstum und Sichtbarkeit', h: 'Kunden finden Sie bei Google und in ChatGPT.', img: 'hero-3' },
-  { k: 'KI-Sicherheit', h: 'KI einführen, ohne Ihre Daten zu riskieren.', img: 'hero-4' },
+  { k: 'KI und Software', h: 'Software, die genau zu Ihrem Betrieb passt.', img: 'hero-handwerk' },
+  { k: 'Automatisierung', h: 'Anfragen, Termine und Rechnungen laufen von selbst.', img: 'hero-empfang' },
+  { k: 'Wachstum und Sichtbarkeit', h: 'Kunden finden Sie bei Google und in ChatGPT.', img: 'hero-strasse' },
+  { k: 'KI-Sicherheit', h: 'KI einführen, ohne Ihre Daten zu riskieren.', img: 'hero-tresor' },
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base preloadImg="/m/hero-1.webp" title="Mango Studio: KI-Software, Automatisierung und Marketing" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
+<Base preloadImg="/m/hero-handwerk.webp" title="Mango Studio: KI-Software, Automatisierung und Marketing" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
 
   <section class="hs" data-hero data-hs aria-labelledby="h1">
     <h1 class="sr" id="h1">Mango Studio: KI-Software, Automatisierung, Websites und Werbung für Unternehmen</h1>
