@@ -43,29 +43,18 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="hm" aria-labelledby="h1">
     <div class="wx hm-t">
-      <h1 id="h1">Die KI-Agentur für Unternehmen, die wachsen wollen.</h1>
+      <h1 id="h1">Die <span class="nb">KI-Agentur</span> für Unternehmen, die wachsen wollen</h1>
       <div>
-        <p>Wir bauen Software, die neue Aufträge findet, Angebote schreibt und Anfragen beantwortet. Dazu Websites, mit denen Google und ChatGPT Sie empfehlen.</p>
-        <p class="hm-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#kunden">Kunden ansehen</a></p>
+        <p>Wir bringen Ihnen neue Kunden, nehmen Ihrem Team die Büroarbeit ab und sorgen dafür, dass Google und ChatGPT Sie empfehlen.</p>
+        <p class="hm-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="/kostenloser-check">Kostenlos prüfen, wen ChatGPT empfiehlt</a></p>
       </div>
     </div>
-    <div class="fr"><Scene of="lead-radare" /></div>
   </section>
 
-  <section class="lgx" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} loading="lazy" /></li>)}</ul></div></section>
-
-  <section class="s-x" aria-labelledby="h-q">
-    <div class="wx s-h">
-      <h2 class="d2" id="h-q">Um 21:47 Uhr kommt die Anfrage. Zwei Minuten später liegt Ihr Angebot bereit.</h2>
-      <div><p>Unser Assistent antwortet am Telefon, per WhatsApp und auf Ihrer Website. Er stellt die richtigen Fragen, rechnet mit Ihren Preisen und schreibt das Angebot. Sie lesen es beim ersten Kaffee und geben es frei.</p><a class="tl-a" href="/leistungen/ki-rezeption">Zur KI-Rezeption</a></div>
-    </div>
-    <div class="fr"><Scene of="ki-rezeption" /></div>
-  </section>
-
-  <section class="s-x tr" aria-labelledby="h-tr" data-tr>
+  <section class="tr" aria-labelledby="h-tr" data-tr>
     <div class="wx">
       <h2 class="d1" id="h-tr">Ich führe <span class="tr-s"><select aria-label="Ihre Branche">{trades.map(([n], i) => <option value={i}>{n}</option>)}</select><b aria-hidden="true" data-tr-n>{trades[0][0]}</b></span></h2>
-      <p class="tr-p">Damit würden wir bei Ihnen anfangen:</p>
+      <p class="tr-p">Das würden wir für Sie bauen:</p>
       {trades.map(([n, u, l], i) => (
         <div class="tr-l" hidden={i > 0}>
           <ul>{l.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
@@ -75,17 +64,35 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="s-x" aria-labelledby="h-g">
-    <div class="fr"><div class="sn sn-ember is-wide">
-      <div class="s-h"><h2 class="d2" id="h-g">Gefunden bei Google und in ChatGPT.</h2>
-        <div><p>Wir haben die Website dieses Berliner Maklerbüros neu gebaut und für 30 Gebiete geöffnet. Seitdem zeigt Google sie fast 24-mal so oft.</p><a class="tl-a" href="/ergebnisse/fischer-geserich">Die ganze Geschichte</a></div></div>
-      <Growth id="fg" name="Fischer & Geserich" />
-    </div></div>
+  <section class="lgx s-x" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} loading="lazy" /></li>)}</ul></div></section>
+
+  <section class="s-x" id="was-wir-bauen" aria-labelledby="h-w">
+    <div class="wx">
+      <h2 class="d1" id="h-w">Drei Dinge, die wir für Sie bauen</h2>
+      <div class="wb">
+        <div class="wb-t"><h3>Software, die neue Kunden findet</h3>
+          <p>Ein Radar sucht jeden Tag nach Menschen und Firmen, die Sie gerade brauchen. Für einen Dachdecker sind das Häuser mit alten Dächern. Er klickt auf ein Haus, und der Eigentümer bekommt seine Postkarte.</p>
+          <a class="tl-a" href="/leistungen/lead-radare">So funktioniert ein Radar</a></div>
+        <div><Scene of="lead-radare" /></div>
+      </div>
+      <div class="wb">
+        <div class="wb-t"><h3>Assistenten, die Ihnen Arbeit abnehmen</h3>
+          <p>Ein Kunde schreibt abends, der Assistent antwortet sofort und stellt die richtigen Fragen. Am nächsten Morgen liegt das fertige Angebot mit Ihren Preisen bereit, und Sie geben es frei.</p>
+          <a class="tl-a" href="/leistungen/ki-rezeption">Zur KI-Rezeption</a></div>
+        <div><Scene of="ki-rezeption" /></div>
+      </div>
+      <div class="wb">
+        <div class="wb-t"><h3>Websites, die Google und ChatGPT empfehlen</h3>
+          <p>Wir schreiben und bauen Seiten, die genau die Fragen Ihrer Kunden beantworten. So oft zeigt Google zwei unserer Kunden heute, verglichen mit der Zeit davor.</p>
+          <a class="tl-a" href="/leistungen/sichtbarkeit-google-ki">Zur Sichtbarkeit in Google und KI</a></div>
+        <div class="wb-g"><a href="/ergebnisse/fischer-geserich"><Growth id="fg" name="Fischer & Geserich" small /></a><a href="/ergebnisse/juan-valdez-nz"><Growth id="jv" name="Juan Valdez Neuseeland" small /></a></div>
+      </div>
+    </div>
   </section>
 
   <section class="s-x" id="kunden" aria-labelledby="h-k">
     <div class="wx">
-      <h2 class="d1" id="h-k">Für sie bauen wir.</h2>
+      <h2 class="d1" id="h-k">Für diese Kunden bauen wir</h2>
       <ul class="tk">{stories.map((s) => <li><StoryTile s={s} /></li>)}</ul>
       <p class="more"><a class="tl-a" href="/ergebnisse">Alle Kunden ansehen</a></p>
     </div>
@@ -93,14 +100,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="s-x" id="leistungen" aria-labelledby="h-l">
     <div class="wx">
-      <h2 class="d1" id="h-l">Leistungen.</h2>
+      <h2 class="d1" id="h-l">Alle Leistungen</h2>
       <div class="sl">{serviceGroups.map((g) => <div><h3>{g.h}</h3><ul>{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>)}</div>
     </div>
   </section>
 
   <section class="s-x" id="so-arbeiten-wir" aria-labelledby="h-p">
     <div class="wx prs">
-      <div><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen.</h2>
+      <div><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen</h2>
         <p>Nach dem ersten Gespräch bekommen Sie einen Plan mit Festpreis und Termin. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.</p>
         <a class="tl-a" href="/preise">Alle Preise</a></div>
       <ul>{prices.map(([n, p, u]) => <li><a href={u}><span>{n}</span><b>{p}</b></a></li>)}</ul>

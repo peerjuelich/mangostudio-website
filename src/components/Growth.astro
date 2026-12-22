@@ -1,7 +1,7 @@
 ---
 // Google impressions as one bold line on a plain ground, in the colour of the text around it.
 import { growth } from '../data/growth.js';
-const { id, name } = Astro.props;
+const { id, name, small = false } = Astro.props;
 const g = growth[id];
 const W = 1000, H = 300, max = Math.ceil(Math.max(...g.v) / 500) * 500;
 const pt = g.v.map((v, i) => [i / (g.v.length - 1) * W, H - 4 - v / max * (H - 14)]);
@@ -10,8 +10,14 @@ for (let i = 1; i < pt.length; i++) { const [a, b] = pt[i - 1], [x, y] = pt[i], 
 const day = (s) => Date.parse(s + 'T00:00:00Z') / 864e5;
 const at = (s) => (day(s) - day(g.from)) / (g.v.length - 1) * 100;
 const months = [['2026-10-01', 'Oktober'], ['2026-11-01', 'November'], ['2026-12-01', 'Dezember']].filter(([s]) => at(s) >= 0);
+const was = g.before.match(/(\d+)/)[1], when = g.before.match(/Im (\S+)/)[1];
 ---
-<div class="gr">
+{small ? <div class="gs">
+  <p class="gs-c">{name}</p>
+  <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true"><path d={d} fill="none" stroke="#FF582D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" /></svg>
+  <p class="gs-n"><span>{when}<b>{was}</b></span><span>Heute<b>{g.now}</b></span></p>
+  <p class="gs-s">Einblendungen bei Google am Tag. {g.span}, Google Search Console</p>
+</div> : <div class="gr">
   <div class="gr-t"><p class="gr-n"><b>{g.now}</b></p><p class="gr-b">Einblendungen bei Google am Tag für {name}. {g.before}</p></div>
   <div class="gr-c">
     <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={`Google-Einblendungen von ${name} je Tag. ${g.before} Zuletzt ${g.now}.`}>
@@ -21,4 +27,4 @@ const months = [['2026-10-01', 'Oktober'], ['2026-11-01', 'November'], ['2026-12
   </div>
   <p class="gr-x">{months.map(([s, n]) => <span style={`left:${at(s).toFixed(1)}%`}>{n}</span>)}</p>
   <p class="gr-s">{g.span}. Quelle: Google Search Console</p>
-</div>
+</div>}

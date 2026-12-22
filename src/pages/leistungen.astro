@@ -19,7 +19,7 @@ const show = { 0: 'lead-radare', 1: 'ki-software', 2: 'ki-beratung' };
   {serviceGroups.map((g, i) => (
     <section class="s-x is-lg" aria-label={g.h}>
       <div class="fr"><Scene of={show[i]} /></div>
-      <div class="wx lgp"><h2 class="d2">{g.h}.</h2>
+      <div class="wx lgp"><h2 class="d2">{g.h}</h2>
         <ul class="big">{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>
     </section>
   ))}
