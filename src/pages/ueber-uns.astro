@@ -1,9 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import Vis from '../components/Vis.astro';
 import LogoRow from '../components/LogoRow.astro';
-import { build } from '../data/build.js';
+import { serviceGroups } from '../data/nav.js';
 const story = [
   ['Der Anfang', 'Gemeinsam beim Michaelshof Sammatz', 'Beim Michaelshof Sammatz, einem Biohof und einer Gemeinschaft mit über 300 Menschen, haben wir gemeinsam Marketing und Technik aufgebaut. Jesús hat dort das Marketing geleitet, Peer die Technik. Wir haben gelernt, was ein Betrieb braucht, damit Arbeit leichter wird und neue Menschen ihn finden.'],
   ['Die Idee', 'Gute Unternehmen verdienen gute Werkzeuge', 'Wir haben gesehen, wie viele gute Betriebe mit veralteten Websites, verstreuten Tabellen und zu viel Handarbeit kämpfen. Mit KI lässt sich das heute ändern, wenn jemand die Lösung baut, die zum Betrieb passt. Deshalb haben wir Mango Studio gegründet.'],
@@ -37,12 +36,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
     </figure></div>
   </section>
 
-  <section class="sx is-tight" style="padding-top:0" aria-label="Mango Studio in Zahlen">
-    <div class="wx"><ul class="nm">
-      <li><b>7 Länder</b><p>Kunden in Deutschland, Österreich, der Slowakei, den USA, Kolumbien, Neuseeland und Australien</p></li>
-      <li><b>3 Sprachen</b><p>Wir arbeiten auf Deutsch, Englisch und Spanisch</p></li>
-      <li><b>1 Team</b><p>Für Marketing und Technik, von der Idee bis zum laufenden System</p></li>
-    </ul></div>
+  <section class="s-x" aria-label="Wie wir arbeiten">
+    <div class="wx"><p class="stt">Jesús entscheidet mit Ihnen, was gebaut wird, damit es Umsatz bringt. Peer baut es. Sie sprechen vom ersten Gespräch an mit den beiden, die Ihr Projekt machen, auf Deutsch, Englisch oder Spanisch.</p></div>
   </section>
 
   <section class="dk3-s" aria-labelledby="h-st">
@@ -73,17 +68,10 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
     </div>
   </section>
 
-  <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-wb">
+  <section class="sx is-tight" aria-labelledby="h-wb">
     <div class="wx">
       <h2 class="h2" id="h-wb" style="margin-bottom:40px">Was wir <em>bauen</em></h2>
-      <ul class="a4">
-        {build.map((c) => (
-          <li>
-            <h3>{c.h}</h3>
-            <ul>{c.chips.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
-          </li>
-        ))}
-      </ul>
+      <div class="sl">{serviceGroups.map((g) => <div><h3>{g.h}</h3><ul>{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>)}</div>
       <p class="ctr"><a class="b b-line" href="/leistungen">Alle Leistungen ansehen</a></p>
     </div>
   </section>
@@ -103,14 +91,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
   </section>
   <LogoRow centre n={10} label="Unternehmen in sieben Ländern arbeiten mit uns" />
 
-  <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-wo">
+  <section class="sx is-tight" aria-labelledby="h-wo">
     <div class="wx"><div class="wo">
       <div>
         <h2 id="h-wo">Zuhause im Wendland, unterwegs für Kunden weltweit</h2>
         <p>Unser Sitz ist Neu Darchau in Niedersachsen. Wir arbeiten mit Kunden vor Ort und per Video, auf Deutsch, Englisch und Spanisch.</p>
         <p class="wo-a">Mango Studio, Im Dorfe 11, 29490 Neu Darchau</p>
       </div>
-      <div class="wo-v has-ph" style="background-image:linear-gradient(180deg,rgba(18,18,18,.05),rgba(18,18,18,.35)),url(/m/foto-landschaft.webp)" aria-hidden="true"><div class="uc"><p class="uc-h"><b>Mango Studio</b><span>WENDLAND</span></p><p class="uc-l">Sitz<b>Neu Darchau</b></p><p class="uc-l">Kunden<b>7 Länder</b></p><p class="uc-l">Gespräche<b>vor Ort und per Video</b></p></div></div>
+      <div class="wo-v has-ph" style="background-image:url(/m/foto-landschaft.webp)" aria-hidden="true"></div>
     </div></div>
   </section>
 

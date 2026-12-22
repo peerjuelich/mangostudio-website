@@ -3,11 +3,13 @@ import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
 import StoryVis from '../../components/StoryVis.astro';
 import services from '../../../content/services.json';
+import StoryTile from '../../components/StoryTile.astro';
+import { byslug } from '../../data/cases.js';
 import { stories } from '../../data/stories.js';
 import { serviceGroups } from '../../data/nav.js';
 export function getStaticPaths() { return stories.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
 const { s } = Astro.props;
-const i = stories.indexOf(s);
+const i = stories.indexOf(s), c = byslug[s.slug];
 const more = [1, 2, 3].map((k) => stories[(i + k) % stories.length]);
 const names = Object.fromEntries(serviceGroups.flatMap((g) => g.items).map(([n, , u]) => [u.split('/').pop(), n]));
 const url = `https://mangostudio.ai/ergebnisse/${s.slug}`;
@@ -24,11 +26,9 @@ const schema = [
       <h1 id="h1">{s.h}</h1>
       <p class="ph-l">{s.lead}</p>
       <dl class="st-g">{s.glance.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u} target="_blank" rel="noopener">{v}</a> : v}</dd></div>)}</dl>
-      <div class:list={['st-v', (s.growth || s.time) && 'is-2']}>
-        {(s.growth || s.time) && <StoryVis s={s} />}
-        <div class="sph" style={`background-image:url(${s.photo})`} role="img" aria-label={s.alt}></div>
-      </div>
     </div>
+    <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /><img class:list={['stl-l', c.sq && 'is-sq']} src={c.logo} alt="" /></div>
+    {(s.growth || s.time) && <div class="fr" style="margin-top:var(--gap)"><StoryVis s={s} /></div>}
   </section>
 
   <div class="wx st-b">
@@ -36,7 +36,7 @@ const schema = [
     <div class="st-t">
       <section id="kunde"><h2>Der Kunde</h2><p>{s.who}</p></section>
       <section id="warum"><h2>Warum es das brauchte</h2><p>{s.why}</p></section>
-      <section id="gebaut"><h2>Was wir gebaut haben</h2><ol class="st-p">{s.parts.map(([t, d], k) => <li><span>{k + 1}</span><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol></section>
+      <section id="gebaut"><h2>Was wir gebaut haben</h2><ol class="st-p">{s.parts.map(([t, d], k) => <li><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol></section>
       <section id="gehoert"><h2>Was dem Kunden gehört</h2><ul class="st-o">{s.owns.map((o) => <li>{o}</li>)}</ul></section>
       {s.quote && <figure class="st-q"><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}</figcaption></figure>}
       <p class="st-s">Passende Leistungen: {s.services.map((x, k) => <>{k > 0 && (k === s.services.length - 1 ? ' und ' : ', ')}<a href={`/leistungen/${x}`}>{names[x]}</a></>)}</p>
@@ -46,7 +46,7 @@ const schema = [
   <section class="sx is-tight" aria-labelledby="h-m">
     <div class="wx">
       <div class="hrow is-btn"><h2 class="h2" id="h-m">Weitere Kunden</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
-      <ul class="sc">{more.map((m) => <li><a href={`/ergebnisse/${m.slug}`}><img src={m.photo} alt="" loading="lazy" /><p>{m.client}</p><h3>{m.h}</h3></a></li>)}</ul>
+      <ul class="tk is-3">{more.map((m) => <li><StoryTile s={m} /></li>)}</ul>
     </div>
   </section>
   <Cta h="Was sollen wir für Sie bauen?" />

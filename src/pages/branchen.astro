@@ -1,9 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import all from '../../content/industries.json';
 import { industries } from '../data/nav.js';
-const tiles = industries.map(([n, d, u], i) => ({ n, d, u, c: all.find((x) => '/' + x.slug === u).hero_cards.find((h) => h.rows) , col: ['ember', 'sun', 'ink'][i % 3] }));
+const tiles = industries.map(([n, d, u]) => ({ n, d, u }));
 ---
 <Base title="Branchen: KI, Software und Marketing für Ihr Unternehmen | Mango Studio" description="Mango Studio baut KI, Software und Marketing für Makler, Praxen, Handwerker, Kanzleien, Gastronomie, Studios, Shops, Logistik, Berater und Künstler.">
   <section class="ph is-c" aria-labelledby="h1">
@@ -12,12 +11,12 @@ const tiles = industries.map(([n, d, u], i) => ({ n, d, u, c: all.find((x) => '/
       <p class="ph-l">Wir bauen für jede Branche andere Lösungen. Wählen Sie Ihre und sehen Sie, was wir für Unternehmen wie Ihres bauen.</p>
     </div>
   </section>
-  <section class="sx" style="padding-top:0" aria-label="Alle Branchen">
+  <section class="sx" aria-label="Alle Branchen">
     <div class="wx">
       <ul class="hc is-2">
         {tiles.map((t) => (
           <li><a href={t.u}>
-            <div class="hc-v has-ph is-card" style={`background-image:linear-gradient(180deg,rgba(18,18,18,.05),rgba(18,18,18,.35)),url(/m/br-${t.u.replace('/', '')}.webp)`} aria-hidden="true"><div class="uc"><p class="uc-h"><b>{t.c.t}</b><span>{t.c.b}</span></p>{t.c.rows.map(([l, r]) => <p class="uc-l">{l}<b>{r}</b></p>)}</div></div>
+            <div class="hc-v has-ph is-card" style={`background-image:url(/m/br-${t.u.replace('/', '')}.webp)`} aria-hidden="true"></div>
             <div class="hc-t"><h3>{t.n}</h3><p>{t.d}</p><span>Zur Branche</span></div>
           </a></li>
         ))}

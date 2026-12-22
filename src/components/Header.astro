@@ -7,14 +7,14 @@ const home = path === '/' || path.endsWith('/index');
 const at = (p) => path === p || path.startsWith(p + '/');
 const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 ---
-<header class:list={['hd', home && 'is-home is-over']} data-hd>
+<header class:list={['hd']} data-hd>
   <div class="hd-in">
     <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
     <nav class="hd-nav" aria-label="Hauptmenü">
-      <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen<i aria-hidden="true">▾</i></button>
-      <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen<i aria-hidden="true">▾</i></button>
+      <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen</button>
+      <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen</button>
       <a class:list={['hd-i', at('/ergebnisse') && 'is-on']} href="/ergebnisse">Kundenergebnisse</a>
-      <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true">▾</i></button>
+      <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights</button>
       <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
     </nav>
     <a class="hd-book" href="/kontakt">Gespräch buchen</a>
@@ -32,7 +32,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       <div class="hd-feat">
         <p class="hd-feat-h">Wen empfiehlt ChatGPT statt Ihnen?</p>
         <p>Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.</p>
-        <a class="b b-white" href="/kostenloser-check">Kostenlos prüfen</a>
+        <a class="b b-ink" href="/kostenloser-check">Kostenlos prüfen</a>
       </div>
     </div>
   </div>
@@ -42,10 +42,10 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       <div class="hd-col"><p class="hd-k">Branchen</p>{industries.slice(0, 5).map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}</div>
       <div class="hd-col"><p class="hd-k">&nbsp;</p>{industries.slice(5).map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}</div>
       <div class="hd-col"><p class="hd-k">Überblick</p><a href="/branchen"><b>Alle Branchen</b><span>Zehn Branchen auf einen Blick</span></a><a href="/ergebnisse"><b>Kundenergebnisse</b><span>Was wir für Kunden gebaut haben</span></a></div>
-      <div class="hd-feat is-ink">
+      <div class="hd-feat">
         <p class="hd-feat-h">Ihre Branche ist nicht dabei?</p>
         <p>Wir bauen für jedes Unternehmen, das wachsen will. Erzählen Sie uns, was Sie brauchen.</p>
-        <a class="b b-ember" href="/kontakt">Gespräch buchen</a>
+        <a class="b b-ink" href="/kontakt">Gespräch buchen</a>
       </div>
     </div>
   </div>
@@ -68,7 +68,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       <div class="hd-feat">
         <p class="hd-feat-h">Wenn Angreifer KI nutzen</p>
         <p>So schützen Sie Ihr Unternehmen: fünf Schritte für diesen Monat.</p>
-        <a class="b b-white" href="/wissen/angreifer-nutzen-ki">Artikel lesen</a>
+        <a class="b b-ink" href="/wissen/angreifer-nutzen-ki">Artikel lesen</a>
       </div>
     </div>
   </div>
@@ -146,13 +146,5 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       calS = document.createElement('script'); calS.src = 'https://assets.calendly.com/assets/external/widget.js'; calS.async = true;
       calS.onload = go; calS.onerror = function () { location.href = a.href; }; document.head.appendChild(calS);
     });
-    // On the homepage the header is dark while it sits over the hero.
-    var watch = function () {
-      var hero = document.querySelector('[data-hero]');
-      if (hero && 'IntersectionObserver' in window) {
-        new IntersectionObserver(function (es) { h.classList.toggle('is-over', es[0].isIntersecting); }, { rootMargin: '-76px 0px 0px 0px' }).observe(hero);
-      } else { h.classList.remove('is-over'); }
-    };
-    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', watch) : watch();
   })();
 </script>

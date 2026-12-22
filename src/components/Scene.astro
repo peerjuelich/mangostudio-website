@@ -1,0 +1,84 @@
+---
+// The picture for a service: our own interface at work, on a photograph or a plain ground. Sample data throughout.
+import { growth } from '../data/growth.js';
+import Growth from './Growth.astro';
+const { of: k, label = true } = Astro.props;
+const photo = { 'ki-rezeption': 'nacht-fenster', 'ki-software': 'dachdecker', 'ki-sicherheit': 'hero-tresor', crm: 'svc-lead-radare-berlin', 'google-ads': 'hero-strasse' }[k];
+const pins = [[35.9, 50, 'Lindenweg 4', '1971', '412', '38.400'], [61.3, 64.6, 'Dorfstraße 18', '1968', '356', '33.900'], [38.8, 20.8, 'Kirchplatz 2', '1974', '298', '27.800'], [66.6, 43.8, 'Am Anger 9', '1979', '241', '22.600'], [23.4, 21.5, 'Mühlgasse 11', '1976', '187', '18.200'], [90.6, 45, 'Sonnenhang 3', '1981', '264', '24.100'], [54.4, 76, 'Dorfstraße 23', '1965', '203', '19.500']];
+---
+{k === 'lead-radare' ? (
+  <div class="sn sn-radar" data-radar>
+    <div class="rdr-in">
+      <img src="/m/radar-dorf.webp" srcset="/m/radar-dorf-s.webp 1200w, /m/radar-dorf.webp 2400w" sizes="(max-width: 767px) 1200px, 100vw" alt="Luftbild eines Dorfs, auf dem das Dach-Radar Häuser mit alten Dächern markiert" width="2400" height="1080" fetchpriority="high" />
+      {pins.map(([x, y, a, j, q, e], i) => <button type="button" class:list={['pin', i === 0 && 'is-on']} style={`left:${x}%;top:${y}%`} data-a={a} data-j={j} data-q={q} data-e={e} aria-label={`${a}, Dach von ${j}`}></button>)}
+    </div>
+    <div class="u rdr-c" aria-live="polite">
+      <p class="u-t" data-f="a">{pins[0][2]}</p>
+      <dl><div><dt>Dach von</dt><dd data-f="j">{pins[0][3]}</dd></div><div><dt>Fläche</dt><dd><span data-f="q">{pins[0][4]}</span> m²</dd></div><div><dt>Möglicher Auftrag</dt><dd><span data-f="e">{pins[0][5]}</span> €</dd></div></dl>
+      <button type="button" class="u-b" data-send>Postkarte an Eigentümer</button>
+    </div>
+    <script is:inline>
+      (function () {
+        var r = document.querySelector('[data-radar]'); if (!r) return;
+        var p = [].slice.call(r.querySelectorAll('.pin')), b = r.querySelector('[data-send]'), sent = {};
+        var show = function (x) {
+          p.forEach(function (y) { y.classList.toggle('is-on', y === x); });
+          'ajqe'.split('').forEach(function (k) { r.querySelector('[data-f=' + k + ']').textContent = x.getAttribute('data-' + k); });
+          var s = sent[x.getAttribute('data-a')]; b.textContent = s ? 'Postkarte ist unterwegs' : 'Postkarte an Eigentümer'; b.classList.toggle('is-done', !!s);
+        };
+        p.forEach(function (x) { x.addEventListener('click', function () { show(x); }); });
+        b.addEventListener('click', function () { var x = r.querySelector('.pin.is-on'); sent[x.getAttribute('data-a')] = 1; x.classList.add('is-sent'); show(x); });
+      })();
+    </script>
+  </div>
+) : k === 'sichtbarkeit-google-ki' ? (
+  <div class="sn sn-ember"><Growth id="fg" name="Fischer & Geserich" /></div>
+) : (
+  <div class:list={['sn', 'sn-' + k, photo && 'has-p']} style={photo ? `background-image:url(/m/${photo}.webp)` : undefined}>
+    {k === 'ki-rezeption' && <>
+      <div class="fon" role="img" aria-label="Beispiel: Ein Kunde fragt abends per WhatsApp nach einem neuen Bad und bekommt sofort einen Termin">
+        <p class="fon-h"><b>Meier Bad und Heizung</b>online</p>
+        <p class="m">Guten Abend, wir möchten unser Bad erneuern, ungefähr 8 m². Machen Sie so etwas?<i>21:47</i></p>
+        <p class="m is-o">Guten Abend Frau Behrens, sehr gern. Ist es ein Bad im Haus oder in einer Wohnung, und soll die Dusche bodengleich werden?<i>21:47</i></p>
+        <p class="m">Im Haus, und ja, bodengleich wäre schön.<i>21:48</i></p>
+        <p class="m is-o">Danke, dann bereite ich Ihr Angebot vor. Passt Ihnen Donnerstag um 16 Uhr für das Aufmaß?<i>21:48</i></p>
+      </div>
+      <div class="u u-doc" role="img" aria-label="Beispiel: Das fertige Angebot liegt zur Freigabe bereit">
+        <p class="u-t">Angebot Badsanierung</p><p class="u-s">Frau Behrens, 8 m², erstellt um 21:49 Uhr</p>
+        <p class="u-r"><span>Rückbau und Entsorgung</span><b>1.850 €</b></p><p class="u-r"><span>Bodengleiche Dusche</span><b>4.200 €</b></p><p class="u-r"><span>Fliesen, 26 m²</span><b>3.640 €</b></p><p class="u-r"><span>Sanitär und Montage</span><b>5.900 €</b></p>
+        <p class="u-r is-sum"><span>Gesamt</span><b>15.590 €</b></p>
+        <span class="u-b">Freigeben und senden</span>
+      </div>
+    </>}
+    {k === 'ki-software' && <div class="u u-w" role="img" aria-label="Beispiel: eine Auftragsakte vom ersten Anruf bis zur Rechnung">
+      <p class="u-t">Dachsanierung Familie Petersen</p><p class="u-s">Auftrag 2026-118</p>
+      <ol class="akte"><li class="is-d"><b>Anruf</b><span>3. November, von der KI-Rezeption angenommen</span></li><li class="is-d"><b>Aufmaß</b><span>12 Fotos und 164 m², auf der Baustelle erfasst</span></li><li class="is-d"><b>Angebot</b><span>In zwei Preisstufen, am selben Abend unterschrieben</span></li><li class="is-n"><b>Baustelle</b><span>Tag 4 von 6, Material ist vor Ort</span></li><li><b>Rechnung</b><span>Wird bei Abnahme von selbst erstellt</span></li></ol>
+    </div>}
+    {k === 'crm' && <div class="u u-w" role="img" aria-label="Beispiel: Anfragen und Aufgaben für heute im CRM">
+      <p class="u-t">Heute melden bei</p><p class="u-s">Dienstag, 4 Kontakte</p>
+      {[['Praxis Dr. Hahn', 'Angebot seit 5 Tagen offen', 'Nachfassen'], ['Bäckerei Voss', 'Neue Anfrage über die Website', 'Anrufen'], ['Hotel Seeblick', 'Rückruf um 14 Uhr gewünscht', 'Anrufen'], ['Autohaus Lenz', 'Vertrag läuft in 30 Tagen aus', 'Einladen']].map(([a, b, c], i) => <p class="u-p"><span><b>{a}</b>{b}</span><i class:list={[i === 0 && 'is-on']}>{c}</i></p>)}
+    </div>}
+    {k === 'backoffice-automatisierung' && <>
+      <div class="bon" role="img" aria-label="Beispiel: ein fotografierter Kassenbeleg"><p><b>Baustoffe Nord</b></p><p>18.12.2026 07:42</p><p><span>Dachlatten 24x48</span><span>214,20</span></p><p><span>Schrauben 5x80</span><span>38,90</span></p><p><span>Unterspannbahn</span><span>159,00</span></p><p class="is-s"><span>Summe EUR</span><span>412,10</span></p></div>
+      <div class="u" role="img" aria-label="Beispiel: Der Beleg ist erkannt, zugeordnet und abgelegt">
+        <p class="u-t">Beleg erkannt</p><p class="u-s">Foto per WhatsApp, vor 8 Sekunden</p>
+        <p class="u-r"><span>Lieferant</span><b>Baustoffe Nord</b></p><p class="u-r"><span>Betrag</span><b>412,10 €</b></p><p class="u-r"><span>Auftrag</span><b>Familie Petersen</b></p><p class="u-r"><span>Steuerberatung</span><b>übergeben</b></p>
+      </div>
+    </>}
+    {k === 'websites' && <><img class="w1" src="/m/6af1c26e27b2345935a489a5-site-hanseherz-1440-ecfc0c.webp" alt="Website von HanseHerz Immobilien, gebaut von Mango Studio" /><img class="w2" src="/m/6af1c26eae4dafae6a11a8e5-site-schuetz-390-c033cc.webp" alt="Website von Daniel Schütz auf dem Handy, gebaut von Mango Studio" /></>}
+    {k === 'google-ads' && <div class="u u-w" role="img" aria-label="Beispiel: eine Google-Anzeige und der Anruf, der daraus wird">
+      <p class="u-q">dachdecker notdienst lüneburg</p>
+      <p class="u-s">Gesponsert</p><p class="anz">Dach undicht? Heute noch vor Ort in Lüneburg</p><p class="anz-t">Festpreis nach Besichtigung, 24 Stunden erreichbar. Rufen Sie an oder schicken Sie ein Foto per WhatsApp.</p>
+      <p class="u-p is-c"><span><b>Eingehender Anruf</b>über diese Anzeige, vor 2 Minuten</span><i class="is-on">Annehmen</i></p>
+    </div>}
+    {k === 'ki-beratung' && <div class="u u-xl" role="img" aria-label="Beispiel: Fahrplan mit den Aufgaben, die sich zuerst lohnen">
+      <p class="u-t">Ihr Fahrplan</p><p class="u-s">Beispiel für einen Betrieb mit 14 Mitarbeitern</p>
+      <div class="fp"><p><span>Aufgabe</span><span>Heute je Woche</span><span>Danach</span></p>{[['Angebote schreiben', '11 Stunden', '2 Stunden'], ['Anfragen beantworten', '9 Stunden', '1 Stunde'], ['Belege sortieren', '4 Stunden', '20 Minuten']].map(([a, b, c], i) => <p><b>{i + 1}. {a}</b><span>{b}</span><span>{c}</span></p>)}</div>
+    </div>}
+    {k === 'ki-sicherheit' && <div class="u u-w" role="img" aria-label="Beispiel: Ergebnis einer Sicherheitsprüfung">
+      <p class="u-t">Sicherheitsprüfung</p><p class="u-s">Website, Konten, Zugänge und KI-Assistent</p>
+      {[['Altes Admin-Konto ohne zweiten Schutz', 'Geschlossen'], ['Kundendaten im Chatverlauf sichtbar', 'Geschlossen'], ['Server ohne aktuelles Update', 'Geschlossen'], ['Gefälschte Rechnung im Postfach', 'Erkannt']].map(([a, b]) => <p class="u-r"><span>{a}</span><b>{b}</b></p>)}
+    </div>}
+  </div>
+)}
+{label && !['websites', 'sichtbarkeit-google-ki'].includes(k) && <p class="sn-l">{k === 'lead-radare' ? 'Dach-Radar mit Beispieldaten. Tippen Sie auf ein Haus.' : 'Ansicht mit Beispieldaten.'}</p>}

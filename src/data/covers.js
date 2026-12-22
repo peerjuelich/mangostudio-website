@@ -1,7 +1,8 @@
 // One topical photo per article. New photos are art-<slug>.webp; the rest reuse service and industry photos.
 const reuse = {
   'ki-verteidigung-claude-mythos': 'foto-server',
-  'firmendaten-chatgpt-sicher': 'svc-ki-sicherheit',
+  'firmendaten-chatgpt-sicher': 'hero-tresor',
+  'angreifer-nutzen-ki': 'nacht-fenster',
   'ki-schulung-mitarbeiter': 'svc-ki-schulung',
   'ki-einfuehren-plan': 'svc-ki-einfuehrung',
   'ki-rezeption': 'svc-ki-rezeption',

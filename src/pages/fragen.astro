@@ -14,7 +14,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
   {groups.map((g, i) => (
-    <section class="sx is-tight" style="padding-top:0" aria-labelledby={'fg-' + i}>
+    <section class="sx is-tight" aria-labelledby={'fg-' + i}>
       <div class="wx fa"><h2 class="h2" id={'fg-' + i} style="font-size:clamp(28px,3vw,40px)">{g.g}</h2><div>{g.q.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div></div>
     </section>
   ))}

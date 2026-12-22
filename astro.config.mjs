@@ -14,10 +14,11 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file' },
   redirects: {
+    '/leistungen/ki-einfuehrung': '/leistungen/ki-beratung', '/leistungen/ki-schulung': '/leistungen/ki-beratung', '/leistungen/unternehmenssoftware': '/leistungen/ki-software', '/leistungen/software-verbinden': '/leistungen/backoffice-automatisierung', '/leistungen/vertrieb-und-marketing': '/leistungen/google-ads', '/leistungen/laufende-betreuung': '/preise',
     '/ergebnisse/your-web-team': '/ergebnisse', '/ergebnisse/autorenexpress': '/ergebnisse', '/ergebnisse/daniel-schuetz': '/ergebnisse', '/ergebnisse/new-habits-new-hope': '/ergebnisse', '/ergebnisse/oddies-marine': '/ergebnisse', '/ergebnisse/cargobolt': '/ergebnisse', '/ergebnisse/maak-immobilien': '/ergebnisse', '/ergebnisse/the-jetset-society': '/ergebnisse',
-    '/individuelle-projekte': '/leistungen/ki-software', '/contact': '/kontakt', '/social-media': '/leistungen/vertrieb-und-marketing', '/linkedin': '/leistungen',
+    '/individuelle-projekte': '/leistungen/ki-software', '/contact': '/kontakt', '/social-media': '/leistungen/google-ads', '/linkedin': '/leistungen',
     '/websites': '/leistungen/websites', '/google-ads': '/leistungen/google-ads', '/ki-automatisierung': '/leistungen/backoffice-automatisierung',
-    '/sichtbarkeits-analyse': '/leistungen/sichtbarkeit-google-ki', '/umsetzung': '/leistungen/sichtbarkeit-google-ki', '/monatliche-betreuung': '/leistungen/laufende-betreuung',
+    '/sichtbarkeits-analyse': '/leistungen/sichtbarkeit-google-ki', '/umsetzung': '/leistungen/sichtbarkeit-google-ki', '/monatliche-betreuung': '/preise',
     '/so-arbeiten-wir': '/#so-arbeiten-wir', '/studien/ki-empfehlungsstudie-2026': '/wissen', '/fakten': '/ueber-uns', '/daten-und-ki': '/ueber-uns', '/was-die-ki-ueber-uns-sagt': '/ueber-uns',
     '/wissen/geo-marketing-immobilienmakler-anbieter': '/immobilienmakler',
     '/kategorie/ki-sichtbarkeit': '/kategorie/sichtbarkeit', '/kategorie/google-seo': '/kategorie/sichtbarkeit', '/kategorie/preise-agenturwahl': '/kategorie/websites-und-werbung',

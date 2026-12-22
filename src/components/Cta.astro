@@ -1,19 +1,19 @@
 ---
-// Closing band at the end of every page: talk to us, or check how AI assistants see you. The left heading can be set per page.
-const { id = 'h-ct', h = 'Erzählen Sie uns, was Sie bauen wollen.' } = Astro.props;
+// Closing block on every page: talk to us, or type in a website for the free check.
+const { id = 'h-ct', h = 'Was sollen wir für Sie bauen?', check = true } = Astro.props;
 ---
-<section class="ce ct" aria-labelledby={id}>
-  <div class="ce-2">
-    <div class="ce-p">
-      <h2 id={id} set:html={h} />
-      <p>In einem Gespräch von 30 Minuten klären wir, was Ihnen am meisten bringt. Danach entscheiden Sie.</p>
-      <div class="ce-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a></div>
-      <a class="ce-wa" href="https://wa.me/4915783923929">Lieber schreiben? WhatsApp an +49 1578 3923929</a>
-    </div>
-    <div class="ce-p is-dark">
-      <h2 id={id + '-ck'}>Empfiehlt ChatGPT Ihr Unternehmen?</h2>
-      <p>Geben Sie Ihre Website ein. Wir fragen ChatGPT, was Ihre Kunden fragen, und schicken Ihnen kostenlos, wen die KI nennt.</p>
-      <div class="ce-b"><a class="b b-white" href="/kostenloser-check">Kostenlosen Check anfordern</a></div>
+<section class="ct2" aria-labelledby={id}>
+  <div class="ct2-in">
+    <h2 id={id} set:html={h} />
+    <div class="ct2-g">
+      <div>
+        <p>In 30 Minuten klären wir, was Ihnen am meisten bringt, und Sie bekommen danach einen Festpreis.</p>
+        <p class="ct2-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="https://wa.me/4915783923929">Per WhatsApp schreiben</a></p>
+      </div>
+      {check && <form action="/kostenloser-check" method="get">
+        <label for={id + '-w'}>Oder sehen Sie zuerst, wen ChatGPT in Ihrer Branche empfiehlt. Kostenlos, das Ergebnis kommt per WhatsApp.</label>
+        <div class="fld"><input id={id + '-w'} name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button type="submit">Prüfen</button></div>
+      </form>}
     </div>
   </div>
 </section>

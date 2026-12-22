@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Scene from '../components/Scene.astro';
 import Cta from '../components/Cta.astro';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
@@ -9,21 +10,14 @@ import { byslug, own } from '../data/cases.js';
 export function getStaticPaths() { return all.map((d) => ({ params: { branche: d.slug }, props: { d } })); }
 const { d } = Astro.props;
 const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
-const M = '/m/';
-const logoFiles = [
-  ['6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', 'Michaelshof Sammatz'], ['6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg', 'Juan Valdez Neuseeland'],
-  ['6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad.svg', 'Fischer & Geserich'], ['6af625a42c245e5df22c52df-logo-hanseherz-immobilien-ink-9883ad.svg', 'HanseHerz Immobilien'],
-  ['6af8714cbbd12af8ea23d092-r19-logo-your-web-team-ink-7d506d.svg', 'Your Web Team'], ['6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg', 'Cargobolt'],
-  ['6af8714c4191fdadf3cd693b-r19-logo-autorenexpress-ink-6e7f58.svg', 'Autorenexpress'], ['6af625a4c3e3eda5fd90c668-logo-maak-immobilien-ink-ce6d0d.svg', 'Maak Immobilien'],
-  ['6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg', 'Calla REF'], ['6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg', 'The Jetset Society'],
-];
-const order = [...d.logos, ...[0, 1, 2, 3, 4, 5, 6].filter((i) => !d.logos.includes(i))].slice(0, 5);
 const cards = d.work.map((w) => {
   if (w.case) { const c = { ...byslug[w.case] }; if (w.built) c.built = w.built; if (w.gainText) c.gainText = w.gainText; if (w.nogain || (w.built && !w.gainText && w.case !== 'juan-valdez-nz')) { c.gain = ''; c.gainText = ''; } return c; }
   if (w.card) return { ...w.card, tags: [] };
   if (w.own) return own(w.own, w.t);
   return { client: 'Beispiel', country: 'Ein typischer Start', word: 'So sieht es bei Ihnen aus', panel: 'sun', ui: { t: 'Erstes Projekt', b: 'BEISPIEL', rows: [['Gespräch', '', 1], ['Plan und Festpreis', '', 1], ['Bauen und einführen', '', 1]] }, built: 'So sieht es bei Ihnen aus', chips: [], gainText: w.example };
 });
+// Two trades open with our own tool at work, the others with a photograph.
+const scene = { 'handwerk-und-werkstaetten': 'ki-software', immobilienmakler: 'sichtbarkeit-google-ki' }[d.slug];
 const url = `https://mangostudio.ai/${d.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },
@@ -33,23 +27,15 @@ const schema = [
 ---
 <Base title={d.title} description={d.description} schema={schema}>
   <section class="ph ib-h" aria-labelledby="h1">
-    <div class="wx ph-g">
+    <div class="wx ph-g is-solo">
       <div>
         <p class="crumb"><a href="/branchen">Branchen</a> / {d.crumb}</p>
         <h1 id="h1" set:html={em(d.h1)} />
         <p class="ph-l">{d.lead}</p>
-        <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="#bauen">Was wir bauen</a></div>
-        <div class="ib-lg"><ul>{order.map((i) => <li><img src={M + logoFiles[i][0]} alt={logoFiles[i][1]} loading="lazy" /></li>)}</ul><p>arbeiten bereits mit uns</p></div>
-      </div>
-      <div class="ph-v ib-v has-ph" style={`background-image:linear-gradient(180deg,rgba(18,18,18,.08),rgba(18,18,18,.42)),url(/m/br-${d.slug}.webp)`} aria-hidden="true">
-        {d.hero_cards.map((c) => (
-          <div class="uc">
-            <p class="uc-h"><b>{c.t}</b><span>{c.b}</span></p>
-            {c.chat ? <><p class="bub">{c.chat[0]}</p><p class="bub is-out">{c.chat[1]}</p></> : c.rows.map(([l, r]) => <p class="uc-l">{l}{r === '✓' ? <span class="tick">✓</span> : r.startsWith('✓') || r.startsWith('+') ? <span class="ok is-plain">{r}</span> : <b>{r}</b>}</p>)}
-          </div>
-        ))}
+        <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#bauen">Was wir bauen</a></div>
       </div>
     </div>
+    <div class="fr">{scene ? <Scene of={scene} /> : <img class="sn sn-img" src={`/m/br-${d.slug}.webp`} alt="" />}</div>
   </section>
 
   <nav class="ib-bar" aria-label="Auf dieser Seite"><div class="wx"><a href="#fuer-wen">Für wen</a><a href="#hoeren">Was wir hören</a><a href="#bauen">Was wir bauen</a><a href="#software">Ihre Software</a><a href="#ergebnisse">Ergebnisse</a><a href="#fragen">Fragen</a></div></nav>
@@ -61,7 +47,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="sx is-tight" id="hoeren" aria-labelledby="h-ho" style="padding-top:0">
+  <section class="sx is-tight" id="hoeren" aria-labelledby="h-ho">
     <div class="wx">
       <h2 class="h2" id="h-ho">Was wir von {d.heard_label} <em>hören</em></h2>
       <ul class="hq">{d.heard.map((h) => <li>{h}</li>)}</ul>
@@ -89,7 +75,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er" style="padding-top:0">
+  <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">
       <h2 class="h2" id="h-er" style="margin-bottom:40px">{d.work_label} <em>gebaut</em></h2>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>

@@ -8,7 +8,7 @@ meta_description: Eine feste Dauer nennt weder OpenAI noch Google. Das Tempo hä
 answer: Eine feste Dauer, nach der ChatGPT ein Unternehmen empfiehlt, nennen weder OpenAI noch Google, und seriös kann sie auch niemand sonst nennen. Wie schnell sich etwas ändert, hängt von Ihren Bewertungen, Ihren Verzeichnis- und Karteneinträgen, Ihren eigenen Seiten und davon ab, wann Suchmaschinen und der Crawler von OpenAI diese Seiten lesen. Allein das Crawlen einer Seite kann laut Google einige Tage bis einige Wochen dauern (Stand Dezember 2026).
 answer_word: dauert
 reading_time: 17
-offer_page: /leistungen/laufende-betreuung
+offer_page: /preise
 written_on: 15.12.2026
 ---
 
@@ -137,7 +137,7 @@ written_on: 15.12.2026
 <p>Das ist nicht dokumentiert. Laut Bing (geprüft am 15.12.2026) meldet IndexNow neue Adressen an teilnehmende Suchmaschinen, garantiert aber weder Crawlen noch Indexierung. OpenAI nennt die Suchanbieter, mit denen ChatGPT arbeitet, in seinen Hilfeseiten nicht beim Namen, deshalb ist für ChatGPT die Freigabe für OAI-SearchBot der dokumentierte Weg.</p>
 <h3>Wie lange dauert es, bis eine neue Google-Bewertung sichtbar ist?</h3>
 <p>Google prüft neue Bewertungen auf Einhaltung seiner Richtlinien. Laut der Hilfe zum Google-Unternehmensprofil (Stand Dezember 2026) kann diese Prüfung in manchen Fällen einige Tage dauern, bevor die Bewertung im Profil erscheint.</p>
-<p>Wenn Sie Ihre Seiten, Einträge und Bewertungen nicht allein laufend pflegen und messen möchten, können Sie das in der <a href="/leistungen/laufende-betreuung">monatlichen Betreuung</a> von Mango Studio begleiten lassen. Die beiden Gründer übernehmen diese Arbeit selbst und sagen weder einen festen Zeitpunkt noch eine Nennung durch ChatGPT zu.</p>
+<p>Wenn Sie Ihre Seiten, Einträge und Bewertungen nicht allein laufend pflegen und messen möchten, können Sie das in der <a href="/preise">monatlichen Betreuung</a> von Mango Studio begleiten lassen. Die beiden Gründer übernehmen diese Arbeit selbst und sagen weder einen festen Zeitpunkt noch eine Nennung durch ChatGPT zu.</p>
 
 ---SOURCES---
 <ul>

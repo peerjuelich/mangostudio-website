@@ -1,992 +1,700 @@
 [
- {
-  "slug": "ki-beratung",
-  "name": "KI-Beratung",
-  "group": 0,
-  "vis": "safe",
-  "title": "KI-Beratung für Unternehmen | Mango Studio",
-  "h1": "Wo KI Ihnen Zeit und *Geld* spart.",
-  "lead": "Wir sehen uns Ihre Abläufe an und zeigen Ihnen, welche Aufgaben KI übernehmen kann, was das kostet und was es Ihnen bringt. Danach entscheiden Sie.",
-  "who": [
-   "Sie wissen, dass KI helfen kann, aber nicht, wo Sie anfangen sollen.",
-   "Ihr Team verbringt jede Woche Stunden mit Aufgaben, die sich wiederholen.",
-   "Sie wollen eine klare Entscheidung statt einer weiteren Präsentation."
-  ],
-  "build": [
-   [
-    "Ablauf-Analyse",
-    "Wir gehen mit Ihnen durch Ihre wichtigsten Abläufe und markieren, wo Zeit verloren geht.",
-    "Sie sehen schwarz auf weiß, wo sich KI lohnt."
-   ],
-   [
-    "KI-Fahrplan",
-    "Ein Plan mit den drei Projekten, die Ihnen am meisten bringen, mit Aufwand, Kosten und Reihenfolge.",
-    "Sie investieren zuerst dort, wo es sich am schnellsten rechnet."
-   ],
-   [
-    "Prototyp mit Ihren Daten",
-    "Für das wichtigste Projekt bauen wir eine erste Version, damit Sie sehen, wie es im Alltag arbeitet.",
-    "Sie entscheiden auf Grundlage eines laufenden Systems."
-   ],
-   [
-    "Werkzeug-Auswahl",
-    "Wir sagen Ihnen, welche KI-Werkzeuge zu Ihnen passen und welche Abos Sie sich sparen können.",
-    "Weniger Abos, klarere Kosten."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "michaelshof-sammatz"
-  ],
-  "faq": [
-   [
-    "Was kostet eine KI-Beratung?",
-    "Sie bekommen vor dem Start einen Festpreis. Der Umfang richtet sich danach, wie viele Abläufe wir uns gemeinsam ansehen."
-   ],
-   [
-    "Brauchen wir dafür technisches Wissen?",
-    "Nein. Sie erklären uns Ihre Arbeit, wir übersetzen sie in Lösungen und erklären jede Empfehlung in einfachen Worten."
-   ],
-   [
-    "Müssen wir danach mit Ihnen bauen?",
-    "Nein. Der Fahrplan gehört Ihnen. Viele Kunden lassen uns danach bauen, weil wir die Abläufe schon kennen."
-   ]
-  ],
-  "cta": "Finden wir heraus, wo KI Ihnen am meisten *bringt*.",
-  "related": [
-   "ki-einfuehrung",
-   "ki-schulung"
-  ]
- },
- {
-  "slug": "ki-einfuehrung",
-  "name": "KI-Einführung",
-  "group": 0,
-  "vis": "code",
-  "title": "KI-Einführung im Unternehmen | Mango Studio",
-  "h1": "Von der Idee zum System, das jeden Tag *läuft*.",
-  "lead": "Wir führen KI in Ihrem Unternehmen ein: Wir richten die Werkzeuge ein, verbinden sie mit Ihrer Software, schulen Ihr Team und bleiben da, bis alles im Alltag funktioniert.",
-  "who": [
-   "Sie haben entschieden, KI zu nutzen, und brauchen jemanden, der es umsetzt.",
-   "Einzelne Mitarbeiter nutzen KI, aber jeder auf seine eigene Art.",
-   "Sie wollen, dass Ihre Daten dabei geschützt bleiben."
-  ],
-  "build": [
-   [
-    "Eingerichtete KI-Arbeitsplätze",
-    "Ein gemeinsamer Zugang für Ihr Team mit Vorlagen für Ihre häufigsten Aufgaben.",
-    "Alle arbeiten auf dieselbe Weise und mit denselben Regeln."
-   ],
-   [
-    "Anbindung an Ihre Software",
-    "Die KI greift auf die Daten zu, die sie braucht, und auf keine anderen.",
-    "Antworten auf Grundlage Ihrer eigenen Unterlagen."
-   ],
-   [
-    "Regeln für den Umgang mit Daten",
-    "Klare Regeln, was in die KI darf und was nicht, verständlich für jeden im Team.",
-    "Weniger Risiko, mehr Sicherheit im Alltag."
-   ],
-   [
-    "Begleitung in den ersten Wochen",
-    "Wir sind da, wenn Fragen aufkommen, und passen an, was nicht rund läuft.",
-    "KI wird tatsächlich genutzt, statt vergessen."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "michaelshof-sammatz"
-  ],
-  "faq": [
-   [
-    "Welche KI-Werkzeuge nutzen Sie?",
-    "Die, die zu Ihren Aufgaben und Ihrem Datenschutz passen. Wir binden uns an keinen Anbieter und erklären Ihnen jede Wahl."
-   ],
-   [
-    "Wie lange dauert eine Einführung?",
-    "Erste Werkzeuge laufen meist nach wenigen Wochen. Den genauen Zeitplan kennen Sie vor dem Start."
-   ],
-   [
-    "Was passiert mit unseren Daten?",
-    "Wir legen vorher fest, welche Daten die KI sehen darf. Jedes System geht vor dem Start durch eine Sicherheitsprüfung."
-   ]
-  ],
-  "cta": "Bereit, KI in Ihrem Unternehmen *einzuführen*?",
-  "related": [
-   "ki-schulung",
-   "laufende-betreuung"
-  ]
- },
- {
-  "slug": "ki-schulung",
-  "name": "KI-Schulung für Mitarbeiter",
-  "group": 0,
-  "vis": "safe",
-  "title": "KI-Schulung für Mitarbeiter | Mango Studio",
-  "h1": "Ihr Team arbeitet *sicher* mit KI.",
-  "lead": "Praxisnahe Schulungen mit den Aufgaben, die Ihr Team jeden Tag erledigt. Auf Deutsch, Englisch oder Spanisch, vor Ort oder online.",
-  "who": [
-   "Ihre Mitarbeiter nutzen KI, aber ohne klare Regeln.",
-   "Sie wollen, dass Ihr Team schneller arbeitet, ohne Fehler zu riskieren.",
-   "Sie brauchen eine Schulung, die zu Ihrer Branche passt."
-  ],
-  "build": [
-   [
-    "Schulung mit Ihren Aufgaben",
-    "Wir üben mit Beispielen aus Ihrem Alltag, nicht mit Theorie.",
-    "Ihr Team kann das Gelernte am nächsten Tag anwenden."
-   ],
-   [
-    "Vorlagen für Ihr Team",
-    "Fertige Anleitungen für Ihre häufigsten Aufgaben, zum Kopieren und Anpassen.",
-    "Gleiche Qualität, egal wer die Aufgabe erledigt."
-   ],
-   [
-    "Regeln für Datenschutz und Sicherheit",
-    "Was darf in die KI, was nicht, und woran erkennt man falsche Antworten.",
-    "Weniger Risiko für Ihr Unternehmen."
-   ],
-   [
-    "Fragestunde nach der Schulung",
-    "Nach ein paar Wochen klären wir die Fragen, die im Alltag aufgekommen sind.",
-    "Das Wissen bleibt im Team."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   {
-    "own": "Unser eigenes Team arbeitet jeden Tag mit den Vorlagen und Regeln, die wir in Schulungen weitergeben."
-   }
-  ],
-  "faq": [
-   [
-    "Für wie viele Teilnehmer ist die Schulung?",
-    "Für kleine Teams ebenso wie für größere Gruppen. Die Gruppengröße legen wir mit Ihnen fest."
-   ],
-   [
-    "In welcher Sprache schulen Sie?",
-    "Auf Deutsch, Englisch oder Spanisch."
-   ],
-   [
-    "Brauchen die Teilnehmer Vorwissen?",
-    "Nein. Wir holen jeden dort ab, wo er steht."
-   ]
-  ],
-  "cta": "Machen Sie Ihr Team *fit* für KI.",
-  "related": [
-   "ki-sicherheit",
-   "ki-einfuehrung"
-  ]
- },
- {
-  "slug": "ki-rezeption",
-  "name": "KI-Rezeption",
-  "group": 0,
-  "vis": "wa",
-  "title": "KI-Rezeption: Anfragen und Termine rund um die Uhr | Mango Studio",
-  "h1": "Ihre Rezeption ist jetzt *rund um die Uhr* erreichbar.",
-  "lead": "Die KI-Rezeption beantwortet Anfragen am Telefon, per WhatsApp und auf Ihrer Website, trägt Termine ein und gibt alles Wichtige an Ihr Team weiter.",
-  "who": [
-   "Bei Ihnen klingelt das Telefon öfter, als jemand abheben kann.",
-   "Anfragen kommen abends und am Wochenende und bleiben bis Montag liegen.",
-   "Ihr Team beantwortet jeden Tag dieselben Fragen."
-  ],
-  "build": [
-   [
-    "Antworten auf allen Kanälen",
-    "Telefon, WhatsApp, E-Mail und Website-Chat mit einer Rezeption, die Ihr Angebot kennt.",
-    "Keine Anfrage bleibt unbeantwortet."
-   ],
-   [
-    "Termine direkt im Kalender",
-    "Die Rezeption bietet freie Zeiten an und trägt den Termin ein.",
-    "Weniger Telefonate, mehr gebuchte Termine."
-   ],
-   [
-    "Übergabe an Ihr Team",
-    "Was ein Mensch klären muss, kommt mit allen Angaben bei der richtigen Person an.",
-    "Niemand muss nachfragen."
-   ],
-   [
-    "Ihre Regeln, Ihre Sprache",
-    "Sie legen fest, was die Rezeption sagt und was nicht. Sie antwortet auf Deutsch, Englisch und weiteren Sprachen.",
-    "Ihre Kunden hören immer den richtigen Ton."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   {
-    "own": "Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen."
-   }
-  ],
-  "faq": [
-   [
-    "Merken Anrufer, dass sie mit einer KI sprechen?",
-    "Die Rezeption stellt sich als digitale Assistenz vor. Viele Kunden schätzen, dass sie sofort eine Antwort bekommen."
-   ],
-   [
-    "Was passiert bei schwierigen Fragen?",
-    "Die Rezeption gibt sie an Ihr Team weiter, mit allen Angaben, die sie schon gesammelt hat."
-   ],
-   [
-    "Mit welchem Kalender arbeitet die Rezeption?",
-    "Mit dem, den Sie schon nutzen. Wir verbinden ihn bei der Einrichtung."
-   ]
-  ],
-  "cta": "Nie wieder eine Anfrage *verpassen*.",
-  "related": [
-   "crm",
-   "software-verbinden"
-  ]
- },
- {
-  "slug": "ki-sicherheit",
-  "name": "KI-Sicherheit",
-  "group": 0,
-  "vis": "safe",
-  "title": "KI-Sicherheit für Unternehmen | Mango Studio",
-  "h1": "Schutz vor Angriffen mit und auf *KI*.",
-  "lead": "Angreifer nutzen KI, um schneller und gezielter anzugreifen. Wir prüfen Ihre Systeme, schließen Lücken und schützen die KI, die Sie selbst einsetzen.",
-  "who": [
-   "Sie setzen KI ein und wollen sicher sein, dass Ihre Daten geschützt sind.",
-   "Sie wissen nicht, wie verwundbar Ihre Website, Ihre Konten und Ihre Software sind.",
-   "Sie brauchen Klarheit, bevor ein Kunde oder Versicherer danach fragt."
-  ],
-  "build": [
-   [
-    "Sicherheitsprüfung",
-    "Wir prüfen Website, Konten, Zugänge und Software so, wie es ein Angreifer tun würde.",
-    "Sie kennen Ihre Lücken, bevor sie jemand ausnutzt."
-   ],
-   [
-    "Schutz für Ihre KI-Systeme",
-    "Wir sichern Chatbots, Assistenten und Automatisierungen gegen Manipulation und Datenabfluss.",
-    "Ihre KI tut nur, was sie soll."
-   ],
-   [
-    "Vorbereitung auf neue Verschlüsselung",
-    "Wir zeigen Ihnen, welche Daten Sie schon heute gegen künftige Quantencomputer schützen sollten.",
-    "Was heute vertraulich ist, bleibt es."
-   ],
-   [
-    "Schulung gegen KI-Betrug",
-    "Ihr Team erkennt gefälschte Stimmen, Mails und Rechnungen.",
-    "Weniger Erfolg für Betrugsversuche."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   {
-    "own": "Jedes System, das wir ausliefern, geht vorher durch unsere eigene Sicherheitsprüfung."
-   }
-  ],
-  "faq": [
-   [
-    "Ist mein Unternehmen zu klein für einen Angriff?",
-    "Nein. Automatisierte Angriffe treffen kleine Unternehmen genauso, oft gerade weil sie weniger geschützt sind."
-   ],
-   [
-    "Was ist eine Sicherheitsprüfung?",
-    "Ein kontrollierter Test Ihrer Systeme mit Ihrer Erlaubnis. Sie bekommen eine Liste der Lücken und was zu tun ist, in einfachen Worten."
-   ],
-   [
-    "Stören die Prüfungen den laufenden Betrieb?",
-    "Wir planen sie so, dass Ihr Alltag weiterläuft, und stimmen jeden Schritt vorher mit Ihnen ab."
-   ]
-  ],
-  "cta": "Wissen Sie, wie *sicher* Ihr Unternehmen ist?",
-  "related": [
-   "ki-schulung",
-   "ki-beratung"
-  ]
- },
- {
-  "slug": "ki-software",
-  "name": "Individuelle KI-Software",
-  "group": 1,
-  "vis": "trans",
-  "title": "Individuelle KI-Software für Unternehmen | Mango Studio",
-  "h1": "KI-Software, gebaut für *Ihre* Abläufe.",
-  "lead": "Wenn kein Standard-Werkzeug passt, bauen wir eines, das genau tut, was Ihr Unternehmen braucht. Verbunden mit Ihren Daten und Ihrer bestehenden Software.",
-  "who": [
-   "Sie zahlen für Werkzeuge, die nur halb zu Ihrer Arbeit passen.",
-   "Eine Aufgabe kostet Ihr Team jede Woche viele Stunden.",
-   "Sie haben eine Idee für ein Werkzeug und brauchen jemanden, der es baut."
-  ],
-  "build": [
-   [
-    "KI-Assistenten für Ihr Team",
-    "Ein Assistent, der Ihre Unterlagen kennt und Fragen Ihres Teams beantwortet.",
-    "Wissen ist sofort da, statt gesucht zu werden."
-   ],
-   [
-    "Übersetzen und Auswerten",
-    "Dokumente, Bücher und Berichte werden übersetzt, zusammengefasst oder geprüft.",
-    "Stunden werden zu Minuten."
-   ],
-   [
-    "Dokumente lesen und ablegen",
-    "Rechnungen, Verträge und Formulare werden erkannt, ausgelesen und richtig abgelegt.",
-    "Keine Abtipparbeit mehr."
-   ],
-   [
-    "Eigene Werkzeuge für Ihren Vertrieb",
-    "Angebote in Minuten, passende Texte für jeden Kunden, Auswertungen auf Knopfdruck.",
-    "Mehr Zeit für Kunden."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "michaelshof-sammatz"
-  ],
-  "faq": [
-   [
-    "Wem gehört die Software?",
-    "Ihnen. Sie bekommen alle Zugänge, und wir erklären Ihnen, wie sie aufgebaut ist."
-   ],
-   [
-    "Was kostet individuelle Software?",
-    "Sie bekommen vor dem Start einen Festpreis für den Aufbau und auf Wunsch einen festen Monatspreis für den Betrieb."
-   ],
-   [
-    "Wie schnell sehen wir etwas?",
-    "Wir bauen zuerst eine Version mit Ihren eigenen Daten, damit Sie früh sehen, wie es arbeitet."
-   ]
-  ],
-  "cta": "Welches Werkzeug *fehlt* Ihrem Team?",
-  "related": [
-   "unternehmenssoftware",
-   "software-verbinden"
-  ]
- },
- {
-  "slug": "unternehmenssoftware",
-  "name": "Unternehmenssoftware nach Maß",
-  "group": 1,
-  "vis": "dash",
-  "title": "Unternehmenssoftware nach Maß | Mango Studio",
-  "h1": "Software, die genau zu Ihrem *Unternehmen* passt.",
-  "lead": "Dashboards, Kundenportale, Kassen und interne Werkzeuge, gebaut für die Art, wie Sie arbeiten. Ohne Tabellen, die niemand mehr versteht.",
-  "who": [
-   "Ihre wichtigsten Zahlen stecken in Tabellen, die jemand von Hand pflegt.",
-   "Ihr Team springt zwischen fünf Programmen hin und her.",
-   "Sie brauchen ein Werkzeug, das es so nicht zu kaufen gibt."
-  ],
-  "build": [
-   [
-    "Dashboards",
-    "Umsatz, Zahlungen, Aufträge und Lager auf einen Blick, jeden Morgen aktuell.",
-    "Entscheidungen auf Grundlage von Zahlen."
-   ],
-   [
-    "Kunden- und Mitarbeiterportale",
-    "Ein Ort, an dem Kunden oder Mitarbeiter Unterlagen, Termine und Status sehen.",
-    "Weniger Rückfragen per Telefon und Mail."
-   ],
-   [
-    "Kassen und Verkaufssysteme",
-    "Eine Kasse für Ihren Laden oder Hofladen, verbunden mit Lager und Buchhaltung.",
-    "Jeder Verkauf ist sofort überall eingetragen."
-   ],
-   [
-    "Interne Werkzeuge",
-    "Planungen, Listen und Freigaben, die heute per Zettel oder Mail laufen.",
-    "Abläufe, die jeder versteht."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "michaelshof-sammatz"
-  ],
-  "faq": [
-   [
-    "Müssen wir unsere bestehende Software ersetzen?",
-    "Nein. Wir verbinden, was Sie haben, und bauen nur dazu, was fehlt."
-   ],
-   [
-    "Wer betreut die Software danach?",
-    "Wir, solange Sie das möchten. Wartung und Anpassungen sind auf Wunsch fester Teil der Zusammenarbeit."
-   ],
-   [
-    "Läuft die Software auch auf dem Handy?",
-    "Ja. Alles, was wir bauen, funktioniert am Computer und auf dem Handy."
-   ]
-  ],
-  "cta": "Welche Tabelle soll *endlich* verschwinden?",
-  "related": [
-   "crm",
-   "ki-software"
-  ]
- },
- {
-  "slug": "crm",
-  "name": "CRM nach Maß",
-  "group": 1,
-  "vis": "pipe",
-  "title": "CRM nach Maß für Unternehmen | Mango Studio",
-  "h1": "Alle Kunden und Anfragen an *einem* Ort.",
-  "lead": "Ein CRM, das genau Ihren Vertrieb abbildet: Anfragen aus Website, Telefon und WhatsApp kommen automatisch an, und niemand vergisst mehr nachzufassen.",
-  "who": [
-   "Ihre Kundendaten liegen in Mails, Tabellen und Köpfen.",
-   "Ihr bisheriges CRM ist zu teuer oder zu kompliziert und wird nicht genutzt.",
-   "Angebote gehen raus, und dann passiert nichts."
-  ],
-  "build": [
-   [
-    "Ihre Vertriebsschritte als Ablauf",
-    "Jede Anfrage durchläuft genau die Schritte, die Ihr Vertrieb geht.",
-    "Sie sehen jederzeit, wo jeder Kunde steht."
-   ],
-   [
-    "Anfragen landen automatisch",
-    "Website, E-Mail, Telefon und WhatsApp schreiben direkt ins CRM.",
-    "Keine Anfrage geht verloren."
-   ],
-   [
-    "Erinnerungen zum Nachfassen",
-    "Offene Angebote melden sich nach ein paar Tagen von selbst.",
-    "Mehr Angebote werden zu Aufträgen."
-   ],
-   [
-    "Auswertung auf einen Blick",
-    "Wie viele Anfragen, wie viele Angebote, wie viele Aufträge, aus welcher Quelle.",
-    "Sie wissen, welcher Kanal sich lohnt."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   {
-    "own": "Unser eigener Vertrieb läuft über ein CRM, das wir selbst gebaut haben."
-   }
-  ],
-  "faq": [
-   [
-    "Warum nicht einfach ein fertiges CRM kaufen?",
-    "Für viele Unternehmen passt ein fertiges CRM gut, und dann sagen wir Ihnen das. Ein eigenes CRM lohnt sich, wenn Ihr Vertrieb besondere Schritte hat oder die Abo-Kosten mit jedem Mitarbeiter steigen."
-   ],
-   [
-    "Können wir unsere bisherigen Daten übernehmen?",
-    "Ja. Wir übernehmen Kontakte und Verlauf aus Ihrem bisherigen System oder aus Ihren Tabellen."
-   ],
-   [
-    "Funktioniert das CRM auf dem Handy?",
-    "Ja, im Büro und unterwegs."
-   ]
-  ],
-  "cta": "Machen Sie aus Anfragen *Aufträge*.",
-  "related": [
-   "lead-radare",
-   "ki-rezeption"
-  ]
- },
- {
-  "slug": "software-verbinden",
-  "name": "Software verbinden",
-  "group": 1,
-  "vis": "code",
-  "title": "Software verbinden und Daten automatisch austauschen | Mango Studio",
-  "h1": "Ihre Programme sprechen jetzt *miteinander*.",
-  "lead": "Shop, Buchhaltung, CRM, Kalender und E-Mail tauschen Daten automatisch aus. Niemand muss mehr etwas von einem Programm ins andere abtippen.",
-  "who": [
-   "Ihr Team überträgt jeden Tag Daten von Hand.",
-   "Dieselben Angaben stehen in drei Programmen unterschiedlich.",
-   "Fehler entstehen beim Abtippen."
-  ],
-  "build": [
-   [
-    "Automatische Datenübergabe",
-    "Eine neue Bestellung, ein neuer Kunde oder ein neuer Termin landet sofort in allen Programmen, die ihn brauchen.",
-    "Keine Abtipparbeit mehr."
-   ],
-   [
-    "Eine Quelle für Ihre Daten",
-    "Wir legen fest, wo jede Angabe gepflegt wird, und alle anderen Programme übernehmen sie.",
-    "Überall dieselben Angaben."
-   ],
-   [
-    "Benachrichtigungen",
-    "Ihr Team erfährt sofort, wenn etwas passiert, das Handeln braucht.",
-    "Schnellere Reaktion."
-   ],
-   [
-    "Berichte aus allen Programmen",
-    "Zahlen aus Shop, Buchhaltung und Werbung in einem Bericht.",
-    "Ein Blick statt fünf Logins."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "michaelshof-sammatz"
-  ],
-  "faq": [
-   [
-    "Welche Programme können Sie verbinden?",
-    "Fast alle, die eine Schnittstelle haben, zum Beispiel Shopify, DATEV, lexoffice, Google, Microsoft, WhatsApp und viele Branchenprogramme. Wir prüfen das im ersten Gespräch."
-   ],
-   [
-    "Was, wenn ein Programm keine Schnittstelle hat?",
-    "Dann suchen wir einen anderen Weg, zum Beispiel über Exporte, und sagen Ihnen ehrlich, was möglich ist."
-   ],
-   [
-    "Was passiert, wenn ein Programm ein Update bekommt?",
-    "Mit laufender Betreuung passen wir die Verbindung an, damit alles weiterläuft."
-   ]
-  ],
-  "cta": "Schluss mit *Abtippen*.",
-  "related": [
-   "backoffice-automatisierung",
-   "crm"
-  ]
- },
- {
-  "slug": "backoffice-automatisierung",
-  "name": "Backoffice-Automatisierung",
-  "group": 1,
-  "vis": "code",
-  "title": "Backoffice-Automatisierung mit KI | Mango Studio",
-  "h1": "Büroarbeit, die sich von *selbst* erledigt.",
-  "lead": "Rechnungen ordnen, Aufträge anlegen, Unterlagen für die Steuerberatung vorbereiten, Angebote entwerfen. Ein KI-Assistent erledigt die Vorarbeit, Sie geben frei.",
-  "who": [
-   "Abends sitzen Sie noch an Rechnungen und Belegen.",
-   "Aufträge kommen als Foto, Mail oder Sprachnachricht und müssen abgetippt werden.",
-   "Ihre Steuerberatung wartet jeden Monat auf Unterlagen."
-  ],
-  "build": [
-   [
-    "Büro-Assistent im Chat",
-    "Sie schicken ein Foto oder eine Sprachnachricht, der Assistent legt den Auftrag an.",
-    "Aufträge sind erfasst, ohne dass jemand tippen muss."
-   ],
-   [
-    "Belege und Kontoauszüge ordnen",
-    "Belege werden erkannt, zugeordnet und für die Steuerberatung vorbereitet.",
-    "Der Monatsabschluss wird kürzer."
-   ],
-   [
-    "Angebotsentwürfe",
-    "Angebote in mehreren Preisstufen, fertig zur Prüfung.",
-    "Angebote gehen schneller raus."
-   ],
-   [
-    "Bewertungen und Nachfassen",
-    "Nach jedem Auftrag geht die Bitte um eine Bewertung raus, offene Angebote werden freundlich erinnert.",
-    "Mehr Bewertungen, mehr Aufträge."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   {
-    "own": "Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen."
-   }
-  ],
-  "faq": [
-   [
-    "Müssen wir unsere Software wechseln?",
-    "Nein. Wir bauen um die Programme herum, die Sie haben, zum Beispiel Ihr Rechnungsprogramm, Ihr E-Mail-Postfach und WhatsApp."
-   ],
-   [
-    "Entscheidet die KI allein?",
-    "Nein. Ein Assistent bereitet vor. Angebote, Bestellungen und Nachrichten an Kunden gehen erst raus, wenn Sie zugestimmt haben."
-   ],
-   [
-    "Was kostet eine Automatisierung?",
-    "Sie bekommen vor dem Start ein Angebot mit festem Preis und einer Beschreibung, was das Werkzeug tut und was nicht."
-   ]
-  ],
-  "cta": "Welche Aufgabe wollen Sie *abgeben*?",
-  "related": [
-   "software-verbinden",
-   "ki-rezeption"
-  ]
- },
- {
-  "slug": "lead-radare",
-  "name": "Lead-Radare",
-  "group": 1,
-  "vis": "radar",
-  "title": "Lead-Radar: neue Kunden finden, bevor es andere tun | Mango Studio",
-  "h1": "Neue Kunden finden, bevor es *andere* tun.",
-  "lead": "Ein Radar meldet Ihnen jeden Tag Unternehmen, die gerade jetzt Bedarf haben: Neueröffnungen, Inhaberwechsel, neue Standorte. Ihr Vertrieb ruft als Erster an.",
-  "who": [
-   "Ihr Vertrieb verbringt mehr Zeit mit Suchen als mit Gesprächen.",
-   "Sie verkaufen an Unternehmen und wissen, woran man einen guten neuen Kunden früh erkennt.",
-   "Die guten Kunden sind schon vergeben, wenn Sie von ihnen erfahren."
-  ],
-  "build": [
-   [
-    "Signale festlegen",
-    "Wir klären mit Ihnen, woran man Ihren nächsten Kunden früh erkennt: ein Eintrag im Handelsregister, eine Stellenanzeige, ein neuer Standort bei Google Maps.",
-    "Sie suchen gezielt."
-   ],
-   [
-    "Quellen beobachten",
-    "Das Radar durchsucht die öffentlichen Quellen, in denen diese Signale auftauchen, in dem Rhythmus, den Sie brauchen.",
-    "Nichts geht durch."
-   ],
-   [
-    "Liste liefern",
-    "Sie bekommen eine Liste mit Unternehmen, Anlass und Kontakt, auf einer geschützten Seite mit Filtern und Export nach Excel.",
-    "Eine fertige Liste jeden Morgen."
-   ],
-   [
-    "Zuerst anrufen",
-    "Ihr Vertrieb meldet sich, bevor es andere tun. Wie der erste Kontakt aussieht, entscheiden Sie.",
-    "Sie sind vor der Konkurrenz da."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   {
-    "own": "Findet Restaurants, Cafés und Bars, bevor sie eröffnen, für Lieferanten und Berater der Gastronomie.",
-    "t": "Gastro Radar"
-   },
-   {
-    "own": "Unser eigenes Radar. Es findet Unternehmen, die bei Google und in KI-Antworten kaum vorkommen.",
-    "t": "Mango Radar"
-   }
-  ],
-  "faq": [
-   [
-    "Woher kommen die Daten eines Radars?",
-    "Aus öffentlichen Quellen wie dem Handelsregister, Stellenanzeigen, Google Maps und Branchenseiten. Welche Quellen passen, legen wir mit Ihnen fest."
-   ],
-   [
-    "Für welche Branchen funktioniert ein Radar?",
-    "Für jedes Geschäft, das an Unternehmen verkauft und weiß, welches Ereignis Bedarf auslöst."
-   ],
-   [
-    "Wie bekomme ich die Liste?",
-    "Auf einer geschützten Seite mit Filtern und Export nach Excel, oder direkt in Ihrem CRM."
-   ]
-  ],
-  "cta": "Wer ist Ihr *nächster* Kunde?",
-  "related": [
-   "crm",
-   "vertrieb-und-marketing"
-  ]
- },
- {
-  "slug": "vertrieb-und-marketing",
-  "name": "Vertrieb und Marketing",
-  "group": 2,
-  "vis": "pipe",
-  "title": "Vertrieb und Marketing für Unternehmen | Mango Studio",
-  "h1": "Mehr Anfragen, besser *nachgefasst*.",
-  "lead": "Wir planen und bauen Ihr Marketing: Inhalte, Videos, Newsletter und die Abläufe, die aus Interessenten Kunden machen.",
-  "who": [
-   "Sie posten unregelmäßig, wenn gerade Zeit ist.",
-   "Interessenten melden sich, und dann hört man nichts mehr.",
-   "Sie wissen nicht, welcher Kanal Ihnen Kunden bringt."
-  ],
-  "build": [
-   [
-    "Content-System",
-    "Ein Plan und ein Ablauf, mit dem jede Woche Inhalte entstehen.",
-    "Sichtbar bleiben, ohne jede Woche neu anzufangen."
-   ],
-   [
-    "Kurzvideos",
-    "Ideen, Skripte und Schnitt für Videos, die zu Ihrer Marke passen.",
-    "Mehr Reichweite."
-   ],
-   [
-    "Newsletter und Abläufe",
-    "E-Mails, die zur richtigen Zeit an die richtigen Kunden gehen.",
-    "Mehr Wiederkäufe."
-   ],
-   [
-    "Nachfassen im Vertrieb",
-    "Erinnerungen und Vorlagen, damit kein Interessent vergessen wird.",
-    "Mehr Abschlüsse."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "michaelshof-sammatz",
-   "oddies-marine",
-   "juan-valdez-nz",
-   "your-web-team"
-  ],
-  "faq": [
-   [
-    "Auf welchen Kanälen arbeiten Sie?",
-    "Dort, wo Ihre Kunden sind: Instagram, TikTok, LinkedIn, YouTube, E-Mail und Ihre Website."
-   ],
-   [
-    "Machen Sie die Inhalte oder unser Team?",
-    "Beides ist möglich. Wir bauen das System und produzieren mit Ihnen oder für Sie."
-   ],
-   [
-    "In welchen Sprachen?",
-    "Deutsch, Englisch und Spanisch."
-   ]
-  ],
-  "cta": "Bringen wir Ihr Marketing in *Bewegung*.",
-  "related": [
-   "lead-radare",
-   "google-ads"
-  ]
- },
- {
-  "slug": "sichtbarkeit-google-ki",
-  "name": "Sichtbarkeit in Google und KI",
-  "group": 2,
-  "vis": "chat",
-  "title": "Sichtbarkeit in Google und ChatGPT (SEO und GEO) | Mango Studio",
-  "h1": "Empfohlen in Google und *ChatGPT*.",
-  "lead": "Wenn Ihre Kunden Google oder ChatGPT fragen, wen sie beauftragen sollen, soll Ihr Name fallen. Wir zeigen Ihnen, wo Sie heute stehen, und bauen Ihre Sichtbarkeit aus.",
-  "who": [
-   "Ihre Kunden fragen ChatGPT und Google nach Empfehlungen.",
-   "Ihre Wettbewerber werden genannt, Sie nicht.",
-   "Ihre Website ist schön, bringt aber kaum Anfragen."
-  ],
-  "build": [
-   [
-    "Sichtbarkeits-Analyse",
-    "Wir prüfen, wen ChatGPT und Google in Ihrer Branche empfehlen und warum.",
-    "Sie wissen, was zuerst zu tun ist."
-   ],
-   [
-    "Seiten, die Fragen beantworten",
-    "Inhalte für Ihre Leistungen, Orte und häufigen Fragen.",
-    "Mehr Gründe, Sie zu empfehlen."
-   ],
-   [
-    "Google-Unternehmensprofil und Bewertungen",
-    "Vollständig, aktuell und mit mehr Bewertungen.",
-    "Mehr Anrufe aus der Suche."
-   ],
-   [
-    "Monatliche Betreuung",
-    "Wir bauen jeden Monat weiter und zeigen Ihnen, was sich verändert hat.",
-    "Ihr Vorsprung wächst."
-   ]
-  ],
-  "steps": [
-   [
-    "Analyse",
-    "Wir sehen uns Ihre Sichtbarkeit und Ihre Wettbewerber an."
-   ],
-   [
-    "Umsetzung",
-    "Wir setzen die wichtigsten Änderungen um, oder Ihr Team setzt um und wir begleiten."
-   ],
-   [
-    "Betreuung",
-    "Wir bauen jeden Monat weiter."
-   ],
-   [
-    "Bericht",
-    "Sie sehen in einfachen Worten, was sich getan hat."
-   ]
-  ],
-  "results": [
-   "juan-valdez-nz",
-   "autorenexpress"
-  ],
-  "faq": [
-   [
-    "Können Sie garantieren, dass ChatGPT uns empfiehlt?",
-    "Nein, und niemand kann das seriös. Welche Unternehmen ChatGPT nennt, entscheidet ChatGPT. Wir verbessern alles, was diese Entscheidung beeinflusst, und zeigen Ihnen die Veränderung."
-   ],
-   [
-    "Was kostet das?",
-    "Die Analyse gibt es ab 990 €, die Umsetzung ab 1.900 € und die monatliche Betreuung ab 690 € im Monat. Alle Preise stehen auf unserer Preisseite."
-   ],
-   [
-    "Wie lange dauert es, bis sich etwas ändert?",
-    "Erste Änderungen sind nach wenigen Wochen online. Wann Google und ChatGPT sie aufnehmen, entscheiden diese Systeme selbst. Rechnen Sie mit einigen Monaten."
-   ]
-  ],
-  "cta": "Sorgen wir dafür, dass Ihr Name *fällt*.",
-  "related": [
-   "websites",
-   "laufende-betreuung"
-  ]
- },
- {
-  "slug": "websites",
-  "name": "Websites",
-  "group": 2,
-  "vis": "chat",
-  "title": "Websites, die Anfragen bringen | Mango Studio",
-  "h1": "Websites, die *Anfragen* bringen.",
-  "lead": "Schnell, klar und so gebaut, dass Google und ChatGPT sie verstehen. Mit Texten, die verkaufen, und einem Formular, das bei Ihnen ankommt.",
-  "who": [
-   "Ihre Website ist älter als Ihr Firmenwagen.",
-   "Besucher kommen, aber niemand meldet sich.",
-   "Sie schämen sich ein wenig, wenn Kunden nach Ihrer Website fragen."
-  ],
-  "build": [
-   [
-    "Design, das zu Ihrer Marke passt",
-    "Kein Baukasten-Look, sondern eine Website, die nach Ihnen aussieht.",
-    "Kunden vertrauen Ihnen schneller."
-   ],
-   [
-    "Texte, die verkaufen",
-    "Wir schreiben, was Ihre Kunden wissen wollen, bevor sie anfragen.",
-    "Mehr Anfragen pro Besucher."
-   ],
-   [
-    "Technik für Google und KI",
-    "Schnell, sauber aufgebaut und für Suchmaschinen lesbar.",
-    "Besser gefunden."
-   ],
-   [
-    "Anfragen direkt ins CRM",
-    "Formulare, WhatsApp und Terminbuchung, verbunden mit Ihrer Software.",
-    "Keine Anfrage geht verloren."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "fischer-geserich",
-   "hanseherz-immobilien",
-   "daniel-schuetz",
-   "new-habits-new-hope"
-  ],
-  "faq": [
-   [
-    "Was kostet eine Website?",
-    "Websites gibt es bei uns ab 3.500 €. Den genauen Preis kennen Sie vor dem Start."
-   ],
-   [
-    "Wie lange dauert es?",
-    "Meist wenige Wochen. Den Zeitplan legen wir vor dem Start fest."
-   ],
-   [
-    "Können wir Inhalte selbst ändern?",
-    "Ja. Wir zeigen Ihnen, wie, oder übernehmen es mit laufender Betreuung."
-   ]
-  ],
-  "cta": "Zeit für eine Website, die *arbeitet*.",
-  "related": [
-   "sichtbarkeit-google-ki",
-   "google-ads"
-  ]
- },
- {
-  "slug": "google-ads",
-  "name": "Google Ads",
-  "group": 2,
-  "vis": "dash",
-  "title": "Google Ads, die sich rechnen | Mango Studio",
-  "h1": "Anzeigen, die sich *rechnen*.",
-  "lead": "Wir schalten Anzeigen nur für Suchen, hinter denen Kunden stehen, bauen die passende Seite dazu und zeigen Ihnen jeden Monat, was jede Anzeige gebracht hat.",
-  "who": [
-   "Sie geben Geld für Anzeigen aus und wissen nicht, was zurückkommt.",
-   "Ihre Agentur schickt Berichte voller Klicks, aber ohne Anfragen.",
-   "Sie wollen schnell Anfragen, während Ihre Sichtbarkeit wächst."
-  ],
-  "build": [
-   [
-    "Kampagnen für die richtigen Suchen",
-    "Wir wählen Suchbegriffe, hinter denen Kaufabsicht steht.",
-    "Weniger Streuverlust."
-   ],
-   [
-    "Seiten, die zur Anzeige passen",
-    "Jede Anzeige führt auf eine Seite, die genau dieses Angebot zeigt.",
-    "Mehr Anfragen pro Klick."
-   ],
-   [
-    "Messung von Anfragen und Anrufen",
-    "Wir messen Formulare, Anrufe und WhatsApp-Nachrichten.",
-    "Sie wissen, was jede Anfrage kostet."
-   ],
-   [
-    "Monatsbericht in einfachen Worten",
-    "Jeden Monat sehen Sie Budget, Anfragen und unsere nächsten Schritte.",
-    "Volle Klarheit über Ihr Budget."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "cargobolt",
-   {
-    "own": "Die Kampagnen laufen in Ihrem eigenen Google-Konto. Wenn Sie gehen, bleibt alles bei Ihnen.",
-    "t": "Ihr Konto, Ihre Daten"
-   }
-  ],
-  "faq": [
-   [
-    "Was kostet die Betreuung?",
-    "Ab 490 € im Monat, zuzüglich Ihres Werbebudgets, das direkt an Google geht."
-   ],
-   [
-    "Wie viel Werbebudget brauche ich?",
-    "Das hängt von Ihrer Branche und Region ab. Wir empfehlen Ihnen vor dem Start ein Budget, das sich für Sie rechnen kann."
-   ],
-   [
-    "Gehört das Konto mir?",
-    "Ja. Die Kampagnen laufen in Ihrem eigenen Konto."
-   ]
-  ],
-  "cta": "Machen wir aus Klicks *Kunden*.",
-  "related": [
-   "websites",
-   "vertrieb-und-marketing"
-  ]
- },
- {
-  "slug": "laufende-betreuung",
-  "name": "Laufende Betreuung",
-  "group": 2,
-  "vis": "pipe",
-  "title": "Laufende Betreuung für Software, Website und Marketing | Mango Studio",
-  "h1": "Wir bleiben an Ihrer *Seite*.",
-  "lead": "Nach dem Start fängt die Arbeit erst an. Wir warten Ihre Systeme, passen sie an und bauen weiter, wenn Ihr Unternehmen wächst.",
-  "who": [
-   "Sie wollen nach dem Start nicht allein dastehen.",
-   "Ihre Software und Website sollen immer aktuell und sicher sein.",
-   "Sie wollen, dass Ihre Systeme jeden Monat besser werden."
-  ],
-  "build": [
-   [
-    "Wartung und Sicherheit",
-    "Updates, Sicherungen und Sicherheitsprüfungen.",
-    "Alles läuft, ohne dass Sie daran denken müssen."
-   ],
-   [
-    "Anpassungen",
-    "Neue Wünsche, kleine Änderungen, neue Abläufe.",
-    "Ihre Systeme wachsen mit."
-   ],
-   [
-    "Monatliche Verbesserungen",
-    "Wir bauen jeden Monat weiter an Sichtbarkeit, Website oder Automatisierung.",
-    "Ihr Vorsprung wächst."
-   ],
-   [
-    "Ein Ansprechpartner",
-    "Sie schreiben uns, wir kümmern uns.",
-    "Keine Wartezeiten bei Fremdfirmen."
-   ]
-  ],
-  "steps": null,
-  "results": [
-   "juan-valdez-nz",
-   "your-web-team"
-  ],
-  "faq": [
-   [
-    "Wie lange bin ich gebunden?",
-    "Die Betreuung ist nach drei Monaten monatlich kündbar."
-   ],
-   [
-    "Was kostet die Betreuung?",
-    "Ab 690 € im Monat. Der Umfang richtet sich danach, was wir für Sie betreuen."
-   ],
-   [
-    "Was ist, wenn mehr Arbeit nötig ist?",
-    "Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen."
-   ]
-  ],
-  "cta": "Lassen Sie uns *weiterbauen*.",
-  "related": [
-   "sichtbarkeit-google-ki",
-   "websites"
-  ]
- }
+  {
+    "slug": "lead-radare",
+    "name": "Lead-Radare",
+    "group": 1,
+    "vis": "radar",
+    "title": "Lead-Radar: neue Kunden finden, bevor es andere tun | Mango Studio",
+    "h1": "Neue Kunden finden, bevor es *andere* tun.",
+    "lead": "Ein Radar meldet Ihnen jeden Tag Unternehmen, die gerade jetzt Bedarf haben: Neueröffnungen, Inhaberwechsel, neue Standorte. Ihr Vertrieb ruft als Erster an.",
+    "who": [
+      "Ihr Vertrieb verbringt mehr Zeit mit Suchen als mit Gesprächen.",
+      "Sie verkaufen an Unternehmen und wissen, woran man einen guten neuen Kunden früh erkennt.",
+      "Die guten Kunden sind schon vergeben, wenn Sie von ihnen erfahren."
+    ],
+    "build": [
+      [
+        "Signale festlegen",
+        "Wir klären mit Ihnen, woran man Ihren nächsten Kunden früh erkennt: ein Eintrag im Handelsregister, eine Stellenanzeige, ein neuer Standort bei Google Maps.",
+        "Sie suchen gezielt."
+      ],
+      [
+        "Quellen beobachten",
+        "Das Radar durchsucht die öffentlichen Quellen, in denen diese Signale auftauchen, in dem Rhythmus, den Sie brauchen.",
+        "Nichts geht durch."
+      ],
+      [
+        "Liste liefern",
+        "Sie bekommen eine Liste mit Unternehmen, Anlass und Kontakt, auf einer geschützten Seite mit Filtern und Export nach Excel.",
+        "Eine fertige Liste jeden Morgen."
+      ],
+      [
+        "Zuerst anrufen",
+        "Ihr Vertrieb meldet sich, bevor es andere tun. Wie der erste Kontakt aussieht, entscheiden Sie.",
+        "Sie sind vor der Konkurrenz da."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      {
+        "own": "Findet Restaurants, Cafés und Bars, bevor sie eröffnen, für Lieferanten und Berater der Gastronomie.",
+        "t": "Gastro Radar"
+      },
+      {
+        "own": "Unser eigenes Radar. Es findet Unternehmen, die bei Google und in KI-Antworten kaum vorkommen.",
+        "t": "Mango Radar"
+      }
+    ],
+    "faq": [
+      [
+        "Woher kommen die Daten eines Radars?",
+        "Aus öffentlichen Quellen wie dem Handelsregister, Stellenanzeigen, Google Maps und Branchenseiten. Welche Quellen passen, legen wir mit Ihnen fest."
+      ],
+      [
+        "Für welche Branchen funktioniert ein Radar?",
+        "Für jedes Geschäft, das an Unternehmen verkauft und weiß, welches Ereignis Bedarf auslöst."
+      ],
+      [
+        "Wie bekomme ich die Liste?",
+        "Auf einer geschützten Seite mit Filtern und Export nach Excel, oder direkt in Ihrem CRM."
+      ]
+    ],
+    "cta": "Wer ist Ihr *nächster* Kunde?",
+    "related": [
+      "crm",
+      "google-ads"
+    ]
+  },
+  {
+    "slug": "ki-rezeption",
+    "name": "KI-Rezeption",
+    "group": 0,
+    "vis": "wa",
+    "title": "KI-Rezeption: Anfragen und Termine rund um die Uhr | Mango Studio",
+    "h1": "Ihre Rezeption ist jetzt *rund um die Uhr* erreichbar.",
+    "lead": "Die KI-Rezeption beantwortet Anfragen am Telefon, per WhatsApp und auf Ihrer Website, trägt Termine ein und gibt alles Wichtige an Ihr Team weiter.",
+    "who": [
+      "Bei Ihnen klingelt das Telefon öfter, als jemand abheben kann.",
+      "Anfragen kommen abends und am Wochenende und bleiben bis Montag liegen.",
+      "Ihr Team beantwortet jeden Tag dieselben Fragen."
+    ],
+    "build": [
+      [
+        "Antworten auf allen Kanälen",
+        "Telefon, WhatsApp, E-Mail und Website-Chat mit einer Rezeption, die Ihr Angebot kennt.",
+        "Keine Anfrage bleibt unbeantwortet."
+      ],
+      [
+        "Termine direkt im Kalender",
+        "Die Rezeption bietet freie Zeiten an und trägt den Termin ein.",
+        "Weniger Telefonate, mehr gebuchte Termine."
+      ],
+      [
+        "Übergabe an Ihr Team",
+        "Was ein Mensch klären muss, kommt mit allen Angaben bei der richtigen Person an.",
+        "Niemand muss nachfragen."
+      ],
+      [
+        "Ihre Regeln, Ihre Sprache",
+        "Sie legen fest, was die Rezeption sagt und was nicht. Sie antwortet auf Deutsch, Englisch und weiteren Sprachen.",
+        "Ihre Kunden hören immer den richtigen Ton."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      {
+        "own": "Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen."
+      }
+    ],
+    "faq": [
+      [
+        "Merken Anrufer, dass sie mit einer KI sprechen?",
+        "Die Rezeption stellt sich als digitale Assistenz vor. Viele Kunden schätzen, dass sie sofort eine Antwort bekommen."
+      ],
+      [
+        "Was passiert bei schwierigen Fragen?",
+        "Die Rezeption gibt sie an Ihr Team weiter, mit allen Angaben, die sie schon gesammelt hat."
+      ],
+      [
+        "Mit welchem Kalender arbeitet die Rezeption?",
+        "Mit dem, den Sie schon nutzen. Wir verbinden ihn bei der Einrichtung."
+      ]
+    ],
+    "cta": "Nie wieder eine Anfrage *verpassen*.",
+    "related": [
+      "crm",
+      "backoffice-automatisierung"
+    ]
+  },
+  {
+    "slug": "ki-software",
+    "name": "Software nach Maß",
+    "group": 1,
+    "vis": "trans",
+    "title": "Software nach Maß und KI-Software für Unternehmen | Mango Studio",
+    "h1": "Software, gebaut für Ihre *Abläufe*.",
+    "lead": "Vom ersten Anruf bis zur bezahlten Rechnung in einem Programm: Wir bauen Dashboards, Portale, Kassen und KI-Assistenten, die genau so arbeiten wie Ihr Betrieb.",
+    "who": [
+      "Sie zahlen für Werkzeuge, die nur halb zu Ihrer Arbeit passen.",
+      "Eine Aufgabe kostet Ihr Team jede Woche viele Stunden.",
+      "Sie haben eine Idee für ein Werkzeug und brauchen jemanden, der es baut."
+    ],
+    "build": [
+      [
+        "KI-Assistenten für Ihr Team",
+        "Ein Assistent, der Ihre Unterlagen kennt und Fragen Ihres Teams beantwortet.",
+        "Wissen ist sofort da, statt gesucht zu werden."
+      ],
+      [
+        "Dashboards",
+        "Umsatz, Zahlungen, Aufträge und Lager auf einen Blick, jeden Morgen aktuell.",
+        "Entscheidungen auf Grundlage von Zahlen."
+      ],
+      [
+        "Kunden- und Mitarbeiterportale",
+        "Ein Ort, an dem Kunden oder Mitarbeiter Unterlagen, Termine und Status sehen.",
+        "Weniger Rückfragen per Telefon und Mail."
+      ],
+      [
+        "Kassen und Verkaufssysteme",
+        "Eine Kasse für Ihren Laden oder Hofladen, verbunden mit Lager und Buchhaltung.",
+        "Jeder Verkauf ist sofort überall eingetragen."
+      ],
+      [
+        "Dokumente lesen und ablegen",
+        "Rechnungen, Verträge und Formulare werden erkannt, ausgelesen und richtig abgelegt.",
+        "Keine Abtipparbeit mehr."
+      ],
+      [
+        "Eigene Werkzeuge für Ihren Vertrieb",
+        "Angebote in Minuten, passende Texte für jeden Kunden, Auswertungen auf Knopfdruck.",
+        "Mehr Zeit für Kunden."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      "michaelshof-sammatz"
+    ],
+    "faq": [
+      [
+        "Wem gehört die Software?",
+        "Ihnen. Sie bekommen alle Zugänge, und wir erklären Ihnen, wie sie aufgebaut ist."
+      ],
+      [
+        "Was kostet individuelle Software?",
+        "Sie bekommen vor dem Start einen Festpreis für den Aufbau und auf Wunsch einen festen Monatspreis für den Betrieb."
+      ],
+      [
+        "Wie schnell sehen wir etwas?",
+        "Wir bauen zuerst eine Version mit Ihren eigenen Daten, damit Sie früh sehen, wie es arbeitet."
+      ],
+      [
+        "Müssen wir unsere bestehende Software ersetzen?",
+        "Nein. Wir verbinden, was Sie haben, und bauen nur dazu, was fehlt."
+      ],
+      [
+        "Läuft die Software auch auf dem Handy?",
+        "Ja. Alles, was wir bauen, funktioniert am Computer und auf dem Handy."
+      ]
+    ],
+    "cta": "Welches Werkzeug *fehlt* Ihrem Team?",
+    "related": [
+      "crm",
+      "backoffice-automatisierung"
+    ]
+  },
+  {
+    "slug": "crm",
+    "name": "CRM nach Maß",
+    "group": 1,
+    "vis": "pipe",
+    "title": "CRM nach Maß für Unternehmen | Mango Studio",
+    "h1": "Alle Kunden und Anfragen an *einem* Ort.",
+    "lead": "Ein CRM, das genau Ihren Vertrieb abbildet: Anfragen aus Website, Telefon und WhatsApp kommen automatisch an, und niemand vergisst mehr nachzufassen.",
+    "who": [
+      "Ihre Kundendaten liegen in Mails, Tabellen und Köpfen.",
+      "Ihr bisheriges CRM ist zu teuer oder zu kompliziert und wird nicht genutzt.",
+      "Angebote gehen raus, und dann passiert nichts."
+    ],
+    "build": [
+      [
+        "Ihre Vertriebsschritte als Ablauf",
+        "Jede Anfrage durchläuft genau die Schritte, die Ihr Vertrieb geht.",
+        "Sie sehen jederzeit, wo jeder Kunde steht."
+      ],
+      [
+        "Anfragen landen automatisch",
+        "Website, E-Mail, Telefon und WhatsApp schreiben direkt ins CRM.",
+        "Keine Anfrage geht verloren."
+      ],
+      [
+        "Erinnerungen zum Nachfassen",
+        "Offene Angebote melden sich nach ein paar Tagen von selbst.",
+        "Mehr Angebote werden zu Aufträgen."
+      ],
+      [
+        "Auswertung auf einen Blick",
+        "Wie viele Anfragen, wie viele Angebote, wie viele Aufträge, aus welcher Quelle.",
+        "Sie wissen, welcher Kanal sich lohnt."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      {
+        "own": "Unser eigener Vertrieb läuft über ein CRM, das wir selbst gebaut haben."
+      }
+    ],
+    "faq": [
+      [
+        "Warum nicht einfach ein fertiges CRM kaufen?",
+        "Für viele Unternehmen passt ein fertiges CRM gut, und dann sagen wir Ihnen das. Ein eigenes CRM lohnt sich, wenn Ihr Vertrieb besondere Schritte hat oder die Abo-Kosten mit jedem Mitarbeiter steigen."
+      ],
+      [
+        "Können wir unsere bisherigen Daten übernehmen?",
+        "Ja. Wir übernehmen Kontakte und Verlauf aus Ihrem bisherigen System oder aus Ihren Tabellen."
+      ],
+      [
+        "Funktioniert das CRM auf dem Handy?",
+        "Ja, im Büro und unterwegs."
+      ]
+    ],
+    "cta": "Machen Sie aus Anfragen *Aufträge*.",
+    "related": [
+      "lead-radare",
+      "ki-rezeption"
+    ]
+  },
+  {
+    "slug": "backoffice-automatisierung",
+    "name": "Automatisierung",
+    "group": 1,
+    "vis": "code",
+    "title": "Büroarbeit automatisieren und Software verbinden | Mango Studio",
+    "h1": "Büroarbeit, die sich von *selbst* erledigt.",
+    "lead": "Rechnungen ordnen, Aufträge anlegen, Angebote entwerfen, Daten zwischen Ihren Programmen übertragen: Das läuft im Hintergrund, und Sie geben am Ende frei.",
+    "who": [
+      "Abends sitzen Sie noch an Rechnungen und Belegen.",
+      "Aufträge kommen als Foto, Mail oder Sprachnachricht und müssen abgetippt werden.",
+      "Ihre Steuerberatung wartet jeden Monat auf Unterlagen."
+    ],
+    "build": [
+      [
+        "Büro-Assistent im Chat",
+        "Sie schicken ein Foto oder eine Sprachnachricht, der Assistent legt den Auftrag an.",
+        "Aufträge sind erfasst, ohne dass jemand tippen muss."
+      ],
+      [
+        "Belege und Kontoauszüge ordnen",
+        "Belege werden erkannt, zugeordnet und für die Steuerberatung vorbereitet.",
+        "Der Monatsabschluss wird kürzer."
+      ],
+      [
+        "Angebotsentwürfe",
+        "Angebote in mehreren Preisstufen, fertig zur Prüfung.",
+        "Angebote gehen schneller raus."
+      ],
+      [
+        "Bewertungen und Nachfassen",
+        "Nach jedem Auftrag geht die Bitte um eine Bewertung raus, offene Angebote werden freundlich erinnert.",
+        "Mehr Bewertungen, mehr Aufträge."
+      ],
+      [
+        "Automatische Datenübergabe",
+        "Eine neue Bestellung, ein neuer Kunde oder ein neuer Termin landet sofort in allen Programmen, die ihn brauchen.",
+        "Keine Abtipparbeit mehr."
+      ],
+      [
+        "Berichte aus allen Programmen",
+        "Zahlen aus Shop, Buchhaltung und Werbung in einem Bericht.",
+        "Ein Blick statt fünf Logins."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      {
+        "own": "Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen."
+      }
+    ],
+    "faq": [
+      [
+        "Müssen wir unsere Software wechseln?",
+        "Nein. Wir bauen um die Programme herum, die Sie haben, zum Beispiel Ihr Rechnungsprogramm, Ihr E-Mail-Postfach und WhatsApp."
+      ],
+      [
+        "Entscheidet die KI allein?",
+        "Nein. Ein Assistent bereitet vor. Angebote, Bestellungen und Nachrichten an Kunden gehen erst raus, wenn Sie zugestimmt haben."
+      ],
+      [
+        "Was kostet eine Automatisierung?",
+        "Sie bekommen vor dem Start ein Angebot mit festem Preis und einer Beschreibung, was das Werkzeug tut und was nicht."
+      ],
+      [
+        "Welche Programme können Sie verbinden?",
+        "Fast alle, die eine Schnittstelle haben, zum Beispiel Shopify, DATEV, lexoffice, Google, Microsoft, WhatsApp und viele Branchenprogramme. Wir prüfen das im ersten Gespräch."
+      ],
+      [
+        "Was, wenn ein Programm keine Schnittstelle hat?",
+        "Dann suchen wir einen anderen Weg, zum Beispiel über Exporte, und sagen Ihnen ehrlich, was möglich ist."
+      ]
+    ],
+    "cta": "Welche Aufgabe wollen Sie *abgeben*?",
+    "related": [
+      "ki-software",
+      "ki-rezeption"
+    ]
+  },
+  {
+    "slug": "sichtbarkeit-google-ki",
+    "name": "Sichtbarkeit in Google und KI",
+    "group": 2,
+    "vis": "chat",
+    "title": "Sichtbarkeit in Google und ChatGPT (SEO und GEO) | Mango Studio",
+    "h1": "Empfohlen in Google und *ChatGPT*.",
+    "lead": "Wenn Ihre Kunden Google oder ChatGPT fragen, wen sie beauftragen sollen, soll Ihr Name fallen. Wir zeigen Ihnen, wo Sie heute stehen, und bauen Ihre Sichtbarkeit aus.",
+    "who": [
+      "Ihre Kunden fragen ChatGPT und Google nach Empfehlungen.",
+      "Ihre Wettbewerber werden genannt, Sie nicht.",
+      "Ihre Website ist schön, bringt aber kaum Anfragen."
+    ],
+    "build": [
+      [
+        "Sichtbarkeits-Analyse",
+        "Wir prüfen, wen ChatGPT und Google in Ihrer Branche empfehlen und warum.",
+        "Sie wissen, was zuerst zu tun ist."
+      ],
+      [
+        "Seiten, die Fragen beantworten",
+        "Inhalte für Ihre Leistungen, Orte und häufigen Fragen.",
+        "Mehr Gründe, Sie zu empfehlen."
+      ],
+      [
+        "Google-Unternehmensprofil und Bewertungen",
+        "Vollständig, aktuell und mit mehr Bewertungen.",
+        "Mehr Anrufe aus der Suche."
+      ],
+      [
+        "Monatliche Betreuung",
+        "Wir bauen jeden Monat weiter und zeigen Ihnen, was sich verändert hat.",
+        "Ihr Vorsprung wächst."
+      ]
+    ],
+    "steps": [
+      [
+        "Analyse",
+        "Wir sehen uns Ihre Sichtbarkeit und Ihre Wettbewerber an."
+      ],
+      [
+        "Umsetzung",
+        "Wir setzen die wichtigsten Änderungen um, oder Ihr Team setzt um und wir begleiten."
+      ],
+      [
+        "Betreuung",
+        "Wir bauen jeden Monat weiter."
+      ],
+      [
+        "Bericht",
+        "Sie sehen in einfachen Worten, was sich getan hat."
+      ]
+    ],
+    "results": [
+      "juan-valdez-nz",
+      "fischer-geserich"
+    ],
+    "faq": [
+      [
+        "Können Sie garantieren, dass ChatGPT uns empfiehlt?",
+        "Nein, und niemand kann das seriös. Welche Unternehmen ChatGPT nennt, entscheidet ChatGPT. Wir verbessern alles, was diese Entscheidung beeinflusst, und zeigen Ihnen die Veränderung."
+      ],
+      [
+        "Was kostet das?",
+        "Die Analyse gibt es ab 990 €, die Umsetzung ab 1.900 € und die monatliche Betreuung ab 690 € im Monat. Alle Preise stehen auf unserer Preisseite."
+      ],
+      [
+        "Wie lange dauert es, bis sich etwas ändert?",
+        "Erste Änderungen sind nach wenigen Wochen online. Wann Google und ChatGPT sie aufnehmen, entscheiden diese Systeme selbst. Rechnen Sie mit einigen Monaten."
+      ]
+    ],
+    "cta": "Sorgen wir dafür, dass Ihr Name *fällt*.",
+    "related": [
+      "websites",
+      "google-ads"
+    ]
+  },
+  {
+    "slug": "websites",
+    "name": "Websites",
+    "group": 2,
+    "vis": "chat",
+    "title": "Websites, die Anfragen bringen | Mango Studio",
+    "h1": "Websites, die *Anfragen* bringen.",
+    "lead": "Schnell, klar und so gebaut, dass Google und ChatGPT sie verstehen. Mit Texten, die verkaufen, und einem Formular, das bei Ihnen ankommt.",
+    "who": [
+      "Ihre Website ist älter als Ihr Firmenwagen.",
+      "Besucher kommen, aber niemand meldet sich.",
+      "Sie schämen sich ein wenig, wenn Kunden nach Ihrer Website fragen."
+    ],
+    "build": [
+      [
+        "Design, das zu Ihrer Marke passt",
+        "Kein Baukasten-Look, sondern eine Website, die nach Ihnen aussieht.",
+        "Kunden vertrauen Ihnen schneller."
+      ],
+      [
+        "Texte, die verkaufen",
+        "Wir schreiben, was Ihre Kunden wissen wollen, bevor sie anfragen.",
+        "Mehr Anfragen pro Besucher."
+      ],
+      [
+        "Technik für Google und KI",
+        "Schnell, sauber aufgebaut und für Suchmaschinen lesbar.",
+        "Besser gefunden."
+      ],
+      [
+        "Anfragen direkt ins CRM",
+        "Formulare, WhatsApp und Terminbuchung, verbunden mit Ihrer Software.",
+        "Keine Anfrage geht verloren."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      "fischer-geserich",
+      "hanseherz-immobilien",
+      "daniel-schuetz"
+    ],
+    "faq": [
+      [
+        "Was kostet eine Website?",
+        "Websites gibt es bei uns ab 3.500 €. Den genauen Preis kennen Sie vor dem Start."
+      ],
+      [
+        "Wie lange dauert es?",
+        "Meist wenige Wochen. Den Zeitplan legen wir vor dem Start fest."
+      ],
+      [
+        "Können wir Inhalte selbst ändern?",
+        "Ja. Wir zeigen Ihnen, wie, oder übernehmen es mit laufender Betreuung."
+      ]
+    ],
+    "cta": "Zeit für eine Website, die *arbeitet*.",
+    "related": [
+      "sichtbarkeit-google-ki",
+      "google-ads"
+    ]
+  },
+  {
+    "slug": "google-ads",
+    "name": "Google Ads und Marketing",
+    "group": 2,
+    "vis": "dash",
+    "title": "Google Ads und Marketing für Unternehmen | Mango Studio",
+    "h1": "Anzeigen, die sich *rechnen*.",
+    "lead": "Wir schalten Anzeigen nur für Suchen, hinter denen Kunden stehen, bauen die passende Seite dazu und zeigen Ihnen jeden Monat, was jede Anzeige gebracht hat.",
+    "who": [
+      "Sie geben Geld für Anzeigen aus und wissen nicht, was zurückkommt.",
+      "Ihre Agentur schickt Berichte voller Klicks, aber ohne Anfragen.",
+      "Sie wollen schnell Anfragen, während Ihre Sichtbarkeit wächst."
+    ],
+    "build": [
+      [
+        "Kampagnen für die richtigen Suchen",
+        "Wir wählen Suchbegriffe, hinter denen Kaufabsicht steht.",
+        "Weniger Streuverlust."
+      ],
+      [
+        "Seiten, die zur Anzeige passen",
+        "Jede Anzeige führt auf eine Seite, die genau dieses Angebot zeigt.",
+        "Mehr Anfragen pro Klick."
+      ],
+      [
+        "Messung von Anfragen und Anrufen",
+        "Wir messen Formulare, Anrufe und WhatsApp-Nachrichten.",
+        "Sie wissen, was jede Anfrage kostet."
+      ],
+      [
+        "Monatsbericht in einfachen Worten",
+        "Jeden Monat sehen Sie Budget, Anfragen und unsere nächsten Schritte.",
+        "Volle Klarheit über Ihr Budget."
+      ],
+      [
+        "Kurzvideos",
+        "Ideen, Skripte und Schnitt für Videos, die zu Ihrer Marke passen.",
+        "Mehr Reichweite."
+      ],
+      [
+        "Newsletter und Abläufe",
+        "E-Mails, die zur richtigen Zeit an die richtigen Kunden gehen.",
+        "Mehr Wiederkäufe."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      "cargobolt",
+      "juan-valdez-nz"
+    ],
+    "faq": [
+      [
+        "Was kostet die Betreuung?",
+        "Ab 490 € im Monat, zuzüglich Ihres Werbebudgets, das direkt an Google geht."
+      ],
+      [
+        "Wie viel Werbebudget brauche ich?",
+        "Das hängt von Ihrer Branche und Region ab. Wir empfehlen Ihnen vor dem Start ein Budget, das sich für Sie rechnen kann."
+      ],
+      [
+        "Gehört das Konto mir?",
+        "Ja. Die Kampagnen laufen in Ihrem eigenen Konto."
+      ],
+      [
+        "Auf welchen Kanälen arbeiten Sie?",
+        "Dort, wo Ihre Kunden sind: Instagram, TikTok, LinkedIn, YouTube, E-Mail und Ihre Website."
+      ]
+    ],
+    "cta": "Machen wir aus Klicks *Kunden*.",
+    "related": [
+      "websites",
+      "lead-radare"
+    ]
+  },
+  {
+    "slug": "ki-beratung",
+    "name": "KI-Beratung und Schulung",
+    "group": 0,
+    "vis": "safe",
+    "title": "KI-Beratung und KI-Schulung für Unternehmen | Mango Studio",
+    "h1": "Wo KI Ihnen Zeit und *Geld* spart.",
+    "lead": "Wir finden die Aufgaben, die KI in Ihrem Betrieb übernehmen kann, führen sie ein und schulen Ihr Team, bis alle sicher damit arbeiten.",
+    "who": [
+      "Sie wissen, dass KI helfen kann, aber nicht, wo Sie anfangen sollen.",
+      "Ihr Team verbringt jede Woche Stunden mit Aufgaben, die sich wiederholen.",
+      "Sie wollen eine klare Entscheidung statt einer weiteren Präsentation."
+    ],
+    "build": [
+      [
+        "Ablauf-Analyse",
+        "Wir gehen mit Ihnen durch Ihre wichtigsten Abläufe und markieren, wo Zeit verloren geht.",
+        "Sie sehen schwarz auf weiß, wo sich KI lohnt."
+      ],
+      [
+        "KI-Fahrplan",
+        "Ein Plan mit den drei Projekten, die Ihnen am meisten bringen, mit Aufwand, Kosten und Reihenfolge.",
+        "Sie investieren zuerst dort, wo es sich am schnellsten rechnet."
+      ],
+      [
+        "Prototyp mit Ihren Daten",
+        "Für das wichtigste Projekt bauen wir eine erste Version, damit Sie sehen, wie es im Alltag arbeitet.",
+        "Sie entscheiden auf Grundlage eines laufenden Systems."
+      ],
+      [
+        "Eingerichtete KI-Arbeitsplätze",
+        "Ein gemeinsamer Zugang für Ihr Team mit Vorlagen für Ihre häufigsten Aufgaben.",
+        "Alle arbeiten auf dieselbe Weise und mit denselben Regeln."
+      ],
+      [
+        "Anbindung an Ihre Software",
+        "Die KI greift auf die Daten zu, die sie braucht, und auf keine anderen.",
+        "Antworten auf Grundlage Ihrer eigenen Unterlagen."
+      ],
+      [
+        "Schulung mit Ihren Aufgaben",
+        "Wir üben mit Beispielen aus Ihrem Alltag, nicht mit Theorie.",
+        "Ihr Team kann das Gelernte am nächsten Tag anwenden."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      "michaelshof-sammatz"
+    ],
+    "faq": [
+      [
+        "Was kostet eine KI-Beratung?",
+        "Sie bekommen vor dem Start einen Festpreis. Der Umfang richtet sich danach, wie viele Abläufe wir uns gemeinsam ansehen."
+      ],
+      [
+        "Brauchen wir dafür technisches Wissen?",
+        "Nein. Sie erklären uns Ihre Arbeit, wir übersetzen sie in Lösungen und erklären jede Empfehlung in einfachen Worten."
+      ],
+      [
+        "Müssen wir danach mit Ihnen bauen?",
+        "Nein. Der Fahrplan gehört Ihnen. Viele Kunden lassen uns danach bauen, weil wir die Abläufe schon kennen."
+      ],
+      [
+        "Welche KI-Werkzeuge nutzen Sie?",
+        "Die, die zu Ihren Aufgaben und Ihrem Datenschutz passen. Wir binden uns an keinen Anbieter und erklären Ihnen jede Wahl."
+      ],
+      [
+        "Wie lange dauert eine Einführung?",
+        "Erste Werkzeuge laufen meist nach wenigen Wochen. Den genauen Zeitplan kennen Sie vor dem Start."
+      ],
+      [
+        "Für wie viele Teilnehmer ist die Schulung?",
+        "Für kleine Teams ebenso wie für größere Gruppen. Die Gruppengröße legen wir mit Ihnen fest."
+      ]
+    ],
+    "cta": "Finden wir heraus, wo KI Ihnen am meisten *bringt*.",
+    "related": [
+      "ki-software",
+      "ki-sicherheit"
+    ]
+  },
+  {
+    "slug": "ki-sicherheit",
+    "name": "KI-Sicherheit",
+    "group": 0,
+    "vis": "safe",
+    "title": "KI-Sicherheit für Unternehmen | Mango Studio",
+    "h1": "Schutz vor Angriffen mit und auf *KI*.",
+    "lead": "Angreifer nutzen KI, um schneller und gezielter anzugreifen. Wir prüfen Ihre Systeme, schließen Lücken und schützen die KI, die Sie selbst einsetzen.",
+    "who": [
+      "Sie setzen KI ein und wollen sicher sein, dass Ihre Daten geschützt sind.",
+      "Sie wissen nicht, wie verwundbar Ihre Website, Ihre Konten und Ihre Software sind.",
+      "Sie brauchen Klarheit, bevor ein Kunde oder Versicherer danach fragt."
+    ],
+    "build": [
+      [
+        "Sicherheitsprüfung",
+        "Wir prüfen Website, Konten, Zugänge und Software so, wie es ein Angreifer tun würde.",
+        "Sie kennen Ihre Lücken, bevor sie jemand ausnutzt."
+      ],
+      [
+        "Schutz für Ihre KI-Systeme",
+        "Wir sichern Chatbots, Assistenten und Automatisierungen gegen Manipulation und Datenabfluss.",
+        "Ihre KI tut nur, was sie soll."
+      ],
+      [
+        "Vorbereitung auf neue Verschlüsselung",
+        "Wir zeigen Ihnen, welche Daten Sie schon heute gegen künftige Quantencomputer schützen sollten.",
+        "Was heute vertraulich ist, bleibt es."
+      ],
+      [
+        "Schulung gegen KI-Betrug",
+        "Ihr Team erkennt gefälschte Stimmen, Mails und Rechnungen.",
+        "Weniger Erfolg für Betrugsversuche."
+      ]
+    ],
+    "steps": null,
+    "results": [
+      {
+        "own": "Jedes System, das wir ausliefern, geht vorher durch unsere eigene Sicherheitsprüfung."
+      }
+    ],
+    "faq": [
+      [
+        "Ist mein Unternehmen zu klein für einen Angriff?",
+        "Nein. Automatisierte Angriffe treffen kleine Unternehmen genauso, oft gerade weil sie weniger geschützt sind."
+      ],
+      [
+        "Was ist eine Sicherheitsprüfung?",
+        "Ein kontrollierter Test Ihrer Systeme mit Ihrer Erlaubnis. Sie bekommen eine Liste der Lücken und was zu tun ist, in einfachen Worten."
+      ],
+      [
+        "Stören die Prüfungen den laufenden Betrieb?",
+        "Wir planen sie so, dass Ihr Alltag weiterläuft, und stimmen jeden Schritt vorher mit Ihnen ab."
+      ]
+    ],
+    "cta": "Wissen Sie, wie *sicher* Ihr Unternehmen ist?",
+    "related": [
+      "ki-beratung",
+      "ki-software"
+    ]
+  }
 ]

@@ -14,7 +14,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'DefinedTermSet', n
       <p class="ph-l">Was die Begriffe rund um KI, Google und Websites bedeuten, in einfachen Worten.</p>
     </div>
   </section>
-  <section class="sx" style="padding-top:0" aria-label="Alle Begriffe">
+  <section class="sx" aria-label="Alle Begriffe">
     <div class="wx"><ul class="gl">{terms.map((t) => <li><a href={`/glossar/${t.slug}`}><h2>{t.name}</h2><p>{t.def}</p></a></li>)}</ul></div>
   </section>
   <Cta />

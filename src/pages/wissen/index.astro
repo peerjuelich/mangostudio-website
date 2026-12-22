@@ -16,7 +16,7 @@ const rest = articles.filter((a) => !top.includes(a));
       <p class="ph-l">Was wir beim Bauen von KI, Software und Marketing lernen, in einfachen Worten. Für Inhaber, die Entscheidungen treffen müssen.</p>
     </div>
   </section>
-  <section class="sx" style="padding-top:0" aria-label="Alle Artikel">
+  <section class="sx" aria-label="Alle Artikel">
     <div class="wx">
       <nav class="pl is-c" aria-label="Kategorien"><a class="is-on" href="/wissen">Alle</a>{cats.map((c) => <a href={`/kategorie/${c.slug}`}>{c.name}</a>)}</nav>
       <div class="at">

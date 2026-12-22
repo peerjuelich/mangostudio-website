@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Scene from '../../components/Scene.astro';
 import Cta from '../../components/Cta.astro';
 import Steps from '../../components/Steps.astro';
 import Faq from '../../components/Faq.astro';
@@ -7,7 +8,7 @@ import ResultCard from '../../components/ResultCard.astro';
 import services from '../../../content/services.json';
 import { byslug, own } from '../../data/cases.js';
 import { serviceGroups } from '../../data/nav.js';
-import { cover, svcPhoto } from '../../data/covers.js';
+
 import { extra } from '../../data/services-own.js';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getArticles } from '../../lib/articles.js';
@@ -22,9 +23,7 @@ const x = extra[s.slug];
 const o = x.own;
 const first = o.type === 'flow'; // pages with an example open with it, the others open with who it is for
 const arts = getArticles(); const all = x.read.map((r) => arts.find((a) => a.slug === r)).filter(Boolean);
-// The guide that shares this page's photo becomes a text link, so no photo appears twice on the page.
-const main = all.find((a) => cover(a.slug) === svcPhoto(s.slug));
-const read = all.filter((a) => a !== main).slice(0, 3);
+const read = all.slice(0, 3);
 const onlyOwn = s.results.every((r) => typeof r !== 'string');
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
@@ -35,15 +34,15 @@ const schema = [
 ---
 <Base title={s.title} description={s.lead} schema={schema}>
   <section class="ph" aria-labelledby="h1">
-    <div class="wx ph-g">
+    <div class="wx ph-g is-solo">
       <div>
         <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
         <h1 id="h1" set:html={em(s.h1)} />
         <p class="ph-l">{s.lead}</p>
-        <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a></div>
+        <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a></div>
       </div>
-      <div class="ph-v has-ph" style={`background-image:url(${svcPhoto(s.slug)})`} aria-hidden="true"></div>
     </div>
+    <div class="fr"><Scene of={s.slug} /></div>
   </section>
 
   <div class:list={['sv', first && 'is-first']}>
@@ -66,7 +65,7 @@ const schema = [
 
     <section class="sx sv-b" aria-labelledby="h-bu">
       <div class="wx">
-        <h2 class="h2" id="h-bu">{['ki-beratung', 'ki-schulung', 'laufende-betreuung'].includes(s.slug) ? 'Was Sie bekommen' : 'Was wir für Sie bauen'}</h2>
+        <h2 class="h2" id="h-bu">{s.slug === 'ki-beratung' ? 'Was Sie bekommen' : 'Was wir für Sie bauen'}</h2>
         <ul class="sv-bl">{s.build.map(([t, d, g]) => <li><h3>{t}</h3><p>{d}</p><p class="g">{g}</p></li>)}</ul>
       </div>
     </section>
@@ -83,12 +82,11 @@ const schema = [
 
   <Faq faq={s.faq} h="Fragen" />
 
-  <section class="sx is-tight" aria-labelledby="h-rd" style="padding-top:0">
+  <section class="sx is-tight" aria-labelledby="h-rd">
     <div class="wx">
       <h2 class="h2" id="h-rd">Mehr zum Thema</h2>
       <ul class="in is-grid">{read.map((a) => <li><ArticleCard a={a} /></li>)}</ul>
-      {main && <p class="sv-r">Ausführlich erklärt: <a href={`/wissen/${main.slug}`}>{main.name}</a></p>}
-      <p class:list={["sv-r", main && "is-2"]}>Passende Leistungen: {s.related.map((r, i) => { const [n, , u] = info(r); return <>{i > 0 && (i === s.related.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>; })}</p>
+      <p class="sv-r">Passende Leistungen: {s.related.map((r, i) => { const [n, , u] = info(r); return <>{i > 0 && (i === s.related.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>; })}</p>
     </div>
   </section>
 

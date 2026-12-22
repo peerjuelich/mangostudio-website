@@ -8,7 +8,7 @@ meta_description: Nehmen Sie Standard-Software für alles, was jedes Unternehmen
 answer: Nehmen Sie Standard-Software für alles, was jedes Unternehmen gleich macht, etwa Buchhaltung und E-Mail. Eigene Software lohnt sich dort, wo Ihr Ablauf anders ist als bei anderen und wo dieser Unterschied Ihnen Geld bringt oder Zeit spart.
 answer_word: Software
 reading_time: 5
-offer_page: /leistungen/unternehmenssoftware
+offer_page: /leistungen/ki-software
 written_on: 16.12.2026
 ---
 

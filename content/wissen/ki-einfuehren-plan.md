@@ -8,7 +8,7 @@ meta_description: Führen Sie KI mit einer einzigen Aufgabe ein, die Ihr Team je
 answer: Führen Sie KI mit einer einzigen Aufgabe ein, die Ihr Team jede Woche Zeit kostet. Messen Sie vorher und nachher, legen Sie Regeln für Daten fest und schulen Sie die Menschen, die damit arbeiten. Erst danach kommt die zweite Aufgabe.
 answer_word: einführen
 reading_time: 5
-offer_page: /leistungen/ki-einfuehrung
+offer_page: /leistungen/ki-beratung
 written_on: 16.12.2026
 ---
 

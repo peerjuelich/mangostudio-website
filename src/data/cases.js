@@ -46,7 +46,7 @@ export const cases = [
     built: 'Website und Google-Profil für eine Hamburger Maklerin', chips: ['Website', 'Sichtbarkeit in Google und KI', 'Google-Profil'], tags: ['Websites', 'Sichtbarkeit'],
   },
   {
-    slug: 'immobilien-klose', client: 'Immobilien Klose', country: 'Deutschland', logo: M + '6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg',
+    photo: M + 'bielefeld.webp',    slug: 'immobilien-klose', client: 'Immobilien Klose', country: 'Deutschland', logo: M + '6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg',
     panel: 'sun', ui: { t: 'Gewerbeobjekte', b: 'NEU', rows: [['Standortanalyse', '', 1], ['Referenzen', '', 1], ['Objektseiten', '', 1]] },
     built: 'Eigene Seiten für Praxisimmobilien in Bielefeld', chips: ['Website', 'Sichtbarkeit in Google und KI'], tags: ['Websites', 'Sichtbarkeit'],
   },
@@ -59,11 +59,6 @@ export const cases = [
     slug: 'new-habits-new-hope', client: 'New Habits, New Hope', country: 'USA', word: 'New Habits, New Hope',
     panel: 'sun', ui: { t: 'Website', b: 'ONLINE', rows: [['Programm', '', 1], ['Über uns', '', 1], ['Kontakt', '', 1]] },
     built: 'Website für New Habits, New Hope von Yasmín Goetz', chips: ['Website'], tags: ['Websites'],
-  },
-  {
-    slug: 'oddies-marine', client: 'Oddies Marine', country: 'Neuseeland', word: 'Oddies Marine',
-    panel: 'ink', ui: { t: 'Videos', b: 'FERTIG', rows: [['Kurzvideo', '', 1], ['Social Media', '', 1]] },
-    built: 'Videos für ein Bootsunternehmen in Neuseeland', chips: ['Kurzvideos', 'Social Media'], tags: ['Marketing'],
   },
   {
     slug: 'cargobolt', client: 'Cargobolt', country: 'Deutschland', logo: M + '6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg',

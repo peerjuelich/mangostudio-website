@@ -52,7 +52,8 @@ export default {
       follow_up: body['Follow-up-E-Mails'] === true || body['Follow-up-E-Mails'] === 'true',
       branche: clean(body.Branche, 80), page: clean(body.pageUrl, 300),
     };
-    if (!lead.website || !lead.first_name || !lead.company || !lead.whatsapp || !/^\S+@\S+\.\S+$/.test(lead.email)) {
+    // Website and WhatsApp are enough. An email is optional, but if one is given it has to look like one.
+    if (!lead.website || !lead.whatsapp || (lead.email && !/^\S+@\S+\.\S+$/.test(lead.email))) {
       return reply(400, { ok: false, error: 'fields' });
     }
     const requestId = crypto.randomUUID();
@@ -62,11 +63,11 @@ export default {
     const text = [
       '📥 Kostenloser Check (Website)',
       '',
-      `👤 ${lead.first_name}`,
-      `🏢 ${lead.company}`,
+      lead.first_name ? `👤 ${lead.first_name}` : '',
+      `🏢 ${lead.company || lead.website}`,
       '',
       `📱 ${lead.whatsapp}`,
-      `✉️ ${lead.email}`,
+      lead.email ? `✉️ ${lead.email}` : '',
       `🌐 ${lead.website}`,
       lead.branche ? `Branche: ${lead.branche}` : '',
       `Follow-up-E-Mails: ${lead.follow_up ? 'ja' : 'nein'}`,
@@ -88,7 +89,7 @@ export default {
         headers: { 'Content-Type': 'application/json', [env.LOOP_AUTH_NAME]: env.LOOP_AUTH_VALUE },
         body: JSON.stringify({
           submission_id: `ai-visibility-${requestId}`, submitted_at: now.toISOString().replace(/\.\d{3}Z$/, 'Z'),
-          name: lead.first_name, email: lead.email, whatsapp: lead.whatsapp, website: lead.website, company: lead.company,
+          name: lead.first_name || lead.company || lead.website, ...(lead.email ? { email: lead.email } : {}), whatsapp: lead.whatsapp, website: lead.website, company: lead.company || lead.website,
           language: /\/en(\/|$)/.test(lead.page) ? 'en' : 'de',
           message: [lead.branche ? `Branche: ${lead.branche}` : '', `Follow-up-E-Mails: ${lead.follow_up ? 'ja' : 'nein'}`].filter(Boolean).join(' | '),
           page_url: lead.page || 'https://mangostudio.ai/kostenloser-check',

@@ -1,26 +1,20 @@
 // One list for the header menus, the phone menu, the footer and the homepage, so they cannot drift apart.
 export const serviceGroups = [
-  { h: 'KI für Ihr Unternehmen', items: [
-    ['KI-Beratung', 'Wo KI Ihnen Zeit und Geld spart', '/leistungen/ki-beratung'],
-    ['KI-Einführung', 'Von der Idee bis zum laufenden System', '/leistungen/ki-einfuehrung'],
-    ['KI-Schulung für Mitarbeiter', 'Ihr Team arbeitet sicher mit KI', '/leistungen/ki-schulung'],
-    ['KI-Rezeption', 'Anfragen und Termine rund um die Uhr', '/leistungen/ki-rezeption'],
-    ['KI-Sicherheit', 'Schutz vor Angriffen mit und auf KI', '/leistungen/ki-sicherheit'],
-  ] },
-  { h: 'Software, die zu Ihnen passt', items: [
-    ['Individuelle KI-Software', 'Gebaut für Ihre Abläufe', '/leistungen/ki-software'],
-    ['Unternehmenssoftware nach Maß', 'Dashboards, Portale, interne Werkzeuge', '/leistungen/unternehmenssoftware'],
-    ['CRM nach Maß', 'Kunden und Anfragen an einem Ort', '/leistungen/crm'],
-    ['Software verbinden', 'Ihre Programme tauschen Daten aus', '/leistungen/software-verbinden'],
-    ['Backoffice-Automatisierung', 'Rechnungen, Listen, Berichte', '/leistungen/backoffice-automatisierung'],
-    ['Lead-Radare', 'Neue Kunden finden, bevor es andere tun', '/leistungen/lead-radare'],
-  ] },
-  { h: 'Wachstum', items: [
-    ['Vertrieb und Marketing', 'Mehr Anfragen, besser nachgefasst', '/leistungen/vertrieb-und-marketing'],
+  { h: 'Neue Kunden', items: [
+    ['Lead-Radare', 'Aufträge finden, bevor es andere tun', '/leistungen/lead-radare'],
     ['Sichtbarkeit in Google und KI', 'Empfohlen in Google und ChatGPT', '/leistungen/sichtbarkeit-google-ki'],
     ['Websites', 'Websites, die Anfragen bringen', '/leistungen/websites'],
-    ['Google Ads', 'Anzeigen, die sich rechnen', '/leistungen/google-ads'],
-    ['Laufende Betreuung', 'Wir bleiben an Ihrer Seite', '/leistungen/laufende-betreuung'],
+    ['Google Ads und Marketing', 'Anzeigen, Videos und Newsletter', '/leistungen/google-ads'],
+  ] },
+  { h: 'Weniger Handarbeit', items: [
+    ['KI-Rezeption', 'Anfragen und Termine rund um die Uhr', '/leistungen/ki-rezeption'],
+    ['Software nach Maß', 'Ihr ganzer Betrieb in einem Programm', '/leistungen/ki-software'],
+    ['CRM nach Maß', 'Kunden und Anfragen an einem Ort', '/leistungen/crm'],
+    ['Automatisierung', 'Belege, Angebote und Daten laufen von selbst', '/leistungen/backoffice-automatisierung'],
+  ] },
+  { h: 'KI im Unternehmen', items: [
+    ['KI-Beratung und Schulung', 'Wo sich KI bei Ihnen lohnt', '/leistungen/ki-beratung'],
+    ['KI-Sicherheit', 'Schutz vor Angriffen mit und auf KI', '/leistungen/ki-sicherheit'],
   ] },
 ];
 

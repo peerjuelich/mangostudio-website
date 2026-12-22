@@ -1,5 +1,6 @@
 ---
 import wordmark from '../partials/wordmark.svg?raw';
+import { serviceGroups, industries } from '../data/nav.js';
 const year = new Date().getFullYear();
 ---
 <footer class="fo">
@@ -7,28 +8,18 @@ const year = new Date().getFullYear();
     <div class="fo-top">
       <div class="fo-brand">
         <a class="fo-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
-        <p>Wir bauen KI, Software und Marketing für Unternehmen, die wachsen wollen.</p>
+        <p>Die KI-Agentur für Unternehmen, die wachsen wollen.</p>
       </div>
       <div>
         <h2>Leistungen</h2>
         <ul>
-          <li><a href="/leistungen/ki-software">KI und Software</a></li>
-          <li><a href="/leistungen/backoffice-automatisierung">Automatisierung</a></li>
-          <li><a href="/leistungen/websites">Websites</a></li>
-          <li><a href="/leistungen/google-ads">Google Ads</a></li>
-          <li><a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeit</a></li>
-          <li><a href="/leistungen/ki-sicherheit">KI-Sicherheit</a></li>
+          {serviceGroups.flatMap((g) => g.items).map(([n, , u]) => <li><a href={u}>{n}</a></li>)}
         </ul>
       </div>
       <div>
         <h2>Branchen</h2>
         <ul>
-          <li><a href="/immobilienmakler">Immobilienmakler</a></li>
-          <li><a href="/aerzte-und-praxen">Ärzte und Praxen</a></li>
-          <li><a href="/handwerk-und-werkstaetten">Handwerk</a></li>
-          <li><a href="/gastronomie-und-hotels">Gastronomie</a></li>
-          <li><a href="/online-shops-und-marken">Online-Shops</a></li>
-          <li><a href="/branchen">Alle Branchen</a></li>
+          {industries.map(([n, , u]) => <li><a href={u}>{n}</a></li>)}
         </ul>
       </div>
       <div>

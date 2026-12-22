@@ -1,0 +1,10 @@
+---
+// A client: one large picture with their logo on it, the result underneath.
+import { byslug } from '../data/cases.js';
+const { s, h = 'h3' } = Astro.props;
+const c = byslug[s.slug], H = h;
+---
+<a class="stl" href={`/ergebnisse/${s.slug}`}>
+  <div class="stl-v"><img class="stl-p" src={s.photo} alt="" loading="lazy" /><img class:list={['stl-l', c.sq && 'is-sq']} src={c.logo} alt={s.client} loading="lazy" /></div>
+  <H>{s.h}</H>
+</a>

@@ -26,7 +26,7 @@ const intro = {
       <p class="ph-l">{intro}</p>
     </div>
   </section>
-  <section class="sx" style="padding-top:0" aria-label="Artikel">
+  <section class="sx" aria-label="Artikel">
     <div class="wx">
       <nav class="pl is-c" aria-label="Kategorien"><a href="/wissen">Alle</a>{cats.map((x) => <a class:list={[x.slug === c.slug && 'is-on']} href={`/kategorie/${x.slug}`}>{x.name}</a>)}</nav>
       <ul class="in is-grid">{articles.map((a, i) => <li><ArticleCard a={a} i={i} /></li>)}</ul>

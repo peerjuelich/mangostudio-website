@@ -10,14 +10,14 @@ const inside = [
   ['Der wichtigste Grund, warum die KI sie nennt', 'Der erste Hebel, an dem Sie selbst ansetzen können.'],
 ];
 const steps = [
-  ['Sie geben Ihre Website ein', 'Dazu Ihren Vornamen, Ihre Firma und Ihre WhatsApp-Nummer. Das dauert eine Minute.'],
+  ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer und Ihre E-Mail-Adresse. Das dauert eine halbe Minute.'],
   ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
   ['Sie bekommen Ihr Ergebnis', 'Per WhatsApp, mit den Antworten im Wortlaut.'],
 ];
 const faq = [
   ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche lassen uns bauen. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
   ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp. Wenn Sie Fragen haben, antworten Sie einfach dort oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
-  ['Welche Daten brauchen Sie?', 'Ihre Website, Ihren Vornamen, Ihre Firma, Ihre WhatsApp-Nummer und Ihre E-Mail-Adresse. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
+  ['Welche Daten brauchen Sie?', 'Ihre Website, Ihre WhatsApp-Nummer und Ihre E-Mail-Adresse. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
   ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir bauen das, worauf sich solche Antworten stützen, und zeigen Ihnen, was sich bewegt.'],
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
@@ -35,11 +35,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
           <p class="ck-k">Ihr Check, kostenlos</p>
           <form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
             <div class="ck-row is-full"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
-            <div class="ck-row"><label for="ck-vorname">Vorname</label><input id="ck-vorname" name="Vorname" type="text" autocomplete="given-name" maxlength="256" placeholder="Ihr Vorname" required /></div>
-            <div class="ck-row"><label for="ck-firma">Firmenname</label><input id="ck-firma" name="Firmenname" type="text" autocomplete="organization" maxlength="256" placeholder="Ihre Firma" required /></div>
-            <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp-Nummer, dorthin schicken wir Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="tel" autocomplete="tel" maxlength="256" placeholder="+49 …" required /></div>
+            <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp, dorthin kommt Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="tel" autocomplete="tel" maxlength="256" placeholder="+49 …" required /></div>
             <div class="ck-row is-full"><label for="ck-email">E-Mail</label><input id="ck-email" name="E-Mail" type="email" autocomplete="email" maxlength="256" placeholder="name@ihre-firma.de" required /></div>
-            <label class="ck-opt is-full"><input type="checkbox" id="ck-optin" name="Follow-up-E-Mails" /><span>Ja, schicken Sie mir in den 10 Tagen nach dem Check bis zu 3 E-Mails: einen Tipp zu meinem Ergebnis, ein Kundenbeispiel und eine Einladung zum Gespräch. Abmeldung jederzeit.</span></label>
             <input type="hidden" name="Branche" id="ck-branche" value="" />
             <input class="ck-go is-full" type="submit" value="Kostenlos prüfen" data-wait="Einen Moment bitte" />
             <p class="ck-legal is-full">Hinweise zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>

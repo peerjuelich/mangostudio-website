@@ -8,7 +8,7 @@ meta_description: Wenn dieselben Daten in zwei Programmen stehen, lassen sie sic
 answer: Wenn dieselben Daten in zwei Programmen stehen, lassen sie sich fast immer automatisch übertragen. Sie behalten Ihre Software, und eine Verbindung im Hintergrund sorgt dafür, dass eine Anfrage, ein Auftrag oder eine Rechnung nur einmal eingegeben wird.
 answer_word: verbinden
 reading_time: 4
-offer_page: /leistungen/software-verbinden
+offer_page: /leistungen/backoffice-automatisierung
 written_on: 16.12.2026
 ---
 

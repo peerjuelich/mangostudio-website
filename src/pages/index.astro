@@ -1,11 +1,13 @@
 ---
-import { cover } from '../data/covers.js';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import { industries, svc } from '../data/nav.js';
-import Vis from '../components/Vis.astro';
-import Showcase from '../components/Showcase.astro';
-import { build } from '../data/build.js';
+import Faq from '../components/Faq.astro';
+import Scene from '../components/Scene.astro';
+import Growth from '../components/Growth.astro';
+import StoryTile from '../components/StoryTile.astro';
+import { serviceGroups, industries } from '../data/nav.js';
+import { stories } from '../data/stories.js';
+import { trades } from '../data/trades.js';
 
 const L = (f, alt) => ({ src: `/m/${f}`, alt });
 const logos = [
@@ -15,200 +17,111 @@ const logos = [
   L('6af625a42c245e5df22c52df-logo-hanseherz-immobilien-ink-9883ad.svg', 'HanseHerz Immobilien'),
   L('6af8714cbbd12af8ea23d092-r19-logo-your-web-team-ink-7d506d.svg', 'Your Web Team'),
   L('6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg', 'Cargobolt'),
-  { text: 'Oddies Marine' },
   L('6af8714c4191fdadf3cd693b-r19-logo-autorenexpress-ink-6e7f58.svg', 'Autorenexpress'),
   L('6af625a4c3e3eda5fd90c668-logo-maak-immobilien-ink-ce6d0d.svg', 'Maak Immobilien'),
   L('6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg', 'Calla REF'),
   L('6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg', 'The Jetset Society'),
   L('6af625a48cad0e7196044189-logo-daniel-schuetz-ink-68cf7d.svg', 'Daniel Schütz'),
-  { text: 'New Habits, New Hope' },
 ];
-
-
-const reviews = [
-  ['Das Team arbeitete strukturiert, transparent und auf Augenhöhe – ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.', 'Andreas Klose', 'Inhaber, Immobilien Klose'],
-  ['Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.', 'Timon Fischer', 'Geschäftsführer, Fischer & Geserich Real Estate'],
-  ['Zu jedem Punkt gab es eine klare Erklärung, warum er wichtig ist, und konkrete Schritte zur Umsetzung, sortiert nach Priorität. So wussten wir sofort, wo wir anfangen müssen.', 'Ilyes Ben Yaala', 'KI-Projekte, Michaelshof Sammatz'],
-  ['Peer und sein Team haben meine komplette Kampagnenwebsite von Grund auf aufgebaut. Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt.', 'Daniel Schütz', 'Bürgermeisterkandidat, Samtgemeinde Elbtalaue'],
-  ['Besonders beeindruckt hat uns die Tiefe der Analyse: strukturiert, verständlich aufbereitet und mit klaren Ansatzpunkten für die weitere Verbesserung.', 'Boris Griesshaber', 'Kunde, SEO- und GEO-Audit'],
-];
-
-const steps = [
-  ['Gespräch', 'Sie erzählen uns, was Sie bremst. Wir sehen uns Ihre Abläufe, Ihre Software und Ihre Zahlen an.'],
-  ['Plan und Festpreis', 'Sie bekommen einen klaren Plan, was wir bauen, bis wann und zu welchem Preis.'],
-  ['Bauen und einführen', 'Wir bauen, testen und schulen Ihr Team, bis alles im Alltag läuft.'],
-  ['Betreuen und verbessern', 'Wir bleiben da, passen an und bauen weiter, wenn Ihr Unternehmen wächst.'],
-];
-const why = [
-  ['Marketing und Technik in einem Team', 'Sie brauchen keine Agentur für die Website, eine für die Werbung und einen Entwickler für die Software. Bei uns passt alles zusammen.'],
-  ['Sie zahlen für Ergebnisse, nicht für Stunden', 'Sie kennen den Preis vor dem Start. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.'],
-  ['Wir nutzen selbst, was wir bauen', 'Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen.'],
-  ['Sicher ab dem ersten Tag', 'Jedes System, das wir ausliefern, geht vorher durch eine Sicherheitsprüfung. Projekte liefern wir auf Deutsch, Englisch und Spanisch.'],
-];
-const insights = [
-  ['ink', ['KI gegen', 'KI'], 'KI-Sicherheit', 'Wenn Angreifer KI nutzen: So schützen Sie Ihr Unternehmen', '/wissen/angreifer-nutzen-ki', 'foto-server'],
-  ['sun', ['Eigenes', 'CRM'], 'Software', 'Wann sich ein eigenes CRM mehr lohnt als ein weiteres Abo', '/wissen/eigenes-crm-oder-abo', 'foto-code'],
-  ['ember', ['ChatGPT', 'empfiehlt'], 'Sichtbarkeit', 'Wie wird mein Unternehmen bei ChatGPT gefunden?', '/wissen/bei-chatgpt-gefunden-werden', 'foto-analyse'],
+const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
+const prices = [
+  ['Website', 'ab 3.500 €', '/leistungen/websites'],
+  ['Sichtbarkeit in Google und ChatGPT', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'],
+  ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'],
+  ['Software, KI und Automatisierung', 'Festpreis nach dem ersten Gespräch', '/leistungen/ki-software'],
 ];
 const faq = [
   ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
   ['Für welche Unternehmen arbeiten Sie?', 'Für Unternehmen, die wachsen wollen und dafür Software, Automatisierung oder Marketing brauchen. Unsere Kunden sind Makler, Praxen, Handwerksbetriebe, Shops, Logistiker, Höfe und Dienstleister in Europa, Amerika und Ozeanien.'],
-  ['Wie schnell ist etwas fertig?', 'Kleinere Systeme wie eine KI-Rezeption oder eine Automatisierung laufen oft nach wenigen Wochen. Größere Software planen wir in Abschnitten, damit Sie früh etwas nutzen können. Den Zeitplan kennen Sie vor dem Start.'],
+  ['Wie schnell ist etwas fertig?', 'Eine KI-Rezeption oder eine Automatisierung läuft oft nach wenigen Wochen. Größere Software planen wir in Abschnitten, damit Sie früh etwas nutzen können. Den Zeitplan kennen Sie vor dem Start.'],
   ['Gehört mir die Software, die Sie bauen?', 'Ja. Was wir für Sie bauen, gehört Ihnen. Sie bekommen den Zugang zu allen Systemen und können jederzeit selbst entscheiden, wer daran weiterarbeitet.'],
   ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie zahlen für ein Ergebnis, nicht für Stunden. Sie kennen den Preis vor dem Start, und braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen. Außerdem sprechen Sie mit den Menschen, die Ihr Projekt bauen.'],
 ];
-const slides = [
-  { k: 'KI und Software', h: 'Software, die genau zu Ihrem Betrieb passt.', img: 'hero-handwerk' },
-  { k: 'Automatisierung', h: 'Anfragen, Termine und Rechnungen laufen von selbst.', img: 'hero-empfang' },
-  { k: 'Wachstum und Sichtbarkeit', h: 'Kunden finden Sie bei Google und in ChatGPT.', img: 'hero-strasse' },
-  { k: 'KI-Sicherheit', h: 'KI einführen, ohne Ihre Daten zu riskieren.', img: 'hero-tresor' },
-];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base preloadImg="/m/hero-handwerk.webp" title="Mango Studio: KI-Software, Automatisierung und Marketing" description="Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Geplant mit Ihnen, gebaut von uns, betreut so lange, wie Sie uns brauchen." schema={schema}>
+<Base title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur für Unternehmen, die wachsen wollen. Wir bauen Software, die Aufträge findet und Anfragen beantwortet, und Websites, die Google und ChatGPT empfehlen." schema={schema}>
 
-  <section class="hs" data-hero data-hs aria-labelledby="h1">
-    <h1 class="sr" id="h1">Mango Studio: KI-Software, Automatisierung, Websites und Werbung für Unternehmen</h1>
-    {slides.map((x, i) => (
-      <div class:list={['hs-s', i === 0 && 'is-on']} data-hs-s aria-hidden={i === 0 ? undefined : 'true'}>
-        <div class="hs-bg" style={i === 0 ? `background-image:url(/m/${x.img}.webp)` : undefined} data-bg={i === 0 ? undefined : `/m/${x.img}.webp`}></div>
-        <div class="wx hs-in">
-          <p class="hs-k">{x.k}</p>
-          <p class="hs-h">{x.h}</p>
-          <a class="b b-white b-lg" href="/kontakt">Gespräch buchen</a>
-        </div>
+  <section class="hm" aria-labelledby="h1">
+    <div class="wx hm-t">
+      <h1 id="h1">Die KI-Agentur für Unternehmen, die wachsen wollen.</h1>
+      <div>
+        <p>Wir bauen Software, die neue Aufträge findet, Angebote schreibt und Anfragen beantwortet. Dazu Websites, mit denen Google und ChatGPT Sie empfehlen.</p>
+        <p class="hm-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#kunden">Kunden ansehen</a></p>
       </div>
-    ))}
-    <div class="hs-tabs"><div class="wx">
-      {slides.map((x, i) => <button type="button" class:list={[i === 0 && 'is-on']} data-hs-t aria-label={x.k}><i></i><span>{x.k}</span></button>)}
+    </div>
+    <div class="fr"><Scene of="lead-radare" /></div>
+  </section>
+
+  <section class="lgx" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} loading="lazy" /></li>)}</ul></div></section>
+
+  <section class="s-x" aria-labelledby="h-q">
+    <div class="wx s-h">
+      <h2 class="d2" id="h-q">Um 21:47 Uhr kommt die Anfrage. Zwei Minuten später liegt Ihr Angebot bereit.</h2>
+      <div><p>Unser Assistent antwortet am Telefon, per WhatsApp und auf Ihrer Website. Er stellt die richtigen Fragen, rechnet mit Ihren Preisen und schreibt das Angebot. Sie lesen es beim ersten Kaffee und geben es frei.</p><a class="tl-a" href="/leistungen/ki-rezeption">Zur KI-Rezeption</a></div>
+    </div>
+    <div class="fr"><Scene of="ki-rezeption" /></div>
+  </section>
+
+  <section class="s-x tr" aria-labelledby="h-tr" data-tr>
+    <div class="wx">
+      <h2 class="d1" id="h-tr">Ich führe <span class="tr-s"><select aria-label="Ihre Branche">{trades.map(([n], i) => <option value={i}>{n}</option>)}</select><b aria-hidden="true" data-tr-n>{trades[0][0]}</b></span></h2>
+      <p class="tr-p">Damit würden wir bei Ihnen anfangen:</p>
+      {trades.map(([n, u, l], i) => (
+        <div class="tr-l" hidden={i > 0}>
+          <ul>{l.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
+          <a class="tl-a" href={u}>Mehr für {labels[u]}</a>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="s-x" aria-labelledby="h-g">
+    <div class="fr"><div class="sn sn-ember is-wide">
+      <div class="s-h"><h2 class="d2" id="h-g">Gefunden bei Google und in ChatGPT.</h2>
+        <div><p>Wir haben die Website dieses Berliner Maklerbüros neu gebaut und für 30 Gebiete geöffnet. Seitdem zeigt Google sie fast 24-mal so oft.</p><a class="tl-a" href="/ergebnisse/fischer-geserich">Die ganze Geschichte</a></div></div>
+      <Growth id="fg" name="Fischer & Geserich" />
     </div></div>
   </section>
-  <script is:inline>
-  (function () {
-    var r = document.querySelector('[data-hs]'); if (!r) return;
-    var s = r.querySelectorAll('[data-hs-s]'), t = r.querySelectorAll('[data-hs-t]'), n = 0, timer;
-    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function go(i) { n = (i + s.length) % s.length; s.forEach(function (e, k) { e.classList.toggle('is-on', k === n); if (k === n) e.removeAttribute('aria-hidden'); else e.setAttribute('aria-hidden', 'true'); }); t.forEach(function (e, k) { e.classList.remove('is-on'); void e.offsetWidth; e.classList.toggle('is-on', k === n); }); }
-    function play() { clearInterval(timer); if (!still) timer = setInterval(function () { go(n + 1); }, 7000); }
-    t.forEach(function (e, k) { e.addEventListener('click', function () { go(k); play(); }); });
-    window.addEventListener('load', function () { r.querySelectorAll('[data-bg]').forEach(function (e) { e.style.backgroundImage = 'url(' + e.getAttribute('data-bg') + ')'; }); });
-    play();
-  })();
-  </script>
 
-
-  <section class="lg" aria-label="Kunden">
+  <section class="s-x" id="kunden" aria-labelledby="h-k">
     <div class="wx">
-      <p class="lg-k">Unternehmen in Deutschland, Österreich, der Slowakei, den USA, Kolumbien, Neuseeland und Australien arbeiten mit uns</p>
-      <ul class="lg-l">
-        {logos.map((l) => <li>{l.src ? <img src={l.src} alt={l.alt} loading="lazy" /> : <span>{l.text}</span>}</li>)}
-      </ul>
-      <p class="lg-more"><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></p>
+      <h2 class="d1" id="h-k">Für sie bauen wir.</h2>
+      <ul class="tk">{stories.map((s) => <li><StoryTile s={s} /></li>)}</ul>
+      <p class="more"><a class="tl-a" href="/ergebnisse">Alle Kunden ansehen</a></p>
     </div>
   </section>
 
-  <section class="sx" id="leistungen" aria-labelledby="h-b">
+  <section class="s-x" id="leistungen" aria-labelledby="h-l">
     <div class="wx">
-      <div class="hrow">
-        <h2 class="h2" id="h-b">Leistungen</h2>
-      </div>
-      <ul class="a4">
-        {build.map((c) => (
-          <li>
-            <h3>{c.h}</h3>
-            <ul>{c.chips.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
-          </li>
-        ))}
-      </ul>
-      <p class="ctr"><a class="b b-line" href="/leistungen">Alle Leistungen ansehen</a></p>
+      <h2 class="d1" id="h-l">Leistungen.</h2>
+      <div class="sl">{serviceGroups.map((g) => <div><h3>{g.h}</h3><ul>{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>)}</div>
     </div>
   </section>
 
-  <section class="pk-s" aria-labelledby="h-p">
-    <div class="pk">
-      <h2 class="h2" id="h-p">In welcher Branche <em>sind Sie?</em></h2>
-      <ul>
-        {industries.map(([n, , u]) => <li><a href={u}>{n}</a></li>)}
-        <li class="pk-all"><a href="/branchen">Alle 10 Branchen</a></li>
-      </ul>
+  <section class="s-x" id="so-arbeiten-wir" aria-labelledby="h-p">
+    <div class="wx prs">
+      <div><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen.</h2>
+        <p>Nach dem ersten Gespräch bekommen Sie einen Plan mit Festpreis und Termin. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.</p>
+        <a class="tl-a" href="/preise">Alle Preise</a></div>
+      <ul>{prices.map(([n, p, u]) => <li><a href={u}><span>{n}</span><b>{p}</b></a></li>)}</ul>
     </div>
   </section>
 
-  <section class="sx" aria-labelledby="h-r">
-    <div class="wx">
-      <div class="hrow is-btn">
-        <h2 class="h2" id="h-r">Für <em>Kunden</em> gebaut</h2>
-        <a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a>
-      </div>
-      <Showcase />
-      <p class="rc-more"><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></p>
-    </div>
+  <section class="s-x qz" aria-label="Kundenstimme">
+    <figure class="wx">
+      <blockquote>„Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.“</blockquote>
+      <figcaption><span><b>Timon Fischer</b>Geschäftsführer, Fischer & Geserich Real Estate</span><span><b>4,9 von 5 Sternen</b>aus 14 Google-Rezensionen</span></figcaption>
+    </figure>
   </section>
 
-  <section class="sx is-tight" id="so-arbeiten-wir" aria-labelledby="h-s">
-    <div class="wx">
-      <h2 class="h2" id="h-s">So <em>arbeiten</em> wir</h2>
-      <ol class="sw">
-        {steps.map(([h, p], i) => <li><span>0{i + 1}</span><h3>{h}</h3><p>{p}</p></li>)}
-      </ol>
-    </div>
-  </section>
-
-  <section class="sx" aria-labelledby="h-w">
-    <div class="wx yy">
-      <div class="yy-v is-ph" style="background-image:url(/m/svc-ki-beratung.webp)" aria-hidden="true"></div>
-      <div>
-        <h2 class="h2" id="h-w">Warum Unternehmen mit uns <em>wachsen</em></h2>
-        <ul class="yy-l">{why.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="sx kq" aria-label="Kundenstimmen">
-    <div class="wx">
-      <div class="rv" data-rv>
-        {reviews.map(([t, n, r], i) => <figure class:list={['rv-i', i === 0 && 'is-on']}><blockquote>„{t}“</blockquote><figcaption><b>{n}</b>{r}</figcaption></figure>)}
-      </div>
-      <div class="rv-d" role="tablist" aria-label="Kundenstimme wählen">{reviews.map(([, n], i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} aria-label={`Kundenstimme von ${n}`}></button>)}</div>
-      <p class="kq-g"><span aria-hidden="true">★★★★★</span> 4,9 von 5 Sternen aus 14 Google-Rezensionen</p>
-    </div>
-  </section>
-
-  <section class="sx is-tight" aria-labelledby="h-i">
-    <div class="wx">
-      <div class="hrow is-btn">
-        <h2 class="h2" id="h-i">Insights</h2>
-        <a class="b b-line" href="/wissen">Alle Artikel</a>
-      </div>
-      <ul class="in">
-        {insights.map(([c, w, k, t, u]) => <li><a class="ac" href={u}><img class="ac-img" src={cover(u.split('/').pop())} alt="" loading="lazy" decoding="async" width="1400" height="933" /><p class="ac-k">{k}</p><h3>{t}</h3></a></li>)}
-      </ul>
-    </div>
-  </section>
-
-  <section class="sx is-tight" aria-labelledby="h-f">
-    <div class="wx fa">
-      <h2 class="h2" id="h-f">Häufige Fragen</h2>
-      <div>{faq.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>
-    </div>
-  </section>
-
+  <Faq faq={faq} />
   <Cta />
   <script is:inline>
     (function () {
-      var rv = document.querySelector('[data-rv]');
-      if (rv) {
-        var it = rv.children, ds = document.querySelectorAll('.rv-d button'), n = 0, t;
-        var go = function (k) { n = (k + it.length) % it.length; [].forEach.call(it, function (x, i) { x.classList.toggle('is-on', i === n); }); [].forEach.call(ds, function (x, i) { x.setAttribute('aria-selected', i === n ? 'true' : 'false'); }); };
-        var play = function () { clearInterval(t); if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(function () { go(n + 1); }, 7000); };
-        [].forEach.call(ds, function (d, i) { d.addEventListener('click', function () { go(i); play(); }); });
-        rv.addEventListener('mouseenter', function () { clearInterval(t); }); rv.addEventListener('mouseleave', play); play();
-      }
-      var r = document.querySelector('[data-swipe]'), d = document.querySelectorAll('.dots i'); if (!r || !d.length) return;
-      r.addEventListener('scroll', function () {
-        var w = r.firstElementChild.offsetWidth + 12, n = Math.round(r.scrollLeft / w);
-        [].forEach.call(d, function (x, i) { x.classList.toggle('is-on', i === n); });
-      }, { passive: true });
+      var r = document.querySelector('[data-tr]'), s = r && r.querySelector('select'); if (!s) return;
+      var n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l');
+      var go = function () { n.textContent = s.options[s.selectedIndex].text; [].forEach.call(l, function (x, i) { x.hidden = i !== s.selectedIndex; }); };
+      s.addEventListener('change', go); go();
     })();
   </script>
 </Base>

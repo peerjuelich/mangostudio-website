@@ -1,15 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import StoryVis from '../components/StoryVis.astro';
+import StoryTile from '../components/StoryTile.astro';
 import { stories, storyOf } from '../data/stories.js';
 import { cases } from '../data/cases.js';
-const [first, ...rest] = stories;
 const others = cases.filter((c) => !storyOf[c.slug]);
 const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: stories.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.h, url: `https://mangostudio.ai/ergebnisse/${s.slug}` })) }];
 ---
 <Base title="Kundenergebnisse: Was wir gebaut haben | Mango Studio" description="Sechs Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was wir für sie gebaut haben. Von der neuen Website in Berlin bis zum Online-Shop in Neuseeland." schema={schema}>
-  <section class="ph is-c" aria-labelledby="h1">
+  <section class="ph" aria-labelledby="h1">
     <div class="wx">
       <h1 id="h1">Was wir für unsere Kunden gebaut haben.</h1>
       <p class="ph-l">Sechs Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was heute anders läuft.</p>
@@ -17,11 +16,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
   </section>
   <section class="sx ks" aria-label="Kundengeschichten">
     <div class="wx">
-      <a class="sw1-p" href={`/ergebnisse/${first.slug}`}>
-        <StoryVis s={first} />
-        <div class="sw1-x"><p class="sw1-k">{first.client}, {first.glance[1][1]}</p><h2>{first.h}</h2><p class="ks-l">{first.lead}</p><span class="b b-ink">Geschichte lesen</span></div>
-      </a>
-      <ul class="sc is-ks">{rest.map((m) => <li><a href={`/ergebnisse/${m.slug}`}><img src={m.photo} alt="" loading="lazy" /><p>{m.client}, {m.glance[1][1]}</p><h3>{m.h}</h3></a></li>)}</ul>
+      <ul class="tk">{stories.map((s) => <li><StoryTile s={s} h="h2" /></li>)}</ul>
     </div>
   </section>
   <section class="sx is-tight" aria-labelledby="h-o">

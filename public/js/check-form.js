@@ -32,8 +32,10 @@
     // Filled trap or a submit within two seconds of loading: treat as a program, send nothing.
     if (trap.value || Date.now() - loaded < 2000) { showDone(); return; }
     var v = function (n) { var el = form.elements[n]; return el ? String(el.value || '').trim() : ''; };
+    // The form asks for website, WhatsApp and email only. The company is taken from the address.
+    var site = v('Website').replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0];
     var data = {
-      'Website': v('Website'), 'Vorname': v('Vorname'), 'Firmenname': v('Firmenname'),
+      'Website': v('Website'), 'Vorname': v('Vorname') || 'Ohne Namen', 'Firmenname': v('Firmenname') || site || v('Website'),
       'WhatsApp': v('WhatsApp'), 'E-Mail': v('E-Mail'),
       'Follow-up-E-Mails': form.elements['Follow-up-E-Mails'] && form.elements['Follow-up-E-Mails'].checked ? 'true' : 'false',
       'Branche': v('Branche')

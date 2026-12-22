@@ -13,30 +13,6 @@ export const extra = {
     steps: [['Zuhören', 'Wir sprechen mit den Menschen, die die Arbeit machen, und sehen uns die Abläufe an.'], ['Rechnen', 'Für jede Aufgabe schätzen wir Aufwand, Kosten und gesparte Zeit.'], ['Ordnen', 'Sie bekommen die drei Projekte mit dem größten Nutzen in der richtigen Reihenfolge.'], ['Ausprobieren', 'Das erste Projekt bauen wir als kleine Version mit Ihren eigenen Daten.']],
     read: ['ki-einfuehren-plan', 'ki-automatisierung-kleine-unternehmen', 'firmendaten-chatgpt-sicher'],
   },
-  'ki-einfuehrung': {
-    who: ['Die Entscheidung für KI ist gefallen, aber im Alltag hat sich noch nichts geändert.', 'Jeder im Team nutzt ein anderes Werkzeug, und niemand weiß, welche Daten dort landen.', 'Der letzte Versuch ist eingeschlafen, weil nach dem Start keiner mehr zuständig war.'],
-    own: { type: 'table', h: 'Was sich mit einer sauberen Einführung ändert', a: 'Ohne Einführung', b: 'Mit Einführung', rows: [
-      ['Zugänge', 'Private Konten, die keiner kennt', 'Ein gemeinsamer Zugang, den Sie verwalten'],
-      ['Wissen', 'Jeder erklärt der KI alles von vorn', 'Die KI kennt Ihre Preise, Texte und Unterlagen'],
-      ['Regeln', 'Kundendaten landen irgendwo', 'Klar geregelt, was hinein darf und was nicht'],
-      ['Qualität', 'Jeder bekommt andere Ergebnisse', 'Gemeinsame Vorlagen für die häufigsten Aufgaben'],
-      ['Nach dem Start', 'Nach vier Wochen nutzt es keiner mehr', 'Wir begleiten Ihr Team, bis es zur Gewohnheit wird'],
-    ] },
-    steps: [['Erste Aufgabe wählen', 'Wir beginnen mit einer Aufgabe, bei der Ihr Team den Nutzen sofort merkt.'], ['Einrichten', 'Zugänge, Vorlagen und die Verbindung zu Ihrer Software stehen, bevor das Team startet.'], ['Üben', 'Ihr Team arbeitet mit eigenen Aufgaben, und wir sitzen daneben.'], ['Ausweiten', 'Läuft die erste Aufgabe, folgt die nächste.']],
-    read: ['ki-einfuehren-plan', 'firmendaten-chatgpt-sicher', 'ki-schulung-mitarbeiter', 'ki-automatisierung-kleine-unternehmen'],
-  },
-  'ki-schulung': {
-    who: ['Ein Teil Ihres Teams nutzt KI jeden Tag, der andere traut sich nicht heran.', 'Sie haben Sorge, dass vertrauliche Daten in ein Chatfenster kopiert werden.', 'Eine allgemeine Schulung hat nicht geholfen, weil die Beispiele nichts mit Ihrer Arbeit zu tun hatten.'],
-    own: { type: 'list', h: 'Das kann Ihr Team nach der Schulung', p: 'Geübt wird mit Aufgaben aus Ihrem Betrieb, die Sie uns vorher schicken.', rows: [
-      ['Gute Anweisungen schreiben', 'So, dass die Antwort beim ersten oder zweiten Versuch brauchbar ist.'],
-      ['Mails und Angebote entwerfen', 'Im Ton Ihres Unternehmens, mit einem Menschen, der am Ende prüft.'],
-      ['Lange Dokumente auswerten', 'Verträge, Ausschreibungen und Protokolle zusammenfassen und die richtigen Stellen finden.'],
-      ['Falsche Antworten erkennen', 'Woran man merkt, dass die KI etwas erfunden hat, und wie man es nachprüft.'],
-      ['Daten schützen', 'Was in die KI darf, was nicht, und welche Einstellungen vorher stimmen müssen.'],
-    ] },
-    steps: [['Aufgaben sammeln', 'Sie schicken uns typische Aufgaben, wir bauen daraus die Übungen.'], ['Schulen', 'Vor Ort oder online, in Gruppen, in denen jeder selbst arbeitet.'], ['Vorlagen übergeben', 'Ihr Team bekommt fertige Anweisungen für die häufigsten Aufgaben.'], ['Nachfragen', 'Nach ein paar Wochen klären wir, was im Alltag noch hakt.']],
-    read: ['ki-schulung-mitarbeiter', 'firmendaten-chatgpt-sicher', 'ki-stimmen-betrug', 'angreifer-nutzen-ki'],
-  },
   'ki-rezeption': {
     who: ['Das Telefon klingelt, während Sie gerade einen Kunden bedienen.', 'Wer abends anfragt, bekommt erst am nächsten Tag eine Antwort und hat dann oft schon woanders gebucht.', 'Ihr Empfang beantwortet zwanzigmal am Tag dieselben Fragen zu Preisen, Zeiten und Anfahrt.'],
     own: { type: 'flow', h: 'Ein Anruf um 20:40 Uhr', p: 'Ihr Betrieb hat geschlossen. So läuft das Gespräch trotzdem ab.', rows: [
@@ -73,18 +49,6 @@ export const extra = {
     steps: [['Aufgabe verstehen', 'Sie zeigen uns die Arbeit an Beispielen aus Ihrem Alltag.'], ['Erste Version', 'Sie testen früh mit Ihren eigenen Unterlagen, bevor wir alles ausbauen.'], ['Fertig bauen', 'Wir verbinden das Werkzeug mit Ihrer Software und prüfen es auf Sicherheit.'], ['Übergeben', 'Ihr Team lernt es kennen, und alle Zugänge gehören Ihnen.']],
     read: ['individuelle-software-oder-standard', 'ki-automatisierung-kleine-unternehmen', 'firmendaten-chatgpt-sicher', 'software-verbinden'],
   },
-  'unternehmenssoftware': {
-    who: ['Ihr Betrieb hängt an einer Tabelle, die nur eine Person versteht.', 'Um zu wissen, wie der Monat läuft, müssen Sie drei Leute fragen.', 'Die Branchensoftware kann vieles, nur nicht das, was Sie jeden Tag brauchen.'],
-    own: { type: 'table', h: 'Von der Tabelle zur eigenen Software', a: 'Mit Tabellen', b: 'Mit eigener Software', rows: [
-      ['Zahlen', 'Jemand trägt sie am Monatsende zusammen', 'Jeden Morgen aktuell auf einer Seite'],
-      ['Zugriff', 'Alle sehen alles, oder niemand findet die Datei', 'Jeder sieht genau das, was er für seine Arbeit braucht'],
-      ['Fehler', 'Eine gelöschte Formel fällt erst Wochen später auf', 'Falsche Eingaben werden sofort gemeldet'],
-      ['Unterwegs', 'Am Handy kaum lesbar', 'Funktioniert im Büro, im Lager und beim Kunden'],
-      ['Verkauf', 'Kasse, Lager und Buchhaltung einzeln', 'Ein Verkauf ist überall gleichzeitig eingetragen'],
-    ] },
-    steps: [['Ablauf aufzeichnen', 'Wir gehen mit Ihnen durch, wer was wann einträgt und wo es hakt.'], ['Bildschirme zeigen', 'Sie sehen, wie die Software aussehen wird, bevor wir sie bauen.'], ['In Abschnitten bauen', 'Den wichtigsten Teil nutzen Sie zuerst, der Rest folgt.'], ['Daten übernehmen', 'Ihre bisherigen Tabellen ziehen mit um.']],
-    read: ['individuelle-software-oder-standard', 'software-verbinden', 'eigenes-crm-oder-abo', 'ki-einfuehren-plan'],
-  },
   'crm': {
     who: ['Anfragen kommen über fünf Wege herein, und manche werden erst Tage später gesehen.', 'Sie schicken Angebote hinaus und haken selten nach, weil im Alltag die Zeit fehlt.', 'Ihr jetziges CRM kostet pro Nutzer, und die Hälfte des Teams schreibt trotzdem auf Zettel.'],
     own: { type: 'flow', h: 'Der Weg einer Anfrage', p: 'Von der ersten Nachricht bis zum Auftrag, ohne dass jemand etwas abtippt.', rows: [
@@ -96,18 +60,6 @@ export const extra = {
     ] },
     steps: [['Vertrieb verstehen', 'Wir schreiben auf, wie bei Ihnen aus einer Anfrage ein Auftrag wird.'], ['Kontakte aufräumen', 'Doppelte und alte Einträge fliegen raus, bevor sie umziehen.'], ['Kanäle anschließen', 'Website, E-Mail, Telefon und WhatsApp laufen an einem Ort zusammen.'], ['Gemeinsam starten', 'Ihr Team arbeitet eine Woche damit, und wir passen an, was stört.']],
     read: ['eigenes-crm-oder-abo', 'software-verbinden', 'automatisch-neue-kunden-finden', 'lead-radar'],
-  },
-  'software-verbinden': {
-    who: ['Jemand in Ihrem Team kopiert jeden Tag Daten von einem Programm ins andere.', 'Im Shop steht ein anderer Bestand als in der Warenwirtschaft.', 'Adressen und Preise ändern Sie an drei Stellen, und eine wird immer vergessen.'],
-    own: { type: 'flow', h: 'Was nach einer Bestellung von selbst passiert', p: 'Ein Beispiel mit einem Online-Shop. Niemand tippt etwas ab.', rows: [
-      ['Shop', 'Ein Kunde bestellt.'],
-      ['Buchhaltung', 'Die Rechnung wird angelegt und verschickt.'],
-      ['Lager', 'Der Bestand sinkt, und bei zu wenig Ware bekommt der Einkauf eine Nachricht.'],
-      ['CRM', 'Der Kunde ist mit seiner Bestellung eingetragen.'],
-      ['Bericht', 'Der Umsatz steht am nächsten Morgen in Ihrer Übersicht.'],
-    ] },
-    steps: [['Programme auflisten', 'Wir sehen uns an, was Sie nutzen und wie die Daten heute wandern.'], ['Führung festlegen', 'Für jede Angabe gibt es danach genau ein Programm, das recht hat.'], ['Verbinden', 'Wir bauen die Verbindungen und testen sie mit Kopien Ihrer Daten.'], ['Überwachen', 'Reißt eine Verbindung ab, erfahren wir es, bevor Sie es merken.']],
-    read: ['software-verbinden', 'eigenes-crm-oder-abo', 'individuelle-software-oder-standard', 'ki-automatisierung-kleine-unternehmen'],
   },
   'backoffice-automatisierung': {
     who: ['Tagsüber arbeiten Sie für Ihre Kunden, abends für die Ablage.', 'Aufträge kommen als Foto, Sprachnachricht oder Zettel, und jemand muss sie abtippen.', 'Am Monatsende suchen Sie Belege zusammen, die in vier Postfächern liegen.'],
@@ -133,18 +85,6 @@ export const extra = {
     ] },
     steps: [['Wunschkunden beschreiben', 'Sie nennen uns Kunden, von denen Sie gern mehr hätten.'], ['Probelauf', 'Das Radar sucht einmal, und Sie sagen uns, welche Treffer passen.'], ['Schärfen', 'Wir stellen die Suche nach, bis die Liste zu Ihrem Vertrieb passt.'], ['Täglich liefern', 'Neue Treffer kommen auf Ihre Seite oder direkt ins CRM.']],
     read: ['lead-radar', 'automatisch-neue-kunden-finden', 'b2b-dienstleister-anfragen-google-chatgpt', 'eigenes-crm-oder-abo'],
-  },
-  'vertrieb-und-marketing': {
-    who: ['Gepostet wird, wenn gerade nichts los ist, und danach ist wieder drei Wochen Ruhe.', 'Kunden kaufen einmal und hören dann nie wieder von Ihnen.', 'Sie haben gute Geschichten im Betrieb, aber niemanden, der sie erzählt.'],
-    own: { type: 'table', h: 'Aus einem Thema wird eine Woche Marketing', a: 'Was entsteht', b: 'Wofür', rows: [
-      ['Kurzvideo', 'Eine Frage, die Kunden oft stellen, in einer Minute beantwortet', 'Neue Menschen lernen Sie kennen'],
-      ['Beitrag', 'Dieselbe Antwort als Bilderstrecke oder Text', 'Zum Speichern und Weiterleiten'],
-      ['Newsletter', 'Die Antwort mit einem passenden Angebot', 'Frühere Kunden kaufen wieder'],
-      ['Website', 'Eine Seite, die die Frage ausführlich klärt', 'Google und ChatGPT finden Sie dafür'],
-      ['Vertrieb', 'Eine Vorlage zum Nachfassen', 'Offene Angebote werden zu Aufträgen'],
-    ] },
-    steps: [['Kunden verstehen', 'Wir sammeln die Fragen und Einwände, die Sie im Verkauf hören.'], ['Plan bauen', 'Sie wissen vorher, was wann auf welchem Kanal erscheint.'], ['Produzieren', 'Wir schreiben, schneiden und gestalten, mit Ihnen oder für Sie.'], ['Auswerten', 'Was Anfragen bringt, machen wir öfter, den Rest lassen wir weg.']],
-    read: ['lohnt-sich-tiktok-fuer-unternehmen', 'lohnt-sich-marketing-agentur', 'als-experte-online-sichtbar-werden'],
   },
   'sichtbarkeit-google-ki': {
     cta: 'Sorgen wir dafür, dass Ihr Name *fällt*.',
@@ -182,17 +122,5 @@ export const extra = {
     ] },
     steps: [['Konto ansehen', 'Läuft schon Werbung, prüfen wir zuerst, wo Geld verloren geht.'], ['Messung einrichten', 'Anrufe, Formulare und WhatsApp werden gezählt, bevor die erste Anzeige läuft.'], ['Klein starten', 'Wenige Suchbegriffe, eine passende Seite, ein klares Budget.'], ['Nachsteuern', 'Was Anfragen bringt, bekommt mehr Budget, der Rest wird abgeschaltet.']],
     read: ['lohnt-sich-google-ads', 'was-kostet-google-ads', 'google-ads-oder-seo', 'was-kostet-eine-marketing-agentur'],
-  },
-  'laufende-betreuung': {
-    who: ['Ihre letzte Agentur war nach dem Start nicht mehr zu erreichen.', 'Niemand im Haus fühlt sich für Updates, Sicherungen und kleine Fehler zuständig.', 'Sie haben immer neue Ideen und wollen nicht für jede ein eigenes Projekt starten.'],
-    own: { type: 'flow', h: 'So sieht ein Monat aus', p: 'Ein typischer Monat in der Betreuung.', rows: [
-      ['Woche 1', 'Kurzes Gespräch: Was hat der letzte Monat gebracht, und was ist jetzt wichtig?'],
-      ['Woche 2', 'Updates, Sicherungen und eine Sicherheitsprüfung Ihrer Systeme.'],
-      ['Woche 3', 'Die vereinbarte Verbesserung geht online, etwa eine neue Seite oder eine neue Automatisierung.'],
-      ['Woche 4', 'Sie bekommen einen Bericht in einfachen Worten, mit einem Vorschlag für den nächsten Monat.'],
-      ['Jederzeit', 'Sie schreiben uns per WhatsApp, wenn etwas nicht läuft oder Ihnen etwas einfällt.'],
-    ] },
-    steps: [['Überblick', 'Wir nehmen auf, was Sie haben und wer Zugang dazu hat, auch wenn wir es nicht gebaut haben.'], ['Aufräumen', 'Offene Fehler und Sicherheitslücken schließen wir zuerst.'], ['Plan für drei Monate', 'Sie wissen, woran wir arbeiten und warum.'], ['Weiterbauen', 'Danach entscheiden Sie jeden Monat, wie es weitergeht.']],
-    read: ['lohnt-sich-marketing-agentur', 'wie-lange-bis-chatgpt-empfiehlt', 'gute-agentur-erkennen'],
   },
 };

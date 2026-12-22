@@ -8,7 +8,7 @@ meta_description: Betrüger können Stimmen mit KI nachahmen und rufen als Chef,
 answer: Betrüger können Stimmen mit KI nachahmen und rufen als Chef, Kunde oder Lieferant an. Sie erkennen den Betrug selten am Klang, aber fast immer am Anlass: Zeitdruck, Geld, Geheimhaltung. Eine feste Rückruf-Regel schützt am besten.
 answer_word: Stimmen
 reading_time: 4
-offer_page: /leistungen/ki-schulung
+offer_page: /leistungen/ki-beratung
 written_on: 16.12.2026
 ---
 

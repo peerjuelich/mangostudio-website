@@ -8,7 +8,7 @@ meta_description: Eine gute KI-Schulung zeigt Ihrem Team an eigenen Aufgaben, wi
 answer: Eine gute KI-Schulung zeigt Ihrem Team an eigenen Aufgaben, wie KI-Werkzeuge arbeiten, welche Daten hinein dürfen und wann ein Mensch prüfen muss. Die KI-Verordnung der EU verlangt, dass Unternehmen für diese Kompetenz sorgen.
 answer_word: Schulung
 reading_time: 4
-offer_page: /leistungen/ki-schulung
+offer_page: /leistungen/ki-beratung
 written_on: 16.12.2026
 ---
 

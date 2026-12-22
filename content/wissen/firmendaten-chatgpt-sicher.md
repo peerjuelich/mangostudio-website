@@ -8,7 +8,7 @@ meta_description: Das hängt vom Tarif und von den Einstellungen ab. Geschäftst
 answer: Das hängt vom Tarif und von den Einstellungen ab. Geschäftstarife behandeln Daten anders als kostenlose Konten. Legen Sie für Ihr Team klare Regeln fest, welche Daten in welches Werkzeug dürfen.
 answer_word: Firmendaten
 reading_time: 5
-offer_page: /leistungen/ki-schulung
+offer_page: /leistungen/ki-beratung
 written_on: 16.12.2026
 ---
 

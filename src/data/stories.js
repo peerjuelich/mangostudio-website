@@ -16,7 +16,7 @@ export const stories = [
     ],
     owns: ['Website, Domain und alle Texte', 'Das Google-Profil und die Zugänge', 'Die Daten im Cockpit'],
     quote: ['Innerhalb von gerade einmal zwei Wochen hat er Themen umgesetzt und vorangetrieben, für die wir intern wahrscheinlich deutlich länger gebraucht hätten.', 'Timon Fischer', 'Geschäftsführer, Fischer & Geserich Real Estate'],
-    built: ['Neue Website', '30 Gebietsseiten', 'Cockpit für das Büro'], services: ['websites', 'sichtbarkeit-google-ki', 'unternehmenssoftware'],
+    built: ['Neue Website', '30 Gebietsseiten', 'Cockpit für das Büro'], services: ['websites', 'sichtbarkeit-google-ki', 'ki-software'],
   },
   {
     slug: 'juan-valdez-nz', client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
@@ -32,7 +32,7 @@ export const stories = [
       ['Kampagnen über das ganze Jahr', 'Newsletter zu Muttertag, Weihnachten und dem kolumbianischen Unabhängigkeitstag.'],
     ],
     owns: ['Der Shop und das Shopify-Konto', 'Die Kundendaten und die Newsletter-Liste', 'Alle Texte und Ratgeber'],
-    built: ['Neuer Online-Shop', 'Kaffee-Abo', 'Ratgeber für Google'], services: ['websites', 'sichtbarkeit-google-ki', 'vertrieb-und-marketing'],
+    built: ['Neuer Online-Shop', 'Kaffee-Abo', 'Ratgeber für Google'], services: ['websites', 'sichtbarkeit-google-ki', 'google-ads'],
   },
   {
     slug: 'michaelshof-sammatz', client: 'Michaelshof Sammatz', photo: M + 'foto-getreidefeld.webp', alt: 'Getreidefeld am Abend',
@@ -50,10 +50,10 @@ export const stories = [
     ],
     owns: ['Der Übersetzer und alle übersetzten Bücher', 'Das Kassensystem', 'Die Auswertungen im Dashboard'],
     quote: ['Zu jedem Punkt gab es eine klare Erklärung, warum er wichtig ist, und konkrete Schritte zur Umsetzung, sortiert nach Priorität. So wussten wir sofort, wo wir anfangen müssen.', 'Ilyes Ben Yaala', 'KI-Projekte, Michaelshof Sammatz'],
-    built: ['KI-Übersetzer für Bücher', 'Kassensystem', 'PR-Dashboard'], services: ['ki-software', 'unternehmenssoftware', 'backoffice-automatisierung'],
+    built: ['KI-Übersetzer für Bücher', 'Kassensystem', 'PR-Dashboard'], services: ['ki-software', 'backoffice-automatisierung'],
   },
   {
-    slug: 'immobilien-klose', client: 'Immobilien Klose', photo: M + 'case-immobilien-klose.webp', alt: 'Gewerbegebäude',
+    slug: 'immobilien-klose', client: 'Immobilien Klose', photo: M + 'bielefeld.webp', alt: 'Blick über Bielefeld',
     h: 'Immobilien Klose hat jetzt eigene Seiten für Arztpraxen in Bielefeld.',
     lead: 'Andreas Klose vermittelt Gewerbeimmobilien in Bielefeld und kennt sich besonders mit Praxisräumen aus. Wir zeigen das auf seiner Website, ohne das Design zu verändern.',
     glance: [['Branche', 'Gewerbeimmobilien'], ['Ort', 'Bielefeld'], ['Status', 'Im Ausbau'], ['Website', 'immobilien-klose.com', 'https://immobilien-klose.com']],

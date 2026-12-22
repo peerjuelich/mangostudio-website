@@ -75,13 +75,13 @@
     "Abo und Wiederkauf",
     "Abos, Erinnerungen und Newsletter, die Kunden zurück in Ihren Shop holen.",
     "Mehr Umsatz von Kunden, die Sie schon haben.",
-    "/leistungen/vertrieb-und-marketing"
+    "/leistungen/google-ads"
    ],
    [
     "Produktdaten an einem Ort",
     "Shop, Google Shopping und Marktplätze zeigen überall dieselben, vollständigen Angaben.",
     "Weniger abgelehnte Produkte, weniger Handarbeit.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Sichtbar in Google und ChatGPT",
@@ -99,7 +99,7 @@
     "Dashboard für Ihre Zahlen",
     "Umsatz, Kanäle und Lagerbestand auf einen Blick, jeden Morgen aktuell.",
     "Entscheidungen auf Grundlage von Zahlen, nicht von Bauchgefühl.",
-    "/leistungen/unternehmenssoftware"
+    "/leistungen/ki-software"
    ]
   ],
   "software": [
@@ -263,7 +263,7 @@
     "Anfragen direkt ins CRM",
     "Website, Telefon und WhatsApp schreiben direkt in onOffice, FLOWFACT oder Propstack.",
     "Keine Abtipparbeit, kein vergessener Kontakt.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Sichtbar in Google und ChatGPT",
@@ -420,7 +420,7 @@
     "Online-Termine",
     "Termine buchen über Website und Google, verbunden mit Doctolib oder Ihrem Kalender.",
     "Weniger Anrufe für Terminvergabe.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Rezept- und Überweisungsanfragen",
@@ -444,7 +444,7 @@
     "KI-Schulung für das Praxisteam",
     "Ihr Team nutzt KI sicher für Briefe, Dokumentation und Organisation, ohne Patientendaten preiszugeben.",
     "Mehr Zeit, weniger Risiko.",
-    "/leistungen/ki-schulung"
+    "/leistungen/ki-beratung"
    ]
   ],
   "software": [
@@ -578,7 +578,7 @@
     "Anfragen mit allen Angaben",
     "Formular und WhatsApp fragen Adresse, Fotos und Wunschtermin direkt ab.",
     "Kein Nachtelefonieren mehr.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Büro-Assistent",
@@ -633,8 +633,8 @@
   ],
   "work": [
    {
-    "own": "Angebots-Assistent für Sanitär, Heizung und Elektro: schreibt Angebote in drei Preisstufen. Als Prototyp fertig, bereit für Ihren Betrieb.",
-    "t": "Wir haben gebaut"
+    "own": "Angebots-Assistent für Sanitär, Heizung und Elektro: schreibt Angebote in drei Preisstufen mit Ihren Preisen und legt sie Ihnen zur Freigabe hin.",
+    "t": "Ein Angebots-Assistent für das Handwerk"
    }
   ],
   "work_label": "Für Handwerker",
@@ -741,7 +741,7 @@
     "Fristen-Dashboard",
     "Alle Fristen und offenen Punkte der Kanzlei auf einen Blick.",
     "Nichts geht durch.",
-    "/leistungen/unternehmenssoftware"
+    "/leistungen/ki-software"
    ],
    [
     "Website für Ihre Wunschmandanten",
@@ -753,7 +753,7 @@
     "KI-Schulung für das Kanzleiteam",
     "Sicherer Umgang mit KI, mit klaren Regeln zu Verschwiegenheit und Datenschutz.",
     "KI nutzen, ohne Risiko.",
-    "/leistungen/ki-schulung"
+    "/leistungen/ki-beratung"
    ],
    [
     "Karriereseite",
@@ -887,13 +887,13 @@
     "Direktbuchung auf Website und Google",
     "Reservierung und Zimmerbuchung direkt bei Ihnen.",
     "Weniger Provision an Portale.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Gäste-Newsletter",
     "Gäste bekommen Einladungen zu Anlässen, Saison und Angeboten.",
     "Mehr Stammgäste.",
-    "/leistungen/vertrieb-und-marketing"
+    "/leistungen/google-ads"
    ],
    [
     "Bewertungsablauf",
@@ -943,7 +943,7 @@
   "work": [
    {
     "own": "Gastro Radar: findet Restaurants, Cafés und Bars, bevor sie eröffnen, für Lieferanten und Berater der Gastronomie.",
-    "t": "Wir haben gebaut"
+    "t": "Ein Angebots-Assistent für das Handwerk"
    },
    {
     "example": "Wir starten mit der KI-Rezeption für Reservierungen und dem Bewertungsablauf."
@@ -1061,13 +1061,13 @@
     "Kampagnen für ruhige Monate",
     "Anzeigen und Newsletter für Sommer und Neustarts.",
     "Gleichmäßiger gefüllte Kurse.",
-    "/leistungen/vertrieb-und-marketing"
+    "/leistungen/google-ads"
    ],
    [
     "Dashboard für Ihre Zahlen",
     "Neue Mitglieder, Kündigungen und Quellen auf einen Blick.",
     "Sie wissen, was wirkt.",
-    "/leistungen/unternehmenssoftware"
+    "/leistungen/ki-software"
    ]
   ],
   "software": [
@@ -1208,7 +1208,7 @@
     "Anfrageformular mit allen Angaben",
     "Maße, Gewicht, Strecke und Termin werden direkt abgefragt.",
     "Angebote am selben Tag.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Angebots-Rechner",
@@ -1264,7 +1264,7 @@
   "work": [
    {
     "own": "Mango Radar: unser eigenes Radar findet jeden Tag Unternehmen in einer Region. Dasselbe Prinzip bauen wir für Ihren Vertrieb.",
-    "t": "Wir haben gebaut"
+    "t": "Ein Angebots-Assistent für das Handwerk"
    },
    {
     "case": "cargobolt"
@@ -1366,7 +1366,7 @@
     "Online-Terminbuchung",
     "Kunden buchen Beratungstermine direkt, mit Unterlagenliste vorab.",
     "Besser vorbereitete Gespräche.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Kunden-Assistent",
@@ -1528,7 +1528,7 @@
     "Anfrage mit allen Angaben",
     "Datum, Ort, Anlass, Gästezahl und Budget werden direkt abgefragt.",
     "Sie antworten nur noch auf passende Anfragen.",
-    "/leistungen/software-verbinden"
+    "/leistungen/backoffice-automatisierung"
    ],
    [
     "Seiten für Firmenfeiern und Winter",
@@ -1546,7 +1546,7 @@
     "Kurzvideos und Social Media",
     "Ein Ablauf, mit dem jede Woche Ausschnitte online gehen.",
     "Mehr Reichweite.",
-    "/leistungen/vertrieb-und-marketing"
+    "/leistungen/google-ads"
    ],
    [
     "Sichtbar in Google und ChatGPT",

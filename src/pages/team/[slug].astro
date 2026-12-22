@@ -27,7 +27,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.n
     <section class="sx is-tight" aria-label="Kundenstimmen"><div class="wx">{p.quotes.map((q) => <figure class="qs" style="margin:0"><blockquote>{q[0]}</blockquote><p><b>{q[1]}</b>{q[2] ? ', ' + (Array.isArray(q[2]) ? q[2][0] : q[2]) : ''}</p></figure>)}</div></section>
   )}
   {p.articles.length > 0 && (
-    <section class="sx is-tight" style="padding-top:0" aria-labelledby="h-ar"><div class="wx"><h2 class="h2" id="h-ar" style="margin-bottom:32px">Artikel von {p.name.split(' ')[0]}</h2><div class="rel">{p.articles.slice(0, 8).map(([u, t]) => <a href={u}><div><b>{t}</b></div></a>)}</div></div></section>
+    <section class="sx is-tight" aria-labelledby="h-ar"><div class="wx"><h2 class="h2" id="h-ar" style="margin-bottom:32px">Artikel von {p.name.split(' ')[0]}</h2><div class="rel">{p.articles.slice(0, 8).map(([u, t]) => <a href={u}><div><b>{t}</b></div></a>)}</div></div></section>
   )}
   <Cta />
 </Base>
