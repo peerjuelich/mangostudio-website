@@ -136,3 +136,12 @@
 @media (max-width: 767px) { .abt-f { grid-template-columns: 1fr 2.6fr 1fr; } .abt-f .is-w { object-position: 62% 20%; } }
 .hq li:nth-child(5)::before, .hq li:nth-child(5)::after { color: #fff !important; }
 .vh-p { background-image: var(--d); } @media (max-width: 767px) { .vh-p { background-image: var(--p); } }
+
+/* Free check on phones: the form comes right after the intro, the list below it */
+@media (max-width: 900px) {
+  .ph-g.ck3 { display: flex; flex-direction: column; }
+  .ph-g.ck3 > div:first-child { display: contents; }
+  .ph-g.ck3 .ph-l { margin-top: -8px; }
+  .ph-g.ck3 .ck3-v { order: 1; width: 100%; }
+  .ph-g.ck3 .ck3-l { order: 2; }
+}

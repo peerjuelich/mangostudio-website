@@ -12,9 +12,10 @@ const inside = [
 const steps = [
   ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer, damit wir Ihnen das Ergebnis schicken können.'],
   ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
-  ['Wir sehen uns Ihr Ergebnis selbst an', 'Kein automatischer Bericht. Innerhalb von 24 Stunden bekommen Sie per WhatsApp eine Einschätzung, die zu Ihrem Unternehmen passt.'],
+  ['Wir sehen uns Ihr Ergebnis selbst an', 'Wir prüfen, warum andere genannt werden und was bei Ihnen fehlt. Innerhalb von 24 Stunden haben Sie die Einschätzung auf WhatsApp.'],
 ];
 const faq = [
+  ['Warum bekomme ich das Ergebnis nicht sofort?', 'Weil wir für Sie recherchieren. Ein automatischer Test gibt Ihnen eine Zahl. Wir lesen die Antworten von ChatGPT, vergleichen Sie mit den Firmen, die genannt werden, und sagen Ihnen, was Sie als Erstes ändern sollten. Das dauert bis zu 24 Stunden und kostet Sie nichts.'],
   ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche lassen uns bauen. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
   ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp. Wenn Sie Fragen haben, antworten Sie einfach dort oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
   ['Welche Daten brauchen Sie?', 'Nur Ihre Website und Ihre WhatsApp-Nummer. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
@@ -22,12 +23,12 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, mit den Antworten im Wortlaut, Ergebnis per WhatsApp." schema={schema}>
+<Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, von uns persönlich geprüft, Ergebnis innerhalb von 24 Stunden." schema={schema}>
   <section class="ph" aria-labelledby="h1">
     <div class="wx ph-g ck3">
       <div>
         <h1 id="h1">Wen empfiehlt ChatGPT statt <em>Ihnen?</em></h1>
-        <p class="ph-l">Geben Sie Ihre Website ein. Wir fragen ChatGPT das, was Ihre Kunden fragen, und schicken Ihnen innerhalb von 24 Stunden eine persönliche Einschätzung per WhatsApp.</p>
+        <p class="ph-l">Das ist kein automatischer Test, der nach einer Minute fertig ist. Wir fragen ChatGPT, was Ihre Kunden fragen, sehen uns die Antworten selbst an und schicken Ihnen innerhalb von 24 Stunden Ihre persönliche Einschätzung per WhatsApp.</p>
         <ul class="ck3-l">{inside.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ul>
       </div>
       <div class="ck-f ph-v is-1 ck3-v">
