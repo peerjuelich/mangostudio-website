@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Radar from '../../components/Radar.astro';
+import Cta from '../../components/Cta.astro';
+import { demoPages } from '../../data/demo-pages.js';
+const url = 'https://mangostudio.ai/demos';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url, url, name: 'KI-Demos zum Ausprobieren', inLanguage: 'de', mainEntity: { '@type': 'ItemList', itemListElement: demoPages.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.n, url: `${url}/${d.s}` })) } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://mangostudio.ai/' }, { '@type': 'ListItem', position: 2, name: 'Demos', item: url }] },
+];
+---
+<Base title="KI-Beispiele für Unternehmen: 13 Demos zum Ausprobieren" description="Dreizehn KI-Programme für Handwerk, Makler, Praxis, Kanzlei, Gastronomie und mehr, die Sie direkt im Browser bedienen. Mit Ablauf, Preis und Antworten." schema={schema}>
+  <section class="ph" aria-labelledby="h1"><div class="wx ph-g is-solo"><div>
+    <h1 id="h1">KI-Beispiele, die Sie selbst bedienen</h1>
+    <p class="ph-l">Dreizehn Programme für kleine und mittlere Betriebe. Sie sehen, was heute möglich ist, was es kostet und wie es bei Ihnen laufen würde.</p>
+  </div></div><Radar /></section>
+  <section class="sx is-tight" aria-labelledby="h-al"><div class="wx"><h2 class="h2" id="h-al">Alle Demos nach Branche</h2>
+    <ul class="dms">{demoPages.map((d, i) => <li class={i < 4 ? 'is-w' : undefined}><a href={`/demos/${d.s}`}><img src={`/m/shot-${d.k}.webp`} alt={`Demo ${d.n}`} width="1200" height="750" loading="lazy" /><span>{d.c}</span><b>{d.n}</b><p>{d.l}</p></a></li>)}</ul></div></section>
+  <section class="sx is-tight" aria-labelledby="h-fe"><div class="wx lnd-a"><h2 class="h2" id="h-fe">Ihre Idee ist nicht dabei?</h2><p>Dann ist sie die vierzehnte. Erzählen Sie uns, welche Arbeit sich in Ihrem Betrieb jeden Tag wiederholt, und wir zeigen Ihnen im Gespräch, wie ein Programm dafür aussehen würde. Wenn es möglich ist, bauen wir es.</p></div></section>
+  <Cta />
+</Base>

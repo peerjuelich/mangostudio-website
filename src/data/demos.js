@@ -22,18 +22,18 @@ export const roofs = [
 // Contract: [heading, text, finding, wording today, wording we propose]
 export const contract = [
   ['§ 1 Leistung', 'Der Auftragnehmer übernimmt die laufende Wartung der Anlage am Standort des Auftraggebers.'],
-  ['§ 2 Laufzeit', '', 'Ihr Mandant kommt drei Jahre lang nicht heraus', 'Der Vertrag verlängert sich um jeweils drei Jahre, wenn er nicht zwölf Monate vor Ablauf gekündigt wird.', 'Der Vertrag verlängert sich auf unbestimmte Zeit und kann mit einer Frist von drei Monaten gekündigt werden.', 'Ihr Standard sieht höchstens drei Monate Frist vor.'],
-  ['§ 3 Vergütung', '', 'Der Preis darf jedes Jahr ohne Grenze steigen', 'Der Auftragnehmer kann die Vergütung jährlich nach eigenem Ermessen anpassen.', 'Die Vergütung kann einmal im Jahr angepasst werden, höchstens um die Steigerung des Verbraucherpreisindex.', 'In Ihren letzten Verträgen stand an dieser Stelle immer eine Obergrenze.'],
+  ['§ 2 Laufzeit', '', 'Ihr Mandant kommt drei Jahre lang nicht heraus', 'Der Vertrag verlängert sich um jeweils drei Jahre, wenn er nicht zwölf Monate vor Ablauf gekündigt wird.', 'Der Vertrag verlängert sich auf unbestimmte Zeit und kann mit einer Frist von drei Monaten gekündigt werden.', 'Ihr Standard sieht höchstens drei Monate Frist vor.', 'Der Vertrag verlängert sich um jeweils ein Jahr, wenn er nicht drei Monate vor Ablauf gekündigt wird.'],
+  ['§ 3 Vergütung', '', 'Der Preis darf jedes Jahr ohne Grenze steigen', 'Der Auftragnehmer kann die Vergütung jährlich nach eigenem Ermessen anpassen.', 'Die Vergütung kann einmal im Jahr angepasst werden, höchstens um die Steigerung des Verbraucherpreisindex.', 'In Ihren letzten Verträgen stand an dieser Stelle immer eine Obergrenze.', 'Die Vergütung kann einmal im Jahr angepasst werden, höchstens um fünf Prozent und mit drei Monaten Ankündigung.'],
   ['§ 4 Zutritt', 'Der Auftraggeber gewährt zu den üblichen Geschäftszeiten Zutritt zur Anlage und nennt einen Ansprechpartner vor Ort.'],
-  ['§ 5 Haftung', '', 'Bei einem Ausfall trägt Ihr Mandant den Schaden', 'Eine Haftung für Betriebsausfälle ist ausgeschlossen.', 'Für Betriebsausfälle haftet der Auftragnehmer je Schadensfall bis zur Höhe einer Jahresvergütung.', 'Diese Klausel fehlt in Ihrer Vorlage, der Vorschlag stammt aus einem ähnlichen Mandat.'],
+  ['§ 5 Haftung', '', 'Bei einem Ausfall trägt Ihr Mandant den Schaden', 'Eine Haftung für Betriebsausfälle ist ausgeschlossen.', 'Für Betriebsausfälle haftet der Auftragnehmer je Schadensfall bis zur Höhe einer Jahresvergütung.', 'Diese Klausel fehlt in Ihrer Vorlage, der Vorschlag stammt aus einem ähnlichen Mandat.', 'Für Betriebsausfälle haftet der Auftragnehmer, wenn er sie grob fahrlässig verursacht hat, bis zur Höhe einer Jahresvergütung.'],
   ['§ 6 Schlussbestimmungen', 'Änderungen und Ergänzungen dieses Vertrags bedürfen der Textform.'],
 ];
 
 // Restaurant floor, 900 x 620: [id, x, y, seats, shape, guest]. t6 to t8 move together for the party of twelve.
 export const tables = [
-  ['a', 110, 110, 2, 'r', 'Brandt'], ['b', 250, 110, 2, 'r', 'Yilmaz'], ['c', 390, 110, 2, 'r', ''],
-  ['d', 130, 285, 4, 'q', 'Peters'], ['e', 330, 285, 4, 'q', ''], ['i', 130, 480, 4, 'q', 'Sommer'],
-  ['f', 560, 150, 4, 'q', ''], ['g', 770, 150, 4, 'q', ''], ['h', 770, 330, 4, 'q', ''], ['j', 330, 480, 4, 'q', 'Lange'],
+  ['a', 110, 110, 2, 'r', 'Brandt', [18, 21]], ['b', 250, 110, 2, 'r', 'Yilmaz', [19, 22.5]], ['c', 390, 110, 2, 'r', '', []],
+  ['d', 130, 285, 4, 'q', 'Peters', [17.5, 20.5]], ['e', 330, 285, 4, 'q', '', []], ['i', 130, 480, 4, 'q', 'Sommer', [19.5, 23]],
+  ['f', 560, 150, 4, 'q', 'Vogel', [17, 19]], ['g', 770, 150, 4, 'q', 'Nowak', [17.5, 19]], ['h', 770, 330, 4, 'q', 'Ferrari', [17, 18.5]], ['j', 330, 480, 4, 'q', 'Lange', [20, 23]],
 ];
 export const calls = [
   { k: 'four', b: 'Tisch für vier um 20 Uhr', who: 'Frau Albers', t: [['g', 'Haben Sie heute um 20 Uhr noch einen Tisch für vier?'], ['k', 'Ja, sehr gern. Ich habe einen ruhigen Vierertisch für Sie. Auf welchen Namen?'], ['g', 'Albers.'], ['k', 'Ist eingetragen, Frau Albers. Die Bestätigung kommt gleich per SMS.']], end: 'Tisch für 4 reserviert' },
@@ -47,4 +47,5 @@ export const day = [
   ['Zimmer 2', [['08:00', 1, 'Kontrolle', 'L. Franke'], ['08:30', 2, 'Krone', 'T. Reimers'], ['09:30', 1, 'Beratung', 'M. Costa'], ['10:00', 3, 'Implantat', 'E. Harms']]],
   ['Prophylaxe', [['08:00', 2, 'Zahnreinigung', 'P. Lorenz'], ['09:00', 2, 'Zahnreinigung', 'N. Engel'], ['10:00', 1, 'Bleaching', 'J. Pohl'], ['10:30', 2, 'Zahnreinigung', 'F. Berg']]],
 ];
-export const waiting = [['C. Vogt', 'arbeitet nebenan'], ['R. Aydin', 'wartet seit 3 Wochen'], ['B. Thiel', 'kann nur vormittags'], ['O. Kern', 'wohnt um die Ecke'], ['D. Sahin', 'hat Schmerzen seit gestern']];
+// Waiting list: [name, note, fits a short or long slot, why the AI picks this person]
+export const waiting = [['C. Vogt', 'hat Schmerzen seit gestern', 'short', 'Ja, sofort. Es tut weh.'], ['R. Aydin', 'wartet seit drei Wochen auf die Krone', 'long', 'Ja, endlich. Ich komme.'], ['B. Thiel', 'arbeitet nebenan', 'short', 'Ich bin in fünf Minuten da.'], ['O. Kern', 'braucht einen langen Termin', 'long', 'Passt, ich nehme mir frei.'], ['D. Sahin', 'kann nur vormittags', 'short', 'Vormittags passt mir gut.']];

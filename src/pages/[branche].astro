@@ -1,10 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import Stage from '../components/Stage.astro';
 import Demo from '../components/Demo.astro';
-import { demoOf } from '../data/demos.js';
-import { trade } from '../data/live.js';
-import { trades } from '../data/trades.js';
+import { demosFor } from '../data/demo-pages.js';
 import Cta from '../components/Cta.astro';
 import Bento from '../components/Bento.astro';
 import Calc from '../components/Calc.astro';
@@ -29,7 +26,7 @@ const cards = d.work.map((w) => {
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
 const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
 const url = `https://mangostudio.ai/${d.slug}`;
-const demo = demoOf['/' + d.slug];
+const mine = demosFor('/' + d.slug), demo = mine.find((x) => x.k !== 'radar');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },
   { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: d.title, dateModified: '2026-12-23', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
@@ -47,7 +44,7 @@ const schema = [
         <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#bauen">Was wir bauen</a></div>
       </div>
     </div>
-    {demo ? <div class="wx px-solo"><Demo k={demo[0]} tip={demo[6]} /><div class="px-c"><h2>{demo[4]}</h2><p>{demo[5]}</p></div></div> : <Stage img={trade[d.slug].img} scenes={trade[d.slug].s} steps={trades.find(([, u]) => u === '/' + d.slug)[2]} />}
+    <div class="wx px-solo"><Demo k={demo.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demo.s}`, `${demo.n}: Ablauf und Preis`]} /><div class="px-c"><h2>{demo.h}</h2><p>{demo.l}</p></div></div>
   </section>
 
   <nav class="ib-bar" aria-label="Auf dieser Seite"><div class="wx"><a href="#fuer-wen">Für wen</a><a href="#hoeren">Was wir hören</a><a href="#bauen">Was wir bauen</a><a href="#empfohlen">ChatGPT</a><a href="#software">Ihre Software</a><a href="#ergebnisse">Ergebnisse</a><a href="#fragen">Fragen</a></div></nav>
@@ -71,6 +68,7 @@ const schema = [
       <h2 class="h2" id="h-bu" set:html={d.build_label.replace(/bauen$/, '<em>bauen</em>')} />
       <p class="sv-p">Alles passt zu Ihrem Betrieb und Ihrer Software. Sie wählen, womit wir anfangen.</p>
       <Bento items={d.build} photo={`br-${d.slug}`} q={asks['/' + d.slug]} />
+      {mine.length > 1 && <ul class="dms">{mine.filter((x) => x !== demo).map((x) => <li class="is-w"><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>Selbst ausprobieren</span><b>{x.n}</b></a></li>)}</ul>}
       {deeper.length > 0 && <div class="lnd-m"><h3>Ausführlich mit Preisen</h3><ul>{deeper.map((l) => <li><a href={'/' + l.s}>{l.c}</a></li>)}</ul></div>}
     </div>
   </section>
@@ -113,5 +111,5 @@ const schema = [
   <Ask topic={`Was möchten Sie als Erstes verbessern?`} />
   <div id="fragen"><Faq faq={d.faq} h={`Fragen von ${d.heard_label}`} /></div>
   <Cta h={em(d.cta)} />
-  {demo && <script is:inline src="/js/demo.js" defer></script>}
+  <script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script>
 </Base>

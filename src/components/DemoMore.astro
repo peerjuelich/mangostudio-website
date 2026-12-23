@@ -1,0 +1,72 @@
+---
+// The newer demos. Behaviour: public/js/demo-more.js. Content: src/data/demos-more.js.
+import { jobs, firms, band, scenes, instruments } from '../data/demos-more.js';
+const { k } = Astro.props;
+const R = (s) => () => { s = Math.imul(s ^ s >>> 15, s | 1); s ^= s + Math.imul(s ^ s >>> 7, s | 61); return ((s ^ s >>> 14) >>> 0) / 4294967296; };
+const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x = r(); return x < .62 ? 0 : x < .74 ? 1 : x < .82 ? 2 : x < .88 ? 3 : x < .93 ? 4 : x < .97 ? 5 : 6; });
+---
+{k === 'angebot' && <div class="dm-s ag" data-jobs={JSON.stringify(jobs)}>
+  <div class="ag-l">
+    <p class="dm-k">Notiz vom Termin</p>
+    <div class="dm-sg is-in" role="group" aria-label="Auftrag">{jobs.map((j, i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{j.n}</button>)}</div>
+    <p class="ag-n" data-o="n"></p>
+    <p class="ag-h">Ändern Sie eine Zahl, und das Angebot rechnet neu.</p>
+    <div class="ag-q"><p class="dm-k">Vor dem Versand klären</p><div data-o="q"></div></div>
+  </div>
+  <div class="ag-r">
+    <div class="ag-v" role="group" aria-label="Ausführung">{['Basis', 'Komfort', 'Premium'].map((x, i) => <button type="button" class:list={[i === 1 && 'is-on']} aria-pressed={i === 1 ? 'true' : 'false'}><span>{x}</span><b data-sum></b></button>)}</div>
+    <div class="ag-p"><div class="ag-ph"><b data-firm>Ihr Unternehmen</b><span>Angebot <i data-o="d"></i></span></div><p class="ag-t" data-o="t"></p><div class="ag-g" data-o="p"></div>
+      <div class="ag-s"><dl><div><dt>Netto</dt><dd data-o="ne"></dd></div><div><dt>19 % MwSt.</dt><dd data-o="mw"></dd></div><div><dt>Gesamt</dt><dd data-o="su"></dd></div></dl><div class="ag-u"><canvas width="560" height="190" aria-label="Unterschriftsfeld"></canvas><span data-o="u">Hier unterschreibt Ihr Kunde</span></div></div>
+    </div>
+    <ol class="ag-f" data-o="f" hidden><li>Auftrag bestätigt</li><li>Termin vorgeschlagen</li><li>Material bestellt</li><li>Rechnung vorbereitet</li></ol>
+  </div>
+</div>}
+
+{k === 'gewerbe' && <div class="dm-s gw" data-firms={JSON.stringify(firms)}>
+  <div class="gw-l"><div class="gw-h"><p><b data-o="z">{firms.length}</b> neue Betriebe heute Morgen</p><div class="dm-sg" role="group" aria-label="Signal">{[['', 'Alle'], ['bald', 'Eröffnet bald'], ['neu', 'Neu gegründet'], ['team', 'Stellt ein']].map(([g, x], i) => <button type="button" data-g={g} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div></div>
+    <ul>{firms.map((f, i) => <li data-g={f.g}><button type="button" data-f={i} class:list={[i === 0 && 'is-on']}><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" /><circle class="v" cx="22" cy="22" r="19" pathLength="100" stroke-dasharray={`${f.c} 100`} /><text x="22" y="27" text-anchor="middle">{f.c}</text></svg><span><b>{f.n}</b><i>{f.b}, {f.o}</i></span><em>{f.s}</em></button></li>)}</ul></div>
+  <div class="gw-d"><p class="gw-s" data-o="s"></p><p class="gw-n" data-o="n"></p><p class="gw-b" data-o="b"></p>
+    <div class="gw-p"><p>Was der Betrieb jetzt braucht</p><div data-o="p"></div></div>
+    <blockquote data-o="f"></blockquote>
+    <div class="gw-a"><button class="b b-ember" type="button" data-a="ja">Termin vereinbart</button><button class="b" type="button" data-a="no">Nicht erreicht</button></div>
+  </div>
+  <div class="gw-t"><p><span>Möglich heute</span><b data-o="m"></b></p><p><span>Vereinbart</span><b data-o="v">0 €</b></p><i><u data-o="w"></u></i></div>
+</div>}
+
+{k === 'karte' && <div class="dm-s kk">
+  <svg class="kk-s" viewBox="0 0 1500 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect width="1500" height="520" fill="#F0E8DB" />
+    {[[0, 210, 300, '#E3D5C2'], [210, 190, 350, '#D9C7B0'], [400, 230, 280, '#EADFCF'], [630, 300, 330, '#FFFFFF'], [930, 210, 300, '#DFD0BB'], [1140, 180, 360, '#E8DCCB'], [1320, 200, 290, '#D6C4AC']].map(([x, w, h, c], i) => <g><rect x={x} y={440 - h} width={w} height={h} fill={c} />{Array.from({ length: Math.floor(w / 62) }, (_, a) => [0, 1].map((b) => <rect x={x + 24 + a * 60} y={440 - h + 34 + b * 82} width="34" height="50" rx={i % 2 ? 17 : 2} fill={i === 3 ? '#E9E2D6' : 'rgba(80,60,40,.17)'} />))}{i !== 3 && <><rect x={x + 26} y="352" width={w - 96} height="88" fill="rgba(80,60,40,.2)" /><rect x={x + w - 56} y="346" width="36" height="94" fill="rgba(80,60,40,.34)" /></>}</g>)}
+    <rect x="654" y="340" width="182" height="100" fill="#3C3126" /><rect x="664" y="350" width="162" height="90" fill="#FFE3B0" /><circle cx="720" cy="402" r="11" fill="#7A5A3A" /><rect x="708" y="413" width="24" height="27" fill="#7A5A3A" /><rect x="752" y="408" width="62" height="32" fill="#9A7650" /><rect x="852" y="340" width="54" height="100" fill="#3C3126" /><rect x="861" y="350" width="36" height="56" fill="#FFE3B0" />
+    <path class="kk-m" d="M640 306H920L932 346H628Z" /><g fill="rgba(255,255,255,.28)">{[0, 1, 2, 3, 4].map((i) => <path d={`M${668 + i * 56} 306h28l2 40h-29z`} />)}</g><text class="kk-n" x="780" y="288" text-anchor="middle" data-firm>Ihr Café</text>
+    <rect y="440" width="1500" height="80" fill="#D8CBB8" /><rect y="440" width="1500" height="9" fill="#C6B69F" /><circle class="kk-z" cx="780" cy="446" r="190" />
+    <g class="kk-w" data-o="w"><ellipse cx="0" cy="66" rx="20" ry="5" fill="rgba(60,40,20,.25)" /><path d="M-6 38L-10 64M6 38L11 64" stroke="#111113" stroke-width="7" stroke-linecap="round" /><rect x="-13" y="-4" width="26" height="46" rx="12" fill="#111113" /><circle cy="-17" r="11" fill="#C98F6B" /><path d="M-11-19a11 11 0 0 1 22 0c-8-5-14-5-22 0z" fill="#3C2A1C" /><path d="M8 10l12 8" stroke="#111113" stroke-width="7" stroke-linecap="round" /><rect x="18" y="8" width="7" height="13" rx="2" fill="#FF582D" /></g>
+  </svg>
+  <input class="kk-r" type="range" min="0" max="100" value="6" step="0.5" aria-label="Den Kunden die Straße entlang schieben" />
+  <div class="kk-e"><label>Name auf der Karte<input type="text" maxlength="22" placeholder="Ihr Café" data-firm-in /></label><div class="kk-c" role="group" aria-label="Farbe der Karte">{['#FF582D', '#1F4D3A', '#6E1F2B', '#111113', '#C99A2E'].map((c, i) => <button type="button" style={`--c:${c}`} aria-label={`Farbe ${i + 1}`} aria-pressed={i === 0 ? 'true' : 'false'} class={i === 0 ? 'is-on' : undefined}></button>)}</div></div>
+  <div class="kk-p"><div class="kk-l"><p class="kk-t">8:42</p><p class="kk-d">Mittwoch, 13. Januar</p><button type="button" class="kk-o" data-o="o"><i></i><span><b data-firm>Ihr Café</b>Guten Morgen, noch ein Kaffee bis zum Gratisgetränk</span></button></div>
+    <div class="kk-k" data-o="k"><p><b data-firm>Ihr Café</b><span>Stammkarte</span></p><div>{Array.from({ length: 10 }, (_, i) => <i class={i < 8 ? 'is-f' : undefined}></i>)}</div><p class="kk-q" data-o="q">Noch 2 bis zum Gratiskaffee</p></div><button type="button" class="b b-ink" data-o="b">Kaffee bezahlt, stempeln</button></div>
+</div>}
+
+{k === 'studio' && <div class="dm-s st7">
+  <div class="st7-l"><div class="st7-h"><p class="dm-n"><b data-o="z">0</b> von 120 Mitgliedern sind auf dem Absprung</p><label><span>Nicht mehr da seit <b data-o="w">3 Wochen</b></span><input type="range" min="1" max="6" value="3" /></label></div>
+    <div class="st7-g">{people.map((w, i) => <button type="button" data-w={w} data-i={i} aria-label={w ? `Mitglied, zuletzt vor ${w} Wochen da` : 'Mitglied, trainiert regelmäßig'}><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="7" r="6" /><path d="M1 33c0-11 4-17 11-17s11 6 11 17z" /></svg></button>)}</div>
+    <p class="dm-t"><span>Beiträge, die im Jahr verloren gehen</span><b data-o="e">0 €</b></p></div>
+  <div class="dm-c st7-c"><p class="st7-w" data-o="n">Tippen Sie auf ein Mitglied</p><p class="dm-f" data-o="i"></p><div class="st7-m" data-o="m" aria-live="polite"></div><button class="b b-ember" type="button" data-all>Alle persönlich einladen</button></div>
+</div>}
+
+{k === 'shop' && <div class="dm-s sh" data-sc={JSON.stringify(scenes)}>
+  <div class="sh-v" data-f="shop">{scenes.map(([f, n], i) => <img src={i ? undefined : `/m/demo-kaffee-${f}.webp`} data-src={i ? `/m/demo-kaffee-${f}.webp` : undefined} alt={i ? `Kaffeepackung, Szene ${n}` : 'Einfaches Handyfoto einer Kaffeepackung'} class={i === 0 ? 'is-on' : undefined} width="1344" height="896" loading="lazy" />)}<i class="sh-b" aria-hidden="true"></i><div class="sh-x"><b data-o="h"></b><span data-o="p"></span><em><i data-firm>Ihr Shop</i></em></div></div>
+  <div class="dm-c sh-c"><p class="dm-k">Ein Foto, jede Szene</p><div class="sh-t">{scenes.map(([f, n], i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}><img src={`/m/demo-kaffee-${f}-s.webp`} alt="" width="150" height="100" loading="lazy" />{n}</button>)}</div>
+    <div class="dm-sg is-in" role="group" aria-label="Format">{[['shop', 'Shop'], ['story', 'Story'], ['ad', 'Anzeige']].map(([f, n], i) => <button type="button" data-fm={f} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
+    <dl><div><dt>Text für die Produktseite</dt><dd data-o="d"></dd></div><div><dt>Wonach Kunden suchen</dt><dd data-o="s"></dd></div></dl></div>
+</div>}
+
+{k === 'band' && <div class="dm-s bd" data-b={JSON.stringify(band)}>
+  <div class="bd-s"><div class="bd-l" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <i style={`--i:${i}`}></i>)}</div>
+    <div class="bd-m">{[[50, 26], [28, 40], [76, 38], [16, 66], [58, 68], [84, 66]].map(([x, y], i) => <button type="button" data-m={i} aria-pressed={i < 3 ? 'true' : 'false'} style={`left:${x}%;top:${y}%`}><i aria-hidden="true"><svg viewBox="0 0 32 32" set:html={instruments[i]} /></i><b>{band[i][0]}</b></button>)}</div>
+    <p class="bd-a">Publikum</p></div>
+  <div class="dm-c bd-c"><button class="b b-ember" type="button" data-play aria-pressed="false">Musik an</button><label><span>Gäste <b data-o="g">120</b></span><input type="range" min="40" max="600" step="20" value="120" /></label>
+    <div class="dm-sg is-in" role="group" aria-label="Stimmung">{['Empfang', 'Tanzfläche'].map((x, i) => <button type="button" data-st={i} class:list={[i === 1 && 'is-on']} aria-pressed={i === 1 ? 'true' : 'false'}>{x}</button>)}</div>
+    <ul data-o="l"></ul><p class="dm-t"><span>Ihr Angebot</span><b data-o="s"></b></p><p class="dm-f" data-o="t"></p></div>
+</div>}

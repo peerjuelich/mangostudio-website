@@ -1,12 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import Cta from '../components/Cta.astro';
 import Faq from '../components/Faq.astro';
 import { serviceGroups, industries } from '../data/nav.js';
 import { stories } from '../data/stories.js';
 import { byslug } from '../data/cases.js';
 import Demo from '../components/Demo.astro';
-import { demos } from '../data/demos.js';
+import Radar from '../components/Radar.astro';
+import { demoPages, demoPageBy } from '../data/demo-pages.js';
 import Live from '../components/Live.astro';
 import Logos from '../components/Logos.astro';
 import { book } from '../data/live.js';
@@ -26,9 +26,24 @@ const rvLogo = { timon: '6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-
 const voices = [
   ['timon', '/ergebnisse/fischer-geserich', { w: 'work-fg-gebiet', bg: '#C9A75C' }],
   ['klose', '/ergebnisse/immobilien-klose', { p: 'bielefeld' }],
-  ['ilyes', '/ergebnisse/michaelshof-sammatz', { p: 'foto-getreidefeld' }],
-  ['daniel', '', { p: 'case-daniel-schuetz' }],
+  ['ilyes', '/ergebnisse/michaelshof-sammatz', { p: '6af62681b5028c8909c91d9d-case-michaelshof-sammatz-stage-1600-79c9ff' }],
+  ['daniel', '', { w: '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', bg: '#2F6B4F' }],
 ];
+// Picker: [demo, label, visitor's own words, hint]
+const tabs = [
+  ['makler', 'Immobilien', 'ein Maklerbüro', 'Ziehen Sie den Regler und erstellen Sie das Exposé'],
+  ['angebot', 'Handwerk', 'einen Handwerksbetrieb', 'Ändern Sie Zahlen und Preise, dann unterschreiben Sie mit der Maus'],
+  ['fracht', 'Logistik', 'ein Logistikunternehmen', 'Setzen Sie Ihren Höchstpreis und öffnen Sie ein Gespräch'],
+  ['kanzlei', 'Kanzlei', 'eine Kanzlei', 'Tippen Sie auf eine markierte Stelle'],
+  ['restaurant', 'Gastronomie', 'ein Restaurant', 'Lassen Sie jemanden anrufen und schieben Sie die Uhr'],
+  ['praxis', 'Praxis', 'eine Praxis', 'Tippen Sie auf einen Termin und sagen Sie ihn ab'],
+  ['shop', 'Online-Shop', 'einen Online-Shop', 'Wechseln Sie Szene und Format'],
+  ['studio', 'Studio', 'ein Studio', 'Tippen Sie auf ein Mitglied oder laden Sie alle ein'],
+  ['gewerbe', 'Versicherung', 'ein Versicherungsbüro', 'Rufen Sie an und haken Sie ab'],
+  ['band', 'Band', 'eine Band', 'Musik an, dann tippen Sie auf die Musiker'],
+];
+// The program shown for each service
+const svcShot = { 'lead-radare': 'radar', 'sichtbarkeit-google-ki': 'an', websites: 'web', 'google-ads': 'shop', 'ki-rezeption': 'restaurant', 'ki-software': 'dach', crm: 'gewerbe', 'backoffice-automatisierung': 'angebot', 'ki-beratung': 'studio', 'ki-sicherheit': 'kanzlei' };
 const services = serviceGroups.flatMap((g) => g.items);
 // What ChatGPT reads before it recommends somebody: [chip, switch, what we do]
 const sources = [
@@ -60,15 +75,19 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <Logos />
 
-  <section class="px" aria-labelledby="h-tr" data-px>
+  <Radar />
+
+  <section class="px" id="demos" aria-labelledby="h-tr" data-px>
     <div class="wx">
-      <div class="px-t"><h2 id="h-tr">In den USA längst Alltag. Wir bauen es für Ihren Betrieb.</h2><p>Sechs Beispiele zum Ausprobieren. Wählen Sie Ihre Branche und bedienen Sie das Programm selbst.</p></div>
-      <div class="px-n" role="tablist" aria-label="Branche">{demos.map(([k, , l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}</div>
-      <div class="px-b">{demos.map(([k, u, , , h, p, tip], i) => (
+      <div class="px-t"><h2 id="h-tr">Probieren Sie aus, was KI in Ihrem Betrieb übernimmt</h2><p>Zehn Programme zum Ausprobieren. Tragen Sie Ihren Firmennamen ein, dann arbeiten sie mit Ihrem Namen.</p></div>
+      <div class="px-r"><div class="px-n" role="tablist" aria-label="Branche">{tabs.map(([k, l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}</div>
+        <label class="px-f"><span class="vh-x">Ihr Firmenname</span><input type="text" maxlength="28" placeholder="Ihr Firmenname" autocomplete="organization" data-firm-in /></label></div>
+      <div class="px-b">{tabs.map(([k, , , tip], i) => { const d = demoPageBy[k]; return (
         <div role="tabpanel" id={`px-p-${k}`} aria-labelledby={`px-t-${k}`} hidden={i > 0}>
-          <div class="px-c"><h3>{h}</h3><p>{p}</p></div>
-          <Demo k={k} tip={tip} link={[u, `Mehr für ${labels[u]}`]} />
-        </div>))}</div>
+          <div class="px-c"><h3>{d.h}</h3><p>{d.l}</p></div>
+          <Demo k={k} tip={tip} link={[`/demos/${d.s}`, `${d.n}: Ablauf und Preis`]} />
+        </div>); })}</div>
+      <p class="more"><a class="b b-line" href="/demos">Alle {demoPages.length} Demos ansehen</a></p>
     </div>
   </section>
 
@@ -86,15 +105,15 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="s-x" id="kunden" aria-labelledby="h-k" data-kd>
+  <section class="s-x" id="kunden" aria-labelledby="h-k">
     <div class="wx">
-      <div class="kd-h"><h2 class="d2" id="h-k">Für Kunden gebaut</h2><div class="kd-n"><button type="button" aria-label="Vorheriger Kunde" data-d="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Nächster Kunde" data-d="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div>
-      {shown.map((s, i) => (
-        <article class:list={['cst', i === 0 && 'is-now', s.work?.bg === '#8ED462' && 'is-light']} style={`--bg:${s.work ? s.work.bg : '#3A2A16'}`} data-c hidden={i > 0}>
+      <h2 class="d2" id="h-k">Für Kunden gebaut</h2>
+      <div class="csk">{shown.map((s, i) => (
+        <article class:list={['cst', (s.work?.bg === '#8ED462' || !i) && 'is-light']} style={`--i:${i};--bg:${i ? (s.work ? s.work.bg : '#3A2A16') : '#D3B26C'}`}>
           <div class="cst-t"><p>{s.client}, {s.glance[1][1]}</p><h3>{s.h}</h3><ul>{s.built.map((b) => <li>{b}</li>)}</ul><a class="b" href={`/ergebnisse/${s.slug}`}>Geschichte lesen</a></div>
           <div class="cst-v">{s.work ? <><img class="wk-d2" src={`/m/${s.work.d}.webp`} alt={s.work.alt} loading="lazy" width="1280" height="800" />{s.work.p && <img class="wk-p2" src={`/m/${s.work.p}.webp`} alt="" loading="lazy" />}</> : <><img class="cst-i" src={s.photo} alt="" loading="lazy" /><Live s={['paper', book]} /></>}</div>
         </article>
-      ))}
+      ))}</div>
       <p class="more"><a class="tl-a" href="/ergebnisse">Alle Kunden ansehen</a></p>
     </div>
   </section>
@@ -117,7 +136,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <h2 class="d2" id="h-l">Was wir für Sie bauen</h2>
       <div class="svx-g">
         <ul>{services.map(([n, p, u]) => <li><a href={u}><b>{n}</b><span>{p}</span></a></li>)}</ul>
-        <div class="svx-p" aria-hidden="true">{services.map(([, , u], i) => { const f = u.split('/').pop(); const m = `/m/svc-${f === 'lead-radare' ? 'lead-radare-berlin' : f}.webp`; return <img src={i ? undefined : m} data-src={i ? m : undefined} alt="" loading="lazy" class={i ? undefined : 'is-on'} />; })}</div>
+        <div class="svx-p" aria-hidden="true">{services.map(([, , u], i) => { const m = `/m/shot-${svcShot[u.split('/').pop()]}.webp`; return <img src={i ? undefined : m} data-src={i ? m : undefined} alt="" loading="lazy" class={i ? undefined : 'is-on'} />; })}</div>
       </div>
     </div>
   </section>
@@ -132,12 +151,16 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   </section>
 
   <Faq faq={faq} />
-  <Cta check={false} />
-  <script is:inline src="/js/demo.js" defer></script>
+  <section class="fin" aria-labelledby="h-ct"><div class="wx">
+    <h2 id="h-ct"><span data-firm>Ihr Betrieb</span> ist der Nächste</h2>
+    <p>In 30 Minuten klären wir, welches Programm Ihnen am meisten bringt, und danach kennen Sie den Festpreis.</p>
+    <p class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="https://wa.me/4915783923929">Per WhatsApp schreiben</a></p>
+  </div></section>
+  <script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script>
   <script is:inline>
     (function () {
       var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var h = document.querySelector('[data-vh]');
+      var h = document.querySelector('[data-vh]'), hd = document.querySelector('.hd'), past = function () { hd.classList.toggle('is-past', scrollY > h.offsetHeight - 100); }; addEventListener('scroll', past, { passive: true }); past();
       if (h) {
         var pics = h.querySelectorAll('.vh-p'), tx = h.querySelectorAll('.vh-l p'), tb = h.querySelectorAll('.vh-t button'), k = 0, tm;
         var on = function (l, n) { [].forEach.call(l, function (e, i) { e.classList.toggle('is-on', i === n); }); };
@@ -147,8 +170,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { var u = e.getAttribute('data-bg'); e.style.setProperty('--d', 'url(/m/' + u + '.webp)'); e.style.setProperty('--p', 'url(/m/' + u + '-phone.webp)'); }); });
         play();
       }
-      var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('[data-c]'), m = 0;
-      [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; x.classList.toggle('is-now', i === m); x.classList.toggle('go', i === m); }); }); });
     })();
   </script>
 </Base>

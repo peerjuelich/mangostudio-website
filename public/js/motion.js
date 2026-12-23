@@ -20,7 +20,7 @@
   // The visitor's trade and company name, kept for this visit only, so every scene speaks about their own business.
   var keep = function (k, v) { try { if (v === undefined) return sessionStorage.getItem('mango-' + k) || ''; sessionStorage.setItem('mango-' + k, v); } catch (e) {} return v || ''; };
   window.mangoTrade = function () { return keep('trade'); };
-  var mine = function () { var t = keep('trade'), f = keep('firm'); all('[data-firm]').forEach(function (e) { e.textContent = f || 'Ihr Unternehmen'; }); all('[data-for]').forEach(function (e) { e.textContent = t ? 'Für ' + t.replace(/^ein(en|e)?/, 'Ihr$1') + '. ' : ''; }); };
+  var mine = function () { var t = keep('trade'), f = keep('firm'); if (f) all('[data-firm]').forEach(function (e) { e.textContent = f; }); all('[data-for]').forEach(function (e) { e.textContent = t ? 'Für ' + t.replace(/^ein(en|e)?/, 'Ihr$1') + '. ' : ''; }); };
   all('[data-kx]').forEach(function (x) {
     var sel = x.querySelector('select'), name = x.querySelector('[data-tr-n]'), p = x.querySelector('.kx-p'), im = all('img[data-src], .kx-p > img', x).filter(function (i) { return i.parentNode === p; }), g = all('.kx-g', x), first = all('.kx-s', p), tpl = all('template[data-tpl]', x), k = 0, on = false, tm;
     var go = function (n) { var sc = all('.kx-s', p), bt = g[gi()]; k = n % sc.length; clearTimeout(tm); x.classList.remove('is-play');

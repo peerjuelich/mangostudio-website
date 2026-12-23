@@ -56,7 +56,7 @@ export const minis = {
   'Produktdaten an einem Ort': L('Espresso Huila, 1 kg', ['Ihr Shop', 'aktuell'], ['Google Shopping', 'aktuell'], ['Marktplatz', 'aktuell']),
   'Sichtbar in Google und ChatGPT': S('', 'Ihr Unternehmen', 'ihre-firma.de'),
   'Google Ads und Shopping': S('kaffeebohnen siebträger', 'Kaffeebohnen für Siebträger', 'Gesponsert', 1),
-  'Dashboard für Ihre Zahlen': ['chart', 'Diese Woche', 'besser als letzte Woche'],
+  'Dashboard für Ihre Zahlen': L('Heute auf einen Blick', ['Neue Anfragen', '6'], ['Offene Rechnungen', '2'], ['Bewertungen', '1 neu']),
   'Website, die Eigentümer überzeugt': ['web', 'Ihr Haus in guten Händen', 'br-immobilienmakler'],
   'Seiten für jeden Stadtteil': S('makler hamburg eppendorf', 'Immobilien in Eppendorf: Preise und Lage', 'ihr-büro.de'),
   'KI-Rezeption': C(['b', 'Ich überlege, mein Haus zu verkaufen.'], ['a', 'Gern. Passt Ihnen Dienstag um 16 Uhr für eine Bewertung?']),

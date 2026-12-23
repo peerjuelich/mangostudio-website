@@ -4,6 +4,7 @@ import services from '../../content/services.json';
 import { stories } from '../data/stories.js';
 import { industries } from '../data/nav.js';
 import { landing } from '../data/landing.js';
+import { demoPages } from '../data/demo-pages.js';
 
 export function GET() {
   const base = 'https://mangostudio.ai';
@@ -13,6 +14,7 @@ export function GET() {
   L.push('## Start', `- [Startseite](${base}/): was wir bauen, für welche Branchen und für welche Kunden`, `- [Kostenloser Check](${base}/kostenloser-check): Wen empfiehlt ChatGPT statt Ihnen? Ergebnis kostenlos per WhatsApp`, `- [Preise](${base}/preise): Einstiegspreise der häufigsten Leistungen`, `- [Häufige Fragen](${base}/fragen)`, '');
   L.push('## Leistungen', `- [Alle Leistungen](${base}/leistungen)`, ...services.map((s) => `- [${s.name}](${base}/leistungen/${s.slug}): ${s.lead}`), '');
   L.push('## Branchen', ...industries.map(([n, d, u]) => `- [${n}](${base}${u}): ${d}`), '');
+  L.push('## Demos zum Ausprobieren', `- [Alle Demos](${base}/demos)`, ...demoPages.map((d) => `- [${d.n}](${base}/demos/${d.s}): ${d.a}`), '');
   L.push('## Einzelne Themen und Regionen', ...landing.map((l) => `- [${l.city ? 'Webdesign und SEO in ' + l.city : l.c}](${base}/${l.s}): ${l.d}`), '');
   L.push('## Kundenergebnisse', `- [Kundenergebnisse](${base}/ergebnisse)`, ...stories.map((s) => `- [${s.client}](${base}/ergebnisse/${s.slug}): ${s.h}`), '');
   L.push('## Insights', ...getArticles().map((a) => `- [${a.name}](${base}/wissen/${a.slug}): ${a.answer || ''}`.trim()), '');

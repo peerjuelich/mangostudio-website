@@ -65,3 +65,10 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - Names, prices and companies in the demos are examples and never a client's data. Prices say so on screen.
 - With reduced motion every demo shows its finished state.
 - "Wenn Kunden ChatGPT fragen": four switches rewrite the answer. No grey bars standing in for content, anywhere.
+
+## The 3D town and the 13 demos (23 December 2026)
+- `src/scripts/town.js` draws the paper town of the Auftrags-Radar with three.js, loaded only when it is near the screen. `src/components/Radar.astro` holds it.
+- Demos live in `Demo.astro` + `demo.js` (first six) and `DemoMore.astro` + `demo-more.js` (the newer ones). All people, firms and prices in them are invented examples, never client or lead names.
+- Each demo has its own page under `/demos/<slug>`, written in `src/data/demo-pages.js` with title, description, question with a direct answer, steps, scope, price and FAQ. A new demo needs an entry there, a tab on the homepage if it fits, and a picture `public/m/shot-<key>.webp`.
+- The visitor's company name goes into every element with `data-firm`; any input with `data-firm-in` sets it. It stays in the browser tab only.
+- Every H1 on a trade page names the trade and the service people search for.

@@ -12,6 +12,7 @@
     "@fontsource-variable/geist": "^5.1.0",
     "@fontsource-variable/geist-mono": "^5.1.0",
     "@fontsource/instrument-serif": "^5.1.0",
-    "astro": "^5.1.1"
+    "astro": "^5.1.1",
+    "three": "^0.170.0"
   }
 }

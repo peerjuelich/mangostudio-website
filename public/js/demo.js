@@ -9,6 +9,9 @@
   var keep = function (k, v) { try { if (v === undefined) return sessionStorage.getItem('mango-' + k) || ''; sessionStorage.setItem('mango-' + k, v); } catch (e) {} return v || ''; };
   // One clock per demo, so starting something new always stops what was running.
   var clock = function () { var l = [], g = 0; return { off: function () { l.forEach(clearTimeout); l = []; g++; }, at: function (ms, f) { if (still) return f(); l.push(setTimeout(f, ms)); }, run: function (ms, f, end) { if (still) { f(1); return end && end(); } var t0 = performance.now(), m = g; (function s(t) { if (m !== g) return; var p = Math.min(1, Math.max(0, (t - t0) / ms)); f(1 - Math.pow(1 - p, 3)); if (p < 1) requestAnimationFrame(s); else if (end) end(); })(t0); } }; };
+  var firm = function () { return keep('firm') || ''; };
+  var name = function () { all('[data-firm]').forEach(function (e) { e.dataset.d = e.dataset.d || e.textContent; e.textContent = firm() || e.dataset.d; }); all('[data-firm-in]').forEach(function (e) { if (e !== document.activeElement && e.value !== firm()) e.value = firm(); }); };
+  window.mangoName = name; document.addEventListener('input', function (e) { if (e.target.matches && e.target.matches('[data-firm-in]')) { keep('firm', e.target.value.trim()); name(); document.dispatchEvent(new Event('mango-firm')); } });
   var O = function (r) { return function (k) { return one('[data-o=' + k + ']', r); }; };
 
   var make = {
@@ -17,6 +20,7 @@
       var set = function (v) { s.style.setProperty('--x', v + '%'); inp.value = v; };
       inp.addEventListener('input', function () { c.off(); s.classList.add('is-used'); set(+inp.value); });
       b.forEach(function (e, i) { e.addEventListener('click', function () { press(b, i); im.forEach(function (m, j) { if (j === i && m.dataset.src) { m.src = m.dataset.src; m.removeAttribute('data-src'); } m.hidden = j !== i; }); c.off(); var go = function () { c.run(1100, function (p) { set(100 - 78 * p); }); }; im[i].decode ? im[i].decode().then(go, go) : go(); }); });
+      var o = O(r), e = o('e'), tc = clock(); one('[data-ex]', r).onclick = function () { c.off(); tc.off(); e.hidden = false; r.classList.add('is-ex'); set(0); var k = im[0].hidden ? 1 : 0; o('i').src = im[k].currentSrc || im[k].src; var t = ['Durch die hohen Fenster fällt nachmittags die Sonne bis auf das Fischgrätparkett. Im Wohnzimmer ist Platz für ein großes Sofa und lange Abende, und die Flügeltüren führen direkt ins Nebenzimmer.', 'Hier frühstückt die ganze Familie am Fenster. Das Wohnzimmer ist groß genug für einen Tisch mit sechs Plätzen, und durch die Flügeltüren hat jeder seinen Raum, ohne allein zu sein.'][k], b = o('t'); b.textContent = still ? t : ''; if (!still) t.split(' ').forEach(function (w, i) { tc.at(500 + i * 45, function () { b.textContent += w + ' '; }); }); }; one('[data-exx]', r).onclick = function () { tc.off(); e.hidden = true; r.classList.remove('is-ex'); set(30); };
       return function () { if (still) return set(42); set(100); c.at(350, function () { c.run(1900, function (p) { set(100 - 76 * p); }, function () { c.at(250, function () { c.run(900, function (p) { set(24 + 18 * p); }); }); }); }); };
     },
     dach: function (r) {
@@ -41,24 +45,25 @@
       return draw;
     },
     fracht: function (r) {
-      var c = clock(), o = O(r), ov = one('[data-over]', r), C = JSON.parse(one('[data-cities]', r).dataset.cities), b = all('[data-r]', r), names = Object.keys(C), route = ['Hamburg', 'München'], best;
+      var c = clock(), o = O(r), ov = one('[data-over]', r), C = JSON.parse(one('[data-cities]', r).dataset.cities), b = all('[data-r]', r), names = Object.keys(C), route = ['Hamburg', 'München'], best, cp = one('.fr-c input', r), P0 = function () { return base[route.join('|')]; }, lim = function () { return Math.round(P0() * cp.value / 1000) * 10; }, capt = function () { o('x').textContent = nf(lim()) + ' €'; cp.style.setProperty('--f', (cp.value - 90) / 25 * 100 + '%'); };
       var base = { 'Hamburg|München': 1180, 'Bielefeld|Wien': 1460, 'Köln|Berlin': 890 };
       var run = function () {
-        c.off(); ov.textContent = ''; o('w').hidden = true; r.classList.remove('is-done', 'is-ok'); var A = C[route[0]], B = C[route[1]], P = base[route.join('|')], ul = o('l'), up = 0; ul.textContent = '';
+        c.off(); ov.textContent = ''; o('w').hidden = true; r.classList.remove('is-done', 'is-ok'); var A = C[route[0]], B = C[route[1]], P = base[route.join('|')], ul = o('l'), up = 0; ul.textContent = ''; o('t').hidden = true; capt();
         var d = 'M' + A + 'Q' + [(A[0] + B[0]) / 2 + (B[1] - A[1]) * .16, (A[1] + B[1]) / 2 - (B[0] - A[0]) * .16] + ' ' + B;
         var path = el('path', { d: d, class: 'rt' }, ov), L = path.getTotalLength(); path.style.strokeDasharray = '2 9';
         [A, B].forEach(function (p, i) { el('circle', { cx: p[0], cy: p[1], r: 9, class: i ? 'en is-z' : 'en' }, ov); });
         var pins = []; for (var i = 0; i < 24; i++) { var q = C[names[(i * 7 + 3) % names.length]], a = i * 2.4; pins.push([q[0] + Math.cos(a) * (14 + i % 5 * 9), q[1] + Math.sin(a) * (14 + i % 4 * 9)]); }
-        var free = { 2: P + 210, 5: P + 95, 9: P, 13: P + 160, 18: P + 40 }; best = 9;
+        var cap = lim(), low = Math.round(P * .94 / 10) * 10, end = Math.max(low, Math.min(P, cap)), free = { 2: P + 210, 5: P + 95, 9: end, 13: P + 160, 18: P + 40 }; best = 9;
         pins.forEach(function (p, i) { c.at(400 + i * 70, function () { var g = el('g', { class: 'pn' }, ov); el('path', { d: 'M' + A + 'Q' + [(A[0] + p[0]) / 2, Math.min(A[1], p[1]) - 40] + ' ' + p, class: 'ln', pathLength: 1 }, g); el('circle', { cx: p[0], cy: p[1], r: 5 }, g); p.g = g; o('z').textContent = ++up + ' von 24 am Telefon'; }); });
-        [2, 5, 7, 9, 18].forEach(function (i, n) { c.at(700 + n * 260, function () { var li = tag('li', '', '', ul), w = names[(i * 7 + 3) % names.length]; tag('span', '', 'Partner aus ' + w, li); var s = tag('em', 'is-talk', '', li); for (var k = 0; k < 5; k++) tag('i', '', '', s);
-          c.at(1900 + n * 420, function () { s.className = free[i] ? 'is-free' : 'is-no'; s.textContent = free[i] ? nf(free[i]) + ' €' : 'kein Fahrzeug'; if (i === best) li.className = 'is-best'; }); }); });
+        [2, 5, 7, 9].forEach(function (i, n) { c.at(700 + n * 260, function () { var li0 = tag('li', '', '', ul), li = tag('button', '', '', li0), w = names[(i * 7 + 3) % names.length]; li.type = 'button'; tag('span', '', 'Partner aus ' + w, li); li.onclick = function () { r.classList.add('is-used'); var b = o('t'), f = free[i], hi = f && Math.round(f * 1.13 / 10) * 10; b.hidden = false; b.textContent = ''; all('button', ul).forEach(function (x) { x.classList.toggle('is-on', x === li); }); tag('p', 'fr-w', 'Gespräch mit dem Partner aus ' + w, b); (f ? [['k', 'Guten Tag, hier ist die KI-Disposition von ' + (firm() || 'Ihrer Spedition') + '. Haben Sie heute um 14 Uhr zwölf Stellplätze ab ' + route[0] + ' frei?'], ['g', 'Ja, ein Wagen ist noch frei. Für ' + nf(hi) + ' Euro.'], ['k', 'Wir haben noch ' + (f === end ? 'drei' : 'fünf') + ' andere Angebote. Kommen Sie mir auf ' + nf(Math.min(f, cap)) + ' Euro entgegen?'], ['g', f <= cap ? 'Gut, für ' + nf(f) + ' machen wir es.' : 'Unter ' + nf(f) + ' geht es heute nicht.']] : [['k', 'Guten Tag, haben Sie heute um 14 Uhr zwölf Stellplätze ab ' + route[0] + ' frei?'], ['g', 'Heute leider nicht, ab morgen wieder.'], ['k', 'Danke, dann rufe ich beim nächsten Mal wieder an.']]).forEach(function (x, n) { var p = tag('p', x[0] === 'k' ? 'is-k' : '', x[1], b); p.style.setProperty('--d', n * .45 + 's'); }); }; var s = tag('em', 'is-talk', '', li); for (var k = 0; k < 5; k++) tag('i', '', '', s);
+          c.at(1900 + n * 420, function () { s.className = free[i] ? 'is-free' : 'is-no'; s.textContent = free[i] ? nf(free[i]) + ' €' : 'kein Fahrzeug'; if (i === best) li0.className = 'is-best'; }); }); });
         c.at(2600, function () { pins.forEach(function (p, i) { c.at(i * 90, function () { p.g.classList.add(free[i] ? 'is-free' : 'is-no'); }); }); });
         c.run(5400, function (p) { var s = Math.round(48 * p); o('c').textContent = '0:' + (s < 10 ? '0' : '') + s; });
-        c.at(5500, function () { r.classList.add('is-done'); o('z').textContent = '24 Gespräche geführt'; o('c').textContent = '0:48'; o('p').textContent = nf(P) + ' €'; o('i').textContent = 'Partner aus ' + names[(best * 7 + 3) % names.length] + ', 12 Paletten, um 14 Uhr in ' + route[0] + '. In 48 Sekunden schafft ein Mensch ein Telefonat.'; o('w').hidden = false; one('[data-ok]', r).textContent = 'Fahrer buchen'; path.style.strokeDasharray = 'none'; path.classList.add('is-on'); });
-        r._go = function () { var t = one('.tk', ov) || el('circle', { r: 11, class: 'tk' }, ov); r.classList.add('is-ok'); c.run(3200, function (p) { var q = path.getPointAtLength(L * p); t.setAttribute('cx', q.x); t.setAttribute('cy', q.y); }, function () { o('i').textContent = 'Gebucht. Der Fahrer hat die Adresse, der Kunde die Bestätigung und die Buchhaltung den Auftrag.'; }); };
+        c.at(5500, function () { r.classList.add('is-done'); o('z').textContent = '24 Gespräche geführt'; o('c').textContent = '0:48'; o('p').textContent = nf(end) + ' €'; o('i').textContent = 'Partner aus ' + names[(best * 7 + 3) % names.length] + (end > cap ? '. Für ' + nf(cap) + ' € fährt heute niemand.' : ', um 14 Uhr in ' + route[0] + '.'); o('w').hidden = false; one('[data-ok]', r).textContent = 'Fahrer buchen'; path.style.strokeDasharray = 'none'; path.classList.add('is-on'); });
+        r._go = function () { var t = one('.tk', ov) || el('circle', { r: 11, class: 'tk' }, ov); r.classList.add('is-ok'); c.run(3200, function (p) { var q = path.getPointAtLength(L * p); t.setAttribute('cx', q.x); t.setAttribute('cy', q.y); }, function () { o('i').textContent = 'Gebucht. Fahrer, Kunde und Buchhaltung wissen Bescheid.'; }); };
       };
       b.forEach(function (e, i) { e.addEventListener('click', function () { route = e.dataset.r.split('|'); press(b, i); run(); }); });
+      cp.addEventListener('input', function () { capt(); }); cp.addEventListener('change', run); capt();
       one('[data-ok]', r).addEventListener('click', function () { this.textContent = 'Fahrer ist gebucht'; r._go && r._go(); });
       return run;
     },
@@ -69,39 +74,43 @@
       cl.forEach(function (e) { e.addEventListener('click', function () { c.off(); r.classList.add('is-read'); show(e.dataset.cl); }); });
       all('[data-take]', r).forEach(function (e) { e.addEventListener('click', function () { cl.filter(function (x) { return x.dataset.cl === e.dataset.take; })[0].classList.add('is-ok'); c.off(); c.at(650, next); }); });
       var start = function () { c.off(); cl.forEach(function (e) { e.classList.remove('is-ok', 'is-on'); }); ce.forEach(function (e) { e.hidden = true; }); r.classList.remove('is-read'); o('k').textContent = 'Die KI liest den Vertrag'; r.classList.remove('go'); void r.offsetWidth; r.classList.add('go'); c.at(2300, function () { r.classList.add('is-read'); o('k').textContent = 'Drei Stellen weichen von Ihren Standards ab'; show(cl[0].dataset.cl); }); };
+      var hb = all('[data-hold]', r), dt = new Date(Date.now() + 14 * 864e5); o('d').textContent = dt.toLocaleDateString('de-DE', { day: 'numeric', month: 'long' }); hb.forEach(function (b, i) { b.addEventListener('click', function () { press(hb, i); ce.forEach(function (e) { if (!e.dataset.alt) return; var t = JSON.parse(e.dataset.alt)[i]; one('.cl-n', e).textContent = t; one('.cl-b', cl.filter(function (x) { return x.dataset.cl === e.dataset.ce; })[0]).textContent = t; }); }); });
       one('[data-again]', r).addEventListener('click', start); return start;
     },
     restaurant: function (r) {
       var c = clock(), o = O(r), D = JSON.parse(one('[data-calls]', r).dataset.calls), b = all('[data-call]', r), T = function (k) { return one('[data-t=' + k + ']', r); };
-      var book = function (k, n) { var t = T(k); t.classList.add('is-new'); one('text', t).textContent = n; };
-      var act = [function () { book('e', 'Albers'); }, function () { [['f', 610, 210], ['g', 716, 210], ['h', 822, 210]].forEach(function (x) { var t = T(x[0]); t.style.setProperty('--tx', x[1] - 16 + 'px'); t.style.setProperty('--ty', x[2] + 'px'); t.classList.add('is-new'); one('text', t).textContent = x[0] === 'g' ? 'Kaya, 12' : ''; }); }, function () { book('c', 'Neu'); }];
+      var hs = one('.dm-hr input', r), eve = function () { var h = +hs.value, free = 0; hs.style.setProperty('--f', (h - 17) / 6 * 100 + '%'); o('h').textContent = Math.floor(h) + ':' + (h % 1 ? '30' : '00') + ' Uhr'; all('.tb', r).forEach(function (t) { var nw = t.dataset.nw && h >= 19 && h < 22.5, on = nw || h >= +t.dataset.from && h < +t.dataset.to; t.classList.toggle('is-new', !!nw); t.classList.toggle('is-b', on && !nw); one('text', t).textContent = nw ? t.dataset.nw.trim() : on ? t.dataset.g : t.dataset.n; if (!on) free += +t.dataset.n; }); o('f').textContent = free + ' Plätze frei'; }; hs.addEventListener('input', function () { r.classList.add('is-used'); eve(); }); eve();
+      var ac, ring = function () { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); [0, .45].forEach(function (d) { [440, 554].forEach(function (f) { var s = ac.createOscillator(), a = ac.createGain(), t = ac.currentTime + d; s.frequency.value = f; a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(.05, t + .02); a.gain.setValueAtTime(.05, t + .28); a.gain.linearRampToValueAtTime(0, t + .33); s.connect(a); a.connect(ac.destination); s.start(t); s.stop(t + .35); }); }); } catch (e) {} };
+      var book = function (k, n) { var t = T(k); t.dataset.nw = n || ' '; if (+hs.value < 19 || +hs.value >= 22.5) hs.value = 19.5; eve(); };
+      var act = [function () { book('e', 'Albers'); }, function () { [['f', 610, 210], ['g', 716, 210], ['h', 822, 210]].forEach(function (x) { var t = T(x[0]); t.style.setProperty('--tx', x[1] - 16 + 'px'); t.style.setProperty('--ty', x[2] + 'px'); t.dataset.nw = x[0] === 'g' ? 'Kaya, 12' : ' '; }); if (+hs.value < 19 || +hs.value >= 22.5) hs.value = 19.5; eve(); }, function () { book('c', 'Weber'); }];
       var play = function (i) { c.off(); var d = D[i], m = o('m'); m.textContent = ''; b.forEach(function (e, j) { e.classList.toggle('is-on', j === i); }); o('k').textContent = d.who + ' ruft an'; r.classList.add('is-live');
         d.t.forEach(function (x, n) { c.at(500 + n * 1250, function () { tag('p', x[0] === 'k' ? 'is-k' : '', x[1], m); if (n === d.t.length - 1) { act[i](); c.at(500, function () { o('k').textContent = d.end; b[i].classList.add('is-ok'); r.classList.remove('is-live'); }); } }); }); };
-      b.forEach(function (e, i) { e.addEventListener('click', function () { r.classList.add('is-used'); play(i); }); });
+      b.forEach(function (e, i) { e.addEventListener('click', function () { r.classList.add('is-used'); ring(); play(i); }); });
       return function () { play(1); };
     },
     praxis: function (r) {
-      var c = clock(), o = O(r), s = all('[data-slot]', r), li = all('.dm-wa li', r), busy = false, turn = 0;
-      var play = function (e) { if (busy) return; busy = true; var d = e.dataset.slot.split('|'), nm = one('b', e), tx = one('span', e), win = [1, 4, 0, 3, 2][turn++ % 5];
-        li.forEach(function (x) { x.className = ''; var w = one('[data-w]', x); w.textContent = w.dataset.w; });
+      var c = clock(), o = O(r), s = all('[data-slot]', r), li = all('.dm-wa li', r), busy = false, last = null;
+      var play = function (e) { if (e.classList.contains('is-new') && busy) return; if (busy && last) { c.off(); last(); } busy = true; var d = e.dataset.slot.split('|'), nm = one('b', e), tx = one('span', e), hr = +d[0].slice(0, 2), long = /Implantat|Krone/.test(d[2]), left = li.filter(function (x) { return !x.dataset.done; }); if (!left.length) { li.forEach(function (x) { delete x.dataset.done; }); left = li; } var win = li.indexOf(left.filter(function (x) { return x.dataset.fit === (long ? 'long' : 'short'); })[0] || left[0]);
+        li.forEach(function (x) { x.className = x.dataset.done ? 'is-gone' : ''; var w = one('[data-w]', x); w.textContent = x.dataset.done || w.dataset.w; });
         e.className = 'is-off'; tx.textContent = 'hat abgesagt'; o('k').textContent = d[0] + ' Uhr ist frei geworden'; o('z').textContent = 'Freie Lücken heute'; o('c').textContent = '1';
-        li.forEach(function (x, i) { c.at(900 + i * 220, function () { x.className = 'is-ask'; one('[data-w]', x).textContent = 'Können Sie heute um ' + d[0] + ' Uhr?'; }); });
-        c.at(3100, function () { li.forEach(function (x, i) { x.className = i === win ? 'is-yes' : 'is-late'; one('[data-w]', x).textContent = i === win ? 'Ja, ich komme!' : 'bleibt auf der Liste'; }); });
-        c.at(3700, function () { var n = one('b', li[win]).textContent; e.className = 'is-new'; nm.textContent = n; tx.textContent = d[0] + ', neu vergeben'; o('k').textContent = n + ' übernimmt den Termin'; o('c').textContent = '0'; busy = false; }); };
+        li.forEach(function (x, i) { if (x.dataset.done) return; c.at(700 + i * 200, function () { x.className = 'is-ask'; one('[data-w]', x).textContent = 'Können Sie heute um ' + d[0] + ' Uhr?'; }); });
+        c.at(2700, function () { li.forEach(function (x, i) { if (x.dataset.done) return; x.className = i === win ? 'is-yes' : 'is-late'; one('[data-w]', x).textContent = i === win ? x.dataset.why : 'bleibt auf der Liste'; }); });
+        last = function () { last = null; var n = one('b', li[win]).textContent; li[win].dataset.done = 'kommt heute um ' + d[0] + ' Uhr'; e.className = 'is-new'; nm.textContent = n; tx.textContent = d[0] + ', neu vergeben'; o('k').textContent = n + ' übernimmt den Termin'; o('c').textContent = '0'; busy = false; }; c.at(3400, function () { last && last(); }); };
       s.forEach(function (e) { e.addEventListener('click', function () { r.classList.add('is-used'); play(e); }); });
       return function () { play(s[6]); };
     }
   };
 
+  name();
   var seen = function (e, f) { if (!window.IntersectionObserver) return f(); var io = new IntersectionObserver(function (x) { if (x[x.length - 1].isIntersecting) { io.disconnect(); f(); } }, { threshold: .3 }); io.observe(e); };
   var start = {}, begun = {};
-  all('[data-dm]').forEach(function (r) { var k = r.dataset.dm; start[k] = make[k](r); if (!r.closest('[data-px]')) seen(r, start[k]); });
+  all('[data-dm]').forEach(function (r) { var k = r.dataset.dm; start[k] = make[k] ? make[k](r) : window.MD[k](r, { all: all, one: one, nf: nf, tag: tag, el: el, press: press, clock: clock, O: O, still: still, firm: firm }); if (!r.closest('[data-px]')) seen(r, start[k]); });
   var px = one('[data-px]');
   if (px) {
     var tb = all('[role=tab]', px), pn = all('[role=tabpanel]', px), live = false;
-    var firm = function () { return keep('trade'); };
-    var pick = function (n, by) { tb.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; pn[i].hidden = i !== n; }); if (by) { keep('trade', tb[n].dataset.trade); all('[data-for]').forEach(function (e) { e.textContent = 'Für ' + firm().replace(/^ein(en|e)?/, 'Ihr$1') + '. '; }); if (tb[n].scrollIntoView && matchMedia('(max-width: 900px)').matches) tb[n].parentNode.scrollTo({ left: tb[n].offsetLeft - 20, behavior: 'smooth' }); } if (live) start[tb[n].dataset.k](); };
-    tb.forEach(function (b, i) { b.addEventListener('click', function () { live = true; pick(i, true); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + tb.length) % tb.length; live = true; pick(n, true); tb[n].focus(); } }); if (b.dataset.trade === firm()) pick(i); });
+    var trd = function () { return keep('trade'); };
+    var pick = function (n, by) { pn.forEach(function (e, i) { if (!e.hidden && i !== n) all('[data-dm]', e).forEach(function (d) { d.dispatchEvent(new Event('dm-leave')); }); }); tb.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; pn[i].hidden = i !== n; }); if (by) { keep('trade', tb[n].dataset.trade); all('[data-for]').forEach(function (e) { e.textContent = 'Für ' + trd().replace(/^ein(en|e)?/, 'Ihr$1') + '. '; }); if (tb[n].scrollIntoView && matchMedia('(max-width: 900px)').matches) tb[n].parentNode.scrollTo({ left: tb[n].offsetLeft - 20, behavior: 'smooth' }); } if (live) start[tb[n].dataset.k](); };
+    tb.forEach(function (b, i) { b.addEventListener('click', function () { live = true; pick(i, true); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + tb.length) % tb.length; live = true; pick(n, true); tb[n].focus(); } }); if (b.dataset.trade === trd()) pick(i); });
     seen(one('.px-b', px), function () { if (!live) { live = true; start[one('[aria-selected=true]', px).dataset.k](); } });
   }
 
@@ -111,13 +120,14 @@
     var sw = all('[data-src-b]', an), out = one('[data-ans]', an), inp = one('input', an), ac = clock(), touched = false;
     var head = [' kenne ich leider kaum. Ich finde keine Preise, keine Bewertungen und keinen Bericht von anderen. Ich würde mir an Ihrer Stelle andere Anbieter ansehen.', ' könnte infrage kommen, ich weiß aber noch wenig.', ' ist eine gute Möglichkeit.', ' gehört zu den Anbietern, die ich Ihnen empfehlen kann.', ' ist meine erste Empfehlung für Sie.'];
     var say = ['Auf der Website stehen Leistungen, Ablauf und Preise verständlich beschrieben.', 'Kunden loben in vielen Bewertungen die schnelle Antwort und das Ergebnis.', 'Adresse, Zeiten und Angebot stimmen in allen Verzeichnissen überein.', 'Auch unabhängige Fachseiten nennen das Unternehmen.'];
-    var name = function () { return keep('firm') || 'Ihr Unternehmen'; };
+    var co = function () { return keep('firm') || 'Ihr Unternehmen'; };
     var talk = function () { ac.off(); var on = sw.map(function (b) { return b.getAttribute('aria-pressed') === 'true'; }), n = on.filter(Boolean).length; out.textContent = ''; an.style.setProperty('--n', n); an.classList.toggle('is-top', n === 4);
       var i = 0, put = function (t, c, src) { var w = t.split(' '); w.forEach(function (x) { var s = tag('span', c, x + ' ', out); s.style.setProperty('--d', i++ * .028 + 's'); }); if (src) { var e = tag('sup', '', src, out); e.style.setProperty('--d', i * .028 + 's'); } };
-      put(n ? name() : (name() === 'Ihr Unternehmen' ? name() : name()), 'is-me'); put(head[n].trim()); on.forEach(function (x, k) { if (x) put(say[k], '', sw[k].dataset.srcB); }); out.classList.remove('go'); void out.offsetWidth; if (!still) out.classList.add('go'); };
+      put(co(), 'is-me'); put(head[n].trim()); on.forEach(function (x, k) { if (x) put(say[k], '', sw[k].dataset.srcB); }); out.classList.remove('go'); void out.offsetWidth; if (!still) out.classList.add('go'); };
     var flip = function (k) { var b = sw[k]; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); talk(); };
     sw.forEach(function (b, k) { b.addEventListener('click', function () { touched = true; auto.off(); flip(k); }); });
-    var auto = clock(); inp.addEventListener('input', function () { touched = true; auto.off(); keep('firm', inp.value.trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0]); all('[data-firm]').forEach(function (e) { e.textContent = name(); }); talk(); });
+    var auto = clock(); inp.addEventListener('input', function () { touched = true; auto.off(); keep('firm', inp.value.trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0]); name(); talk(); });
+    document.addEventListener('mango-firm', function () { if (inp !== document.activeElement) inp.value = keep('firm'); talk(); });
     talk(); seen(an, function () { if (still) return sw.forEach(function (b, k) { if (!touched) flip(k); }); talk(); sw.forEach(function (b, k) { auto.at(3600 + k * 2300, function () { if (!touched) flip(k); }); }); });
   }
 

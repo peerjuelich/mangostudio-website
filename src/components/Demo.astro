@@ -2,6 +2,7 @@
 // One working demo. Behaviour: public/js/demo.js. Content: src/data/demos.js. Readable and complete without motion.
 import { roofs, contract, tables, calls, day, waiting } from '../data/demos.js';
 import map from '../data/map.json';
+import DemoMore from './DemoMore.astro';
 const { k, tip, link } = Astro.props;
 const pts = (a) => a.map((p) => p.join(',')).join(' ');
 const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + p[1] / 8], [0, 0]);
@@ -14,6 +15,8 @@ const cities = Object.entries(map.cities);
   <div class="dm-a"><img src="/m/demo-altbau-warm.webp" alt="Dasselbe Zimmer, digital mit Sofa, Teppich und Bild eingerichtet" width="1536" height="1024" loading="lazy" /><img data-src="/m/demo-altbau-nord.webp" alt="Dasselbe Zimmer, digital mit Esstisch und Papierleuchte eingerichtet" width="1536" height="1024" hidden /></div>
   <input type="range" min="0" max="100" step="0.5" value="42" aria-label="Zwischen leerem und eingerichtetem Raum wechseln" />
   <i class="dm-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" /></svg></i>
+  <button class="b dm-xb" type="button" data-ex>Exposé erstellen</button>
+  <div class="dm-c ex" data-o="e" hidden><button type="button" class="twn-x" data-exx aria-label="Exposé schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button><div class="ex-i"><img alt="" data-o="i" /><b data-firm>Ihr Maklerbüro</b></div><p class="dm-n">Altbau mit Stuck und Abendsonne</p><p class="ex-t" data-o="t"></p><ul><li><b>4</b>Zimmer</li><li><b>112 m²</b>Wohnfläche</li><li><b>1904</b>Baujahr</li></ul><p class="ex-k"><b>7 vorgemerkte Käufer</b> suchen genau das. Die Einladungen zur Besichtigung sind vorbereitet.</p></div>
   <span class="dm-tg is-l">Foto vom Handy</span><span class="dm-tg is-r">Digital eingerichtet</span>
   <div class="dm-sg" role="group" aria-label="Einrichtungsstil"><button type="button" class="is-on" aria-pressed="true">Warm und ruhig</button><button type="button" aria-pressed="false">Hell und nordisch</button></div>
 </div>}
@@ -42,11 +45,12 @@ const cities = Object.entries(map.cities);
   </svg>
   <div class="dm-c dm-l">
     <div class="dm-sg is-in" role="group" aria-label="Strecke">{[['Hamburg', 'München'], ['Bielefeld', 'Wien'], ['Köln', 'Berlin']].map((r, i) => <button type="button" data-r={r.join('|')} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{r[0]} nach {r[1]}</button>)}</div>
-    <p class="dm-k" data-o="h">12 Paletten, Abholung heute um 14 Uhr</p>
+    <label class="fr-c"><span>Ihr Höchstpreis <b data-o="x">1.180 €</b></span><input type="range" min="90" max="115" value="100" aria-label="Höchstpreis" /></label>
     <ul data-o="l"></ul>
     <p class="dm-t"><span data-o="z">0 von 24 am Telefon</span><b data-o="c">0:00</b></p>
     <div class="dm-w" data-o="w" hidden><p class="dm-k">Bestes Angebot</p><p class="dm-n" data-o="p"></p><p class="dm-f" data-o="i"></p><button class="b b-ember" type="button" data-ok>Fahrer buchen</button></div>
   </div>
+  <div class="fr-t" data-o="t" hidden></div>
 </div>}
 
 {k === 'kanzlei' && <div class="dm-s">
@@ -56,8 +60,9 @@ const cities = Object.entries(map.cities);
   </div>
   <div class="dm-c dm-e" aria-live="polite">
     <p class="dm-k" data-o="k">Drei Stellen weichen von Ihren Standards ab</p>
-    {contract.map(([h, , f, a, b, w], i) => f && <div data-ce={i} hidden><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
-    <div data-ce="ok" hidden><p class="dm-n">Alle drei Klauseln sind geändert</p><p class="dm-f">Der Vertrag geht mit sichtbaren Änderungen an die Gegenseite, sobald Sie ihn freigeben.</p><button class="b b-line" type="button" data-again>Noch einmal ansehen</button></div>
+    <div class="dm-sg is-in cl-s" role="group" aria-label="Haltung">{['Für Ihren Mandanten', 'Ausgewogen'].map((x, i) => <button type="button" data-hold={i} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div>
+    {contract.map(([h, , f, a, b, w, b2], i) => f && <div data-ce={i} data-alt={JSON.stringify([b, b2])} hidden><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
+    <div data-ce="ok" hidden><p class="dm-n">Der Brief an die Gegenseite liegt bereit</p><p class="cl-n is-l">Sehr geehrte Damen und Herren, unsere Mandantin ist mit dem Vertrag grundsätzlich einverstanden. Zu den §§ 2, 3 und 5 bitten wir um die beigefügten Änderungen und um Rückmeldung bis zum <span data-o="d"></span>.</p><p class="dm-f">Die Frist steht schon in Ihrem Kalender.</p><button class="b b-line" type="button" data-again>Noch einmal ansehen</button></div>
   </div>
 </div>}
 
@@ -65,8 +70,9 @@ const cities = Object.entries(map.cities);
   <svg class="dm-sv" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
     <rect class="wf" x="30" y="30" width="840" height="560" /><path class="wl" d="M30 30H870V590H520M430 590H30V30" /><path class="wd" d="M560 30H650M690 30H780M870 90V200M870 260V370" /><text x="475" y="596" text-anchor="middle">Eingang</text>
     <g class="br"><rect x="560" y="470" width="270" height="70" rx="10" /><text x="695" y="511" text-anchor="middle">Bar</text></g>
-    {tables.map(([id, x, y, n, sh, g]) => <g class:list={['tb', g && 'is-b']} data-t={id} style={`--tx:${x}px;--ty:${y}px`}>{chairs(n, sh).map(([a, b]) => <rect class="ch" x={a - 15} y={b - 11} width="30" height="22" rx="8" />)}{sh === 'r' ? <circle class="tp" r="36" /> : <rect class="tp" x="-52" y="-41" width="104" height="82" rx="12" />}<text text-anchor="middle" y="6">{g || n}</text></g>)}
+    {tables.map(([id, x, y, n, sh, g, t]) => <g class:list={['tb', t[0] <= 19.5 && t[1] > 19.5 && 'is-b']} data-t={id} data-from={t[0]} data-to={t[1]} data-g={g} data-n={n} style={`--tx:${x}px;--ty:${y}px`}>{chairs(n, sh).map(([a, b]) => <rect class="ch" x={a - 15} y={b - 11} width="30" height="22" rx="8" />)}{sh === 'r' ? <circle class="tp" r="36" /> : <rect class="tp" x="-52" y="-41" width="104" height="82" rx="12" />}<text text-anchor="middle" y="6">{t[0] <= 19.5 && t[1] > 19.5 ? g : n}</text></g>)}
   </svg>
+  <label class="dm-hr"><span>Samstag, <b data-o="h">19:30 Uhr</b></span><input type="range" min="17" max="23" step="0.5" value="19.5" aria-label="Uhrzeit" /><span data-o="f"></span></label>
   <div class="dm-c dm-ca">
     <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg>{c.b}</button>)}</div>
     <div class="dm-cv" data-calls={JSON.stringify(calls)}><p class="dm-k" data-o="k">Drei Anrufe warten</p><div data-o="m" aria-live="polite"></div></div>
@@ -79,7 +85,8 @@ const cities = Object.entries(map.cities);
       {day.map(([r, a], c) => a.map(([t, n, w, p]) => { const row = (+t.slice(0, 2) - 8) * 2 + (t.slice(3) === '30' ? 1 : 0) + 1; return <button type="button" style={`grid-column:${c + 2};grid-row:${row} / span ${n}`} data-slot={`${t}|${r}|${w}`} aria-label={`${t} Uhr, ${w}, ${p}. Termin absagen`}><b>{p}</b><span>{t}, {w}</span></button>; }))}
     </div>
   </div>
-  <div class="dm-c dm-wa"><p class="dm-k" data-o="k">Warteliste</p><ul>{waiting.map(([n, w]) => <li><i>{n.split(' ')[1][0]}</i><span><b>{n}</b><span data-w={w}>{w}</span></span></li>)}</ul><p class="dm-t"><span data-o="z">Freie Lücken heute</span><b data-o="c">0</b></p></div>
+  <div class="dm-c dm-wa"><p class="dm-k" data-o="k">Warteliste</p><ul>{waiting.map(([n, w, fit, why]) => <li data-fit={fit} data-why={why}><i>{n.split(' ')[1][0]}</i><span><b>{n}</b><span data-w={w}>{w}</span></span></li>)}</ul><p class="dm-t"><span data-o="z">Freie Lücken heute</span><b data-o="c">0</b></p></div>
 </div>}
+<DemoMore k={k} />
 {tip && <p class="dm-tip"><i></i>{tip}{link && <a class="tl-a" href={link[0]}>{link[1]}</a>}</p>}
 </div>

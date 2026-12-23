@@ -15,6 +15,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       <nav class="hd-nav" aria-label="Hauptmenü">
         <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen<i aria-hidden="true"></i></button>
         <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen<i aria-hidden="true"></i></button>
+        <a class:list={['hd-i', at('/demos') && 'is-on']} href="/demos">Demos</a>
         <a class:list={['hd-i', at('/ergebnisse') && 'is-on']} href="/ergebnisse">Kundenergebnisse</a>
         <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true"></i></button>
         <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
@@ -68,6 +69,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
         <summary>Leistungen<i aria-hidden="true"></i></summary>
         <div>{serviceGroups.flatMap((g) => g.items).map(([n, , u]) => <a href={u}>{n}</a>)}<a class="is-all" href="/leistungen">Alle Leistungen</a></div>
       </details>
+      <a class="hd-mm-a" href="/demos">Demos</a>
       <a class="hd-mm-a" href="/ergebnisse">Kundenergebnisse</a>
       <details>
         <summary>Insights<i aria-hidden="true"></i></summary>
@@ -105,11 +107,11 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       a.addEventListener('mouseenter', on); a.addEventListener('focus', on);
     });
     var isl = h.querySelector('.isl'); isl.addEventListener('mouseenter', function () { clearTimeout(timer); }); isl.addEventListener('mouseleave', function () { if (fine.matches && open) later(); });
-    var later = function () { clearTimeout(timer); timer = setTimeout(hide, 220); };
+    var at = 0, later = function () { clearTimeout(timer); timer = setTimeout(hide, 220); };
     [].forEach.call(h.querySelectorAll('[data-hd-open]'), function (b) {
       var id = b.getAttribute('data-hd-open');
-      b.addEventListener('click', function () { open === id ? hide() : show(id); });
-      b.addEventListener('mouseenter', function () { if (fine.matches) show(id); });
+      b.addEventListener('click', function () { if (open === id && Date.now() - at > 700) hide(); else show(id); });
+      b.addEventListener('mouseenter', function () { if (fine.matches) { if (open !== id) at = Date.now(); show(id); } });
     });
     var panel = document.getElementById('hd-mm');
     var mm = function (on) {

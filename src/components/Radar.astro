@@ -1,0 +1,45 @@
+---
+// The Auftrags-Radar: a town the visitor searches. Scene: src/scripts/town.js, loaded only when it comes near the screen.
+const { h = 'h2', title = 'Welche Häuser in Ihrer Stadt brauchen Sie als Nächstes?', text = 'Der Auftrags-Radar findet sie, bevor jemand anderes anruft. Wählen Sie Ihr Gewerk und tippen Sie auf ein leuchtendes Haus.' } = Astro.props;
+const T = h;
+const trades = [['dach', 'Dach'], ['heizung', 'Heizung'], ['solar', 'Solar'], ['fenster', 'Fenster']];
+---
+<section class="twn" aria-labelledby="h-rd" data-rd>
+  <canvas aria-label="Modell einer Stadt, in dem passende Häuser aufleuchten"></canvas>
+  <div class="twn-l">
+    <T id="h-rd">{title}</T>
+    <p class="twn-p">{text}</p>
+    <div class="dm-sg" role="group" aria-label="Gewerk">{trades.map(([k, n], i) => <button type="button" data-rt={k} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
+    <label class="twn-y"><span>Baujahr bis <b data-r="y">1975</b></span><input type="range" min="1900" max="2020" value="1975" /></label>
+    <p class="twn-n" aria-live="off"><b data-r="n">139</b> <span data-r="w">Häuser mit altem Dach</span></p>
+    <p class="twn-m"><b data-r="m">3,9 Mio. €</b> möglicher Auftragswert in dieser Beispielstadt</p>
+    <p class="twn-b"><button class="b b-ember" type="button" data-r="best">Den größten Auftrag zeigen</button><button class="b" type="button" data-r="send">Allen schreiben</button></p>
+  </div>
+  <div class="twn-c" data-r="c" hidden>
+    <button type="button" class="twn-x" data-r="x" aria-label="Zurück zur Stadt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+    <p class="twn-a" data-r="a"></p><p class="twn-v" data-r="v"></p>
+    <ul data-r="f"></ul>
+    <div class="twn-k"><div class="twn-ki" data-r="k"><div class="twn-kf"><img alt="" data-r="i" /><b data-firm>Ihr Unternehmen</b></div><div class="twn-kb"><p data-r="t"></p><p><span>An die Eigentümer</span><b data-r="ad"></b></p></div></div></div>
+    <button class="b b-ember" type="button" data-r="p">Postkarte schreiben</button>
+  </div>
+  <p class="twn-s" data-r="s" hidden></p>
+</section>
+<script>
+  import { TRADES } from '../scripts/town-data.js';
+  document.querySelectorAll('[data-rd]').forEach((r) => {
+    const $ = (k) => r.querySelector(`[data-r="${k}"]`), cv = r.querySelector('canvas'), rg = r.querySelector('input[type=range]'), tb = [...r.querySelectorAll('[data-rt]')], still = matchMedia('(prefers-reduced-motion: reduce)').matches, phone = matchMedia('(max-width: 900px)').matches;
+    let api, cur = 'dach', near = false, shown = [0, 0], raf, pic; const nf = (x) => Math.round(x).toLocaleString('de-DE');
+    const money = (v) => v >= 1e6 ? (v / 1e6).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' Mio. €' : nf(v) + ' €';
+    const count = (n, v) => { const a = shown.slice(), t0 = performance.now(); cancelAnimationFrame(raf); const s = (t) => { const p = still ? 1 : Math.min(1, (t - t0) / 700), q = 1 - (1 - p) ** 3; shown = [a[0] + (n - a[0]) * q, a[1] + (v - a[1]) * q]; $('n').textContent = nf(shown[0]); $('m').textContent = money(shown[1]); if (p < 1) raf = requestAnimationFrame(s); }; s(t0); $('w').textContent = (n === 1 ? 'Haus ' : 'Häuser ') + TRADES[cur].what; };
+    const fill = () => rg.style.setProperty('--f', (rg.value - 1900) / 1.2 + '%');
+    const pick = (h) => { $('c').hidden = !h; r.classList.toggle('is-pick', !!h); if (!h) return; pic = null; $('k').classList.remove('is-flip', 'is-on'); $('p').hidden = false; $('a').textContent = h.addr; $('v').textContent = 'Auftrag rund ' + nf(h.money) + ' €'; $('f').replaceChildren(...h.facts.map((x) => Object.assign(document.createElement('li'), { textContent: x }))); $('t').textContent = h.post; $('ad').textContent = h.addr; };
+    const load = async () => { if (api) return; let m; try { m = await import('../scripts/town.js'); api = m.town(cv, { still, phone, onCount: count, onPick: pick }); } catch (e) { r.classList.add('is-flat'); return; } api.start(); api.trade(cur); requestAnimationFrame(() => r.classList.add('is-in')); if (!near) api.stop(); };
+    tb.forEach((b) => b.addEventListener('click', () => { cur = b.dataset.rt; tb.forEach((x) => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', String(x === b)); }); if (!api) return; rg.value = api.trade(cur); $('y').textContent = rg.value; fill(); $('s').hidden = true; }));
+    rg.addEventListener('input', () => { $('y').textContent = rg.value; fill(); api && api.year(+rg.value); });
+    $('best').onclick = () => { $('s').hidden = true; api && api.best(); }; $('x').onclick = () => api && api.back();
+    $('p').onclick = () => { $('i').src = api.shot(); $('k').classList.add('is-on'); $('p').hidden = true; setTimeout(() => $('k').classList.add('is-flip'), still ? 0 : 1300); };
+    $('send').onclick = () => { if (!api) return; const n = api.send(); $('s').hidden = false; $('s').textContent = nf(n) + ' Postkarten sind unterwegs, jede mit einem Text zum eigenen Haus'; };
+    fill(); const arm = () => new IntersectionObserver((e) => { if (e[0].isIntersecting) load(); }, { rootMargin: '120px' }).observe(r), later = () => (window.requestIdleCallback || setTimeout)(arm); document.readyState === 'complete' ? later() : window.addEventListener('load', later);
+    new IntersectionObserver((e) => { near = e[0].isIntersecting; if (api) near ? api.start() : api.stop(); }).observe(r);
+  });
+</script>
