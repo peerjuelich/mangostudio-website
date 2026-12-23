@@ -3,12 +3,6 @@ import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import Steps from '../components/Steps.astro';
 import LogoRow from '../components/LogoRow.astro';
-const inside = [
-  ['Ihr Ergebnis von 1 bis 5, in einem Satz erklärt', 'Sie sehen auf einen Blick, wie gut die KI Sie kennt.'],
-  ['Die Antworten von ChatGPT im Wortlaut', 'Genau das, was Ihre Kunden lesen, wenn sie fragen.'],
-  ['Die Wettbewerber, die statt Ihnen genannt werden', 'Mit Namen, damit Sie wissen, gegen wen Sie antreten.'],
-  ['Der wichtigste Grund, warum die KI sie nennt', 'Der erste Hebel, an dem Sie selbst ansetzen können.'],
-];
 const steps = [
   ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer, damit wir Ihnen das Ergebnis schicken können.'],
   ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
@@ -24,17 +18,12 @@ const faq = [
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
 <Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, von uns persönlich geprüft, Ergebnis innerhalb von 24 Stunden." schema={schema}>
-  <section class="ph" aria-labelledby="h1">
-    <div class="wx ph-g ck3">
+  <section class="ph ckh" aria-labelledby="h1">
+    <div class="wx ckh-g">
       <div>
         <h1 id="h1">Wen empfiehlt ChatGPT statt <em>Ihnen?</em></h1>
         <p class="ph-l">Das ist kein automatischer Test, der nach einer Minute fertig ist. Wir fragen ChatGPT, was Ihre Kunden fragen, sehen uns die Antworten selbst an und schicken Ihnen innerhalb von 24 Stunden Ihre persönliche Einschätzung per WhatsApp.</p>
-        <ul class="ck3-l">{inside.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ul>
-      </div>
-      <div class="ck-f ph-v is-1 ck3-v">
-        <div class="ck-card">
-          <p class="ck-k">Ihr Check, kostenlos</p>
-          <form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
+        <div class="ckh-f"><form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
             <div class="ck-row is-full"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
             <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp, dorthin kommt Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="tel" autocomplete="tel" maxlength="256" placeholder="+49 …" required /></div>
             <input type="hidden" name="Branche" id="ck-branche" value="" />
@@ -42,20 +31,13 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
             <p class="ck-legal is-full">Hinweise zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
           </form>
           <div class="w-form-done ck-done" tabindex="-1" role="status"><p>Danke, Ihre Angaben sind angekommen. Ihr Ergebnis kommt innerhalb von 24 Stunden per WhatsApp.</p></div>
-          <div class="w-form-fail ck-fail" role="alert"><p>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a>.</p></div>
-        </div>
+          <div class="w-form-fail ck-fail" role="alert"><p>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a>.</p></div></div>
       </div>
-    </div>
-  </section>
-  <section class="ckr-s" aria-labelledby="h-ckr">
-    <div class="wx">
-      <h2 class="h2" id="h-ckr">So sieht Ihr Ergebnis aus</h2>
-      <div class="ckr" role="img" aria-label="Beispiel für ein Ergebnis: 2 von 5. ChatGPT kennt das Unternehmen, empfiehlt aber drei Wettbewerber.">
+      <div><div class="ckr" role="img" aria-label="Beispiel für ein Ergebnis: 2 von 5. ChatGPT kennt das Unternehmen, empfiehlt aber drei Wettbewerber.">
         <div class="ckr-a"><p>Dachdeckerei Beispiel, Lüneburg</p><p class="ckr-n"><b>2</b> von 5</p><p class="ckr-d">{[1, 2, 3, 4, 5].map((i) => <i class:list={[i < 3 && 'is-on']}></i>)}</p><p>ChatGPT kennt Sie, empfiehlt aber andere.</p></div>
         <div class="ckr-b"><p class="ckr-k">Die Frage Ihrer Kunden</p><p class="ckr-q">Welcher Dachdecker in Lüneburg ist gut?</p><p class="ckr-k">Die Antwort von ChatGPT</p><p>In Lüneburg kann ich diese drei Betriebe empfehlen:</p><ol><li><i style="width:52%"></i><span>Wettbewerber</span></li><li><i style="width:66%"></i><span>Wettbewerber</span></li><li><i style="width:44%"></i><span>Wettbewerber</span></li></ol></div>
         <div class="ckr-c"><p class="ckr-k">Warum diese drei</p><p>Alle drei haben eine eigene Seite für Dachsanierung in Lüneburg und deutlich mehr Google-Bewertungen als Sie.</p><p class="ckr-k">Ihr erster Schritt</p><p>Eine Seite für Ihre wichtigste Leistung, die Ablauf und Preise erklärt.</p></div>
-      </div>
-      <p class="bto-n">Ergebnis mit Beispieldaten.</p>
+      </div><p class="bto-n">So sieht Ihr Ergebnis aus. Beispiel mit erfundenen Daten.</p></div>
     </div>
   </section>
   <LogoRow />

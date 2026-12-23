@@ -14,7 +14,7 @@
       var wish = v('Tag') + ', ' + v('Zeit'), ok = function () { var k = f.querySelector('.bkf-k'); k.querySelector('[data-w]').textContent = wish; f.querySelector('.bkf-a').hidden = true; k.hidden = false; k.focus(); };
       er.hidden = true; if (v('Faxnummer') || Date.now() - born < 2000) return ok();
       b.disabled = true; b.textContent = 'Einen Moment bitte';
-      fetch(HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ Website: v('Firma'), Vorname: v('Name'), Firmenname: 'GESPRÄCHSTERMIN ' + wish + ' | ' + v('Firma'), WhatsApp: v('Telefon'), 'E-Mail': 'keine-email-' + (v('Telefon').replace(/\D/g, '') || Date.now()) + '@mangostudio.invalid', 'Follow-up-E-Mails': 'false', Branche: 'Gesprächstermin gewünscht: ' + wish, pageUrl: location.href.split('?')[0] }) })
+      fetch(HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ Website: v('Firma'), Vorname: v('Name'), Firmenname: 'GESPRÄCHSTERMIN ' + wish + ' | ' + v('Firma'), WhatsApp: v('Telefon'), 'E-Mail': 'keine-email-' + (v('Telefon').replace(/\D/g, '') || Date.now()) + '@mangostudio.invalid', 'Follow-up-E-Mails': 'false', Branche: 'Gesprächstermin gewünscht: ' + wish + (window.mangoTrade && mangoTrade() ? ', führt ' + mangoTrade().replace(/^/, '') : ''), pageUrl: location.href.split('?')[0] }) })
         .then(function (r) { if (!r.ok) throw 0; ok(); if (window.gtag) window.gtag('event', 'termin_angefragt'); }).catch(function () { er.hidden = false; b.disabled = false; b.textContent = l; });
     });
   });

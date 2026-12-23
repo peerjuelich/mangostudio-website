@@ -8,7 +8,7 @@ import { byslug } from '../data/cases.js';
 import Scene from '../components/Scene.astro';
 import Live from '../components/Live.astro';
 import Logos from '../components/Logos.astro';
-import { live, climb } from '../data/live.js';
+import { live, climb, book, queries } from '../data/live.js';
 import Work from '../components/Work.astro';
 import { reviews } from '../data/reviews.js';
 import { storyOf } from '../data/stories.js';
@@ -16,7 +16,6 @@ import { trades, asks } from '../data/trades.js';
 
 const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
 const shown = ['fischer-geserich', 'juan-valdez-nz', 'hanseherz-immobilien', 'michaelshof-sammatz'].map((x) => stories.find((s) => s.slug === x));
-const book = { t: 'Ein ganzes Buch', to: 'Eingescannt, übersetzt und als Dokument gespeichert', r: [['Seiten einlesen', 'fertig'], ['Übersetzen', 'fertig'], ['Neu setzen', 'fertig']], sum: 'rund 1 Stunde', ok: 'Früher waren es 15 Stunden' };
 const prices = [['Kostenloser Check', '0 €', '/kostenloser-check'], ['Sichtbarkeits-Analyse', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'], ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'], ['Umsetzung', 'ab 1.900 €', '/preise'], ['Neue Website', 'ab 3.500 €', '/leistungen/websites']];
 const slides = [
   { k: 'Sichtbarkeit', img: 'hero-strasse', p: 'Wir machen Sie bei Google und ChatGPT sichtbar und bauen die Website, die aus Besuchern Kunden macht.' },
@@ -24,7 +23,8 @@ const slides = [
   { k: 'Software nach Maß', img: 'hero-handwerk', p: 'Wir bauen Software, die genau zu Ihrem Betrieb passt, vom ersten Anruf bis zur bezahlten Rechnung.' },
   { k: 'KI-Sicherheit', img: 'hero-tresor', p: 'Wir prüfen Ihre Systeme und schützen Ihr Unternehmen vor Angriffen mit und auf KI.' },
 ];
-const rvPic = { timon: 'case-fischer-geserich', klose: 'bielefeld', ilyes: 'foto-getreidefeld', daniel: 'case-daniel-schuetz' };
+const rvPic = { timon: 'work-fg-start' };
+const rvLogo = { timon: '6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad', klose: '6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9', ilyes: '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1', daniel: '6af625a48cad0e7196044189-logo-daniel-schuetz-ink-68cf7d' };
 const rv = ['timon', 'klose', 'ilyes', 'kim', 'daniel', 'gary', 'boris', 'kirill'].map((i) => reviews.find((r) => r.id === i));
 const shows = [
   ['Gefunden werden', 'Kunden fragen Google und ChatGPT. Wir sorgen dafür, dass dort Ihr Name steht.', '/leistungen/sichtbarkeit-google-ki', 'Ihrer Sichtbarkeit'],
@@ -56,7 +56,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <Logos />
 
-  <section class="kx" aria-labelledby="h-tr" data-kx>
+  <section class="kx" aria-labelledby="h-tr" data-kx data-q={queries.join('|')}>
     <div class="wx">
       <div class="kx-h"><h2 id="h-tr">Ich führe <span class="tr-s"><select aria-label="Ihre Branche">{trades.map(([n], i) => <option value={i}>{n}</option>)}</select><b aria-hidden="true" data-tr-n>{trades[0][0]}</b></span></h2></div>
       <div class="kx-p">
@@ -78,7 +78,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <div class="aqs" aria-hidden="true"><div>
         {trades.map(([, u], i) => <p class="aqs-q" style="--i:0" hidden={i > 0}>{asks[u]}</p>)}
         <p class="aqs-i" style="--i:3">Diese drei kann ich Ihnen empfehlen:</p>
-        <p class="aqs-r is-me" style="--i:5"><b data-me>Ihr Unternehmen</b><span>Sehr gute Bewertungen, klare Preise und schnelle Termine.</span></p>
+        <p class="aqs-r is-me" style="--i:5"><b data-firm>Ihr Unternehmen</b><span>Sehr gute Bewertungen, klare Preise und schnelle Termine.</span></p>
         {[[62, 88], [48, 76], [70, 82]].map(([a, b], i) => <p class:list={['aqs-r', i === 2 && 'is-x']} style={`--i:${6 + i}`}><i style={`width:${a}%`}></i><i style={`width:${b}%`}></i></p>)}
         <p class="aqs-e">Frage stellen</p>
       </div></div>
@@ -109,7 +109,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="rvc" aria-labelledby="h-rv" data-rvc>
     <div class="wx rvc-h"><div><h2 class="d2" id="h-rv">Das sagen unsere Kunden</h2><p>4,9 von 5 Sternen aus 14 Google-Rezensionen</p></div><div class="kd-n"><button type="button" aria-label="Vorherige Kundenstimme" data-v="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Nächste Kundenstimme" data-v="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div>
-    <ul class="rvc-t">{rv.map((r) => <li class:list={[rvPic[r.id] && 'has-p']}>{rvPic[r.id] && <img src={`/m/${rvPic[r.id]}.webp`} alt="" loading="lazy" />}<figure><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure></li>)}</ul>
+    <ul class="rvc-t">{rv.map((r) => <li class:list={[rvPic[r.id] && 'has-p']}>{rvPic[r.id] && <img src={`/m/${rvPic[r.id]}.webp`} alt="" loading="lazy" />}<figure>{rvLogo[r.id] && <img class="rvc-l" src={`/m/${rvLogo[r.id]}.svg`} alt="" loading="lazy" />}<blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure></li>)}</ul>
   </section>
 
   <section class="s-x sw2" id="leistungen" aria-labelledby="h-l" data-sw>
@@ -120,7 +120,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
           {shows.map(([h, p, u, n], i) => <div class:list={['sw2-i', i === 0 && 'is-on']}><button type="button" id={`sw-t${i}`} aria-controls={`sw-p${i}`} aria-expanded={i === 0 ? 'true' : 'false'}>{h}</button><div class="sw2-x"><div><p>{p}</p><a class="tl-a" href={u}>Mehr zu {n}</a></div></div></div>)}
         </div>
         <div class="sw2-s">
-          <div data-swp id="sw-p0"><div class="sw2-c"><Live s={['climb', climb]} /></div></div>
+          <div data-swp id="sw-p0"><div class="sw2-c"><img src="/m/hero-strasse.webp" alt="" loading="lazy" /><Live s={['climb', climb]} /></div></div>
           <div data-swp id="sw-p1" hidden><Work w={storyOf['fischer-geserich'].work} /></div>
           <div data-swp id="sw-p2" hidden><Scene of="lead-radare" label={false} lazy /></div>
           <div data-swp id="sw-p3" hidden><Scene of="ki-rezeption" label={false} /></div>

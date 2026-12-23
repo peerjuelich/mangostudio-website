@@ -30,12 +30,12 @@ export const minis = {
   'Seiten, die Fragen beantworten': S('was kostet eine dachsanierung', 'Was kostet eine Dachsanierung? Preise im Überblick', 'ihre-firma.de'),
   'Google-Unternehmensprofil und Bewertungen': ['stars', 'Von der ersten Anfrage bis zum Schluss hervorragend betreut.', 'Ihr Google-Profil'],
   'Monatliche Betreuung': ['chart', 'So oft zeigt Google Sie', 'Monat für Monat mehr'],
-  'Design, das zu Ihrer Marke passt': ['web', 'Handwerk, das bleibt.', 'dachdecker'],
+  'Design, das zu Ihrer Marke passt': ['web', 'Handwerk, das bleibt.', 'hero-handwerk'],
   'Texte, die verkaufen': ['web', 'Ihr Dach in sechs Tagen neu', ''],
   'Technik für Google und KI': L('Geprüft', ['Lädt schnell', 'ja'], ['Für Google lesbar', 'ja'], ['Für ChatGPT lesbar', 'ja']),
   'Anfragen direkt ins CRM': P('Anfrage von Familie Petersen', ['Formular ausgefüllt', '19:42'], ['Im CRM angelegt', '19:42'], ['Termin vorgeschlagen', '19:43']),
   'Kampagnen für die richtigen Suchen': S('dachdecker notdienst lüneburg', 'Dach undicht? Heute noch vor Ort', 'Gesponsert', 1),
-  'Seiten, die zur Anzeige passen': ['web', 'Notdienst für Ihr Dach', 'dachdecker'],
+  'Seiten, die zur Anzeige passen': ['web', 'Kurier noch heute', 'case-cargobolt'],
   'Messung von Anfragen und Anrufen': ['bars', 'Anfragen aus Anzeigen', ['Anrufe', 78], ['Formular', 52], ['WhatsApp', 34]],
   'Monatsbericht in einfachen Worten': C(['a', 'Im Dezember kamen die meisten Anrufe über „Notdienst“. Im Januar verschieben wir dorthin mehr Budget.']),
   'Kurzvideos': ['video', 'hero-handwerk'],
@@ -70,7 +70,7 @@ export const minis = {
   'Angebots-Assistent': ['tiers', ['Basis', '8.400 €'], ['Komfort', '9.900 €'], ['Premium', '12.300 €']],
   'Anfragen mit allen Angaben': L('Anfrage Familie Petersen', ['Adresse', 'Gartenweg 4'], ['Fotos', '6 Bilder'], ['Wunschtermin', 'ab März']),
   'Büro-Assistent': C(['b', 'Neuer Auftrag: Müller, Gartenweg 4, Dachrinne tauschen.'], ['a', 'Ist angelegt. Soll ich Freitag vorschlagen?']),
-  'Website für die Aufträge, die Sie wollen': ['web', 'Dachsanierung in Lüneburg', 'dachdecker'],
+  'Website für die Aufträge, die Sie wollen': ['web', 'Tischlerei in Lüneburg', 'hero-handwerk'],
   'Seite für Bewerber': ['web', 'Komm in unser Team', 'hero-handwerk'],
   'Beleg-Automatisierung': ['doc', 'Beleg erkannt', ['Mandant', 'Bäckerei Voss'], ['Konto', 'Wareneinkauf'], ['Fehlt noch', 'Tankbeleg']],
   'Mandanten-Assistent': C(['b', 'Welche Unterlagen brauchen Sie noch?'], ['a', 'Nur noch die Lohnsteuerbescheinigung. Sie können sie hier hochladen.']),
@@ -106,4 +106,4 @@ export const minis = {
   'Kurzvideos und Social Media': ['video', 'br-bands-kuenstler-und-events'],
 };
 // Photo behind the first card of each page.
-export const lead = { 'lead-radare': 'bielefeld', 'ki-rezeption': 'hero-empfang', 'ki-software': 'hero-handwerk', crm: 'svc-crm', 'backoffice-automatisierung': 'dachdecker', 'sichtbarkeit-google-ki': 'foto-hamburg-rathaus', websites: 'svc-websites', 'google-ads': 'foto-ladenstrasse', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' };
+export const lead = { 'lead-radare': 'bielefeld', 'ki-rezeption': 'hero-empfang', 'ki-software': 'hero-handwerk', crm: 'svc-crm', 'backoffice-automatisierung': 'live-kanzlei', 'sichtbarkeit-google-ki': 'foto-hamburg-rathaus', websites: 'svc-websites', 'google-ads': 'foto-ladenstrasse', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' };

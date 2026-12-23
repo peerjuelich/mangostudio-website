@@ -2,11 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Steps from '../components/Steps.astro';
-import Scene from '../components/Scene.astro';
+import Stage from '../components/Stage.astro';
+import { svc } from '../data/live.js';
 import services from '../../content/services.json';
 import { serviceGroups } from '../data/nav.js';
 const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `https://mangostudio.ai/leistungen/${s.slug}` })) }];
-const show = { 0: 'lead-radare', 1: 'ki-software', 2: 'ki-beratung' };
+const show = [svc['sichtbarkeit-google-ki'], svc['ki-software'], svc['ki-sicherheit']];
 ---
 <Base title="Leistungen: KI, Software, Websites und Marketing | Mango Studio" description="Zehn Leistungen aus einem Team: Lead-Radare, Websites, Sichtbarkeit in Google und ChatGPT, KI-Rezeption, Software nach Maß, CRM, Automatisierung, Beratung und Sicherheit." schema={schema}>
   <section class="ph" aria-labelledby="h1">
@@ -18,7 +19,7 @@ const show = { 0: 'lead-radare', 1: 'ki-software', 2: 'ki-beratung' };
   </section>
   {serviceGroups.map((g, i) => (
     <section class="s-x is-lg" aria-label={g.h}>
-      <div class="fr"><Scene of={show[i]} /></div>
+      <Stage {...show[i]} steps={undefined} />
       <div class="wx lgp"><h2 class="d2">{g.h}</h2>
         <ul class="big">{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>
     </section>

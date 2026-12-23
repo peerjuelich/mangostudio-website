@@ -7,8 +7,8 @@ Read this before changing anything visual. The direction is fixed. Change one se
 **Fixed**
 - The homepage opens on four full-screen slides (`.vh`): Sichtbarkeit, Automatisierung, Software nach Maß, KI-Sicherheit. Jesu agreed this structure: never replace it. References and new ideas may only make it more beautiful.
 - "Ich führe ..." stays: a picture of the trade and three things we would build.
-- One client at a time, large: picture with the client's logo, what we built, link to the story.
-- Homepage at most about 7,500 px tall on a 1440 px screen. To add a section, remove one.
+- One client at a time, large: the finished website on the client's own colour (`.cst`). Never a logo on a photograph.
+- Homepage at most about 8,000 px tall on a 1440 px screen. To add a section, remove one.
 - Headings: Geist 500, up to 50 px, homepage first screen up to 78 px. No giant numbers.
 - White, ink #111113, grey #F3F3F3. Orange #FF582D only for the main button and small details. One warm light per page, in the closing block only. No orange panels.
 - Every screen needs a picture or a clear task. No empty white screens.
@@ -42,3 +42,12 @@ Read this before changing anything visual. The direction is fixed. Change one se
 - New blocks use the prefixes `mrn-`, `nvp-`, `isl-`, `rvc-`. Check a new prefix against the old CSS first, short names collide.
 - Service and trade pages: "Was wir bauen" is always the bento (`Bento.astro`), one small product scene per item (`src/data/minis.js`, add an entry for every new title). Then the calculator (`Calc.astro`, the visitor's own figures, never a promise), then Peer with the date (`Ask.astro`, update the date only when the page changed).
 - The check page shows an example result. Über uns opens with one very large sentence, the moving line of services and pictures from our clients' worlds.
+
+## Moving stage (23 Dec 2026, Jesu's feedback plus an outside critique)
+- "People must see things happen." The stage (`Live.astro`, `Stage.astro`, `src/data/live.js`, `live.css`) shows a photograph and a working product scene. Homepage: one per trade, estate agents first. Every service and trade page opens with its own three scenes. New page, new entry in live.js.
+- The hero has no card. Only the four slides.
+- "Wenn Kunden fragen" is a photo of a hand with a phone; the answer runs on its screen. A typed company name and the chosen trade carry through all scenes, the search and the booking window (sessionStorage, this visit only).
+- No growth charts anywhere. Numbers from Search Console are a sentence in the client story.
+- Booking opens at once (`Book.astro`, `book.js`), no Calendly on the page. It is a request, Peer confirms.
+- Logos: `Logos.astro`, height per logo. Favicon: MS in the letters of the wordmark.
+- Founders only as small round portraits. No roof building site, no calculator photos, no landscapes beside quotes, no sentences in quotation marks that nobody said.

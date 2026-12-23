@@ -1,0 +1,9 @@
+---
+// The moving stage for one topic: a photograph, up to three scenes and what happens in them. Same player as on the homepage.
+import Live from './Live.astro';
+const { img, scenes, steps } = Astro.props;
+---
+<div class="wx kx is-in" data-kx>
+  <div class="kx-p"><img src={`/m/${img}.webp`} alt="" fetchpriority="high" />{scenes.map((s, k) => <div class="kx-s" hidden={k > 0}><Live s={s} /></div>)}</div>
+  {steps && <div class="kx-g"><div class="kx-t">{steps.map(([h, p], k) => <button type="button" class:list={[k === 0 && 'is-on']}><i></i><b>{h}</b><span>{p}</span></button>)}</div></div>}
+</div>

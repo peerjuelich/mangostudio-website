@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Scene from '../../components/Scene.astro';
+import Stage from '../../components/Stage.astro';
+import { svc } from '../../data/live.js';
 import Cta from '../../components/Cta.astro';
 import { review } from '../../data/reviews.js';
 import Bento from '../../components/Bento.astro';
@@ -65,7 +67,7 @@ const schema = [
         <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a></div>
       </div>
     </div>
-    <div class="fr"><Scene of={s.slug} /></div>
+    {svc[s.slug] ? <Stage {...svc[s.slug]} /> : <div class="fr"><Scene of={s.slug} /></div>}
   </section>
 
   <div class:list={['sv', first && 'is-first']}>
@@ -97,13 +99,13 @@ const schema = [
   {calc && <Calc kind={calc} />}
   <Ask topic={ask} />
 
-  <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
+  {!onlyOwn && <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">
-      <div class="hrow is-btn"><h2 class="h2" id="h-er">{onlyOwn ? 'Bei uns selbst im Einsatz' : 'Für Kunden gebaut'}</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
+      <div class="hrow is-btn"><h2 class="h2" id="h-er">Für Kunden gebaut</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2', cards.length === 4 && 'is-4']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
       {voice && <figure class="vq"><blockquote>„{voice.q}“</blockquote><figcaption><b>{voice.n}</b>{voice.r}</figcaption></figure>}
     </div>
-  </section>
+  </section>}
 
   <Faq faq={faq} h="Fragen" />
 

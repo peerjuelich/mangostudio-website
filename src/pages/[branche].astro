@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import Scene from '../components/Scene.astro';
+import Stage from '../components/Stage.astro';
+import { trade } from '../data/live.js';
+import { trades } from '../data/trades.js';
 import Cta from '../components/Cta.astro';
 import Bento from '../components/Bento.astro';
 import Calc from '../components/Calc.astro';
@@ -20,8 +22,6 @@ const cards = d.work.map((w) => {
   if (w.own) return own(w.own, w.t);
   return { client: 'Beispiel', country: 'Ein typischer Start', word: 'So sieht es bei Ihnen aus', panel: 'sun', ui: { t: 'Erstes Projekt', b: 'BEISPIEL', rows: [['Gespräch', '', 1], ['Plan und Festpreis', '', 1], ['Bauen und einführen', '', 1]] }, built: 'So sieht es bei Ihnen aus', chips: [], gainText: w.example };
 });
-// Two trades open with our own tool at work, the others with a photograph.
-const scene = { 'handwerk-und-werkstaetten': 'ki-software', immobilienmakler: 'sichtbarkeit-google-ki' }[d.slug];
 // What one customer is worth in this trade: a starting value, the visitor sets the own one.
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
 const url = `https://mangostudio.ai/${d.slug}`;
@@ -42,7 +42,7 @@ const schema = [
         <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#bauen">Was wir bauen</a></div>
       </div>
     </div>
-    <div class="fr">{scene ? <Scene of={scene} /> : <img class="sn sn-img" src={`/m/br-${d.slug}.webp`} alt="" />}</div>
+    <Stage img={trade[d.slug].img} scenes={trade[d.slug].s} steps={trades.find(([, u]) => u === '/' + d.slug)[2]} />
   </section>
 
   <nav class="ib-bar" aria-label="Auf dieser Seite"><div class="wx"><a href="#fuer-wen">Für wen</a><a href="#hoeren">Was wir hören</a><a href="#bauen">Was wir bauen</a><a href="#empfohlen">ChatGPT</a><a href="#software">Ihre Software</a><a href="#ergebnisse">Ergebnisse</a><a href="#fragen">Fragen</a></div></nav>
@@ -56,8 +56,8 @@ const schema = [
 
   <section class="sx is-tight" id="hoeren" aria-labelledby="h-ho">
     <div class="wx">
-      <h2 class="h2" id="h-ho">Was wir von {d.heard_label} <em>hören</em></h2>
-      <ul class="hq">{d.heard.map((h) => <li>{h}</li>)}</ul>
+      <h2 class="h2" id="h-ho">Das hören wir von {d.heard_label} oft</h2>
+      <ul class="hrd">{d.heard.slice(0, 3).map((h) => <li>{h}</li>)}</ul>
     </div>
   </section>
 
