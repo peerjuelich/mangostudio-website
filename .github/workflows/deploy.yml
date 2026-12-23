@@ -45,6 +45,8 @@ jobs:
         continue-on-error: true
         run: |
           # mangostudio.ai is built by its own host from the same push; wait until the new build is up.
+          # Cloudflare needs up to four minutes, and an early ping would send the old page list.
+          sleep 240
           for i in $(seq 1 30); do [ "$(curl -s -o /dev/null -w '%{http_code}' https://mangostudio.ai/584d72432460d16aad11800c32e74e4d.txt)" = 200 ] && break; sleep 10; done
           urls=$(curl -s https://mangostudio.ai/sitemap-0.xml | grep -o '<loc>[^<]*</loc>' | sed 's/<loc>//;s/<\/loc>//' | sed 's/.*/"&"/' | paste -sd, -)
           code=$(curl -s -o /dev/null -w "%{http_code}" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" \
