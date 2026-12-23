@@ -1,6 +1,6 @@
 // One topical photo per article. New photos are art-<slug>.webp; the rest reuse service and industry photos.
 const reuse = {
-  'beste-geo-agentur-finden': 'frage-handy',
+  'beste-geo-agentur-finden': 'live-kanzlei',
   'mehr-eigentuemeranfragen-makler': 'live-altbau',
   'was-kostet-ki-telefonassistent': 'hero-empfang',
   'ki-verteidigung-claude-mythos': 'foto-server',

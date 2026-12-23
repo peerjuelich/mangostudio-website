@@ -37,7 +37,7 @@ written_on: 23.12.2026
 <ul><li>Zeit, um Fragen, Preise und Regeln zusammenzustellen</li><li>Pflege, wenn sich Öffnungszeiten oder Leistungen ändern</li><li>Vertrag zur Auftragsverarbeitung und Hinweis in der Datenschutzerklärung</li><li>Gebühren für Schnittstellen Ihrer Branchensoftware</li></ul>
 
 <h2>Was Mango Studio dafür tut</h2>
-<p>Wir richten den Assistenten mit den häufigsten Anrufen Ihres Betriebs ein, verbinden ihn mit Kalender und Software und testen ihn, bevor er live geht. Vor dem Start bekommen Sie einen Festpreis für die Einrichtung und einen festen Monatspreis. Reicht für Sie ein fertiges Abo, sagen wir Ihnen das im ersten Gespräch.</p>
+<p>Wir richten den Assistenten mit den häufigsten Anrufen Ihres Betriebs ein, verbinden ihn mit Kalender und Software und testen ihn, bevor er live geht. Die Einrichtung kostet ab 1.490 € einmalig, Betrieb und Pflege ab 149 € im Monat. Die Gesprächsminuten kommen dazu, und die erwartete Höhe kennen Sie vor dem Start. Reicht für Sie ein fertiges Abo, sagen wir Ihnen das im ersten Gespräch.</p>
 
 ---SOURCES---
 <ul>
