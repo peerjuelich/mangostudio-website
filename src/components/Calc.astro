@@ -4,9 +4,10 @@ const { kind, noun = 'eines Auftrags', value = 1500, n = 3 } = Astro.props;
 const T = {
   hours: { h: 'Was kostet Sie die Handarbeit heute?', p: 'Stellen Sie ein, wie viel Zeit Ihr Team jede Woche mit Abtippen, Suchen und Nachfragen verbringt.', a: ['Stunden Handarbeit pro Woche im Team', 1, 80, 1, 12, 'Std.'], b: ['Kosten pro Arbeitsstunde', 20, 120, 5, 45, '€'], o: 'So viel kostet Sie diese Arbeit im Jahr' },
   missed: { h: 'Was kosten Sie verpasste Anfragen?', p: 'Wer abends oder mitten in der Arbeit anruft und niemanden erreicht, fragt beim Nächsten.', a: ['Anfragen pro Woche, die niemand annimmt', 0, 30, 1, n, ''], b: [`Wert ${noun}`, 50, value > 5000 ? 30000 : 10000, 50, value, '€'], o: 'So viel Umsatz geht Ihnen im Jahr verloren, wenn aus jeder fünften Anfrage etwas geworden wäre' },
+  market: { h: 'Was kosten Sie Verkäufe über Marktplätze?', p: 'Jede Bestellung, die über Ihren eigenen Shop kommt, spart die Verkaufsgebühr. Wir rechnen hier mit 15 %, setzen Sie Ihre Zahlen ein.', a: ['Bestellungen im Monat über Marktplätze', 10, 2000, 10, 200, ''], b: ['Durchschnittlicher Bestellwert', 10, 500, 5, 60, '€'], o: 'So viel Gebühr zahlen Sie im Jahr, bei angenommenen 15 % je Verkauf' },
   visits: { h: 'Was bringt eine Website, die überzeugt?', p: 'Oft reicht eine einzige Anfrage mehr auf hundert Besucher, damit sich eine neue Website rechnet.', a: ['Besucher im Monat', 100, 5000, 100, 800, ''], b: ['Wert eines Auftrags', 100, 10000, 100, 1500, '€'], o: 'So viel mehr Umsatz im Jahr bringt eine zusätzliche Anfrage auf hundert Besucher, wenn jede fünfte zum Auftrag wird' },
 }[kind];
-const f = { hours: (a, b) => a * b * 46, missed: (a, b) => (a * 48 * b) / 5, visits: (a, b) => ((a / 100) * 12 * b) / 5 }[kind](T.a[4], T.b[4]);
+const f = { hours: (a, b) => a * b * 46, missed: (a, b) => (a * 48 * b) / 5, market: (a, b) => a * 12 * b * .15, visits: (a, b) => ((a / 100) * 12 * b) / 5 }[kind](T.a[4], T.b[4]);
 const nf = (x) => Math.round(x).toLocaleString('de-DE');
 ---
 <section class="clc-s" aria-labelledby="h-cl">

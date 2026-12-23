@@ -1,4 +1,5 @@
 ---
+import { updated } from '../../data/updated.js';
 // One working demo with its own address: the program first, then the direct answer, how it works, what we build, the price and the questions.
 import Base from '../../layouts/Base.astro';
 import Demo from '../../components/Demo.astro';
@@ -6,21 +7,22 @@ import Radar from '../../components/Radar.astro';
 import Faq from '../../components/Faq.astro';
 import Ask from '../../components/Ask.astro';
 import Cta from '../../components/Cta.astro';
-import { demoPages } from '../../data/demo-pages.js';
+import { demoPages, demoPageBy, demoMeta } from '../../data/demo-pages.js';
 import { industries } from '../../data/nav.js';
 export function getStaticPaths() { return demoPages.map((d) => ({ params: { slug: d.s }, props: { d } })); }
 const { d } = Astro.props;
 const url = `https://mangostudio.ai/demos/${d.s}`, i = demoPages.indexOf(d);
-const same = demoPages.filter((x) => x !== d && (x.b === d.b || x.u[1] === d.u[1]));
-const more = [...same, ...demoPages.slice(i + 1), ...demoPages.slice(0, i)].filter((x, k, a) => x !== d && a.indexOf(x) === k).slice(0, 3);
+const [name, category, , next] = demoMeta[d.k], more = next.map((k) => demoPageBy[k]);
+const fixed = d.pr[0][1].startsWith('Festpreis');
+const faq = [[`Was kostet ${name}?`, fixed ? `Den Festpreis nennen wir Ihnen nach dem ersten Gespräch und bevor wir anfangen. ${d.pr[0][2]} Das Gespräch kostet nichts und dauert 30 Minuten.` : `Der Preis beginnt bei ${d.pr[0][1].replace('ab ', '')}. ${d.pr[0][2]} Den genauen Festpreis kennen Sie, bevor wir anfangen.`], ...d.f];
 const trade = industries.find(([, , u]) => u === d.b)[0];
 const nums = d.pr.map(([n, p, w]) => [n, w, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: d.n, serviceType: d.n, description: d.d, url, image: `https://mangostudio.ai/m/shot-${d.k}.webp`, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'], audience: { '@type': 'BusinessAudience', audienceType: trade },
-    ...(nums.length ? { offers: nums.map(([n, w, v]) => ({ '@type': 'Offer', name: n, description: w, priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url })) } : {}) },
-  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: d.t, datePublished: '2026-12-24', dateModified: '2026-12-24', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de', primaryImageOfPage: `https://mangostudio.ai/m/shot-${d.k}.webp` },
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[d.q, d.a], ...d.f].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Demos', item: 'https://mangostudio.ai/demos' }, { '@type': 'ListItem', position: 2, name: d.n, item: url }] },
+  { '@context': 'https://schema.org', '@type': 'Service', name: d.n, serviceType: category, description: d.d, url, image: `https://mangostudio.ai/m/shot-${d.k}.webp`, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'], audience: { '@type': 'BusinessAudience', audienceType: trade },
+    ...(nums.length ? { offers: nums.flatMap(([n, w, v]) => { const m = (w.match(/(\d+) € im Monat/) || [])[1], one = { '@type': 'Offer', name: n, description: w, priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url }; return m ? [one, { '@type': 'Offer', name: `${n}, Betrieb und Pflege`, priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: m, priceCurrency: 'EUR', unitCode: 'MON' }, url }] : [one]; }) } : {}) },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: d.t, datePublished: '2026-12-23', dateModified: updated, author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de', primaryImageOfPage: `https://mangostudio.ai/m/shot-${d.k}.webp` },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[d.q, d.a], ...faq].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://mangostudio.ai/' }, { '@type': 'ListItem', position: 2, name: 'Demos', item: 'https://mangostudio.ai/demos' }, { '@type': 'ListItem', position: 3, name: d.n, item: url }] },
 ];
 ---
 <Base title={d.t} description={d.d} schema={schema}>
@@ -43,7 +45,7 @@ const schema = [
   </div></section>
 
   <Ask topic="Fragen Sie den, der es baut" />
-  <Faq faq={d.f} h="Häufige Fragen" />
+  <Faq faq={faq} h="Häufige Fragen" />
 
   <section class="sx is-tight" aria-labelledby="h-we"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-we">Weitere Demos</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
     <ul class="dms">{more.map((x) => <li><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>{x.c}</span><b>{x.n}</b></a></li>)}</ul><p class="more"><a class="tl-a" href={d.b}>Mehr für {trade}</a></p></div></section>

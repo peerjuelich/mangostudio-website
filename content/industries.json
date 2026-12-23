@@ -183,7 +183,7 @@
       [
         "Preis und Verfügbarkeit",
         "Preis und Packungsgröße stehen oft direkt in der Antwort.",
-        "Wir zeichnen Ihre Produkte so aus, dass diese Angaben immer stimmen."
+        "Preis und Bestand kommen direkt aus Ihrem Shop."
       ],
       [
         "Listen und Foren",
@@ -606,7 +606,7 @@
     "for_whom": [
       "Ihr Betrieb ist ausgelastet, aber das Büro hinkt hinterher",
       "Sie schreiben Angebote abends und am Wochenende",
-      "Sie bekommen die falschen Anfragen für die Aufträge, die Sie wollen"
+      "Es kommen Anfragen, aber selten für die Arbeiten, die Sie machen wollen"
     ],
     "heard_label": "Handwerkern",
     "heard": [

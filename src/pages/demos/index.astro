@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Radar from '../../components/Radar.astro';
 import Cta from '../../components/Cta.astro';
-import { demoPages } from '../../data/demo-pages.js';
+import { demoPages, demoMeta } from '../../data/demo-pages.js';
 const url = 'https://mangostudio.ai/demos';
 const schema = [
   { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url, url, name: 'KI-Demos zum Ausprobieren', inLanguage: 'de', mainEntity: { '@type': 'ItemList', itemListElement: demoPages.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.n, url: `${url}/${d.s}` })) } },
@@ -13,9 +13,11 @@ const schema = [
   <section class="ph" aria-labelledby="h1"><div class="wx ph-g is-solo"><div>
     <h1 id="h1">KI-Beispiele, die Sie selbst bedienen</h1>
     <p class="ph-l">Dreizehn Programme für kleine und mittlere Betriebe. Sie sehen, was heute möglich ist, was es kostet und wie es bei Ihnen laufen würde.</p>
-  </div></div><Radar /></section>
-  <section class="sx is-tight" aria-labelledby="h-al"><div class="wx"><h2 class="h2" id="h-al">Alle Demos nach Branche</h2>
-    <ul class="dms">{demoPages.map((d, i) => <li class={i < 4 ? 'is-w' : undefined}><a href={`/demos/${d.s}`}><img src={`/m/shot-${d.k}.webp`} alt={`Demo ${d.n}`} width="1200" height="750" loading="lazy" /><span>{d.c}</span><b>{d.n}</b><p>{d.l}</p></a></li>)}</ul></div></section>
+  </div></div><Radar link /></section>
+  <section class="sx is-tight" aria-labelledby="h-al"><div class="wx"><h2 class="h2" id="h-al">Zwölf weitere KI-Demos nach Aufgabe</h2>
+    <div class="dm-sg dms-f" role="group" aria-label="Aufgabe">{[['', 'Alle'], ['neu', 'Neue Kunden'], ['tel', 'Telefon'], ['zeit', 'Weniger Büroarbeit'], ['stamm', 'Stammkunden']].map(([g, n], i) => <button type="button" data-df={g} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
+    <ul class="dms">{demoPages.filter((d) => d.k !== 'radar').map((d) => <li data-g={demoMeta[d.k][2]}><a href={`/demos/${d.s}`}><img src={`/m/shot-${d.k}.webp`} alt={`Demo ${d.n}`} width="1200" height="750" loading="lazy" /><span>{d.c}</span><b>{d.n}</b><p>{d.l}</p></a></li>)}</ul></div></section>
   <section class="sx is-tight" aria-labelledby="h-fe"><div class="wx lnd-a"><h2 class="h2" id="h-fe">Ihre Idee ist nicht dabei?</h2><p>Dann ist sie die vierzehnte. Erzählen Sie uns, welche Arbeit sich in Ihrem Betrieb jeden Tag wiederholt, und wir zeigen Ihnen im Gespräch, wie ein Programm dafür aussehen würde. Wenn es möglich ist, bauen wir es.</p></div></section>
   <Cta />
+  <script is:inline>(function () { var b = [].slice.call(document.querySelectorAll('[data-df]')), l = [].slice.call(document.querySelectorAll('.dms li')); b.forEach(function (x) { x.onclick = function () { b.forEach(function (y) { y.classList.toggle('is-on', x === y); y.setAttribute('aria-pressed', x === y); }); l.forEach(function (e) { e.hidden = !!x.dataset.df && e.dataset.g !== x.dataset.df; }); }; }); })();</script>
 </Base>

@@ -66,7 +66,9 @@ export function town(canvas, { still = false, phone = false, onCount, onPick, on
   const pick = (h) => { sel = h; repaint = true; if (h) { Object.assign(to, { x: h.x, z: h.z, y: 2, d: phone ? 66 : 60, e: .74, a: view.a + .5 }); mark.position.x = h.x; mark.position.z = h.z; onPick && onPick({ ...h, money: money(h), facts: TRADES[trade].card(h), post: TRADES[trade].post(h) }); } else { Object.assign(to, { x: 0, y: 0, z: 4, d: phone ? 235 : 205, e: .66 }); onPick && onPick(null); } dirty = true; };
   const send = () => { pick(null); const l = hits.slice(0, P), now = performance.now(); Object.assign(to, { d: phone ? 215 : 185, e: .55 }); mail = { t: now, l: l.map((h) => ({ h, d: Math.hypot(h.x - 2, h.z + 14) * 14 + Math.random() * 1500, s: (Math.random() - .5) * 8 })) }; cards.count = l.length; dirty = true; return l.length; };
 
-  const size = () => { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; ren.setPixelRatio(Math.min(devicePixelRatio, phone ? 1.6 : 2)); ren.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < 1 ? 42 : 30; const shift = phone ? 0 : w * .13; cam.setViewOffset(w, h, -shift, phone ? h * .02 : 0, w, h); cam.updateProjectionMatrix(); dirty = true; };
+  // The town sits beside the text; a chosen house moves left so its card does not cover it.
+  let sh = .13; const aim = () => { const w = canvas.clientWidth, h = canvas.clientHeight; cam.setViewOffset(w, h, phone ? 0 : -w * sh, phone ? h * .02 : 0, w, h); cam.updateProjectionMatrix(); };
+  const size = () => { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; ren.setPixelRatio(Math.min(devicePixelRatio, phone ? 1.6 : 2)); ren.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < 1 ? 42 : 30; aim(); dirty = true; };
   new ResizeObserver(size).observe(canvas); size();
   const ray = new Raycaster(), m2 = new Vector2(); let down = null;
   const at = (e) => { const b = canvas.getBoundingClientRect(); m2.set((e.clientX - b.left) / b.width * 2 - 1, -(e.clientY - b.top) / b.height * 2 + 1); ray.setFromCamera(m2, cam); const x = ray.intersectObjects([roof, wall], false)[0]; return x ? houses[x.instanceId] : null; };
@@ -76,7 +78,7 @@ export function town(canvas, { still = false, phone = false, onCount, onPick, on
 
   const V = new Vector3(); let last = performance.now(), run = false;
   const frame = (now) => { if (!run) return; requestAnimationFrame(frame); const dt = Math.min(.05, (now - last) / 1000); last = now; if (idle && !still && !sel) to.a += dt * .035;
-    const k = still ? 1 : 1 - Math.exp(-dt * 2.6); for (const p in view) view[p] += (to[p] - view[p]) * k; const a = view.a + mx * .1, e = view.e + my * .05;
+    const k = still ? 1 : 1 - Math.exp(-dt * 2.6); for (const p in view) view[p] += (to[p] - view[p]) * k; const go = sel ? .035 : .13; if (Math.abs(go - sh) > .0005) { sh += (go - sh) * k; aim(); } const a = view.a + mx * .1, e = view.e + my * .05;
     cam.position.set(view.x + Math.cos(a) * Math.cos(e) * view.d, view.y + Math.sin(e) * view.d, view.z + Math.sin(a) * Math.cos(e) * view.d); cam.lookAt(view.x, view.y, view.z);
     let ch = false; houses.forEach((h) => { const i = h.i, g = now >= delay[i] || still ? goal[i] : lit[i] > .5 ? 1 : 0, d = g - lit[i]; if (Math.abs(d) > .002) { lit[i] += d * (still ? 1 : 1 - Math.exp(-dt * 7)); put(h); paint(h); ch = true; } }); if (repaint) { repaint = false; houses.forEach(paint); ch = true; } if (ch) { [wall, roof, chim].forEach((m) => { m.instanceMatrix.needsUpdate = true; }); roof.instanceColor.needsUpdate = wall.instanceColor.needsUpdate = true; }
     const s = (now - scan) / 2600; sweep.material.uniforms.a.value = 1.2 * -1 + (s < 1 ? -s : -s) * -6.28318 * -1; sweep.material.uniforms.o.value += ((still ? .5 : sel ? .12 : s < 1.15 ? 1 : .42) - sweep.material.uniforms.o.value) * k; mark.material.opacity += ((sel ? .9 : 0) - mark.material.opacity) * k;

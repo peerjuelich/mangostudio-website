@@ -1,4 +1,5 @@
 ---
+import { updated } from '../data/updated.js';
 // One page for one thing people type into Google. Content in src/data/landing.js.
 import Base from '../layouts/Base.astro';
 import Stage from '../components/Stage.astro';
@@ -23,7 +24,7 @@ const name = l.city ? `Webdesign und SEO in ${l.city}` : l.c;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name, serviceType: name, description: l.d, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: l.city ? { '@type': 'City', name: l.city } : ['DE', 'AT', 'CH'],
     ...(nums.length ? { hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Preise', itemListElement: nums.map(([n, w, v]) => ({ '@type': 'Offer', name: n, ...(w ? { description: w } : {}), priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url })) } } : {}) },
-  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: l.t, datePublished: '2026-12-23', dateModified: '2026-12-23', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: l.t, datePublished: '2026-12-23', dateModified: updated, author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[l.q, l.a], ...l.f].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: l.p[0], item: 'https://mangostudio.ai' + l.p[1] }, { '@type': 'ListItem', position: 2, name, item: url }] },
 ];

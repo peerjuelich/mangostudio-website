@@ -31,14 +31,15 @@ export const contract = [
 
 // Restaurant floor, 900 x 620: [id, x, y, seats, shape, guest]. t6 to t8 move together for the party of twelve.
 export const tables = [
-  ['a', 110, 110, 2, 'r', 'Brandt', [18, 21]], ['b', 250, 110, 2, 'r', 'Yilmaz', [19, 22.5]], ['c', 390, 110, 2, 'r', '', []],
-  ['d', 130, 285, 4, 'q', 'Peters', [17.5, 20.5]], ['e', 330, 285, 4, 'q', '', []], ['i', 130, 480, 4, 'q', 'Sommer', [19.5, 23]],
-  ['f', 560, 150, 4, 'q', 'Vogel', [17, 19]], ['g', 770, 150, 4, 'q', 'Nowak', [17.5, 19]], ['h', 770, 330, 4, 'q', 'Ferrari', [17, 18.5]], ['j', 330, 480, 4, 'q', 'Lange', [20, 23]],
+  ['a', 110, 110, 2, 'r', 'Brandt', [18, 21]], ['b', 250, 110, 2, 'r', 'Yilmaz', [18.5, 22.5]], ['c', 390, 110, 2, 'r', '', []],
+  ['d', 130, 285, 4, 'q', 'Peters', [17.5, 20.5]], ['e', 330, 285, 4, 'q', 'Roth', [17.5, 20]], ['i', 130, 480, 4, 'q', 'Sommer', [18.5, 23]],
+  ['f', 560, 150, 4, 'q', 'Vogel', [17, 19.5]], ['g', 770, 150, 4, 'q', 'Nowak', [17.5, 19.5]], ['h', 770, 330, 4, 'q', 'Ferrari', [17, 19.5]], ['j', 330, 480, 4, 'q', 'Lange', [18, 22.5]],
 ];
+const hi = 'Guten Abend, hier ist die KI-Assistentin von {f}. Was kann ich für Sie tun?';
 export const calls = [
-  { k: 'four', b: 'Tisch für vier um 20 Uhr', who: 'Frau Albers', t: [['g', 'Haben Sie heute um 20 Uhr noch einen Tisch für vier?'], ['k', 'Ja, sehr gern. Ich habe einen ruhigen Vierertisch für Sie. Auf welchen Namen?'], ['g', 'Albers.'], ['k', 'Ist eingetragen, Frau Albers. Die Bestätigung kommt gleich per SMS.']], end: 'Tisch für 4 reserviert' },
-  { k: 'twelve', b: 'Zwölf Leute, ein Geburtstag', who: 'Herr Kaya', t: [['g', 'Wir sind zwölf und feiern Geburtstag. Geht das heute noch?'], ['k', 'Das geht. Ich lasse drei Tische am Fenster zusammenstellen. Soll es ein Menü sein?'], ['g', 'Ja, und eine Torte wäre toll.'], ['k', 'Beides ist notiert, die Küche weiß Bescheid. Bis um halb acht!']], end: 'Tafel für 12, Torte notiert' },
-  { k: 'menu', b: 'Gibt es glutenfreie Pasta?', who: 'Eine Anruferin', t: [['g', 'Meine Tochter verträgt kein Gluten. Haben Sie Pasta für sie?'], ['k', 'Ja, wir kochen drei Pastagerichte auch glutenfrei, in einem eigenen Topf.'], ['g', 'Perfekt. Dann bitte zwei Plätze um 19 Uhr.'], ['k', 'Gebucht, und der Hinweis auf Gluten steht für den Service dabei.']], end: 'Tisch für 2, Hinweis an die Küche' },
+  { k: 'four', b: 'Tisch für vier um 20 Uhr', who: 'Frau Albers', t: [['k', hi], ['g', 'Haben Sie heute um 20 Uhr noch einen Tisch für vier?'], ['k', 'Ja, um 20 Uhr wird ein ruhiger Vierertisch frei. Auf welchen Namen?'], ['g', 'Albers.'], ['k', 'Ist eingetragen, Frau Albers. Die Bestätigung kommt gleich per SMS.']], end: 'Tisch für 4 reserviert' },
+  { k: 'twelve', b: 'Zwölf Leute, ein Geburtstag', who: 'Herr Kaya', t: [['k', hi], ['g', 'Wir sind zwölf und feiern heute Geburtstag. Geht um halb acht noch etwas?'], ['k', 'Ja, dann stelle ich drei Tische am Fenster zusammen. Auf welchen Namen?'], ['g', 'Kaya. Und eine Torte wäre toll.'], ['k', 'Beides ist notiert, Herr Kaya, die Küche weiß Bescheid. Bis um halb acht!']], end: 'Tafel für 12, Torte notiert' },
+  { k: 'menu', b: 'Gibt es glutenfreie Pasta?', who: 'Frau Weber', t: [['k', hi], ['g', 'Meine Tochter verträgt kein Gluten. Haben Sie Pasta für sie?'], ['k', 'Ja, drei Pastagerichte kochen wir auch glutenfrei, in einem eigenen Topf.'], ['g', 'Dann bitte zwei Plätze um 19 Uhr, auf Weber.'], ['k', 'Gebucht, Frau Weber. Der Hinweis auf Gluten steht für den Service dabei.']], end: 'Tisch für 2, Hinweis an die Küche' },
 ];
 
 // Practice day: columns are rooms, rows are half hours from 08:00.

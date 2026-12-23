@@ -1,4 +1,5 @@
 ---
+import { updated } from '../data/updated.js';
 import Base from '../layouts/Base.astro';
 import Demo from '../components/Demo.astro';
 import { demosFor } from '../data/demo-pages.js';
@@ -29,7 +30,7 @@ const url = `https://mangostudio.ai/${d.slug}`;
 const mine = demosFor('/' + d.slug), demo = mine.find((x) => x.k !== 'radar');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },
-  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: d.title, dateModified: '2026-12-23', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: d.title, dateModified: updated, author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Branchen', item: 'https://mangostudio.ai/branchen' }, { '@type': 'ListItem', position: 2, name: d.crumb, item: url }] },
 ];
@@ -73,7 +74,7 @@ const schema = [
     </div>
   </section>
 
-  <Calc kind="missed" noun={cv[0]} value={cv[1]} n={cv[1] > 5000 ? 1 : cv[1] <= 100 ? 12 : 3} />
+  <Calc kind={d.slug === 'online-shops-und-marken' ? 'market' : 'missed'} noun={cv[0]} value={cv[1]} n={cv[1] > 5000 ? 1 : cv[1] <= 100 ? 12 : 3} />
 
   <section class="s-x wn" id="empfohlen" aria-labelledby="h-wn">
     <div class="wx">

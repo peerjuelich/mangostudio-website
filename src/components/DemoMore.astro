@@ -16,7 +16,7 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
   <div class="ag-r">
     <div class="ag-v" role="group" aria-label="Ausführung">{['Basis', 'Komfort', 'Premium'].map((x, i) => <button type="button" class:list={[i === 1 && 'is-on']} aria-pressed={i === 1 ? 'true' : 'false'}><span>{x}</span><b data-sum></b></button>)}</div>
     <div class="ag-p"><div class="ag-ph"><b data-firm>Ihr Unternehmen</b><span>Angebot <i data-o="d"></i></span></div><p class="ag-t" data-o="t"></p><div class="ag-g" data-o="p"></div>
-      <div class="ag-s"><dl><div><dt>Netto</dt><dd data-o="ne"></dd></div><div><dt>19 % MwSt.</dt><dd data-o="mw"></dd></div><div><dt>Gesamt</dt><dd data-o="su"></dd></div></dl><div class="ag-u"><canvas width="560" height="190" aria-label="Unterschriftsfeld"></canvas><span data-o="u">Hier unterschreibt Ihr Kunde</span></div></div>
+      <div class="ag-s"><dl><div><dt>Netto</dt><dd data-o="ne"></dd></div><div><dt data-o="mt">19 % MwSt.</dt><dd data-o="mw"></dd></div><div><dt>Gesamt</dt><dd data-o="su"></dd></div></dl><div class="ag-u"><canvas width="560" height="190" aria-label="Unterschriftsfeld"></canvas><span data-o="u">Hier unterschreibt Ihr Kunde</span></div></div>
     </div>
     <ol class="ag-f" data-o="f" hidden><li>Auftrag bestätigt</li><li>Termin vorgeschlagen</li><li>Material bestellt</li><li>Rechnung vorbereitet</li></ol>
   </div>
@@ -29,6 +29,7 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     <div class="gw-p"><p>Was der Betrieb jetzt braucht</p><div data-o="p"></div></div>
     <blockquote data-o="f"></blockquote>
     <div class="gw-a"><button class="b b-ember" type="button" data-a="ja">Termin vereinbart</button><button class="b" type="button" data-a="no">Nicht erreicht</button></div>
+    <div class="gw-e"><p data-o="e"></p><p>Morgen früh stehen hier die nächsten Betriebe.</p><button class="b" type="button" data-re>Noch einmal</button></div>
   </div>
   <div class="gw-t"><p><span>Möglich heute</span><b data-o="m"></b></p><p><span>Vereinbart</span><b data-o="v">0 €</b></p><i><u data-o="w"></u></i></div>
 </div>}
@@ -43,8 +44,8 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     <g class="kk-w" data-o="w"><ellipse cx="0" cy="66" rx="20" ry="5" fill="rgba(60,40,20,.25)" /><path d="M-6 38L-10 64M6 38L11 64" stroke="#111113" stroke-width="7" stroke-linecap="round" /><rect x="-13" y="-4" width="26" height="46" rx="12" fill="#111113" /><circle cy="-17" r="11" fill="#C98F6B" /><path d="M-11-19a11 11 0 0 1 22 0c-8-5-14-5-22 0z" fill="#3C2A1C" /><path d="M8 10l12 8" stroke="#111113" stroke-width="7" stroke-linecap="round" /><rect x="18" y="8" width="7" height="13" rx="2" fill="#FF582D" /></g>
   </svg>
   <input class="kk-r" type="range" min="0" max="100" value="6" step="0.5" aria-label="Den Kunden die Straße entlang schieben" />
-  <div class="kk-e"><label>Name auf der Karte<input type="text" maxlength="22" placeholder="Ihr Café" data-firm-in /></label><div class="kk-c" role="group" aria-label="Farbe der Karte">{['#FF582D', '#1F4D3A', '#6E1F2B', '#111113', '#C99A2E'].map((c, i) => <button type="button" style={`--c:${c}`} aria-label={`Farbe ${i + 1}`} aria-pressed={i === 0 ? 'true' : 'false'} class={i === 0 ? 'is-on' : undefined}></button>)}</div></div>
-  <div class="kk-p"><div class="kk-l"><p class="kk-t">8:42</p><p class="kk-d">Mittwoch, 13. Januar</p><button type="button" class="kk-o" data-o="o"><i></i><span><b data-firm>Ihr Café</b>Guten Morgen, noch ein Kaffee bis zum Gratisgetränk</span></button></div>
+  <div class="kk-e"><label>Name auf der Karte<input type="text" maxlength="40" placeholder="Ihr Café" data-firm-in /></label><div class="kk-c" role="group" aria-label="Farbe der Karte">{['#FF582D', '#1F4D3A', '#6E1F2B', '#111113', '#C99A2E'].map((c, i) => <button type="button" style={`--c:${c}`} aria-label={`Farbe ${i + 1}`} aria-pressed={i === 0 ? 'true' : 'false'} class={i === 0 ? 'is-on' : undefined}></button>)}</div></div>
+  <div class="kk-p"><div class="kk-l"><p class="kk-t">8:42</p><p class="kk-d">Mittwoch, 13. Januar</p><button type="button" class="kk-o" data-o="o"><i></i><span><b data-firm>Ihr Café</b><u data-o="v">Guten Morgen, noch 2 Kaffees bis zum Gratiskaffee</u></span></button></div>
     <div class="kk-k" data-o="k"><p><b data-firm>Ihr Café</b><span>Stammkarte</span></p><div>{Array.from({ length: 10 }, (_, i) => <i class={i < 8 ? 'is-f' : undefined}></i>)}</div><p class="kk-q" data-o="q">Noch 2 bis zum Gratiskaffee</p></div><button type="button" class="b b-ink" data-o="b">Kaffee bezahlt, stempeln</button></div>
 </div>}
 

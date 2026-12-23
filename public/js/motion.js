@@ -3,7 +3,7 @@
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches, all = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   all('[data-calc]').forEach(function (c) {
     var k = c.getAttribute('data-calc'), r = all('input[type=range]', c), out = c.querySelector('[data-out]'), nf = function (x) { return Math.round(x).toLocaleString('de-DE'); };
-    var run = function () { var a = +r[0].value, b = +r[1].value; r.forEach(function (e) { var o = e.parentNode.querySelector('output'), u = o.getAttribute('data-u'); o.textContent = nf(+e.value) + (u ? ' ' + u : ''); e.style.setProperty('--f', (e.value - e.min) / (e.max - e.min) * 100 + '%'); }); out.textContent = nf(k === 'hours' ? a * b * 46 : k === 'missed' ? a * 48 * b / 5 : a / 100 * 12 * b / 5); };
+    var run = function () { var a = +r[0].value, b = +r[1].value; r.forEach(function (e) { var o = e.parentNode.querySelector('output'), u = o.getAttribute('data-u'); o.textContent = nf(+e.value) + (u ? ' ' + u : ''); e.style.setProperty('--f', (e.value - e.min) / (e.max - e.min) * 100 + '%'); }); out.textContent = nf(k === 'hours' ? a * b * 46 : k === 'market' ? a * 12 * b * .15 : k === 'missed' ? a * 48 * b / 5 : a / 100 * 12 * b / 5); };
     r.forEach(function (e) { e.addEventListener('input', run); });
   });
   if (!still && window.IntersectionObserver) {
