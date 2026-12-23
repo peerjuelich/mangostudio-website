@@ -1,0 +1,15 @@
+---
+// "Was wir bauen" as pictures: one card per item, bold title and grey text in one flow.
+import Mini from './Mini.astro';
+import { minis } from '../data/minis.js';
+const { items, photo, q } = Astro.props;
+---
+<ul class={`bto is-${items.length}`}>
+  {items.map(([t, d, g, u], i) => (
+    <li class:list={[i === 0 && 'is-ph', i === 3 && 'is-dk']} style={i === 0 ? `--ph:url(/m/${photo}.webp)` : undefined}>
+      {minis[t] ? <Mini m={minis[t]} q={q} /> : null}
+      <div class="bto-t"><h3>{u ? <a href={u}>{t}</a> : t}</h3><p>{d}</p>{g && <p class="bto-g">{g}</p>}</div>
+    </li>
+  ))}
+</ul>
+<p class="bto-n">Ansichten mit Beispieldaten.</p>

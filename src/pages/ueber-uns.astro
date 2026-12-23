@@ -21,23 +21,23 @@ const values = [
 const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Mango Studio', url: 'https://mangostudio.ai/ueber-uns', mainEntity: { '@id': 'https://mangostudio.ai/#organization' } }];
 ---
 <Base title="Über Mango Studio: KI, Software und Marketing" description="Mango Studio wurde von Peer Jülich und Jesús Agamez gegründet. Wir bauen KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien." schema={schema}>
-  <section class="ph is-c" aria-labelledby="h1">
-    <div class="wx">
-      <h1 id="h1">Wir bauen, womit Unternehmen <em>wachsen</em>.</h1>
-      <p class="ph-l">Mango Studio ist ein Wachstumspartner für Unternehmen. Wir beraten, bauen KI-Software, Automatisierungen, Websites und Marketing und bleiben an der Seite unserer Kunden, solange sie uns brauchen.</p>
-      <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a><a class="b b-line" href="/ergebnisse">Kundenergebnisse ansehen</a></div>
+  <section class="abt" aria-labelledby="h1">
+    <div class="wx"><h1 id="h1">Wir bauen, womit Unternehmen wachsen.</h1></div>
+    <div class="abt-m" aria-hidden="true"><p>{[0, 1].map(() => serviceGroups.flatMap((g) => g.items).map(([n]) => <span>{n}</span>))}</p></div>
+    <div class="abt-f">
+      <img src="/m/hero-handwerk.webp" alt="Handwerker in seiner Werkstatt" />
+      <img src="/m/foto-kaffeebohnen.webp" alt="Kaffeebohnen, für Juan Valdez in Neuseeland" />
+      <img class="is-w" src="/m/gruender-mango-studio-portrait-desktop.webp" alt="Jesús Agamez und Peer Jülich, die Gründer von Mango Studio" />
+      <img src="/m/case-fischer-geserich.webp" alt="Wohnhaus in Berlin, für Fischer &amp; Geserich" />
+      <img src="/m/foto-getreidefeld.webp" alt="Getreidefeld, für den Michaelshof Sammatz" />
     </div>
   </section>
 
-  <section class="gp-s" aria-label="Die Gründer von Mango Studio">
-    <div class="wx"><figure class="gp">
-      <picture><source media="(max-width: 767px)" srcset="/m/gruender-mango-studio-portrait-phone.webp" /><img src="/m/gruender-mango-studio-portrait-desktop.webp" alt="Peer Jülich und Jesús Agamez, die Gründer von Mango Studio" width="1536" height="1024" /></picture>
-      <figcaption>Jesús Agamez und Peer Jülich, Gründer von Mango Studio</figcaption>
-    </figure></div>
-  </section>
-
-  <section class="s-x" aria-label="Wie wir arbeiten">
-    <div class="wx"><p class="stt">Jesús entscheidet mit Ihnen, was gebaut wird, damit es Umsatz bringt. Peer baut es. Sie sprechen vom ersten Gespräch an mit den beiden, die Ihr Projekt machen, auf Deutsch, Englisch oder Spanisch.</p></div>
+  <section class="s-x abt-t" aria-label="Wer wir sind">
+    <div class="wx">
+      <p class="abt-s"><b>Mango Studio ist ein Wachstumspartner für Unternehmen.</b> Jesús entscheidet mit Ihnen, was gebaut wird, damit es Umsatz bringt, und Peer baut es. Sie sprechen vom ersten Gespräch an mit den beiden, die Ihr Projekt machen.</p>
+      <ul class="abt-c"><li><b>7 Länder</b><span>Dort sitzen die Unternehmen, für die wir arbeiten, von Deutschland bis Neuseeland.</span></li><li><b>4,9 von 5</b><span>So bewerten uns Kunden in 14 Google-Rezensionen.</span></li><li><b>3 Sprachen</b><span>Wir arbeiten mit Ihnen auf Deutsch, Englisch oder Spanisch.</span></li></ul>
+    </div>
   </section>
 
   <section class="dk3-s" aria-labelledby="h-st">
@@ -68,14 +68,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
     </div>
   </section>
 
-  <section class="sx is-tight" aria-labelledby="h-wb">
-    <div class="wx">
-      <h2 class="h2" id="h-wb" style="margin-bottom:40px">Was wir <em>bauen</em></h2>
-      <div class="sl">{serviceGroups.map((g) => <div><h3>{g.h}</h3><ul>{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>)}</div>
-      <p class="ctr"><a class="b b-line" href="/leistungen">Alle Leistungen ansehen</a></p>
-    </div>
-  </section>
-
   <section class="vl-s" aria-labelledby="h-vl">
     <div class="vl">
       <h2 class="h2" id="h-vl">Wofür wir <em>stehen</em></h2>
@@ -89,7 +81,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
       <p class="kq-n">Andreas Klose, Inhaber, Immobilien Klose</p>
     </div>
   </section>
-  <LogoRow centre n={10} label="Unternehmen in sieben Ländern arbeiten mit uns" />
+  <LogoRow centre n={9} label="Unternehmen in sieben Ländern arbeiten mit uns" />
 
   <section class="sx is-tight" aria-labelledby="h-wo">
     <div class="wx"><div class="wo">

@@ -40,3 +40,5 @@ Read this before changing anything visual. The direction is fixed. Change one se
 - Reviews: one large voice in the middle, the next ones at both sides (`.rvc`), on the light grey panel.
 - Motion lives in `public/js/motion.js` and `stage.css`: words come into focus, the active slide moves slowly and its work card builds up line by line, photos open when they come into view. One idea per section, no fade-up on everything, and nothing moves for visitors who ask for less motion. All text is in the HTML without JavaScript.
 - New blocks use the prefixes `mrn-`, `nvp-`, `isl-`, `rvc-`. Check a new prefix against the old CSS first, short names collide.
+- Service and trade pages: "Was wir bauen" is always the bento (`Bento.astro`), one small product scene per item (`src/data/minis.js`, add an entry for every new title). Then the calculator (`Calc.astro`, the visitor's own figures, never a promise), then Peer with the date (`Ask.astro`, update the date only when the page changed).
+- The check page shows an example result. Über uns opens with one very large sentence, the moving line of services and pictures from our clients' worlds.

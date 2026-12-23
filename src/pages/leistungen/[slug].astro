@@ -3,6 +3,10 @@ import Base from '../../layouts/Base.astro';
 import Scene from '../../components/Scene.astro';
 import Cta from '../../components/Cta.astro';
 import { review } from '../../data/reviews.js';
+import Bento from '../../components/Bento.astro';
+import Calc from '../../components/Calc.astro';
+import Ask from '../../components/Ask.astro';
+import { lead } from '../../data/minis.js';
 import Faq from '../../components/Faq.astro';
 import ResultCard from '../../components/ResultCard.astro';
 import services from '../../../content/services.json';
@@ -39,11 +43,14 @@ const glance = ({
   'ki-sicherheit': [FP, 'Umfang und Termin vorab vereinbart', 'Der Bericht und alle Änderungen'],
 })[s.slug];
 const voice = review[{ websites: 'timon', 'sichtbarkeit-google-ki': 'kim', 'ki-beratung': 'ilyes', 'google-ads': 'gary' }[s.slug]];
+const calc = { 'ki-rezeption': 'missed', 'ki-software': 'hours', crm: 'missed', 'backoffice-automatisierung': 'hours', websites: 'visits', 'ki-beratung': 'hours' }[s.slug];
+const ask = { 'lead-radare': 'Welche Signale verraten Ihren nächsten Kunden?', 'ki-rezeption': 'Möchten Sie die Rezeption einmal hören?', 'ki-software': 'Haben Sie schon eine Idee im Kopf?', crm: 'Womit arbeitet Ihr Vertrieb heute?', 'backoffice-automatisierung': 'Welche Aufgabe nervt Ihr Team am meisten?', 'sichtbarkeit-google-ki': 'Möchten Sie wissen, warum ChatGPT andere nennt?', websites: 'Was soll Ihre neue Website für Sie tun?', 'google-ads': 'Lohnen sich Anzeigen für Ihr Angebot?', 'ki-beratung': 'Wo würden Sie mit KI anfangen?', 'ki-sicherheit': 'Hatten Sie schon einen verdächtigen Vorfall?' }[s.slug];
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'] },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: s.title, dateModified: '2026-12-23', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Leistungen', item: 'https://mangostudio.ai/leistungen' }, { '@type': 'ListItem', position: 2, name: s.name, item: url }] },
 ];
@@ -82,10 +89,13 @@ const schema = [
     <section class="sx sv-b" aria-labelledby="h-bu">
       <div class="wx">
         <h2 class="h2" id="h-bu">{s.slug === 'ki-beratung' ? 'Was Sie bekommen' : 'Was wir für Sie bauen'}</h2>
-        <ul class="sv-bl">{s.build.map(([t, d, g]) => <li><h3>{t}</h3><p>{d}</p><p class="g">{g}</p></li>)}</ul>
+        <Bento items={s.build} photo={lead[s.slug]} />
       </div>
     </section>
   </div>
+
+  {calc && <Calc kind={calc} />}
+  <Ask topic={ask} />
 
   <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">

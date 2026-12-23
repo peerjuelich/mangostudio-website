@@ -9,8 +9,14 @@
     all('[data-v]', r).forEach(function (b) { b.addEventListener('click', function () { to(m + +b.getAttribute('data-v')); }); });
     to(1, true); mark();
   });
+  all('[data-calc]').forEach(function (c) {
+    var k = c.getAttribute('data-calc'), r = all('input[type=range]', c), out = c.querySelector('[data-out]'), nf = function (x) { return Math.round(x).toLocaleString('de-DE'); };
+    var run = function () { var a = +r[0].value, b = +r[1].value; r.forEach(function (e) { var o = e.parentNode.querySelector('output'), u = o.getAttribute('data-u'); o.textContent = nf(+e.value) + (u ? ' ' + u : ''); e.style.setProperty('--f', (e.value - e.min) / (e.max - e.min) * 100 + '%'); }); out.textContent = nf(k === 'hours' ? a * b * 46 : k === 'missed' ? a * 48 * b / 5 : a / 100 * 12 * b / 5); };
+    r.forEach(function (e) { e.addEventListener('input', run); });
+  });
   if (!still && window.IntersectionObserver) {
     var io = new IntersectionObserver(function (e) { e.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('is-in'); io.unobserve(x.target); } }); }, { threshold: .2 });
+    all('.bto .mi').forEach(function (e) { if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('mi-go'); io.observe(e); } });
     all('.tr-v, .stl-v, .bnd').forEach(function (e) { if (e.getBoundingClientRect().top > innerHeight) { e.style.setProperty('--opr', getComputedStyle(e).borderRadius); e.classList.add('op'); io.observe(e); } });
   }
 })();

@@ -1,0 +1,23 @@
+---
+// A small product scene inside a card. Content comes from src/data/minis.js. Decorative: the card text says the same in words.
+const { m, q } = Astro.props; const [k, ...d] = m;
+const pts = '0,62 24,58 48,60 72,46 96,50 120,36 144,38 168,22 192,26 216,8';
+---
+<div class={`mi is-${k}`} aria-hidden="true">
+  {k === 'chat' && d.map(([w, t]) => <p class={`mi-${w}`}>{t}</p>)}
+  {k === 'list' && <div class="mi-w"><p class="mi-t">{d[0]}</p>{d.slice(1).map(([a, b]) => <p class="mi-r"><span>{a}</span><b>{b}</b></p>)}</div>}
+  {k === 'doc' && <div class="mi-w"><p class="mi-t">{d[0]}</p>{d.slice(1).map(([a, b]) => <p class="mi-r"><span>{a}</span><b>{b}</b></p>)}</div>}
+  {k === 'bon' && <div class="mi-w"><p class="mi-t">{d[0]}</p>{d.slice(1).map(([a, b]) => <p class="mi-r"><span>{a}</span><b>{b}</b></p>)}</div>}
+  {k === 'search' && <><p class="mi-s">{d[0] || q}</p><div class="mi-w"><p class="mi-u">{d[1 + 1]}</p><p class="mi-l">{d[1]}</p><i style="width:92%"></i><i style="width:70%"></i></div></>}
+  {k === 'cal' && <div class="mi-w"><p class="mi-t">{d[0]}</p>{d.slice(1).map(([a, b]) => <p class:list={['mi-c', b && 'is-on']}><span>{a}</span><b>{b}</b></p>)}</div>}
+  {k === 'steps' && <div class="mi-w"><p class="mi-t">{d[0]}</p>{d.slice(1).map(([a, b]) => <p class="mi-p"><i></i><b>{a}</b><span>{b}</span></p>)}</div>}
+  {k === 'chart' && <div class="mi-w"><p class="mi-t">{d[0]}</p><svg viewBox="0 0 216 70" preserveAspectRatio="none"><polyline points={pts} /></svg><p class="mi-g">{d[1]}</p></div>}
+  {k === 'bars' && <div class="mi-w"><p class="mi-t">{d[0]}</p>{d.slice(1).map(([a, b, me]) => <p class:list={['mi-b', me && 'is-me']}><span>{a}</span><i style={`--v:${b}%`}></i></p>)}</div>}
+  {k === 'tiers' && <div class="mi-3">{d.map(([a, b], i) => <p class:list={[i === 1 && 'is-on']}><span>{a}</span><b>{b}</b></p>)}</div>}
+  {k === 'board' && <div class="mi-k">{d.map(([h, ...c]) => <div><p>{h}</p>{c.map((x) => <b>{x}</b>)}</div>)}</div>}
+  {k === 'stars' && <div class="mi-w"><p class="mi-t">{d[1]}</p><p class="mi-x">{[1, 2, 3, 4, 5].map(() => <svg viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z" /></svg>)}</p><p>„{d[0]}“</p></div>}
+  {k === 'web' && <div class="mi-f"><p><i></i><i></i><i></i></p><div style={d[1] ? `background-image:linear-gradient(90deg,rgba(12,12,14,.72),rgba(12,12,14,.2)),url(/m/${d[1]}.webp)` : undefined} class:list={[!d[1] && 'is-l']}><b>{d[0]}</b><span>Anfragen</span></div></div>}
+  {k === 'mail' && <div class:list={['mi-w', d[2] && 'is-bad']}><p class="mi-u">{d[2] ? 'E-Mail an Ihre Buchhaltung' : 'E-Mail an Ihre Kunden'}</p><p class="mi-l">{d[0]}</p><p class="mi-g">{d[1]}</p></div>}
+  {k === 'video' && <div class="mi-v" style={`background-image:url(/m/${d[0]}.webp)`}><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg></div>}
+  {k === 'map' && <div class="mi-m"><i style="left:24%;top:42%"></i><i style="left:46%;top:62%"></i><i style="left:66%;top:34%"></i><p><b>Lindenweg 4</b>Dach von 1971, neuer Eigentümer</p></div>}
+</div>
