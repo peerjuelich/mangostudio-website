@@ -584,7 +584,7 @@ a.rk:hover h3 { color: var(--ember); }
 .rv-i blockquote { margin: 0 auto; max-width: 1040px; font-size: clamp(24px, 2.9vw, 38px); line-height: 1.25; letter-spacing: -.02em; font-weight: 500; text-wrap: balance; }
 .rv-i figcaption { margin-top: 28px; font-size: 15px; color: var(--graphite); } .rv-i figcaption b { display: block; font-size: 16px; color: var(--ink); font-weight: 600; margin-bottom: 2px; }
 .rv-d { display: flex; justify-content: center; gap: 8px; margin: 28px 0 0; }
-.rv-d button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; background: #cfcac2; cursor: pointer; transition: width .2s, background .2s; } .rv-d button[aria-selected="true"] { width: 28px; background: var(--ink); }
+.rv-d button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; background: #cfcac2; cursor: pointer; transition: width .2s, background .2s; } .rv-d button[aria-expanded="true"] { width: 28px; background: var(--ink); }
 .kq .kq-g { margin-top: 28px; }
 
 /* 16.12.: photographs behind every hero panel and result card */
@@ -739,7 +739,7 @@ h3 { font-weight: 500; }
 .hs-k { color: #fff; }
 .rv-d { gap: 0; } .rv-d button { width: 28px; height: 28px; background: none; position: relative; border-radius: 0; }
 .rv-d button::before { content: ""; position: absolute; left: 10px; right: 10px; top: 12px; height: 4px; background: #b9b5ae; }
-.rv-d button[aria-selected="true"] { width: 44px; background: none; } .rv-d button[aria-selected="true"]::before { background: var(--ink); left: 8px; right: 8px; }
+.rv-d button[aria-expanded="true"] { width: 44px; background: none; } .rv-d button[aria-expanded="true"]::before { background: var(--ink); left: 8px; right: 8px; }
 
 /* 16.12. Peer's homepage feedback */
 /* Hero: the button sits at the same height on every slide; longer headlines grow upwards */

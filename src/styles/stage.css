@@ -134,3 +134,5 @@
 .hq li { display: block; min-height: 0; padding: 26px 28px 30px; }
 .mi-c.is-on + .is-on { margin-top: 4px; } .is-ph .mi-k > div { background: rgba(255,255,255,.9); }
 @media (max-width: 767px) { .abt-f { grid-template-columns: 1fr 2.6fr 1fr; } .abt-f .is-w { object-position: 62% 20%; } }
+.hq li:nth-child(5)::before, .hq li:nth-child(5)::after { color: #fff !important; }
+.vh-p { background-image: var(--d); } @media (max-width: 767px) { .vh-p { background-image: var(--p); } }

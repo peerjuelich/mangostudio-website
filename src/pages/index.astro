@@ -50,10 +50,10 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base preloadImg="/m/hero-strasse.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
+<Base preloadImg="/m/hero-strasse.webp" preloadPhone="/m/hero-strasse-phone.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
 
   <section class="vh" data-hero data-vh aria-labelledby="h1">
-    {slides.map((x, i) => <div class:list={['vh-p', i === 0 && 'is-on']} style={i === 0 ? `background-image:url(/m/${x.img}.webp)` : undefined} data-bg={i ? `/m/${x.img}.webp` : undefined} aria-hidden="true"></div>)}
+    {slides.map((x, i) => <div class:list={['vh-p', i === 0 && 'is-on']} style={i === 0 ? `--d:url(/m/${x.img}.webp);--p:url(/m/${x.img}-phone.webp)` : undefined} data-bg={i ? x.img : undefined} aria-hidden="true"></div>)}
     <div class="wx vh-in">
       <h1 id="h1">{'Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt'.split(' ').map((w, i) => <><span style={`--i:${i}`}>{w}</span>{' '}</>)}</h1>
       <div class="vh-l">{slides.map((x, i) => <p class:list={[i === 0 && 'is-on']}>{x.p}</p>)}</div>
@@ -127,14 +127,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     <div class="wx">
       <h2 class="d2" id="h-l">Was wir für Sie bauen</h2>
       <div class="sw2-g">
-        <div class="sw2-t" role="tablist" aria-label="Leistungen">
-          {shows.map(([h, p, u, n], i) => <div class:list={['sw2-i', i === 0 && 'is-on']}><button type="button" role="tab" id={`sw-t${i}`} aria-controls={`sw-p${i}`} aria-selected={i === 0 ? 'true' : 'false'}>{h}</button><div class="sw2-x"><div><p>{p}</p><a class="tl-a" href={u}>Mehr zu {n}</a></div></div></div>)}
+        <div class="sw2-t">
+          {shows.map(([h, p, u, n], i) => <div class:list={['sw2-i', i === 0 && 'is-on']}><button type="button" id={`sw-t${i}`} aria-controls={`sw-p${i}`} aria-expanded={i === 0 ? 'true' : 'false'}>{h}</button><div class="sw2-x"><div><p>{p}</p><a class="tl-a" href={u}>Mehr zu {n}</a></div></div></div>)}
         </div>
         <div class="sw2-s">
-          <div role="tabpanel" id="sw-p0" aria-labelledby="sw-t0"><div class="sw2-gr"><Growth id="fg" name="Fischer & Geserich, Berlin" small /><Growth id="jv" name="Juan Valdez, Neuseeland" small /></div></div>
-          <div role="tabpanel" id="sw-p1" aria-labelledby="sw-t1" hidden><Work w={storyOf['fischer-geserich'].work} /></div>
-          <div role="tabpanel" id="sw-p2" aria-labelledby="sw-t2" hidden><Scene of="lead-radare" label={false} lazy /></div>
-          <div role="tabpanel" id="sw-p3" aria-labelledby="sw-t3" hidden><Scene of="ki-rezeption" label={false} /></div>
+          <div data-swp id="sw-p0"><div class="sw2-gr"><Growth id="fg" name="Fischer & Geserich, Berlin" small /><Growth id="jv" name="Juan Valdez, Neuseeland" small /></div></div>
+          <div data-swp id="sw-p1" hidden><Work w={storyOf['fischer-geserich'].work} /></div>
+          <div data-swp id="sw-p2" hidden><Scene of="lead-radare" label={false} lazy /></div>
+          <div data-swp id="sw-p3" hidden><Scene of="ki-rezeption" label={false} /></div>
         </div>
       </div>
       <p class="sw2-r">Außerdem bauen wir {rest.map(([n, , u], i) => <>{i > 0 && (i === rest.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>)}.</p>
@@ -161,14 +161,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         var go = function (n) { k = (n + pics.length) % pics.length; on(pics, k); on(tx, k); on(cd, k); on(tb, -1); void h.offsetWidth; on(tb, k); };
         var play = function () { clearInterval(tm); if (!still) tm = setInterval(function () { go(k + 1); }, 7000); };
         [].forEach.call(tb, function (b, i) { b.addEventListener('click', function () { go(i); play(); }); });
-        window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { e.style.backgroundImage = 'url(' + e.getAttribute('data-bg') + ')'; }); });
+        window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { var u = e.getAttribute('data-bg'); e.style.setProperty('--d', 'url(/m/' + u + '.webp)'); e.style.setProperty('--p', 'url(/m/' + u + '-phone.webp)'); }); });
         play();
       }
       var r = document.querySelector('[data-tr]'), s = r.querySelector('select'), n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l'), v = r.querySelectorAll('.tr-v img'), qs = document.querySelectorAll('.aq-q');
       var pick = function () { n.textContent = s.options[s.selectedIndex].text; [l, v, qs].forEach(function (g) { [].forEach.call(g, function (x, i) { x.hidden = i !== s.selectedIndex; }); }); };
       s.addEventListener('change', pick); pick();
-      var w = document.querySelector('[data-sw]'), wt = w.querySelectorAll('.sw2-i'), wp = w.querySelectorAll('[role=tabpanel]');
-      [].forEach.call(wt, function (x, i) { x.querySelector('button').addEventListener('click', function () { [].forEach.call(wt, function (y, j) { y.classList.toggle('is-on', j === i); y.querySelector('button').setAttribute('aria-selected', j === i); wp[j].hidden = j !== i; }); }); });
+      var w = document.querySelector('[data-sw]'), wt = w.querySelectorAll('.sw2-i'), wp = w.querySelectorAll('[data-swp]');
+      [].forEach.call(wt, function (x, i) { x.querySelector('button').addEventListener('click', function () { [].forEach.call(wt, function (y, j) { y.classList.toggle('is-on', j === i); y.querySelector('button').setAttribute('aria-expanded', j === i); wp[j].hidden = j !== i; }); }); });
       var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('.kd-i'), m = 0;
       [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; }); }); });
     })();
