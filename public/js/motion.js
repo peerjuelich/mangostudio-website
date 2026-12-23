@@ -20,3 +20,31 @@
     all('.tr-v, .stl-v, .bnd').forEach(function (e) { if (e.getBoundingClientRect().top > innerHeight) { e.style.setProperty('--opr', getComputedStyle(e).borderRadius); e.classList.add('op'); io.observe(e); } });
   }
 })();
+// Homepage: the stage ("Ich führe ..."), the question on the phone and the scenes that play when they come into view.
+(function () {
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches, all = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var play = function (e) { e.classList.remove('go'); void e.offsetWidth; if (!still) e.classList.add('go'); };
+  var seen = function (e, on, off) { if (!window.IntersectionObserver) return on(); new IntersectionObserver(function (x) { x[x.length - 1].isIntersecting ? on() : off && off(); }, { threshold: .35 }).observe(e); };
+  var x = document.querySelector('[data-kx]'), aq = document.querySelector('[data-aq]');
+  if (x) {
+    var sel = x.querySelector('select'), name = x.querySelector('[data-tr-n]'), p = x.querySelector('.kx-p'), im = all('img[data-src], .kx-p > img', x).filter(function (i) { return i.parentNode === p; }), g = all('.kx-g', x), first = all('.kx-s', p), tpl = all('template[data-tpl]', x), k = 0, on = false, tm;
+    var go = function (n) { var sc = all('.kx-s', p); k = n % sc.length; clearTimeout(tm); x.classList.remove('is-play');
+      sc.forEach(function (e, i) { e.hidden = i !== k; e.classList.remove('go'); }); all('button', g[sel.selectedIndex]).forEach(function (b, i) { b.classList.toggle('is-on', i === k); });
+      if (on) { play(sc[k]); if (!still) { void x.offsetWidth; x.classList.add('is-play'); tm = setTimeout(function () { go(k + 1); }, 8000); } } };
+    var pick = function () { var n = sel.selectedIndex; name.textContent = sel.options[n].text; g.forEach(function (e, i) { e.hidden = i !== n; });
+      im.forEach(function (e, i) { if (i === n && e.dataset.src) { e.src = e.dataset.src; e.removeAttribute('data-src'); } e.hidden = i !== n; });
+      all('.kx-s', p).forEach(function (e) { e.remove(); }); (n ? all('.kx-s', tpl[n - 1].content.cloneNode(true)) : first).forEach(function (e) { p.appendChild(e); });
+      if (aq) all('.aqs-q', aq).forEach(function (e, i) { e.hidden = i !== n; }); go(0); };
+    sel.addEventListener('change', pick); g.forEach(function (e) { all('button', e).forEach(function (b, i) { b.addEventListener('click', function () { on = true; go(i); }); }); });
+    if (sel.selectedIndex > 0) pick(); seen(p, function () { if (!on) { on = true; go(k); } }, function () { on = false; clearTimeout(tm); });
+  }
+  if (aq) {
+    var b = all('.aqx-b button', aq), inp = aq.querySelector('input'), me = aq.querySelector('[data-me]'), done = false;
+    var set = function (n) { b.forEach(function (e, i) { e.classList.toggle('is-on', i === n); e.setAttribute('aria-pressed', i === n); }); aq.classList.toggle('is-mango', n === 1); play(aq); };
+    b.forEach(function (e, i) { e.addEventListener('click', function () { done = true; set(i); }); });
+    inp.addEventListener('input', function () { var v = inp.value.trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0]; me.textContent = v || 'Ihr Unternehmen'; if (v && !aq.classList.contains('is-mango')) set(1); done = true; });
+    var once = false; seen(aq, function () { if (once) return; once = true; play(aq); if (!still) setTimeout(function () { if (!done) set(1); }, 5200); });
+  }
+  all('.sw2-c, .cst').forEach(function (e) { seen(e, function () { if (!e.classList.contains('go')) play(e); }); });
+  all('.sw2-i button').forEach(function (e, i) { if (i === 0) e.addEventListener('click', function () { play(document.querySelector('.sw2-c')); }); });
+})();

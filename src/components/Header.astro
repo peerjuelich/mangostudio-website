@@ -119,19 +119,5 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
     [].forEach.call(h.querySelectorAll('[data-hd-burger]'), function (b) { b.addEventListener('click', function () { mm(panel.hidden); }); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { hide(); mm(false); } });
     document.addEventListener('click', function (e) { if (open && !h.contains(e.target)) hide(); });
-    // "Gespräch buchen" opens the booking calendar on top of the page. Calendly loads only on that click.
-    var CAL = 'https://calendly.com/peer-mangostudio/kostenlose-erstberatung', calS = null;
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href$="/kontakt"]');
-      if (!a || e.metaKey || e.ctrlKey || e.shiftKey || !/Gespräch (mit Peer )?buchen\s*$/.test(a.textContent)) return;
-      if (/\/kontakt$/.test(location.pathname.replace(/\.html$/, ''))) return;
-      e.preventDefault(); mm(false);
-      var go = function () { window.Calendly.initPopupWidget({ url: CAL }); };
-      if (window.Calendly) return go();
-      if (calS) return;
-      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://assets.calendly.com/assets/external/widget.css'; document.head.appendChild(l);
-      calS = document.createElement('script'); calS.src = 'https://assets.calendly.com/assets/external/widget.js'; calS.async = true;
-      calS.onload = go; calS.onerror = function () { location.href = a.href; }; document.head.appendChild(calS);
-    });
   })();
 </script>

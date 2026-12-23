@@ -5,6 +5,8 @@ import '../styles/site.css';
 import '../styles/v3.css';
 import '../styles/look.css';
 import '../styles/stage.css';
+import '../styles/live.css';
+import Book from '../components/Book.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -58,8 +60,10 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://mangostudio.ai/og.png" />
     <link rel="alternate" type="application/rss+xml" title="Mango Studio Insights" href="/wissen/feed.xml" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-192.png?v=2" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
     <slot name="head" />
   </head>
@@ -68,6 +72,8 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <Header />
     <main id="inhalt"><slot /></main>
     <Footer />
+    <dialog class="bk" id="bk" aria-label="Gespräch buchen"><Book /><button class="bk-x" type="button" aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button></dialog>
     <script is:inline src="/js/motion.js" defer></script>
+    <script is:inline src="/js/book.js" defer></script>
   </body>
 </html>

@@ -27,8 +27,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
     <div class="abt-f">
       <img src="/m/hero-handwerk.webp" alt="Handwerker in seiner Werkstatt" />
       <img src="/m/foto-kaffeebohnen.webp" alt="Kaffeebohnen, für Juan Valdez in Neuseeland" />
-      <img class="is-w" src="/m/gruender-mango-studio-portrait-desktop.webp" alt="Jesús Agamez und Peer Jülich, die Gründer von Mango Studio" />
-      <img src="/m/case-fischer-geserich.webp" alt="Wohnhaus in Berlin, für Fischer &amp; Geserich" />
+      <img class="is-w" src="/m/live-altbau.webp" alt="Altbauwohnung in Berlin, für Maklerbüros" />
+      <img src="/m/br-fitness-und-pilatesstudios.webp" alt="Pilatesstudio, für Fitness und Studios" />
       <img src="/m/foto-getreidefeld.webp" alt="Getreidefeld, für den Michaelshof Sammatz" />
     </div>
   </section>
@@ -48,23 +48,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
   </section>
 
   <section class="sx" aria-labelledby="h-fo">
-    <div class="wx">
-      <h2 class="h2" id="h-fo" style="margin-bottom:40px">Die <em>Gründer</em></h2>
-      <ul class="fd">
-        {founders.map((f) => (
-          <li>
-            <img src={f.img} alt={f.n} loading="lazy" />
-            <div>
-              <h3>{f.n}</h3>
-              <p class="fd-r">{f.r}</p>
-              <p class="chips is-s">{f.chips.map((c) => <span>{c}</span>)}</p>
-              <p>{f.p}</p>
-              <p class="fd-l">Sprachen: {f.l}</p>
-              <a class="b b-line" href={f.u}>Zum Profil</a>
-            </div>
-          </li>
-        ))}
-      </ul>
+    <div class="wx abf">
+      <h2 class="h2" id="h-fo">Mit wem Sie sprechen</h2>
+      <ul>{[...founders].reverse().map((f) => <li><img src={f.img} alt={f.n} loading="lazy" width="88" height="88" /><div><h3>{f.n}</h3><p class="abf-r">{f.r}</p><p>{f.p}</p><p class="abf-r">Spricht {f.l.replace(', ', ' und ')}. <a href={f.u}>Zum Profil</a></p></div></li>)}</ul>
     </div>
   </section>
 

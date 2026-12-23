@@ -6,26 +6,18 @@ import { serviceGroups, industries } from '../data/nav.js';
 import { stories } from '../data/stories.js';
 import { byslug } from '../data/cases.js';
 import Scene from '../components/Scene.astro';
-import Growth from '../components/Growth.astro';
+import Live from '../components/Live.astro';
+import Logos from '../components/Logos.astro';
+import { live, climb } from '../data/live.js';
 import Work from '../components/Work.astro';
 import { reviews } from '../data/reviews.js';
 import { storyOf } from '../data/stories.js';
 import { trades, asks } from '../data/trades.js';
 
-const L = (f, alt) => ({ src: `/m/${f}`, alt });
-const logos = [
-  L('6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', 'Michaelshof Sammatz'),
-  L('6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg', 'Juan Valdez Neuseeland'),
-  L('6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad.svg', 'Fischer & Geserich'),
-  L('6af625a42c245e5df22c52df-logo-hanseherz-immobilien-ink-9883ad.svg', 'HanseHerz Immobilien'),
-  L('6af8714cbbd12af8ea23d092-r19-logo-your-web-team-ink-7d506d.svg', 'Your Web Team'),
-  L('6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg', 'Cargobolt'),
-  L('6af8714c4191fdadf3cd693b-r19-logo-autorenexpress-ink-6e7f58.svg', 'Autorenexpress'),
-  L('6af625a4c3e3eda5fd90c668-logo-maak-immobilien-ink-ce6d0d.svg', 'Maak Immobilien'),
-  L('6b1af2130d4aaec6ff0ccc38-r24-logo-calla-ref-ink-f0e257.svg', 'Calla REF'),
-  L('6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg', 'The Jetset Society'),
-];
 const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
+const shown = ['fischer-geserich', 'juan-valdez-nz', 'hanseherz-immobilien', 'michaelshof-sammatz'].map((x) => stories.find((s) => s.slug === x));
+const book = { t: 'Ein ganzes Buch', to: 'Eingescannt, übersetzt und als Dokument gespeichert', r: [['Seiten einlesen', 'fertig'], ['Übersetzen', 'fertig'], ['Neu setzen', 'fertig']], sum: 'rund 1 Stunde', ok: 'Früher waren es 15 Stunden' };
+const prices = [['Kostenloser Check', '0 €', '/kostenloser-check'], ['Sichtbarkeits-Analyse', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'], ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'], ['Umsetzung', 'ab 1.900 €', '/preise'], ['Neue Website', 'ab 3.500 €', '/leistungen/websites']];
 const slides = [
   { k: 'Sichtbarkeit', img: 'hero-strasse', p: 'Wir machen Sie bei Google und ChatGPT sichtbar und bauen die Website, die aus Besuchern Kunden macht.' },
   { k: 'Automatisierung', img: 'hero-empfang', p: 'Wir bauen Assistenten, die Anfragen beantworten, Termine eintragen und Angebote schreiben, auch nach Feierabend.' },
@@ -35,7 +27,7 @@ const slides = [
 const rvPic = { timon: 'case-fischer-geserich', klose: 'bielefeld', ilyes: 'foto-getreidefeld', daniel: 'case-daniel-schuetz' };
 const rv = ['timon', 'klose', 'ilyes', 'kim', 'daniel', 'gary', 'boris', 'kirill'].map((i) => reviews.find((r) => r.id === i));
 const shows = [
-  ['Gefunden werden', 'Kunden fragen Google und ChatGPT. Wir sorgen dafür, dass dort Ihr Name steht. So oft erscheinen zwei unserer Kunden heute jeden Tag bei Google.', '/leistungen/sichtbarkeit-google-ki', 'Ihrer Sichtbarkeit'],
+  ['Gefunden werden', 'Kunden fragen Google und ChatGPT. Wir sorgen dafür, dass dort Ihr Name steht.', '/leistungen/sichtbarkeit-google-ki', 'Ihrer Sichtbarkeit'],
   ['Besucher zu Kunden machen', 'Eine Website, die auf dem Handy so gut verkauft wie am Schreibtisch. Diese hier haben wir für Fischer & Geserich in Berlin gebaut.', '/leistungen/websites', 'Websites'],
   ['Aufträge vor allen anderen finden', 'Ein Radar zeigt Ihnen, wer bald Bedarf hat. Tippen Sie auf ein Haus und sehen Sie, was sein altes Dach als Auftrag wert ist.', '/leistungen/lead-radare', 'Lead-Radaren'],
   ['Keine Anfrage mehr verpassen', 'Ihr Kunde schreibt um 21:47 Uhr. Die KI-Rezeption antwortet sofort, und morgens liegt das Angebot zur Freigabe bereit.', '/leistungen/ki-rezeption', 'unserer KI-Rezeption'],
@@ -59,59 +51,56 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <div class="vh-l">{slides.map((x, i) => <p class:list={[i === 0 && 'is-on']}>{x.p}</p>)}</div>
       <p class="vh-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg b-gl" href="#kunden">Kunden ansehen</a></p>
     </div>
-    <div class="vhc" aria-hidden="true">
-      <div class="vhc-c is-on"><p class="vhc-h">Ihr Kunde fragt ChatGPT</p><p class="vhc-q">Welcher Makler in Hamburg ist gut?</p><p class="vhc-o">Diese drei kann ich empfehlen:</p><p class="vhc-l"><span>1.</span><b>Ihr Unternehmen</b></p><p class="vhc-l"><span>2.</span><i></i></p><p class="vhc-l"><span>3.</span><i></i></p></div>
-      <div class="vhc-c"><p class="vhc-h">Ihre KI-Rezeption, 21:47 Uhr</p><p class="vhc-q is-l">Haben Sie noch Termine frei?</p><p class="vhc-q is-d">Ja, gern. Passt Ihnen Donnerstag um 10&nbsp;Uhr?</p><p class="vhc-k"><b>Donnerstag, 10:00</b>Termin ist eingetragen</p></div>
-      <div class="vhc-c"><p class="vhc-h">Auftrag Familie Petersen</p>{[['Anruf', 'angenommen'], ['Aufmaß', '12 Fotos'], ['Angebot', 'unterschrieben'], ['Rechnung', 'bezahlt']].map(([a, b]) => <p class="vhc-r"><b>{a}</b><span>{b}</span></p>)}</div>
-      <div class="vhc-c"><p class="vhc-h">Sicherheitsprüfung</p>{[['Altes Admin-Konto', 'geschlossen'], ['Offene Kundendaten', 'geschützt'], ['Gefälschte Rechnung', 'erkannt'], ['Fehlendes Update', 'eingespielt']].map(([a, b]) => <p class="vhc-r"><b>{a}</b><span>{b}</span></p>)}</div>
-    </div>
     <div class="wx vh-t">{slides.map((x, i) => <button type="button" class:list={[i === 0 && 'is-on']}><i></i>{x.k}</button>)}</div>
   </section>
 
-  <section class="lgx" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} loading="lazy" /></li>)}</ul></div></section>
+  <Logos />
 
-  <section class="s-x tr" aria-labelledby="h-tr" data-tr>
-    <div class="wx tr-g">
-      <div class="tr-v">{trades.map(([n, u], i) => <img src={i === 0 ? '/m/dachdecker.webp' : `/m/br-${u.slice(1)}.webp`} alt="" loading="lazy" hidden={i > 0} />)}</div>
-      <div>
-        <h2 class="d2" id="h-tr">Ich führe <span class="tr-s"><select aria-label="Ihre Branche">{trades.map(([n], i) => <option value={i}>{n}</option>)}</select><b aria-hidden="true" data-tr-n>{trades[0][0]}</b></span></h2>
-        {trades.map(([n, u, l], i) => (
-          <div class="tr-l" hidden={i > 0}>
-            <ul>{l.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
-            <a class="tl-a" href={u}>Mehr für {labels[u]}</a>
-          </div>
-        ))}
+  <section class="kx" aria-labelledby="h-tr" data-kx>
+    <div class="wx">
+      <div class="kx-h"><h2 id="h-tr">Ich führe <span class="tr-s"><select aria-label="Ihre Branche">{trades.map(([n], i) => <option value={i}>{n}</option>)}</select><b aria-hidden="true" data-tr-n>{trades[0][0]}</b></span></h2></div>
+      <div class="kx-p">
+        {trades.map(([, u], i) => <img src={i ? undefined : `/m/${live[u].img}.webp`} data-src={i ? `/m/${live[u].img}.webp` : undefined} alt="" loading="lazy" hidden={i > 0} />)}
+        {live[trades[0][1]].s.map((s, k) => <div class="kx-s" hidden={k > 0}><Live s={s} /></div>)}
       </div>
+      {trades.slice(1).map(([, u]) => <template data-tpl>{live[u].s.map((s) => <div class="kx-s" hidden><Live s={s} /></div>)}</template>)}
+      {trades.map(([, u, l], i) => (
+        <div class="kx-g" hidden={i > 0}>
+          <div class="kx-t">{l.map(([h, p], k) => <button type="button" class:list={[k === 0 && 'is-on']}><i></i><b>{h}</b><span>{p}</span></button>)}</div>
+          <p class="more"><a class="tl-a" href={u}>Mehr für {labels[u]}</a></p>
+        </div>
+      ))}
     </div>
   </section>
 
-  <section class="aq" aria-labelledby="h-aq" data-aq>
-    <div class="wx aq-g">
-      <div>
-        <h2 class="d2" id="h-aq">Wenn Kunden fragen, sollten Sie die Antwort sein</h2>
-        <p>Bevor jemand anruft, fragt er heute Google oder ChatGPT, und dort stehen fast immer Namen. Fehlt Ihrer, erfahren Sie nie, welchen Auftrag Sie verloren haben.</p>
-        <form action="/kostenloser-check" method="get">
-          <label for="aq-w">Wir zeigen Ihnen kostenlos, wen ChatGPT heute statt Ihnen nennt.</label>
-          <div class="aq-f"><input id="aq-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember" type="submit">Kostenlos prüfen</button></div>
-        </form>
-      </div>
-      <figure class="aq-c">
-        <figcaption>So fragen Ihre Kunden</figcaption>
-        {trades.map(([, u], i) => <p class="aq-q" hidden={i > 0}>{asks[u]}</p>)}
-        <p class="aq-a">Diese drei kann ich empfehlen:</p>
-        <ol aria-label="Drei Wettbewerber"><li><i style="width:58%"></i><span>Wettbewerber</span></li><li><i style="width:44%"></i><span>Wettbewerber</span></li><li><i style="width:66%"></i><span>Wettbewerber</span></li></ol>
-        <p class="aq-n"><mark>Ihr Unternehmen</mark> wird nicht genannt.</p>
-      </figure>
+  <section class="aqx" aria-labelledby="h-aq" data-aq>
+    <div class="aqx-p"><img src="/m/frage-handy.webp" alt="Eine Frau fragt auf dem Handy nach einer Empfehlung" width="1536" height="1024" loading="lazy" />
+      <div class="aqs" aria-hidden="true"><div>
+        {trades.map(([, u], i) => <p class="aqs-q" style="--i:0" hidden={i > 0}>{asks[u]}</p>)}
+        <p class="aqs-i" style="--i:3">Diese drei kann ich Ihnen empfehlen:</p>
+        <p class="aqs-r is-me" style="--i:5"><b data-me>Ihr Unternehmen</b><span>Sehr gute Bewertungen, klare Preise und schnelle Termine.</span></p>
+        {[[62, 88], [48, 76], [70, 82]].map(([a, b], i) => <p class:list={['aqs-r', i === 2 && 'is-x']} style={`--i:${6 + i}`}><i style={`width:${a}%`}></i><i style={`width:${b}%`}></i></p>)}
+        <p class="aqs-e">Frage stellen</p>
+      </div></div>
     </div>
+    <div class="wx"><div class="aqx-t">
+      <h2 id="h-aq">Wenn Kunden fragen, sollten Sie die Antwort sein</h2>
+      <p>Bevor jemand anruft, fragt er heute Google oder ChatGPT, und dort stehen fast immer Namen. Fehlt Ihrer, erfahren Sie nie, welchen Auftrag Sie verloren haben.</p>
+      <div class="aqx-b" role="group" aria-label="Antwort vergleichen"><button type="button" class="is-on" aria-pressed="true">Heute</button><button type="button" aria-pressed="false">Unser Ziel für Sie</button></div>
+      <form action="/kostenloser-check" method="get">
+        <label for="aq-w">Wir zeigen Ihnen kostenlos, wen ChatGPT heute statt Ihnen nennt.</label>
+        <div class="aq-f"><input id="aq-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember" type="submit">Kostenlos prüfen</button></div>
+      </form>
+    </div></div>
   </section>
 
   <section class="s-x" id="kunden" aria-labelledby="h-k" data-kd>
     <div class="wx">
       <div class="kd-h"><h2 class="d2" id="h-k">Für Kunden gebaut</h2><div class="kd-n"><button type="button" aria-label="Vorheriger Kunde" data-d="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Nächster Kunde" data-d="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div>
-      {stories.map((s, i) => (
-        <article class="kd-i" hidden={i > 0}>
-          <div class="kd-t"><p>{s.client}, {s.glance[1][1]}</p><h3>{s.h}</h3><ul>{s.built.map((b) => <li>{b}</li>)}</ul><a class="b b-ink" href={`/ergebnisse/${s.slug}`}>Geschichte lesen</a></div>
-          <a class="stl-v" href={`/ergebnisse/${s.slug}`} tabindex="-1" aria-hidden="true"><img class="stl-p" src={s.photo} alt="" loading="lazy" /><img class:list={['stl-l', byslug[s.slug].sq && 'is-sq']} src={byslug[s.slug].logo} alt="" loading="lazy" /></a>
+      {shown.map((s, i) => (
+        <article class:list={['cst', i === 0 && 'is-now', s.work?.bg === '#8ED462' && 'is-light']} style={`--bg:${s.work ? s.work.bg : '#3A2A16'}`} data-c hidden={i > 0}>
+          <div class="cst-t"><p>{s.client}, {s.glance[1][1]}</p><h3>{s.h}</h3><ul>{s.built.map((b) => <li>{b}</li>)}</ul><a class="b" href={`/ergebnisse/${s.slug}`}>Geschichte lesen</a></div>
+          <div class="cst-v">{s.work ? <><img class="wk-d2" src={`/m/${s.work.d}.webp`} alt={s.work.alt} loading="lazy" width="1280" height="800" />{s.work.p && <img class="wk-p2" src={`/m/${s.work.p}.webp`} alt="" loading="lazy" />}</> : <><img class="cst-i" src={s.photo} alt="" loading="lazy" /><Live s={['paper', book]} /></>}</div>
         </article>
       ))}
       <p class="more"><a class="tl-a" href="/ergebnisse">Alle Kunden ansehen</a></p>
@@ -131,7 +120,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
           {shows.map(([h, p, u, n], i) => <div class:list={['sw2-i', i === 0 && 'is-on']}><button type="button" id={`sw-t${i}`} aria-controls={`sw-p${i}`} aria-expanded={i === 0 ? 'true' : 'false'}>{h}</button><div class="sw2-x"><div><p>{p}</p><a class="tl-a" href={u}>Mehr zu {n}</a></div></div></div>)}
         </div>
         <div class="sw2-s">
-          <div data-swp id="sw-p0"><div class="sw2-gr"><Growth id="fg" name="Fischer & Geserich, Berlin" small /><Growth id="jv" name="Juan Valdez, Neuseeland" small /></div></div>
+          <div data-swp id="sw-p0"><div class="sw2-c"><Live s={['climb', climb]} /></div></div>
           <div data-swp id="sw-p1" hidden><Work w={storyOf['fischer-geserich'].work} /></div>
           <div data-swp id="sw-p2" hidden><Scene of="lead-radare" label={false} lazy /></div>
           <div data-swp id="sw-p3" hidden><Scene of="ki-rezeption" label={false} /></div>
@@ -141,12 +130,13 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="bnd" id="so-arbeiten-wir" style="background-image:url(/m/radar-dorf.webp)" aria-labelledby="h-p">
-    <div class="wx bnd-g">
+  <section class="s-x" id="so-arbeiten-wir" aria-labelledby="h-p">
+    <div class="wx"><div class="pzl">
       <div><h2 class="d2" id="h-p">Sie kennen den Preis, bevor wir anfangen</h2>
         <p>Nach dem ersten Gespräch bekommen Sie einen Plan mit Festpreis und Termin. Was wir bauen, gehört Ihnen.</p>
-        <a class="b b-white b-lg" href="/preise">Preise ansehen</a></div>
-    </div>
+        <a class="b b-ink" href="/preise">Alle Preise ansehen</a></div>
+      <ul>{prices.map(([n, p, u]) => <li><a href={u}>{n}<span>{p}</span></a></li>)}</ul>
+    </div></div>
   </section>
 
   <Faq faq={faq} />
@@ -156,21 +146,18 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var h = document.querySelector('[data-vh]');
       if (h) {
-        var pics = h.querySelectorAll('.vh-p'), tx = h.querySelectorAll('.vh-l p'), tb = h.querySelectorAll('.vh-t button'), cd = h.querySelectorAll('.vhc-c'), k = 0, tm;
+        var pics = h.querySelectorAll('.vh-p'), tx = h.querySelectorAll('.vh-l p'), tb = h.querySelectorAll('.vh-t button'), k = 0, tm;
         var on = function (l, n) { [].forEach.call(l, function (e, i) { e.classList.toggle('is-on', i === n); }); };
-        var go = function (n) { k = (n + pics.length) % pics.length; on(pics, k); on(tx, k); on(cd, k); on(tb, -1); void h.offsetWidth; on(tb, k); };
+        var go = function (n) { k = (n + pics.length) % pics.length; on(pics, k); on(tx, k); on(tb, -1); void h.offsetWidth; on(tb, k); };
         var play = function () { clearInterval(tm); if (!still) tm = setInterval(function () { go(k + 1); }, 7000); };
         [].forEach.call(tb, function (b, i) { b.addEventListener('click', function () { go(i); play(); }); });
         window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { var u = e.getAttribute('data-bg'); e.style.setProperty('--d', 'url(/m/' + u + '.webp)'); e.style.setProperty('--p', 'url(/m/' + u + '-phone.webp)'); }); });
         play();
       }
-      var r = document.querySelector('[data-tr]'), s = r.querySelector('select'), n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l'), v = r.querySelectorAll('.tr-v img'), qs = document.querySelectorAll('.aq-q');
-      var pick = function () { n.textContent = s.options[s.selectedIndex].text; [l, v, qs].forEach(function (g) { [].forEach.call(g, function (x, i) { x.hidden = i !== s.selectedIndex; }); }); };
-      s.addEventListener('change', pick); pick();
       var w = document.querySelector('[data-sw]'), wt = w.querySelectorAll('.sw2-i'), wp = w.querySelectorAll('[data-swp]');
       [].forEach.call(wt, function (x, i) { x.querySelector('button').addEventListener('click', function () { [].forEach.call(wt, function (y, j) { y.classList.toggle('is-on', j === i); y.querySelector('button').setAttribute('aria-expanded', j === i); wp[j].hidden = j !== i; }); }); });
-      var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('.kd-i'), m = 0;
-      [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; }); }); });
+      var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('[data-c]'), m = 0;
+      [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; x.classList.toggle('is-now', i === m); x.classList.toggle('go', i === m); }); }); });
     })();
   </script>
 </Base>

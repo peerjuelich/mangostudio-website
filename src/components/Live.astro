@@ -1,0 +1,41 @@
+---
+// One moving product scene. Everything is readable without motion; `.go` on the parent plays it. Content: src/data/live.js.
+const { s } = Astro.props; const [k, d] = s;
+const t = (n) => `--t:${n}s`;
+---
+<div class={`lx is-${k}`} aria-hidden="true">
+{k === 'page' && <><div class="lx-w lx-web">
+  <p class="lx-u"><i></i><span class="ty" style={`${t(.3)};--n:${d.u.length}`}>{d.u}</span></p>
+  <div class="lx-ph a" style={t(1.3)}><img src={`/m/${d.img}.webp`} alt="" loading="lazy" /><b>{d.h}</b><span>{d.p}</span><em>{d.b}</em></div>
+  <p class="lx-tg">{d.tags.map((x, i) => <span class="a" style={t(2.2 + i * .22)}>{x}</span>)}</p>
+</div><p class="lx-n a" style={t(4.2)}><i></i>{d.n}</p></>}
+{k === 'talk' && <div class="lx-w lx-tk">
+  <p class="lx-h"><i>{d.n.split(' ').slice(-1)[0][0]}</i><span><b>{d.n}</b>{d.c}</span></p>
+  {d.m.map(([w, x], i) => <p class:list={['lx-m a', w === 'a' && 'is-us']} style={t(.4 + i * 1.35)}>{x}</p>)}
+  <p class="lx-ok a" style={t(4.5)}><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span><b>{d.r[0]}</b>{d.r[1]}</span></p>
+</div>}
+{k === 'desk' && <div class="lx-w lx-dk">
+  <p class="lx-t">{d.t}</p>
+  <p class="lx-st">{d.s.map(([a, b], i) => <span class="a" style={t(.3 + i * .2)}><b>{b}</b>{a}</span>)}</p>
+  {d.r.map(([a, b, x, y], i) => <p class="lx-r a" style={t(1.1 + i * .3)}><span><b>{a}</b>{b}</span><em style={t(2.6 + i * .8)}><i>{x}</i><i>{y}</i></em></p>)}
+</div>}
+{k === 'radar' && <><div class="lx-w lx-map">
+  <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice"><g class="st"><path d="M-10 300C120 270 190 330 330 280S540 200 660 230" /><path d="M210 -10C230 120 180 210 240 460" /><path d="M430 -10C410 110 470 220 440 460" /><path d="M-10 110C140 130 260 90 660 90" /></g><g class="bl">{[[40, 40], [100, 34], [150, 150], [60, 170], [40, 220], [265, 130], [330, 125], [380, 180], [280, 190], [490, 120], [560, 125], [500, 270], [570, 280], [500, 340], [280, 330], [350, 340], [110, 330], [60, 370], [150, 390], [300, 30], [370, 32], [500, 28], [580, 36], [570, 350]].map(([x, y], i) => <rect x={x} y={y} width={34 + i % 3 * 8} height={26 + i % 2 * 8} transform={`rotate(${(i % 5 - 2) * 4} ${x} ${y})`} />)}</g></svg>
+  <u style="--d:0s"></u>{[[43, 34], [81, 33], [12, 43], [57, 78], [82, 67], [22, 83]].map(([x, y], i) => <i class:list={['a', i === 0 && 'is-on']} style={`left:${x}%;top:${y}%;${t(.7 + i * .28)}`}></i>)}
+  <p class="lx-t">{d.t}</p>
+</div><div class="lx-c a" style={t(2.7)}><b>{d.c[0]}</b><span>{d.c[1]}</span><strong>{d.c[2]}</strong><em class="a" style={t(4.1)}>{d.a}</em></div></>}
+{k === 'paper' && <><div class="lx-w lx-pa">
+  <p class="lx-t">{d.t}</p><p class="lx-to">{d.to}</p>
+  {d.r.map(([a, b], i) => <p class="lx-l a" style={t(.6 + i * .6)}><span>{a}</span><b>{b}</b></p>)}
+  <p class="lx-su a" style={t(2.6)}><span>{/€/.test(d.sum) ? 'Summe' : 'Zusammen'}</span><b>{d.sum}</b></p>
+</div><p class="lx-n a" style={t(3.6)}><i></i>{d.ok}</p></>}
+{k === 'app' && <div class="lx-f"><p class="lx-t">{d.t}</p>
+  {d.card && <div class="lx-cd a" style={t(.4)}><p>{Array.from({ length: d.dots[1] }, (_, i) => <i class:list={['a', i < d.dots[0] && 'is-f']} style={t(.8 + i * .16)}></i>)}</p><b>{d.card}</b></div>}
+  {(d.r || []).map(([a, b, c], i) => <p class="lx-l a" style={t(.4 + i * .4)}><span><b>{a}</b>{b}</span><strong>{c}</strong></p>)}
+  <p class="lx-bt" style={t(2.7)}>{d.b}</p>
+  <p class="lx-dn a" style={t(3.4)}><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><b>{d.ok[0]}</b><span>{d.ok[1]}</span></p>
+</div>}
+{k === 'sort' && <><div class="lx-w lx-so"><div class="lx-in">{d.d.map((x, i) => <p style={`--i:${i};${t(.8 + i * .6)}`}>{x}</p>)}</div><div class="lx-fo">{d.f.map(([a, b], i) => <p class="a" style={t(1.3 + i * .6)}><b>{a}</b><span>{b}</span></p>)}</div></div><p class="lx-n a" style={t(4)}><i></i>{d.n}</p></>}
+{k === 'week' && <><div class="lx-w lx-wk"><p class="lx-t">{d.t}</p><div>{['Mo', 'Di', 'Mi', 'Do', 'Fr'].map((x) => <span>{x}</span>)}{d.b.map(([c, r, x, y], i) => <p class:list={['a', y && 'is-sw']} style={`grid-area:${r + 1}/${c};${t(.3 + i * .18)}`}><b>{x}</b>{y && <i style={t(3)}>{y}</i>}</p>)}</div></div><p class="lx-n a" style={t(3.8)}><i></i>{d.n}</p></>}
+{k === 'climb' && <div class="lx-w lx-cl"><p class="lx-u"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg><span class="ty" style={`${t(.3)};--n:${d.q.length}`}>{d.q}</span></p><div><p class="is-me"><b>{d.r[0]}</b><span>Elektriker für Altbauten in Lüneburg, mit Preisen und Bewertungen</span></p>{d.r.slice(1).map((w) => <p class="is-o"><i style={`width:${w}%`}></i><i style={`width:${w + 22}%`}></i></p>)}</div></div>}
+</div>

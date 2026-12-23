@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
+import Book from '../components/Book.astro';
 const ways = [
   ['WhatsApp', 'Der schnellste Weg für eine kurze Frage.', 'Nachricht schreiben', 'https://wa.me/4915783923929'],
   ['E-Mail', 'Für alles, was etwas mehr Platz braucht.', 'peer@mangostudio.ai', 'mailto:peer@mangostudio.ai'],
@@ -22,12 +23,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ContactPage', name
         <ul class="kw">{ways.map(([t, d, l, u]) => <li><a href={u}><div><b>{t}</b><span>{d}</span></div><i>{l}</i></a></li>)}</ul>
         <p class="kw-a">Mango Studio, Im Dorfe 11, 29490 Neu Darchau</p>
       </div>
-      <div class="ph-v is-1 kc-v">
-        <div class="uc kc">
-          <p class="kc-w"><img src="/m/gruender-peer-juelich.webp" alt="Peer Jülich" width="64" height="64" loading="lazy" /><span><b>Peer Jülich</b>Mitgründer von Mango Studio</span></p>
-          <ul class="uc-rows"><li>30 Minuten mit einem Gründer</li><li>Ein klarer Blick darauf, was Ihnen am meisten bringt</li><li>Ein nächster Schritt, egal wie Sie sich entscheiden</li></ul>
-          <a class="b b-ink" href="https://calendly.com/peer-mangostudio/kostenlose-erstberatung">Termin auswählen</a>
-        </div>
+      <div class="kcb">
+        <Book />
       </div>
     </div>
   </section>

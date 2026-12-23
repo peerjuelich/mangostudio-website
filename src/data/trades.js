@@ -1,13 +1,13 @@
 // Homepage picker: "Ich führe ..." and the three things we would build first.
 export const trades = [
-  ['einen Handwerksbetrieb', '/handwerk-und-werkstaetten', [
-    ['Ein Dach-Radar für Ihre Region', 'Es findet Häuser mit alten Dächern, Heizungen oder Fenstern und schickt den Eigentümern Ihre Postkarte.'],
-    ['Angebote über Nacht', 'Abends kommen Anfragen herein, morgens liegen die fertigen Angebote mit Ihren Preisen zur Freigabe bereit.'],
-    ['Eine Akte vom Anruf bis zur Rechnung', 'Fotos, Aufmaß, Termin und Rechnung stehen am selben Ort, auch auf dem Handy an der Baustelle.']]],
   ['ein Maklerbüro', '/immobilienmakler', [
     ['Seiten für jeden Ort, in dem Sie verkaufen', 'Eigentümer suchen nach einem Makler in ihrer Stadt und landen bei Ihnen.'],
     ['Antwort in fünf Minuten', 'Jede Anfrage von Portal, Website oder Instagram bekommt sofort eine persönliche Antwort mit Terminvorschlag.'],
     ['Ein Cockpit für Ihr Büro', 'Anfragen, Bewertungen und Sichtbarkeit auf einem Bildschirm, damit morgens klar ist, was zuerst dran ist.']]],
+  ['einen Handwerksbetrieb', '/handwerk-und-werkstaetten', [
+    ['Ein Dach-Radar für Ihre Region', 'Es findet Häuser mit alten Dächern, Heizungen oder Fenstern und schickt den Eigentümern Ihre Postkarte.'],
+    ['Angebote über Nacht', 'Abends kommen Anfragen herein, morgens liegen die fertigen Angebote mit Ihren Preisen zur Freigabe bereit.'],
+    ['Eine Akte vom Anruf bis zur Rechnung', 'Fotos, Aufmaß, Termin und Rechnung stehen am selben Ort, auch auf dem Handy an der Baustelle.']]],
   ['eine Praxis', '/aerzte-und-praxen', [
     ['Eine Rezeption, die immer abnimmt', 'Sie vergibt Termine, beantwortet Fragen zu Sprechzeiten und entlastet das Team am Empfang.'],
     ['Erinnerungen vor jedem Termin', 'Patienten bestätigen oder verschieben mit einer kurzen Nachricht, und freie Zeiten füllen sich wieder.'],
