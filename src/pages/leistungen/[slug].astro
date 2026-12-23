@@ -15,6 +15,7 @@ import services from '../../../content/services.json';
 import { byslug, own } from '../../data/cases.js';
 import { serviceGroups } from '../../data/nav.js';
 
+import { landingBy } from '../../data/landing.js';
 import { extra } from '../../data/services-own.js';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getArticles } from '../../lib/articles.js';
@@ -49,9 +50,11 @@ const calc = { 'ki-rezeption': 'missed', 'ki-software': 'hours', crm: 'missed', 
 const ask = { 'lead-radare': 'Welche Signale verraten Ihren nächsten Kunden?', 'ki-rezeption': 'Möchten Sie die Rezeption einmal hören?', 'ki-software': 'Haben Sie schon eine Idee im Kopf?', crm: 'Womit arbeitet Ihr Vertrieb heute?', 'backoffice-automatisierung': 'Welche Aufgabe nervt Ihr Team am meisten?', 'sichtbarkeit-google-ki': 'Möchten Sie wissen, warum ChatGPT andere nennt?', websites: 'Was soll Ihre neue Website für Sie tun?', 'google-ads': 'Lohnen sich Anzeigen für Ihr Angebot?', 'ki-beratung': 'Wo würden Sie mit KI anfangen?', 'ki-sicherheit': 'Hatten Sie schon einen verdächtigen Vorfall?' }[s.slug];
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
+const deeper = ({ 'sichtbarkeit-google-ki': ['geo-agentur', 'lokale-seo', 'seo-immobilienmakler', 'seo-onlineshop'], websites: ['website-immobilienmakler', 'website-handwerker', 'shopify-agentur', 'webdesign-lueneburg', 'webdesign-hamburg', 'webdesign-berlin', 'webdesign-bielefeld', 'webdesign-wien'], 'google-ads': ['zahnarzt-marketing', 'kanzleimarketing', 'restaurant-marketing', 'hotelmarketing'], 'ki-rezeption': ['ki-telefonassistent-arztpraxis', 'ki-telefonassistent-handwerk'], 'ki-beratung': ['ki-schulung'], 'ki-sicherheit': ['ki-schulung'] }[s.slug] || []).map((k) => landingBy[k]);
+const prices = { 'sichtbarkeit-google-ki': [990, 1900], websites: [1900, 3500], 'google-ads': [490] }[s.slug];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'] },
+  { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'], ...(prices ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: prices[0], url } } : {}) },
   { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: s.title, dateModified: '2026-12-23', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Leistungen', item: 'https://mangostudio.ai/leistungen' }, { '@type': 'ListItem', position: 2, name: s.name, item: url }] },
@@ -92,6 +95,7 @@ const schema = [
       <div class="wx">
         <h2 class="h2" id="h-bu">{s.slug === 'ki-beratung' ? 'Was Sie bekommen' : 'Was wir für Sie bauen'}</h2>
         <Bento items={s.build} photo={lead[s.slug]} />
+        {deeper.length > 0 && <div class="lnd-m"><h3>Für Ihre Branche oder Ihren Ort</h3><ul>{deeper.map((l) => <li><a href={'/' + l.s}>{l.city ? 'Webdesign ' + l.city : l.c}</a></li>)}</ul></div>}
       </div>
     </section>
   </div>

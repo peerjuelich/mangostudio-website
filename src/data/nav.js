@@ -7,7 +7,7 @@ export const serviceGroups = [
     ['Google Ads und Marketing', 'Anzeigen, Videos und Newsletter', '/leistungen/google-ads'],
   ] },
   { h: 'Weniger Handarbeit', items: [
-    ['KI-Rezeption', 'Anfragen und Termine rund um die Uhr', '/leistungen/ki-rezeption'],
+    ['KI-Rezeption', 'Der Telefonassistent, der Termine vergibt', '/leistungen/ki-rezeption'],
     ['Software nach Maß', 'Ihr ganzer Betrieb in einem Programm', '/leistungen/ki-software'],
     ['CRM nach Maß', 'Kunden und Anfragen an einem Ort', '/leistungen/crm'],
     ['Automatisierung', 'Belege, Angebote und Daten laufen von selbst', '/leistungen/backoffice-automatisierung'],

@@ -3,7 +3,7 @@ name: Wie wird mein Online-Shop in ChatGPT und Google empfohlen?
 slug: online-shop-in-chatgpt-empfohlen
 cover_words: Shop | empfohlen
 category: Branchen
-seo_title: SEO für Online-Shops: in ChatGPT und Google empfohlen
+seo_title: Online-Shop in ChatGPT empfohlen: So klappt es
 meta_description: ChatGPT und Google wählen Produkte aus Produktdaten, Shopseiten und Testberichten. So bereiten Sie Ihren Online-Shop vor, Stand Dezember 2026.
 answer: ChatGPT und Google stellen Produkte aus Produktdaten der Händler, aus den Shopseiten selbst und aus Quellen wie Testberichten und Bestenlisten zusammen; einen Platz in diesen Antworten kann niemand kaufen oder garantieren. Wer seinen Shop für die Crawler beider Anbieter offen hält, vollständige Produktdaten über das Google Merchant Center und den Produkt-Feed von OpenAI liefert und jede Produktseite sauber beschreibt, erfüllt die Voraussetzungen, die OpenAI und Google im Dezember 2026 dokumentieren.
 answer_word: empfohlen

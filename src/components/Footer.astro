@@ -1,6 +1,7 @@
 ---
 import wordmark from '../partials/wordmark.svg?raw';
 import { serviceGroups, industries } from '../data/nav.js';
+import { landing } from '../data/landing.js';
 const year = new Date().getFullYear();
 ---
 <footer class="fo">
@@ -30,6 +31,7 @@ const year = new Date().getFullYear();
           <li><a href="/ergebnisse">Kundenergebnisse</a></li>
           <li><a href="/wissen">Insights</a></li>
           <li><a href="/preise">Preise</a></li>
+          <li><a href="/fragen">Häufige Fragen</a></li>
           <li><a href="/kontakt">Kontakt</a></li>
         </ul>
       </div>
@@ -41,6 +43,10 @@ const year = new Date().getFullYear();
           <li>Deutschland, Österreich, Schweiz</li>
         </ul>
       </div>
+    </div>
+    <div class="fo-m">
+      <div><h2>Häufig gesucht</h2><p>{landing.filter((l) => !l.city).map((l) => <a href={'/' + l.s}>{l.c}</a>)}</p></div>
+      <div><h2>Webdesign und SEO in Ihrer Region</h2><p>{landing.filter((l) => l.city).map((l) => <a href={'/' + l.s}>{l.city}</a>)}</p></div>
     </div>
     <div class="fo-bot">
       <span>© {year} Mango Studio</span>

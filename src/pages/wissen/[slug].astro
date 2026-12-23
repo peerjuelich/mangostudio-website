@@ -3,6 +3,8 @@ import Cta from '../../components/Cta.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import services from '../../../content/services.json';
 import Base from '../../layouts/Base.astro';
+import { fitsFor, offerFor, tradeFor, landingBy } from '../../data/landing.js';
+import { industries } from '../../data/nav.js';
 import { cover } from '../../data/covers.js';
 import { getArticles } from '../../lib/articles.js';
 export function getStaticPaths() {
@@ -10,15 +12,22 @@ export function getStaticPaths() {
 }
 const { a } = Astro.props;
 const all = getArticles();
-const related = [...all.filter((x) => x.slug !== a.slug && x.categorySlug === a.categorySlug), ...all.filter((x) => x.slug !== a.slug && x.categorySlug !== a.categorySlug)].slice(0, 3);
+// The next three of the same category, so every article is recommended equally often.
+const same = all.filter((x) => x.categorySlug === a.categorySlug), at = same.findIndex((x) => x.slug === a.slug);
+const related = [...same.slice(at + 1), ...same.slice(0, at)].slice(0, 3);
 // Headings get an id so the table of contents can link to them.
 const toc = [];
 const body = a.body.replace(/<h2>(.*?)<\/h2>/g, (m, t) => { const id = 'a-' + (toc.length + 1); toc.push([id, t.replace(/<[^>]+>/g, '')]); return `<h2 id="${id}">${t}</h2>`; })
   .replace(/(<h2 id="a-1">Kurz gesagt<\/h2>)([\s\S]*?)(?=<h2 )/, '<section class="ar-key">$1$2</section>');
 const url = `https://mangostudio.ai/wissen/${a.slug}`;
+const fits = fitsFor(a.slug);
+const main = landingBy[offerFor[a.slug]];
+const trade = industries.find(([, , u]) => u === (tradeFor[a.slug] ? '/' + tradeFor[a.slug] : main && main.p[1]));
 const svcOf = services.find((x) => a.offerPage === `/leistungen/${x.slug}`);
-const offer = svcOf ? [svcOf.name, svcOf.lead, 'Zur Leistung'] : a.offerPage === '/leistungen' ? ['Alles, was Ihr Unternehmen zum Wachsen braucht', 'KI und Software, Automatisierung, Websites und Werbung aus einem Team.', 'Leistungen ansehen'] : ['Wen empfiehlt ChatGPT statt Ihnen?', 'Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.', 'Kostenlos prüfen'];
-const offerUrl = svcOf || a.offerPage === '/leistungen' ? a.offerPage : '/kostenloser-check';
+const offer = main ? [main.h, main.d, 'Leistung und Preise'] : svcOf ? [svcOf.name, svcOf.lead, 'Zur Leistung'] : a.offerPage === '/leistungen' ? ['Alles, was Ihr Unternehmen zum Wachsen braucht', 'KI und Software, Automatisierung, Websites und Werbung aus einem Team.', 'Leistungen ansehen'] : ['Wen empfiehlt ChatGPT statt Ihnen?', 'Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.', 'Kostenlos prüfen'];
+const offerUrl = main ? '/' + main.s : svcOf || a.offerPage === '/leistungen' ? a.offerPage : '/kostenloser-check';
+// Every article points to the trade and the pages that belong to it.
+const more = [...fits.filter((l) => l !== main).map((l) => [l.city ? 'Webdesign ' + l.city : l.c, '/' + l.s]), ...(trade ? [[trade[0], trade[2]]] : []), ...(svcOf ? [[svcOf.name, a.offerPage]] : []), ['Preise', '/preise']].slice(0, 4);
 const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, image: `https://mangostudio.ai${cover(a.slug)}`, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
@@ -46,7 +55,7 @@ const schema = [
       <div class="ar-body" set:html={body} />
       <aside class="ao">
         <div><h2>{offer[0]}</h2><p>{offer[1]}</p></div>
-        <a class="b b-white" href={offerUrl}>{offer[2]}</a>
+        <div class="ao-b"><a class="b b-white" href={offerUrl}>{offer[2]}</a><a class="ao-l" href="/kostenloser-check">Oder zuerst kostenlos prüfen lassen</a></div>
       </aside>
       {a.faq.length > 0 && (
         <section class="ab-s">
@@ -61,6 +70,7 @@ const schema = [
     <section class="sx is-tight" aria-label="Weiterlesen">
       <div class="wx">
         <div class="hrow is-btn"><h2 class="h2">Weiterlesen</h2><a class="b b-line" href="/wissen">Alle Artikel</a></div>
+        {more.length > 0 && <p class="sv-r is-top">Passend dazu: {more.map(([n, u], i) => <>{i > 0 && (i === more.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>)}</p>}
         <ul class="in is-grid">{related.map((r, i) => <li><ArticleCard a={r} i={i} /></li>)}</ul>
       </div>
     </section>

@@ -51,3 +51,6 @@ Read this before changing anything visual. The direction is fixed. Change one se
 - Booking opens at once (`Book.astro`, `book.js`), no Calendly on the page. It is a request, Peer confirms.
 - Logos: `Logos.astro`, height per logo. Favicon: MS in the letters of the wordmark.
 - Founders only as small round portraits. No roof building site, no calculator photos, no landscapes beside quotes, no sentences in quotation marks that nobody said.
+
+## Pages for one search (src/data/landing.js, src/pages/[seite].astro)
+One page per thing buyers type, each with its own answer, table, prices, questions and proof. Never clone a page by swapping a city or trade. Region pages only where Mango has its base or a client. `offerFor` decides which page an article sells, `tradeFor` which trade it links to.

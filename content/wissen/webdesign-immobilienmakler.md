@@ -3,7 +3,7 @@ name: Webdesign für Immobilienmakler: Was braucht eine Website, die Eigentümer
 slug: webdesign-immobilienmakler
 cover_words: Makler- | Website
 category: Branchen
-seo_title: Webdesign für Immobilienmakler
+seo_title: Makler-Website: Was Eigentümer überzeugt
 meta_description: Welche Seiten eine Makler-Website braucht, was sie laut veröffentlichten Preisen kostet und wie Objekte aus onOffice, Propstack, FLOWFACT online kommen.
 answer: Eine Makler-Website bringt Eigentümer-Anfragen, wenn sie die Fragen von Eigentümern beantwortet: mit einer Seite pro Stadtteil, einer Seite zur Immobilienbewertung, einem ehrlichen Ratgeber zur Maklerwahl, eigenen Teamfotos statt Bildern aus einer Datenbank und sichtbaren Bewertungen. Dazu kommen ein vollständiges Google-Profil und strukturierte Daten vom Typ RealEstateAgent.
 answer_word: Eigentümer-Anfragen

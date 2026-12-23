@@ -4,6 +4,7 @@ import path from 'node:path';
 import { getArticles } from '../lib/articles.js';
 import services from '../../content/services.json';
 import { cases } from '../data/cases.js';
+import { landing } from '../data/landing.js';
 import { stories, storyOf } from '../data/stories.js';
 const text = (h) => String(h || '').replace(/<\/(p|h[1-6]|li|tr|table|ul|ol)>/g, '\n').replace(/<(td|th)[^>]*>/g, ' | ').replace(/<h2[^>]*>/g, '\n## ').replace(/<h3[^>]*>/g, '\n### ').replace(/<li[^>]*>/g, '- ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
 const load = (d) => fs.readdirSync(path.resolve(d)).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(path.resolve(d), f), 'utf8')));
@@ -17,6 +18,8 @@ export function GET() {
   for (const s of services) L.push(`## ${s.name}`, `Quelle: ${base}/leistungen/${s.slug}`, s.lead, '', ...s.build.map(([t, d, g]) => `- ${t}: ${d} ${g}`), '', ...s.faq.flatMap(([q, a]) => [`Frage: ${q}`, `Antwort: ${a}`]), '');
   L.push('# Branchen', '');
   for (const b of JSON.parse(fs.readFileSync(path.resolve('content/industries.json'), 'utf8'))) L.push(`## ${text(b.h1)}`, `Quelle: ${base}/${b.slug}`, b.lead || b.intro || '', '', ...(b.build || []).map(([t, d, g]) => `- ${t}: ${d} ${g || ''}`), '', ...(b.faq || []).flatMap(([q, a]) => [`Frage: ${q}`, `Antwort: ${a}`]), '');
+  L.push('# Einzelne Themen und Regionen', '');
+  for (const l of landing) L.push(`## ${l.h}`, `Quelle: ${base}/${l.s}`, l.l, '', `Frage: ${l.q}`, `Antwort: ${l.a}`, '', ...l.inc.map(([t, d]) => `- ${t}: ${d}`), '', ...l.pr.map(([n, v]) => `- ${n}: ${v}`), '', ...l.f.flatMap(([q, a]) => [`Frage: ${q}`, `Antwort: ${a}`]), '');
   L.push('# Kundenergebnisse', '');
   for (const s of stories) L.push(`## ${s.client}: ${s.h}`, `Quelle: ${base}/ergebnisse/${s.slug}`, s.lead, '', s.who, s.why, '', ...s.parts.map(([t, d]) => `- ${t}: ${d}`), '');
   L.push('## Weitere Kunden', ...cases.filter((c) => !storyOf[c.slug]).map((c) => `- ${c.client}, ${c.country}: ${c.built}`), '');

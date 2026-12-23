@@ -11,6 +11,7 @@ import { asks } from '../data/trades.js';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
 import all from '../../content/industries.json';
+import { landing } from '../data/landing.js';
 import { byslug, own } from '../data/cases.js';
 
 export function getStaticPaths() { return all.map((d) => ({ params: { branche: d.slug }, props: { d } })); }
@@ -24,6 +25,7 @@ const cards = d.work.map((w) => {
 });
 // What one customer is worth in this trade: a starting value, the visitor sets the own one.
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
+const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
 const url = `https://mangostudio.ai/${d.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },
@@ -66,6 +68,7 @@ const schema = [
       <h2 class="h2" id="h-bu" set:html={d.build_label.replace(/bauen$/, '<em>bauen</em>')} />
       <p class="sv-p">Alles passt zu Ihrem Betrieb und Ihrer Software. Sie wählen, womit wir anfangen.</p>
       <Bento items={d.build} photo={`br-${d.slug}`} q={asks['/' + d.slug]} />
+      {deeper.length > 0 && <div class="lnd-m"><h3>Ausführlich mit Preisen</h3><ul>{deeper.map((l) => <li><a href={'/' + l.s}>{l.c}</a></li>)}</ul></div>}
     </div>
   </section>
 
