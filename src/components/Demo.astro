@@ -1,13 +1,10 @@
 ---
 // One working demo. Behaviour: public/js/demo.js. Content: src/data/demos.js. Readable and complete without motion.
-import { roofs, contract, tables, calls, day, waiting } from '../data/demos.js';
-import map from '../data/map.json';
+import { roofs, contract, tables, calls, day, waiting, partners } from '../data/demos.js';
 import DemoMore from './DemoMore.astro';
 const { k, tip, link } = Astro.props;
 const pts = (a) => a.map((p) => p.join(',')).join(' ');
 const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + p[1] / 8], [0, 0]);
-const chairs = (n, sh) => sh === 'r' ? [[0, -46], [0, 46]] : [[-24, -52], [24, -52], [-24, 52], [24, 52]];
-const cities = Object.entries(map.cities);
 ---
 <div class={`dm dm-${k}`} data-dm={k}>
 {k === 'makler' && <div class="dm-s" data-x style="--x:42%">
@@ -37,25 +34,19 @@ const cities = Object.entries(map.cities);
   </div>
 </div>}
 
-{k === 'fracht' && <div class="dm-s" data-cities={JSON.stringify(map.cities)}>
-  <img class="dm-ft" src="/m/szene-spedition.webp" alt="Disponentin und Fahrer auf dem Hof einer Spedition" width="1336" height="888" loading="lazy" />
-  <svg class="dm-sv" hidden viewBox="0 0 1480 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g class="ld">{Object.entries(map.out).map(([c, d]) => <path class={c === 'de' ? 'is-de' : undefined} d={d} />)}</g>
-    <g class="ct">{cities.filter(([n]) => ['Hamburg', 'Berlin', 'München', 'Köln', 'Wien', 'Bielefeld', 'Frankfurt', 'Leipzig', 'Stuttgart'].includes(n)).map(([n, [x, y]]) => <g transform={`translate(${x} ${y})`}><circle r="3.5" /><text x="17" y="5">{n}</text></g>)}</g>
-    <g data-over></g>
-  </svg>
-  <div class="dm-c dm-l">
-    <div class="dm-sg is-in" role="group" aria-label="Strecke">{[['Hamburg', 'München'], ['Bielefeld', 'Wien'], ['Köln', 'Berlin']].map((r, i) => <button type="button" data-r={r.join('|')} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{r[0]} nach {r[1]}</button>)}</div>
+{k === 'fracht' && <div class="dm-s dsk dsk-f">
+  <div class="dsk-h"><b>Disposition</b><span>Ladung 4471, zwölf Paletten, heute 14 Uhr</span><em data-o="z">0 von 9 Partnern erreicht</em></div>
+  <div class="dsk-l"><p class="dsk-k">Strecke</p>
+    <div class="fr-r" role="group" aria-label="Strecke">{[['Hamburg', 'München'], ['Bielefeld', 'Wien'], ['Köln', 'Berlin']].map((r, i) => <button type="button" data-r={r.join('|')} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{r[0]} nach {r[1]}</button>)}</div>
     <label class="fr-c"><span>Ihr Höchstpreis <b data-o="x">1.180 €</b></span><input type="range" min="90" max="115" value="100" aria-label="Höchstpreis" /></label>
-    <ul data-o="l"></ul>
-    <p class="dm-t"><span data-o="z">0 von 24 am Telefon</span><b data-o="c">0:00</b></p>
-    <div class="dm-w" data-o="w" hidden><p class="dm-k">Bestes Angebot</p><p class="dm-n" data-o="p"></p><p class="dm-f" data-o="i"></p><button class="b b-ember" type="button" data-ok>Fahrer buchen</button></div>
+    <div class="fr-w" data-o="w" hidden><p class="dsk-k">Bestes Angebot</p><p class="fr-n" data-o="p"></p><p class="dm-f" data-o="i"></p><button class="b b-ember" type="button" data-ok>Fahrer buchen</button></div>
   </div>
-  <div class="fr-t" data-o="t" hidden></div>
+  <table class="dsk-t"><thead><tr><th>Partner</th><th>Fahrzeug</th><th>Entfernung</th><th>Gespräch</th><th>Preis</th></tr></thead><tbody>{partners.map(([n, v, km], i) => <tr data-p={i} tabindex="0" role="button" aria-label={`Gespräch mit ${n} lesen`}><td>{n}</td><td>{v}</td><td>{km} km</td><td><i data-s></i></td><td data-e></td></tr>)}</tbody></table>
+  <div class="dsk-r"><p class="dsk-k" data-o="k">Gespräch</p><div class="dsk-c" data-o="t" aria-live="polite"></div></div>
 </div>}
 
-{k === 'kanzlei' && <div class="dm-s">
-  <img class="dm-ft" src="/m/szene-kanzlei.webp" alt="Anwältin und Kollege besprechen einen Vertrag" width="1336" height="888" loading="lazy" />
+{k === 'kanzlei' && <div class="dm-s dsk dsk-v">
+  <div class="dsk-h"><b>Wartungsvertrag.docx</b><span>6 Paragrafen, geprüft in 38 Sekunden</span><em data-o="h">3 Abweichungen</em></div>
   <div class="dm-pp"><p class="dm-ph">Wartungsvertrag</p>
     {contract.map(([h, t, f, a, b], i) => <div class:list={['cl', f && 'is-f']}><b>{h}</b>{f ? <button type="button" data-cl={i}><span class="cl-a">{a}</span><span class="cl-b">{b}</span></button> : <p>{t}</p>}</div>)}
     <i class="dm-sc" aria-hidden="true"></i>
@@ -68,17 +59,13 @@ const cities = Object.entries(map.cities);
   </div>
 </div>}
 
-{k === 'restaurant' && <div class="dm-s">
-  <img class="dm-ft" src="/m/szene-restaurant.webp" alt="Volles Restaurant am Samstagabend" width="1336" height="888" loading="lazy" />
-  <svg class="dm-sv" hidden viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-    <rect class="wf" x="30" y="30" width="840" height="560" /><path class="wl" d="M30 30H870V590H520M430 590H30V30" /><path class="wd" d="M560 30H650M690 30H780M870 90V200M870 260V370" /><text x="475" y="596" text-anchor="middle">Eingang</text>
-    <g class="br"><rect x="560" y="470" width="270" height="70" rx="10" /><text x="695" y="511" text-anchor="middle">Bar</text></g>
-    {tables.map(([id, x, y, n, sh, g, t]) => <g class:list={['tb', t[0] <= 19 && t[1] > 19 && 'is-b']} data-t={id} data-from={t[0]} data-to={t[1]} data-g={g} data-n={n} style={`--tx:${x}px;--ty:${y}px`}>{chairs(n, sh).map(([a, b]) => <rect class="ch" x={a - 15} y={b - 11} width="30" height="22" rx="8" />)}{sh === 'r' ? <circle class="tp" r="36" /> : <rect class="tp" x="-52" y="-41" width="104" height="82" rx="12" />}<text text-anchor="middle" y="6">{t[0] <= 19 && t[1] > 19 ? g : n}</text></g>)}
-  </svg>
-  <label class="dm-hr" hidden><span>Samstag, <b data-o="h">19:00 Uhr</b></span><input type="range" min="17" max="23" step="0.5" value="19" aria-label="Uhrzeit" /><span data-o="f"></span></label>
-  <div class="dm-c dm-ca">
+{k === 'restaurant' && <div class="dm-s dsk dsk-r7">
+  <div class="dsk-h"><b>Reservierungen</b><span>Samstag, 16. Januar</span><em data-o="f">10 Tische</em></div>
+  <div class="rs-g"><div class="rs-x" aria-hidden="true">{[17, 18, 19, 20, 21, 22].map((h) => <span>{h}:00</span>)}</div>
+    {tables.map(([id, , , n, , g, t], i) => <div class="rs-l" data-t={id}><p><b>Tisch {i + 1}</b>{n} Plätze</p><div>{g && <span class="rs-b" style={`left:${(t[0] - 17) / 6 * 100}%;width:${(Math.min(t[1], 23) - t[0]) / 6 * 100}%`}><b>{g}</b>{n} Personen</span>}</div></div>)}</div>
+  <div class="dsk-r rs-c">
     <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg>{c.b}</button>)}</div>
-    <div class="dm-cv" data-calls={JSON.stringify(calls)}><p class="dm-k" data-o="k">Drei Anrufe warten</p><div data-o="m" aria-live="polite"></div></div>
+    <p class="dsk-k" data-o="k" data-calls={JSON.stringify(calls)}>Drei Anrufe warten</p><div class="dsk-c" data-o="m" aria-live="polite"></div>
   </div>
 </div>}
 

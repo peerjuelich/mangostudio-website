@@ -80,3 +80,9 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - `Finanz.astro` is the redrawn Sammatz finance dashboard with example figures, never the client's own.
 - `/vorlagen` holds free texts, `src/data/vorlagen.js`. Our own ChatGPT test is `/wissen/studie-wen-chatgpt-empfiehlt`; no business from the test is named.
 - Date shown on pages: `src/data/updated.js`.
+
+## 24 December 2026, second pass
+- No AI people in large pictures. People come from Unsplash (`bild-*.webp`) or are ourselves. Peer's own photo stands beside the booking form.
+- Demos are programs, not photographs: one window, tables, a conversation on the right (`.dsk` in `pro.css`). Every demo on the homepage says who it is for, what it does and how to try it.
+- One small corner (12px), cool grey instead of cream, orange only for the action. Photograph beside the words, never under a card.
+- Never write how many Google reviews we have, only "4,9 von 5 auf Google".

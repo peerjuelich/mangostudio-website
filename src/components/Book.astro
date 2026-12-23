@@ -1,8 +1,9 @@
 ---
 // Booking form. Used in the window that opens from every "Gespräch buchen" button and on /kontakt.
+const { bare = false } = Astro.props;
 ---
 <form class="bkf" data-bkf>
-  <p class="bkf-w"><img src="/m/gruender-peer-juelich.webp" alt="" width="56" height="56" loading="lazy" /><span><b>30 Minuten mit Peer</b><span data-for></span>Per Telefon oder Video, kostenlos</span></p>
+  {!bare && <p class="bkf-w"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><span><b>30 Minuten mit Peer</b><span data-for></span>Per Telefon oder Video, kostenlos</span></p>}
   <div class="bkf-a">
     <fieldset><legend>Welcher Tag passt Ihnen?</legend><div class="bkf-d"></div></fieldset>
     <fieldset><legend>Und welche Uhrzeit?</legend><div class="bkf-z">{[9, 10, 11, 12, 13, 14, 15, 16].map((h) => <label class="o"><input type="radio" name="Zeit" required value={`${h}:00 Uhr`} /><span><b>{h}:00</b></span></label>)}</div></fieldset>

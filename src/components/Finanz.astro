@@ -1,13 +1,25 @@
 ---
-// The finance dashboard we built for the Michaelshof Sammatz, redrawn with example figures. No figure here comes from the client.
-const bars = [38, 44, 41, 52, 47, 58, 63, 55, 49, 61, 54, 68];
-const rows = [['Liefervertrag Saatgut', 'läuft bis 31. März', '4.260 €', 'geprüft'], ['Strom Hofladen und Café', 'monatlich', '1.180 €', 'bezahlt'], ['Leasing Traktor', 'verlängert sich in 12 Tagen', '890 €', 'entscheiden'], ['Druckerei Bibliothek', 'Rechnung vom 14.', '640 €', 'bezahlt']];
-const parts = [['Landwirtschaft', 42, '#FF582D'], ['Hofladen', 27, '#F2B544'], ['Café', 19, '#1F6B4F'], ['Bibliothek', 12, '#CFC6B8']];
-let a = 0;
+// The finance dashboard for the Michaelshof Sammatz, redrawn as a complete screen with example figures. No figure here comes from the client.
+// Everything is sized in em, so the screen scales like a picture with the width of its frame.
+const { crop = false } = Astro.props;
+const months = [['Jan', 118, 104], ['Feb', 112, 98], ['Mär', 131, 121], ['Apr', 146, 128], ['Mai', 158, 131], ['Jun', 171, 139], ['Jul', 176, 144], ['Aug', 169, 151], ['Sep', 162, 134], ['Okt', 174, 141], ['Nov', 168, 137], ['Dez', 186, 143]];
+const areas = [['Landwirtschaft', 48200, 56000], ['Hofladen', 36900, 38000], ['Café', 24100, 29000], ['Gäste', 19800, 24000], ['Bibliothek', 13900, 13500]];
+const pays = [['Strom Hofladen und Café', 'Abschlag', '16. Dez', '1.180,00 €', 'bezahlt'], ['Saatgut Frühjahr', 'Rechnung 2217', '18. Dez', '4.260,00 €', 'freigegeben'], ['Druckerei Bibliothek', 'Rechnung 0914', '19. Dez', '642,50 €', 'zu prüfen'], ['Wartung Heizung', 'Rechnung 3308', '22. Dez', '1.095,00 €', 'freigegeben']];
+const cons = [['Leasing Traktor', 'verlängert sich in 12 Tagen', 'kündbar'], ['Versicherung Gebäude', 'läuft bis 31. März', 'geprüft'], ['Kassensystem Café', 'läuft bis 30. Juni', 'geprüft']];
+const nav = [['Übersicht', 'M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z'], ['Zahlungen', 'M3 7h18v11H3zM3 11h18'], ['Rechnungen', 'M6 3h9l4 4v14H6zM9 12h7M9 16h5'], ['Verträge', 'M5 4h14v16H5zM8 9h8M8 13h8'], ['Bereiche', 'M12 3v9l7 5M12 3a9 9 0 1 0 9 9'], ['Berichte', 'M5 20V10M12 20V4M19 20v-7']];
+const eur = (n) => n.toLocaleString('de-DE') + ' €';
 ---
-<div class="fnz" role="img" aria-label="Finanz-Dashboard mit Zahlungen, Verträgen und Ausgaben je Bereich, Beispielzahlen">
-  <div class="fnz-h"><b>Finanzen im Überblick</b><span>Dezember</span></div>
-  <div class="fnz-k"><div class="is-w"><span>Zahlungen in diesem Monat</span><b>48.320 €</b><svg viewBox="0 0 240 70" aria-hidden="true">{bars.map((h, i) => <rect x={i * 20 + 2} y={70 - h} width="14" height={h} rx="3" class={i === 11 ? 'is-n' : undefined} style={`--d:${i * 0.05}s`} />)}</svg></div>
-    <div><span>Ausgaben je Bereich</span><div class="fnz-d"><svg viewBox="0 0 42 42" aria-hidden="true">{parts.map(([, p, c]) => { const s = a; a += p; return <circle cx="21" cy="21" r="15.9" stroke={c} stroke-dasharray={`${p - 1.4} ${101.4 - p}`} stroke-dashoffset={25 - s} />; })}</svg><ul>{parts.map(([n, p, c]) => <li><i style={`background:${c}`}></i>{n}<b>{p} %</b></li>)}</ul></div></div></div>
-  <ul class="fnz-l"><li class="is-h"><b>Verträge und Rechnungen</b><span>2 brauchen eine Entscheidung</span></li>{rows.map(([n, d, v, s]) => <li><span><b>{n}</b>{d}</span><em>{v}</em><i class={s === 'entscheiden' ? 'is-o' : undefined}>{s}</i></li>)}</ul>
-</div>
+<div class:list={['fz', crop && 'is-crop']} role="img" aria-label="Finanz-Dashboard des Michaelshofs Sammatz mit Einnahmen, Ausgaben, Zahlungen, Verträgen und Budgets, dargestellt mit Beispielzahlen"><div class="fz-i" aria-hidden="true">
+  <div class="fz-n"><img src="/m/6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg" alt="" loading="lazy" /><ul>{nav.map(([n, p], i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg>{n}{n === 'Rechnungen' && <u>3</u>}</li>)}</ul><p><i>FT</i><span><b>Finanzteam</b>Alle Bereiche</span></p></div>
+  <div class="fz-m">
+    <div class="fz-t"><p>Übersicht</p><span class="fz-q">Zahlung, Vertrag oder Lieferant suchen</span><span>Dezember 2026</span><span class="is-b">Bericht exportieren</span></div>
+    <div class="fz-k">{[['Einnahmen', '186.420 €', '+ 6,1 % zum Vormonat', 1], ['Ausgaben', '142.900 €', '+ 4,3 % zum Vormonat'], ['Offene Rechnungen', '23.640 €', '3 warten auf Prüfung'], ['Laufende Verträge', '64', '1 Frist in 12 Tagen', 2]].map(([l, v, s, c]) => <div><span>{l}</span><b>{v}</b><em class={c === 1 ? 'is-g' : c === 2 ? 'is-o' : undefined}>{s}</em></div>)}</div>
+    <div class="fz-g">
+      <div class="fz-p is-w"><p><b>Einnahmen und Ausgaben</b><span><i></i>Einnahmen<i class="is-2"></i>Ausgaben</span></p>
+        <svg viewBox="0 0 720 300">{[0, 50, 100, 150, 200].map((v) => <g><line x1="42" x2="720" y1={272 - v * 1.28} y2={272 - v * 1.28} /><text x="32" y={276 - v * 1.28} text-anchor="end">{v ? v + 'k' : '0'}</text></g>)}{months.map(([m, a, b], i) => <g><rect x={58 + i * 56} y={272 - a * 1.28} width="17" height={a * 1.28} rx="3" /><rect class="is-2" x={78 + i * 56} y={272 - b * 1.28} width="17" height={b * 1.28} rx="3" /><text x={76 + i * 56} y="294" text-anchor="middle">{m}</text></g>)}</svg></div>
+      <div class="fz-p"><p><b>Budget je Bereich</b></p><ul class="fz-a">{areas.map(([n, a, b]) => <li class={a > b ? 'is-o' : undefined}><span>{n}<b>{eur(a)}</b></span><i><u style={`width:${Math.min(100, a / b * 100)}%`}></u></i><em>von {eur(b)}</em></li>)}</ul></div>
+      <div class="fz-p is-w"><p><b>Nächste Zahlungen</b><span>Alle ansehen</span></p><table><thead><tr><th>Empfänger</th><th>Beleg</th><th>Fällig</th><th>Betrag</th><th>Status</th></tr></thead><tbody>{pays.map(([a, b, c, d, e]) => <tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td><td><i class={e === 'zu prüfen' ? 'is-o' : e === 'bezahlt' ? 'is-g' : undefined}>{e}</i></td></tr>)}</tbody></table></div>
+      <div class="fz-p"><p><b>Verträge mit Frist</b></p><ul class="fz-v">{cons.map(([a, b, c]) => <li><span><b>{a}</b>{b}</span><i class={c === 'kündbar' ? 'is-o' : 'is-g'}>{c}</i></li>)}</ul></div>
+    </div>
+  </div>
+</div></div>

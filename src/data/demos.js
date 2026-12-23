@@ -50,3 +50,6 @@ export const day = [
 ];
 // Waiting list: [name, note, fits a short or long slot, why the AI picks this person]
 export const waiting = [['C. Vogt', 'hat Schmerzen seit gestern', 'short', 'Ja, sofort. Es tut weh.'], ['R. Aydin', 'wartet seit drei Wochen auf die Krone', 'long', 'Ja, endlich. Ich komme.'], ['B. Thiel', 'arbeitet nebenan', 'short', 'Ich bin in fünf Minuten da.'], ['O. Kern', 'braucht einen langen Termin', 'long', 'Passt, ich nehme mir frei.'], ['D. Sahin', 'kann nur vormittags', 'short', 'Vormittags passt mir gut.']];
+
+// Load board: [partner, vehicle, distance to the loading point]. The names are invented.
+export const partners = [['Brinkmann Transporte', 'Planensattel', 12], ['Nordfracht Lenz', 'Kühlkoffer', 26], ['Spedition Adler', 'Planensattel', 38], ['Kowalski Logistik', 'Koffer 12 t', 44], ['Hansen und Söhne', 'Planensattel', 51], ['Trans Vogt', 'Koffer 18 t', 63], ['Weserlinie', 'Planensattel', 70], ['Janke Fernverkehr', 'Megatrailer', 85], ['Rühl Transporte', 'Planensattel', 92]];

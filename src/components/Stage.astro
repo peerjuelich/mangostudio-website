@@ -1,6 +1,6 @@
 ---
 // One large photograph for the topic, with the steps underneath.
 const { img, steps } = Astro.props;
-const better = { 'br-gastronomie-und-hotels': 'szene-restaurant', 'br-handwerk-und-werkstaetten': 'szene-handwerk', 'live-altbau': 'szene-makler', 'br-aerzte-und-praxen': 'szene-praxis', 'live-kanzlei': 'szene-kanzlei', 'br-online-shops-und-marken': 'szene-shop', 'br-fitness-und-pilatesstudios': 'szene-studio', 'br-logistik-und-b2b-dienstleister': 'szene-spedition', 'hero-empfang': 'szene-praxis', 'frage-handy': 'szene-abend', 'foto-team': 'szene-versicherung' };
+const better = { 'br-gastronomie-und-hotels': 'bild-restaurant', 'br-handwerk-und-werkstaetten': 'bild-handwerk', 'live-altbau': 'bild-makler', 'br-aerzte-und-praxen': 'bild-praxis', 'live-kanzlei': 'bild-kanzlei', 'br-online-shops-und-marken': 'bild-shop', 'br-fitness-und-pilatesstudios': 'bild-studio', 'br-logistik-und-b2b-dienstleister': 'bild-spedition', 'hero-empfang': 'bild-praxis', 'frage-handy': 'bild-abend', 'foto-team': 'bild-versicherung' };
 ---
 <div class="stg"><img src={`/m/${better[img] || img}.webp`} alt="" fetchpriority="high" width="1336" height="888" />{steps && <ol>{steps.map(([h, p]) => <li><b>{h}</b><span>{p}</span></li>)}</ol>}</div>
