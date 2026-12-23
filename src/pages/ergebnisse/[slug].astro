@@ -2,9 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
 import Work from '../../components/Work.astro';
-import Live from '../../components/Live.astro';
+import Finanz from '../../components/Finanz.astro';
 import { growth } from '../../data/growth.js';
-import { book } from '../../data/live.js';
 import services from '../../../content/services.json';
 import StoryTile from '../../components/StoryTile.astro';
 import { byslug } from '../../data/cases.js';
@@ -30,7 +29,7 @@ const schema = [
       <p class="ph-l">{s.lead}</p>
       <dl class="st-g">{s.glance.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u} target="_blank" rel="noopener">{v}</a> : v}</dd></div>)}</dl>
     </div>
-    {s.work ? <div class="fr"><Work w={s.work} /></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} />{s.time && <Live s={['paper', book]} />}</div>}
+    {s.work ? <div class="fr"><Work w={s.work} /></div> : s.screen ? <div class="fr"><div class="fnz-s"><Finanz /><p>Nachgezeichnete Ansicht mit Beispielzahlen.</p></div></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /></div>}
   </section>
 
   <div class="wx st-b">
@@ -53,5 +52,5 @@ const schema = [
       <ul class="tk is-3">{more.map((m) => <li><StoryTile s={m} /></li>)}</ul>
     </div>
   </section>
-  <Cta h="Was sollen wir für Sie bauen?" />
+  <Cta h="Was würde Ihrem Betrieb helfen?" />
 </Base>

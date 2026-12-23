@@ -4,10 +4,10 @@ import Base from '../layouts/Base.astro';
 import Demo from '../components/Demo.astro';
 import { demosFor } from '../data/demo-pages.js';
 import Cta from '../components/Cta.astro';
-import Bento from '../components/Bento.astro';
+import Build from '../components/Build.astro';
+import { sceneOf } from '../data/branchen-home.js';
 import Calc from '../components/Calc.astro';
 import Ask from '../components/Ask.astro';
-import { asks } from '../data/trades.js';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
 import all from '../../content/industries.json';
@@ -26,7 +26,8 @@ const cards = d.work.map((w) => {
 // What one customer is worth in this trade: a starting value, the visitor sets the own one.
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
 const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
-const url = `https://mangostudio.ai/${d.slug}`;
+const url = `https://mangostudio.ai/${d.slug}`, scene = sceneOf[d.slug];
+const beside = { immobilienmakler: 'live-altbau', 'steuerberater-und-kanzleien': 'live-kanzlei', 'versicherungs-und-finanzberater': 'foto-ladenstrasse', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
 const mine = demosFor('/' + d.slug), demo = mine.find((x) => x.k !== 'radar');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },
@@ -36,39 +37,33 @@ const schema = [
 ];
 ---
 <Base title={d.title} description={d.description} schema={schema}>
-  <section class="ph ib-h" aria-labelledby="h1">
-    <div class="wx ph-g is-solo">
-      <div>
-        <p class="crumb"><a href="/branchen">Branchen</a> / {d.crumb}</p>
-        <h1 id="h1" set:html={em(d.h1)} />
-        <p class="ph-l">{d.lead}</p>
-        <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#bauen">Was wir bauen</a></div>
-      </div>
-    </div>
-    <div class="wx px-solo"><Demo k={demo.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demo.s}`, `${demo.n}: Ablauf und Preis`]} /><div class="px-c"><h2>{demo.h}</h2><p>{demo.l}</p></div></div>
-  </section>
-
-  <nav class="ib-bar" aria-label="Auf dieser Seite"><div class="wx"><a href="#fuer-wen">Für wen</a><a href="#hoeren">Was wir hören</a><a href="#bauen">Was wir bauen</a><a href="#empfohlen">ChatGPT</a><a href="#software">Ihre Software</a><a href="#ergebnisse">Ergebnisse</a><a href="#fragen">Fragen</a></div></nav>
-
-  <section class="sx is-tight" id="fuer-wen" aria-labelledby="h-fw">
-    <div class="wx fw">
-      <h2 class="h2" id="h-fw">Diese Seite ist für <em>{d.for_whom_label.split(' ')[0]}</em> {d.for_whom_label.split(' ').slice(1).join(' ')}</h2>
-      <ul>{d.for_whom.map((w) => <li>{w}</li>)}</ul>
+  <section class="phx" aria-labelledby="h1">
+    <img src={`/m/szene-${scene}.webp`} alt="" fetchpriority="high" width="1336" height="888" />
+    <div class="phx-c">
+      <p class="crumb"><a href="/branchen">Branchen</a> / {d.crumb}</p>
+      <h1 id="h1" set:html={em(d.h1)} />
+      <p class="ph-l">{d.lead}</p>
+      <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#bauen">Was wir bauen</a></div>
     </div>
   </section>
 
-  <section class="sx is-tight" id="hoeren" aria-labelledby="h-ho">
+  <section class="trx" id="hoeren" aria-labelledby="h-ho">
     <div class="wx">
-      <h2 class="h2" id="h-ho">Das hören wir von {d.heard_label} oft</h2>
-      <ul class="hrd">{d.heard.slice(0, 3).map((h) => <li>{h}</li>)}</ul>
+      <div class="trx-h"><h2 id="h-ho">Kommt Ihnen das bekannt vor?</h2><p>Das hören wir von {d.heard_label} in fast jedem ersten Gespräch.</p></div>
+      <ul class="hrx">{d.heard.slice(0, 3).map((h) => <li>{h}</li>)}</ul>
     </div>
+  </section>
+
+  <section class="trx" aria-labelledby="h-de">
+    <div class="wx"><div class="trx-h"><h2 id="h-de">{demo.h}</h2><p>{demo.l}</p></div></div>
+    <div class="wx px-solo is-top"><Demo k={demo.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demo.s}`, `${demo.n}: Ablauf und Preis`]} /></div>
   </section>
 
   <section class="sx" id="bauen" aria-labelledby="h-bu">
     <div class="wx">
       <h2 class="h2" id="h-bu" set:html={d.build_label.replace(/bauen$/, '<em>bauen</em>')} />
       <p class="sv-p">Alles passt zu Ihrem Betrieb und Ihrer Software. Sie wählen, womit wir anfangen.</p>
-      <Bento items={d.build} photo={`br-${d.slug}`} q={asks['/' + d.slug]} />
+      <Build items={d.build} photo={beside} />
       {mine.length > 1 && <ul class="dms">{mine.filter((x) => x !== demo).map((x) => <li class="is-w"><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>Selbst ausprobieren</span><b>{x.n}</b></a></li>)}</ul>}
       {deeper.length > 0 && <div class="lnd-m"><h3>Ausführlich mit Preisen</h3><ul>{deeper.map((l) => <li><a href={'/' + l.s}>{l.c}</a></li>)}</ul></div>}
     </div>

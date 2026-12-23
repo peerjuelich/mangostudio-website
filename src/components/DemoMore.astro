@@ -50,15 +50,16 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
 </div>}
 
 {k === 'studio' && <div class="dm-s st7">
+  <img class="dm-ft" src="/m/szene-studio.webp" alt="Trainerin und Mitglied lachen im Pilatesstudio" width="1336" height="888" loading="lazy" />
   <div class="st7-l"><div class="st7-h"><p class="dm-n"><b data-o="z">0</b> von 120 Mitgliedern sind auf dem Absprung</p><label><span>Nicht mehr da seit <b data-o="w">3 Wochen</b></span><input type="range" min="1" max="6" value="3" /></label></div>
     <div class="st7-g">{people.map((w, i) => <button type="button" data-w={w} data-i={i} aria-label={w ? `Mitglied, zuletzt vor ${w} Wochen da` : 'Mitglied, trainiert regelmäßig'}><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="7" r="6" /><path d="M1 33c0-11 4-17 11-17s11 6 11 17z" /></svg></button>)}</div>
     <p class="dm-t"><span>Beiträge, die im Jahr verloren gehen</span><b data-o="e">0 €</b></p></div>
-  <div class="dm-c st7-c"><p class="st7-w" data-o="n">Tippen Sie auf ein Mitglied</p><p class="dm-f" data-o="i"></p><div class="st7-m" data-o="m" aria-live="polite"></div><button class="b b-ember" type="button" data-all>Alle persönlich einladen</button></div>
+  <div class="dm-c st7-c"><p class="st7-w" data-o="n">Tippen Sie auf ein Mitglied</p><p class="dm-f" data-o="i"></p><div class="st7-m" data-o="m" aria-live="polite"></div><button class="b" type="button" data-next>Nächstes Mitglied</button><button class="b b-ember" type="button" data-all>Alle persönlich einladen</button></div>
 </div>}
 
 {k === 'shop' && <div class="dm-s sh" data-sc={JSON.stringify(scenes)}>
-  <div class="sh-v" data-f="shop">{scenes.map(([f, n], i) => <img src={i ? undefined : `/m/demo-kaffee-${f}.webp`} data-src={i ? `/m/demo-kaffee-${f}.webp` : undefined} alt={i ? `Kaffeepackung, Szene ${n}` : 'Einfaches Handyfoto einer Kaffeepackung'} class={i === 0 ? 'is-on' : undefined} width="1344" height="896" loading="lazy" />)}<i class="sh-b" aria-hidden="true"></i><div class="sh-x"><b data-o="h"></b><span data-o="p"></span><em><i data-firm>Ihr Shop</i></em></div></div>
-  <div class="dm-c sh-c"><p class="dm-k">Ein Foto, jede Szene</p><div class="sh-t">{scenes.map(([f, n], i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}><img src={`/m/demo-kaffee-${f}-s.webp`} alt="" width="150" height="100" loading="lazy" />{n}</button>)}</div>
+  <div class="sh-v" data-f="shop">{scenes.map(([f, n], i) => <img src={i ? undefined : `/m/demo-vase-${f}.webp`} data-src={i ? `/m/demo-vase-${f}.webp` : undefined} alt={i ? `Vase, Szene ${n}` : 'Einfaches Handyfoto einer Vase'} class={i === 0 ? 'is-on' : undefined} width="1344" height="896" loading="lazy" />)}<i class="sh-b" aria-hidden="true"></i><div class="sh-x"><b data-o="h"></b><span data-o="p"></span><em><i data-firm>Ihr Shop</i></em></div></div>
+  <div class="dm-c sh-c"><p class="dm-k">Ein Foto, jede Szene</p><div class="sh-t">{scenes.map(([f, n], i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}><img src={`/m/demo-vase-${f}-s.webp`} alt="" width="150" height="100" loading="lazy" />{n}</button>)}</div>
     <div class="dm-sg is-in" role="group" aria-label="Format">{[['shop', 'Shop'], ['story', 'Story'], ['ad', 'Anzeige']].map(([f, n], i) => <button type="button" data-fm={f} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
     <dl><div><dt>Text für die Produktseite</dt><dd data-o="d"></dd></div><div><dt>Wonach Kunden suchen</dt><dd data-o="s"></dd></div></dl></div>
 </div>}

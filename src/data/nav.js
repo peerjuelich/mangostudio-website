@@ -33,6 +33,7 @@ export const industries = [
 
 export const insightLinks = [
   ['Alle Artikel', '/wissen'],
+  ['Kostenlose Vorlagen', '/vorlagen'],
   ['KI und Sicherheit', '/kategorie/ki-und-sicherheit'],
   ['Sichtbarkeit in Google und KI', '/kategorie/sichtbarkeit'],
   ['Glossar', '/glossar'],

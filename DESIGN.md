@@ -72,3 +72,11 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - Each demo has its own page under `/demos/<slug>`, written in `src/data/demo-pages.js` with title, description, question with a direct answer, steps, scope, price and FAQ. A new demo needs an entry there, a tab on the homepage if it fits, and a picture `public/m/shot-<key>.webp`.
 - The visitor's company name goes into every element with `data-firm`; any input with `data-firm-in` sets it. It stays in the browser tab only.
 - Every H1 on a trade page names the trade and the service people search for.
+
+## Photographs and plain words (24 December 2026)
+- Homepage order: hero, logos, what we do in three sentences, the visitor's trade, clients, ChatGPT answer, radar, reviews, three steps with prices, questions, booking form beside a photograph.
+- `public/m/szene-*.webp` are twelve photographs of people at work, made in one style: German magazine reportage, daylight, nobody looks at the camera, one half of the picture calm so a white card can sit there. New scenes follow the same prompt.
+- White cards sit on photographs (`.trd-c`, `.phx-c`, `.fin2-c`). No small toy screens inside photographs, no drawn maps or floor plans.
+- `Finanz.astro` is the redrawn Sammatz finance dashboard with example figures, never the client's own.
+- `/vorlagen` holds free texts, `src/data/vorlagen.js`. Our own ChatGPT test is `/wissen/studie-wen-chatgpt-empfiehlt`; no business from the test is named.
+- Date shown on pages: `src/data/updated.js`.

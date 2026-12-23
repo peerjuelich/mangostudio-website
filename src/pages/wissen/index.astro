@@ -5,7 +5,7 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import { getArticles, getCategories } from '../../lib/articles.js';
 const articles = getArticles();
 const cats = getCategories().filter((c) => articles.some((a) => a.categorySlug === c.slug));
-const first = ['angreifer-nutzen-ki', 'eigenes-crm-oder-abo', 'bei-chatgpt-gefunden-werden'].map((s) => articles.find((a) => a.slug === s)).filter(Boolean);
+const first = ['studie-wen-chatgpt-empfiehlt', 'werbung-fuer-handwerker', 'neukundengewinnung-kleine-unternehmen'].map((s) => articles.find((a) => a.slug === s)).filter(Boolean);
 const top = [...first, ...articles.filter((a) => !first.includes(a))].slice(0, 3);
 const want = ['makler-in-chatgpt', 'was-kostet-seo-im-monat', 'website-keine-anfragen', 'mehr-google-bewertungen', 'lohnt-sich-google-ads', 'ki-stimmen-betrug'];
 const picks = want.map((s) => articles.find((a) => a.slug === s)).filter(Boolean);
@@ -14,8 +14,8 @@ const more = articles.filter((a) => !top.includes(a) && !picks.includes(a));
 <Base title="Insights: KI, Software und Marketing für Unternehmen | Mango Studio" description="Was wir beim Bauen von KI, Software und Marketing lernen, in einfachen Worten. Für Inhaber, die Entscheidungen treffen müssen.">
   <section class="ph is-c" aria-labelledby="h1">
     <div class="wx">
-      <h1 id="h1">Insights für Unternehmen, die <em>wachsen</em> wollen.</h1>
-      <p class="ph-l">Was wir beim Bauen von KI, Software und Marketing lernen, in einfachen Worten. Für Inhaber, die Entscheidungen treffen müssen.</p>
+      <h1 id="h1">Ratgeber für Unternehmen, die neue Kunden und mehr Zeit wollen</h1>
+      <p class="ph-l">Einfache Antworten auf die Fragen, die Inhaber uns stellen. Dazu <a href="/vorlagen">kostenlose Vorlagen</a> zum Kopieren.</p>
     </div>
   </section>
   <section class="sx" aria-label="Alle Artikel">

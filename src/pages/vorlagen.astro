@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Cta from '../components/Cta.astro';
+import { vorlagen } from '../data/vorlagen.js';
+const url = 'https://mangostudio.ai/vorlagen', n = vorlagen.reduce((s, v) => s + v[3].length, 0);
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url, url, name: 'Kostenlose Vorlagen für Unternehmen', inLanguage: 'de', isAccessibleForFree: true, mainEntity: { '@type': 'ItemList', itemListElement: vorlagen.map(([id, h], i) => ({ '@type': 'ListItem', position: i + 1, name: h, url: `${url}#${id}` })) } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://mangostudio.ai/' }, { '@type': 'ListItem', position: 2, name: 'Vorlagen', item: url }] },
+];
+---
+<Base title="Kostenlose Vorlagen: Bewertungen, Angebote, KI-Regeln" description={`${n} Texte zum Kopieren: Google-Bewertung anfordern, Angebot nachfassen, ChatGPT-Test, Website-Briefing und KI-Regeln fürs Team. Kostenlos und ohne Anmeldung.`} schema={schema}>
+  <section class="ph" aria-labelledby="h1"><div class="wx ph-g is-solo"><div>
+    <h1 id="h1">Kostenlose Vorlagen, die Sie sofort benutzen können</h1>
+    <p class="ph-l">Kopieren, die Klammern ausfüllen, abschicken. Ohne Anmeldung und ohne E-Mail-Adresse.</p>
+  </div></div></section>
+  <div class="wx vlg">
+    <nav aria-label="Vorlagen">{vorlagen.map(([id, h]) => <a href={'#' + id}>{h}</a>)}</nav>
+    <div>{vorlagen.map(([id, h, p, l]) => <section id={id} aria-labelledby={'h-' + id}><h2 id={'h-' + id}>{h}</h2><p class="vlg-p">{p}</p>{l.map(([t, w, x]) => <article><div><h3>{t}</h3><p>{w}</p><button class="b b-ink" type="button" data-cp>Text kopieren</button></div><pre>{x}</pre></article>)}</section>)}</div>
+  </div>
+  <Cta h="Oder wir richten es so ein, dass es von selbst läuft" />
+  <script is:inline>(function () { [].forEach.call(document.querySelectorAll('[data-cp]'), function (b) { b.onclick = function () { var p = b.closest('article').querySelector('pre'), done = function () { b.textContent = 'Kopiert'; setTimeout(function () { b.textContent = 'Text kopieren'; }, 2000); }, mark = function () { var r = document.createRange(); r.selectNodeContents(p); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }; navigator.clipboard ? navigator.clipboard.writeText(p.textContent).then(done, mark) : mark(); }; }); })();</script>
+</Base>

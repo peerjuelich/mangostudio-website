@@ -38,7 +38,8 @@ const cities = Object.entries(map.cities);
 </div>}
 
 {k === 'fracht' && <div class="dm-s" data-cities={JSON.stringify(map.cities)}>
-  <svg class="dm-sv" viewBox="0 0 1480 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <img class="dm-ft" src="/m/szene-spedition.webp" alt="Disponentin und Fahrer auf dem Hof einer Spedition" width="1336" height="888" loading="lazy" />
+  <svg class="dm-sv" hidden viewBox="0 0 1480 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <g class="ld">{Object.entries(map.out).map(([c, d]) => <path class={c === 'de' ? 'is-de' : undefined} d={d} />)}</g>
     <g class="ct">{cities.filter(([n]) => ['Hamburg', 'Berlin', 'München', 'Köln', 'Wien', 'Bielefeld', 'Frankfurt', 'Leipzig', 'Stuttgart'].includes(n)).map(([n, [x, y]]) => <g transform={`translate(${x} ${y})`}><circle r="3.5" /><text x="17" y="5">{n}</text></g>)}</g>
     <g data-over></g>
@@ -54,6 +55,7 @@ const cities = Object.entries(map.cities);
 </div>}
 
 {k === 'kanzlei' && <div class="dm-s">
+  <img class="dm-ft" src="/m/szene-kanzlei.webp" alt="Anwältin und Kollege besprechen einen Vertrag" width="1336" height="888" loading="lazy" />
   <div class="dm-pp"><p class="dm-ph">Wartungsvertrag</p>
     {contract.map(([h, t, f, a, b], i) => <div class:list={['cl', f && 'is-f']}><b>{h}</b>{f ? <button type="button" data-cl={i}><span class="cl-a">{a}</span><span class="cl-b">{b}</span></button> : <p>{t}</p>}</div>)}
     <i class="dm-sc" aria-hidden="true"></i>
@@ -61,18 +63,19 @@ const cities = Object.entries(map.cities);
   <div class="dm-c dm-e" aria-live="polite">
     <p class="dm-k" data-o="k">Drei Stellen weichen von Ihren Standards ab</p>
     <div class="dm-sg is-in cl-s" role="group" aria-label="Haltung">{['Für Ihren Mandanten', 'Ausgewogen'].map((x, i) => <button type="button" data-hold={i} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div>
-    {contract.map(([h, , f, a, b, w, b2], i) => f && <div data-ce={i} data-alt={JSON.stringify([b, b2])} hidden><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
+    {contract.map(([h, , f, a, b, w, b2], i) => f && <div data-ce={i} data-alt={JSON.stringify([b, b2])} hidden><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-o">{a}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
     <div data-ce="ok" hidden><p class="dm-n">Der Brief an die Gegenseite liegt bereit</p><p class="cl-n is-l">Sehr geehrte Damen und Herren, unsere Mandantin ist mit dem Vertrag grundsätzlich einverstanden. Zu den §§ 2, 3 und 5 bitten wir um die beigefügten Änderungen und um Rückmeldung bis zum <span data-o="d"></span>.</p><p class="dm-f">Die Frist steht schon in Ihrem Kalender.</p><button class="b b-line" type="button" data-again>Noch einmal ansehen</button></div>
   </div>
 </div>}
 
 {k === 'restaurant' && <div class="dm-s">
-  <svg class="dm-sv" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  <img class="dm-ft" src="/m/szene-restaurant.webp" alt="Volles Restaurant am Samstagabend" width="1336" height="888" loading="lazy" />
+  <svg class="dm-sv" hidden viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
     <rect class="wf" x="30" y="30" width="840" height="560" /><path class="wl" d="M30 30H870V590H520M430 590H30V30" /><path class="wd" d="M560 30H650M690 30H780M870 90V200M870 260V370" /><text x="475" y="596" text-anchor="middle">Eingang</text>
     <g class="br"><rect x="560" y="470" width="270" height="70" rx="10" /><text x="695" y="511" text-anchor="middle">Bar</text></g>
     {tables.map(([id, x, y, n, sh, g, t]) => <g class:list={['tb', t[0] <= 19 && t[1] > 19 && 'is-b']} data-t={id} data-from={t[0]} data-to={t[1]} data-g={g} data-n={n} style={`--tx:${x}px;--ty:${y}px`}>{chairs(n, sh).map(([a, b]) => <rect class="ch" x={a - 15} y={b - 11} width="30" height="22" rx="8" />)}{sh === 'r' ? <circle class="tp" r="36" /> : <rect class="tp" x="-52" y="-41" width="104" height="82" rx="12" />}<text text-anchor="middle" y="6">{t[0] <= 19 && t[1] > 19 ? g : n}</text></g>)}
   </svg>
-  <label class="dm-hr"><span>Samstag, <b data-o="h">19:00 Uhr</b></span><input type="range" min="17" max="23" step="0.5" value="19" aria-label="Uhrzeit" /><span data-o="f"></span></label>
+  <label class="dm-hr" hidden><span>Samstag, <b data-o="h">19:00 Uhr</b></span><input type="range" min="17" max="23" step="0.5" value="19" aria-label="Uhrzeit" /><span data-o="f"></span></label>
   <div class="dm-c dm-ca">
     <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg>{c.b}</button>)}</div>
     <div class="dm-cv" data-calls={JSON.stringify(calls)}><p class="dm-k" data-o="k">Drei Anrufe warten</p><div data-o="m" aria-live="polite"></div></div>

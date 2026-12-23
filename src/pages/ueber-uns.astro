@@ -2,12 +2,6 @@
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import LogoRow from '../components/LogoRow.astro';
-import { serviceGroups } from '../data/nav.js';
-const story = [
-  ['Der Anfang', 'Gemeinsam beim Michaelshof Sammatz', 'Beim Michaelshof Sammatz, einem Biohof und einer Gemeinschaft mit über 300 Menschen, haben wir gemeinsam Marketing und Technik aufgebaut. Jesús hat dort das Marketing geleitet, Peer die Technik. Wir haben gelernt, was ein Betrieb braucht, damit Arbeit leichter wird und neue Menschen ihn finden.'],
-  ['Die Idee', 'Gute Unternehmen verdienen gute Werkzeuge', 'Wir haben gesehen, wie viele gute Betriebe mit veralteten Websites, verstreuten Tabellen und zu viel Handarbeit kämpfen. Mit KI lässt sich das heute ändern, wenn jemand die Lösung baut, die zum Betrieb passt. Deshalb haben wir Mango Studio gegründet.'],
-  ['Heute', 'Ein Wachstumspartner, der baut', 'Heute bauen wir KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien. Viele Kunden bleiben lange bei uns, weil wir mit ihnen weiterbauen, wenn sie wachsen.'],
-];
 const founders = [
   { n: 'Jesús Agamez', r: 'Mitgründer für Strategie, Marketing und Marke', chips: ['Strategie', 'Marketing', 'Marke und Texte'], l: 'Spanisch, Englisch', p: 'Jesús verantwortet Strategie und Marketing bei Mango Studio. Er entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/gruender-jesus-agamez.webp', u: '/team/jesus-agamez' },
   { n: 'Peer Jülich', r: 'Mitgründer für Technik, Software und KI', chips: ['KI-Software', 'Automatisierung', 'Websites'], l: 'Deutsch, Englisch', p: 'Peer verantwortet die Technik bei Mango Studio. Er baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/gruender-peer-juelich.webp', u: '/team/peer-juelich' },
@@ -21,29 +15,19 @@ const values = [
 const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Mango Studio', url: 'https://mangostudio.ai/ueber-uns', mainEntity: { '@id': 'https://mangostudio.ai/#organization' } }];
 ---
 <Base title="Über Mango Studio: KI, Software und Marketing" description="Mango Studio wurde von Peer Jülich und Jesús Agamez gegründet. Wir bauen KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien." schema={schema}>
-  <section class="abt" aria-labelledby="h1">
-    <div class="wx"><h1 id="h1">Wir bauen, womit Unternehmen wachsen.</h1></div>
-    <div class="abt-m" aria-hidden="true"><p>{[0, 1].map(() => serviceGroups.flatMap((g) => g.items).map(([n]) => <span>{n}</span>))}</p></div>
-    <div class="abt-f">
-      <img src="/m/hero-handwerk.webp" alt="Handwerker in seiner Werkstatt" />
-      <img src="/m/foto-kaffeebohnen.webp" alt="Kaffeebohnen, für Juan Valdez in Neuseeland" />
-      <img class="is-w" src="/m/live-altbau.webp" alt="Altbauwohnung in Berlin, für Maklerbüros" />
-      <img src="/m/br-fitness-und-pilatesstudios.webp" alt="Pilatesstudio, für Fitness und Studios" />
-      <img src="/m/foto-getreidefeld.webp" alt="Getreidefeld, für den Michaelshof Sammatz" />
+  <section class="phx" aria-labelledby="h1">
+    <img src="/m/foto-getreidefeld.webp" alt="Getreidefeld im Abendlicht" fetchpriority="high" />
+    <div class="phx-c">
+      <h1 id="h1">Angefangen hat Mango Studio auf einem Bauernhof</h1>
+      <p class="ph-l">Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut. Dabei haben wir gesehen, wie viel leichter ein Betrieb läuft, wenn beides zusammenpasst.</p>
+      <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Was wir dort gebaut haben</a></div>
     </div>
   </section>
 
-  <section class="s-x abt-t" aria-label="Wer wir sind">
+  <section class="trx" aria-labelledby="h-st">
     <div class="wx">
-      <p class="abt-s"><b>Mango Studio ist ein Wachstumspartner für Unternehmen.</b> Jesús entscheidet mit Ihnen, was gebaut wird, damit es Umsatz bringt, und Peer baut es. Sie sprechen vom ersten Gespräch an mit den beiden, die Ihr Projekt machen.</p>
-      <ul class="abt-c"><li><b>7 Länder</b><span>Dort sitzen die Unternehmen, für die wir arbeiten, von Deutschland bis Neuseeland.</span></li><li><b>4,9 von 5</b><span>So bewerten uns Kunden in 14 Google-Rezensionen.</span></li><li><b>3 Sprachen</b><span>Wir arbeiten mit Ihnen auf Deutsch, Englisch oder Spanisch.</span></li></ul>
-    </div>
-  </section>
-
-  <section class="dk3-s" aria-labelledby="h-st">
-    <div class="dk3 is-3">
-      <h2 class="h2" id="h-st">Woher <em>Mango</em> kommt</h2>
-      <ul>{story.map(([k, t, p]) => <li><span>{k}</span><h3>{t}</h3><p>{p}</p></li>)}</ul>
+      <div class="trx-h"><h2 id="h-st">Heute machen wir das für Betriebe in sieben Ländern</h2><p>Mango Studio ist eine Agentur für KI, Software, Websites und Marketing. Wir arbeiten für Maklerbüros, Handwerker, Studios, Online-Shops und viele andere, von Deutschland bis Neuseeland.</p></div>
+      <ul class="hrx"><li>Kunden bewerten uns mit 4,9 von 5 Sternen in 14 Google-Rezensionen.</li><li>Sie sprechen mit uns Deutsch, Englisch oder Spanisch.</li><li>Radare, CRM und Assistenten, die wir verkaufen, nutzen wir jeden Tag selbst.</li></ul>
     </div>
   </section>
 
@@ -56,7 +40,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
 
   <section class="vl-s" aria-labelledby="h-vl">
     <div class="vl">
-      <h2 class="h2" id="h-vl">Wofür wir <em>stehen</em></h2>
+      <h2 class="h2" id="h-vl">Darauf können Sie sich verlassen</h2>
       <ul>{values.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
     </div>
   </section>

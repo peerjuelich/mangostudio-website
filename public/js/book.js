@@ -21,7 +21,7 @@
   if (!dlg || !dlg.showModal) return;
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href$="/kontakt"]');
-    if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && /Gespräch (mit Peer )?buchen\s*$/.test(a.textContent) && !document.querySelector('main [data-bkf]')) { e.preventDefault(); var m = document.querySelector('[data-hd-burger][aria-expanded="true"]'); if (m) m.click(); dlg.showModal(); return; }
+    if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && /Gespräch (mit Peer )?buchen\s*$/.test(a.textContent) && !/^\/kontakt/.test(location.pathname)) { e.preventDefault(); var m = document.querySelector('[data-hd-burger][aria-expanded="true"]'); if (m) m.click(); dlg.showModal(); return; }
     if (e.target === dlg || (e.target.closest && e.target.closest('.bk-x'))) dlg.close();
   });
 })();

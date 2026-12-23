@@ -1,0 +1,13 @@
+---
+// The finance dashboard we built for the Michaelshof Sammatz, redrawn with example figures. No figure here comes from the client.
+const bars = [38, 44, 41, 52, 47, 58, 63, 55, 49, 61, 54, 68];
+const rows = [['Liefervertrag Saatgut', 'läuft bis 31. März', '4.260 €', 'geprüft'], ['Strom Hofladen und Café', 'monatlich', '1.180 €', 'bezahlt'], ['Leasing Traktor', 'verlängert sich in 12 Tagen', '890 €', 'entscheiden'], ['Druckerei Bibliothek', 'Rechnung vom 14.', '640 €', 'bezahlt']];
+const parts = [['Landwirtschaft', 42, '#FF582D'], ['Hofladen', 27, '#F2B544'], ['Café', 19, '#1F6B4F'], ['Bibliothek', 12, '#CFC6B8']];
+let a = 0;
+---
+<div class="fnz" role="img" aria-label="Finanz-Dashboard mit Zahlungen, Verträgen und Ausgaben je Bereich, Beispielzahlen">
+  <div class="fnz-h"><b>Finanzen im Überblick</b><span>Dezember</span></div>
+  <div class="fnz-k"><div class="is-w"><span>Zahlungen in diesem Monat</span><b>48.320 €</b><svg viewBox="0 0 240 70" aria-hidden="true">{bars.map((h, i) => <rect x={i * 20 + 2} y={70 - h} width="14" height={h} rx="3" class={i === 11 ? 'is-n' : undefined} style={`--d:${i * 0.05}s`} />)}</svg></div>
+    <div><span>Ausgaben je Bereich</span><div class="fnz-d"><svg viewBox="0 0 42 42" aria-hidden="true">{parts.map(([, p, c]) => { const s = a; a += p; return <circle cx="21" cy="21" r="15.9" stroke={c} stroke-dasharray={`${p - 1.4} ${101.4 - p}`} stroke-dashoffset={25 - s} />; })}</svg><ul>{parts.map(([n, p, c]) => <li><i style={`background:${c}`}></i>{n}<b>{p} %</b></li>)}</ul></div></div></div>
+  <ul class="fnz-l"><li class="is-h"><b>Verträge und Rechnungen</b><span>2 brauchen eine Entscheidung</span></li>{rows.map(([n, d, v, s]) => <li><span><b>{n}</b>{d}</span><em>{v}</em><i class={s === 'entscheiden' ? 'is-o' : undefined}>{s}</i></li>)}</ul>
+</div>
