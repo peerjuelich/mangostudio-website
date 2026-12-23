@@ -86,3 +86,15 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - Demos are programs, not photographs: one window, tables, a conversation on the right (`.dsk` in `pro.css`). Every demo on the homepage says who it is for, what it does and how to try it.
 - One small corner (12px), cool grey instead of cream, orange only for the action. Photograph beside the words, never under a card.
 - Never write how many Google reviews we have, only "4,9 von 5 auf Google".
+
+
+## The brand is back (24 December, third pass, `src/styles/marke.css`, `src/components/Weg.astro`)
+- One story: "Sind Sie die Antwort?" The homepage follows one question. Hero, are you the answer (switches and the light), what happens after your name came up (one enquiry, five moments, three trades), clients, try it in your trade, one voice, prices, questions, "Seien Sie die Antwort".
+- Every headline is a question a business owner has, or its answer. No drawer labels ("So helfen wir Ihnen", "Das sagen unsere Kunden").
+- The Glow (`.glw`) is light coming up when a company becomes the answer. Never the same place twice, never under running text: text sits on a white card.
+- Answer card `.acd`, the company name marked in Sunlight (`mark`), the answer word `.aw` only for the word Antwort/answer.
+- The Mango corner everywhere: three soft corners, one sharp at the bottom left (`--mc`, `--mb` for buttons).
+- Paper (#F5F3EF) instead of cool grey. No black boxes with letters. No stock couple in closing blocks (`Cta.astro` is the Glow).
+- One very large headline per section (`.big`), the rest quiet. Client work: one large, two beside each other.
+- Demos look like the owner's own software: a list, a document, a phone. No illustrations.
+- Changed German texts need a line in tools/en/4.txt and content/en.json.

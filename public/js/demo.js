@@ -113,12 +113,12 @@
     var co = function () { return keep('firm') || 'Ihr Unternehmen'; };
     var talk = function () { ac.off(); var on = sw.map(function (b) { return b.getAttribute('aria-pressed') === 'true'; }), n = on.filter(Boolean).length; out.textContent = ''; an.style.setProperty('--n', n); an.classList.toggle('is-top', n === 4);
       var i = 0, put = function (t, c, src) { var w = t.split(' '); w.forEach(function (x) { var s = tag('span', c, x + ' ', out); s.style.setProperty('--d', i++ * .028 + 's'); }); if (src) { var e = tag('sup', '', src, out); e.style.setProperty('--d', i * .028 + 's'); } };
-      put(co(), 'is-me'); put(head[n].trim()); on.forEach(function (x, k) { if (x) put(say[k], '', sw[k].dataset.srcB); }); out.classList.remove('go'); void out.offsetWidth; if (!still) out.classList.add('go'); };
+      var me = tag('mark', 'is-me', co(), out); me.style.setProperty('--d', '0s'); i = 3; out.append(' '); put(head[n].trim()); on.forEach(function (x, k) { if (x) put(say[k], '', sw[k].dataset.srcB); }); out.classList.remove('go'); void out.offsetWidth; if (!still) out.classList.add('go'); };
     var flip = function (k) { var b = sw[k]; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); talk(); };
     sw.forEach(function (b, k) { b.addEventListener('click', function () { touched = true; auto.off(); flip(k); }); });
     var auto = clock(); inp.addEventListener('input', function () { touched = true; auto.off(); keep('firm', inp.value.trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0]); name(); talk(); });
     document.addEventListener('mango-firm', function () { if (inp !== document.activeElement) inp.value = keep('firm'); talk(); });
-    talk(); seen(an, function () { if (still) return sw.forEach(function (b, k) { if (!touched) flip(k); }); talk(); sw.forEach(function (b, k) { auto.at(3600 + k * 2300, function () { if (!touched) flip(k); }); }); });
+    talk(); seen(an, function () { if (still) return sw.forEach(function (b, k) { if (!touched) flip(k); }); talk(); sw.forEach(function (b, k) { auto.at(2200 + k * 1700, function () { if (!touched) flip(k); }); }); });
   }
 
   var rv = one('[data-rvx]');

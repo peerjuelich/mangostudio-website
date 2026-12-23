@@ -1,0 +1,43 @@
+// "Und dann?": one enquiry followed from the first look at the website to the review that wins the next customer. Three trades, invented people.
+// Texts [headline, sentence, [service, link]]; pictures follow in the same order. {f} is the visitor's own company name.
+export const wege = [
+  { k: 'makler', l: 'Immobilien', f: 'Linde Immobilien', img: 'bild-abend', pos: '64% 40%',
+    t: [
+      ['19:42 Uhr', 'Frau Berger landet auf Ihrer Website', 'Sie will ihre Wohnung verkaufen, und ChatGPT hat Ihren Namen genannt. Jetzt entscheidet Ihre Seite, ob sie anruft oder weitersucht.', [['Websites', 'websites']]],
+      ['19:47 Uhr', 'Sie ruft an, und Ihr Büro ist zu', 'Die KI-Rezeption nimmt ab, beantwortet ihre Fragen und trägt den Termin ein. Der nächste Makler auf ihrer Liste bekommt keinen Anruf mehr.', [['KI-Rezeption', 'ki-rezeption']]],
+      ['Am Morgen', 'Ihr Team weiß schon alles', 'Lage, Größe, Wunschpreis und das Gespräch von gestern Abend liegen in der Akte. Niemand fragt Frau Berger zweimal dasselbe.', [['CRM nach Maß', 'crm'], ['Software nach Maß', 'ki-software']]],
+      ['Nach dem Termin', 'Sie sprechen eine Minute ins Handy', 'Daraus entstehen das Exposé, die eingerichteten Bilder und die Nachricht an vorgemerkte Käufer. Sie lesen einmal darüber und geben frei.', [['Automatisierung', 'backoffice-automatisierung']]],
+      ['Verkauft', 'Frau Berger erzählt es weiter', 'Das Programm bittet sie freundlich um eine Bewertung. Solche Bewertungen liest ChatGPT, bevor es jemandem den nächsten Namen nennt.', [['Sichtbarkeit in Google und KI', 'sichtbarkeit-google-ki']]],
+    ],
+    site: ['Was ist Ihre Wohnung wert?', 'Straße und Hausnummer', 'Wert ermitteln', 'demo-altbau-warm'],
+    call: ['Frau Berger', [['g', 'Ich möchte meine Altbauwohnung verkaufen. Was verlangen Sie?'], ['k', 'Die Provision teilen sich Käufer und Verkäufer. Soll Herr Linde sich die Wohnung ansehen?'], ['g', 'Ja, gern noch diese Woche.']], 'Donnerstag, 10:00 Uhr, Besichtigung'],
+    file: ['Berger, Wohnung verkaufen', [['Objekt', 'Altbau, 4 Zimmer, 112 m²'], ['Wunschpreis', '640.000 €'], ['Gefunden über', 'ChatGPT'], ['Termin', 'Donnerstag, 10:00 Uhr']], 'Fragt nach Provision und Dauer. Möchte bis zum Sommer ausziehen.'],
+    note: ['Vier Zimmer, Stuck, Fischgrät, nachmittags Sonne im Wohnzimmer …', 'Exposé', 'Altbau mit Stuck und Nachmittagssonne', [['Wohnfläche', '112 m²'], ['Zimmer', '4'], ['Vorgemerkte Käufer', '7']], 'Freigeben', 'demo-altbau-warm'],
+    end: ['Frau Berger', 'Vom ersten Anruf bis zum Notar lief alles ruhig und schnell.', 'Wer verkauft meine Wohnung in der Altstadt?'] },
+  { k: 'handwerk', l: 'Handwerk', f: 'Dachdeckerei Brandt', img: 'bild-team', pos: '40% 40%',
+    t: [
+      ['19:42 Uhr', 'Familie Seidel landet auf Ihrer Website', 'Das Dach ist undicht, und ChatGPT hat Ihren Namen genannt. Jetzt entscheidet Ihre Seite, ob sie anruft oder weitersucht.', [['Websites', 'websites']]],
+      ['19:47 Uhr', 'Sie ruft an, und Sie haben Feierabend', 'Die KI-Rezeption nimmt ab, fragt nach Adresse und Schaden und trägt den Ortstermin ein. Der nächste Betrieb auf der Liste bekommt keinen Anruf mehr.', [['KI-Rezeption', 'ki-rezeption']]],
+      ['Am Morgen', 'Sie wissen, was Sie erwartet', 'Adresse, Baujahr, Fotos vom Schaden und das Gespräch von gestern Abend liegen auf Ihrem Handy, bevor Sie losfahren.', [['CRM nach Maß', 'crm'], ['Software nach Maß', 'ki-software']]],
+      ['Nach dem Ortstermin', 'Sie sprechen eine Minute ins Handy', 'Daraus wird ein Angebot mit Ihren Preisen. Familie Seidel unterschreibt am Bildschirm, während andere noch rechnen.', [['Automatisierung', 'backoffice-automatisierung']]],
+      ['Fertig', 'Das Dach ist dicht, und das spricht sich herum', 'Das Programm bittet freundlich um eine Bewertung. Solche Bewertungen liest ChatGPT, bevor es jemandem den nächsten Namen nennt.', [['Sichtbarkeit in Google und KI', 'sichtbarkeit-google-ki']]],
+    ],
+    site: ['Dach undicht? Wir kommen diese Woche.', 'Ihre Postleitzahl', 'Termin finden', 'demo-luftbild'],
+    call: ['Familie Seidel', [['g', 'Bei uns tropft es durch die Decke. Wann kann jemand kommen?'], ['k', 'Das klingt dringend. Morgen um 8 Uhr ist Herr Brandt in Ihrer Nähe. Passt das?'], ['g', 'Ja, bitte. Ich schicke Ihnen Fotos.']], 'Morgen, 8:00 Uhr, Ortstermin'],
+    file: ['Seidel, Dach undicht', [['Gebäude', 'Einfamilienhaus, Baujahr 1978'], ['Schaden', 'Wasser am Schornstein, 3 Fotos'], ['Gefunden über', 'ChatGPT'], ['Termin', 'Morgen, 8:00 Uhr']], 'Eimer steht schon. Hund im Garten, bitte klingeln.'],
+    note: ['Schornstein neu einfassen, zwölf Ziegel tauschen, halber Tag zu zweit …', 'Angebot', 'Reparatur am Schornstein', [['Einfassung in Blei', '680 €'], ['12 Ziegel ersetzen', '240 €'], ['Arbeitszeit und Anfahrt', '560 €']], 'Senden: 1.480 €', ''],
+    end: ['Familie Seidel', 'Am nächsten Morgen war jemand da, und der Preis hat gestimmt.', 'Welcher Dachdecker kommt schnell?'] },
+  { k: 'praxis', l: 'Praxis', f: 'Zahnarztpraxis am Park', img: 'bild-praxis', pos: '30% 40%',
+    t: [
+      ['19:42 Uhr', 'Herr Neumann landet auf Ihrer Website', 'Er ist neu in der Stadt, und ChatGPT hat Ihre Praxis genannt. Jetzt entscheidet Ihre Seite, ob er anruft oder weitersucht.', [['Websites', 'websites']]],
+      ['19:47 Uhr', 'Er ruft an, und der Empfang ist dunkel', 'Die KI-Rezeption nimmt ab, kennt Ihre freien Zeiten und trägt den Termin ein. Am Morgen klingelt bei Ihnen ein Telefon weniger.', [['KI-Rezeption', 'ki-rezeption']]],
+      ['Am Morgen', 'Der Fragebogen ist schon ausgefüllt', 'Herr Neumann hat ihn abends am Handy beantwortet. Am Empfang sucht niemand nach Klemmbrett und Kugelschreiber.', [['Software nach Maß', 'ki-software'], ['Automatisierung', 'backoffice-automatisierung']]],
+      ['Um elf', 'Jemand sagt ab, und der Platz bleibt nicht leer', 'Das Programm schreibt den passenden Patienten auf der Warteliste. Wer zuerst zusagt, bekommt den Termin.', [['Automatisierung', 'backoffice-automatisierung']]],
+      ['Danach', 'Herr Neumann empfiehlt Sie weiter', 'Das Programm bittet ihn freundlich um eine Bewertung. Solche Bewertungen liest ChatGPT, bevor es jemandem den nächsten Namen nennt.', [['Sichtbarkeit in Google und KI', 'sichtbarkeit-google-ki']]],
+    ],
+    site: ['Wir nehmen neue Patienten auf.', 'Wann passt es Ihnen?', 'Termin wählen', ''],
+    call: ['Herr Neumann', [['g', 'Nehmen Sie noch neue Patienten auf?'], ['k', 'Ja, gern. Am Dienstag um 9:30 Uhr ist ein Termin für die Kontrolle frei. Passt das?'], ['g', 'Perfekt. Muss ich etwas mitbringen?']], 'Dienstag, 9:30 Uhr, Kontrolle'],
+    file: ['Neumann, neuer Patient', [['Anliegen', 'Kontrolle und Zahnreinigung'], ['Fragebogen', 'Ausgefüllt, 21:10 Uhr'], ['Gefunden über', 'ChatGPT'], ['Termin', 'Dienstag, 9:30 Uhr']], 'Möchte Termine lieber am Vormittag. Erinnerung per SMS.'],
+    note: ['Absage für 11:00 Uhr, Zimmer 2, eine halbe Stunde', 'Warteliste', 'Freier Termin um 11:00 Uhr', [['Frau Vogt', 'angeschrieben'], ['Herr Thiel', 'hat zugesagt'], ['Frau Sahin', 'bleibt vorgemerkt']], '11:00 Uhr ist wieder belegt', ''],
+    end: ['Herr Neumann', 'Abends angerufen, am Dienstag drangekommen. So einfach war das noch nie.', 'Welche Zahnarztpraxis nimmt neue Patienten?'] },
+];

@@ -1,6 +1,5 @@
 ---
-// What ChatGPT reads before it recommends somebody. The visitor switches the sources on. Behaviour: public/js/demo.js.
-const { check = true } = Astro.props;
+// Our answer card (Brand Book p. 70). The visitor switches on what ChatGPT can read about a company, the light comes up and the name is marked. Behaviour: public/js/demo.js.
 const sources = [
   ['Ihre Website', 'Eine Website mit klaren Antworten', 'Leistungen, Ablauf und Preise, so geschrieben, dass eine KI sie zitieren kann.'],
   ['Google-Bewertungen', 'Mehr Bewertungen von Ihren Kunden', 'Nach jedem Auftrag geht die Bitte automatisch und freundlich hinaus.'],
@@ -8,16 +7,16 @@ const sources = [
   ['Fachartikel', 'Andere schreiben über Sie', 'Wir bringen Sie in die Artikel und Listen, die ChatGPT liest.'],
 ];
 ---
-<section class="an" aria-labelledby="h-aq" data-an>
+<section class="an" id="antwort" aria-labelledby="h-aq" data-an>
   <div class="wx">
+    <div class="an-h"><h2 class="big" id="h-aq">Jemand fragt gerade nach Ihrer Leistung. <br />Sind Sie die <i class="aw">Antwort</i>?</h2></div>
     <div class="an-g">
-      <div class="an-l"><h2 id="h-aq">Wenn Kunden ChatGPT fragen, sollten Sie die Antwort sein</h2><p>ChatGPT empfiehlt, worüber es genug findet. Schalten Sie ein, was wir für Sie aufbauen, und lesen Sie, wie sich die Antwort ändert.</p>
-        <div class="an-b">{sources.map(([s, b, t]) => <button type="button" aria-pressed="false" data-src-b={s}><b>{b}</b><span>{t}</span><i aria-hidden="true"></i></button>)}</div></div>
-      <div class="an-r"><p class="an-q">Wen kannst du mir in meiner Nähe empfehlen?</p><p class="an-a" data-ans></p></div>
+      <div class="an-l"><p>Wir haben ChatGPT und Google 884-mal gefragt, wen sie empfehlen. Genannt wird, über wen sie genug finden. Schalten Sie ein, was wir für Sie aufbauen.</p><div class="an-b">{sources.map(([s, b, t]) => <button type="button" aria-pressed="false" data-src-b={s}><b>{b}</b><span>{t}</span><i aria-hidden="true"></i></button>)}</div></div>
+      <div class="an-r glw"><div class="acd"><p class="acd-k">Antwort</p><p class="acd-q">Wen kannst du mir in meiner Nähe empfehlen?</p><p class="acd-a an-a" data-ans></p></div></div>
     </div>
-    <form action="/kostenloser-check" method="get" class={check ? undefined : 'vh-x'}>
-      <label for="aq-w">Was sagt ChatGPT heute über Sie?<span>Wir prüfen es persönlich und schicken Ihnen die Antwort innerhalb von 24 Stunden, kostenlos.</span></label>
-      <div class="aq-f"><input id="aq-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember" type="submit">Kostenlos prüfen</button></div>
+    <form action="/kostenloser-check" method="get" id="check">
+      <label for="chk-w">Was antwortet ChatGPT heute über Sie?<span>Wir prüfen es persönlich und schicken Ihnen innerhalb von 24 Stunden per WhatsApp, ob Sie genannt werden, wer an Ihrer Stelle steht und was Sie zuerst ändern sollten.</span></label>
+      <div><input id="chk-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember b-lg" type="submit">Kostenlos prüfen lassen</button></div>
     </form>
   </div>
 </section>

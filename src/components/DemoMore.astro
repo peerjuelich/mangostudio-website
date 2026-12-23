@@ -1,6 +1,6 @@
 ---
 // The newer demos. Behaviour: public/js/demo-more.js. Content: src/data/demos-more.js.
-import { jobs, firms, band, scenes, instruments } from '../data/demos-more.js';
+import { jobs, firms, band, scenes, guests } from '../data/demos-more.js';
 const { k } = Astro.props;
 const first = ['Jana', 'Tobias', 'Merve', 'Lukas', 'Sophie', 'Emre', 'Klara', 'Jonas', 'Alina', 'Felix', 'Miriam', 'David', 'Nora', 'Philipp', 'Lea', 'Tarek', 'Paula', 'Simon', 'Ella', 'Marco', 'Greta', 'Nils', 'Aylin', 'Hannes'];
 const R = (s) => () => { s = Math.imul(s ^ s >>> 15, s | 1); s ^= s + Math.imul(s ^ s >>> 7, s | 61); return ((s ^ s >>> 14) >>> 0) / 4294967296; };
@@ -35,19 +35,14 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
   <div class="gw-t"><p><span>Möglich heute</span><b data-o="m"></b></p><p><span>Vereinbart</span><b data-o="v">0 €</b></p><i><u data-o="w"></u></i></div>
 </div>}
 
-{k === 'karte' && <div class="dm-s kk">
-  <svg class="kk-s" viewBox="0 0 1500 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <rect width="1500" height="520" fill="#F0E8DB" />
-    {[[0, 210, 300, '#E3D5C2'], [210, 190, 350, '#D9C7B0'], [400, 230, 280, '#EADFCF'], [630, 300, 330, '#FFFFFF'], [930, 210, 300, '#DFD0BB'], [1140, 180, 360, '#E8DCCB'], [1320, 200, 290, '#D6C4AC']].map(([x, w, h, c], i) => <g><rect x={x} y={440 - h} width={w} height={h} fill={c} />{Array.from({ length: Math.floor(w / 62) }, (_, a) => [0, 1].map((b) => <rect x={x + 24 + a * 60} y={440 - h + 34 + b * 82} width="34" height="50" rx={i % 2 ? 17 : 2} fill={i === 3 ? '#E9E2D6' : 'rgba(80,60,40,.17)'} />))}{i !== 3 && <><rect x={x + 26} y="352" width={w - 96} height="88" fill="rgba(80,60,40,.2)" /><rect x={x + w - 56} y="346" width="36" height="94" fill="rgba(80,60,40,.34)" /></>}</g>)}
-    <rect x="654" y="340" width="182" height="100" fill="#3C3126" /><rect x="664" y="350" width="162" height="90" fill="#FFE3B0" /><circle cx="720" cy="402" r="11" fill="#7A5A3A" /><rect x="708" y="413" width="24" height="27" fill="#7A5A3A" /><rect x="752" y="408" width="62" height="32" fill="#9A7650" /><rect x="852" y="340" width="54" height="100" fill="#3C3126" /><rect x="861" y="350" width="36" height="56" fill="#FFE3B0" />
-    <path class="kk-m" d="M640 306H920L932 346H628Z" /><g fill="rgba(255,255,255,.28)">{[0, 1, 2, 3, 4].map((i) => <path d={`M${668 + i * 56} 306h28l2 40h-29z`} />)}</g><text class="kk-n" x="780" y="288" text-anchor="middle" data-firm>Ihr Café</text>
-    <rect y="440" width="1500" height="80" fill="#D8CBB8" /><rect y="440" width="1500" height="9" fill="#C6B69F" /><circle class="kk-z" cx="780" cy="446" r="190" />
-    <g class="kk-w" data-o="w"><ellipse cx="0" cy="66" rx="20" ry="5" fill="rgba(60,40,20,.25)" /><path d="M-6 38L-10 64M6 38L11 64" stroke="#111113" stroke-width="7" stroke-linecap="round" /><rect x="-13" y="-4" width="26" height="46" rx="12" fill="#111113" /><circle cy="-17" r="11" fill="#C98F6B" /><path d="M-11-19a11 11 0 0 1 22 0c-8-5-14-5-22 0z" fill="#3C2A1C" /><path d="M8 10l12 8" stroke="#111113" stroke-width="7" stroke-linecap="round" /><rect x="18" y="8" width="7" height="13" rx="2" fill="#FF582D" /></g>
-  </svg>
-  <input class="kk-r" type="range" min="0" max="100" value="6" step="0.5" aria-label="Den Kunden die Straße entlang schieben" />
-  <div class="kk-e"><label>Name auf der Karte<input type="text" maxlength="40" placeholder="Ihr Café" data-firm-in /></label><div class="kk-c" role="group" aria-label="Farbe der Karte">{['#FF582D', '#1F4D3A', '#6E1F2B', '#111113', '#C99A2E'].map((c, i) => <button type="button" style={`--c:${c}`} aria-label={`Farbe ${i + 1}`} aria-pressed={i === 0 ? 'true' : 'false'} class={i === 0 ? 'is-on' : undefined}></button>)}</div></div>
-  <div class="kk-p"><div class="kk-l"><p class="kk-t">8:42</p><p class="kk-d">Mittwoch, 13. Januar</p><button type="button" class="kk-o" data-o="o"><i></i><span><b data-firm>Ihr Café</b><u data-o="v">Guten Morgen, noch 2 Kaffees bis zum Gratiskaffee</u></span></button></div>
-    <div class="kk-k" data-o="k"><p><b data-firm>Ihr Café</b><span>Stammkarte</span></p><div>{Array.from({ length: 10 }, (_, i) => <i class={i < 8 ? 'is-f' : undefined}></i>)}</div><p class="kk-q" data-o="q">Noch 2 bis zum Gratiskaffee</p></div><button type="button" class="b b-ink" data-o="b">Kaffee bezahlt, stempeln</button></div>
+{k === 'karte' && <div class="dm-s dsk skd" data-c={JSON.stringify(guests)}>
+  <div class="dsk-h"><b>Stammkunden</b><span data-o="z"></span><div class="skd-n" role="group" aria-label="Beispiel wählen">{guests.map((g, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} class:list={[i === 0 && 'is-on']}>{g.l}</button>)}</div></div>
+  <div class="skd-l"><table class="dsk-t"><thead><tr><th>Name</th><th>Besuche im Monat</th><th>Zuletzt da</th><th>Status</th></tr></thead><tbody>{guests[0].p.map(() => <tr tabindex="0"><td></td><td></td><td></td><td><i data-s></i></td></tr>)}</tbody></table>
+    <div class="skd-a"><p><b data-o="n"></b><span data-o="i"></span></p><button class="b b-ember" type="button" data-send>Einladung schicken</button></div></div>
+  <div class="skd-r glw"><div class="skd-p" data-o="k"><p class="skd-t">8:42</p>
+    <div class="skd-m" data-o="m" hidden><b data-firm data-o="f1">Bäckerei Hansen</b><span data-o="v"></span></div>
+    <div class="skd-k"><p><b data-firm data-o="f2">Bäckerei Hansen</b><span>Stammkarte</span></p><p class="skd-w"><b data-o="c"></b><span data-o="q"></span></p><div class="skd-b"><i data-o="b"></i></div><svg viewBox="0 0 120 26" preserveAspectRatio="none" aria-hidden="true">{Array.from({ length: 34 }, (_, i) => <rect x={i * 3.55} y="0" width={[1, 2, 1, 1.6, 2.4][(i * 7) % 5]} height="26" />)}</svg></div>
+    <p class="skd-x">Neben der Bankkarte, ohne App</p></div></div>
 </div>}
 
 {k === 'studio' && <div class="dm-s dsk dsk-m">
@@ -65,11 +60,10 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     <dl><div><dt>Text für die Produktseite</dt><dd data-o="d"></dd></div><div><dt>Wonach Kunden suchen</dt><dd data-o="s"></dd></div></dl></div>
 </div>}
 
-{k === 'band' && <div class="dm-s bd" data-b={JSON.stringify(band)}>
-  <div class="bd-s"><div class="bd-l" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <i style={`--i:${i}`}></i>)}</div>
-    <div class="bd-m">{[[50, 26], [28, 40], [76, 38], [16, 66], [58, 68], [84, 66]].map(([x, y], i) => <button type="button" data-m={i} aria-pressed={i < 3 ? 'true' : 'false'} style={`left:${x}%;top:${y}%`}><i aria-hidden="true"><svg viewBox="0 0 32 32" set:html={instruments[i]} /></i><b>{band[i][0]}</b></button>)}</div>
-    <p class="bd-a">Publikum</p></div>
-  <div class="dm-c bd-c"><button class="b b-ember" type="button" data-play aria-pressed="false">Musik an</button><label><span>Gäste <b data-o="g">120</b></span><input type="range" min="40" max="600" step="20" value="120" /></label>
-    <div class="dm-sg is-in" role="group" aria-label="Stimmung">{['Empfang', 'Tanzfläche'].map((x, i) => <button type="button" data-st={i} class:list={[i === 1 && 'is-on']} aria-pressed={i === 1 ? 'true' : 'false'}>{x}</button>)}</div>
-    <ul data-o="l"></ul><p class="dm-t"><span>Ihr Angebot</span><b data-o="s"></b></p><p class="dm-f" data-o="t"></p></div>
+{k === 'band' && <div class="dm-s dsk qb" data-b={JSON.stringify(band)}>
+  <div class="qb-l"><div class="qb-v"><img src="/m/bild-band.webp" alt="Band spielt auf einer Terrasse am Meer" width="1224" height="816" loading="lazy" /><button class="b" type="button" data-play aria-pressed="false">Musik an</button></div>
+    <div class="qb-o"><p class="dsk-k">Wer soll spielen?</p><div class="qb-m">{band.map((x, i) => <button type="button" data-m={i} aria-pressed={i < 3 ? 'true' : 'false'}><i aria-hidden="true"></i><b>{x[0]}</b><span>{x[2]} €</span></button>)}</div>
+      <label><span>Gäste <b data-o="g">120</b></span><input type="range" min="40" max="600" step="20" value="120" /></label>
+      <div class="dm-sg is-in" role="group" aria-label="Stimmung">{['Empfang', 'Tanzfläche'].map((x, i) => <button type="button" data-st={i} class:list={[i === 1 && 'is-on']} aria-pressed={i === 1 ? 'true' : 'false'}>{x}</button>)}</div></div></div>
+  <div class="qb-r glw"><div class="qb-p"><p class="qb-h"><b data-firm>Ihre Band</b><span>Angebot 2027-014</span></p><h4>Sommerfest, 14. August 2027</h4><p class="qb-w">Gutshof am See, 18 bis 23 Uhr</p><ul data-o="l"></ul><p class="dm-t"><span>Festpreis</span><b data-o="s"></b></p><p class="dm-f" data-o="t"></p><button class="b b-ink" type="button" data-yes>Angebot annehmen</button></div></div>
 </div>}

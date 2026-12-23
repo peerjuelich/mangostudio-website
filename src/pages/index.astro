@@ -6,7 +6,7 @@ import Antwort from '../components/Antwort.astro';
 import Finanz from '../components/Finanz.astro';
 import Book from '../components/Book.astro';
 import Demo from '../components/Demo.astro';
-import Check from '../components/Check.astro';
+import Weg from '../components/Weg.astro';
 import { demoPageBy } from '../data/demo-pages.js';
 import Radar from '../components/Radar.astro';
 import Logos from '../components/Logos.astro';
@@ -14,25 +14,12 @@ import { review } from '../data/reviews.js';
 
 const shown = ['fischer-geserich', 'juan-valdez-nz', 'michaelshof-sammatz'].map((x) => stories.find((s) => s.slug === x));
 const prices = [['Kostenloser Check', '0 €', '/kostenloser-check'], ['Sichtbarkeits-Analyse', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'], ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'], ['Umsetzung', 'ab 1.900 €', '/preise'], ['Neue Website', 'ab 3.500 €', '/leistungen/websites']];
+const voice = { 'fischer-geserich': review.timon, 'michaelshof-sammatz': review.ilyes };
 const slides = [
   { k: 'Sichtbarkeit', img: 'hero-strasse', p: 'Wir machen Sie bei Google und ChatGPT sichtbar und bauen die Website, die aus Besuchern Kunden macht.' },
   { k: 'Automatisierung', img: 'hero-empfang', p: 'Wir bauen Assistenten, die Anfragen beantworten, Termine eintragen und Angebote schreiben, auch nach Feierabend.' },
   { k: 'Software nach Maß', img: 'hero-handwerk', p: 'Wir bauen Software, die genau zu Ihrem Betrieb passt, vom ersten Anruf bis zur bezahlten Rechnung.' },
   { k: 'KI-Sicherheit', img: 'hero-tresor', p: 'Wir prüfen Ihre Systeme und schützen Ihr Unternehmen vor Angriffen mit und auf KI.' },
-];
-const rvLogo = { timon: '6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad', klose: '6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9', ilyes: '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1', daniel: '6af625a48cad0e7196044189-logo-daniel-schuetz-ink-68cf7d' };
-// Client voices: [review, case page, picture of the work]
-const voices = [
-  ['timon', '/ergebnisse/fischer-geserich', { w: 'work-fg-gebiet', bg: '#C9A75C' }],
-  ['klose', '/ergebnisse/immobilien-klose', { p: 'bielefeld' }],
-  ['ilyes', '/ergebnisse/michaelshof-sammatz', { p: '6af62681b5028c8909c91d9d-case-michaelshof-sammatz-stage-1600-79c9ff' }],
-  ['daniel', '', { w: '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', bg: '#2F6B4F' }],
-];
-// What we do, in three sentences: [picture, headline, sentence, services]
-const help = [
-  ['abend', 'Neue Kunden finden Sie', 'Wer bei Google oder ChatGPT nach Ihrer Leistung fragt, liest Ihren Namen und landet auf einer Website, die überzeugt.', [['Sichtbarkeit in Google und KI', 'sichtbarkeit-google-ki'], ['Websites', 'websites'], ['Google Ads und Marketing', 'google-ads'], ['Lead-Radare', 'lead-radare']]],
-  ['praxis', 'Ihr Team hat wieder Zeit', 'Anrufe, Termine, Angebote und Belege laufen von selbst, auch nach Feierabend. Ihre Leute kümmern sich um die Menschen vor ihnen.', [['KI-Rezeption', 'ki-rezeption'], ['Automatisierung', 'backoffice-automatisierung'], ['KI-Beratung und Schulung', 'ki-beratung']]],
-  ['handwerk', 'Ein Programm für alles', 'Statt Tabellen, Zetteln und fünf Abos bekommen Sie eine Software, die genau zu Ihrem Betrieb passt und Ihnen gehört.', [['Software nach Maß', 'ki-software'], ['CRM nach Maß', 'crm'], ['KI-Sicherheit', 'ki-sicherheit']]],
 ];
 // The programs to try: [demo, tab, visitor's own words, what it is, what it does, how to try it]
 const tabs = [
@@ -71,29 +58,28 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <Logos />
 
-  <section class="hlp" id="leistungen" aria-labelledby="h-l">
-    <div class="wx">
-      <div class="hlp-h"><h2 id="h-l">So helfen wir Ihnen</h2><p>Mango Studio ist eine Agentur für kleine und mittlere Unternehmen. Wir sorgen dafür, dass neue Kunden Sie finden, und nehmen Ihrem Team die Arbeit ab, die sich jeden Tag wiederholt.</p></div>
-      <ul class="hlp-g">{help.map(([i, h, p, l]) => <li><img src={`/m/bild-${i}-s.webp`} alt="" loading="lazy" width="640" height="427" class={'is-' + i} /><h3>{h}</h3><p>{p}</p><ul>{l.map(([n, u]) => <li><a href={'/leistungen/' + u}>{n}</a></li>)}</ul></li>)}</ul>
-    </div>
-  </section>
+  <Antwort />
 
-  <section class="s-x" id="kunden" aria-labelledby="h-k">
+  <Weg />
+
+  <section class="kd2" id="kunden" aria-labelledby="h-k">
     <div class="wx">
-      <h2 class="d2" id="h-k">Für Kunden gebaut</h2>
-      <div class="kn">{shown.map((s) => (
-        <article>
-          <div class="kn-v">{s.slug === 'michaelshof-sammatz' ? <Finanz /> : <><img src={`/m/${s.work.d}.webp`} alt={s.work.alt} loading="lazy" width="1280" height="800" />{s.work.p && <img class="is-p" src={`/m/${s.work.p}.webp`} alt="" loading="lazy" />}</>}</div>
-          <div class="kn-t"><p>{s.client}, {s.glance[1][1]}</p><h3>{s.h}</h3><ul>{s.built.map((b) => <li>{b}</li>)}</ul><a class="b b-line" href={`/ergebnisse/${s.slug}`}>Geschichte lesen</a>{s.slug === 'michaelshof-sammatz' && <p class="kn-n">Ansicht mit Beispielzahlen</p>}</div>
+      <h2 class="big" id="h-k">Bei diesen Betrieben läuft es schon.</h2>
+      <div class="kd2-g">{shown.map((s) => (
+        <article class={'is-' + s.slug.split('-')[0]}>
+          <a class="kd2-v" href={`/ergebnisse/${s.slug}`} aria-label={`${s.client}: Geschichte lesen`}>{s.slug === 'michaelshof-sammatz' ? <Finanz /> : <><img src={`/m/${s.work.d}.webp`} alt={s.work.alt} loading="lazy" width="1280" height="800" />{s.work.p && <img class="is-p" src={`/m/${s.work.p}.webp`} alt="" loading="lazy" />}</>}</a>
+          <div class="kd2-t"><h3>{s.h}</h3>
+            <div>{s.slug === 'juan-valdez-nz' ? <p>{s.lead}</p> : <blockquote>„{voice[s.slug].q}“<footer>{voice[s.slug].n}, {voice[s.slug].r}</footer></blockquote>}
+            <a class="tl-a" href={`/ergebnisse/${s.slug}`}>Geschichte lesen</a>{s.slug === 'michaelshof-sammatz' && <p class="kn-n">Ansicht mit Beispielzahlen</p>}</div></div>
         </article>
       ))}</div>
-      <p class="more"><a class="tl-a" href="/ergebnisse">Alle Kunden ansehen</a></p>
+      <p class="more"><a class="b b-line" href="/ergebnisse">Alle Kunden ansehen</a></p>
     </div>
   </section>
 
   <section class="px" id="demos" aria-labelledby="h-tr" data-px>
     <div class="wx">
-      <div class="px-t"><h2 id="h-tr">Software, die Sie hier ausprobieren können</h2><p>Zehn Beispiele dafür, was wir für Betriebe bauen, mit erfundenen Daten. Ihre Version bekommt Ihre Abläufe, Ihre Preise und Ihr Logo.</p></div>
+      <div class="px-t"><h2 class="big" id="h-tr">Und wie sieht das in Ihrem Betrieb aus?</h2><p>Wählen Sie Ihre Branche und probieren Sie es aus. Die Daten sind erfunden, Ihre Version bekommt Ihre Abläufe, Ihre Preise und Ihr Logo.</p></div>
       <div class="px-r"><div class="px-n" role="tablist" aria-label="Branche">{tabs.map(([k, l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}</div></div>
       <div class="px-b">{tabs.map(([k, , , h, p, tip], i) => { const d = demoPageBy[k]; return (
         <div role="tabpanel" id={`px-p-${k}`} aria-labelledby={`px-t-${k}`} hidden={i > 0}>
@@ -104,36 +90,32 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <Antwort check={false} />
-
-  <Check />
-
-  <section class="rvx" aria-labelledby="h-rv" data-rvx>
+  <section class="stm" aria-labelledby="h-rv">
     <div class="wx">
-      <div class="rvx-h"><h2 class="d2" id="h-rv">Das sagen unsere Kunden</h2><p>4,9 von 5 Sternen auf Google</p></div>
-      <div class="rvx-s">{voices.map(([id, u, v], i) => { const r = review[id]; return (
-        <div role="tabpanel" id={`rv-p-${id}`} aria-labelledby={`rv-t-${id}`} hidden={i > 0}>
-          <div class="rvx-v" style={v.bg && `--bg:${v.bg}`}>{v.w ? <><img class="is-w" src={`/m/${v.w}.webp`} alt="" loading="lazy" />{v.m && <img class="is-m" src={`/m/${v.m}.webp`} alt="" loading="lazy" />}</> : <img class="is-p" src={`/m/${v.p}.webp`} alt="" loading="lazy" />}</div>
-          <figure class="rvx-q"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}{u && <><br /><a class="tl-a" href={u}>Zum Projekt</a></>}</figcaption></figure>
-        </div>); })}</div>
-      <div class="rvx-n" role="tablist" aria-label="Kundenstimmen">{voices.map(([id], i) => <button type="button" role="tab" id={`rv-t-${id}`} aria-controls={`rv-p-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} aria-label={review[id].n}><img src={`/m/${rvLogo[id]}.svg`} alt="" loading="lazy" /></button>)}</div>
-      <ul class="rvx-g">{['kim', 'boris', 'gary', 'kirill'].map((id) => review[id]).map((r) => <li><p>„{r.q}“</p><p><b>{r.n}</b>{r.r}</p></li>)}</ul>
+      <h2 class="vh-x" id="h-rv">Das sagen unsere Kunden</h2>
+      <figure><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
+      <ul>{['kim', 'boris', 'gary'].map((id) => review[id]).map((r) => <li><p>„{r.q}“</p><p><b>{r.n}</b>{r.r}</p></li>)}</ul>
+      <p class="stm-g">4,9 von 5 Sternen auf Google</p>
     </div>
   </section>
 
-  <section class="fng" id="so-arbeiten-wir" aria-labelledby="h-p">
+  <section class="pr2" id="so-arbeiten-wir" aria-labelledby="h-p">
     <div class="wx">
-      <h2 class="d2" id="h-p">So einfach fangen wir an</h2>
-      <ol>{steps.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol>
-      <div class="fng-p"><ul>{prices.map(([n, p, u]) => <li><a href={u}><span>{n}</span><b>{p}</b></a></li>)}</ul><a class="tl-a" href="/preise">Alle Preise ansehen</a></div>
+      <div class="pr2-l"><h2 class="big" id="h-p">Was kostet das?</h2><p>Sie bekommen vor dem Start einen Festpreis. Er gilt, auch wenn wir länger brauchen.</p>
+        <ol>{steps.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol></div>
+      <div class="pr2-r"><ul>{prices.map(([n, p, u]) => <li><a href={u}><span>{n}</span><b>{p}</b></a></li>)}</ul><a class="tl-a" href="/preise">Alle Preise ansehen</a></div>
     </div>
   </section>
 
-  <Faq faq={faq} />
-  <section class="tm" aria-labelledby="h-ct">
-    <div class="wx tm-g">
-      <figure><img src="/m/peer-arbeit.webp" alt="Peer Jülich, Mitgründer von Mango Studio, bei der Arbeit" loading="lazy" width="1224" height="1633" /><figcaption><b>Peer Jülich</b>Mitgründer von Mango Studio</figcaption></figure>
-      <div><h2 class="d2" id="h-ct">Sprechen Sie mit Peer</h2><p>Erzählen Sie ihm von Ihrem Betrieb. Nach 30 Minuten wissen Sie, was sich bei Ihnen zuerst lohnt und was es kostet.</p><Book bare /></div>
+  <Faq faq={faq} h="Was Sie uns sonst noch fragen würden" />
+
+  <section class="ziel glw" aria-labelledby="h-ct">
+    <div class="wx">
+      <h2 class="big" id="h-ct">Seien Sie die <i class="aw">Antwort</i>.</h2>
+      <div class="ziel-g">
+        <figure><img src="/m/peer-arbeit.webp" alt="Peer Jülich, Mitgründer von Mango Studio, bei der Arbeit" loading="lazy" width="1224" height="1633" /><figcaption><b>Peer Jülich</b>Mitgründer von Mango Studio</figcaption></figure>
+        <div class="tm"><p class="ziel-p">Sprechen Sie 30 Minuten mit Peer. Danach wissen Sie, was sich bei Ihnen zuerst lohnt und was es kostet.</p><Book bare /></div>
+      </div>
     </div>
   </section>
   <script is:inline src="/js/demo-more.js" defer></script>
