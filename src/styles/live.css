@@ -160,3 +160,5 @@
 @media (max-width: 900px) { .lnd-a, .lnd-w, .lnd-m, .fo-m { grid-template-columns: 1fr; } .ao-b { flex: initial; } }
 @media (max-width: 767px) { .lnd-m a { padding: 6px 0; display: inline-block; } .fo-m a { padding: 5px 0; } }
 .lnd-a .nw { white-space: nowrap; }
+.lnd-p dt span { display: block; margin-top: 8px; max-width: 30em; font-size: 16px; line-height: 1.5; color: var(--graphite); } .lnd-p dd { flex: none; }
+@media (max-width: 767px) { .lnd-p div { flex-wrap: wrap; gap: 10px 20px; } .lnd-p dt { flex: 1 1 100%; } .lnd-p dd { text-align: left; } }

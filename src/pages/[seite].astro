@@ -2,6 +2,7 @@
 // One page for one thing people type into Google. Content in src/data/landing.js.
 import Base from '../layouts/Base.astro';
 import Stage from '../components/Stage.astro';
+import Ask from '../components/Ask.astro';
 import Faq from '../components/Faq.astro';
 import Cta from '../components/Cta.astro';
 import ResultCard from '../components/ResultCard.astro';
@@ -17,11 +18,11 @@ const rel = l.rel.map((s) => landingBy[s]);
 const cards = l.cs.map((s) => byslug[s]);
 const voice = l.cs.map((s) => storyOf[s]?.quote).find(Boolean);
 const url = `https://mangostudio.ai/${l.s}`;
-const nums = l.pr.map(([n, p]) => [n, p, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
+const nums = l.pr.map(([n, p, w]) => [n, w, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
 const name = l.city ? `Webdesign und SEO in ${l.city}` : l.c;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name, serviceType: name, description: l.d, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: l.city ? { '@type': 'City', name: l.city } : ['DE', 'AT', 'CH'],
-    ...(nums.length ? { hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Preise', itemListElement: nums.map(([n, p, v]) => ({ '@type': 'Offer', name: n, priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url })) } } : {}) },
+    ...(nums.length ? { hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Preise', itemListElement: nums.map(([n, w, v]) => ({ '@type': 'Offer', name: n, ...(w ? { description: w } : {}), priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url })) } } : {}) },
   { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: l.t, datePublished: '2026-12-23', dateModified: '2026-12-23', author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[l.q, l.a], ...l.f].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: l.p[0], item: 'https://mangostudio.ai' + l.p[1] }, { '@type': 'ListItem', position: 2, name, item: url }] },
@@ -69,9 +70,11 @@ const schema = [
   <section class="sx is-tight" id="preise" aria-labelledby="h-pr">
     <div class="wx lnd-a">
       <div><h2 class="h2" id="h-pr">Was es kostet</h2><p class="lnd-n">Den Festpreis kennen Sie, bevor wir anfangen. Umsatzsteuer kommt nicht dazu.</p></div>
-      <div><dl class="lnd-p">{l.pr.map(([n, p]) => <div><dt>{n}</dt><dd>{p}</dd></div>)}</dl><p class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Festpreis anfragen</a><a class="tl-a" href="https://wa.me/4915783923929">Per WhatsApp fragen</a></p></div>
+      <div><dl class="lnd-p">{l.pr.map(([n, p, w]) => <div><dt>{n}{w && <span>{w}</span>}</dt><dd>{p}</dd></div>)}</dl><p class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Festpreis anfragen</a><a class="tl-a" href="https://wa.me/4915783923929">Per WhatsApp fragen</a></p></div>
     </div>
   </section>
+
+  <Ask topic={l.city ? `Haben Sie eine Frage zu Ihrem Projekt in ${l.city}?` : 'Fragen Sie den, der es baut'} />
 
   <Faq faq={l.f} h="Häufige Fragen" />
 
