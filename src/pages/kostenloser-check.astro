@@ -12,7 +12,7 @@ const inside = [
 const steps = [
   ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer, damit wir Ihnen das Ergebnis schicken können.'],
   ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
-  ['Sie bekommen Ihr Ergebnis', 'Per WhatsApp, mit den Antworten im Wortlaut.'],
+  ['Wir sehen uns Ihr Ergebnis selbst an', 'Kein automatischer Bericht. Innerhalb von 24 Stunden bekommen Sie per WhatsApp eine Einschätzung, die zu Ihrem Unternehmen passt.'],
 ];
 const faq = [
   ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche lassen uns bauen. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
@@ -27,7 +27,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     <div class="wx ph-g ck3">
       <div>
         <h1 id="h1">Wen empfiehlt ChatGPT statt <em>Ihnen?</em></h1>
-        <p class="ph-l">Geben Sie Ihre Website ein. Wir fragen ChatGPT das, was Ihre Kunden fragen, und schicken Ihnen das Ergebnis kostenlos per WhatsApp.</p>
+        <p class="ph-l">Geben Sie Ihre Website ein. Wir fragen ChatGPT das, was Ihre Kunden fragen, und schicken Ihnen innerhalb von 24 Stunden eine persönliche Einschätzung per WhatsApp.</p>
         <ul class="ck3-l">{inside.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ul>
       </div>
       <div class="ck-f ph-v is-1 ck3-v">
