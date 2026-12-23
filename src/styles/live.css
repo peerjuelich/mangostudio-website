@@ -142,3 +142,5 @@
   .aqx > .wx, .aqx-t { display: contents; } .aqx-t > * { margin-left: 20px !important; margin-right: 20px !important; } .aqx-t > h2 { margin-top: 72px !important; } .aqx-t > p { margin: 20px 20px 26px !important; } .aqx-b { align-self: flex-start; margin-bottom: 18px; } .aqx-p { order: 1; height: 560px; } .aqx-t > form { order: 2; margin-top: 34px; margin-bottom: 64px; }
   .ph-g:has(.kcb) > div:first-child { display: contents; } .ph-g:has(.kcb) .kcb { order: 1; margin-top: 12px; } .ph-g:has(.kcb) .kw, .ph-g:has(.kcb) .kw-a { order: 2; }
 }
+@media (min-width: 768px) and (max-width: 1320px) { .aqx-p { right: -11vw; } .aqx-t { max-width: 46vw; } .aqx h2 { font-size: clamp(32px, 3.7vw, 48px); } .aqx-t > p { font-size: 18px; } }
+@media (min-width: 768px) and (max-width: 1023px) { .aqx-p { right: -22vw; } .kx-p { height: 640px; } }
