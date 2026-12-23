@@ -34,7 +34,7 @@
         var sum = rows.reduce(function (s, x) { return s + Math.round(x[1] / 10) * 10; }, 0), ul = o('l'); ul.textContent = ''; o('n').textContent = 'Haus ' + (cur + 1);
         rows.forEach(function (x, i) { var li = tag('li', '', '', ul); li.style.setProperty('--d', 1 + i * .16 + 's'); tag('span', '', x[0], li); tag('b', '', nf(Math.round(x[1] / 10) * 10) + ' €', li); });
         r.classList.remove('go'); void r.offsetWidth; if (!still) r.classList.add('go');
-        c.run(1300, function (p) { o('m').textContent = nf(m * p); }); var f = was; was = sum; c.at(900, function () { c.run(1100, function (p) { o('s').textContent = nf(f + (sum - f) * p) + ' €'; }); });
+        c.run(1300, function (p) { o('m').textContent = nf(m * p) + ' m² Dachfläche'; }); var f = was; was = sum; c.at(900, function () { c.run(1100, function (p) { o('s').textContent = nf(f + (sum - f) * p) + ' €'; }); });
       };
       g.forEach(function (e, i) { var f = function () { r.classList.add('is-used'); cur = i; draw(); }; e.addEventListener('click', f); e.addEventListener('keydown', function (x) { if (x.key === 'Enter' || x.key === ' ') { x.preventDefault(); f(); } }); });
       b.forEach(function (e, i) { e.addEventListener('click', function () { kind = i; press(b, i); draw(); }); });
