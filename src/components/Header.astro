@@ -1,77 +1,58 @@
 ---
-// Site header: five menu items, three menus, one button. The phone menu is a full-screen panel.
+// Site header: a floating white island. A menu opens by growing the island downwards. One button stands beside it. The phone menu is a full-screen panel.
 import wordmark from '../partials/wordmark.svg?raw';
 import { serviceGroups, industries, insightLinks } from '../data/nav.js';
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
 const home = path === '/' || path.endsWith('/index');
 const at = (p) => path === p || path.startsWith(p + '/');
+const pic = (u) => `/m/menu-${u.split('/').pop()}.webp`;
 const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 ---
-<header class:list={['hd', home && 'is-home is-over']} data-hd>
-  <div class="hd-in">
-    <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
-    <nav class="hd-nav" aria-label="Hauptmenü">
-      <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen</button>
-      <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen</button>
-      <a class:list={['hd-i', at('/ergebnisse') && 'is-on']} href="/ergebnisse">Kundenergebnisse</a>
-      <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights</button>
-      <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
-    </nav>
-    <a class="hd-book" href="/kontakt">Gespräch buchen</a>
-    <button type="button" class="hd-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hd-mm" data-hd-burger><i></i><i></i></button>
-  </div>
-
-  <div class="hd-mega" id="hd-m-l" hidden>
-    <div class="hd-mg">
-      {serviceGroups.map((g) => (
-        <div class="hd-col">
-          <p class="hd-k">{g.h}</p>
-          {g.items.map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}
+<header class="hd" data-hd>
+  <div class="isl">
+    <div class="isl-b">
+      <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
+      <nav class="hd-nav" aria-label="Hauptmenü">
+        <button type="button" class:list={['hd-i', at('/leistungen') && 'is-on']} aria-expanded="false" aria-controls="hd-m-l" data-hd-open="hd-m-l">Leistungen<i aria-hidden="true"></i></button>
+        <button type="button" class:list={['hd-i', inBranche && 'is-on']} aria-expanded="false" aria-controls="hd-m-b" data-hd-open="hd-m-b">Branchen<i aria-hidden="true"></i></button>
+        <a class:list={['hd-i', at('/ergebnisse') && 'is-on']} href="/ergebnisse">Kundenergebnisse</a>
+        <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true"></i></button>
+        <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
+      </nav>
+      <button type="button" class="hd-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hd-mm" data-hd-burger><i></i><i></i></button>
+    </div>
+    <div class="isl-p"><div>
+      <div class="nvp" id="hd-m-l" hidden>
+        <div class="nvp-c">
+          {serviceGroups.map((g) => (
+            <div><p>{g.h}</p><ul>{g.items.map(([n, d, u]) => <li><a href={u} data-pic={pic(u)}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>
+          ))}
         </div>
-      ))}
-      <div class="hd-feat">
-        <p class="hd-feat-h">Wen empfiehlt ChatGPT statt Ihnen?</p>
-        <p>Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.</p>
-        <a class="b b-ink" href="/kostenloser-check">Kostenlos prüfen</a>
+        <a class="nvp-v" href="/leistungen"><img data-src={pic(serviceGroups[0].items[0][2])} alt="" width="680" height="578" /><span>Alle Leistungen</span></a>
       </div>
-    </div>
+      <div class="nvp" id="hd-m-b" hidden>
+        <div class="nvp-c is-2">
+          {[industries.slice(0, 5), industries.slice(5)].map((l, i) => <div><p>{i ? '\u00a0' : 'Ihre Branche'}</p><ul>{l.map(([n, d, u]) => <li><a href={u} data-pic={pic(u)}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>)}
+        </div>
+        <a class="nvp-v" href="/branchen"><img data-src={pic(industries[0][2])} alt="" width="680" height="578" /><span>Alle Branchen</span></a>
+      </div>
+      <div class="nvp" id="hd-m-i" hidden>
+        <div class="nvp-c is-2">
+          <div><p>Themen</p><ul>
+            {[['Sichtbarkeit in Google und KI', 'Empfohlen in Google und ChatGPT', 'sichtbarkeit'], ['Websites und Werbung', 'Anfragen, Anzeigen und Kosten', 'websites-und-werbung'], ['Software und Automatisierung', 'Eigene Software, CRM und Abläufe', 'software-und-automatisierung'], ['KI und Sicherheit', 'Schutz, wenn Angreifer KI nutzen', 'ki-und-sicherheit'], ['Branchen', 'Antworten für Ihre Branche', 'branchen']].map(([n, d, u]) => <li><a href={`/kategorie/${u}`}><b>{n}</b><span>{d}</span></a></li>)}
+          </ul></div>
+          <div><p>Überblick</p><ul>
+            <li><a href="/wissen"><b>Alle Artikel</b><span>Alle Insights auf einer Seite</span></a></li>
+            <li><a href="/fragen"><b>Häufige Fragen</b><span>Preise, Ablauf und Technik</span></a></li>
+            <li><a href="/glossar"><b>Glossar</b><span>Begriffe, einfach erklärt</span></a></li>
+          </ul></div>
+        </div>
+        <a class="nvp-v" href="/wissen/angreifer-nutzen-ki"><img data-src="/m/menu-ki-sicherheit.webp" alt="" width="680" height="578" /><span>So schützen Sie sich, wenn Angreifer KI nutzen</span></a>
+      </div>
+      <p class="nvp-f"><span>Wen empfiehlt ChatGPT statt Ihnen? <a href="/kostenloser-check">Kostenlos prüfen</a></span><span><a href="/preise">Preise</a><a href="https://wa.me/4915783923929">WhatsApp</a></span></p>
+    </div></div>
   </div>
-
-  <div class="hd-mega" id="hd-m-b" hidden>
-    <div class="hd-mg">
-      <div class="hd-col"><p class="hd-k">Branchen</p>{industries.slice(0, 5).map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}</div>
-      <div class="hd-col"><p class="hd-k">&nbsp;</p>{industries.slice(5).map(([n, d, u]) => <a href={u}><b>{n}</b><span>{d}</span></a>)}</div>
-      <div class="hd-col"><p class="hd-k">Überblick</p><a href="/branchen"><b>Alle Branchen</b><span>Zehn Branchen auf einen Blick</span></a><a href="/ergebnisse"><b>Kundenergebnisse</b><span>Was wir für Kunden gebaut haben</span></a></div>
-      <div class="hd-feat">
-        <p class="hd-feat-h">Ihre Branche ist nicht dabei?</p>
-        <p>Wir bauen für jedes Unternehmen, das wachsen will. Erzählen Sie uns, was Sie brauchen.</p>
-        <a class="b b-ink" href="/kontakt">Gespräch buchen</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="hd-mega" id="hd-m-i" hidden>
-    <div class="hd-mg">
-      <div class="hd-col"><p class="hd-k">Themen</p>
-        <a href="/kategorie/ki-und-sicherheit"><b>KI und Sicherheit</b><span>Schutz, wenn Angreifer KI nutzen</span></a>
-        <a href="/kategorie/software-und-automatisierung"><b>Software und Automatisierung</b><span>Eigene Software, CRM und Abläufe</span></a>
-        <a href="/kategorie/sichtbarkeit"><b>Sichtbarkeit in Google und KI</b><span>Empfohlen in Google und ChatGPT</span></a>
-      </div>
-      <div class="hd-col"><p class="hd-k">&nbsp;</p>
-        <a href="/kategorie/websites-und-werbung"><b>Websites und Werbung</b><span>Anfragen, Anzeigen und Kosten</span></a>
-        <a href="/kategorie/branchen"><b>Branchen</b><span>Antworten für Ihre Branche</span></a>
-      </div>
-      <div class="hd-col"><p class="hd-k">Überblick</p>
-        <a href="/wissen"><b>Alle Artikel</b><span>Alle Insights auf einer Seite</span></a>
-        <a href="/glossar"><b>Glossar</b><span>Begriffe, einfach erklärt</span></a>
-      </div>
-      <div class="hd-feat">
-        <p class="hd-feat-h">Wenn Angreifer KI nutzen</p>
-        <p>So schützen Sie Ihr Unternehmen: fünf Schritte für diesen Monat.</p>
-        <a class="b b-ink" href="/wissen/angreifer-nutzen-ki">Artikel lesen</a>
-      </div>
-    </div>
-  </div>
+  <a class="hd-book" href="/kontakt">Gespräch buchen</a>
 
   <div class="hd-mm" id="hd-mm" hidden>
     <div class="hd-mm-top">
@@ -106,23 +87,29 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
     var h = document.querySelector('[data-hd]'); if (!h) return;
     var open = null, timer;
     var btn = function (id) { return h.querySelector('[data-hd-open="' + id + '"]'); };
+    var gone, fine = window.matchMedia('(hover: hover) and (min-width: 1024px)');
     var hide = function () {
-      if (!open) return; document.getElementById(open).hidden = true; btn(open).setAttribute('aria-expanded', 'false'); open = null; h.classList.remove('is-open');
+      if (!open) return; var m = document.getElementById(open); btn(open).setAttribute('aria-expanded', 'false'); open = null; h.classList.remove('is-open');
+      clearTimeout(gone); gone = setTimeout(function () { m.hidden = true; }, 380);
     };
     var show = function (id) {
-      clearTimeout(timer); if (open === id) return; hide();
-      var m = document.getElementById(id); if (!m) return;
-      m.hidden = false; btn(id).setAttribute('aria-expanded', 'true'); open = id; h.classList.add('is-open');
+      clearTimeout(timer); if (open === id) return; clearTimeout(gone);
+      [].forEach.call(h.querySelectorAll('.nvp'), function (x) { x.hidden = x.id !== id; });
+      if (open) btn(open).setAttribute('aria-expanded', 'false');
+      var m = document.getElementById(id), i = m.querySelector('img[data-src]'); if (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); }
+      btn(id).setAttribute('aria-expanded', 'true'); open = id; h.classList.add('is-open');
     };
-    var later = function () { clearTimeout(timer); timer = setTimeout(hide, 180); };
-    var fine = window.matchMedia('(hover: hover) and (min-width: 1024px)');
+    // The picture follows the pointer: every service and every trade shows its own.
+    [].forEach.call(h.querySelectorAll('[data-pic]'), function (a) {
+      var on = function () { var i = a.closest('.nvp').querySelector('.nvp-v img'), u = a.getAttribute('data-pic'); if (i.getAttribute('src') === u) return; var n = new Image(); n.onload = function () { i.src = u; i.classList.remove('is-in'); void i.offsetWidth; i.classList.add('is-in'); }; n.src = u; };
+      a.addEventListener('mouseenter', on); a.addEventListener('focus', on);
+    });
+    var isl = h.querySelector('.isl'); isl.addEventListener('mouseenter', function () { clearTimeout(timer); }); isl.addEventListener('mouseleave', function () { if (fine.matches && open) later(); });
+    var later = function () { clearTimeout(timer); timer = setTimeout(hide, 220); };
     [].forEach.call(h.querySelectorAll('[data-hd-open]'), function (b) {
-      var id = b.getAttribute('data-hd-open'), m = document.getElementById(id);
+      var id = b.getAttribute('data-hd-open');
       b.addEventListener('click', function () { open === id ? hide() : show(id); });
       b.addEventListener('mouseenter', function () { if (fine.matches) show(id); });
-      b.addEventListener('mouseleave', function () { if (fine.matches) later(); });
-      m.addEventListener('mouseenter', function () { clearTimeout(timer); });
-      m.addEventListener('mouseleave', function () { if (fine.matches) later(); });
     });
     var panel = document.getElementById('hd-mm');
     var mm = function (on) {
@@ -146,7 +133,5 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       calS = document.createElement('script'); calS.src = 'https://assets.calendly.com/assets/external/widget.js'; calS.async = true;
       calS.onload = go; calS.onerror = function () { location.href = a.href; }; document.head.appendChild(calS);
     });
-    // On the homepage the header is clear while it sits over the hero picture.
-    if (h.classList.contains('is-home')) { var over = function () { h.classList.toggle('is-over', window.scrollY < window.innerHeight - 140); }; addEventListener('scroll', over, { passive: true }); over(); }
   })();
 </script>

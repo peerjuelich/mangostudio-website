@@ -4,6 +4,7 @@ import '../styles/_generated.css';
 import '../styles/site.css';
 import '../styles/v3.css';
 import '../styles/look.css';
+import '../styles/stage.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -66,5 +67,6 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <Header />
     <main id="inhalt"><slot /></main>
     <Footer />
+    <script is:inline src="/js/motion.js" defer></script>
   </body>
 </html>

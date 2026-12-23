@@ -5,10 +5,10 @@ Read this before changing anything visual. The direction is fixed. Change one se
 **Reference:** jtsolutions.ai for structure and level (photograph first, short page, sober). Take the principle, never the layout. Never use a client's website as a design reference.
 
 **Fixed**
-- The homepage opens with a full-screen photograph from our clients' world, one fixed sentence saying what Mango is, one main button.
+- The homepage opens on the dusk stage (`.dsk`): a German town at blue hour, the headline in the empty sky, our answer window rising behind the rooftops, client logos at the bottom. The town is a cut-out layer (`hero-stadt.webp`), the sky is CSS.
 - "Ich führe ..." stays: a picture of the trade and three things we would build.
 - One client at a time, large: picture with the client's logo, what we built, link to the story.
-- Homepage at most about 6,500 px tall on a 1440 px screen. To add a section, remove one.
+- Homepage at most about 7,500 px tall on a 1440 px screen. To add a section, remove one.
 - Headings: Geist 500, up to 50 px, homepage first screen up to 78 px. No giant numbers.
 - White, ink #111113, grey #F3F3F3. Orange #FF582D only for the main button and small details. One warm light per page, in the closing block only. No orange panels.
 - Every screen needs a picture or a clear task. No empty white screens.
@@ -34,3 +34,9 @@ Read this before changing anything visual. The direction is fixed. Change one se
 - Desk-with-laptop stock photos in a first screen.
 
 **Before publishing:** open the page as a visitor at 1440 px and 390 px and ask three things. Do I know in five seconds what this company does? Is there a picture? Would a business owner book a call?
+
+## Stage and motion (23 Dec 2026)
+- Header: a floating white island (`.isl`) that grows downwards into the menu. The picture at the right follows the pointer. The orange button stands beside it on every page.
+- Reviews: one large voice in the middle, the next ones at both sides (`.rvc`), on the same dusk colours as the hero.
+- Motion lives in `public/js/motion.js` and `stage.css`: words come into focus, the window rises, the question types itself, photos open when they come into view. One idea per section, no fade-up on everything, and nothing moves for visitors who ask for less motion. All text is in the HTML without JavaScript.
+- New blocks use the prefixes `dsk-`, `nvp-`, `isl-`, `rvc-`. Check a new prefix against the old CSS first, short names collide.
