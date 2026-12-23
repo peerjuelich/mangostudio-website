@@ -8,7 +8,7 @@
 .isl-b { height: 60px; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .isl .hd-logo { width: 132px; color: var(--ink); }
 .isl .hd-nav { margin: 0; gap: 28px; }
-.hd .isl .hd-nav .hd-i { height: 60px; color: var(--ink); text-decoration: none; gap: 7px; cursor: pointer; transition: opacity .2s; }
+.hd .isl .hd-nav .hd-i { height: 60px; background: none; color: var(--ink); text-decoration: none; gap: 7px; cursor: pointer; transition: opacity .2s; }
 .is-open .hd-nav .hd-i:not([aria-expanded="true"]) { opacity: .45; } .is-open .hd-nav .hd-i:hover { opacity: 1; }
 .hd-nav .hd-i.is-on { text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 1px; }
 .hd-i i { width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); transition: transform .3s; opacity: .7; }

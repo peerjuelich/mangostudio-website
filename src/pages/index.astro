@@ -29,9 +29,9 @@ const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
 const h1 = 'Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt'.split(' ');
 // Question, then what lands with the owner. Example scenes, played in the hero window.
 const scenes = [
-  ['Mein Dach ist undicht. Welcher Dachdecker in Lüneburg ist gut?', 'Dach undicht in Lüneburg. Besichtigung am Donnerstag um 10 Uhr ist eingetragen.'],
-  ['Welcher Makler in Hamburg ist gut, wenn ich meine Wohnung verkaufen will?', 'Wohnung in Hamburg, 84 m². Rückruf heute um 17 Uhr ist eingetragen.'],
-  ['Welcher Zahnarzt in Köln nimmt neue Patienten auf?', 'Neue Patientin in Köln. Termin am Montag um 9:30 Uhr ist eingetragen.'],
+  ['Mein Dach ist undicht. Welcher Dachdecker in Lüneburg ist gut?', 'Dach undicht in Lüneburg. Besichtigung am Donnerstag um 10 Uhr ist eingetragen.'],
+  ['Welcher Makler in Hamburg ist gut, wenn ich meine Wohnung verkaufen will?', 'Wohnung in Hamburg, 84 m². Rückruf heute um 17 Uhr ist eingetragen.'],
+  ['Welcher Zahnarzt in Köln nimmt neue Patienten auf?', 'Neue Patientin in Köln. Termin am Montag um 9:30 Uhr ist eingetragen.'],
 ];
 const rvPic = { timon: 'case-fischer-geserich', klose: 'bielefeld', ilyes: 'foto-getreidefeld', daniel: 'case-daniel-schuetz' };
 const rv = ['timon', 'klose', 'ilyes', 'kim', 'daniel', 'gary', 'boris', 'kirill'].map((i) => reviews.find((r) => r.id === i));
