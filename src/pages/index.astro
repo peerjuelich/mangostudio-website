@@ -27,11 +27,11 @@ const logos = [
 ];
 const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
 const h1 = 'Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt'.split(' ');
-// Question, then what lands with the owner. Example scenes, played in the hero window.
+// One example per scene, played in the hero window: the question, the chat, the calendar.
 const scenes = [
-  ['Mein Dach ist undicht. Welcher Dachdecker in Lüneburg ist gut?', 'Dach undicht in Lüneburg. Besichtigung am Donnerstag um 10 Uhr ist eingetragen.'],
-  ['Welcher Makler in Hamburg ist gut, wenn ich meine Wohnung verkaufen will?', 'Wohnung in Hamburg, 84 m². Rückruf heute um 17 Uhr ist eingetragen.'],
-  ['Welcher Zahnarzt in Köln nimmt neue Patienten auf?', 'Neue Patientin in Köln. Termin am Montag um 9:30 Uhr ist eingetragen.'],
+  { q: 'Welcher Dachdecker in Lüneburg ist gut?', m: 'Unser Dach ist undicht. Können Sie sich das ansehen?', r: 'Sehr gern. Passt Ihnen Donnerstag um 10\u00a0Uhr?', d: 'Donnerstag, 10:00', t: 'Besichtigung Familie Petersen', f: 'Adresse und Fotos liegen in der Akte' },
+  { q: 'Welcher Makler in Hamburg ist gut?', m: 'Wir möchten unsere Wohnung verkaufen, 84 m².', r: 'Danke. Herr Brandt ruft Sie heute um 17\u00a0Uhr an. Passt das?', d: 'Heute, 17:00', t: 'Rückruf Frau Albers', f: 'Lage, Größe und Baujahr sind notiert' },
+  { q: 'Welcher Zahnarzt in Köln nimmt neue Patienten auf?', m: 'Nehmen Sie noch neue Patienten auf?', r: 'Ja, gern. Montag um 9:30\u00a0Uhr ist noch frei.', d: 'Montag, 9:30', t: 'Erstbesuch Herr Yilmaz', f: 'Anamnesebogen ist verschickt' },
 ];
 const rvPic = { timon: 'case-fischer-geserich', klose: 'bielefeld', ilyes: 'foto-getreidefeld', daniel: 'case-daniel-schuetz' };
 const rv = ['timon', 'klose', 'ilyes', 'kim', 'daniel', 'gary', 'boris', 'kirill'].map((i) => reviews.find((r) => r.id === i));
@@ -51,26 +51,36 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base preloadImg="/m/hero-stadt.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
+<Base preloadImg="/m/hero-morgen.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
 
-  <section class="dsk" data-dsk={JSON.stringify(scenes)} aria-labelledby="h1">
-    <div class="dsk-s" aria-hidden="true"></div>
-    <div class="dsk-t">
+  <section class="mrn" data-mrn={JSON.stringify(scenes)} aria-labelledby="h1">
+    <img class="mrn-i" src="/m/hero-morgen.webp" srcset="/m/hero-morgen-m.webp 1200w, /m/hero-morgen.webp 2400w" sizes="100vw" width="2400" height="1106" alt="" fetchpriority="high" />
+    <div class="mrn-t">
       <h1 id="h1">{h1.map((w, i) => <><span style={`--i:${i}`}>{w}</span>{' '}</>)}</h1>
       <p style="--i:9">Wir machen Sie bei Google und ChatGPT sichtbar, bauen Ihre Website und automatisieren die Arbeit, die danach kommt.</p>
-      <div class="dsk-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg b-gl" href="#kunden">Kunden ansehen</a></div>
+      <div class="mrn-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg mrn-g" href="#kunden">Kunden ansehen</a></div>
     </div>
-    <div class="dsk-w" role="img" aria-label="Beispiel: Ein Kunde fragt ChatGPT, Ihr Unternehmen wird als Erstes genannt, und die Anfrage kommt bei Ihnen an">
-      <div class="dsk-c">
-        <p class="dsk-q">{scenes[0][0]}</p>
-        <div class="dsk-a"><p>Diese drei kann ich empfehlen:</p><ol><li><b>Ihr Unternehmen</b></li><li><i style="width:38%"></i></li><li><i style="width:30%"></i></li></ol></div>
-        <p class="dsk-n"><b>Neue Anfrage</b><span>{scenes[0][1]}</span></p>
+    <div class="mrn-w" role="img" aria-label="Beispiel: Ein Kunde fragt ChatGPT, Ihr Unternehmen wird als Erstes genannt, die KI-Rezeption beantwortet die Anfrage und trägt den Termin ein">
+      <div class="mrn-p">
+        <p class="mrn-h">Ihr Kunde fragt ChatGPT</p>
+        <p class="mrn-q" data-k="q">{scenes[0].q}</p>
+        <div data-s><p class="mrn-o">Diese drei kann ich empfehlen:</p><ol><li><b>Ihr Unternehmen</b></li><li><i style="width:62%"></i></li><li><i style="width:48%"></i></li></ol></div>
+      </div>
+      <div class="mrn-p">
+        <p class="mrn-h">Ihre KI-Rezeption antwortet</p>
+        <p class="mrn-m" data-s data-k="m">{scenes[0].m}</p>
+        <p class="mrn-r" data-s data-k="r">{scenes[0].r}</p>
+        <p class="mrn-m" data-s>Ja, das passt.</p>
+      </div>
+      <div class="mrn-p">
+        <p class="mrn-h">Ihr Kalender füllt sich</p>
+        <div class="mrn-d"><p><i></i></p><div data-s><b data-k="d">{scenes[0].d}</b><span data-k="t">{scenes[0].t}</span></div><p><i></i></p></div>
+        <p class="mrn-f" data-s><span data-k="f">{scenes[0].f}</span></p>
       </div>
     </div>
-    <img class="dsk-f" src="/m/hero-stadt.webp" srcset="/m/hero-stadt-m.webp 1400w, /m/hero-stadt.webp 2304w" sizes="max(100vw, 1180px)" width="2304" height="922" alt="" fetchpriority="high" />
-    <div class="dsk-d" aria-hidden="true"></div>
-    <div class="dsk-l" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} /></li>)}</ul></div></div>
   </section>
+
+  <section class="lgx" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} loading="lazy" /></li>)}</ul></div></section>
 
   <section class="s-x tr" aria-labelledby="h-tr" data-tr>
     <div class="wx tr-g">
