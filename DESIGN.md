@@ -54,3 +54,14 @@ Read this before changing anything visual. The direction is fixed. Change one se
 
 ## Pages for one search (src/data/landing.js, src/pages/[seite].astro)
 One page per thing buyers type, each with its own answer, table, prices, questions and proof. Never clone a page by swapping a city or trade. Region pages only where Mango has its base or a client. `offerFor` decides which page an article sells, `tradeFor` which trade it links to.
+
+
+## Working demos (Dec 2026)
+
+The homepage and six trade pages show programs the visitor can use, not pictures of cards: `src/components/Demo.astro`, `src/data/demos.js`, `public/js/demo.js`, `src/styles/demo.css`.
+
+- Each demo shows one thing companies in the USA already use and German owners rarely know. An obvious idea (a chat bubble, a page mock-up) is not a demo.
+- The visitor does something and the picture answers. It plays once by itself, then belongs to the visitor.
+- Names, prices and companies in the demos are examples and never a client's data. Prices say so on screen.
+- With reduced motion every demo shows its finished state.
+- "Wenn Kunden ChatGPT fragen": four switches rewrite the answer. No grey bars standing in for content, anywhere.

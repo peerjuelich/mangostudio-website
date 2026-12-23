@@ -61,17 +61,7 @@
 @media (max-width: 1000px) { .hd { height: 76px; padding-top: 10px; } .isl { flex: 1 1 auto; } .isl-b { height: 56px; padding: 0 8px 0 18px; } .hd > .hd-book { display: none; } .vh { margin-top: -76px; } .hd .hd-burger { background: none; } .hd .hd-burger i { background: var(--ink); } }
 
 /* ---- Review carousel: one voice in the middle, the next ones at both sides ---- */
-.rvc { padding: clamp(72px, 8vw, 120px) 0; color: var(--ink); background: var(--panel); overflow: hidden; }
-.rvc-h { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px; } .rvc-h h2 { margin: 0; } .rvc-h p { margin: 12px 0 0; font-size: 18px; color: var(--graphite); }
-.rvc .kd-n button { background: #fff; } .rvc .kd-n button:hover { background: var(--ink); color: #fff; } .rvc .kd-n svg { stroke: currentColor; }
-.rvc-t { --cw: min(860px, 84vw); display: flex; gap: 20px; margin: 0; padding: 0 calc((100% - var(--cw)) / 2); list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; } .rvc-t::-webkit-scrollbar { display: none; }
-.rvc-t li { flex: 0 0 var(--cw); scroll-snap-align: center; display: grid; grid-template-columns: 1fr; min-height: 420px; background: #fff; color: var(--ink); border-radius: 24px 24px 24px 0; overflow: hidden; transition: transform .5s cubic-bezier(.2,.8,.2,1), opacity .5s; }
-.rvc-t li.has-p { grid-template-columns: 42% 1fr; } .rvc-t li > img { width: 100%; height: 100%; object-fit: cover; }
 .ms-js .rvc-t li:not(.is-on) { transform: scale(.88); opacity: .5; cursor: pointer; }
-.rvc-t figure { margin: 0; padding: clamp(24px, 3.2vw, 44px); display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
-.rvc-t blockquote { margin: 0; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.3; letter-spacing: -.025em; font-weight: 500; text-wrap: pretty; } .rvc-t li:not(.has-p) blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.2; }
-.rvc-t figcaption { font-size: 16px; color: var(--graphite); } .rvc-t figcaption b { display: block; font-weight: 500; color: var(--ink); font-size: 18px; }
-@media (max-width: 700px) { .rvc-t li.has-p { grid-template-columns: 1fr; grid-template-rows: 190px 1fr; } .rvc-t { gap: 10px; } }
 
 /* ---- Photos open as they come into view ---- */
 @media (prefers-reduced-motion: no-preference) { .op { clip-path: inset(9% 7% 9% 7% round 28px); transition: clip-path 1.1s cubic-bezier(.2,.8,.2,1); } .op.is-in { clip-path: inset(0 0 0 0 round var(--opr, 0px)); } }

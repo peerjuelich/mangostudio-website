@@ -1,0 +1,85 @@
+---
+// One working demo. Behaviour: public/js/demo.js. Content: src/data/demos.js. Readable and complete without motion.
+import { roofs, contract, tables, calls, day, waiting } from '../data/demos.js';
+import map from '../data/map.json';
+const { k, tip, link } = Astro.props;
+const pts = (a) => a.map((p) => p.join(',')).join(' ');
+const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + p[1] / 8], [0, 0]);
+const chairs = (n, sh) => sh === 'r' ? [[0, -46], [0, 46]] : [[-24, -52], [24, -52], [-24, 52], [24, 52]];
+const cities = Object.entries(map.cities);
+---
+<div class={`dm dm-${k}`} data-dm={k}>
+{k === 'makler' && <div class="dm-s" data-x style="--x:42%">
+  <img src="/m/demo-altbau-leer.webp" alt="Leeres Altbauzimmer mit Stuck und Parkett" width="1536" height="1024" loading="lazy" />
+  <div class="dm-a"><img src="/m/demo-altbau-warm.webp" alt="Dasselbe Zimmer, digital mit Sofa, Teppich und Bild eingerichtet" width="1536" height="1024" loading="lazy" /><img data-src="/m/demo-altbau-nord.webp" alt="Dasselbe Zimmer, digital mit Esstisch und Papierleuchte eingerichtet" width="1536" height="1024" hidden /></div>
+  <input type="range" min="0" max="100" step="0.5" value="42" aria-label="Zwischen leerem und eingerichtetem Raum wechseln" />
+  <i class="dm-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" /></svg></i>
+  <span class="dm-tg is-l">Foto vom Handy</span><span class="dm-tg is-r">Digital eingerichtet</span>
+  <div class="dm-sg" role="group" aria-label="Einrichtungsstil"><button type="button" class="is-on" aria-pressed="true">Warm und ruhig</button><button type="button" aria-pressed="false">Hell und nordisch</button></div>
+</div>}
+
+{k === 'dach' && <div class="dm-s">
+  <svg class="dm-sv" viewBox="0 0 1344 896" preserveAspectRatio="xMinYMid slice" role="group" aria-label="Luftbild mit fünf Häusern">
+    <image href="/m/demo-luftbild.webp" width="1344" height="896" />
+    {roofs.map((r, i) => <g class="rf" data-roof={JSON.stringify([r[1], r[2]])} role="button" tabindex="0" aria-label={`Dach von ${r[0]} vermessen`}><polygon points={pts(r[1])} /><polygon points={pts(r[2])} /><circle class="rf-p" cx={mid(r)[0]} cy={mid(r)[1]} r="9" /></g>)}
+    <g data-over></g>
+  </svg>
+  <div class="dm-c dm-q" aria-live="polite">
+    <p class="dm-k">Angebot für <b data-o="n">Haus 3</b></p>
+    <p class="dm-n"><span data-o="m">0</span> m² Dachfläche</p>
+    <div class="dm-sg is-in" role="group" aria-label="Ausführung"><button type="button" class="is-on" aria-pressed="true">Ziegel</button><button type="button" aria-pressed="false">Blech</button><button type="button" aria-pressed="false">Mit Solar</button></div>
+    <ul data-o="l"></ul>
+    <p class="dm-t"><span>Angebotssumme</span><b data-o="s">0 €</b></p>
+    <p class="dm-f">Beispielpreise. Bei Ihnen rechnet das Programm mit Ihren eigenen.</p>
+  </div>
+</div>}
+
+{k === 'fracht' && <div class="dm-s" data-cities={JSON.stringify(map.cities)}>
+  <svg class="dm-sv" viewBox="0 0 1480 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="ld">{Object.entries(map.out).map(([c, d]) => <path class={c === 'de' ? 'is-de' : undefined} d={d} />)}</g>
+    <g class="ct">{cities.filter(([n]) => ['Hamburg', 'Berlin', 'München', 'Köln', 'Wien', 'Bielefeld', 'Frankfurt', 'Leipzig', 'Stuttgart'].includes(n)).map(([n, [x, y]]) => <g transform={`translate(${x} ${y})`}><circle r="3.5" /><text x="17" y="5">{n}</text></g>)}</g>
+    <g data-over></g>
+  </svg>
+  <div class="dm-c dm-l">
+    <div class="dm-sg is-in" role="group" aria-label="Strecke">{[['Hamburg', 'München'], ['Bielefeld', 'Wien'], ['Köln', 'Berlin']].map((r, i) => <button type="button" data-r={r.join('|')} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{r[0]} nach {r[1]}</button>)}</div>
+    <p class="dm-k" data-o="h">12 Paletten, Abholung heute um 14 Uhr</p>
+    <ul data-o="l"></ul>
+    <p class="dm-t"><span data-o="z">0 von 24 am Telefon</span><b data-o="c">0:00</b></p>
+    <div class="dm-w" data-o="w" hidden><p class="dm-k">Bestes Angebot</p><p class="dm-n" data-o="p"></p><p class="dm-f" data-o="i"></p><button class="b b-ember" type="button" data-ok>Fahrer buchen</button></div>
+  </div>
+</div>}
+
+{k === 'kanzlei' && <div class="dm-s">
+  <div class="dm-pp"><p class="dm-ph">Wartungsvertrag</p>
+    {contract.map(([h, t, f, a, b], i) => <div class:list={['cl', f && 'is-f']}><b>{h}</b>{f ? <button type="button" data-cl={i}><span class="cl-a">{a}</span><span class="cl-b">{b}</span></button> : <p>{t}</p>}</div>)}
+    <i class="dm-sc" aria-hidden="true"></i>
+  </div>
+  <div class="dm-c dm-e" aria-live="polite">
+    <p class="dm-k" data-o="k">Drei Stellen weichen von Ihren Standards ab</p>
+    {contract.map(([h, , f, a, b, w], i) => f && <div data-ce={i} hidden><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
+    <div data-ce="ok" hidden><p class="dm-n">Alle drei Klauseln sind geändert</p><p class="dm-f">Der Vertrag geht mit sichtbaren Änderungen an die Gegenseite, sobald Sie ihn freigeben.</p><button class="b b-line" type="button" data-again>Noch einmal ansehen</button></div>
+  </div>
+</div>}
+
+{k === 'restaurant' && <div class="dm-s">
+  <svg class="dm-sv" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <rect class="wf" x="30" y="30" width="840" height="560" /><path class="wl" d="M30 30H870V590H520M430 590H30V30" /><path class="wd" d="M560 30H650M690 30H780M870 90V200M870 260V370" /><text x="475" y="596" text-anchor="middle">Eingang</text>
+    <g class="br"><rect x="560" y="470" width="270" height="70" rx="10" /><text x="695" y="511" text-anchor="middle">Bar</text></g>
+    {tables.map(([id, x, y, n, sh, g]) => <g class:list={['tb', g && 'is-b']} data-t={id} style={`--tx:${x}px;--ty:${y}px`}>{chairs(n, sh).map(([a, b]) => <rect class="ch" x={a - 15} y={b - 11} width="30" height="22" rx="8" />)}{sh === 'r' ? <circle class="tp" r="36" /> : <rect class="tp" x="-52" y="-41" width="104" height="82" rx="12" />}<text text-anchor="middle" y="6">{g || n}</text></g>)}
+  </svg>
+  <div class="dm-c dm-ca">
+    <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg>{c.b}</button>)}</div>
+    <div class="dm-cv" data-calls={JSON.stringify(calls)}><p class="dm-k" data-o="k">Drei Anrufe warten</p><div data-o="m" aria-live="polite"></div></div>
+  </div>
+</div>}
+
+{k === 'praxis' && <div class="dm-s">
+  <div class="dm-dy"><div class="dy-h"><span></span>{day.map(([r]) => <b>{r}</b>)}</div>
+    <div class="dy-g">{['08:00', '09:00', '10:00', '11:00'].map((h, i) => <i style={`grid-row:${i * 2 + 1}`}>{h}</i>)}
+      {day.map(([r, a], c) => a.map(([t, n, w, p]) => { const row = (+t.slice(0, 2) - 8) * 2 + (t.slice(3) === '30' ? 1 : 0) + 1; return <button type="button" style={`grid-column:${c + 2};grid-row:${row} / span ${n}`} data-slot={`${t}|${r}|${w}`} aria-label={`${t} Uhr, ${w}, ${p}. Termin absagen`}><b>{p}</b><span>{t}, {w}</span></button>; }))}
+    </div>
+  </div>
+  <div class="dm-c dm-wa"><p class="dm-k" data-o="k">Warteliste</p><ul>{waiting.map(([n, w]) => <li><i>{n.split(' ')[1][0]}</i><span><b>{n}</b><span data-w={w}>{w}</span></span></li>)}</ul><p class="dm-t"><span data-o="z">Freie Lücken heute</span><b data-o="c">0</b></p></div>
+</div>}
+{tip && <p class="dm-tip"><i></i>{tip}{link && <a class="tl-a" href={link[0]}>{link[1]}</a>}</p>}
+</div>

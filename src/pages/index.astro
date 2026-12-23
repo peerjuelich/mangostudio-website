@@ -5,14 +5,12 @@ import Faq from '../components/Faq.astro';
 import { serviceGroups, industries } from '../data/nav.js';
 import { stories } from '../data/stories.js';
 import { byslug } from '../data/cases.js';
-import Scene from '../components/Scene.astro';
+import Demo from '../components/Demo.astro';
+import { demos } from '../data/demos.js';
 import Live from '../components/Live.astro';
 import Logos from '../components/Logos.astro';
-import { live, climb, book, queries } from '../data/live.js';
-import Work from '../components/Work.astro';
-import { reviews } from '../data/reviews.js';
-import { storyOf } from '../data/stories.js';
-import { trades, asks } from '../data/trades.js';
+import { book } from '../data/live.js';
+import { review } from '../data/reviews.js';
 
 const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
 const shown = ['fischer-geserich', 'juan-valdez-nz', 'hanseherz-immobilien', 'michaelshof-sammatz'].map((x) => stories.find((s) => s.slug === x));
@@ -23,16 +21,22 @@ const slides = [
   { k: 'Software nach Maß', img: 'hero-handwerk', p: 'Wir bauen Software, die genau zu Ihrem Betrieb passt, vom ersten Anruf bis zur bezahlten Rechnung.' },
   { k: 'KI-Sicherheit', img: 'hero-tresor', p: 'Wir prüfen Ihre Systeme und schützen Ihr Unternehmen vor Angriffen mit und auf KI.' },
 ];
-const rvPic = { timon: 'work-fg-start' };
 const rvLogo = { timon: '6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad', klose: '6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9', ilyes: '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1', daniel: '6af625a48cad0e7196044189-logo-daniel-schuetz-ink-68cf7d' };
-const rv = ['timon', 'klose', 'ilyes', 'kim', 'daniel', 'gary', 'boris', 'kirill'].map((i) => reviews.find((r) => r.id === i));
-const shows = [
-  ['Gefunden werden', 'Kunden fragen Google und ChatGPT. Wir sorgen dafür, dass dort Ihr Name steht.', '/leistungen/sichtbarkeit-google-ki', 'Ihrer Sichtbarkeit'],
-  ['Besucher zu Kunden machen', 'Eine Website, die auf dem Handy so gut verkauft wie am Schreibtisch. Diese hier haben wir für Fischer & Geserich in Berlin gebaut.', '/leistungen/websites', 'Websites'],
-  ['Aufträge vor allen anderen finden', 'Ein Radar zeigt Ihnen, wer bald Bedarf hat. Tippen Sie auf ein Haus und sehen Sie, was sein altes Dach als Auftrag wert ist.', '/leistungen/lead-radare', 'Lead-Radaren'],
-  ['Keine Anfrage mehr verpassen', 'Ihr Kunde schreibt um 21:47 Uhr. Die KI-Rezeption antwortet sofort, und morgens liegt das Angebot zur Freigabe bereit.', '/leistungen/ki-rezeption', 'unserer KI-Rezeption'],
+// Client voices: [review, case page, picture of the work]
+const voices = [
+  ['timon', '/ergebnisse/fischer-geserich', { w: 'work-fg-gebiet', bg: '#C9A75C' }],
+  ['klose', '/ergebnisse/immobilien-klose', { p: 'bielefeld' }],
+  ['ilyes', '/ergebnisse/michaelshof-sammatz', { p: 'foto-getreidefeld' }],
+  ['daniel', '', { p: 'case-daniel-schuetz' }],
 ];
-const rest = serviceGroups.flatMap((g) => g.items).filter(([, , u]) => !shows.some((x) => x[2] === u));
+const services = serviceGroups.flatMap((g) => g.items);
+// What ChatGPT reads before it recommends somebody: [chip, switch, what we do]
+const sources = [
+  ['Ihre Website', 'Eine Website mit klaren Antworten', 'Leistungen, Ablauf und Preise, so geschrieben, dass eine KI sie zitieren kann.'],
+  ['Google-Bewertungen', 'Mehr Bewertungen von Ihren Kunden', 'Nach jedem Auftrag geht die Bitte automatisch und freundlich hinaus.'],
+  ['Verzeichnisse', 'Überall dieselben Angaben', 'Google-Profil, Karten und Branchenverzeichnisse stimmen überein.'],
+  ['Fachartikel', 'Andere schreiben über Sie', 'Wir bringen Sie in die Artikel und Listen, die ChatGPT liest.'],
+];
 const faq = [
   ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
   ['Kann ich das mit ChatGPT nicht selbst machen?', 'Einen Teil davon, ja. ChatGPT schreibt Ihnen Texte und Code, sagt Ihnen aber nicht, welches Ihrer Probleme gerade Kunden kostet und was zuerst gebaut werden muss. Das finden wir mit Ihnen heraus, bauen es und sorgen dafür, dass es jeden Tag läuft.'],
@@ -56,42 +60,30 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <Logos />
 
-  <section class="kx" aria-labelledby="h-tr" data-kx data-q={queries.join('|')}>
+  <section class="px" aria-labelledby="h-tr" data-px>
     <div class="wx">
-      <div class="kx-h"><h2 id="h-tr">Ich führe <span class="tr-s"><select aria-label="Ihre Branche">{trades.map(([n], i) => <option value={i}>{n}</option>)}</select><b aria-hidden="true" data-tr-n>{trades[0][0]}</b></span></h2></div>
-      <div class="kx-p">
-        {trades.map(([, u], i) => <img src={i ? undefined : `/m/${live[u].img}.webp`} data-src={i ? `/m/${live[u].img}.webp` : undefined} alt="" loading="lazy" hidden={i > 0} />)}
-        {live[trades[0][1]].s.map((s, k) => <div class="kx-s" hidden={k > 0}><Live s={s} /></div>)}
-      </div>
-      {trades.slice(1).map(([, u]) => <template data-tpl>{live[u].s.map((s) => <div class="kx-s" hidden><Live s={s} /></div>)}</template>)}
-      {trades.map(([, u, l], i) => (
-        <div class="kx-g" hidden={i > 0}>
-          <div class="kx-t">{l.map(([h, p], k) => <button type="button" class:list={[k === 0 && 'is-on']}><i></i><b>{h}</b><span>{p}</span></button>)}</div>
-          <p class="more"><a class="tl-a" href={u}>Mehr für {labels[u]}</a></p>
-        </div>
-      ))}
+      <div class="px-t"><h2 id="h-tr">In den USA längst Alltag. Wir bauen es für Ihren Betrieb.</h2><p>Sechs Beispiele zum Ausprobieren. Wählen Sie Ihre Branche und bedienen Sie das Programm selbst.</p></div>
+      <div class="px-n" role="tablist" aria-label="Branche">{demos.map(([k, , l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}</div>
+      <div class="px-b">{demos.map(([k, u, , , h, p, tip], i) => (
+        <div role="tabpanel" id={`px-p-${k}`} aria-labelledby={`px-t-${k}`} hidden={i > 0}>
+          <div class="px-c"><h3>{h}</h3><p>{p}</p></div>
+          <Demo k={k} tip={tip} link={[u, `Mehr für ${labels[u]}`]} />
+        </div>))}</div>
     </div>
   </section>
 
-  <section class="aqx" aria-labelledby="h-aq" data-aq>
-    <div class="aqx-p"><img src="/m/frage-handy.webp" alt="Eine Frau fragt auf dem Handy nach einer Empfehlung" width="1536" height="1024" loading="lazy" />
-      <div class="aqs" aria-hidden="true"><div>
-        {trades.map(([, u], i) => <p class="aqs-q" style="--i:0" hidden={i > 0}>{asks[u]}</p>)}
-        <p class="aqs-i" style="--i:3">Diese drei kann ich Ihnen empfehlen:</p>
-        <p class="aqs-r is-me" style="--i:5"><b data-firm>Ihr Unternehmen</b><span>Sehr gute Bewertungen, klare Preise und schnelle Termine.</span></p>
-        {[[62, 88], [48, 76], [70, 82]].map(([a, b], i) => <p class:list={['aqs-r', i === 2 && 'is-x']} style={`--i:${6 + i}`}><i style={`width:${a}%`}></i><i style={`width:${b}%`}></i></p>)}
-        <p class="aqs-e">Frage stellen</p>
-      </div></div>
-    </div>
-    <div class="wx"><div class="aqx-t">
-      <h2 id="h-aq">Wenn Kunden fragen, sollten Sie die Antwort sein</h2>
-      <p>Bevor jemand anruft, fragt er heute Google oder ChatGPT, und dort stehen fast immer Namen. Fehlt Ihrer, erfahren Sie nie, welchen Auftrag Sie verloren haben.</p>
-      <div class="aqx-b" role="group" aria-label="Antwort vergleichen"><button type="button" class="is-on" aria-pressed="true">Heute</button><button type="button" aria-pressed="false">Unser Ziel für Sie</button></div>
+  <section class="an" aria-labelledby="h-aq" data-an>
+    <div class="wx">
+      <div class="an-g">
+        <div class="an-l"><h2 id="h-aq">Wenn Kunden ChatGPT fragen, sollten Sie die Antwort sein</h2><p>ChatGPT empfiehlt, worüber es genug findet. Schalten Sie ein, was wir für Sie aufbauen, und lesen Sie, wie sich die Antwort ändert.</p>
+          <div class="an-b">{sources.map(([s, b, t]) => <button type="button" aria-pressed="false" data-src-b={s}><b>{b}</b><span>{t}</span><i aria-hidden="true"></i></button>)}</div></div>
+        <div class="an-r"><p class="an-q">Wen kannst du mir in meiner Nähe empfehlen?</p><p class="an-a" data-ans></p></div>
+      </div>
       <form action="/kostenloser-check" method="get">
-        <label for="aq-w">Wir zeigen Ihnen kostenlos, wen ChatGPT heute statt Ihnen nennt.</label>
+        <label for="aq-w">Was sagt ChatGPT heute über Sie?<span>Wir prüfen es persönlich und schicken Ihnen die Antwort innerhalb von 24 Stunden, kostenlos.</span></label>
         <div class="aq-f"><input id="aq-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember" type="submit">Kostenlos prüfen</button></div>
       </form>
-    </div></div>
+    </div>
   </section>
 
   <section class="s-x" id="kunden" aria-labelledby="h-k" data-kd>
@@ -107,26 +99,26 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     </div>
   </section>
 
-  <section class="rvc" aria-labelledby="h-rv" data-rvc>
-    <div class="wx rvc-h"><div><h2 class="d2" id="h-rv">Das sagen unsere Kunden</h2><p>4,9 von 5 Sternen aus 14 Google-Rezensionen</p></div><div class="kd-n"><button type="button" aria-label="Vorherige Kundenstimme" data-v="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Nächste Kundenstimme" data-v="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div>
-    <ul class="rvc-t">{rv.map((r) => <li class:list={[rvPic[r.id] && 'has-p']}>{rvPic[r.id] && <img src={`/m/${rvPic[r.id]}.webp`} alt="" loading="lazy" />}<figure>{rvLogo[r.id] && <img class="rvc-l" src={`/m/${rvLogo[r.id]}.svg`} alt="" loading="lazy" />}<blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure></li>)}</ul>
+  <section class="rvx" aria-labelledby="h-rv" data-rvx>
+    <div class="wx">
+      <div class="rvx-h"><h2 class="d2" id="h-rv">Das sagen unsere Kunden</h2><p>4,9 von 5 Sternen aus 14 Google-Rezensionen</p></div>
+      <div class="rvx-s">{voices.map(([id, u, v], i) => { const r = review[id]; return (
+        <div role="tabpanel" id={`rv-p-${id}`} aria-labelledby={`rv-t-${id}`} hidden={i > 0}>
+          <div class="rvx-v" style={v.bg && `--bg:${v.bg}`}>{v.w ? <><img class="is-w" src={`/m/${v.w}.webp`} alt="" loading="lazy" />{v.m && <img class="is-m" src={`/m/${v.m}.webp`} alt="" loading="lazy" />}</> : <img class="is-p" src={`/m/${v.p}.webp`} alt="" loading="lazy" />}</div>
+          <figure class="rvx-q"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}{u && <><br /><a class="tl-a" href={u}>Zum Projekt</a></>}</figcaption></figure>
+        </div>); })}</div>
+      <div class="rvx-n" role="tablist" aria-label="Kundenstimmen">{voices.map(([id], i) => <button type="button" role="tab" id={`rv-t-${id}`} aria-controls={`rv-p-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} aria-label={review[id].n}><img src={`/m/${rvLogo[id]}.svg`} alt="" loading="lazy" /></button>)}</div>
+      <ul class="rvx-g">{['kim', 'boris', 'gary', 'kirill'].map((id) => review[id]).map((r) => <li><p>„{r.q}“</p><p><b>{r.n}</b>{r.r}</p></li>)}</ul>
+    </div>
   </section>
 
-  <section class="s-x sw2" id="leistungen" aria-labelledby="h-l" data-sw>
+  <section class="s-x svx" id="leistungen" aria-labelledby="h-l" data-svx>
     <div class="wx">
       <h2 class="d2" id="h-l">Was wir für Sie bauen</h2>
-      <div class="sw2-g">
-        <div class="sw2-t">
-          {shows.map(([h, p, u, n], i) => <div class:list={['sw2-i', i === 0 && 'is-on']}><button type="button" id={`sw-t${i}`} aria-controls={`sw-p${i}`} aria-expanded={i === 0 ? 'true' : 'false'}>{h}</button><div class="sw2-x"><div><p>{p}</p><a class="tl-a" href={u}>Mehr zu {n}</a></div></div></div>)}
-        </div>
-        <div class="sw2-s">
-          <div data-swp id="sw-p0"><div class="sw2-c"><img src="/m/hero-strasse.webp" alt="" loading="lazy" /><Live s={['climb', climb]} /></div></div>
-          <div data-swp id="sw-p1" hidden><Work w={storyOf['fischer-geserich'].work} /></div>
-          <div data-swp id="sw-p2" hidden><Scene of="lead-radare" label={false} lazy /></div>
-          <div data-swp id="sw-p3" hidden><Scene of="ki-rezeption" label={false} /></div>
-        </div>
+      <div class="svx-g">
+        <ul>{services.map(([n, p, u]) => <li><a href={u}><b>{n}</b><span>{p}</span></a></li>)}</ul>
+        <div class="svx-p" aria-hidden="true">{services.map(([, , u], i) => { const f = u.split('/').pop(); const m = `/m/svc-${f === 'lead-radare' ? 'lead-radare-berlin' : f}.webp`; return <img src={i ? undefined : m} data-src={i ? m : undefined} alt="" loading="lazy" class={i ? undefined : 'is-on'} />; })}</div>
       </div>
-      <p class="sw2-r">Außerdem bauen wir {rest.map(([n, , u], i) => <>{i > 0 && (i === rest.length - 1 ? ' und ' : ', ')}<a href={u}>{n}</a></>)}.</p>
     </div>
   </section>
 
@@ -141,6 +133,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <Faq faq={faq} />
   <Cta check={false} />
+  <script is:inline src="/js/demo.js" defer></script>
   <script is:inline>
     (function () {
       var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -154,8 +147,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { var u = e.getAttribute('data-bg'); e.style.setProperty('--d', 'url(/m/' + u + '.webp)'); e.style.setProperty('--p', 'url(/m/' + u + '-phone.webp)'); }); });
         play();
       }
-      var w = document.querySelector('[data-sw]'), wt = w.querySelectorAll('.sw2-i'), wp = w.querySelectorAll('[data-swp]');
-      [].forEach.call(wt, function (x, i) { x.querySelector('button').addEventListener('click', function () { [].forEach.call(wt, function (y, j) { y.classList.toggle('is-on', j === i); y.querySelector('button').setAttribute('aria-expanded', j === i); wp[j].hidden = j !== i; }); }); });
       var c = document.querySelector('[data-kd]'), it = c.querySelectorAll('[data-c]'), m = 0;
       [].forEach.call(c.querySelectorAll('[data-d]'), function (b) { b.addEventListener('click', function () { m = (m + +b.getAttribute('data-d') + it.length) % it.length; [].forEach.call(it, function (x, i) { x.hidden = i !== m; x.classList.toggle('is-now', i === m); x.classList.toggle('go', i === m); }); }); });
     })();
