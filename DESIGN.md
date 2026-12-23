@@ -5,7 +5,7 @@ Read this before changing anything visual. The direction is fixed. Change one se
 **Reference:** jtsolutions.ai for structure and level (photograph first, short page, sober). Take the principle, never the layout. Never use a client's website as a design reference.
 
 **Fixed**
-- The homepage opens on a bright morning sky (`.mrn`): dark headline on pale blue, and in front of misty hills our product at work in three steps (ChatGPT names the company, the KI-Rezeption answers, the calendar fills). The photo dissolves into the white page, logos follow on white. Never black with orange gradients, dusk, old villages or bare trees: it read as Halloween. Never bright green meadow under blue sky either: it reads as a computer wallpaper.
+- The homepage opens on four full-screen slides (`.vh`): Sichtbarkeit, Automatisierung, Software nach Maß, KI-Sicherheit. Jesu agreed this structure: never replace it. References and new ideas may only make it more beautiful.
 - "Ich führe ..." stays: a picture of the trade and three things we would build.
 - One client at a time, large: picture with the client's logo, what we built, link to the story.
 - Homepage at most about 7,500 px tall on a 1440 px screen. To add a section, remove one.
@@ -38,5 +38,5 @@ Read this before changing anything visual. The direction is fixed. Change one se
 ## Stage and motion (23 Dec 2026)
 - Header: a floating white island (`.isl`) that grows downwards into the menu. The picture at the right follows the pointer. The orange button stands beside it on every page.
 - Reviews: one large voice in the middle, the next ones at both sides (`.rvc`), on the light grey panel.
-- Motion lives in `public/js/motion.js` and `stage.css`: words come into focus, the window rises, the question types itself, the answer, chat and appointment follow, photos open when they come into view. One idea per section, no fade-up on everything, and nothing moves for visitors who ask for less motion. All text is in the HTML without JavaScript.
+- Motion lives in `public/js/motion.js` and `stage.css`: words come into focus, the active slide moves slowly and its work card builds up line by line, photos open when they come into view. One idea per section, no fade-up on everything, and nothing moves for visitors who ask for less motion. All text is in the HTML without JavaScript.
 - New blocks use the prefixes `mrn-`, `nvp-`, `isl-`, `rvc-`. Check a new prefix against the old CSS first, short names collide.

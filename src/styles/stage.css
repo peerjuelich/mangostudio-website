@@ -1,4 +1,4 @@
-/* The stage: morning hero, floating island menu, review carousel. Loads last. Rules in DESIGN.md. */
+/* The stage: slide hero, floating island menu, review carousel. Loads last. Rules in DESIGN.md. */
 
 /* ---- Island header ---- */
 .hd { position: sticky; top: 0; z-index: 80; height: 88px; padding: 14px clamp(16px, 3.4vw, 52px) 0; background: none; border: 0; display: flex; justify-content: center; align-items: flex-start; gap: 8px; pointer-events: none; }
@@ -35,36 +35,10 @@
 .nvp-f a { color: var(--ink); text-underline-offset: 4px; text-decoration-thickness: 1px; } .nvp-f span + span a { margin-left: 24px; }
 @media (max-width: 1180px) { .isl .hd-nav { gap: 18px; } .nvp:not([hidden]) { grid-template-columns: 1fr; } .nvp-v { display: none; } }
 
-/* ---- Morning hero: open sky, the product in front of the hills ---- */
-.mrn { position: relative; overflow: hidden; margin-top: -88px; padding: clamp(136px, 17svh, 190px) 20px 0; min-height: clamp(900px, 108svh, 1180px); color: var(--ink); text-align: center; background: #fff; display: flex; flex-direction: column; }
-.mrn .mrn-i { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 100%; }
-.mrn-t { position: relative; z-index: 2; }
-.mrn h1 { margin: 0 auto; max-width: 25ch; font-size: clamp(40px, 4.9vw, 76px); line-height: 1.02; letter-spacing: -.045em; font-weight: 500; text-wrap: balance; color: var(--ink); }
-.mrn h1 span { display: inline-block; }
-.mrn .mrn-t > p { margin: 20px auto 0; max-width: 56ch; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.45; color: #2B3440; text-wrap: balance; }
-.mrn-b { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 28px; }
-.mrn-g { background: rgba(255,255,255,.75); color: var(--ink); border-color: transparent; } .mrn-g:hover { background: #fff; color: var(--ink); }
-.mrn-w { position: relative; z-index: 2; width: min(1120px, 100%); margin: clamp(44px, 6svh, 72px) auto 0; padding: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: left; background: rgba(255,255,255,.42); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,.7); border-radius: 28px 28px 28px 0; box-shadow: 0 50px 90px -40px rgba(20,50,80,.45); }
-.mrn-p { background: #fff; border-radius: 20px 20px 20px 0; padding: 20px 20px 24px; height: 330px; display: flex; flex-direction: column; font-size: 16px; line-height: 1.4; } .mrn-p p { margin: 0; }
-.mrn-p .mrn-h { margin-bottom: 18px; font-weight: 500; letter-spacing: -.02em; }
-.mrn-p .mrn-q, .mrn-m, .mrn-r { padding: 10px 14px; border-radius: 16px 16px 16px 0; background: var(--panel); width: fit-content; max-width: 90%; }
-.mrn-p .mrn-q { min-height: 65px; width: 100%; max-width: none; margin-bottom: 18px; }
-.mrn-q.is-t::after { content: ""; display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -2px; background: var(--ember); animation: mrn-cur .8s steps(2) infinite; } @keyframes mrn-cur { 50% { opacity: 0; } }
-.mrn-p .mrn-r { background: var(--ink); color: #fff; border-radius: 16px 16px 0 16px; align-self: flex-end; margin: 10px 0; }
-.mrn-p .mrn-o { color: var(--graphite); margin-bottom: 6px; }
-.mrn-p ol { list-style: none; margin: 0; padding: 0; counter-reset: a; } .mrn-p li { counter-increment: a; display: flex; align-items: center; gap: 8px; height: 38px; } .mrn-p li::before { content: counter(a) "."; color: var(--graphite); width: 18px; }
-.mrn-p li b { font-weight: 500; background: #FFD9CC; padding: 4px 10px; border-radius: 8px 8px 8px 0; } .mrn-p li i { height: 9px; border-radius: 5px; background: #E8E8EA; }
-.mrn-d { display: grid; gap: 8px; } .mrn-d > p { height: 44px; border-radius: 12px 12px 12px 0; background: var(--panel); display: flex; align-items: center; padding: 0 14px; } .mrn-d i { width: 46%; height: 8px; border-radius: 4px; background: #DEDEE1; } .mrn-d > p:last-child i { width: 34%; }
-.mrn-d > div { padding: 14px; min-height: 76px; border-radius: 12px 12px 12px 0; background: var(--ember); color: var(--ink); } .mrn-d b { display: block; font-weight: 500; font-size: 18px; letter-spacing: -.02em; } .mrn-d span { display: block; }
-.mrn-p .mrn-f { margin-top: 14px; color: var(--graphite); font-size: 15px; }
-[data-s] { transition: opacity .45s, transform .55s cubic-bezier(.2,.9,.2,1); } [data-s].is-off { opacity: 0; transform: translateY(10px) scale(.98); }
-@media (prefers-reduced-motion: no-preference) {
-  .mrn h1 span, .mrn-t > p { animation: mrn-word .8s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * 55ms); } @keyframes mrn-word { from { opacity: 0; filter: blur(12px); transform: translateY(.18em); } }
-  .mrn-w { animation: mrn-up 1.3s .45s cubic-bezier(.16,.9,.25,1) both; } @keyframes mrn-up { from { opacity: 0; transform: translateY(160px); } }
-}
+/* ---- Hero: four slides (base rules in look.css) ---- */
+.vh { margin-top: -88px; }
 .lgx { padding-top: 44px; }
-@media (max-width: 1000px) { .hd { height: 76px; padding-top: 10px; } .isl { flex: 1 1 auto; } .isl-b { height: 56px; padding: 0 8px 0 18px; } .hd > .hd-book { display: none; } .mrn { margin-top: -76px; } .hd .hd-burger { background: none; } .hd .hd-burger i { background: var(--ink); } }
-@media (max-width: 820px) { .mrn { padding: 116px 16px 0; min-height: 900px; } .mrn-w { grid-template-columns: 1fr; } .mrn-p { height: 310px; } .mrn-p:nth-child(n+2) { display: none; } .mrn-p:nth-child(3) { display: flex; height: auto; } .mrn { padding-bottom: 130px; } }
+@media (max-width: 1000px) { .hd { height: 76px; padding-top: 10px; } .isl { flex: 1 1 auto; } .isl-b { height: 56px; padding: 0 8px 0 18px; } .hd > .hd-book { display: none; } .vh { margin-top: -76px; } .hd .hd-burger { background: none; } .hd .hd-burger i { background: var(--ink); } }
 
 /* ---- Review carousel: one voice in the middle, the next ones at both sides ---- */
 .rvc { padding: clamp(72px, 8vw, 120px) 0; color: var(--ink); background: var(--panel); overflow: hidden; }

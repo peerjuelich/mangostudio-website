@@ -26,12 +26,11 @@ const logos = [
   L('6b1af214455f1735ee4cf07d-r24-logo-jetset-society-ink-3fc843.svg', 'The Jetset Society'),
 ];
 const labels = Object.fromEntries(industries.map(([n, , u]) => [u, n]));
-const h1 = 'Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt'.split(' ');
-// One example per scene, played in the hero window: the question, the chat, the calendar.
-const scenes = [
-  { q: 'Welcher Dachdecker in Lüneburg ist gut?', m: 'Unser Dach ist undicht. Können Sie sich das ansehen?', r: 'Sehr gern. Passt Ihnen Donnerstag um 10\u00a0Uhr?', d: 'Donnerstag, 10:00', t: 'Besichtigung Familie Petersen', f: 'Adresse und Fotos liegen in der Akte' },
-  { q: 'Welcher Makler in Hamburg ist gut?', m: 'Wir möchten unsere Wohnung verkaufen, 84 m².', r: 'Danke. Herr Brandt ruft Sie heute um 17\u00a0Uhr an. Passt das?', d: 'Heute, 17:00', t: 'Rückruf Frau Albers', f: 'Lage, Größe und Baujahr sind notiert' },
-  { q: 'Welcher Zahnarzt in Köln nimmt neue Patienten auf?', m: 'Nehmen Sie noch neue Patienten auf?', r: 'Ja, gern. Montag um 9:30\u00a0Uhr ist noch frei.', d: 'Montag, 9:30', t: 'Erstbesuch Herr Yilmaz', f: 'Anamnesebogen ist verschickt' },
+const slides = [
+  { k: 'Sichtbarkeit', img: 'hero-strasse', p: 'Wir machen Sie bei Google und ChatGPT sichtbar und bauen die Website, die aus Besuchern Kunden macht.' },
+  { k: 'Automatisierung', img: 'hero-empfang', p: 'Wir bauen Assistenten, die Anfragen beantworten, Termine eintragen und Angebote schreiben, auch nach Feierabend.' },
+  { k: 'Software nach Maß', img: 'hero-handwerk', p: 'Wir bauen Software, die genau zu Ihrem Betrieb passt, vom ersten Anruf bis zur bezahlten Rechnung.' },
+  { k: 'KI-Sicherheit', img: 'hero-tresor', p: 'Wir prüfen Ihre Systeme und schützen Ihr Unternehmen vor Angriffen mit und auf KI.' },
 ];
 const rvPic = { timon: 'case-fischer-geserich', klose: 'bielefeld', ilyes: 'foto-getreidefeld', daniel: 'case-daniel-schuetz' };
 const rv = ['timon', 'klose', 'ilyes', 'kim', 'daniel', 'gary', 'boris', 'kirill'].map((i) => reviews.find((r) => r.id === i));
@@ -51,33 +50,16 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base preloadImg="/m/hero-morgen.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
+<Base preloadImg="/m/hero-strasse.webp" title="KI-Agentur für Software, Websites und neue Kunden | Mango Studio" description="Mango Studio ist die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt: Sichtbarkeit in Google und ChatGPT, Websites, Automatisierung und Software nach Maß." schema={schema}>
 
-  <section class="mrn" data-mrn={JSON.stringify(scenes)} aria-labelledby="h1">
-    <img class="mrn-i" src="/m/hero-morgen.webp" srcset="/m/hero-morgen-m.webp 1200w, /m/hero-morgen.webp 2400w" sizes="100vw" width="2400" height="1106" alt="" fetchpriority="high" />
-    <div class="mrn-t">
-      <h1 id="h1">{h1.map((w, i) => <><span style={`--i:${i}`}>{w}</span>{' '}</>)}</h1>
-      <p style="--i:9">Wir machen Sie bei Google und ChatGPT sichtbar, bauen Ihre Website und automatisieren die Arbeit, die danach kommt.</p>
-      <div class="mrn-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg mrn-g" href="#kunden">Kunden ansehen</a></div>
+  <section class="vh" data-hero data-vh aria-labelledby="h1">
+    {slides.map((x, i) => <div class:list={['vh-p', i === 0 && 'is-on']} style={i === 0 ? `background-image:url(/m/${x.img}.webp)` : undefined} data-bg={i ? `/m/${x.img}.webp` : undefined} aria-hidden="true"></div>)}
+    <div class="wx vh-in">
+      <h1 id="h1">Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt</h1>
+      <div class="vh-l">{slides.map((x, i) => <p class:list={[i === 0 && 'is-on']}>{x.p}</p>)}</div>
+      <p class="vh-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg b-gl" href="#kunden">Kunden ansehen</a></p>
     </div>
-    <div class="mrn-w" role="img" aria-label="Beispiel: Ein Kunde fragt ChatGPT, Ihr Unternehmen wird als Erstes genannt, die KI-Rezeption beantwortet die Anfrage und trägt den Termin ein">
-      <div class="mrn-p">
-        <p class="mrn-h">Ihr Kunde fragt ChatGPT</p>
-        <p class="mrn-q" data-k="q">{scenes[0].q}</p>
-        <div data-s><p class="mrn-o">Diese drei kann ich empfehlen:</p><ol><li><b>Ihr Unternehmen</b></li><li><i style="width:62%"></i></li><li><i style="width:48%"></i></li></ol></div>
-      </div>
-      <div class="mrn-p">
-        <p class="mrn-h">Ihre KI-Rezeption antwortet</p>
-        <p class="mrn-m" data-s data-k="m">{scenes[0].m}</p>
-        <p class="mrn-r" data-s data-k="r">{scenes[0].r}</p>
-        <p class="mrn-m" data-s>Ja, das passt.</p>
-      </div>
-      <div class="mrn-p">
-        <p class="mrn-h">Ihr Kalender füllt sich</p>
-        <div class="mrn-d"><p><i></i></p><div data-s><b data-k="d">{scenes[0].d}</b><span data-k="t">{scenes[0].t}</span></div><p><i></i></p></div>
-        <p class="mrn-f" data-s><span data-k="f">{scenes[0].f}</span></p>
-      </div>
-    </div>
+    <div class="wx vh-t">{slides.map((x, i) => <button type="button" class:list={[i === 0 && 'is-on']}><i></i>{x.k}</button>)}</div>
   </section>
 
   <section class="lgx" aria-label="Kunden"><div class="wx"><ul>{logos.map((l) => <li><img class:list={[/Valdez|HanseHerz|Maak|Jetset/.test(l.alt) && 'is-sq']} src={l.src} alt={l.alt} loading="lazy" /></li>)}</ul></div></section>
@@ -165,6 +147,17 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <Cta check={false} />
   <script is:inline>
     (function () {
+      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var h = document.querySelector('[data-vh]');
+      if (h) {
+        var pics = h.querySelectorAll('.vh-p'), tx = h.querySelectorAll('.vh-l p'), tb = h.querySelectorAll('.vh-t button'), k = 0, tm;
+        var on = function (l, n) { [].forEach.call(l, function (e, i) { e.classList.toggle('is-on', i === n); }); };
+        var go = function (n) { k = (n + pics.length) % pics.length; on(pics, k); on(tx, k); on(tb, -1); void h.offsetWidth; on(tb, k); };
+        var play = function () { clearInterval(tm); if (!still) tm = setInterval(function () { go(k + 1); }, 7000); };
+        [].forEach.call(tb, function (b, i) { b.addEventListener('click', function () { go(i); play(); }); });
+        window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { e.style.backgroundImage = 'url(' + e.getAttribute('data-bg') + ')'; }); });
+        play();
+      }
       var r = document.querySelector('[data-tr]'), s = r.querySelector('select'), n = r.querySelector('[data-tr-n]'), l = r.querySelectorAll('.tr-l'), v = r.querySelectorAll('.tr-v img'), qs = document.querySelectorAll('.aq-q');
       var pick = function () { n.textContent = s.options[s.selectedIndex].text; [l, v, qs].forEach(function (g) { [].forEach.call(g, function (x, i) { x.hidden = i !== s.selectedIndex; }); }); };
       s.addEventListener('change', pick); pick();
