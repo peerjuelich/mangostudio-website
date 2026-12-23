@@ -37,6 +37,26 @@
 
 /* ---- Hero: four slides (base rules in look.css) ---- */
 .vh { margin-top: -88px; }
+.vh h1 span { display: inline-block; }
+.vh-l p { filter: blur(8px); transition: opacity .6s, filter .6s; } .vh-l .is-on { filter: none; }
+@media (min-width: 768px) { .vh .vh-t button { font-size: 17px; } }
+.vh-p:nth-child(2) { background-position: 50% 100%; }
+/* One card per slide shows the work itself and builds up line by line. */
+.vhc { position: absolute; z-index: 1; right: clamp(20px, 3.4vw, 52px); bottom: clamp(130px, 17vh, 176px); width: 360px; display: grid; align-items: end; }
+.vhc-c { grid-area: 1 / 1; padding: 20px; background: rgba(255,255,255,.96); color: var(--ink); border-radius: 22px 22px 22px 0; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); font-size: 16px; line-height: 1.4; display: flex; flex-direction: column; opacity: 0; visibility: hidden; transform: translateY(24px); transition: opacity .5s, transform .7s cubic-bezier(.2,.9,.2,1), visibility .5s; } .vhc-c.is-on { opacity: 1; visibility: visible; transform: none; }
+.vhc-c p { margin: 0; } .vhc-c .vhc-h { margin-bottom: 14px; font-weight: 500; letter-spacing: -.02em; }
+.vhc-c .vhc-q { padding: 10px 14px; background: var(--panel); border-radius: 14px 14px 14px 0; } .vhc-c .is-l { align-self: flex-start; max-width: 88%; } .vhc-c .is-d { align-self: flex-end; max-width: 88%; margin: 8px 0; background: var(--ink); color: #fff; border-radius: 14px 14px 0 14px; }
+.vhc-c .vhc-o { margin: 14px 0 4px; color: var(--graphite); }
+.vhc-l { display: flex; align-items: center; gap: 8px; height: 36px; } .vhc-l span { width: 18px; color: var(--graphite); } .vhc-l b { padding: 3px 10px; font-weight: 500; background: #FFD9CC; border-radius: 8px 8px 8px 0; } .vhc-l i { width: 58%; height: 9px; border-radius: 5px; background: #E8E8EA; } .vhc-l:last-child i { width: 44%; }
+.vhc-c .vhc-k { margin-top: 12px; padding: 12px 14px; background: var(--ember); border-radius: 12px 12px 12px 0; } .vhc-k b { display: block; font-weight: 500; }
+.vhc-r { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); } .vhc-r b { font-weight: 500; } .vhc-r span { color: var(--graphite); }
+@media (max-width: 1240px) { .vhc { display: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .vh h1 span { animation: vh-word .8s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * 55ms); } @keyframes vh-word { from { opacity: 0; filter: blur(12px); transform: translateY(.18em); } }
+  .vh-p { transform: scale(1.08); } .vh-p.is-on { animation: vh-move 9s cubic-bezier(.2,.5,.3,1) both; } @keyframes vh-move { from { transform: scale(1.08); } to { transform: scale(1); } }
+  .vhc-c.is-on p:not(.vhc-h) { animation: vhc-in .55s cubic-bezier(.2,.9,.2,1) both; } @keyframes vhc-in { from { opacity: 0; transform: translateY(10px); } }
+  .vhc-c p:nth-child(2) { animation-delay: .5s !important; } .vhc-c p:nth-child(3) { animation-delay: 1.2s !important; } .vhc-c p:nth-child(4) { animation-delay: 1.9s !important; } .vhc-c p:nth-child(5) { animation-delay: 2.6s !important; } .vhc-c p:nth-child(6) { animation-delay: 2.8s !important; }
+}
 .lgx { padding-top: 44px; }
 @media (max-width: 1000px) { .hd { height: 76px; padding-top: 10px; } .isl { flex: 1 1 auto; } .isl-b { height: 56px; padding: 0 8px 0 18px; } .hd > .hd-book { display: none; } .vh { margin-top: -76px; } .hd .hd-burger { background: none; } .hd .hd-burger i { background: var(--ink); } }
 

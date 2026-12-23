@@ -55,9 +55,15 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <section class="vh" data-hero data-vh aria-labelledby="h1">
     {slides.map((x, i) => <div class:list={['vh-p', i === 0 && 'is-on']} style={i === 0 ? `background-image:url(/m/${x.img}.webp)` : undefined} data-bg={i ? `/m/${x.img}.webp` : undefined} aria-hidden="true"></div>)}
     <div class="wx vh-in">
-      <h1 id="h1">Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt</h1>
+      <h1 id="h1">{'Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt'.split(' ').map((w, i) => <><span style={`--i:${i}`}>{w}</span>{' '}</>)}</h1>
       <div class="vh-l">{slides.map((x, i) => <p class:list={[i === 0 && 'is-on']}>{x.p}</p>)}</div>
       <p class="vh-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg b-gl" href="#kunden">Kunden ansehen</a></p>
+    </div>
+    <div class="vhc" aria-hidden="true">
+      <div class="vhc-c is-on"><p class="vhc-h">Ihr Kunde fragt ChatGPT</p><p class="vhc-q">Welcher Makler in Hamburg ist gut?</p><p class="vhc-o">Diese drei kann ich empfehlen:</p><p class="vhc-l"><span>1.</span><b>Ihr Unternehmen</b></p><p class="vhc-l"><span>2.</span><i></i></p><p class="vhc-l"><span>3.</span><i></i></p></div>
+      <div class="vhc-c"><p class="vhc-h">Ihre KI-Rezeption, 21:47 Uhr</p><p class="vhc-q is-l">Haben Sie noch Termine frei?</p><p class="vhc-q is-d">Ja, gern. Passt Ihnen Donnerstag um 10&nbsp;Uhr?</p><p class="vhc-k"><b>Donnerstag, 10:00</b>Termin ist eingetragen</p></div>
+      <div class="vhc-c"><p class="vhc-h">Auftrag Familie Petersen</p>{[['Anruf', 'angenommen'], ['Aufmaß', '12 Fotos'], ['Angebot', 'unterschrieben'], ['Rechnung', 'bezahlt']].map(([a, b]) => <p class="vhc-r"><b>{a}</b><span>{b}</span></p>)}</div>
+      <div class="vhc-c"><p class="vhc-h">Sicherheitsprüfung</p>{[['Altes Admin-Konto', 'geschlossen'], ['Offene Kundendaten', 'geschützt'], ['Gefälschte Rechnung', 'erkannt'], ['Fehlendes Update', 'eingespielt']].map(([a, b]) => <p class="vhc-r"><b>{a}</b><span>{b}</span></p>)}</div>
     </div>
     <div class="wx vh-t">{slides.map((x, i) => <button type="button" class:list={[i === 0 && 'is-on']}><i></i>{x.k}</button>)}</div>
   </section>
@@ -150,9 +156,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var h = document.querySelector('[data-vh]');
       if (h) {
-        var pics = h.querySelectorAll('.vh-p'), tx = h.querySelectorAll('.vh-l p'), tb = h.querySelectorAll('.vh-t button'), k = 0, tm;
+        var pics = h.querySelectorAll('.vh-p'), tx = h.querySelectorAll('.vh-l p'), tb = h.querySelectorAll('.vh-t button'), cd = h.querySelectorAll('.vhc-c'), k = 0, tm;
         var on = function (l, n) { [].forEach.call(l, function (e, i) { e.classList.toggle('is-on', i === n); }); };
-        var go = function (n) { k = (n + pics.length) % pics.length; on(pics, k); on(tx, k); on(tb, -1); void h.offsetWidth; on(tb, k); };
+        var go = function (n) { k = (n + pics.length) % pics.length; on(pics, k); on(tx, k); on(cd, k); on(tb, -1); void h.offsetWidth; on(tb, k); };
         var play = function () { clearInterval(tm); if (!still) tm = setInterval(function () { go(k + 1); }, 7000); };
         [].forEach.call(tb, function (b, i) { b.addEventListener('click', function () { go(i); play(); }); });
         window.addEventListener('load', function () { [].forEach.call(h.querySelectorAll('[data-bg]'), function (e) { e.style.backgroundImage = 'url(' + e.getAttribute('data-bg') + ')'; }); });
