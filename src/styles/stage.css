@@ -85,4 +85,4 @@
 /* ---- Photos open as they come into view ---- */
 @media (prefers-reduced-motion: no-preference) { .op { clip-path: inset(9% 7% 9% 7% round 28px); transition: clip-path 1.1s cubic-bezier(.2,.8,.2,1); } .op.is-in { clip-path: inset(0 0 0 0 round var(--opr, 0px)); } }
 #kunden { padding-bottom: clamp(72px, 8vw, 120px); scroll-margin-top: 60px; }
-@media (max-width: 640px) { .dsk .dsk-b .b-gl { display: none; } .dsk .dsk-n { bottom: 56px; right: 10px; } .dsk { height: 912px; } }
+@media (max-width: 640px) { .dsk .dsk-b .b-gl { display: none; } .dsk .dsk-n { bottom: 56px; right: 10px; } .dsk .dsk-c { padding-bottom: 100px; } .dsk { height: 950px; } }
