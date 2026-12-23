@@ -91,3 +91,4 @@ body:has(.fin3) footer { margin-top: 0 !important; }
 @media (max-width: 900px) { .fin3 .wx { grid-template-columns: 1fr; } .fin3 form > div { grid-template-columns: 1fr; } }
 @media (max-width: 900px) { .fin3.glw, .ziel.glw { --gs: 2.3; } }
 .acd-k::first-letter, .wg-k dt::first-letter { text-transform: uppercase; } .acd-k, .wg-k dt { display: block; } .acd-k::before { display: inline-block; margin-right: 10px; vertical-align: -1px; }
+.acd-k { text-transform: capitalize; }
