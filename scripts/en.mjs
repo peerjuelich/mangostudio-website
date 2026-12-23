@@ -5,7 +5,7 @@ const D = 'dist', { text, js, data } = JSON.parse(fs.readFileSync('content/en.js
 const pages = ['index', 'leistungen', 'branchen', 'preise', 'ueber-uns', 'kontakt', 'kostenloser-check', 'ergebnisse', 'demos', ...(process.env.EN_ALL ? [] : [])];
 const more = fs.existsSync('content/en-pages.json') ? JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')) : []; const all = [...pages, ...more].filter((p) => fs.existsSync(`${D}/${p}.html`));
 const dec = (s) => s.replace(/&#39;|&apos;/g, "'").replace(/&quot;|&#34;/g, '"').replace(/&nbsp;/g, '\u00a0').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)), enc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), att = (s) => enc(s).replace(/"/g, '&quot;');
-const word = { Kontrolle: 'check-up', Beratung: 'consultation', Implantat: 'implant', 'Füllung': 'filling', Krone: 'crown', Zahnreinigung: 'cleaning', Bleaching: 'whitening', Mai: 'May', Okt: 'Oct', Dez: 'Dec', Vorlagen: 'Templates', Komfort: 'Comfort', Basis: 'Basic', Name: 'Name' };
+const word = { und: 'and', bringt: 'time', ihnen: 'will', Kontrolle: 'check-up', Beratung: 'consultation', Implantat: 'implant', 'Füllung': 'filling', Krone: 'crown', Zahnreinigung: 'cleaning', Bleaching: 'whitening', Mai: 'May', Okt: 'Oct', Dez: 'Dec', Vorlagen: 'Templates', Komfort: 'Comfort', Basis: 'Basic', Name: 'Name' };
 const months = { Januar: 'January', Februar: 'February', 'März': 'March', Mai: 'May', Juni: 'June', Juli: 'July', Oktober: 'October', Dezember: 'December' };
 const money = (s) => s.replace(/(\d{1,3}(?:\.\d{3})*)(?:,(\d{2}))?[\s\u00a0]€/g, (_, a, b) => '€' + a.replace(/\./g, ',') + (b ? '.' + b : ''));
 const rule = (s) => { let m;
@@ -28,7 +28,7 @@ const cut = (s, a, b) => { if (!s.includes(a)) console.log('en: phrase not found
 for (const f of ['demo.js', 'demo-more.js', 'book.js']) { let s = fs.readFileSync(`${D}/js/${f}`, 'utf8');
   if (f === 'demo.js') { s = cut(s, "'. Haben Sie heute um 14 Uhr zwölf Stellplätze ab '", "'. Do you have twelve pallet spaces free at 2 pm today from '"); s = cut(s, "'. Für '", "'. For '"); s = cut(s, "nf(f) + ' Euro geht es heute nicht.'", "nf(f) + ' euros is not possible today.'"); s = cut(s, ".replace(/^ein(en|e)?/, 'Ihr$1') + '. '", ".replace(/^ein(en|e)?/, 'Ihr$1') + '. '"); s = s.replace(/e\.textContent = 'Für '[^;]+;/g, "e.textContent = '';"); }
   if (f === 'book.js') s = cut(s, "'</b>' + t + '</span>'", "'</b>' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) + '</span>'");
-  fs.writeFileSync(`${D}/js/en/${f}`, jsTr(s)); }
+  fs.writeFileSync(`${D}/js/en/${f}`, jsTr(s).replace('Der Bühnenplan geht gleich an die Location. Beispielpreise.', 'The stage plan goes straight to the venue. Example prices.')); }
 const mods = {}; for (const f of fs.readdirSync(`${D}/_astro`)) if (/^(Radar|town).*\.js$/.test(f)) mods[f] = f.replace(/\.js$/, '.en.js');
 for (const [a, b] of Object.entries(mods)) { let s = jsTr(fs.readFileSync(`${D}/_astro/${a}`, 'utf8')).replace(/Baujahr um /g, 'Built around ').replace(/, geschätzt/g, ', estimated').replace(/ m² Dachfläche/g, ' m² roof area').replace(/ m² Wohnfläche/g, ' m² living space'); for (const [x, y] of Object.entries(mods)) s = s.split(x).join(y); fs.writeFileSync(`${D}/_astro/${b}`, s); }
 const urls = new Set(all.map((p) => p === 'index' ? '/' : '/' + p));
@@ -44,5 +44,5 @@ for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8'
       x = x.replace(/\sdata-src-b="([^"]*)"/, (m, v) => ` data-src-b="${att({ 'Ihre Website': 'Your website', 'Google-Bewertungen': 'Google reviews', Verzeichnisse: 'Directories', Fachartikel: 'Articles' }[v] || v)}"`); return x; }
     if (skip) return x; const o = tr(dec(x)); return o === dec(x) ? x : enc(o); }).join('');
   h = h.replace('<html lang="de"', '<html lang="en"').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="https://mangostudio.ai/en${p === 'index' ? '' : '/' + p}"><meta name="robots" content="noindex, nofollow">`).replace('content="de_DE"', 'content="en_GB"');
-  h = h.replace(/>privacy notice<\/a><\/(li|p|span|div)>/g, '>Privacy</a></$1>'); const o = p === 'index' ? `${D}/en.html` : `${D}/en/${p}.html`; fs.mkdirSync(path.dirname(o), { recursive: true }); fs.writeFileSync(o, h); }
+  h = h.replace(/(<\/em>)\s+([.,?!])/g, '$1$2').replace(/([a-z]) <em>([A-Z])([a-z]+)(<\/em>)/g, (_, a, b, c, d) => `${a} <em>${b.toLowerCase()}${c}${d}`); h = h.replace(/>privacy notice<\/a><\/(li|p|span|div)>/g, '>Privacy</a></$1>'); const o = p === 'index' ? `${D}/en.html` : `${D}/en/${p}.html`; fs.mkdirSync(path.dirname(o), { recursive: true }); fs.writeFileSync(o, h); }
 fs.writeFileSync('/tmp/en-miss.json', JSON.stringify(miss, null, 0)); console.log(`english: ${all.length} pages, ${Object.keys(miss).length} texts without a translation`);

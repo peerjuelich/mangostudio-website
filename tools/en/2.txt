@@ -1,0 +1,706 @@
+1023|Custom software and AI software for companies
+1024|From the first call to the paid invoice in one program: we build dashboards, portals, tills and AI assistants that work exactly the way your business does.
+1025|/ Custom software
+1026|Software built for your
+1027|workflows
+1028|The finance dashboard we built for Michaelshof Sammatz, shown here with example figures.
+1029|Read the story
+1030|At a glance
+1031|Fixed price you know before we start
+1032|Schedule
+1033|An early first version to try out
+1034|Yours to keep
+1035|The software with all access
+1036|When this pays off for you
+1037|There is no ready-made tool for your task, or it only does half of it.
+1038|Your team spends hours reading, comparing or copying documents by hand.
+1039|One employee knows everything, and when they are on holiday the work stands still.
+1040|From our work: a book in about an hour
+1041|For Michaelshof Sammatz we built a translator for entire books.
+1042|Before
+1043|One translation took about 15 hours of work.
+1044|Translate entire books without spending days on each one.
+1045|Built
+1046|A tool that takes in the book and gives back the finished translation.
+1047|Today
+1048|A whole book is translated in about an hour.
+1049|What we build for you
+1050|AI assistants for your team
+1051|An assistant that knows your documents and answers your team's questions.
+1052|Dashboards
+1053|Revenue, payments, orders and stock at a glance, up to date every morning.
+1054|Customer and employee portals
+1055|One place where customers or employees see documents, appointments and status.
+1056|Tills and sales systems
+1057|A till for your shop or farm shop, connected to stock and accounting.
+1058|Read and file documents
+1059|Invoices, contracts and forms are recognised, read and filed correctly.
+1060|Your own sales tools
+1061|Quotes in minutes, the right text for every customer, reports at the push of a button.
+1062|For your industry or your town
+1063|Try it yourself
+1064|All demos
+1065|AI contract review for law firms
+1066|Digital loyalty card on the phone
+1067|Measure a roof from an aerial photo
+1068|What does manual work cost you today?
+1069|Set how much time your team spends every week on retyping, searching and asking around.
+1070|Hours of manual work per week in the team
+1071|12 hrs
+1072|Cost per working hour
+1073|This is what the work costs you per year
+1074|Your contact
+1075|Peer Jülich, co-founder of Mango Studio
+1076|Do you already have an idea in mind?
+1077|Your contact is
+1078|, co-founder for technology, software and AI. Tell him what you have in mind and you get an answer in plain words.
+1079|Page last updated on
+1081|Write to Peer on WhatsApp
+1082|All client results
+1083|Michaelshof Sammatz, Germany
+1084|Software, shop and PR for a farm with more than 300 employees
+1085|AI translator
+1086|Till system
+1087|15 times faster
+1088|A book is now translated in about an hour instead of 15 hours.
+1089|Questions
+1090|How does a project run?
+1091|Understand the task: you show us the work with examples from your daily life. First version: you test early with your own documents before we build it out. Finish it: we connect the tool to your software and check it for security. Hand over: your team gets to know it, and all access belongs to you.
+1092|Who owns the software?
+1093|You do. You get all access, and we explain how it is built.
+1094|What does custom software cost?
+1095|You get a fixed price for the build before we start and, if you like, a fixed monthly price for operation.
+1096|How quickly do we see something?
+1097|We first build a version with your own data so that you see early how it works.
+1098|Do we have to replace our existing software?
+1099|No. We connect what you have and only add what is missing.
+1100|Does the software also work on the phone?
+1101|Yes. Everything we build works on the computer and on the phone.
+1102|More on this topic
+1103|Custom or standard software: how to decide
+1104|Use standard software for everything every company does the same way, such as accounting and email. Your own software pays off where your workflow differs from others and where that difference earns you money or saves time.
+1106|What can a small business automate with AI?
+1107|Ten tasks small businesses can automate with AI, with effort, risk and the cases in which data protection law requires a processing agreement.
+1109|Is it safe to enter company data in ChatGPT?
+1110|It depends on the plan and the settings. Business plans treat data differently from free accounts. Set clear rules for your team about which data may go into which tool.
+1111|Matching services:
+1112|Which tool is
+1113|missing
+1114|for your team?
+1115|AI automation: office work that runs on its own
+1116|Sorting invoices, creating orders, drafting quotes, moving data between your programs: it runs in the background, and you approve at the end.
+1117|/ Automation
+1118|Office work that takes care of
+1119|itself
+1120|.
+1121|All names and prices are examples. For you it runs with your data.
+1122|from €1,900, fixed price before we start
+1123|Often in use after a few weeks
+1124|Every automation with all access
+1125|During the day you work for your customers, in the evening for the filing.
+1126|Orders arrive as photos, voice messages or notes, and someone has to type them up.
+1127|At the end of the month you gather receipts from four different inboxes.
+1128|Who does what?
+1129|What the assistant takes on
+1130|What you decide
+1131|Receipts
+1132|Recognise, assign and file
+1133|A look at the unclear cases
+1134|Orders
+1135|Create from a photo or voice message
+1136|Whether the order is accepted as it is
+1137|Quotes
+1138|Prepare a draft with your prices
+1139|Price and approval
+1140|Payment reminders
+1141|Find open invoices and suggest the text
+1142|Whether and when they go out
+1143|Tax adviser
+1144|Collect and sort documents
+1145|The handover at the end of the month
+1146|Office assistant in the chat
+1147|You send a photo or a voice message and the assistant creates the order.
+1148|Sort receipts and bank statements
+1149|Receipts are recognised, assigned and prepared for your tax adviser.
+1150|Draft quotes
+1151|Quotes at several price levels, ready for your check.
+1152|Reviews and follow-ups
+1153|After every job the request for a review goes out, and open quotes get a friendly reminder.
+1154|Automatic data transfer
+1155|A new order, a new customer or a new appointment appears at once in every program that needs it.
+1156|Reports from all programs
+1157|Figures from shop, accounting and advertising in one report.
+1158|Write quotes with AI
+1159|Avoid missed appointments in your practice
+1160|Prevent gym cancellations with AI
+1161|Which task annoys your team most?
+1162|Read along for a week: you note which office work keeps coming back. Choose one task: we start with the one that annoys you most and is easiest to hand over. Run side by side: the assistant works alongside you while you compare results. Hand over: once the quality is right it takes over, and the next task follows.
+1163|What does an automation cost?
+1164|From €1,900 one-time for a task that then runs on its own. You know the fixed price before we start. We state any costs for AI services or interfaces in the quote.
+1165|Do we have to change our software?
+1166|No. We build around the programs you have, for example your invoicing program, your email inbox and WhatsApp.
+1167|Does the AI decide on its own?
+1168|No. An assistant prepares. Quotes, orders and messages to customers only go out once you have approved them.
+1169|Which programs can you connect?
+1170|Almost all that have an interface, for example Shopify, DATEV, lexoffice, Google, Microsoft, WhatsApp and many industry programs. We check that in the first call.
+1171|What if a program has no interface?
+1172|Then we look for another way, for example through exports, and tell you honestly what is possible.
+1173|Connect your programs: stop retyping data
+1174|If the same data sits in two programs, it can almost always be transferred automatically. You keep your software, and a connection in the background makes sure an enquiry, an order or an invoice is only entered once.
+1176|How does my trade business get more enquiries from Google?
+1177|More Google enquiries for trade businesses: a profile with a service area that follows Google's rules, one reference page per service and a steady flow of new reviews.
+1178|Which task do you want to
+1179|hand over
+1190|AI phone assistant for companies: the AI receptionist
+1191|Our AI phone assistant answers enquiries by phone, on WhatsApp and on your website, books appointments and passes everything important to your team.
+1192|/ AI receptionist
+1193|Your reception is now available
+1194|around the clock
+1195|.
+1196|from €1,490 setup, from €149 a month
+1197|Often on the phone after a few weeks
+1198|Receptionist, rules and access
+1199|The phone rings while you are serving a customer.
+1200|People who ask in the evening get an answer the next day and have often booked elsewhere by then.
+1201|Your front desk answers the same questions about prices, hours and directions twenty times a day.
+1202|A call at 8:40 pm
+1203|Your business is closed. This is how the call goes anyway.
+1204|A customer calls. The receptionist answers at once and introduces itself as a digital assistant.
+1205|She asks for an appointment this week. The receptionist checks your calendar and offers two free times.
+1206|The customer takes Thursday at 10 am. The appointment is in the calendar and the confirmation arrives on WhatsApp.
+1207|She has one more question that a person should answer. The receptionist writes it down and promises a call back.
+1208|In the morning your team sees the new appointment and a note for the call back, with name, number and request.
+1209|Answers on every channel
+1210|Phone, WhatsApp, email and website chat with one receptionist that knows what you offer.
+1211|Appointments straight into the calendar
+1212|The receptionist offers free times and enters the appointment.
+1213|Handover to your team
+1214|Whatever a person has to settle reaches the right colleague with all the details.
+1215|Your rules, your language
+1216|You decide what the receptionist says and what it doesn't. It answers in German, English and other languages.
+1217|AI phone assistant for restaurants
+1218|What do missed enquiries cost you?
+1219|Someone who calls in the evening or during work and reaches nobody asks the next company.
+1220|Enquiries per week that nobody answers
+1221|Value of one order
+1222|This is the revenue you lose per year if every fifth enquiry had turned into an order
+1223|Would you like to hear the receptionist?
+1224|Collect questions: we listen to what your customers want to know most often. Set the rules: you decide what the receptionist may say and book and when it hands over to a person. Test calls: you and your team call it yourselves and ask difficult questions before customers do. Switch on: first after closing time, then as far as you like.
+1225|Do callers notice that they are talking to an AI?
+1226|The receptionist introduces itself as a digital assistant. Many customers appreciate getting an answer right away.
+1227|What does an AI phone assistant cost?
+1228|Setup costs from €1,490 one-time, operation and care from €149 a month. The phone provider bills call minutes, and we tell you the expected amount before we start.
+1229|What happens with difficult questions?
+1230|The receptionist passes them to your team with all the details it has already collected.
+1231|Which calendar does the receptionist work with?
+1232|The one you already use. We connect it during setup.
+1233|AI receptionist: what it can and cannot do
+1234|An AI receptionist answers enquiries by phone, on WhatsApp and on the website, books appointments and passes everything important to your team. It does not replace expert advice or any decision a person has to make.
+1235|How is my medical or dental practice found on Google and ChatGPT?
+1236|Practices are found through a complete Google profile, fair reviews and factual service pages, within the rules for medical advertising.
+1238|How does my restaurant get recommended by Google and ChatGPT?
+1239|Google and ChatGPT recommend restaurants based on Google profile, website and reviews. How to look after your profile, menu as text, reservations and portals.
+1240|Never again
+1241|miss an enquiry
+1242|AI consulting and AI training for companies | Mango Studio
+1243|We find the tasks AI can take on in your business, introduce it and train your team until everyone works with it confidently.
+1244|/ AI consulting and training
+1245|Where AI saves you time and
+1246|money
+1247|.
+1248|First tools after a few weeks
+1249|The roadmap and all templates
+1250|Everyone talks about AI, but nobody has told you what it does for your business.
+1251|There are several ideas in the company and you want to know which one pays off first.
+1252|You have already paid for AI subscriptions that hardly anyone uses.
+1253|What we ask about every task
+1254|A task only gets onto your roadmap if the answers speak for it.
+1255|How often does it come up?
+1256|A task that comes up every day pays off sooner than one that comes twice a year.
+1257|How long does it take today?
+1258|We calculate with your team's hours so that you see the benefit in euros.
+1259|What happens if there is a mistake?
+1260|Where a mistake would be expensive, the AI prepares and a person decides.
+1261|Is the data ready?
+1262|If documents are scattered, we put them in order first.
+1263|Can you already buy it?
+1264|If a ready-made tool is enough, we recommend the ready-made tool.
+1265|What you get
+1266|Workflow analysis
+1267|We go through your most important workflows with you and mark where time is lost.
+1268|AI roadmap
+1269|A plan with the three projects that help you most, with effort, cost and order.
+1270|Prototype with your data
+1271|We build a first version of the most important project so that you see how it works in daily life.
+1272|AI workplaces, ready to use
+1273|Shared access for your team with templates for your most common tasks.
+1274|Connection to your software
+1275|The AI accesses the data it needs and no other.
+1276|Training with your own tasks
+1277|We practise with examples from your daily work instead of theory.
+1278|AI product photos for online shops
+1279|Where would you start with AI?
+1280|Listen: we talk to the people who do the work and look at the workflows. Calculate: for every task we estimate effort, cost and time saved. Sort: you get the three projects with the biggest benefit in the right order. Try it out: we build the first project as a small version with your own data.
+1281|What does AI consulting cost?
+1282|You get a fixed price before we start. The scope depends on how many workflows we look at together.
+1283|Do we need technical knowledge?
+1284|No. You explain your work, we turn it into solutions and explain every recommendation in plain words.
+1285|Do we have to build with you afterwards?
+1286|No. The roadmap belongs to you. Many clients let us build it because we already know the workflows.
+1287|Which AI tools do you use?
+1288|The ones that fit your tasks and your data protection. We are not tied to any provider and explain every choice.
+1289|How long does the introduction take?
+1290|The first tools are usually running after a few weeks. You know the exact schedule before we start.
+1291|For how many participants is the training?
+1292|For small teams as well as larger groups. We set the group size with you.
+1293|Introducing AI in your company: a plan in five steps
+1294|Introduce AI with a single task that costs your team time every week. Measure before and after, set rules for data and train the people who work with it. Only then comes the second task.
+1295|Let's find out where AI saves you the most
+1296|Google Ads agency: management from €490 a month | Mango Studio
+1297|As a Google Ads agency we only run ads for searches made by customers, build the matching page and show you every month what each ad has brought in.
+1298|/ Google Ads and marketing
+1299|Ads that
+1300|pay off
+1301|As a Google Ads agency we only run ads for searches made by customers, build the matching page and show you every month what each ad has brought in.
+1302|from €490 a month, plus ad budget
+1303|Can be cancelled monthly after 3 months
+1304|The Google account with all data
+1305|You pay Google every month and cannot say which customer came from it.
+1306|Your agency's report shows clicks and impressions but no enquiries.
+1307|You need new orders now and cannot wait until Google moves your pages up.
+1308|Not every search is worth a click
+1309|Example for a painting company. We build this list first.
+1310|We don't pay for this
+1311|We pay for this
+1312|Intent
+1313|“paint a wall yourself”
+1314|“painter for staircase quote”
+1315|Place
+1316|“painter” all over Germany
+1317|“painter lüneburg”
+1318|“buy cheap paint”
+1319|“cost of having a facade painted”
+1320|Profession
+1321|“painter apprenticeship salary”
+1322|“painting company near me”
+1323|Campaigns for the right searches
+1324|We choose search terms with buying intent behind them.
+1325|Pages that match the ad
+1326|Every ad leads to a page that shows exactly this offer.
+1327|Tracking of enquiries and calls
+1328|We measure forms, calls and WhatsApp messages.
+1329|Monthly report in plain words
+1330|Every month you see budget, enquiries and our next steps.
+1331|Short videos
+1332|Ideas, scripts and editing for videos that suit your brand.
+1333|Newsletters and email flows
+1334|Emails that reach the right customers at the right time.
+1335|Demo job radar
+1336|Job radar for trades
+1337|Are ads worth it for what you offer?
+1338|Cargobolt, Germany
+1339|New online shop and coffee subscription in New Zealand
+1340|Shopify development
+1341|Subscription
+1342|Newsletter
+1343|Google and AI
+1344|Ongoing support
+1345|We keep developing the shop month by month, with subscription, newsletters and new pages.
+1346|Look at the account: if ads are already running, we first check where money is lost. Set up tracking: calls, forms and WhatsApp are counted before the first ad runs. Start small: a few search terms, one matching page, a clear budget. Adjust: whatever brings enquiries gets more budget, the rest is switched off.
+1347|What does the management cost?
+1348|From €490 a month, plus your ad budget, which goes straight to Google.
+1349|How much ad budget do I need?
+1350|That depends on your industry and region. Before we start we recommend a budget that can pay off for you.
+1351|Does the account belong to me?
+1352|Yes. The campaigns run in your own account.
+1353|Which channels do you work on?
+1354|Where your customers are: Instagram, TikTok, LinkedIn, YouTube, email and your website.
+1355|Is Google Ads worth it for small businesses?
+1356|Google Ads pays off when customers actively search for what you do and one order earns more than the clicks it takes to get it. How to work that out in advance.
+1358|What does Google Ads cost per month?
+1359|Google Ads has no fixed price: you set a daily budget and pay per click.
+1361|Google Ads or SEO: where should I start?
+1362|For quick enquiries start with Google Ads, for lasting visibility and AI answers with SEO. A table shows the order for each situation.
+1363|Let's turn clicks into
+1364|Lead radar: find B2B leads before anyone else does
+1365|A radar tells you every day which companies have a need right now: openings, changes of ownership, new locations. Your sales team is the first to call.
+1366|/ Lead radars
+1367|Find new customers before
+1368|others
+1369|do.
+1370|Which houses do you need next?
+1371|This is a radar for trades. Choose a trade and tap a glowing house.
+1372|One-time build, then a fixed monthly price
+1373|You know the schedule before we start
+1374|All contacts found
+1375|You sell to companies, and the right moment decides who gets the order.
+1376|Your sales team gathers contacts by hand instead of talking to them.
+1377|You hear about new companies in your region only after the competition has been there.
+1378|Events a radar can watch for
+1379|Each of them is publicly visible before the new customer starts looking.
+1380|Opening
+1381|A restaurant is looking for staff but has no opening hours yet.
+1382|New owner
+1383|The commercial register shows a change of management.
+1384|New location
+1385|A second address appears on Google Maps.
+1386|Growth
+1387|A company suddenly advertises five jobs at once.
+1388|Construction project
+1389|A tender or a permit announces a need.
+1390|Weak online presence
+1391|The company has good reviews but yesterday's website.
+1392|Define signals
+1393|We work out with you how to spot your next customer early: an entry in the commercial register, a job advert, a new location on Google Maps.
+1394|Watch sources
+1395|The radar searches the public sources where these signals appear, as often as you need.
+1396|Deliver the list
+1397|You get a list with company, reason and contact, on a protected page with filters and Excel export.
+1398|Call first
+1399|Your sales team gets in touch before others do. You decide what the first contact looks like.
+1400|Which signals give away your next customer?
+1401|Describe ideal customers: you name customers you would like more of. Trial run: the radar searches once and you tell us which hits fit. Sharpen: we adjust the search until the list suits your sales team. Deliver daily: new hits arrive on your page or straight in your CRM.
+1402|Where does the radar's data come from?
+1403|From public sources such as the commercial register, job adverts, Google Maps and industry sites. We decide with you which sources fit.
+1404|For which industries does a radar work?
+1405|For every business that sells to companies and knows which event triggers a need.
+1406|How do I get the list?
+1407|On a protected page with filters and Excel export, or straight in your CRM.
+1408|A lead radar: how to find new customers before they put work out to tender
+1409|A lead radar searches public sources for events that create a need in companies: an opening, a new location, a change of ownership. You get a list every day and get in touch before others hear about it.
+1410|How do I find new customers for my company automatically?
+1411|The search for suitable companies can be automated, the first contact only within limits: advertising emails need consent, even for companies.
+1413|How does a B2B service provider or logistics company win enquiries through Google and ChatGPT?
+1414|B2B service providers and logistics companies win enquiries with a page for each service and route, verifiable proof and a clean Google profile.
+1416|Who is your
+1417|next
+1418|customer?
+1419|AI security for companies | Mango Studio
+1420|Attackers use AI to strike faster and more precisely. We check your systems, close gaps and protect the AI you use yourself.
+1421|/ AI security
+1422|Protection from attacks with and on
+1423|AI
+1424|Scope and date agreed in advance
+1425|The report and all changes
+1426|Nobody from outside has ever checked your website, your accounts and your software.
+1427|A customer, a bank or an insurer asks how you protect your data.
+1428|You use a chatbot or AI assistant and don't know what people can get out of it.
+1429|What we check
+1430|With your permission and planned so that your business keeps running.
+1431|Website and shop
+1432|Outdated components, open forms and pages nobody should see.
+1433|Accounts and access
+1434|Old users, weak passwords and missing second confirmation at login.
+1435|Whether someone can send messages in your name.
+1436|Your own software and interfaces
+1437|Who can access which data, and whether anyone sees more than they should.
+1438|Chatbots and AI assistants
+1439|Whether they can be talked into statements or actions you never allowed.
+1440|Your team
+1441|Whether fake invoices, emails and voices would be noticed in daily work.
+1442|Security check
+1443|We check website, accounts, access and software the way an attacker would.
+1444|Protection for your AI systems
+1445|We secure chatbots, assistants and automations against manipulation and data leaks.
+1446|Preparing for new encryption
+1447|We show you which data you should protect today against future quantum computers.
+1448|Training against AI fraud
+1449|Your team recognises fake voices, emails and invoices.
+1450|Have you already had a suspicious incident?
+1451|Set the scope: we agree in writing what is checked and what is not. Check: we look for gaps the way an attacker would. Explain: you get a list in plain words, sorted by urgency. Close: we fix the gaps or guide your provider and then check again.
+1452|Is my company too small for an attack?
+1453|No. Automated attacks hit small companies just the same, often precisely because they are less protected.
+1454|What is a security check?
+1455|A controlled test of your systems with your permission. You get a list of the gaps and what to do, in plain words.
+1456|Do the checks disturb daily business?
+1457|We plan them so that your work continues, and agree every step with you beforehand.
+1458|When attackers use AI: how to protect your company
+1459|Attackers use AI for better phishing emails, fake voices and faster searches for gaps. Five steps that make your company safer this month.
+1461|What is a penetration test, and does my company need one?
+1462|A penetration test is a controlled attack on your own systems, with your permission. It shows gaps before others find them. It makes sense for every company that stores customer data or depends on its website and software.
+1463|AI fraud on the phone: how to recognise fake voices
+1464|Fraudsters can imitate voices with AI and call as your boss, a customer or a supplier. You rarely recognise the fraud by the sound, but almost always by the occasion: time pressure, money, secrecy. A fixed call-back rule protects you best.
+1465|Do you know how
+1466|safe
+1467|your company is?
+1480|SEO and GEO agency: found in Google and ChatGPT
+1481|Mango Studio is the SEO and GEO agency that makes your company the answer when customers ask Google or ChatGPT who to hire.
+1482|/ Visibility in Google and AI
+1483|Recommended in Google and
+1484|ChatGPT
+1485|Mango Studio is the SEO and GEO agency that makes your company the answer. When your customers ask Google or ChatGPT who to hire, your name should come up. We show you where you stand today and build up your visibility.
+1486|Analysis from €990, implementation from €1,900
+1487|First changes after a few weeks
+1488|All pages, texts and access
+1489|You ask ChatGPT for a provider in your town, and your name is missing.
+1490|A competitor with weaker work ranks above you on Google.
+1491|New customers only come through referrals, and you don't want to depend on that.
+1492|What Google and ChatGPT look at
+1493|These are the points we work on, in the order that moves the most for you.
+1494|One page per question
+1495|Every service and every place gets its own page with a clear answer.
+1496|Name, address and services match on the website, on Google and in directories.
+1497|Reviews
+1498|New customer voices on a regular basis, with your replies.
+1499|Mentions
+1500|Other sites name you: directories, trade portals, press and partners.
+1501|Readable technology
+1502|Search engines and AI assistants can read your pages and understand what they are about.
+1503|We check who ChatGPT and Google recommend in your industry and why.
+1504|Pages that answer questions
+1505|Content for your services, places and common questions.
+1506|Google Business Profile and reviews
+1507|Complete, up to date and with more reviews.
+1508|Monthly support
+1509|We keep building every month and show you what has changed.
+1510|Would you like to know why ChatGPT names others?
+1511|Fischer & Geserich, Germany
+1512|New website for a Berlin real estate agency, with 30 area pages
+1513|Ask questions: we ask ChatGPT and Google what your customers ask and record the answers. Compare: you see who is named and what these providers do better. Implement: we change pages, profiles and listings, or your team does it and we guide you. Measure again: we ask the same questions every month so that you see the change.
+1514|Can you guarantee that ChatGPT recommends us?
+1515|No, and nobody can seriously do that. ChatGPT decides which companies it names. We improve everything that influences this decision and show you the change.
+1516|What does it cost?
+1517|The analysis starts at €990, the implementation at €1,900 and monthly support at €690 a month. All prices are on our prices page.
+1518|How long until something changes?
+1519|The first changes are online after a few weeks. Google and ChatGPT decide for themselves when they pick them up. Expect a few months.
+1520|We already do SEO. Why do we need GEO?
+1521|SEO gets you into Google's list of results. GEO makes sure you also appear in the answer above it and in ChatGPT. You can rank well on Google and still be missing in ChatGPT, so we work on both together.
+1522|What do you do if ChatGPT says something wrong about us?
+1523|ChatGPT repeats what it finds online. We look for the source of the wrong information and correct it on your website, in your profiles and in the directories until it says the same everywhere.
+1524|Do we need a new website for this?
+1525|Usually not. We first work with the website you have and only recommend a new one if the old one holds you back.
+1526|How does ChatGPT find my company?
+1527|ChatGPT searches with Bing and reads your website, directories and map listings. What has to be there, why ChatGPT doesn't name you and how to check it.
+1528|SEO or GEO: what is the difference, and what do I need?
+1529|SEO gets you into Google's list, GEO into the answers of ChatGPT and Google's AI. The difference, what you need first and how to measure both.
+1531|What does GEO cost? Prices 2026
+1532|What GEO costs, from the first assessment through implementation to ongoing support, and what the price for your company depends on.
+1533|Let's make sure your name
+1534|comes up
+1535|Web design agency: have your website built from €3,500
+1536|Mango Studio is the web design agency for companies that want to win customers through their website.
+1537|/ Websites
+1538|Websites that bring
+1539|enquiries
+1540|.
+1541|Mango Studio is the web design agency for companies that want to win customers through their website. Fast, clear and built so that Google and ChatGPT understand it, with texts that sell and a form that reaches you.
+1542|Website of Fischer & Geserich
+1544|New Zealand
+1545|Website of Juan Valdez
+1547|Website of Daniel Schütz
+1548|from €3,500, rework from €1,900
+1549|Usually a few weeks
+1550|Website, domain and texts
+1551|Visitors are there, but the form stays empty.
+1552|People who see your website think your company is smaller or older than it is.
+1553|Every small change costs you a phone call and two weeks of waiting.
+1554|What is in every website
+1555|What you can rely on with every website from us.
+1556|Texts by us
+1557|We write the pages after a conversation with you, you only proofread.
+1558|A clear first screen
+1559|What you do, for whom and how to reach you, without scrolling.
+1560|One page per service
+1561|So that customers and Google land on the right topic at once.
+1562|Enquiries that arrive
+1563|Form, WhatsApp and appointment booking, tested before launch.
+1564|Moving without losses
+1565|Old addresses redirect so that you keep your places on Google.
+1566|Fast on the phone
+1567|Because most of your visitors arrive there for the first time.
+1568|Design that suits your brand
+1569|A website that looks like you instead of a template.
+1570|Texts that sell
+1571|We write what your customers want to know before they ask.
+1572|Technology for Google and AI
+1573|Fast, cleanly built and readable for search engines.
+1574|Enquiries straight into the CRM
+1575|Forms, WhatsApp and appointment booking, connected to your software.
+1576|Web design Lüneburg
+1577|Web design Hamburg
+1578|Web design Berlin
+1579|Web design Bielefeld
+1580|Web design Vienna
+1581|Virtual home staging with AI
+1582|What does a convincing website bring you?
+1583|Often one more enquiry per hundred visitors is enough for a new website to pay off.
+1584|Visitors per month
+1585|This is the extra revenue per year from one more enquiry per hundred visitors if every fifth becomes an order
+1586|What should your new website do for you?
+1587|Daniel Schütz, Germany
+1588|Conversation: you tell us who should call and why customers choose you. Texts and design: you see the homepage with finished texts before we build the rest. Build and test: we build all pages and test them on phone and computer. Go online: we move the site, submit the pages to Google and Bing and show you how to change content.
+1589|What does a website cost?
+1590|Our websites start at €3,500. You know the exact price before we start.
+1591|How long does it take?
+1592|Usually a few weeks. We set the schedule before we start.
+1593|Can we change content ourselves?
+1594|Yes. We show you how, or take it on with ongoing support.
+1595|What does a website for a small business cost?
+1596|According to STRATO, a website builder costs €9 a month, a new website from Mango Studio starts at €3,500. What comes on top and how to compare quotes.
+1597|Why do I get no enquiries through my website?
+1598|The six common reasons why a website brings no enquiries, with a checklist to test yourself and the example of an agent from Bielefeld.
+1600|Website relaunch with SEO: how do you keep your visitors and enquiries?
+1601|You keep your visitors and enquiries if you leave the addresses that bring visitors today unchanged or redirect every changed address.
+1602|Time for a website that
+1603|works
+1604|Custom CRM for companies | Mango Studio
+1605|A CRM that mirrors your sales exactly: enquiries from website, phone and WhatsApp arrive automatically, and nobody forgets to follow up.
+1606|/ Custom CRM
+1607|All customers and enquiries in
+1608|one
+1609|place.
+1610|The CRM and your customer data
+1611|Enquiries come in five different ways, and some are only seen days later.
+1612|You send out quotes and rarely follow up because there is no time.
+1613|Your current CRM charges per user, and half the team still writes on paper.
+1614|The path of an enquiry
+1615|From the first message to the order, without anyone retyping anything.
+1616|Arrival
+1617|Someone fills in your form or writes on WhatsApp. The contact is in the CRM at once.
+1618|Responsible
+1619|The enquiry reaches the right person, who gets a message on the phone.
+1620|Price, date and document are stored with the contact, so everyone in the team knows.
+1621|Follow-up
+1622|If the customer doesn't reply, the CRM reminds you and suggests a text.
+1623|You see which channel brought the customer and what they are worth.
+1624|Your sales steps as a process
+1625|Every enquiry goes through exactly the steps your sales team takes.
+1626|Enquiries arrive automatically
+1627|Website, email, phone and WhatsApp write straight into the CRM.
+1628|Follow-up reminders
+1629|Open quotes come back on their own after a few days.
+1630|Reports at a glance
+1631|How many enquiries, how many quotes, how many orders, from which source.
+1632|What does your sales team work with today?
+1633|Understand sales: we write down how an enquiry becomes an order in your company. Tidy contacts: duplicate and old entries go before they move. Connect channels: website, email, phone and WhatsApp come together in one place. Start together: your team works with it for a week and we adjust whatever gets in the way.
+1634|Why not simply buy a ready-made CRM?
+1635|For many companies a ready-made CRM is a good fit, and then we tell you so. Your own CRM pays off if your sales has special steps or subscription costs rise with every employee.
+1636|Can we keep our existing data?
+1637|Yes. We bring over contacts and history from your current system or your spreadsheets.
+1638|Does the CRM work on the phone?
+1639|Yes, in the office and on the road.
+1640|When your own CRM pays off more than another subscription
+1641|Your own CRM pays off when your sales has its own steps, subscription costs rise with every user or nobody uses the CRM you bought. With an example calculation.
+1643|Turn enquiries into
+2241|Calla REF: measurement with 260 questions and analysis | Mango Studio
+2242|Calla REF from Vienna brings reformer pilates to the screen, for homes and studios.
+2244|Calla REF from Vienna brings reformer pilates to the screen, for homes and studios. We are working on making Google and ChatGPT name the app when someone asks.
+2245|Fitness and software
+2246|In progress since December 2026
+2249|In this story
+2250|The client
+2251|Why it was needed
+2252|What we built
+2253|What belongs to the client
+2254|In the Calla REF app a coach guides you through every exercise and says which springs to set on the machine. It works on your own reformer at home and in studios, hotels and fitness clubs.
+2255|Reformer pilates without a trainer in the room is new, and many people don't know it exists. They ask Google or ChatGPT and get providers that are already well described there.
+2256|A measurement with 260 questions
+2257|In German, English and Romanian, put to ChatGPT, Google, Gemini and Claude. That is how we know when Calla REF is named and when others are.
+2258|An analysis with a clear order
+2259|What to change first and why, ready for the Calla REF team to implement.
+2260|Six new pages
+2261|Among them pages for studios with free slots, for hotels and fitness clubs and a comparison of providers. The texts are ready, the build follows.
+2262|All measurement data
+2263|The new pages and texts
+2264|The website, which the team maintains itself
+2265|More clients
+2266|What would help your business?
+2273|Fischer & Geserich: new website and 30 area pages
+2274|The owner-run agency sells, lets and finances property from Berlin to Dresden.
+2276|The owner-run agency sells, lets and finances property from Berlin to Dresden. We rebuilt the website, opened it up for 30 areas and keep building every week.
+2278|Timon Fischer and Lennart Geserich run their office themselves. Timon handles financing, Lennart sales and letting. Anyone who calls speaks to one of the two, from the first conversation to the notary appointment.
+2279|The office already had pages for its areas, but they were not linked on the website and Google hardly showed them. Owners looking for an agent in Pankow, Teltow or Falkensee ended up with others.
+2280|A new website
+2281|New design, new texts and a clear path from the first visit to the free valuation. Online since 31 October 2026.
+2282|30 pages for their own areas
+2283|From Steglitz-Zehlendorf and Oranienburg to Leipzig and Dresden. Every page answers what owners in this place want to know.
+2284|Two expert articles a week
+2285|Topics such as agent commission and equity, chosen by what people search for on Google. Timon Fischer approved every article.
+2286|A cockpit for the office
+2287|Enquiries, visibility and reviews on one screen. Every morning the team sees what comes first.
+2288|What has changed on Google
+2289|In October, Google showed Fischer & Geserich 42 times a day. Today it is 1,017 times a day, on average over the 28 days to 19 December 2026.
+2290|One of 30 area pages: Charlottenburg-Wilmersdorf
+2291|Website, domain and all texts
+2292|The Google profile and access
+2293|The data in the cockpit
+2294|HanseHerz Immobilien: new website and Google profile
+2295|Henrike Hoppmanns supports people in Hamburg when they sell their property. We made sure that Google and AI assistants know her as an agent.
+2297|Online since October 2026
+2299|Homepage of HanseHerz Immobilien, built by Mango Studio
+2300|Henrike Hoppmanns has worked with property for over 18 years and went independent with HanseHerz. Her focus is on people who sell later in life or have inherited a property.
+2301|Online there was still her earlier business in personal training. Phone number and address led there, the old website ranked first on Google and AI assistants mixed up the two companies.
+2302|Clear details all over the web
+2303|Old entries cleaned up and the new company described the same everywhere so that Google can place it clearly.
+2304|Pages for owners' questions
+2305|Selling later in life, inherited property, valuation and process each have their own page.
+2306|A page for Bramfeld
+2307|For owners from the district, with information about the local market.
+2308|A Google profile with a service area
+2309|Newly built for an agent who visits her clients at home.
+2310|Website and domain
+2311|The Google profile
+2312|All texts
+2314|Immobilien Klose: review with 72 points and pages for medical property
+2315|Andreas Klose brokers commercial property in Bielefeld and knows medical premises particularly well.
+2317|Andreas Klose brokers commercial property in Bielefeld and knows medical premises particularly well. We show that on his website without changing the design.
+2318|Commercial property
+2319|Being expanded
+2321|View over Bielefeld
+2322|Andreas Klose sells, lets and values commercial property in Bielefeld and East Westphalia. His references include a medical clinic, a radiology practice and an anaesthesia centre.
+2323|His strength in medical premises was hardly visible online, and the contact form did not work. When we asked ChatGPT for commercial agents in Bielefeld in May 2026, he came last of six.
+2324|A review with 72 points
+2325|Technology, content and visibility, every point with a clear recommendation.
+2326|Clean technology
+2327|The form brings enquiries again, old addresses redirect correctly and Google reads the pages without errors.
+2328|Dedicated pages for medical property
+2329|Renting, buying and valuing medical premises and finding the right location. Each of these questions now has its own page.
+2330|New texts in the existing design
+2331|The website stays in WordPress and looks as before. The office can change everything itself.
+2332|The website in WordPress
+2333|All new texts
+2334|Access to Google and Bing
+2338|Juan Valdez: new online shop and coffee subscription | Mango Studio
+2339|Colombia's best-known coffee brand supplies all of New Zealand online. We rebuilt the shop and make sure coffee drinkers find it on Google.
+2341|Colombia's best-known coffee brand supplies all of New Zealand online. We rebuilt the shop and make sure coffee drinkers find it on Google.
+2342|Online retail
+2344|Juan Valdez belongs to Colombia's coffee growers. In New Zealand the brand sells whole bean, ground and instant coffee only through its own online shop.
+2345|A brand without stores has to be found online. The shop explained too little about how the coffees differ, and Google mainly showed it to people who already knew the name.
+2346|A new shop
+2347|Clear categories, tasting notes for every coffee and a short quiz that finds the right one. Online since 22 December 2026.
+2348|A coffee subscription
+2349|Customers choose coffee and interval, get every delivery ten percent cheaper and never have to reorder.
+2350|Guides and pages for the growing regions
+2351|From Huila to Sierra Nevada, plus guides for filter coffee, espresso and French press. These pages bring people to the shop who are looking for good coffee.
+2352|Campaigns all year round
+2353|Newsletters for Mother's Day, Christmas and Colombian Independence Day.
+2354|In November, Google showed Juan Valdez 194 times a day. Today it is 1,175 times a day, on average for the week of 14 to 20 December 2026.
+2355|The entrance to the shop
+2356|The shop and the Shopify account
+2357|The customer data and the newsletter list
+2358|All texts and guides
+2359|Michaelshof Sammatz: finance dashboard and AI translator for books
+2360|The farm in the Wendland is agriculture, community and business at once. We built the finance dashboard, the till for the farm shop and a translator for books.
+2362|The farm in the Wendland is agriculture, community and business at once. We built the finance dashboard, the till for the farm shop and a translator for books.
+2363|Agriculture and community
+2364|Wendland, Lower Saxony
+2365|Ongoing consulting
+2366|Employees
+2367|over 300
+2368|Redrawn view with example figures.
+2369|More than 300 people work at Michaelshof. The farm includes agriculture, a farm shop, a café and a large library, and every year volunteers from all over the world join.
+2370|So many departments mean a lot of manual work. Contracts and invoices were kept in many places, translating a book took 15 hours, the farm shop needed a suitable till, and the farm's public reputation had to be watched.
+2371|A finance dashboard
+2372|Every contract and every payment in one place. The team sees what is due, what is expiring and what needs a decision.
+2373|An AI translator for books
+2374|You put in the scanned book and get it back as a finished translated document, in about an hour instead of 15.
+2375|A till system for the farm shop
+2376|Built for what is sold on the farm.
+2377|A PR dashboard
+2378|Reviews, comments and press at a glance, every week with recommendations for the team.
+2379|Support through a PR crisis
+2380|When the farm was under great public pressure, we were at its side.
+2381|The finance dashboard with all data
+2382|The translator and all translated books
+2383|The till system
+2384|The reports in the dashboard

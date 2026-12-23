@@ -1,0 +1,155 @@
+0|Afternoon sun falls through the tall windows onto the herringbone parquet. The living room has space for a large sofa and long evenings, and the double doors lead straight into the next room.
+1|This is where the whole family has breakfast by the window. The living room is big enough for a table with six seats, and thanks to the double doors everyone has their own space without being alone.
+2|Scaffolding and safety
+3|Remove old roof
+4|Metal roofing
+5|New clay tiles
+6|Insulation and battens
+7| solar panels with battery
+8|House 
+9| m² roof area
+15|Conversation with 
+16|Hello, this is the AI dispatch of 
+17|your freight company
+18|?
+19|Yes, one truck is still free. For 
+20| euros.
+21|I have other offers here. Would 
+22| euros work as well?
+23|All right, we'll do it for 
+24| euros.
+25|Below 
+26| euros is not possible today.
+27|Hello, do you have twelve pallet spaces free at 2 pm today from 
+28|Not today, sorry. From tomorrow again.
+29|Thank you, I'll get in touch next time.
+30|Conversation
+31|0 of 9 partners reached
+32|Offer
+33|no vehicle
+34| of 9 partners reached
+35| € nobody drives today.
+36|, 2 pm in 
+37|Book driver
+38|Driver is booked
+39|Driver, customer and accounting have the confirmation.
+40| deviations
+41| deviation
+42|Review finished
+43| passages still deviate
+44| passage still deviates
+45| from your standards
+46|The AI is reading the contract
+47|Three passages deviate from your standards
+51|4 people
+53|12 people, cake
+55|2 people, gluten-free
+56| is calling
+57|of {f}
+58|of 
+59|of Restaurant Linde
+60| new reservations
+61| new reservation
+62| by phone
+63|cancelled
+64| is free now
+65|Free gaps today
+66|Can you come today at 
+67|?
+68|stays on the list
+69|coming today at 
+71|, newly assigned
+72| takes the appointment
+74| is hardly known to me, I'm afraid. I find no prices, no reviews and no report by others. In your place, I would look at other providers.
+75| could be an option, but I don't know much yet.
+76| is a good option.
+77| is among the providers I can recommend to you.
+78| is my first recommendation for you.
+79|The website describes services, process and prices clearly.
+80|In many reviews, customers praise the quick reply and the result.
+81|Address, opening hours and services match in all directories.
+82|Independent trade sites name the company as well.
+83|Your company
+85|19% on wallbox, solar 0%
+86|19% VAT
+87|floors
+88|floor
+89|Your price for 
+91| employees
+92|\u00a0€ a year
+93| meeting is arranged
+94| meetings are arranged
+95|, the list is done
+96|The list is done
+97|Good morning, your next coffee is on us
+98|Good morning, 
+99|one more coffee
+100| more coffees
+101| until your free coffee
+102|The next coffee is on us
+103|
+104|Redeem free coffee
+105|Coffee paid, add stamp
+106| week
+107| weeks
+108| was away for 
+109|
+110| trains every week
+111|Nothing to do here.
+112|Tuesday at 6 pm
+113|Wednesday at 7 am
+114|Saturday at 10 am
+115|Always used to come 
+116|on Tuesdays at 6 pm
+117|on Wednesdays at 7 am
+118|on Saturdays at 10 am
+119|Hi 
+120|, your place on 
+121| is still free this week. Shall I keep it for you?
+122|Oh yes, please. I just let it slide.
+123|Gladly, I was ill. Count me in.
+124|Would an hour later work too?
+125|Sure, I've moved you. See you then.
+126|You're booked in. We look forward to seeing you.
+127| personal invitations are on their way
+128|Each one names the class the member used to attend.
+129| of 
+130| are coming back this week
+131|Example calculation. Your team looks after the others personally.
+132|Still empty. Choose a scene and the AI writes the text for it.
+133|Nothing yet
+134| musicians, 3 hours
+135|Sound system for 
+136| guests
+137|Lighting and setup
+138|Stage 
+139| metres, 
+140| sound channels, 
+141|high-voltage power
+142|two normal sockets
+143|Music on
+144|Music off
+145|Sun
+146|Mon
+147|Tue
+148|Wed
+149|Thu
+150|Fri
+151|Sat
+156|One moment please
+164|with an old roof
+165|No renovation known
+166|Built before
+168|with old heating
+169|Probably oil heating
+171|with a south side and no solar
+172|Roof faces south
+173|No panels in the aerial photo
+175|with old windows
+176|Windows probably original
+197|\u00a0million\u00a0€
+198|houses 
+199|Job worth around 
+200|One postcard is
+201| postcards are
+202| ready to print, each with a text about the house

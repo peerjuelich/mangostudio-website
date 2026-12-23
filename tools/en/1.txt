@@ -1,0 +1,793 @@
+0|AI agency for software, websites and new customers
+1|Mango Studio is the AI agency that brings you customers and takes work off your hands: visibility in Google and ChatGPT, websites, automation and custom software.
+2|Skip to content
+3|Mango Studio, go to homepage
+4|Main menu
+5|Services
+6|Industries
+8|Client results
+10|About us
+11|Open menu
+12|New customers
+13|Lead radars
+14|Find jobs before anyone else does
+15|Visibility in Google and AI
+16|Recommended in Google and ChatGPT
+18|Websites that bring enquiries
+19|Google Ads and marketing
+20|Ads, videos and newsletters
+21|Less manual work
+22|AI receptionist
+23|The phone assistant that books appointments
+24|Custom software
+25|Your whole business in one program
+26|Custom CRM
+27|Customers and enquiries in one place
+28|Automation
+29|Receipts, quotes and data run on their own
+30|AI in your company
+31|AI consulting and training
+32|Where AI pays off for you
+33|AI security
+34|Protection from attacks with and on AI
+35|All services
+36|Your industry
+37|Real estate agents
+38|More owners, lower portal costs
+39|Doctors and practices
+40|Appointments and enquiries without phone queues
+41|Trades and workshops
+42|Jobs instead of paperwork
+43|Tax advisers and law firms
+44|Clients, documents, deadlines
+45|Restaurants and hotels
+46|Reservations and guests
+47|Fitness and studios
+48|Trial sessions and members
+49|Online shops and brands
+50|More orders in your own shop
+51|Logistics and B2B
+52|Enquiries, quotes, orders
+53|Insurance and finance
+54|Consultations and trust
+55|Bands, artists and events
+56|Bookings and enquiries
+57|All industries
+58|Topics
+59|Websites and advertising
+60|Enquiries, ads and costs
+61|Software and automation
+62|Your own software, CRM and workflows
+63|AI and security
+64|Protection when attackers use AI
+65|Answers for your industry
+66|Overview
+67|All articles
+68|All insights on one page
+69|Frequently asked questions
+70|Prices, process and technology
+71|Glossary
+72|Terms, simply explained
+73|How to protect yourself when attackers use AI
+74|Who does ChatGPT recommend instead of you?
+75|Check for free
+78|Book a call
+79|Close menu
+80|All 10 industries
+81|Free templates
+82|Prefer to write?
+83|WhatsApp to +49 1578 3923929
+93|We make you visible in Google and ChatGPT and build the website that turns visitors into customers.
+94|We build assistants that answer enquiries, book appointments and write quotes, even after closing time.
+95|We build software that fits your business exactly, from the first call to the paid invoice.
+96|We check your systems and protect your company from attacks with and on AI.
+97|See our clients
+98|Visibility
+99|Our clients
+101|Juan Valdez New Zealand
+111|How we help you
+112|Mango Studio is an agency for small and medium-sized businesses. We make sure new customers find you, and we take over the work your team repeats every day.
+113|New customers find you
+114|People who ask Google or ChatGPT for what you offer read your name and land on a website that convinces them.
+115|Your team has time again
+116|Calls, appointments, quotes and receipts run on their own, even after closing time. Your people look after the person in front of them.
+117|One program for everything
+118|Instead of spreadsheets, notes and five subscriptions, you get software that fits your business exactly and belongs to you.
+119|Built for clients
+120|Homepage of Fischer & Geserich, built by Mango Studio
+122|Fischer & Geserich now shows up on Google almost 24 times as often as in October.
+123|New website
+124|30 area pages
+125|Office cockpit
+126|Read the story
+127|Online shop of Juan Valdez New Zealand, built by Mango Studio
+128|Juan Valdez, New Zealand
+129|Juan Valdez sells in New Zealand with a new online shop and a coffee subscription.
+130|New online shop
+131|Coffee subscription
+132|Guides for Google
+133|Finance dashboard of Michaelshof Sammatz with income, expenses, payments, contracts and budgets, shown with example figures
+134|Overview
+135|Payments
+136|Invoices
+137|Contracts
+138|Departments
+139|Reports
+141|Finance team
+142|All departments
+143|Search payment, contract or supplier
+144|December 2026
+145|Export report
+146|Income
+147|+ 6.1% on last month
+148|Expenses
+149|+ 4.3% on last month
+150|Open invoices
+151|3 waiting for review
+152|Active contracts
+153|1 deadline in 12 days
+154|Income and expenses
+157|Mar
+167|Budget per department
+168|Farm
+169|of €56,000
+170|Farm shop
+171|of €38,000
+172|Café
+173|of €29,000
+174|Guests
+175|of €24,000
+176|Library
+177|of €13,500
+178|Next payments
+179|View all
+180|Recipient
+181|Document
+182|Due
+183|Amount
+185|Electricity, farm shop and café
+186|Instalment
+188|paid
+189|Spring seeds
+190|Invoice 2217
+192|approved
+193|Library printing
+194|Invoice 0914
+196|to review
+197|Heating maintenance
+198|Invoice 3308
+200|Contracts with a deadline
+201|Tractor lease
+202|renews in 12 days
+203|can be cancelled
+204|Building insurance
+205|runs until 31 March
+206|reviewed
+207|Café till system
+208|runs until 30 June
+209|Michaelshof Sammatz, Wendland, Lower Saxony
+210|At Michaelshof Sammatz, every contract and every payment is on one screen.
+211|Finance dashboard
+212|AI translator for books
+213|Till for the farm shop
+214|PR dashboard
+215|Shown with example figures
+216|See all clients
+217|Software you can try right here
+218|Ten examples of what we build for businesses, all with made-up data. Your version gets your workflows, your prices and your logo.
+219|Industry
+220|Real estate
+221|Trades
+222|Job radar
+223|Practice
+224|Law firm
+225|Logistics
+226|Hospitality
+227|Online shop
+229|Insurance
+230|Show empty flats fully furnished
+231|For real estate agencies: one phone photo is enough. The AI furnishes the room and writes the listing. Buyers see at once what it feels like to live there.
+232|How to try it:
+233|Drag the slider across the photo, then create the listing.
+234|Empty period room with stucco and parquet
+235|The same room, digitally furnished with sofa, rug and painting
+236|The same room, digitally furnished with dining table and paper lamp
+237|Switch between the empty and the furnished room
+238|Create listing
+239|Close listing
+240|Your agency
+241|Period flat with stucco and evening sun
+242|rooms
+243|living space
+244|built
+245|7 registered buyers
+246|are looking for exactly this. The viewing invitations are ready.
+247|Phone photo
+248|Digitally furnished
+249|Interior style
+250|Warm and calm
+251|Bright and Nordic
+252|Virtual home staging: process and price
+253|A voice note becomes a finished quote
+254|For trade businesses: after the visit, you say briefly what needs doing. The program turns it into a quote with your prices, and the customer signs on screen.
+255|Change a number in the note or a price and the quote recalculates.
+256|Note from the visit
+257|Job
+258|Bathroom renovation
+259|Heat pump
+260|Solar with wallbox
+261|Change a number and the quote recalculates.
+262|To clarify before sending
+263|Version
+267|Your company
+268|Quote
+269|Net
+270|19% VAT
+271|Total
+272|Signature field
+273|Your customer signs here
+274|Order confirmed
+275|Date proposed
+276|Material ordered
+277|Invoice prepared
+278|Quote assistant: process and price
+279|See which houses will need work soon
+280|For roofers, heating engineers and solar companies: a map of your region shows buildings where something will need doing soon, estimates the value of the job and prepares the letter to the owners.
+281|Choose a trade and click a glowing house. The town is an example.
+282|Model of a town in which matching houses light up
+283|Example town with buildings from every period
+284|Trade
+285|Roof
+286|Heating
+288|Windows
+289|Built before
+290|houses with an old roof
+291|€3.9 million
+292|possible order value in this example town
+293|Show the biggest job
+294|Write to all
+295|Back to the town
+296|To the owners
+297|Write postcard
+298|Job radar: process and price
+299|Fill cancelled appointments right away
+300|For medical practices: when someone cancels, the program writes to the matching patients on the waiting list. Whoever says yes first gets the slot, and nobody at reception had to phone.
+301|Click an appointment in the calendar and cancel it.
+302|Room 1
+303|Room 2
+304|Hygiene
+340|Waiting list
+342|in pain since yesterday
+344|has waited three weeks for the crown
+346|works next door
+348|needs a long appointment
+350|mornings only
+351|Free gaps today
+352|Waiting list that fills itself: process and price
+353|Get contracts on your desk already reviewed
+354|For law firms and legal departments: the AI compares every contract with your standards, marks deviations and suggests better wording. The decision stays with you.
+355|Click a marked passage and accept the suggestion.
+356|Maintenance contract.docx
+357|6 clauses, reviewed in 38 seconds
+358|3 deviations
+359|Maintenance contract
+360|§ 1 Services
+361|The contractor takes on the ongoing maintenance of the system at the client's site.
+362|§ 2 Term
+363|The contract renews for three years at a time unless terminated twelve months before it expires.
+364|The contract renews for an indefinite period and can be terminated with three months' notice.
+365|§ 3 Fees
+366|The contractor may adjust the fees every year at its own discretion.
+367|The fees may be adjusted once a year, by no more than the rise in the consumer price index.
+368|§ 4 Access
+369|The client grants access to the system during normal business hours and names a contact on site.
+370|§ 5 Liability
+371|Liability for business interruption is excluded.
+372|For business interruption, the contractor is liable per incident up to the amount of one year's fees.
+373|§ 6 Final provisions
+374|Changes and additions to this contract must be made in text form.
+375|Three passages deviate from your standards
+376|Position
+377|For your client
+378|Balanced
+379|Your client is locked in for three years
+380|Your standard allows a notice period of three months at most.
+381|Accept suggestion
+382|The price may rise every year without a limit
+383|Your last contracts always had a cap at this point.
+384|If the system fails, your client carries the loss
+385|This clause is missing from your template. The suggestion comes from a similar case.
+386|The letter to the other side is ready
+387|Dear Sir or Madam, our client agrees to the contract in principle. For sections 2, 3 and 5 we ask for the attached changes and for your reply by
+388|The deadline is already in your calendar.
+389|View again
+390|AI contract review: process and price
+391|Find free loading space without phoning around
+392|For freight companies: the AI calls all your partners at once, asks for free vehicles, negotiates the price and puts the best offer in front of you for approval.
+393|Choose a route, set your maximum price and read the conversations.
+394|Dispatch
+395|Load 4471, twelve pallets, today 2 pm
+396|0 of 9 partners reached
+397|Route
+398|Hamburg to Munich
+399|Bielefeld to Vienna
+400|Cologne to Berlin
+401|Your maximum price
+402|Maximum price
+403|Best offer
+404|Book driver
+406|Vehicle
+407|Distance
+408|Conversation
+409|Price
+412|Curtainsider
+416|Refrigerated truck
+423|Box truck 12 t
+430|Box truck 18 t
+437|Mega trailer
+442|AI dispatch: process and price
+443|Take every reservation on a Saturday night
+444|For restaurants and hotels: the AI answers the phone, knows your menu and your free tables, and enters the reservation while your team stays with the guests.
+445|Let one of the three guests call and watch the reservation book.
+446|Reservations
+447|Saturday, 16 January
+448|10 tables
+450|2 seats
+452|2 people
+457|4 seats
+459|4 people
+472|Table for four at 8 pm
+473|Twelve people, a birthday
+474|Is there gluten-free pasta?
+475|Three calls waiting
+476|AI phone for restaurants: process and price
+477|Product pictures from a single phone photo
+478|For shops and brands: one photo becomes pictures for the product page, story and ad, plus a text with the words your customers search for.
+479|Switch the scene and the format.
+480|Simple phone photo of a vase
+481|Vase, living room scene
+482|Vase, summer evening scene
+483|Vase, campaign scene
+484|Your shop
+485|One photo, every scene
+486|Your phone photo
+487|Living room
+488|Summer evening
+489|Campaign
+491|Shop
+492|Story
+493|Ad
+494|Text for the product page
+495|What customers search for
+496|Product photos and texts: process and price
+497|Win members back before they cancel
+498|For fitness and pilates studios: the program notices who has stopped coming and sends a personal invitation to the class the member used to attend.
+499|Click a member or invite all of them at once.
+500|Members
+501|of 120 no longer come regularly
+502|a year in fees at risk
+503|Show who has been away longer than
+504|3 weeks
+505|Invite everyone personally
+507|Class
+508|Last visit
+510|Reformer, Tuesday 6 pm
+514|Mat, Saturday 10 am
+519|Reformer, Wednesday 7 am
+578|Choose a member
+579|Next member
+580|Win members back: process and price
+581|Be the first to contact new companies
+582|For insurance and financial advisers: every morning your list shows which businesses in your region have just been founded, will open soon or are hiring, and what they need now.
+583|Choose a business and record the result of your call.
+584|new businesses this morning
+586|All
+587|Opening soon
+588|Newly founded
+589|Hiring
+590|Sommerfeld Bakery
+591|Bakery with café, Essen
+592|Opens in 9 days
+594|Freight company, Duisburg
+595|In the commercial register for 3 days
+596|Dr Albers Practice
+597|Dental practice, Mülheim
+598|Looking for 3 employees
+599|Holtkamp Carpentry
+600|Timber construction, Oberhausen
+601|Looking for 5 employees
+604|Opens in 21 days
+605|Marten Electrical
+606|Electrical company, Essen
+607|In the commercial register for 6 days
+608|What this business needs now
+609|Meeting arranged
+610|Not reached
+611|The next businesses will be here tomorrow morning.
+612|Once more
+613|Possible today
+614|Agreed
+615|Business radar: process and price
+616|When customers ask ChatGPT, you should be the answer
+617|ChatGPT recommends what it can find enough about. Switch on what we build for you and read how the answer changes.
+618|A website with clear answers
+619|Services, process and prices, written so that an AI can quote them.
+620|More reviews from your customers
+621|After every job, the request goes out automatically and politely.
+622|The same details everywhere
+623|Google profile, maps and industry directories all match.
+624|Others write about you
+625|We get you into the articles and lists that ChatGPT reads.
+626|Who can you recommend near me?
+627|What does ChatGPT say about you today?
+628|We check it personally and send you the answer within 24 hours, free of charge.
+629|your-company.com
+630|What does ChatGPT say about your company?
+631|Enter your website. We ask ChatGPT and Google what your customers ask, and within 24 hours we tell you whether you are named, who is there instead and what to change first.
+632|Your website
+633|Get my free check
+634|Free and checked personally. The result comes by WhatsApp.
+635|What our clients say
+636|4.9 out of 5 stars on Google
+637|“In just two weeks he implemented and drove forward topics that would probably have taken us much longer internally.”
+639|Managing Director, Fischer & Geserich Real Estate
+640|See the project
+641|“The team worked in a structured, transparent way and at eye level, without jargon but with concrete recommendations we could implement directly.”
+643|Owner, Immobilien Klose
+644|“For every point there was a clear explanation of why it matters, and concrete steps to implement it, sorted by priority. We knew right away where to start.”
+646|AI projects, Michaelshof Sammatz
+647|“Peer and his team built my entire campaign website from scratch. Two weeks after the launch I noticed the difference myself.”
+649|Campaign website, Samtgemeinde Elbtalaue
+650|Client voices
+651|“Many helpful insights that moved our brand forward and brought us a bigger market share in our region.”
+653|Google review
+654|“We were especially impressed by the depth of the analysis: structured, easy to follow and with clear starting points for further improvement.”
+656|Client, SEO and GEO audit
+657|“His feedback was clear and insightful. I now understand much better what I need to tackle and what to focus on next.”
+659|The Moto Mind, Google review
+660|“Thank you for the detailed review of my website and for improving its visibility!”
+662|Google review
+663|How easily we get started
+664|We talk for 30 minutes
+665|You tell us what costs you time or customers. The call is free.
+666|You get a fixed price
+667|With a plan and a date. The price stands, even if we need longer.
+668|We build, you try it out
+669|You see a first version early. What we build belongs to you.
+670|Free check
+671|Visibility analysis
+672|from €990
+674|from €490 a month
+675|Implementation
+676|from €1,900
+677|from €3,500
+678|See all prices
+679|What does it cost to work with you?
+680|That depends on what we build for you. You get a fixed price before we start, and that price stands. Starting prices for our most common services are on our prices page.
+681|Can't I do this myself with ChatGPT?
+682|Part of it, yes. ChatGPT writes texts and code for you, but it doesn't tell you which of your problems is costing you customers right now and what has to be built first. We find that out with you, build it and make sure it works every day.
+683|How quickly is something ready?
+684|An AI receptionist or an automation is often running after a few weeks. We plan larger software in stages so that you can use something early. You know the schedule before we start.
+685|Do I own the software you build?
+686|Yes. What we build for you belongs to you. You get access to all systems and can decide at any time who continues working on it.
+687|Agencies have let me down before. What is different with you?
+688|You pay for a result, not for hours. You know the price before we start, and if the result needs more work, we keep working without charging extra. You also talk to the people who build your project.
+689|Peer Jülich, co-founder of Mango Studio, at work
+691|Co-founder of Mango Studio
+692|Talk to Peer
+693|Tell him about your business. After 30 minutes you know what is worth doing first and what it costs.
+694|Which day suits you?
+695|And what time?
+696|Company or website
+697|Phone or WhatsApp
+698|That didn't work. Please try again or write to us on WhatsApp.
+699|Request this time
+700|Rather by WhatsApp
+701|Peer confirms your appointment within 24 hours. Read our
+702|privacy notice
+703|Your request has arrived
+704|You asked for:
+705|. Peer will get back to you within 24 hours and confirm the appointment.
+707|The AI agency that brings you customers and takes work off your hands.
+710|Contact
+711|Write on WhatsApp: +49 1578 3923929
+714|Germany, Austria, Switzerland
+715|Popular searches
+716|GEO agency
+717|Local SEO
+718|Shopify agency
+719|AI training
+720|AI phone assistant for medical practices
+721|AI phone assistant for trades
+722|Websites for trades
+723|Websites for real estate agents
+724|SEO for real estate agents
+725|Marketing for dentists
+726|Law firm marketing
+727|Restaurant marketing
+728|Hotel marketing
+729|SEO for online shops
+730|Websites with onOffice integration
+731|AI visibility for real estate agents
+732|Google Ads for real estate agents
+733|AI agency for small businesses
+734|SEO for small businesses
+735|B2B lead generation
+736|GEO agency Switzerland
+737|Web design and SEO in your region
+742|Vienna
+744|Legal notice
+745|Terms
+746|Photo credits
+747|30 minutes with Peer
+748|By phone or video, free of charge
+749|Close
+750|Services: AI, software, websites and marketing
+751|Ten services from one team: lead radars, websites, visibility in Google and ChatGPT, AI receptionist, custom software, CRM, automation and consulting.
+752|Everything your company needs to grow.
+753|We advise, build and look after it. Software, AI, websites and advertising come from one team, so everything fits together.
+754|How
+755|we
+756|work
+757|You tell us what is slowing you down. We look at your workflows, your software and your numbers.
+758|Plan and fixed price
+759|You get a clear plan of what we build, by when and at what price.
+760|Build and introduce
+761|We build, test and train your team until everything works in daily life.
+762|Support and improve
+763|We stay, adapt and keep building as your company grows.
+764|Tell us about your business
+765|You tell us what costs you time or customers. After 30 minutes you know what pays off first, and then you get a fixed price.
+766|Write on WhatsApp
+767|Rather have a look first? We check for free what ChatGPT and Google say about your company and send you the result within 24 hours.
+768|Industries: AI, software and marketing for your company
+769|Mango Studio builds AI, software and marketing for agents, practices, trades, law firms, restaurants, studios, shops, logistics, advisers and artists.
+770|Which industry
+771|are you in?
+772|We build different solutions for every industry. Choose yours and see what we build for companies like yours.
+773|See the industry
+774|Is your industry missing?
+775|We build for every company that wants to grow. Tell us what you need.
+776|Prices: a fixed price before we start | Mango Studio
+777|Starting prices for our most common services. You get a fixed price before we start, and that price stands.
+778|You know the price
+779|before
+780|we start.
+781|Here are the starting prices for our most common services. Before we start you get a fixed price, and that price stands.
+782|Checked by us personally
+783|ChatGPT gets the questions your customers ask
+784|The answers word for word
+785|The competitors named instead of you
+786|Your result on a scale from 1 to 5
+787|from
+788|one-time
+789|All important customer questions in ChatGPT and Google
+790|Comparison with 3 competitors
+791|Review of website, Google profile and reviews
+792|List of changes with a fixed price
+793|Fully credited if you book the implementation within 30 days
+794|See the service
+795|We implement every change from the analysis
+796|Website, Google profile, reviews and listings
+797|1 month of support included
+798|Rather implement it yourself? Guidance for €490 one-time
+799|Ongoing support
+800|a month, can be cancelled monthly after 3 months
+801|We keep building every month
+802|New content and care of your Google profile and reviews
+803|Report and call every month
+804|One contact person
+805|New websites that bring enquiries. Rework of an existing website from €1,900.
+806|Ads, measured by enquiries. The ad budget comes on top and runs through your own Google account.
+807|AI phone assistant
+808|from €1,490
+809|One-time setup with your calls and your calendar. Operation and care from €149 a month, call minutes come on top.
+810|One task that runs on its own from then on, for example quotes, receipts or enquiries. One-time.
+811|Fixed price before we start
+812|Your team practises live by video with tasks from your business. The price depends on group and scope.
+813|Custom software and CRM
+814|The price depends on what we build for you. You know it before we start.
+815|What you get for your money
+816|Traditional agency
+817|Doing it yourself
+818|Who you talk to
+819|The people who build it
+820|An account manager
+821|Nobody
+822|Open, fixed before we start
+823|Often only on request
+824|Your own hours
+825|Website, software and advertising
+826|From one team
+827|Usually one area
+828|Many tools
+829|Google and ChatGPT
+830|Both together
+831|Usually Google
+832|If you learn it
+833|If more work is needed
+834|We keep working, at the same price
+835|Often charged extra
+836|Another weekend
+837|If you stop
+838|Everything belongs to you
+839|Often tied to the agency
+840|Questions about prices
+841|Why does it say “from” everywhere?
+842|Because the scope depends on your company, for example on the number of locations or pages. You get a fixed price before we start, and that price stands.
+843|Is VAT added?
+844|No. As a small business under § 19 UStG we do not charge VAT.
+845|What if more work is needed?
+846|If the result needs more work, we keep working without charging extra.
+847|Do I own what you build?
+848|Yes. What we build for you belongs to you. You get access to all systems.
+849|About Mango Studio: AI, software and marketing
+850|Mango Studio was founded by Peer Jülich and Jesús Agamez. We build AI software, automations, CRM systems, websites and marketing for companies.
+851|Wheat field in evening light
+852|Mango Studio started on a farm
+853|More than 300 people work at Michaelshof Sammatz in the Wendland region. Jesús ran the marketing there and Peer built the technology. We saw how much easier a business runs when the two fit together.
+854|What we built there
+855|Today we do this for businesses in seven countries
+856|Mango Studio is an agency for AI, software, websites and marketing. We work for real estate agencies, trades, studios, online shops and many others, from Germany to New Zealand.
+857|Clients rate us 4.9 out of 5 stars on Google.
+858|You can talk to us in German, English or Spanish.
+859|We use the radars, CRM and assistants we sell every day ourselves.
+860|Co-founder for technology, software and AI
+861|Peer is responsible for technology at Mango Studio. He builds the software, automations and websites our clients use every day, and checks every system for security before it goes live.
+862|Speaks German and English.
+863|See profile
+865|Co-founder for strategy, marketing and brand
+866|Jesús is responsible for strategy and marketing at Mango Studio. He decides with clients what gets built so that it brings revenue, and makes sure brand and content convince.
+867|Speaks Spanish and English.
+868|What you can rely on
+869|Results instead of hours
+870|You know the price before we start. If the result needs more work, we keep working without charging extra.
+871|We only build what helps you
+872|If a simpler or cheaper solution is enough, we tell you, even if it makes our invoice smaller.
+873|Security from day one
+874|Every system goes through a security check before launch. Your data stays your data.
+875|We use what we build
+876|Our radars, our CRM and our AI assistants run every day in our own company.
+877|Andreas Klose, Owner, Immobilien Klose
+878|At home in the Wendland, working for clients worldwide
+879|We are based in Neu Darchau in Lower Saxony. We work with clients on site and by video, in German, English and Spanish.
+881|Let's get to
+882|know each other
+883|Contact: book a call with Peer | Mango Studio
+884|30 minutes with a founder: book a call or write to us on WhatsApp or by email.
+885|Tell us what you want to
+886|build
+887|with us.
+888|Book 30 minutes with a founder or write to us. Then you decide.
+889|The fastest way for a short question.
+890|Write a message
+891|Email
+892|For anything that needs a little more space.
+893|Phone
+894|If you would rather talk than write.
+895|How quickly do you reply?
+896|Within 24 hours.
+897|Do you speak German?
+898|Yes. We speak German, English and Spanish. Your contact is Peer Jülich.
+899|What does the first call cost?
+900|Nothing. In 30 minutes we work out what helps you most. Then you decide.
+901|Free AI check: who does ChatGPT recommend instead of you?
+902|See whether ChatGPT names your company and who it recommends instead. Free, checked by us personally, result within 24 hours.
+903|Who does ChatGPT recommend instead of
+904|you?
+905|This is no automatic test that is finished after a minute. We ask ChatGPT what your customers ask, read the answers ourselves and send you your personal assessment by WhatsApp within 24 hours.
+907|WhatsApp, where we send your result
+908|How we process your data is explained in our
+909|privacy policy
+910|Thank you, your details have arrived. Your result comes by WhatsApp within 24 hours.
+911|Unfortunately that didn't work. Please try again or write to
+912|Example of a result: 2 out of 5. ChatGPT knows the company but recommends three competitors.
+913|Example Roofing, Lüneburg
+914|out of 5
+915|ChatGPT knows you but recommends others.
+916|Your customers' question
+917|Which roofer in Lüneburg is good?
+918|ChatGPT's answer
+919|In Lüneburg I can recommend these three companies:
+920|Competitor
+921|Why these three
+922|All three have their own page for roof renovation in Lüneburg and clearly more Google reviews than you.
+923|Your first step
+924|A page for your most important service that explains process and prices.
+925|This is what your result looks like. Example with made-up data.
+926|the check
+927|works
+928|You enter your website
+929|And your WhatsApp number, so that we can send you the result.
+930|We ask ChatGPT
+931|Two typical questions from your customers and one question about your company.
+932|We look at your result ourselves
+933|We check why others are named and what you are missing. Within 24 hours you have the assessment on WhatsApp.
+934|Questions about the check
+935|Why don't I get the result right away?
+936|Because we do research for you. An automatic test gives you a number. We read ChatGPT's answers, compare you with the companies it names and tell you what to change first. That takes up to 24 hours and costs you nothing.
+937|Why is the check free?
+938|Because you should first see where you stand. Many business owners then make changes themselves, some have us build. Both are fine with us, and we won't call you if you don't want us to.
+939|What happens after the check?
+940|You get your result by WhatsApp. If you have questions, simply reply there or book 30 minutes with Peer. We don't call unasked.
+941|What data do you need?
+942|Only your website and your WhatsApp number. We send you the result by WhatsApp.
+943|Can you guarantee that ChatGPT recommends me?
+944|No. ChatGPT decides for itself which companies it names. We build what such answers are based on and show you what is moving.
+945|Client results: what we have built | Mango Studio
+946|Six clients in detail: who they are, what they needed and what we built for them.
+947|What we have built for our clients.
+948|Six clients in detail: who they are, what they needed and what works differently today.
+949|Client stories
+951|Immobilien Klose now has its own pages for medical practices in Bielefeld.
+952|Calla REF, Vienna
+953|Calla REF makes its pilates app findable in three languages.
+955|HanseHerz Immobilien finally appears online under its own name.
+956|What clients say about us
+957|4.9 out of 5 stars
+958|on Google
+959|We have also built for these clients
+960|A video system that delivers content every week
+961|Pages for every gift occasion and a letter subscription
+962|Campaign website for a mayoral election
+964|Website for New Habits, New Hope by Yasmín Goetz
+965|Restart of the Google Ads campaigns for an express courier in B2B transport
+966|New texts and Google profile for a real estate agency in Hamburg's Elbe suburbs
+967|Visibility for a live band in the Vienna area
+968|What should we build for you?
+969|AI examples for companies: 13 demos to try
+970|Thirteen AI programs for trades, agents, practices, law firms, restaurants and more that you can use in your browser. With process, price and answers.
+971|AI examples you operate yourself
+972|Thirteen programs for small and medium-sized businesses. You see what is possible today, what it costs and how it would work for you.
+973|Which houses in your town will need you next?
+974|The job radar finds them before anyone else calls. Choose your trade and tap a glowing house.
+975|Twelve more AI demos by task
+976|Task
+977|Less office work
+978|Regular customers
+979|Demo quote assistant
+980|Quote assistant
+981|The assistant finds the items in your price list, calculates quantities and tax and turns them into three versions. You check, the customer signs.
+982|Demo roof from the aerial photo
+983|Roof from the aerial photo
+984|Area, edges and pitch come from the aerial photo, the prices from you. Within seconds the owner sees what to expect.
+985|Demo virtual home staging
+986|Virtual home staging
+987|Buyers decide with their eyes. You upload a photo, choose a style, and the listing shows what living here feels like.
+988|Demo AI dispatch
+989|AI dispatch
+990|Your AI dispatch phones all partners at once, stays below your maximum price and puts the best offer in front of you for approval.
+991|Demo AI contract review
+992|Law firms
+993|AI contract review
+994|The AI compares every clause with your firm's standards and writes the counter-proposal. Your lawyer makes the decision.
+995|Demo AI phone for restaurants
+996|AI phone for restaurants
+997|Your team stays with the guests. The AI knows the menu and the room, takes reservations, answers questions and joins the right tables for a party of twelve.
+998|Demo waiting list that fills itself
+999|Practices
+1000|Waiting list that fills itself
+1001|The AI writes to the waiting list, checks who fits the length of the appointment and enters them. Nobody at reception picked up the phone.
+1002|Demo business radar
+1003|Insurance and sales
+1004|Business radar
+1005|New companies, upcoming openings and businesses that are hiring: sorted by opportunity, with what they need now and the first sentence for the call.
+1006|Demo digital loyalty card
+1007|Cafés and shops
+1008|Digital loyalty card
+1009|No cardboard and no app. The card sits next to the bank card on the phone and can appear on the lock screen when the customer is nearby.
+1010|Demo win members back
+1011|Win members back
+1012|Anyone away for three weeks is about to leave. The program notices, writes a message that suits the member and books the place in the class as well.
+1013|Demo product photos and texts
+1014|Online shops
+1015|Product photos and texts
+1016|Breakfast table, studio or mountain: the AI sets the scene for your product, brings it into the right format and writes the text customers and ChatGPT understand.
+1017|Demo band configurator
+1018|Bands and events
+1019|Band configurator
+1020|Drums, bass, saxophone: every click changes the music, the stage plan and the price. At the end there is a quote and no email with five questions.
+1021|Is your idea missing?
+1022|Then it is number fourteen. Tell us which work repeats every day in your business, and in the call we show you what a program for it would look like. If it is possible, we build it.
+76|Prices
+88|Customers

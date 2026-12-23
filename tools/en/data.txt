@@ -1,0 +1,112 @@
+0|Bathroom renovation in a period building
+1|Bathroom 
+2|, remove tub, walk-in shower, new toilet and washbasin, wall tiles 
+3|, period building, 
+4| no lift
+5|Demolition
+6|Remove old tub, tiles and pipes
+7|flat rate
+8|Carry rubble down and dispose of it
+9|floors
+10|Plumbing
+11|Walk-in shower with drain and glass wall
+12|pc
+13|Toilet with concealed cistern
+14|Washbasin with tap
+15|Tiles
+16|Supply and lay wall tiles
+17|Floor tiles with sealing
+18|Heating
+19|Electric underfloor heating
+20|Tiles supplied by us or by the customer?
+21|Can the riser be shut off in the basement?
+22|Heating replacement from gas to heat pump
+23|Detached house 
+24|, gas boiler 20 years old, customer wants heat pump, 
+25|radiators
+26| stay, tank 
+27| new
+28|Air-to-water heat pump, sized by floor area
+29|Install outdoor unit, foundation and pipes
+30|Tank
+31|Hot water tank with connection
+32|Buffer tank
+33|Replace valves and balance the system
+34|Remove gas boiler and flue
+35|Electrics
+36|Connection in the meter cabinet
+37|Contract includes the funding condition?
+38|Space and noise distance to the neighbour checked?
+39|Solar system with battery and wallbox
+40|South-facing roof, space for 
+41|panels
+42|, battery 
+43|, wallbox in the garage, cable 
+44|Solar panels with mounting
+45|Scaffolding
+46|Technology
+47|Inverter with monitoring
+48|Battery storage
+49|Charging
+50|Wallbox 11 kW
+51|Lay supply cable
+52|Registration
+53|Grid operator and commissioning
+54|Roof structure confirmed?
+55|Space left in the meter cabinet?
+56|The contract renews for one year at a time unless terminated three months before it expires.
+57|The fees may be adjusted once a year, by no more than five percent and with three months' notice.
+58|For business interruption, the contractor is liable if caused by gross negligence, up to the amount of one year's fees.
+60|Ms Albers
+61|Good evening, this is the AI assistant of {f}. What can I do for you?
+62|Do you still have a table for four at 8 pm today?
+63|Yes, a quiet table for four becomes free at 8 pm. What name shall I use?
+65|You're booked in, Ms Albers. The confirmation will come by text message.
+66|Table for 4 reserved
+68|Mr Kaya
+69|There are twelve of us and we're celebrating a birthday today. Is anything possible at half past seven?
+70|Yes, I'll put three tables together by the window. What name shall I use?
+71|Kaya. And a cake would be great.
+72|Both are noted, Mr Kaya, and the kitchen knows. See you at half past seven!
+73|Party of 12, cake noted
+75|Ms Weber
+76|My daughter can't have gluten. Do you have pasta for her?
+77|Yes, we cook three of our pasta dishes gluten-free as well, in a separate pot.
+78|Then two seats at 7 pm, please, under Weber.
+79|Booked, Ms Weber. The gluten note is there for the service team.
+80|Table for 2, note to the kitchen
+83|Three branches are enough
+84|Round stoneware vase, 25 centimetres tall. The blue-grey glaze runs a little differently on every piece.
+85|handmade blue stoneware vase
+87|For the long table in the garden
+88|Stoneware vase with a heavy base that stands firm even with a full bunch of wildflowers.
+89|vase for wildflowers garden table decor
+91|Each one is unique
+92|Turned by hand and fired twice, waterproof and dishwasher-safe.
+93|unique ceramic vase gift
+94|Bakery with café
+97|Contents
+98|Business liability
+99|Loss of earnings
+100|Good morning Ms Sommerfeld, in nine days your oven starts up. Is it insured if it fails on the first Saturday?
+101|Freight company
+104|Fleet
+105|Carrier's liability
+106|Company pension
+107|Hello Mr Kranz, congratulations on the new company. Who worked out the carrier's liability for your first truck?
+108|Dental practice
+111|Practice interruption
+112|Electronics
+113|Cyber
+114|Hello Dr Albers, you are hiring three people right now. What happens to their salaries if the practice is closed for two weeks?
+115|Timber construction
+117|Construction cover
+118|Machinery
+119|Accident cover for the team
+120|Hello Mr Holtkamp, with five new people on the roof your liability changes. When did someone last look at it?
+123|Equipment
+124|Hello Ms Vela, in three weeks the first group will be on your equipment. Do you know who is liable if someone gets hurt?
+125|Electrical company
+126|Tools in the van
+127|Health cover for the owner
+128|Hello Mr Marten, your tools stay in the van overnight. Are they insured there?
