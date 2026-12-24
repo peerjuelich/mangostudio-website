@@ -1,0 +1,55 @@
+---
+// The five pictures of the story: website, call, program, document, review. Everything is drawn in HTML so that it stays sharp and readable.
+import Phone from './Phone.astro';
+const { w, s } = Astro.props;
+const f = w.f;
+const say = w.call.say[1][1].split(/(?<=[.?]) /), quote = say.slice(say.at(-1).length < 16 ? -2 : -1).join(' ');
+const wave = [22, 40, 64, 48, 80, 96, 58, 36, 70, 88, 52, 30, 46, 76, 60, 34, 84, 66, 42, 26, 54, 90, 72, 44, 28, 62, 78, 50, 32, 24];
+const Star = 'M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z';
+const keys = [['Stumm', 'M12 4a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3zM6 11.500a6 6 0 0 0 12 0M12 17.500V21M4 3l16 18'], ['Ziffern', 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01'], ['Lautsprecher', 'M4 9.500v5h3.500L12 19V5L7.500 9.500zM15.500 9a4.500 4.500 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11']];
+---
+{s === 0 && <>
+  <div class="win"><p class="win-b"><i></i><i></i><i></i><span><svg viewBox="0 0 16 16"><path d="M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z" /></svg>{w.site.url}</span></p>
+    <div class="web"><img src={`/m/${w.site.img}.webp`} style={`object-position:${w.site.at}`} alt="" loading="lazy" width="1536" height="1024" />
+      <p class="web-n"><b data-firm>{f}</b><span>{w.site.nav.map((x) => <i>{x}</i>)}</span><u>Anrufen</u></p>
+      <div class="web-h"><h4>{w.site.h}</h4><p>{w.site.p}</p><p class="web-f"><span>{w.site.f}</span><u>{w.site.b}</u></p></div></div>
+    <div class="web-t">{w.site.foot.map(([a, b]) => <p><b>{a}</b>{b}</p>)}</div></div>
+  <Phone c="is-web"><img src={`/m/${w.site.img}.webp`} style={`object-position:${w.site.at}`} alt="" loading="lazy" width="1536" height="1024" />
+    <div class="mob"><p class="mob-n"><b data-firm>{f}</b><i></i></p><h4>{w.site.h}</h4><p class="mob-f">{w.site.f}</p><u>{w.site.b}</u><p class="mob-s"><b>4,9</b><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d={Star} transform={`translate(${x} 0)`} />)}</svg></p></div></Phone>
+</>}
+{s === 1 && <>
+  <Phone dark c="is-call"><div class="cal"><p class="cal-t">02:14</p><p class="cal-n" data-firm>{f}</p>
+    <p class="wav">{wave.slice(0, 22).map((h, i) => <i style={`--h:${h}%;--i:${i}`}></i>)}</p>
+    <p class="cal-c">„{quote}“</p>
+    <ul>{keys.map(([n, d]) => <li><i><svg viewBox="0 0 24 24"><path d={d} /></svg></i>{n}</li>)}</ul>
+    <p class="cal-x"><svg viewBox="0 0 24 24"><path d="M3 14.500c5-4.600 13-4.600 18 0l-2.200 2.600-4-1.300v-2.500a11 11 0 0 0-5.600 0v2.500l-4 1.300z" /></svg></p></div></Phone>
+  <div class="tra"><p class="mo">KI-Rezeption</p>{w.call.say.map(([a, t], n) => <p class={'tra-m is-' + a} style={`--d:${.2 + n * .5}s`}><b>{a === 'k' ? 'KI-Rezeption' : w.call.who}</b>{t}</p>)}
+    <div class="kal" style="--d:1.7s"><p><span>{w.call.day}</span><b>{w.call.n}</b></p><ul>{w.call.cal.map(([z, t, n]) => <li class:list={[n && 'is-new']}><span>{z}</span>{t}</li>)}</ul></div></div>
+</>}
+{s === 2 && <div class="win is-app"><p class="win-b"><i></i><i></i><i></i></p>
+  <div class="app"><div class="app-s"><p data-firm>{f}</p><ul><li>Heute</li>{w.file.mod.map((m, i) => <li class:list={[i === 0 && 'is-on']}>{m}{i === 0 && <span>12</span>}</li>)}<li>Termine</li><li>Aufgaben<span>3</span></li></ul><p class="app-u"><i>LB</i>Lena, Büro</p></div>
+    <div class="app-m"><div class="app-h"><i>{w.file.ini}</i><p><b>{w.file.n}</b>{w.file.r}</p><u>Nachricht</u><u class="is-d">Anrufen</u></div>
+      <ol>{w.file.st.map((x, i) => <li class:list={[i < w.file.at && 'is-ok', i === w.file.at && 'is-on']}>{x}</li>)}</ol>
+      <div class="app-g"><dl>{w.file.f.map(([a, b]) => <div><dt>{a}</dt><dd>{b === 'ChatGPT' ? <mark>{b}</mark> : b}</dd></div>)}</dl>
+        <div class="app-t"><div class="app-c"><p><b>Anruf, 19:47 Uhr</b><span>2:14</span></p><div class="app-w"><i><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg></i><p class="wav">{wave.map((h, i) => <i style={`--h:${h}%`} class:list={[i < 11 && 'is-p']}></i>)}</p></div><p>{w.file.sum}</p></div>
+          <ul>{w.file.ev.map(([z, t], n) => <li style={`--d:${.3 + n * .2}s`}><span>{z}</span>{t}</li>)}</ul></div></div></div></div></div>}
+{s === 3 && <>
+  {w.note.kind === 'expose' && <div class="dok is-ex"><div class="dok-2"><p class="mo">Grundriss</p>
+      <svg viewBox="0 0 300 250" class="grd"><path class="w" d="M10 10h280v170H178v60H10z" /><path class="i" d="M128 10v62M128 104v76M10 130h40M82 130h46M128 92h52M212 92h78M178 180v-30M210 10v52" /><path class="t" d="M50 130a32 32 0 0 1 32 32M128 72a32 32 0 0 1 32 32M180 92a32 32 0 0 0 32-32" /><text x="69" y="66">Wohnen</text><text x="69" y="82" class="s">31 m²</text><text x="69" y="190">Küche</text><text x="69" y="206" class="s">18 m²</text><text x="170" y="42">Bad</text><text x="250" y="46">Kind</text><text x="250" y="62" class="s">16 m²</text><text x="234" y="134">Schlafen</text><text x="234" y="150" class="s">22 m²</text></svg>
+      <img src="/m/demo-altbau-nord.webp" alt="" loading="lazy" width="1536" height="1024" /></div>
+    <div class="dok-1"><img src={`/m/${w.note.img}.webp`} alt="" loading="lazy" width="1536" height="1024" /><p class="mo">{w.note.sub}</p><h4>{w.note.t}</h4><p>{w.note.txt}</p><dl>{w.note.facts.map(([a, b]) => <div><dt>{b}</dt><dd>{a}</dd></div>)}</dl><p class="dok-f"><b data-firm>{f}</b>Exposé, Seite 1</p></div></div>}
+  {w.note.kind === 'angebot' && <div class="dok is-an"><div class="dok-1"><p class="dok-k"><b data-firm>{f}</b><span>Angebot 2027-031</span></p><h4>{w.note.t}</h4><p>Guten Tag, Familie Seidel, vielen Dank für das Gespräch heute Morgen. So machen wir Ihr Dach wieder dicht:</p>
+    <ol>{w.note.pos.map(([n, t, p]) => <li><span>{n}</span>{t}<b>{p}</b></li>)}</ol><p class="dok-s">{w.note.sum[0]}<b>{w.note.sum[1]}</b></p>
+    <div class="dok-u"><p><i class="aw">{w.note.sig}</i>Familie Seidel, am Bildschirm unterschrieben</p><span>Angenommen</span></div></div></div>}
+  {w.note.kind === 'warteliste' && <div class="win is-kal"><p class="win-b"><i></i><i></i><i></i></p><div class="tag"><p class="tag-h"><b>{w.note.t}</b>{w.note.sub}</p><ul>{w.note.day.map(([z, t, n]) => <li class:list={[n && 'is-new']}><span>{z}</span><p><b>{t}</b>{n ? 'Vor vier Minuten vergeben' : '30 Minuten'}</p></li>)}</ul></div></div>}
+  <Phone c={w.note.kind === 'warteliste' ? 'is-sms' : 'is-memo'} dark={w.note.kind !== 'warteliste'}>{w.note.kind === 'warteliste'
+    ? <><p class="sms-h"><i>V</i>Frau Vogt</p><div class="sms">{w.note.sms.map(([a, t], n) => <p class={'is-' + a} style={`--d:${.3 + n * .5}s`}>{t}</p>)}</div></>
+    : <div class="mem"><p class="mem-h">Neue Aufnahme</p><p class="wav">{wave.slice(0, 26).map((h, i) => <i style={`--h:${h}%;--i:${i}`}></i>)}</p><p class="mem-t">00:58</p><p class="mem-q">{w.note.say}</p><i class="mem-r"></i></div>}</Phone>
+  <p class="tos"><i><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg></i><span><b>Fertig</b>{w.note.b}</span></p>
+</>}
+{s === 4 && <>
+  <div class="gmb"><img src={`/m/${w.end.img}.webp`} alt="" loading="lazy" width="1400" height="933" /><div class="gmb-c"><h4 data-firm>{f}</h4><p class="gmb-r"><b>4,9</b><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d={Star} transform={`translate(${x} 0)`} />)}</svg><span>Google-Rezensionen</span></p><p>{w.end.cat}</p>
+    <ul>{[['Website', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 2.500 3.500 6 3.500 9s-.5 6.500-3.500 9c-3-2.500-3.500-6-3.500-9s.5-6.500 3.500-9z'], ['Route', 'M12 3l9 9-9 9-9-9zM9.500 14v-2.500h5M12.500 9l2.500 2.500-2.500 2.500'], ['Anrufen', 'M6 4h3.500l1.500 4.500-2 1.500a11 11 0 0 0 5 5l1.500-2 4.500 1.500V18a2 2 0 0 1-2.200 2A16 16 0 0 1 4 6.200 2 2 0 0 1 6 4z']].map(([n, d]) => <li><i><svg viewBox="0 0 24 24"><path d={d} /></svg></i>{n}</li>)}</ul></div></div>
+  <div class="rez"><p class="rez-h"><i>{w.end.ini}</i><span><b>{w.end.who}</b>vor einer Stunde</span></p><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d={Star} transform={`translate(${x} 0)`} />)}</svg><p class="rez-q">{w.end.q}</p><p class="rez-a"><b>Antwort vom Inhaber</b>{w.end.a}</p></div>
+  <p class="tos is-n"><i class="is-ms">Ms</i><span><b>Neue Anfrage über ChatGPT</b>{w.end.next}</span><em>jetzt</em></p>
+</>}

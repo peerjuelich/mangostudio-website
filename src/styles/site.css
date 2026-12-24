@@ -10,8 +10,8 @@ img { height: auto; }
   --graphite: #5F5D5A;
   --w: 1232px;
   --r: 6px;
-  --sans: "Geist Variable", "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono: "Geist Mono Variable", "Geist Mono", ui-monospace, monospace;
+  --sans: "Inter Tight", "Inter Tight Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", "JetBrains Mono", ui-monospace, monospace;
   --serif: "Instrument Serif", Georgia, serif;
 }
 *, *::before, *::after { box-sizing: border-box; }

@@ -64,7 +64,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="kd2" id="kunden" aria-labelledby="h-k">
     <div class="wx">
-      <h2 class="big" id="h-k">Bei diesen Betrieben läuft es schon.</h2>
+      <h2 class="big" id="h-k">Bei diesen Betrieben <i class="aw">läuft es schon.</i></h2>
       <div class="kd2-g">{shown.map((s) => (
         <article class={'is-' + s.slug.split('-')[0]}>
           <a class="kd2-v" href={`/ergebnisse/${s.slug}`} aria-label={`${s.client}: Geschichte lesen`}>{s.slug === 'michaelshof-sammatz' ? <Finanz /> : <><img src={`/m/${s.work.d}.webp`} alt={s.work.alt} loading="lazy" width="1280" height="800" />{s.work.p && <img class="is-p" src={`/m/${s.work.p}.webp`} alt="" loading="lazy" />}</>}</a>
@@ -79,7 +79,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="px" id="demos" aria-labelledby="h-tr" data-px>
     <div class="wx">
-      <div class="px-t"><h2 class="big" id="h-tr">Und wie sieht das in Ihrem Betrieb aus?</h2><p>Wählen Sie Ihre Branche und probieren Sie es aus. Die Daten sind erfunden, Ihre Version bekommt Ihre Abläufe, Ihre Preise und Ihr Logo.</p></div>
+      <div class="px-t"><h2 class="big" id="h-tr">Und wie sieht das <i class="aw">in Ihrem Betrieb aus?</i></h2><p>Wählen Sie Ihre Branche und probieren Sie es aus. Die Daten sind erfunden, Ihre Version bekommt Ihre Abläufe, Ihre Preise und Ihr Logo.</p></div>
       <div class="px-r"><div class="px-n" role="tablist" aria-label="Branche">{tabs.map(([k, l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}</div></div>
       <div class="px-b">{tabs.map(([k, , , h, p, tip], i) => { const d = demoPageBy[k]; return (
         <div role="tabpanel" id={`px-p-${k}`} aria-labelledby={`px-t-${k}`} hidden={i > 0}>
@@ -101,17 +101,17 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="pr2" id="so-arbeiten-wir" aria-labelledby="h-p">
     <div class="wx">
-      <div class="pr2-l"><h2 class="big" id="h-p">Was kostet das?</h2><p>Sie bekommen vor dem Start einen Festpreis. Er gilt, auch wenn wir länger brauchen.</p>
+      <div class="pr2-l"><h2 class="big" id="h-p">Sie wissen vorher, <i class="aw">was es kostet.</i></h2><p>Sie bekommen vor dem Start einen Festpreis. Er gilt, auch wenn wir länger brauchen.</p>
         <ol>{steps.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol></div>
       <div class="pr2-r"><ul>{prices.map(([n, p, u]) => <li><a href={u}><span>{n}</span><b>{p}</b></a></li>)}</ul><a class="tl-a" href="/preise">Alle Preise ansehen</a></div>
     </div>
   </section>
 
-  <Faq faq={faq} h="Was Sie uns sonst noch fragen würden" />
+  <Faq faq={faq} h="Was Sie uns &lt;em&gt;sonst noch fragen&lt;/em&gt; würden" />
 
   <section class="ziel glw" aria-labelledby="h-ct">
     <div class="wx">
-      <h2 class="big" id="h-ct">Seien Sie die <i class="aw">Antwort</i>.</h2>
+      <h2 class="big" id="h-ct">Seien Sie <i class="aw">die Antwort.</i></h2>
       <div class="ziel-g">
         <figure><img src="/m/peer-arbeit.webp" alt="Peer Jülich, Mitgründer von Mango Studio, bei der Arbeit" loading="lazy" width="1224" height="1633" /><figcaption><b>Peer Jülich</b>Mitgründer von Mango Studio</figcaption></figure>
         <div class="tm"><p class="ziel-p">Sprechen Sie 30 Minuten mit Peer. Danach wissen Sie, was sich bei Ihnen zuerst lohnt und was es kostet.</p><Book bare /></div>

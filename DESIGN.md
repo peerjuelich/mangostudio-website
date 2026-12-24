@@ -88,6 +88,16 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - Never write how many Google reviews we have, only "4,9 von 5 auf Google".
 
 
+## Fourth pass, 24 December 2026: the look of our current documents (valid now, replaces the third pass)
+- Source: the latest offers, analyses and call decks, not the Brand Book. White or Paper pages, Ink type, very little Rust and Ember.
+- Colours: Ink #121212, White, Paper #F5F3EF, Rust #A8380B (italics, small labels on light), Ember #FF582D (buttons, one bar), Line #E3DFD8, Graphite #5F5D5A. No large orange or peach areas.
+- Type: Inter Tight (600 headlines, 400 text), Instrument Serif italic for a whole phrase of the headline, JetBrains Mono only for small labels and times. `scripts/satz.mjs` widens single italic words to phrases after the build; add new headlines there (English: content/satz-en.json).
+- Black appears once per page as a block with one quiet light in a corner (`.glw`), plus the evening call in the story.
+- An AI answer is always an untouched screenshot of ChatGPT, Google or Gemini, taken signed out, in a phone (`Phone.astro`). Never a drawn chat. Google wears a Christmas logo in the current one: take it again in January.
+- Pictures of programs look like a program someone uses: window, sidebar, dates, times, names that match across the steps. Sizes in em so that they scale with their stage (`WegBild.astro`, `neu.css`).
+- Glass only on what floats over the page: the menu bar and the small notices. Never behind long text, never on cards.
+- Demo pictures (`public/m/shot-*.webp`) are taken from the demos and must be taken again when the look changes.
+
 ## The brand is back (24 December, third pass, `src/styles/marke.css`, `src/components/Weg.astro`)
 - One story: "Sind Sie die Antwort?" The homepage follows one question. Hero, are you the answer (switches and the light), what happens after your name came up (one enquiry, five moments, three trades), clients, try it in your trade, one voice, prices, questions, "Seien Sie die Antwort".
 - Every headline is a question a business owner has, or its answer. No drawer labels ("So helfen wir Ihnen", "Das sagen unsere Kunden").

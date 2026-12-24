@@ -14,7 +14,7 @@
 .dm-k { font-size: 16px; color: var(--graphite); } .dm-k b { color: var(--ink); } .dm-n { font-size: 30px; font-weight: 500; line-height: 1.12; letter-spacing: -.03em; font-variant-numeric: tabular-nums; } .dm-k + .dm-n { margin-top: 6px !important; } .dm-f { font-size: 15px; line-height: 1.45; color: var(--graphite); }
 .dm-t { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font-size: 16px; } .dm-t b { font-size: 26px; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
 .dm-sg { display: inline-flex; gap: 4px; padding: 5px; background: rgba(255,255,255,.94); border-radius: 99px; } .dm-sg button { all: unset; cursor: pointer; padding: 11px 18px; border-radius: 99px; font-size: 16px; font-weight: 500; white-space: nowrap; } .dm-sg .is-on { background: var(--ink); color: #fff; } .dm-sg.is-in { background: var(--panel); }
-.dm-tip a { margin-left: auto; } .dm-tip { display: flex; align-items: center; gap: 12px; margin: 16px 0 0 !important; font-size: 16px; color: var(--graphite); } .dm-tip i { flex: none; width: 10px; height: 10px; border-radius: 50% 50% 50% 0; background: var(--ember); }
+.dm-tip a { margin-left: auto; } .dm-tip { display: flex; align-items: center; gap: 12px; margin: 16px 0 0 !important; font-size: 16px; color: var(--graphite); } .dm-tip i { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--ember); }
 
 /* Room */
 .dm-makler .dm-s img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; } .dm-makler img[hidden] { display: none; } .dm-a { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--x)); }

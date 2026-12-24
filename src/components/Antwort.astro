@@ -1,22 +1,43 @@
 ---
-// Our answer card (Brand Book p. 70). The visitor switches on what ChatGPT can read about a company, the light comes up and the name is marked. Behaviour: public/js/demo.js.
-const sources = [
-  ['Ihre Website', 'Eine Website mit klaren Antworten', 'Leistungen, Ablauf und Preise, so geschrieben, dass eine KI sie zitieren kann.'],
-  ['Google-Bewertungen', 'Mehr Bewertungen von Ihren Kunden', 'Nach jedem Auftrag geht die Bitte automatisch und freundlich hinaus.'],
-  ['Verzeichnisse', 'Überall dieselben Angaben', 'Google-Profil, Karten und Branchenverzeichnisse stimmen überein.'],
-  ['Fachartikel', 'Andere schreiben über Sie', 'Wir bringen Sie in die Artikel und Listen, die ChatGPT liest.'],
+// Under the hero: three untouched screenshots in which an AI recommends one of our clients, what makes it do so, and the free check.
+import Phone from './Phone.astro';
+const shots = [
+  ['is-l', 'ki-google-valdez', 'Google', 'Juan Valdez', 'Kolumbianischer Kaffee, Neuseeland', 'Google im KI-Modus nennt auf die Frage nach kolumbianischem Kaffee in Neuseeland zuerst den Shop von Juan Valdez NZ.'],
+  ['is-m', 'ki-chatgpt-klose', 'ChatGPT', 'Immobilien Klose', 'Praxisräume, Bielefeld', 'ChatGPT empfiehlt auf die Frage nach einem Makler für Praxisräume in Bielefeld als Erstes Immobilien Klose.'],
+  ['is-r', 'ki-gemini-klose', 'Gemini', 'Immobilien Klose', 'Praxisräume, Bielefeld', 'Gemini führt auf dieselbe Frage Immobilien Klose an erster Stelle auf.'],
+];
+const why = [
+  ['Ihre Website', 'Sie beantwortet, was Kunden fragen', 'Leistungen, Ablauf und Preise stehen so auf der Seite, dass eine KI sie versteht und zitiert.'],
+  ['Bewertungen', 'Kunden erzählen von Ihnen', 'Nach jedem Auftrag geht die Bitte um eine Bewertung freundlich und von selbst hinaus.'],
+  ['Verzeichnisse', 'Überall steht dasselbe', 'Google-Profil, Karten und Branchenverzeichnisse nennen dieselbe Adresse und dieselben Leistungen.'],
+  ['Fachartikel', 'Andere schreiben über Sie', 'Wir bringen Sie in die Artikel und Listen, in denen ChatGPT nachliest.'],
 ];
 ---
-<section class="an" id="antwort" aria-labelledby="h-aq" data-an>
+<section class="kiq" id="antwort" aria-labelledby="h-aq">
   <div class="wx">
-    <div class="an-h"><h2 class="big" id="h-aq">Jemand fragt gerade nach Ihrer Leistung. <br />Sind Sie die <i class="aw">Antwort</i>?</h2></div>
-    <div class="an-g">
-      <div class="an-l"><p>Wir haben ChatGPT und Google 884-mal gefragt, wen sie empfehlen. Genannt wird, über wen sie genug finden. Schalten Sie ein, was wir für Sie aufbauen.</p><div class="an-b">{sources.map(([s, b, t]) => <button type="button" aria-pressed="false" data-src-b={s}><b>{b}</b><span>{t}</span><i aria-hidden="true"></i></button>)}</div></div>
-      <div class="an-r glw"><div class="acd"><p class="acd-k">Antwort</p><p class="acd-q">Wen kannst du mir in meiner Nähe empfehlen?</p><p class="acd-a an-a" data-ans></p></div></div>
+    <div class="kiq-h"><h2 class="big" id="h-aq">Jemand fragt gerade nach Ihrer Leistung. <i class="aw">Sind Sie die Antwort?</i></h2>
+      <p>ChatGPT, Google und Gemini nennen heute Namen statt Linklisten. Bei diesen drei Fragen nennen sie zuerst unsere Kunden.</p></div>
+    <div class="kiq-p" data-kiq>{shots.map(([c, s, ai, who, q, alt]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} /><figcaption><b>{ai}</b> empfiehlt {who}<span>{q}</span></figcaption></figure>)}</div>
+    <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
+      <ol>{why.map(([k, b, t]) => <li><span class="mo">{k}</span><b>{b}</b><p>{t}</p></li>)}</ol></div>
+  </div>
+  <div class="chq" id="check">
+    <div class="wx">
+      <form action="/kostenloser-check" method="get">
+        <h3><label for="chk-w">Und was sagt ChatGPT <i class="aw">über Sie?</i></label></h3>
+        <p>Geben Sie Ihre Website ein. Wir stellen ChatGPT die Fragen Ihrer Kunden, lesen die Antworten selbst und schicken Ihnen das Ergebnis innerhalb von 24 Stunden per WhatsApp.</p>
+        <div class="chq-i"><input id="chk-w" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" placeholder="ihre-firma.de" required /><button class="b b-ember b-lg" type="submit">Kostenlos prüfen lassen</button></div>
+      </form>
+      <div class="chq-v" aria-hidden="true"><Phone c="is-wa">
+        <p class="wa-h"><i>Ms</i><b>Mango Studio</b><span>Beispiel eines Ergebnisses</span></p>
+        <div class="wa-b">
+          <p class="wa-m"><span>Guten Morgen, Ihr Ergebnis ist da. Wir haben ChatGPT gefragt, wen es in Ihrer Stadt empfiehlt.</span></p>
+          <div class="wa-m wa-k"><p><b>Nicht genannt</b>Zwei andere Betriebe stehen an Ihrer Stelle.</p><ul><li class="is-no">Preise fehlen auf der Website</li><li class="is-no">Zwei verschiedene Adressen im Netz</li><li>Gute Bewertungen bei Google</li></ul></div>
+          <p class="wa-m"><span>Ändern Sie zuerst die Adresse. Das dauert zehn Minuten, und ich schreibe Ihnen gleich, wo.</span></p>
+          <p class="wa-m is-me"><span>Das wusste ich nicht. Danke!</span></p>
+        </div>
+      </Phone></div>
     </div>
-    <form action="/kostenloser-check" method="get" id="check">
-      <label for="chk-w">Was antwortet ChatGPT heute über Sie?<span>Wir prüfen es persönlich und schicken Ihnen innerhalb von 24 Stunden per WhatsApp, ob Sie genannt werden, wer an Ihrer Stelle steht und was Sie zuerst ändern sollten.</span></label>
-      <div><input id="chk-w" name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ember b-lg" type="submit">Kostenlos prüfen lassen</button></div>
-    </form>
   </div>
 </section>
+<script is:inline src="/js/weg.js" defer></script>

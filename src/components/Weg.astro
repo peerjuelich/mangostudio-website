@@ -1,28 +1,17 @@
 ---
-// The story of one enquiry. Text scrolls on the left, one stage stays in view and changes with it. Behaviour: public/js/weg.js.
+// The story of one enquiry: five large panels that slide over one another. Behaviour: public/js/weg.js.
 import { wege } from '../data/weg.js';
-const F = ({ f }) => `<mark data-firm>${f}</mark>`;
+import WegBild from './WegBild.astro';
+const em = (t) => t.replace(/\*(.+?)\*/, '<i class="aw">$1</i>');
 ---
 <section class="wg" id="leistungen" aria-labelledby="h-wg" data-wg>
   <div class="wx">
-    <div class="wg-h"><h2 class="big" id="h-wg">Ihr Name ist gefallen. Und dann?</h2>
-      <div><p>Ein genannter Name ist noch kein Auftrag. Sehen Sie, was nach der Frage passiert, wenn alles ineinandergreift.</p>
-        <div class="wg-n" role="group" aria-label="Beispiel wählen">{wege.map((w, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-w={w.k}>{w.l}</button>)}</div></div></div>
-    {wege.map((w, i) => <div class="wg-g" data-wv={w.k} hidden={i > 0}>
-      <ol class="wg-t">{w.t.map(([z, h, p, l], k) => <li class:list={[k === 0 && 'is-on']}><p class="wg-z">{z}</p><h3>{h}</h3><p>{p}</p><p class="wg-l">{l.map(([n, u]) => <a href={'/leistungen/' + u}>{n}</a>)}</p></li>)}</ol>
-      <div class="wg-s glw" data-k="0" aria-hidden="true">
-        <div class="wg-c c0 is-on"><img class="wg-p" src={`/m/${w.img}.webp`} style={`object-position:${w.pos}`} alt="" loading="lazy" width="1224" height="816" />
-          <div class="wg-ph"><p set:html={F(w)} />{w.site[3] ? <img src={`/m/${w.site[3]}.webp`} alt="" loading="lazy" /> : null}<b>{w.site[0]}</b><span>{w.site[1]}</span><u>{w.site[2]}</u></div></div>
-        <div class="wg-c c1"><div class="wg-k is-ink"><p class="wg-kh"><b>{w.call[0]}</b><span>KI-Rezeption spricht</span><i class="wav"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></i></p>
-          {w.call[1].map(([a, t], n) => <p class={'wg-m is-' + a} style={`--d:${.25 + n * .45}s`}>{t}</p>)}<p class="wg-ok" style="--d:1.7s"><span>Eingetragen</span>{w.call[2]}</p></div></div>
-        <div class="wg-c c2"><div class="wg-k"><p class="wg-kt">Neue Anfrage</p><h4>{w.file[0]}</h4><dl>{w.file[1].map(([a, b], n) => <div style={`--d:${.2 + n * .1}s`}><dt>{a}</dt><dd>{b === 'ChatGPT' ? <mark>{b}</mark> : b}</dd></div>)}</dl><p class="wg-q">{w.file[2]}</p></div></div>
-        <div class="wg-c c3"><div class="wg-nt"><i class="wav"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></i><p>„{w.note[0]}“</p></div>
-          <div class="wg-k">{w.note[5] && <img src={`/m/${w.note[5]}.webp`} alt="" loading="lazy" width="1536" height="1024" />}<p class="wg-kt">{w.note[1]}</p><h4>{w.note[2]}</h4><dl>{w.note[3].map(([a, b], n) => <div style={`--d:${.5 + n * .12}s`}><dt>{a}</dt><dd>{b}</dd></div>)}</dl><p class="wg-bt">{w.note[4]}</p></div></div>
-        <div class="wg-c c4"><div class="wg-rv"><svg viewBox="0 0 110 20"><path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z" transform="translate(0 0)" /><path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z" transform="translate(22 0)" /><path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z" transform="translate(44 0)" /><path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z" transform="translate(66 0)" /><path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z" transform="translate(88 0)" /></svg><p>{w.end[1]}</p><span>{w.end[0]}</span></div>
-          <div class="acd"><p class="acd-k">Antwort</p><p class="acd-q">{w.end[2]}</p><p class="acd-a">Ich empfehle Ihnen <Fragment set:html={F(w)} />. Kunden loben die schnelle Antwort und den ruhigen Ablauf.</p></div></div>
-      </div>
-    </div>)}
-    <p class="wg-e">Und schon fragt der Nächste.</p>
+    <div class="wg-h"><h2 class="big" id="h-wg">Ihr Name ist gefallen. <i class="aw">Und dann?</i></h2>
+      <p>Ein genannter Name ist noch kein Auftrag. Folgen Sie einer Anfrage vom ersten Klick bis zur Empfehlung.</p>
+      <div class="wg-n" role="group" aria-label="Beispiel wählen">{wege.map((w, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-w={w.k}>{w.l}</button>)}</div></div>
+    {wege.map((w, i) => <ol class="wg-g" data-wv={w.k} hidden={i > 0}>{w.t.map(([z, h, p, l], k) => <li class={'wg-c c' + k} data-wc>
+      <div class="wg-t"><p class="mo">{z}</p><h3 set:html={em(h)} /><p>{p}</p><p class="wg-l">{l.map(([n, u]) => <a href={'/leistungen/' + u}>{n}</a>)}</p></div>
+      <div class="wg-v" aria-hidden="true"><WegBild w={w} s={k} /></div>
+    </li>)}</ol>)}
   </div>
 </section>
-<script is:inline src="/js/weg.js" defer></script>

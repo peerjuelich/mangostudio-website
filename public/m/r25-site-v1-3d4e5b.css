@@ -1,5 +1,5 @@
 /* Mango Studio, Round 24: global visual system. Loaded after r17.css on every page (DE and EN). */
-:root{--r24-ink:#121212;--r24-paper:#f5f3ef;--r24-line:#e3dfd8;--r24-graphite:#5f5d5a;--r24-ember:#ff582d;--r24-fs:Geist,"Geist Fallback",Arial,sans-serif;--r24-fm:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--r24-lift:0 18px 39px rgba(18,18,18,.043),0 40px 54px rgba(18,18,18,.027),0 70px 70px rgba(18,18,18,.03),0 110px 82px rgba(18,18,18,.02),0 158px 95px rgba(18,18,18,.02),0 215px 104px rgba(18,18,18,.008),0 280px 112px rgba(18,18,18,.008)}
+:root{--r24-ink:#121212;--r24-paper:#f5f3ef;--r24-line:#e3dfd8;--r24-graphite:#5f5d5a;--r24-ember:#ff582d;--r24-fs:"Inter Tight","Inter Tight Fallback",Arial,sans-serif;--r24-fm:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--r24-lift:0 18px 39px rgba(18,18,18,.043),0 40px 54px rgba(18,18,18,.027),0 70px 70px rgba(18,18,18,.03),0 110px 82px rgba(18,18,18,.02),0 158px 95px rgba(18,18,18,.02),0 215px 104px rgba(18,18,18,.008),0 280px 112px rgba(18,18,18,.008)}
 
 /* ---------- Type ---------- */
 body h1,body .h17-display{font-family:var(--r24-fs)!important;font-size:clamp(40px,10.4vw,64px)!important;font-weight:520!important;line-height:.92!important;letter-spacing:-.03em!important;color:var(--r24-ink)!important}
@@ -416,7 +416,7 @@ html body main .h17-why .h17-list>*{padding-top:20px!important;padding-bottom:20
 }
 /* 7. Footer trademark line */
 .ms-footer>.w-embed:has(>.r24-tm){display:block!important;width:100%}
-.ms-footer .r24-tm{display:block!important;margin:16px 0 0!important;max-width:720px;font-family:"Geist Mono",ui-monospace,monospace!important;font-size:12px!important;line-height:1.5}
+.ms-footer .r24-tm{display:block!important;margin:16px 0 0!important;max-width:720px;font-family:"JetBrains Mono",ui-monospace,monospace!important;font-size:12px!important;line-height:1.5}
 /* 8. Phone swipe rows: 2 px progress line like the hero scene switcher */
 .r25-sw{display:none}
 @media (max-width:991px){.r25-sw{display:block;position:relative;height:2px;margin-top:20px;background:#E3DFD8;overflow:hidden}.r25-sw i{position:absolute;left:0;top:0;bottom:0;width:0;background:#121212;transition:width .15s linear}}
