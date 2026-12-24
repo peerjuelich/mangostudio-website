@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/fix-links.mjs && node scripts/img-size.mjs && node scripts/slash-stubs.mjs && node scripts/prefix.mjs && node scripts/css-version.mjs && node scripts/en.mjs && node scripts/satz.mjs",
+    "build": "astro build && node scripts/fix-links.mjs && node scripts/img-size.mjs && node scripts/slash-stubs.mjs && node scripts/prefix.mjs && node scripts/css-version.mjs && node scripts/en.mjs && node scripts/satz.mjs && node scripts/dark-shots.mjs",
     "preview": "astro preview"
   },
   "dependencies": {

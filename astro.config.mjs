@@ -1,3 +1,4 @@
+import dark from './scripts/dark.mjs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
@@ -28,5 +29,5 @@ export default defineConfig({
     '/kategorie/website-anfragen': '/kategorie/websites-und-werbung', '/kategorie/google-ads': '/kategorie/websites-und-werbung', '/kategorie/automatisierung': '/kategorie/software-und-automatisierung',
   },
   integrations: [sitemap({ customPages: enPages, serialize(item) { const m = item.url.match(/\/wissen\/([^/]+)$/); if (m && articleDates[m[1]]) item.lastmod = articleDates[m[1]]; else if (/^\/($|leistungen|preise$|branchen$|ergebnisse|[a-z-]+$)/.test(new URL(item.url).pathname) && !/impressum|datenschutz|agb|bildnachweise/.test(item.url)) item.lastmod = '2026-12-24'; return item; } })],
-  vite: { build: { rollupOptions: { output: { assetFileNames: '_astro/[name][extname]' } } } },
+  vite: { css: { postcss: { plugins: [dark()] } }, build: { rollupOptions: { output: { assetFileNames: '_astro/[name][extname]' } } } },
 });

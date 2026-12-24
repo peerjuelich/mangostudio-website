@@ -208,5 +208,3 @@ main .lgz h2#h-lg { font-weight: 400 !important; } .lgz { padding: clamp(40px, 3
   .c2 .win.is-app { position: relative; left: auto; top: auto; width: auto; height: auto; margin: 26px 20px 24px; } .c2 .app { height: auto; } .c2 .app-m { padding-bottom: 1.3em; }
 }
 @media (max-width: 380px) { .c4 .wg-v { height: 676px !important; } }
-/* The site has one look, light. Browsers must not darken it on their own. */
-:root { color-scheme: only light; }

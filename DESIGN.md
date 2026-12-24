@@ -130,3 +130,10 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - English: words from CSS sit under `:lang(en)` in detail.css, script words in tools/en/js2.txt, preview pictures are `shot-*-en.webp`.
 - Example call: `Anhoeren.astro` plays `anruf-makler(-en).mp3` (Google AI Studio, voices Fola and Jori, free). Seconds in `data-at` belong to the recording; change both together.
 - Custom software and CRM start at 1.900 €, depending on the software.
+
+## Dark mode (24 December 2026)
+The site follows the visitor's device: light by day, dark by night. Safari 27.3 darkens sites without their own dark look, so we have our own.
+- `scripts/dark.mjs` runs at build time and gives every colour in the stylesheets a dark partner. Write CSS as usual, with the brand colours, and the dark version comes with it.
+- The dark values and the few exceptions are in `src/styles/dark.css`. Client websites, paper documents and light chat screens stay light on purpose.
+- The demo previews have dark twins (`public/m/shot-<name>-dark.webp` and `-dark-en.webp`). Change a demo, renew both.
+- Light mode is untouched: without dark mode the browser uses the original colour.

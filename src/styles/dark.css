@@ -1,0 +1,34 @@
+/* Dark mode, since 24 December 2026. The partner values that scripts/dark.mjs puts next to every light colour.
+   Page almost black and warm, cards one step lighter, headlines paper white, Ember stays Ember. */
+:root { color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --d-w: #141312; --d-p: #201F1D; --d-k: #34322E; --d-l: #35332F; --d-c: rgba(32, 31, 29, .88); --d-h: rgba(255, 255, 255, .1); --d-e: #43261A; --d-n: #1D3527;
+    --d-t: #F5F3EF; --d-s: #D6D2CB; --d-g: #A9A49C; --d-r: #FF8A69; --d-q: #7FCB9B;
+  }
+  /* Pictures of light things keep their light look: client websites, paper, chats with their own background */
+  :where(.win:not(.is-app):not(:has(.fnz, .fz, [class*="fz-"])), .fon:not(.is-dark), .dok, .twn) {
+    --d-w: initial; --d-p: initial; --d-k: initial; --d-l: initial; --d-c: initial; --d-h: initial; --d-e: initial; --d-n: initial; --d-t: initial; --d-s: initial; --d-g: initial; --d-r: initial; --d-q: initial;
+    color: #121212; color-scheme: light;
+  }
+  /* The main button stays dark on Ember, the black button becomes the light one */
+  .b-ember { color: #121212 !important; }
+  .b-ink { background: #F5F3EF !important; color: #121212 !important; }
+  .fz-x u.is-b { color: #121212; } .fnz-s p { color: #A9A49C; } .wbs a.is-light { background: #201F1D; color: #F5F3EF; }
+  /* Selected tab: one step lighter, so that it stands out */
+  .px-n .is-on, .wg-n .is-on, .dm-sg .is-on { background: #3A3733 !important; }
+  .b-gl { border-color: rgba(255, 255, 255, .5) !important; }
+  .hd-burger i { background: #F5F3EF !important; }
+  .lng [aria-current] { background: #5A564F !important; color: #fff !important; }
+  .rs-b.is-new, .rs-b.is-new *, .dy-g .is-new, .dy-g .is-new * { color: #121212 !important; } .skd-a .b-ember[disabled], .skd-a .b-ember.is-off { background: #3A3733; color: #D6D2CB !important; } .skd-p { border-color: #3A3733 !important; }
+  /* Appointments keep their colour, only deeper */
+  .dy-g button, .rs-b { --tb: color-mix(in srgb, var(--t) 34%, #1A1917) !important; }
+  .rs-b:not(.is-new) { background: #22303F; color: #A9B9CE; } .rs-b:not(.is-new)[data-k="1"] { background: #1C3531; color: #A3C4BF; } .rs-b:not(.is-new)[data-k="2"] { background: #3A2F18; color: #D2BE8E; }
+  .qr-s li i, .fz-b i { background: #3A3733; } .dm .pass, .dm .hdy { border-color: #3A3733; }
+  .knd blockquote, .vox-a blockquote { text-wrap: pretty; }
+  /* Sections that are black by day go deeper than the page by night */
+  :where(.fin3, .ziel, footer, .ft, .glw, .vox-n, .wg-c.c1, .fon.is-dark, .is-hot, .ckr-a, .clc-o) { --d-k: #0B0A0A; }
+  .pr li.is-hot, li.is-hot, .ckr-a, .clc-o { box-shadow: inset 0 0 0 1px #35332F; } li.is-hot { box-shadow: inset 0 0 0 1px #FF582D; }
+  /* Client logos are black drawings: white by night */
+  .lgz img, .lgz svg, .knd-t > img, .vox-a img { filter: brightness(0) invert(1); }
+}
