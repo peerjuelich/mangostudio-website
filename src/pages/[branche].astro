@@ -28,7 +28,7 @@ const cards = d.work.filter((w) => w.case).map((w) => {
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
 const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
 const url = `https://mangostudio.ai/${d.slug}`, scene = sceneOf[d.slug], way = { immobilienmakler: 'makler', 'handwerk-und-werkstaetten': 'handwerk', 'aerzte-und-praxen': 'praxis', 'gastronomie-und-hotels': 'gastro', 'steuerberater-und-kanzleien': 'kanzlei', 'logistik-und-b2b-dienstleister': 'logistik', 'online-shops-und-marken': 'shop', 'fitness-und-pilatesstudios': 'studio', 'versicherungs-und-finanzberater': 'versicherung', 'bands-kuenstler-und-events': 'band' }[d.slug];
-const beside = { immobilienmakler: 'live-altbau', 'steuerberater-und-kanzleien': 'live-kanzlei', 'versicherungs-und-finanzberater': 'foto-ladenstrasse', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
+const beside = { immobilienmakler: 'live-altbau', 'steuerberater-und-kanzleien': 'live-kanzlei', 'versicherungs-und-finanzberater': 'svc-laufende-betreuung', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
 const mine = demosFor('/' + d.slug), demo = mine.find((x) => x.k !== 'radar');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },
@@ -103,7 +103,7 @@ const schema = [
     <div class="wx">
       <h2 class="h2" id="h-er" style="margin-bottom:40px">{d.work_label} <em>gebaut</em></h2>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
-      {d.slug === 'immobilienmakler' && <p class="ib-more"><a href="/ergebnisse">Weitere Makler-Projekte, zum Beispiel Immobilien Klose und Maak Immobilien, finden Sie bei den Kundenergebnissen.</a></p>}
+      {d.slug === 'immobilienmakler' && <p class="ib-more"><a href="/ergebnisse">Alle Kundenergebnisse ansehen</a></p>}
     </div>
   </section>}
 

@@ -198,3 +198,13 @@ main .lgz h2#h-lg { font-weight: 400 !important; } .lgz { padding: clamp(40px, 3
 .hoer i { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--ember); } .hoer svg { width: 22px; height: 22px; fill: #fff; } .hoer .q, .hoer .is-play .p { display: none; } .hoer .is-play .q { display: inline; }
 .hoer span { display: grid; gap: 1px; } .hoer b { font-size: 17px; font-weight: 600; letter-spacing: -.015em; } .hoer em { font-style: normal; font-size: 14px; color: #5F5D5A; }
 .is-hear .tra-m, .is-hear .kal { opacity: .38 !important; animation: none !important; transition: opacity .3s; } .is-hear .tra-m.is-now, .is-hear .kal.is-now { opacity: 1 !important; }
+
+/* Final review, 24 December 2026 */
+.stg, .ph + .stg, main .stg { margin-top: clamp(28px, 3vw, 48px) !important; }
+.wg-c.is-one.c1 .wg-v { margin-block: 20px; }
+@media (max-width: 900px) { .vox-a blockquote, .knd blockquote { hyphens: manual !important; } .wg-c.is-one.c1 .wg-v { margin-block: 0; } }
+@media (max-width: 900px) {
+  .c1 .wg-v, .wg-c.is-one.c1 .wg-v, .c2 .wg-v { height: auto; } .c1 .anr { position: relative; inset: auto; width: auto; margin: 26px 20px 24px; }
+  .c2 .win.is-app { position: relative; left: auto; top: auto; width: auto; height: auto; margin: 26px 20px 24px; } .c2 .app { height: auto; } .c2 .app-m { padding-bottom: 1.3em; }
+}
+@media (max-width: 380px) { .c4 .wg-v { height: 676px !important; } }

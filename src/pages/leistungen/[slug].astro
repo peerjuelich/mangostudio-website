@@ -56,7 +56,7 @@ const ask = { 'lead-radare': 'Welche Signale verraten Ihren nächsten Kunden?', 
 // What opens each page: the thing itself, not a picture of it.
 const show = { 'google-ads': ['shop'], 'ki-rezeption': ['restaurant'], crm: ['gewerbe'], 'backoffice-automatisierung': ['angebot'] }[s.slug];
 const photo = { 'ki-beratung': 'bild-versicherung', 'ki-sicherheit': 'hero-tresor' }[s.slug];
-const beside = { 'lead-radare': 'bild-handwerk', 'sichtbarkeit-google-ki': 'bild-abend', websites: 'foto-ladenstrasse', 'google-ads': 'bild-shop', 'ki-rezeption': 'bild-praxis', 'ki-software': 'bild-spedition', crm: 'bild-versicherung', 'backoffice-automatisierung': 'bild-kanzlei', 'ki-beratung': 'bild-studio', 'ki-sicherheit': 'foto-server' }[s.slug];
+const beside = { 'lead-radare': 'bild-handwerk', 'sichtbarkeit-google-ki': 'bild-abend', websites: 'svc-vertrieb-und-marketing', 'google-ads': 'bild-shop', 'ki-rezeption': 'bild-praxis', 'ki-software': 'bild-spedition', crm: 'bild-versicherung', 'backoffice-automatisierung': 'bild-kanzlei', 'ki-beratung': 'bild-studio', 'ki-sicherheit': 'svc-ki-sicherheit' }[s.slug];
 const demos = ({ 'lead-radare': ['radar', 'gewerbe', 'dach'], 'ki-rezeption': ['restaurant', 'fracht', 'praxis'], 'ki-software': ['kanzlei', 'karte', 'dach'], 'backoffice-automatisierung': ['angebot', 'praxis', 'studio'], websites: ['band', 'dach', 'makler'], 'google-ads': ['shop', 'radar', 'karte'], crm: ['gewerbe', 'studio', 'angebot'], 'ki-beratung': ['angebot', 'kanzlei', 'shop'] }[s.slug] || []).map((k) => demoPageBy[k]);
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
