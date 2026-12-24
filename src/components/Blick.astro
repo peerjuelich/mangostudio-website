@@ -1,0 +1,13 @@
+---
+// "Auf einen Blick" as four small widgets beside one another: price, timeline, what the client owns, how it starts.
+const { g } = Astro.props;
+const cut = (t) => { const i = t.indexOf(', '); return i < 0 ? [t, ''] : [t.slice(0, i), t.slice(i + 2)]; };
+const up = (t) => t && t[0].toUpperCase() + t.slice(1);
+const [p, p2] = cut(g[0]);
+---
+<ul class="blk" data-kiq>
+  <li class="blk-p"><p class="blk-k">Preis</p><p class="blk-b">{up(p)}</p>{p2 && <p class="blk-s">{up(p2)}</p>}<p class="blk-f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg>Steht vor dem Start fest</p></li>
+  <li class="blk-z"><p class="blk-k">Zeitplan</p><p class="blk-b">{g[1]}</p><ol aria-hidden="true"><li>Gespräch</li><li>Erste Version</li><li>Im Einsatz</li></ol></li>
+  <li class="blk-o"><p class="blk-k">Gehört Ihnen</p><p class="blk-b">{g[2]}</p><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M8 20h30l7 8h67v32H8z" /><path class="b" d="M8 34h104" /><circle cx="60" cy="46" r="4" /></svg></li>
+  <li class="blk-g"><p class="blk-k">So fangen wir an</p><p class="blk-b">30 Minuten mit Peer, kostenlos</p><a class="b b-ember" href="/kontakt">Gespräch buchen</a></li>
+</ul>

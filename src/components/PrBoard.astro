@@ -1,0 +1,14 @@
+---
+// The PR dashboard we built, redrawn for an invented farm. No sentence and no figure here comes from a client.
+const woche = [['Mo', 3], ['Di', 5], ['Mi', 4], ['Do', 9], ['Fr', 7], ['Sa', 6], ['So', 4]];
+const neu = [['G', '#3D6FB4', 'Google-Bewertung', 'Der Hofladen ist wunderbar, nur der Parkplatz war voll.', 'Antwort liegt bereit'], ['P', '#7B4FA6', 'Regionalzeitung', 'Artikel über die neue Bibliothek auf dem Hof', 'Positiv'], ['K', '#1D7A72', 'Kommentar', 'Kann man bei euch auch eine Woche mithelfen?', 'Antwort liegt bereit']];
+const tun = [['Auf zwei Bewertungen antworten', 'Heute'], ['Parkplätze auf der Website zeigen', 'Diese Woche'], ['Der Zeitung für den Artikel danken', 'Diese Woche']];
+---
+<div class="prb" role="img" aria-label="PR-Dashboard mit Bewertungen, Kommentaren, Presse und Empfehlungen für die Woche"><div aria-hidden="true">
+  <p class="prb-h"><i>H</i><b>Hof am Wald</b><span>Was man über uns sagt, KW 51</span></p>
+  <div class="prb-g">
+    <div class="prb-a"><p>Erwähnungen diese Woche</p><b>38</b><div class="prb-b">{woche.map(([d, n]) => <span><i style={`height:${n * 11}%`}></i>{d}</span>)}</div></div>
+    <div class="prb-n"><p>Neu seit gestern</p><ul>{neu.map(([l, c, w, t, s]) => <li><i style={`background-color:${c}`}>{l}</i><span><b>{w}</b>{t}</span><em>{s}</em></li>)}</ul></div>
+    <div class="prb-t"><p>Empfohlen für diese Woche</p><ul>{tun.map(([t, w]) => <li><i></i><span>{t}</span><em>{w}</em></li>)}</ul></div>
+  </div>
+</div></div>

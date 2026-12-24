@@ -137,3 +137,13 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 - The dark values and the few exceptions are in `src/styles/dark.css`. Client websites, paper documents and light chat screens stay light on purpose.
 - The demo previews have dark twins (`public/m/shot-<name>-dark.webp` and `-dark-en.webp`). Change a demo, renew both.
 - Light mode is untouched: without dark mode the browser uses the original colour.
+
+## Peer's walk through the site (24 December 2026, `src/styles/fein.css`)
+- The menu has no island any more: clear over the homepage hero, a flat bar everywhere else. The button in it is 40 px high.
+- Buttons: a colour runs in from the left on hover (`--go` colour, `--on` text), as on the client shops. Never hide the text: check both looks.
+- "Auf einen Blick" is `Blick.astro`: four widgets beside one another. The first part before the comma is large, the rest small.
+- Conversations in demos look like WhatsApp (`.wax`), messages on a phone like iMessage, the craftsman's note like the notes app.
+- Software lists stay lists, each program with an app icon (`src/data/apps.js`).
+- Every client on a result card has a story (`src/data/stories.js`), so every card can be clicked.
+- The CRM demo has a fixed height: nothing may move while clicking through the list.
+- Pictures of a demo load 1800 px before it comes into view.

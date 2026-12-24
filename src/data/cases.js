@@ -14,7 +14,7 @@ export const cases = [
   {
     photo: M + 'foto-getreidefeld.webp', slug: 'michaelshof-sammatz', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg',
     panel: 'sun', ui: { t: 'KI-Übersetzer', b: 'FERTIG', rows: [['Buch, 214 Seiten', 'übersetzt', 1], ['Englisch → Deutsch', '59 Min.']] },
-    built: 'Software, Shop und PR für einen Hof mit über 300 Mitarbeitern', chips: ['KI-Übersetzer', 'PR-Dashboard', 'Kassensystem', 'Online-Shop'],
+    built: 'Finanz-Dashboard, KI-Übersetzer und Kasse für einen Hof mit über 300 Mitarbeitern', chips: ['KI-Übersetzer', 'PR-Dashboard', 'Kassensystem', 'Online-Shop'],
     gain: '15-mal schneller', gainText: 'Ein Buch ist jetzt in rund einer Stunde übersetzt statt in 15 Stunden.', tags: ['KI und Software', 'Websites', 'Marketing'],
   },
   {
@@ -61,7 +61,7 @@ export const cases = [
     built: 'Website für New Habits, New Hope von Yasmín Goetz', chips: ['Website'], tags: ['Websites'],
   },
   {
-    slug: 'cargobolt', client: 'Cargobolt', country: 'Deutschland', logo: M + '6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg',
+    slug: 'cargobolt', client: 'Cargobolt', country: 'Slowakei', logo: M + '6af8714b1618a4be890bc4d1-r19-logo-cargobolt-ink-240e8d.svg',
     panel: 'ember', ui: { t: 'Google Ads', b: 'AKTIV', rows: [['Expressfracht', '', 1], ['B2B', '', 1], ['Deutschland und Österreich', '', 1]] },
     built: 'Neustart der Google-Ads-Kampagnen für einen Expresskurier im B2B-Transport', chips: ['Google Ads'], tags: ['Marketing'],
   },

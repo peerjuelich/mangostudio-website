@@ -11,6 +11,7 @@ import Calc from '../components/Calc.astro';
 import Ask from '../components/Ask.astro';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
+import { apps } from '../data/apps.js';
 import all from '../../content/industries.json';
 import { landing } from '../data/landing.js';
 import { byslug, own } from '../data/cases.js';
@@ -94,7 +95,7 @@ const schema = [
       </div>
       <div class="so-t" role="table">
         <div class="so-r is-h" role="row"><span role="columnheader">Software</span><span role="columnheader">Wofür</span><span role="columnheader">Was wir tun</span></div>
-        {d.software.map(([n, f, w, b]) => <div class="so-r" role="row"><b role="cell">{n}</b><span role="cell">{f}</span><span role="cell">{w}<i class:list={[b === 'ersetzen' && 'is-e']}>{b}</i></span></div>)}
+        {d.software.map(([n, f, w, b]) => <div class="so-r" role="row"><b role="cell" class="app-ic">{apps(n).map((a) => <span><i style={a.c && `--c:${a.c}`} class:list={[a.d && 'is-d', a.p && 'is-l']} aria-hidden="true">{a.s || <svg viewBox="0 0 24 24"><path d={a.d || a.p} /></svg>}</i>{a.n}</span>)}</b><span role="cell">{f}</span><span role="cell">{w}<i class:list={[b === 'ersetzen' && 'is-e']}>{b}</i></span></div>)}
       </div>
     </div>
   </section>

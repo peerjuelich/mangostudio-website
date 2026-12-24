@@ -2,4 +2,4 @@
 // What we build, as a plain list beside one photograph.
 const { items, photo } = Astro.props;
 ---
-<div class="bld"><div class="bld-p"><img src={`/m/${photo}.webp`} alt="" loading="lazy" width="1336" height="888" /></div><ul>{items.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ul></div>
+<div class="bld"><div class="bld-p"><img src={`/m/${photo}.webp`} alt="" decoding="async" width="1336" height="888" /></div><ul>{items.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ul></div>

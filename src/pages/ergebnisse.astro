@@ -2,17 +2,15 @@
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import StoryTile from '../components/StoryTile.astro';
-import { stories, storyOf } from '../data/stories.js';
+import { stories } from '../data/stories.js';
 import { reviews } from '../data/reviews.js';
-import { cases } from '../data/cases.js';
-const others = cases.filter((c) => !storyOf[c.slug]);
 const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: stories.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.h, url: `https://mangostudio.ai/ergebnisse/${s.slug}` })) }];
 ---
-<Base title="Kundenergebnisse: Was wir gebaut haben | Mango Studio" description="Sechs Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was wir für sie gebaut haben. Von der neuen Website in Berlin bis zum Online-Shop in Neuseeland." schema={schema}>
+<Base title="Kundenergebnisse: Was wir gebaut haben | Mango Studio" description="Zwölf Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was wir für sie gebaut haben. Von der neuen Website in Berlin bis zum Online-Shop in Neuseeland." schema={schema}>
   <section class="ph" aria-labelledby="h1">
     <div class="wx">
       <h1 id="h1">Was wir für unsere Kunden gebaut haben.</h1>
-      <p class="ph-l">Sechs Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was heute anders läuft.</p>
+      <p class="ph-l">Zwölf Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was heute anders läuft.</p>
     </div>
   </section>
   <section class="sx ks" aria-label="Kundengeschichten">
@@ -24,12 +22,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
     <div class="wx">
       <div class="rv2-h"><h2 class="h2" id="h-rv">Was Kunden über uns sagen</h2><p><b>4,9 von 5 Sternen</b> auf Google</p></div>
       <ul class="rv2">{reviews.map((r) => <li><figure><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure></li>)}</ul>
-    </div>
-  </section>
-  <section class="sx is-tight" aria-labelledby="h-o">
-    <div class="wx fa">
-      <h2 class="h2" id="h-o">Auch für diese Kunden haben wir gebaut</h2>
-      <ul class="ks-o">{others.map((c) => <li><b>{c.client}</b><span>{c.built}</span></li>)}</ul>
     </div>
   </section>
   <Cta h="Was sollen wir für Sie bauen?" />

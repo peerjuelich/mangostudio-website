@@ -12,6 +12,7 @@ import { stories } from '../../data/stories.js';
 import Cta from '../../components/Cta.astro';
 import { review } from '../../data/reviews.js';
 import Build from '../../components/Build.astro';
+import Blick from '../../components/Blick.astro';
 import Calc from '../../components/Calc.astro';
 import Ask from '../../components/Ask.astro';
 import Faq from '../../components/Faq.astro';
@@ -37,15 +38,15 @@ const o = x.own;
 const arts = getArticles(); const all = x.read.map((r) => arts.find((a) => a.slug === r)).filter(Boolean);
 const read = all.slice(0, 3);
 const onlyOwn = s.results.every((r) => typeof r !== 'string');
-const FP = 'Festpreis, den Sie vor dem Start kennen';
+const FP = 'Festpreis, passend zum Umfang';
 const glance = ({
   'sichtbarkeit-google-ki': ['Analyse ab 990 €, Umsetzung ab 1.900 €', 'Erste Änderungen nach wenigen Wochen', 'Alle Seiten, Texte und Zugänge'],
   websites: ['ab 3.500 €, Überarbeitung ab 1.900 €', 'Meist wenige Wochen', 'Website, Domain und Texte'],
   'google-ads': ['ab 490 € im Monat, plus Werbebudget', 'Nach 3 Monaten monatlich kündbar', 'Das Google-Konto mit allen Daten'],
   'lead-radare': ['Einmaliger Aufbau, danach fester Monatspreis', 'Den Zeitplan kennen Sie vor dem Start', 'Alle gefundenen Kontakte'],
   'ki-rezeption': ['ab 1.490 € Einrichtung, ab 149 € im Monat', 'Oft nach wenigen Wochen am Telefon', 'Rezeption, Regeln und Zugänge'],
-  'ki-software': ['ab 1.900 €, Festpreis vor dem Start', 'Früh eine erste Version zum Ausprobieren', 'Die Software mit allen Zugängen'],
-  crm: ['ab 1.900 €, Festpreis vor dem Start', 'Früh eine erste Version zum Ausprobieren', 'Das CRM und Ihre Kundendaten'],
+  'ki-software': ['ab 1.900 €, je nach Umfang', 'Früh eine erste Version zum Ausprobieren', 'Die Software mit allen Zugängen'],
+  crm: ['ab 1.900 €, je nach Umfang', 'Früh eine erste Version zum Ausprobieren', 'Das CRM und Ihre Kundendaten'],
   'backoffice-automatisierung': ['ab 1.900 €, Festpreis vor dem Start', 'Oft nach wenigen Wochen im Einsatz', 'Jede Automatisierung mit Zugängen'],
   'ki-beratung': [FP, 'Erste Werkzeuge nach wenigen Wochen', 'Der Fahrplan und alle Vorlagen'],
   'ki-sicherheit': [FP, 'Umfang und Termin vorab vereinbart', 'Der Bericht und alle Änderungen'],
@@ -72,7 +73,7 @@ const schema = [
 ];
 ---
 <Base title={s.title} description={s.lead} schema={schema}>
-  {pic && <script is:inline src="/js/weg.js" defer></script>}
+  {s.slug !== 'sichtbarkeit-google-ki' && <script is:inline src="/js/weg.js" defer></script>}
   <section class="ph" aria-labelledby="h1">
     <div class="wx ph-g is-solo">
       <div>
@@ -93,9 +94,10 @@ const schema = [
 
   <div class="sv">
     <section class="sx is-tight sv-w" aria-labelledby="h-fw">
-      <div class="wx gl">
-        <div><h2 class="h2" id="h-fw">Auf einen Blick</h2><dl>{['Preis', 'Zeitplan', 'Gehört Ihnen'].map((k, i) => <div><dt>{k}</dt><dd>{glance[i]}</dd></div>)}</dl></div>
-        <div><h3>Wann sich das für Sie lohnt</h3><ul>{x.who.map((w) => <li>{w}</li>)}</ul></div>
+      <div class="wx">
+        <h2 class="h2" id="h-fw">Auf einen Blick</h2>
+        <Blick g={glance} />
+        <div class="blw"><h3>Wann sich das für Sie lohnt</h3><ul>{x.who.map((w) => <li>{w}</li>)}</ul></div>
       </div>
     </section>
 

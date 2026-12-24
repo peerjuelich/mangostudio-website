@@ -50,7 +50,9 @@ const keys = [['Lautsprecher', 'M4 9.500v5h3.500L12 19V5L7.500 9.500zM15.500 9a4
     <div class="dok-u"><p><i class="aw">{w.note.sig}</i>Familie Seidel, am Bildschirm unterschrieben</p><span>Angenommen</span></div></div></div>}
   {w.note.kind === 'warteliste' && <div class="win is-kal"><p class="win-b"><i></i><i></i><i></i></p><div class="tag"><p class="tag-h"><b>{w.note.t}</b>{w.note.sub}</p><ul>{w.note.day.map(([z, t, n]) => <li class:list={[n && 'is-new']}><span>{z}</span><p><b>{t}</b>{n ? 'Vor vier Minuten vergeben' : '30 Minuten'}</p></li>)}</ul></div></div>}
   <Phone c={w.note.kind === 'warteliste' ? 'is-sms' : 'is-memo'} dark={w.note.kind !== 'warteliste'}>{w.note.kind === 'warteliste'
-    ? <><p class="sms-h"><i>V</i>Frau Vogt</p><div class="sms">{w.note.sms.map(([a, t], n) => <p class={'is-' + a} style={`--d:${.3 + n * .5}s`}>{t}</p>)}</div></>
+    ? <><div class="sms-h"><svg viewBox="0 0 12 20"><path d="M10 2L2 10l8 8" /></svg><i>V</i><p>Frau Vogt<svg viewBox="0 0 8 12"><path d="M2 2l4 4-4 4" /></svg></p><svg viewBox="0 0 26 20"><rect x="1.500" y="3" width="15" height="14" rx="3.500" /><path d="M17 9l7-4.500v11L17 11" /></svg></div>
+      <div class="sms"><p class="sms-d"><b>iMessage</b>Heute 10:41</p>{w.note.sms.map(([a, t], n) => <p class={'sms-m is-' + a} style={`--d:${.3 + n * .9}s`}>{t}</p>)}<p class="sms-z" style="--d:2.500s">Zugestellt</p></div>
+      <div class="sms-i"><svg viewBox="0 0 20 20"><path d="M10 3.500v13M3.500 10h13" /></svg><span>iMessage<svg viewBox="0 0 18 20"><rect x="6" y="1.500" width="6" height="10.500" rx="3" /><path d="M2.500 9.500a6.500 6.500 0 0 0 13 0M9 16v3" /></svg></span></div></>
     : <div class="mem"><p class="mem-h">Neue Aufnahme</p><p class="wav">{wave.slice(0, 26).map((h, i) => <i style={`--h:${h}%;--i:${i}`}></i>)}</p><p class="mem-t">00:58</p><p class="mem-q">{w.note.say}</p><i class="mem-r"></i></div>}</Phone>
   <p class="tos"><i><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg></i><span><b>Fertig</b>{w.note.b}</span></p>
 </>}

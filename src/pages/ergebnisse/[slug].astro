@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
 import Work from '../../components/Work.astro';
+import PrBoard from '../../components/PrBoard.astro';
 import Finanz from '../../components/Finanz.astro';
 import { growth } from '../../data/growth.js';
 import services from '../../../content/services.json';
@@ -39,6 +40,7 @@ const schema = [
       <section id="warum"><h2>Warum es das brauchte</h2><p>{s.why}</p></section>
       <section id="gebaut"><h2>Was wir gebaut haben</h2><ol class="st-p">{s.parts.map(([t, d], k) => <li><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol></section>
       {s.growth && <section id="google" class="st-z"><h2>Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p>{`Im ${growth[s.growth].before.match(/^Im (\S+)/)[1]} zeigte Google ${s.client} ${growth[s.growth].before.match(/waren es ([\d.]+)/)[1]}‑mal am Tag, heute ${growth[s.growth].now}‑mal, im ${growth[s.growth].span}.`}</p></div></section>}
+      {s.slug === 'michaelshof-sammatz' && <figure class="wk-f"><PrBoard /><figcaption>So sieht das PR-Dashboard aus, hier mit Beispieldaten</figcaption></figure>}
       {s.detail && <figure class="wk-f"><img src={`/m/${s.detail[0]}.webp`} alt={s.detail[1]} loading="lazy" /><figcaption>{s.detail[1]}</figcaption></figure>}
       <section id="gehoert"><h2>Was dem Kunden gehört</h2><ul class="st-o">{s.owns.map((o) => <li>{o}</li>)}</ul></section>
       {s.quote && <figure class="st-q"><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}</figcaption></figure>}

@@ -8,7 +8,7 @@ const at = (p) => path === p || path.startsWith(p + '/');
 const pic = (u) => `/m/menu-${u.split('/').pop()}.webp`;
 const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 ---
-<header class="hd" data-hd>
+<header class:list={['hd', home && 'is-top']} data-hd>
   <div class="isl">
     <div class="isl-b">
       <a class="hd-logo" href="/" aria-label="Mango Studio, zur Startseite"><Fragment set:html={wordmark} /></a>
@@ -88,6 +88,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 <script is:inline>
   (function () {
     var h = document.querySelector('[data-hd]'); if (!h) return;
+    if (h.classList.contains('is-top')) { var top = function () { h.classList.toggle('is-top', window.scrollY < 24); }; window.addEventListener('scroll', top, { passive: true }); top(); }
     var open = null, timer;
     var btn = function (id) { return h.querySelector('[data-hd-open="' + id + '"]'); };
     var gone, fine = window.matchMedia('(hover: hover) and (min-width: 1024px)');

@@ -93,6 +93,9 @@
 
   name();
   var seen = function (e, f) { if (!window.IntersectionObserver) return f(); var io = new IntersectionObserver(function (x) { if (x[x.length - 1].isIntersecting) { io.disconnect(); f(); } }, { threshold: .3 }); io.observe(e); };
+  // The pictures of a demo load while the visitor is still reading above it, and those behind the other tabs right after.
+  var warm = function (r) { all('img', r).forEach(function (m) { var u = m.dataset.src || (m.loading === 'lazy' && m.getAttribute('src')); if (u) { new Image().src = u; if (!m.dataset.src) m.loading = 'eager'; } }); all('image', r).forEach(function (m) { new Image().src = m.getAttribute('href'); }); };
+  all('[data-px], [data-dm]').forEach(function (r) { if (!window.IntersectionObserver) return warm(r); var io = new IntersectionObserver(function (x) { if (x[0].isIntersecting) { io.disconnect(); warm(r); } }, { rootMargin: '1800px 0px' }); io.observe(r); });
   var start = {}, begun = {};
   all('[data-dm]').forEach(function (r) { var k = r.dataset.dm; start[k] = make[k] ? make[k](r) : window.MD[k](r, { all: all, one: one, nf: nf, tag: tag, el: el, press: press, clock: clock, O: O, still: still, firm: firm }); if (!r.closest('[data-px]')) seen(r, start[k]); });
   var px = one('[data-px]');
