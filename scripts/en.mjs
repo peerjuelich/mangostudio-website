@@ -2,7 +2,7 @@
 // Since 24 December 2026 the English pages are public: language selector in the menu, hreflang on both versions, own sitemap entries (astro.config.mjs).
 import fs from 'node:fs'; import path from 'node:path';
 const D = 'dist', { text, js, data } = JSON.parse(fs.readFileSync('content/en.json', 'utf8')), miss = {};
-const pages = ['index', 'leistungen', 'branchen', 'preise', 'ueber-uns', 'kontakt', 'kostenloser-check', 'ergebnisse', 'demos', ...(process.env.EN_ALL ? [] : [])];
+const pages = ['index', 'wissen', 'leistungen', 'branchen', 'preise', 'ueber-uns', 'kontakt', 'kostenloser-check', 'ergebnisse', 'demos', ...(process.env.EN_ALL ? [] : [])];
 const more = fs.existsSync('content/en-pages.json') ? JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')) : []; const all = [...pages, ...more].filter((p) => fs.existsSync(`${D}/${p}.html`));
 const dec = (s) => s.replace(/&#39;|&apos;/g, "'").replace(/&quot;|&#34;/g, '"').replace(/&nbsp;/g, '\u00a0').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)), enc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), att = (s) => enc(s).replace(/"/g, '&quot;');
 const word = { Hamburg: 'Hamburg', 'München': 'Munich', Bielefeld: 'Bielefeld', Wien: 'Vienna', 'Köln': 'Cologne', Berlin: 'Berlin', und: 'and', bringt: 'time', ihnen: 'will', Kontrolle: 'check-up', Beratung: 'consultation', Implantat: 'implant', 'Füllung': 'filling', Krone: 'crown', Zahnreinigung: 'cleaning', Bleaching: 'whitening', Mai: 'May', Okt: 'Oct', Dez: 'Dec', Vorlagen: 'Templates', Komfort: 'Comfort', Basis: 'Basic', Name: 'Name' };
@@ -33,6 +33,8 @@ for (const f of ['demo.js', 'demo-more.js', 'book.js']) { let s = fs.readFileSyn
 // "1.860 €" becomes "€1,860" in the programs
 const euro = (s) => { const k = " + '\\u00a0€"; let i = 0; while ((i = s.indexOf(')' + k, i)) >= 0) { let d = 0, j = i; for (; j >= 0; j--) { if (s[j] === ')') d++; if (s[j] === '(' && !--d) break; } while (/[\w.]/.test(s[j - 1])) j--; const e = i + 1 + k.length; s = s.slice(0, j) + "'€' + " + s.slice(j, i + 1) + (s[e] === "'" ? s.slice(e + 1) : " + '" + s.slice(e)); i = j + 6; } return s; };
 for (const f of ['demo.js', 'demo-more.js']) fs.writeFileSync(`${D}/js/en/${f}`, euro(fs.readFileSync(`${D}/js/en/${f}`, 'utf8')));
+// English articles recommend one another, never a German article
+const acs = {}; for (const f of fs.existsSync(`${D}/wissen`) ? fs.readdirSync(`${D}/wissen`) : []) if (f.endsWith('.html')) for (const m of fs.readFileSync(`${D}/wissen/${f}`, 'utf8').matchAll(/<li><a class="ac" href="\/(wissen\/[a-z0-9-]+)">[\s\S]*?<\/a><\/li>/g)) if (all.includes(m[1])) acs[m[1]] ??= m[0];
 const mods = {}; for (const f of fs.readdirSync(`${D}/_astro`)) if (/^(Radar|town).*\.js$/.test(f)) mods[f] = f.replace(/\.js$/, '.en.js');
 for (const [a, b] of Object.entries(mods)) { let s = jsTr(fs.readFileSync(`${D}/_astro/${a}`, 'utf8')).replace(/Baujahr um /g, 'Built around ').replace(/\\u00a0Mio\.\\u00a0€|\u00a0Mio\.\u00a0€| Mio\. €/g, ' million euros').replace(/, geschätzt/g, ', estimated').replace(/ m² Dachfläche/g, ' m² roof area').replace(/ m² Wohnfläche/g, ' m² living space'); for (const [x, y] of Object.entries(mods)) s = s.split(x).join(y); fs.writeFileSync(`${D}/_astro/${b}`, s); }
 const de = (p) => p === 'index' ? '/' : '/' + p, en = (p) => p === 'index' ? '/en' : '/en/' + p, S = 'https://mangostudio.ai';
@@ -44,17 +46,26 @@ const ld = (j) => { let ok = true; const url = (v) => { const u = v.replace(S, '
   const o = go(JSON.parse(j), ''); return ok ? `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>` : ''; };
 const urls = new Set(all.map((p) => p === 'index' ? '/' : '/' + p));
 for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8');
+  // The English overview holds only the English articles
+  if (p === 'wissen') { const L = Object.entries(acs).filter(([k]) => k !== 'wissen/studie-wen-chatgpt-empfiehlt');
+    h = h.replace(/<nav class="pl is-c"[\s\S]*?<\/nav>/, '').replace(/<a class="ins-v glw"[\s\S]*?<\/a>/, '').replace(/<div class="ins-l">[\s\S]*?<\/section>\s*<\/div>/, '')
+      .replace(/(<ul class="ins-g">)[\s\S]*?(<\/ul>)/, (_, a, b) => a + L.map(([k, v]) => `<li><a href="/${k}"><img src="${v.match(/src="([^"]+)"/)[1]}" alt="" loading="lazy" width="1400" height="933"><h3>${v.match(/<h3>([\s\S]*?)<\/h3>/)[1]}</h3><p>${v.match(/class="ac-k">([\s\S]*?)<\/p>/)[1]}</p></a></li>`).join('') + b + '<p class="ph-l is-de"><span data-t>We have more than 50 further articles in German. </span><a class="tl-a" href="/wissen" hreflang="de"><span data-t>Read them in German</span></a></p>'); }
+  // In an English article: glossary words without a link, German articles marked, buttons to the English service pages
+  if (p.startsWith('wissen/')) h = h.replace(/<main[\s\S]*?<\/main>/, (m) => m.replace(/<a [^>]*href="\/glossar\/[^"]*"[^>]*>([\s\S]*?)<\/a>/g, '<span>$1</span>').replace(/href="\/kategorie\/[^"]*"/g, 'href="/wissen"')
+      .replace(/href="\/geo-agentur"/g, 'href="/leistungen/sichtbarkeit-google-ki"').replace(/href="\/ki-agentur-kleine-unternehmen"/g, 'href="/leistungen"').replace(/href="\/seo-immobilienmakler"/g, 'href="/immobilienmakler"')
+      .replace(/(<a [^>]*href="\/((?:wissen\/)?[a-z0-9-]+)"[^>]*>[^<]*)(<\/a>)/g, (x, a, u, b) => all.includes(u) || u === 'vorlagen' || a.includes('class=') ? x : a + '<span data-t> (in German)</span>' + b));
+  if (p.startsWith('wissen/')) h = h.replace(/(<ul class="in is-grid">)[\s\S]*?(<\/ul>)/, (_, a, b) => a + Object.entries(acs).filter(([k]) => k !== p).slice(0, 3).map(([, v]) => v).join('') + b);
   if (p === 'index') h = h.replace(/(<h1 id="h1"[^>]*>)[\s\S]*?(<\/h1>)/, (_, a, b) => a + '<span style=\"--i:0\" data-t>' + 'The AI agency that brings you customers and takes work off your hands' + '</span>' + b);
-  let skip = null; h = h.split(/(<[^>]+>)/).map((x) => {
+  h = h.replace(/ihre-domain\.de\/sitemap/g, 'your-domain.com/sitemap').replace(/<th>Rechnung<\/th>/g, '<th><span data-t>Calculation</span></th>'); let skip = null; h = h.split(/(<[^>]+>)/).map((x) => {
     if (x[0] === '<') {
-      const t = (x.match(/^<\/?([a-z0-9]+)/i) || [])[1]; if (skip) { if (x === `</${skip}>`) skip = null; return x; } if ((t === 'script' || t === 'style') && !/^<\//.test(x)) skip = t;
+      const t = (x.match(/^<\/?([a-z0-9]+)/i) || [])[1]; if (skip) { if (x === `</${skip}>`) skip = null; return x; } if ((t === 'script' || t === 'style' || t === 'pre') && !/^<\//.test(x)) skip = t;
       if (/\sdata-t>/.test(x)) { skip = 'span'; return x.replace(' data-t', ''); }
       x = x.replace(/\s(alt|aria-label|placeholder)="([^"]+)"/g, (_, a, v) => ` ${a}="${att(tr(dec(v)))}"`).replace(/\s(data-(?:jobs|calls|firms|sc|b|c|alt))="([^"]*)"/g, (_, a, v) => { try { return ` ${a}="${att(JSON.stringify(deep(JSON.parse(dec(v)))))}"`; } catch { return _; } });
       if (t === 'meta' && /(name="description"|property="og:(title|description)")/.test(x)) x = x.replace(/content="([^"]*)"/, (_, v) => `content="${att(tr(dec(v)))}"`);
       x = x.replace(/\shref="(\/[^"#?]*)([#?][^"]*)?"/, (m, u, r = '') => { const c = u.length > 1 ? u.replace(/\/$/, '') : u; return urls.has(c) ? ` href="/en${c === '/' ? '' : c}${r}"` : m; }).replace(/\saction="\/kostenloser-check"/, ' action="/en/kostenloser-check"').replace(/src="\/js\/(demo|demo-more|book)\.js/, 'src="/js/en/$1.js').replace(/src="\/_astro\/([^"?]+)/, (m, f) => mods[f] ? `src="/_astro/${mods[f]}` : m);
       x = x.replace(/\sdata-src-b="([^"]*)"/, (m, v) => ` data-src-b="${att({ 'Ihre Website': 'Your website', 'Google-Bewertungen': 'Google reviews', Verzeichnisse: 'Directories', Fachartikel: 'Articles' }[v] || v)}"`); return x; }
     if (skip) return x; const o = tr(dec(x)); return o === dec(x) ? x : enc(o); }).join('');
-  h = h.replace(/<b data-out>([\d.]+)<\/b> €/g, (_, n) => `<b data-out>€${n.replace(/\./g, ',')}</b>`).replace(/(<output[^>]*>)([\d.]+) €/g, (_, a, n) => `${a}€${n.replace(/\./g, ',')}`).replace(/(<output[^>]*>\d+) Std\./g, '$1 hrs').replace(/<td>1\.360</g, '<td>1,360<').replace(/>Insights(<i|<\/a)/g, '>Insights (in German)$1');
+  h = h.replace(/<b data-out>([\d.]+)<\/b> €/g, (_, n) => `<b data-out>€${n.replace(/\./g, ',')}</b>`).replace(/(<output[^>]*>)([\d.]+) €/g, (_, a, n) => `${a}€${n.replace(/\./g, ',')}`).replace(/(<output[^>]*>\d+) Std\./g, '$1 hrs').replace(/<td>1\.360</g, '<td>1,360<');
   h = h.replace(/anruf-makler\.mp3" data-at="[^"]*"/g, 'anruf-makler-en.mp3" data-at="0,4.7,13,20.1,29.2"');
   h = h.replace(/value="Kostenlos prüfen lassen" data-wait="[^"]*"/g, 'value="Get my free check" data-wait="One moment please"');
   h = h.replace(/(<img[^>]*src="\/m\/shot-)([a-z]+)\.webp/g, (m, a, k) => fs.existsSync(`${D}/m/shot-${k}-en.webp`) ? `${a}${k}-en.webp` : m);

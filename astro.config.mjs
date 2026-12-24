@@ -10,7 +10,7 @@ const articleDates = Object.fromEntries(fs.readdirSync('content/wissen').filter(
 }).filter(([s, d]) => s && d));
 
 // The English pages are written by scripts/en.mjs after the build, so the sitemap gets them here.
-const enPages = ['', '/leistungen', '/branchen', '/preise', '/ueber-uns', '/kontakt', '/kostenloser-check', '/ergebnisse', '/demos', ...JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')).map((p) => '/' + p)].map((p) => 'https://mangostudio.ai/en' + p);
+const enPages = ['', '/leistungen', '/branchen', '/preise', '/ueber-uns', '/kontakt', '/kostenloser-check', '/ergebnisse', '/demos', '/wissen', ...JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')).map((p) => '/' + p)].map((p) => 'https://mangostudio.ai/en' + p);
 
 export default defineConfig({
   site: 'https://mangostudio.ai',

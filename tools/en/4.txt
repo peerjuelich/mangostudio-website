@@ -1329,3 +1329,424 @@ ab 4.900 €	from €4,900
 Bei uns beginnt ein KI-Telefonassistent bei 1.490 € Einrichtung und 149 € im Monat, eine Automatisierung bei 1.900 € und Software nach Maß bei 4.900 €. Den Festpreis kennen Sie vor dem Start.	With us, an AI phone assistant starts at €1,490 for setup and €149 a month, an automation at €1,900 and custom software at €4,900. You know the fixed price before we start.
 Je nachdem, was die Software können soll. Den Festpreis kennen Sie, bevor wir anfangen.	Depending on what the software needs to do. You know the fixed price before we start.
 Bei uns beginnt ein KI-Telefonassistent bei 1.490 € Einrichtung und 149 € im Monat, eine Automatisierung oder Software nach Maß bei 1.900 €, je nach Umfang. Den Festpreis kennen Sie vor dem Start.	With us, an AI phone assistant starts at €1,490 for setup and €149 a month, and an automation or custom software at €1,900, depending on the scope. You know the fixed price before we start.
+Bei ChatGPT gefunden werden: Was zählt | Mango Studio	How to get found in ChatGPT: what counts | Mango Studio
+ChatGPT findet Ihr Unternehmen, wenn es bei seiner Websuche auf Seiten stößt, die klar sagen, was Sie tun und wo: Ihre eigene Website, Verzeichnisse und Karteneinträge. Damit das klappt, muss Ihre Website den Crawler OAI-SearchBot hereinlassen, und Ihre Profile bei Google und Bing müssen vollständig sein.	ChatGPT finds your business when its web search comes across pages that clearly say what you do and where: your own website, directories and map listings. For that to work, your website has to let the crawler OAI-SearchBot in, and your profiles on Google and Bing have to be complete.
+Von	By
+, 11 Min. Lesezeit	, 11 min read
+Inhalt	Contents
+In diesem Artikel	In this article
+Wie entscheidet ChatGPT, welche Firmen es nennt?	How does ChatGPT decide which businesses to name?
+Warum empfiehlt ChatGPT meine Firma nicht?	Why doesn't ChatGPT recommend my business?
+Wie lassen Sie ChatGPT auf Ihre Website?	How do you let ChatGPT onto your website?
+Was muss auf Ihrer Website stehen?	What does your website need to say?
+Warum sind Ihre Profile bei Google und Bing so wichtig?	Why do your Google and Bing profiles matter so much?
+Welche Rolle spielen Verzeichnisse und Bewertungen?	What role do directories and reviews play?
+Wie lange dauert es, bis ChatGPT Sie nennt?	How long does it take until ChatGPT names you?
+Kann jemand garantieren, dass ChatGPT mich nennt?	Can anyone guarantee that ChatGPT will name me?
+Wie prüfen Sie, ob ChatGPT Ihr Unternehmen nennt?	How do you check whether ChatGPT names your business?
+Was Mango Studio dafür tut	What Mango Studio does for you
+Kurz gesagt	In short
+Was ChatGPT tut	What ChatGPT does
+Was Sie dafür tun können	What you can do about it
+Sucht im Web, unter anderem über Bing	Searches the web, among other ways through Bing
+Bing Places anlegen und Ihre Website bei Bing anmelden	Create a Bing Places listing and register your website with Bing
+Liest Ihre eigenen Seiten	Reads your own pages
+Auf jeder Seite klar sagen, was Sie tun, für wen und wo	Say clearly on every page what you do, for whom and where
+Liest Verzeichnisse	Reads directories
+Einträge vollständig und überall gleich halten	Keep your entries complete and identical everywhere
+Liest Karteneinträge in der Nähe	Reads map listings nearby
+Google-Unternehmensprofil und Bing Places vollständig pflegen	Keep your Google Business Profile and Bing Places complete
+Braucht Zugang zu Ihrer Website	Needs access to your website
+Den Crawler OAI-SearchBot in der robots.txt erlauben	Allow the crawler OAI-SearchBot in your robots.txt
+Zitiert Seiten als Quelle	Cites pages as sources
+Seiten schreiben, die eine Kundenfrage direkt beantworten	Write pages that answer a customer question directly
+Entscheidet selbst	Decides for itself
+Keine Garantie kaufen, sondern regelmäßig messen	Don't buy a guarantee, measure regularly instead
+Wenn jemand ChatGPT nach einem Anbieter fragt, passiert im Hintergrund mehr, als man sieht. Mit eingeschalteter Websuche schickt ChatGPT eine Suchanfrage ins Web.	When someone asks ChatGPT for a provider, more happens in the background than you can see. With web search switched on, ChatGPT sends a query out to the web.
+OpenAI Hilfe zur ChatGPT-Suche	OpenAI help page on ChatGPT search
+). ChatGPT liest dann einige der gefundenen Seiten, fasst sie zusammen und schreibt daraus eine Antwort. Unter der Antwort stehen die Seiten, auf die es sich stützt.	). ChatGPT then reads some of the pages it finds, summarises them and writes an answer. Below the answer you see the pages it relied on.
+Ohne Websuche antwortet ChatGPT aus dem, was es beim Training gelernt hat. Diese Antworten sind oft veraltet und nennen bei lokalen Fragen selten konkrete Firmen. Für Ihr Unternehmen ist deshalb vor allem die Websuche entscheidend. Wer dort nicht gefunden wird, kommt in der Antwort nicht vor.	Without web search, ChatGPT answers from what it learned in training. Those answers are often out of date and rarely name specific businesses for local questions. So web search is what matters most for your business. If you can't be found there, you won't appear in the answer.
+Daraus ergibt sich eine einfache Kette. ChatGPT muss Ihre Seiten finden können. Es muss sie lesen dürfen. Und es muss darin verstehen, was Sie anbieten und wo. Fehlt ein Glied, fällt Ihr Name nicht, auch wenn Sie die passende Firma für die Frage wären.	That gives you a simple chain. ChatGPT has to be able to find your pages. It has to be allowed to read them. And it has to understand from them what you offer and where. If one link is missing, your name won't come up, even if you would be the right business for the question.
+Was ChatGPT liest	What ChatGPT reads
+Wir haben gezählt, welche Seiten ChatGPT in unserem eigenen Test als Quelle angibt. 61 % waren die Leistungsseiten der Firmen selbst, 16 % Verzeichnisse, 6 % Bestenlisten und 4 % Artikel. Ihre eigene Website ist also die wichtigste Quelle, die Sie selbst in der Hand haben.	We counted which pages ChatGPT gave as sources in our own test. 61% were the businesses' own service pages, 16% directories, 6% best-of lists and 4% articles. So your own website is the most important source, and the one you control yourself.
+Außerdem nannte ChatGPT bevorzugt Firmen in der Nähe der Person, die fragt. In Antworten mit Karte hatten alle 17 genannten Agenturen ein sichtbares Büro in der Stadt. ChatGPT liest also auch Karteneinträge und verbindet sie mit dem Standort der fragenden Person.	ChatGPT also preferred businesses close to the person asking. In answers with a map, all 17 agencies named had a visible office in the city. So ChatGPT reads map listings too and connects them with where the person is.
+Wenn ChatGPT Ihre Wettbewerber nennt und Sie nicht, liegt das fast immer an einer von wenigen Ursachen. Gehen Sie die folgenden Punkte der Reihe nach durch. Oft trifft mehr als einer zu.	If ChatGPT names your competitors but not you, it is almost always down to one of a few causes. Work through the following points in order. Often more than one applies.
+ChatGPT darf Ihre Website nicht lesen	ChatGPT isn't allowed to read your website
+Jede Website hat eine Datei namens robots.txt. Darin steht, welche Programme die Seite lesen dürfen. Ist dort der	Every website has a file called robots.txt. It says which programs may read the site. If the
+Crawler	crawler
+OAI-SearchBot gesperrt, kann ChatGPT Ihre Seiten für seine Suche nicht nutzen. Manchmal ist das Absicht, oft ein Versehen: eine alte Einstellung, ein Plugin oder eine Firewall beim Hosting-Anbieter, die unbekannte Bots blockiert.	OAI-SearchBot is blocked there, ChatGPT can't use your pages for its search. Sometimes that is intentional, often it is an accident: an old setting, a plugin or a firewall at the hosting provider that blocks unknown bots.
+Ihre Website sagt nicht klar, was Sie tun und wo	Your website doesn't clearly say what you do and where
+Viele Startseiten beginnen mit einem Slogan. Das liest sich gut, hilft der KI aber nicht. ChatGPT sucht nach klaren Aussagen: Welche Leistung bieten Sie an? Für wen? In welcher Stadt oder Region? Steht das nicht ausdrücklich auf der Seite, kann ChatGPT Sie keiner Frage zuordnen.	Many homepages start with a slogan. That reads well but doesn't help the AI. ChatGPT looks for clear statements: which service do you offer? For whom? In which city or region? If the page doesn't say it, ChatGPT can't match you to a question.
+Sie fehlen bei Bing	You are missing from Bing
+ChatGPT sucht unter anderem über Bing, deshalb zählt Ihre Sichtbarkeit dort. Viele Unternehmen kümmern sich nur um Google. Haben Sie keinen Eintrag bei	ChatGPT searches through Bing among other ways, so your visibility there counts. Many companies only look after Google. If you have no entry in
+Bing Places	Bing Places
+und ist Ihre Website bei Bing nicht angemeldet, sinkt die Chance, dass ChatGPT Sie überhaupt findet.	and your website isn't registered with Bing, the chance that ChatGPT finds you at all goes down.
+Ihre Angaben widersprechen sich	Your details contradict each other
+Steht in einem Verzeichnis eine alte Adresse, in einem anderen eine falsche Telefonnummer und auf der Website ein anderer Firmenname, weiß die KI nicht, welche Angabe stimmt. Im schlimmsten Fall verwechselt sie Sie mit einer anderen Firma.	If one directory has an old address, another a wrong phone number and your website a different company name, the AI doesn't know which one is right. In the worst case it confuses you with another company.
+Genau das ist einer unserer Kundinnen in Hamburg passiert. Ihre Telefonnummer und Adresse zeigten noch auf ihr altes Unternehmen, und KI-Assistenten und Google mischten die beiden Firmen.	That is exactly what happened to one of our clients in Hamburg. Her phone number and address still pointed to her old business, and AI assistants and Google mixed up the two companies.
+Ihr Standort ist nicht sichtbar	Your location isn't visible
+Ohne sichtbare Adresse in der Stadt, nach der gefragt wird, landen Sie kaum in einer Kartenantwort. Wenn Sie in mehreren Orten arbeiten, aber nur eine Adresse haben, braucht jeder Ort eine eigene Seite, die erklärt, was Sie dort anbieten.	Without a visible address in the city people ask about, you will hardly appear in a map answer. If you work in several towns but only have one address, each town needs its own page that explains what you offer there.
+Ihre Wettbewerber haben mehr Belege	Your competitors have more evidence
+Die KI nennt bevorzugt Firmen, über die sie viel Gutes lesen kann. Dazu gehören Bewertungen, Erwähnungen auf	The AI prefers to name businesses it can read a lot of good things about. That includes reviews, mentions on
+Ranking-Seiten	ranking pages
+und Artikel. Die zuerst genannten Makler hatten 4,9 bis 5,0 Sterne.	and articles. The estate agents named first had 4.9 to 5.0 stars.
+Der erste Schritt ist technisch und dauert wenige Minuten. Rufen Sie in Ihrem Browser Ihre-Domain.de/robots.txt auf. Sie sehen dann eine kurze Textdatei. Suchen Sie nach den Einträgen für OAI-SearchBot und GPTBot. Steht dort „Disallow: /“, ist der Zugang gesperrt.	The first step is technical and takes a few minutes. Open your-domain.com/robots.txt in your browser. You will see a short text file. Look for the entries for OAI-SearchBot and GPTBot. If it says "Disallow: /" there, access is blocked.
+OpenAI nutzt mehrere Crawler mit unterschiedlichen Aufgaben. OAI-SearchBot liest Seiten für die Suche in ChatGPT. ChatGPT-User ruft Seiten auf, wenn ein Nutzer ChatGPT direkt auf eine Seite schickt. GPTBot sammelt Inhalte für das Training der Modelle. Für die Frage, ob ChatGPT Sie in seiner Suche findet, ist OAI-SearchBot entscheidend.	OpenAI uses several crawlers with different jobs. OAI-SearchBot reads pages for search in ChatGPT. ChatGPT-User opens pages when someone sends ChatGPT directly to a page. GPTBot collects content for training the models. For the question of whether ChatGPT finds you in its search, OAI-SearchBot is the one that counts.
+Eine robots.txt, die Suchmaschinen und KI-Assistenten hereinlässt, kann so aussehen:	A robots.txt that lets search engines and AI assistants in can look like this:
+User-agent: * Allow: / User-agent: Googlebot Allow: / User-agent: Bingbot Allow: / User-agent: OAI-SearchBot Allow: / User-agent: ChatGPT-User Allow: / User-agent: GPTBot Allow: / Sitemap: https://ihre-domain.de/sitemap.xml	User-agent: * Allow: / User-agent: Googlebot Allow: / User-agent: Bingbot Allow: / User-agent: OAI-SearchBot Allow: / User-agent: ChatGPT-User Allow: / User-agent: GPTBot Allow: / Sitemap: https://your-domain.com/sitemap.xml
+Prüfen Sie danach, ob Ihr Hosting-Anbieter oder eine Firewall Bots zusätzlich blockiert. Das sehen Sie nicht in der robots.txt, sondern nur in den Einstellungen Ihres Anbieters. Fragen Sie im Zweifel nach.	Then check whether your hosting provider or a firewall also blocks bots. You won't see that in the robots.txt, only in your provider's settings. If in doubt, ask them.
+Bei Bing anmelden	Register with Bing
+Melden Sie Ihre Website außerdem in den Bing Webmaster Tools an und reichen Sie dort Ihre Sitemap ein. Das ist kostenlos. So weiß Bing, welche Seiten es auf Ihrer Website gibt, und kann sie schneller aufnehmen. Weil ChatGPT unter anderem über Bing sucht, hilft dieser Schritt auch dort.	Also register your website in Bing Webmaster Tools and submit your sitemap there. It's free. That way Bing knows which pages your website has and can add them faster. Because ChatGPT searches through Bing among other ways, this step helps there too.
+Wenn ChatGPT Ihre Seiten lesen darf, entscheidet der Inhalt. Die KI sucht nach Seiten, die eine Frage klar beantworten. Schreiben Sie deshalb so, dass ein Fremder nach dem ersten Absatz weiß, was Sie anbieten, für wen und wo.	Once ChatGPT is allowed to read your pages, the content decides. The AI looks for pages that answer a question clearly. So write in a way that a stranger knows after the first paragraph what you offer, for whom and where.
+Der erste Absatz jeder Seite	The first paragraph of every page
+Beginnen Sie jede wichtige Seite mit einem Satz wie diesem: Wir sind ein Malerbetrieb in Bielefeld und streichen Wohnungen, Häuser und Gewerbeflächen im Kreis Gütersloh. Das klingt schlicht. Genau deshalb funktioniert es. Die KI findet darin die Leistung, die Kunden und den Ort in einem Satz.	Start every important page with a sentence like this: We are a painting company in Bielefeld and paint apartments, houses and commercial spaces in the Gütersloh district. It sounds plain, and that is why it works. The AI finds the service, the customers and the place in one sentence.
+Eine Seite pro Leistung und Ort	One page per service and place
+Legen Sie für jede Leistung eine eigene Seite an. Eine Seite, die zehn Leistungen in Stichworten aufzählt, beantwortet keine einzige Frage richtig. Wenn Sie in mehreren Städten arbeiten, gilt dasselbe für jeden Ort. Jede Seite sollte die Frage beantworten, die ein Kunde zu genau dieser Leistung oder diesem Ort stellt.	Create a separate page for each service. A page that lists ten services in keywords doesn't answer a single question properly. If you work in several cities, the same goes for each place. Every page should answer the question a customer has about exactly this service or this place.
+Preise, Ablauf und häufige Fragen	Prices, process and common questions
+Kunden fragen die KI oft konkret: Was kostet das? Wie lange dauert es? Wie läuft es ab? Wenn Ihre Website diese Fragen beantwortet, hat ChatGPT etwas zu zitieren. Ein Abschnitt mit häufigen Fragen auf jeder Leistungsseite hilft dabei. Schreiben Sie die Antworten so, dass sie auch ohne den Rest der Seite verständlich sind.	Customers often ask the AI specific questions: What does it cost? How long does it take? How does it work? If your website answers these questions, ChatGPT has something to quote. A section with common questions on every service page helps. Write the answers so that they make sense without the rest of the page.
+Eine Faktenseite	A facts page
+Eine Faktenseite fasst die wichtigsten Angaben zu Ihrem Unternehmen auf einer Seite zusammen: Name, Leistungen, Standort, Gründer, Sprachen, Preise und Kontakt. Sie hilft der KI, Ihr Unternehmen richtig zu beschreiben. Ein Beispiel ist unsere	A facts page sums up the key details of your company on one page: name, services, location, founders, languages, prices and contact. It helps the AI describe your business correctly. One example is our
+Seite über Mango Studio	page about Mango Studio
+Strukturierte Daten	Structured data
+sind Code auf einer Seite, der Suchmaschinen und KI genau sagt, worum es geht: um ein Unternehmen, eine Leistung, eine Frage mit Antwort oder einen Artikel. Besucher sehen diesen Code nicht. Für Maschinen macht er Ihre Angaben eindeutig. Die meisten Website-Baukästen bieten dafür Felder oder Erweiterungen an.	is code on a page that tells search engines and AI exactly what it is about: a company, a service, a question with an answer or an article. Visitors don't see this code. For machines it makes your details unambiguous. Most website builders offer fields or extensions for it.
+Ihr	Your
+ist Ihr kostenloser Eintrag bei Google Suche und Google Maps, mit Adresse, Öffnungszeiten, Fotos und Bewertungen. Bing Places ist das Gegenstück von Microsoft. Beide Profile werden von KI-Assistenten gelesen, wenn es um Firmen in einer bestimmten Gegend geht.	is your free entry in Google Search and Google Maps, with address, opening hours, photos and reviews. Bing Places is Microsoft's counterpart. AI assistants read both profiles when someone asks about businesses in a particular area.
+Ein vollständiges Profil enthält:	A complete profile includes:
+den genauen Firmennamen, so wie er auch auf Ihrer Website steht	your exact company name, just as it appears on your website
+Adresse, Telefonnummer und Website	address, phone number and website
+Öffnungszeiten, auch an Feiertagen	opening hours, including public holidays
+die passenden Kategorien und alle Leistungen einzeln	the right categories and every service listed separately
+eine Beschreibung, die sagt, was Sie tun und wo	a description that says what you do and where
+aktuelle Fotos von Ihrem Team, Ihren Räumen und Ihrer Arbeit	current photos of your team, your premises and your work
+Antworten auf Bewertungen	replies to reviews
+Prüfen Sie beide Profile einmal im Quartal. Kleine Fehler schleichen sich schnell ein, etwa geänderte Öffnungszeiten oder eine neue Telefonnummer, die nur an einer Stelle aktualisiert wurde.	Check both profiles once a quarter. Small mistakes creep in quickly, such as changed opening hours or a new phone number that was only updated in one place.
+Verzeichnisse waren in unserem Test nach der eigenen Website die zweithäufigste Quelle von ChatGPT. Wichtig ist weniger die Zahl der Einträge als ihre Qualität. Suchen Sie die Verzeichnisse, die in Ihrer Branche und Region genutzt werden, und pflegen Sie dort vollständige, einheitliche Angaben.	In our test, directories were ChatGPT's second most common source after the businesses' own websites. Quality matters more than the number of entries. Find the directories people use in your industry and region, and keep complete, consistent details there.
+Bewertungen sind für lokale Unternehmen ein starkes Signal. Die KI liest sie und nutzt sie, um Empfehlungen zu begründen. Wie Sie systematisch mehr Bewertungen bekommen, ohne gegen die Regeln von Google zu verstoßen, lesen Sie im Artikel	Reviews are a strong signal for local businesses. The AI reads them and uses them to justify its recommendations. You can read how to get more reviews systematically without breaking Google's rules in the article
+Wie bekomme ich mehr Google-Bewertungen?	How do I get more Google reviews?
+Das lässt sich nicht genau vorhersagen. Technische Korrekturen wie eine geänderte robots.txt oder ein neuer Bing-Eintrag sind schnell gemacht. Bis die Suchmaschinen Ihre Seiten neu gelesen haben und die KI sie in ihren Antworten nutzt, vergeht Zeit. Wann das geschieht, bestimmen die Systeme selbst.	It can't be predicted exactly. Technical corrections such as a changed robots.txt or a new Bing entry are done quickly. It takes time until the search engines have read your pages again and the AI uses them in its answers. The systems decide when that happens.
+Deshalb ist es wichtig, mit einem festen Ausgangspunkt zu starten. Stellen Sie die Fragen Ihrer Kunden vor der ersten Änderung und halten Sie die Antworten mit Datum fest. Stellen Sie dieselben Fragen danach jeden Monat neu. Nur so sehen Sie, ob und wann sich etwas bewegt.	That's why it matters to start from a fixed point. Ask your customers' questions before the first change and keep the answers with the date. Then ask the same questions again every month. Only then can you see whether and when something moves.
+Nein. Niemand kann garantieren, dass ChatGPT eine bestimmte Firma nennt. OpenAI entscheidet, wie ChatGPT sucht und antwortet, und die Antworten ändern sich. Wer Ihnen eine garantierte Nennung oder einen festen Platz verspricht, verspricht etwas, das er nicht in der Hand hat.	No. Nobody can guarantee that ChatGPT names a particular business. OpenAI decides how ChatGPT searches and answers, and the answers change. Anyone who promises you a guaranteed mention or a fixed position is promising something that is out of their hands.
+Was man versprechen kann, ist die Arbeit: eine Website, die ChatGPT lesen darf und versteht, vollständige Profile, einheitliche Angaben und Inhalte, die Kundenfragen beantworten. Und man kann ehrlich messen, was sich danach verändert. Woran Sie eine seriöse Agentur erkennen, lesen Sie im Artikel	What can be promised is the work: a website ChatGPT is allowed to read and understands, complete profiles, consistent details and content that answers customer questions. And you can measure honestly what changes afterwards. How to recognise a trustworthy agency is covered in the article
+Woran erkenne ich eine gute SEO- und GEO-Agentur?	How do I recognise a good SEO and GEO agency?
+Sie können es selbst testen. Öffnen Sie ChatGPT in einem privaten Browserfenster, ohne sich anzumelden, und schalten Sie die Websuche ein. Stellen Sie eine Frage, wie ein Kunde sie stellen würde, mit Ihrer Leistung und Ihrer Stadt. Notieren Sie, welche Firmen genannt werden und welche Seiten als Quelle darunter stehen. Wiederholen Sie das mit zwei oder drei weiteren typischen Fragen.	You can test it yourself. Open ChatGPT in a private browser window without logging in and switch on web search. Ask a question the way a customer would, with your service and your city. Note which businesses are named and which pages appear as sources below. Repeat this with two or three other typical questions.
+Schneller geht es mit unserem Kostenlosen Check. Sie geben Ihre Website ein, und innerhalb von 24 Stunden schicken wir Ihnen per WhatsApp oder E-Mail Ihren Wert von 1 bis 5, die Antwort von ChatGPT Wort für Wort mit Datum und die Firmen, die ChatGPT statt Ihnen nennt, geprüft von einem der Gründer. Ohne Verkaufsgespräch.	Our free check is faster. You enter your website, and within 24 hours we send you your score from 1 to 5 by WhatsApp or email, ChatGPT's answer word for word with the date, and the businesses ChatGPT names instead of you, checked by one of the founders. No sales call.
+Kostenlosen Check starten	Start the free check
+In der	In the
+stellen wir ChatGPT und Google die Fragen, die Ihre Kunden stellen, vergleichen Sie mit Ihren drei wichtigsten Wettbewerbern und geben Ihnen eine Liste der Änderungen, sortiert nach Wirkung, mit Festpreis. Fertig in 5 Arbeitstagen, ab 990 €.	we ask ChatGPT and Google the questions your customers ask, compare you with your three most important competitors and give you a list of changes, sorted by impact, with a fixed price. Ready in 5 working days, from €990.
+Die GEO-Agentur für Unternehmen, die ChatGPT nennen soll	The GEO agency for companies that ChatGPT should name
+GEO-Agentur für kleine und mittlere Unternehmen: Wir sorgen dafür, dass ChatGPT und die KI-Antworten von Google Ihren Namen nennen. Analyse ab 990 €.	GEO agency for small and medium-sized companies: we make sure ChatGPT and Google's AI answers name you. Analysis from €990.
+Leistung und Preise	Service and prices
+Oder zuerst kostenlos prüfen lassen	Or get a free check first
+Welche Suchmaschine nutzt ChatGPT?	Which search engine does ChatGPT use?
+Mit eingeschalteter Websuche nutzt ChatGPT externe Suchanbieter, darunter Bing. Deshalb lohnt sich ein vollständiger Eintrag bei Bing Places und die Anmeldung Ihrer Website in den Bing Webmaster Tools.	With web search switched on, ChatGPT uses external search providers, including Bing. That's why a complete entry in Bing Places and registering your website in Bing Webmaster Tools are worth it.
+Was ist OAI-SearchBot?	What is OAI-SearchBot?
+OAI-SearchBot ist der Crawler, mit dem OpenAI Websites für die Suche in ChatGPT liest. Ist er in Ihrer robots.txt gesperrt, kann ChatGPT Ihre Seiten für seine Suche nicht nutzen.	OAI-SearchBot is the crawler OpenAI uses to read websites for search in ChatGPT. If it is blocked in your robots.txt, ChatGPT can't use your pages for its search.
+Muss ich dafür eine neue Website bauen?	Do I need to build a new website for this?
+Meist nicht. In den meisten Fällen reicht es, die bestehende Website so zu überarbeiten, dass sie klar sagt, was Sie tun und wo, und dass ChatGPT sie lesen darf.	Usually not. In most cases it is enough to rework the existing website so that it clearly says what you do and where, and so that ChatGPT is allowed to read it.
+Warum nennt ChatGPT Firmen aus meiner Nachbarschaft, aber nicht mich?	Why does ChatGPT name businesses in my neighbourhood but not me?
+ChatGPT nennt bevorzugt Firmen in der Nähe der fragenden Person und stützt sich dabei auf Karteneinträge und Verzeichnisse. Prüfen Sie, ob Ihre Adresse überall sichtbar und einheitlich ist.	ChatGPT prefers businesses near the person asking and relies on map listings and directories. Check that your address is visible and identical everywhere.
+Kann ich ChatGPT bezahlen, damit es mich nennt?	Can I pay ChatGPT to name me?
+Nein. Niemand kann eine Nennung garantieren. Sie können aber die Quellen verbessern, die ChatGPT liest, und regelmäßig messen, was sich ändert.	No. Nobody can guarantee a mention. But you can improve the sources ChatGPT reads and measure regularly what changes.
+Muss ich bei ChatGPT angemeldet sein?	Do I have to be registered with ChatGPT?
+Nein. Für Unternehmen gibt es bei ChatGPT keine Anmeldung. ChatGPT liest Ihre Website und Ihre Einträge, zum Beispiel bei Bing Places, deshalb zählen diese.	No. ChatGPT has no registration for businesses. It reads your website and your entries, for example in Bing Places, which is why those count.
+Quellen	Sources
+OpenAI: Overview of OpenAI Crawlers	OpenAI: Overview of OpenAI Crawlers
+(OAI-SearchBot, ChatGPT-User, GPTBot)	(OAI-SearchBot, ChatGPT-User, GPTBot)
+Weiterlesen	Keep reading
+Passend dazu:	Related:
+Fünf Fragen, die Sie jeder SEO- und GEO-Agentur stellen sollten, typische Warnsignale und warum niemand eine Empfehlung durch ChatGPT garantieren kann.	Five questions to ask every SEO and GEO agency, typical warning signs and why nobody can guarantee a recommendation by ChatGPT.
+Wen empfiehlt ChatGPT? Unser Test mit 20 Fragen in 8 Städten	Who does ChatGPT recommend? Our test with 20 questions in 8 cities
+Wir haben ChatGPT und Google 20 Kundenfragen gestellt. ChatGPT nannte im Schnitt sechs Betriebe, und nur rund jeder vierte blieb bei jeder Wiederholung dabei.	We asked ChatGPT and Google 20 customer questions. ChatGPT named six businesses on average, and only about one in four stayed in every repeat.
+GEO-Agenturen im Vergleich: 10 Anbieter mit Preisen	GEO agencies compared: 10 providers with prices
+Zehn GEO-Agenturen für Deutschland im Vergleich: Sitz, veröffentlichte Preise, Laufzeit und für wen sie passen. Mit sieben Fragen für das erste Gespräch. Stand Dezember 2026.	Ten GEO agencies for Germany compared: location, published prices, contract length and who they suit. With seven questions for the first conversation. December 2026.
+Was kostet GEO-Optimierung? Preise 2026 | Mango Studio	What does GEO cost? Prices in 2026 | Mango Studio
+Ein GEO-Audit beginnt bei den 25 deutschen Agenturen, die wir verglichen haben, bei 500 €, die einmalige Umsetzung bei 1.499 € und die laufende Betreuung bei 249 € im Monat. Nach oben reichen die Preise bis 5.000 € für die Umsetzung.	Among the 25 German agencies we compared, a GEO audit starts at €500, one-time implementation at €1,499 and ongoing support at €249 a month. At the upper end, prices reach €5,000 for implementation.
+Was ist GEO-Optimierung überhaupt?	What is GEO in the first place?
+Wie haben wir die Preise erhoben?	How did we collect the prices?
+Was kostet ein GEO-Audit?	What does a GEO audit cost?
+Was kostet die Umsetzung?	What does implementation cost?
+Was kostet die laufende Betreuung pro Monat?	What does ongoing support cost per month?
+Was kostet SEO im Monat?	What does SEO cost per month?
+Was kosten Google Ads und Werbung zusätzlich?	What do Google Ads and advertising cost on top?
+Was kosten Freiberufler?	What do freelancers cost?
+Woran erkennen Sie ein faires Angebot?	How do you recognise a fair offer?
+Lohnt sich GEO-Optimierung für mein Unternehmen?	Is GEO worth it for my company?
+Kann ich GEO-Optimierung selbst machen?	Can I do GEO myself?
+Leistung	Service
+Niedrigster Preis	Lowest price
+Mittlerer Preis	Median price
+Höchster Preis	Highest price
+Audit (Bestandsaufnahme)	Audit (taking stock)
+Einmalige Umsetzung	One-time implementation
+Laufende Betreuung pro Monat	Ongoing support per month
+Anzeigenbetreuung pro Monat	Ad management per month
+keine Angabe	not stated
+Freiberufler pro Tag	Freelancer per day
+steht für Generative Engine Optimization. Gemeint ist die Arbeit daran, dass KI-Assistenten wie ChatGPT und die KI von Google ein Unternehmen in ihren Antworten nennen und als Quelle zitieren. Wer heute bei ChatGPT fragt, welcher Anbieter in seiner Stadt eine bestimmte Aufgabe übernimmt, bekommt keine Liste mit zehn blauen Links. Er bekommt eine kurze Antwort mit wenigen Namen.	stands for Generative Engine Optimization. It means working towards AI assistants such as ChatGPT and Google's AI naming a business in their answers and citing it as a source. Anyone who asks ChatGPT today which provider in their city does a certain job doesn't get a list of ten blue links. They get a short answer with a few names.
+, also Suchmaschinenoptimierung, sorgt dafür, dass Ihre Website in der normalen Trefferliste von Google weit oben steht. GEO sorgt dafür, dass Sie in der Antwort über dieser Liste und in ChatGPT genannt werden. Beides hängt zusammen, ist aber nicht dasselbe. Den Unterschied erklären wir ausführlich im Artikel	, or search engine optimisation, makes sure your website ranks high in Google's normal results. GEO makes sure you are named in the answer above that list and in ChatGPT. The two are connected but not the same. We explain the difference in detail in the article
+Weil GEO ein junges Feld ist, gibt es noch keine festen Marktpreise. Jede Agentur schnürt ihre Pakete anders, nennt sie anders und rechnet anders ab. Genau deshalb haben wir nachgesehen, was Agenturen verlangen.	Because GEO is a young field, there are no fixed market prices yet. Every agency puts its packages together differently, names them differently and charges differently. That is exactly why we looked up what agencies charge.
+Wir haben die Websites von 25 deutschen Agenturen geprüft, die GEO-Optimierung anbieten. Stichtag war der 19.10.2026. Berücksichtigt haben wir nur Preise, die die Agenturen selbst öffentlich nennen, also auf ihrer Website, in einer Preisliste oder in einem Paket mit Preisangabe. Preise, die erst nach einem Gespräch genannt werden, kennen wir nicht und haben wir nicht geschätzt.	We checked the websites of 25 German agencies that offer GEO. The cut-off date was 19 October 2026. We only counted prices that the agencies publish themselves, on their website, in a price list or in a package with a price. We don't know prices that are only given after a conversation, and we didn't estimate them.
+Die Angebote haben wir in vier Gruppen eingeteilt: das Audit, also eine einmalige Bestandsaufnahme; die einmalige Umsetzung; die laufende Betreuung pro Monat; und die Betreuung von Anzeigen. Zusätzlich haben wir die Tagessätze von Freiberuflern notiert, die GEO-Leistungen anbieten.	We sorted the offers into four groups: the audit, a one-time stocktake; one-time implementation; ongoing support per month; and ad management. We also noted the day rates of freelancers who offer GEO services.
+Ein Audit beginnt bei den geprüften Agenturen bei 500 €.	Among the agencies we checked, an audit starts at €500.
+Ein Audit beantwortet die Frage: Wo stehen Sie heute, und was sollten Sie zuerst ändern? Ein gutes Audit stellt dazu die Fragen, die Ihre Kunden stellen, in ChatGPT und bei Google. Es zeigt, wer statt Ihnen genannt wird und welche Quellen die KI dafür nutzt. Und es prüft Ihre Website, Ihr	An audit answers the question: where do you stand today, and what should you change first? A good audit asks ChatGPT and Google the questions your customers ask. It shows who is named instead of you and which sources the AI uses for that. And it checks your website, your
+, Ihre Bewertungen und Ihre Einträge in Verzeichnissen.	, your reviews and your directory entries.
+Worauf Sie bei einem Audit achten sollten	What to look for in an audit
+Der Preis allein sagt wenig. Wichtiger ist, was am Ende in Ihren Händen liegt. Fragen Sie vorher nach drei Dingen. Erstens: Werden Fragen gestellt, die Kunden stellen, und bekommen Sie die Antworten als Screenshot mit Datum?	The price alone says little. What you hold in your hands at the end matters more. Ask about three things beforehand. First: will they use questions that customers ask, and will you get the answers as a screenshot with a date?
+Zweitens: Werden Sie mit Ihren wichtigsten Wettbewerbern verglichen? Drittens: Bekommen Sie eine Liste der Probleme in einer klaren Reihenfolge, mit einem Preis für die Umsetzung?	Second: will you be compared with your most important competitors? Third: will you get a list of the problems in a clear order, with a price for fixing them?
+Ein Audit ohne Reihenfolge ist eine Sammlung von Hinweisen. Sie wissen danach, was alles nicht stimmt, aber nicht, womit Sie anfangen sollen. Ein Audit ohne Preis für die Umsetzung lässt die wichtigste Frage offen: Was kostet es, die Probleme zu beheben?	An audit without an order is a collection of hints. Afterwards you know everything that is wrong, but not where to start. An audit without a price for the implementation leaves the most important question open: what does it cost to fix the problems?
+Lohnt sich ein günstiges Audit?	Is a cheap audit worth it?
+Das hängt davon ab, was drinsteckt. Ein Audit für 500 € kann sinnvoll sein, wenn es eine ehrliche Bestandsaufnahme mit klarer Reihenfolge liefert. Es ist zu teuer, wenn es nur einen automatisch erzeugten Bericht enthält, den niemand für Ihr Unternehmen geprüft hat. Fragen Sie deshalb immer, wer das Audit erstellt und ob Sie es in einem Gespräch erklärt bekommen.	That depends on what's in it. An audit for €500 can make sense if it delivers an honest stocktake in a clear order. It's too expensive if it only contains an automatically generated report that nobody has checked for your company. So always ask who prepares the audit and whether someone will explain it to you in a conversation.
+Für eine einmalige Umsetzung verlangen die geprüften Agenturen ab 1.499 €.	For a one-time implementation, the agencies we checked charge from €1,499.
+In der Umsetzung werden die Probleme aus dem Audit behoben. Typische Arbeiten sind neue oder überarbeitete Leistungsseiten,	The implementation fixes the problems from the audit. Typical work includes new or reworked service pages,
+strukturierte Daten	structured data
+, ein vollständiges Google-Unternehmensprofil, ein Eintrag bei	, a complete Google Business Profile, an entry in
+und saubere Einträge in Verzeichnissen. Manchmal gehört eine neue Website dazu, oft reicht die bestehende.	and clean directory entries. Sometimes a new website is part of it, often the existing one is enough.
+Die große Spanne erklärt sich vor allem durch den Umfang. Eine Umsetzung für eine Website mit fünf Seiten ist etwas anderes als eine für ein Unternehmen mit mehreren Standorten und vielen Leistungen. Vergleichen Sie deshalb immer den Preis mit der Liste der Arbeiten, die dazugehören.	The wide range is mainly down to scope. Implementation for a website with five pages is different from one for a company with several locations and many services. So always compare the price with the list of work it covers.
+Festpreis oder Stundensatz?	Fixed price or hourly rate?
+Fragen Sie nach einem Festpreis für eine klar beschriebene Liste von Arbeiten. Ein Festpreis schützt Sie vor Überraschungen. Bei einem Stundensatz trägt der Kunde das Risiko, dass alles länger dauert. Seriöse Agenturen können nach einem Audit sagen, was die Umsetzung kostet, weil sie dann wissen, was zu tun ist.	Ask for a fixed price for a clearly described list of work. A fixed price protects you from surprises. With an hourly rate, the client carries the risk that everything takes longer. After an audit, a serious agency can say what the implementation costs, because by then it knows what needs doing.
+Für die monatliche Betreuung reichen die veröffentlichten Preise von 249 € bis 4.000 €.	For monthly support, published prices range from €249 to €4,000.
+In der laufenden Betreuung geht es darum, das Erreichte zu halten und auszubauen. KI-Antworten ändern sich, Wettbewerber holen auf, und neue Fragen kommen dazu. Eine gute monatliche Betreuung misst deshalb regelmäßig, wer für Ihre Kundenfragen genannt wird, und arbeitet dann an den Stellen, die am meisten bringen: neue Inhalte, Bewertungen, Profilpflege und Erwähnungen auf anderen Seiten.	Ongoing support is about keeping what you have achieved and building on it. AI answers change, competitors catch up and new questions come up. Good monthly support therefore measures regularly who is named for your customers' questions and then works where it helps most: new content, reviews, profile care and mentions on other sites.
+Wie lange sollten Sie sich binden?	How long should you commit?
+Achten Sie auf die Laufzeit. Eine kurze Mindestlaufzeit ist bei GEO verständlich, weil sich KI-Antworten nicht von heute auf morgen ändern. Eine Bindung über ein Jahr oder länger ohne Ausstieg ist dagegen ein Risiko. Wenn die Arbeit nichts bringt, sollten Sie gehen können. Fragen Sie außerdem, wem die Inhalte und Konten gehören, wenn Sie kündigen.	Look at the contract length. A short minimum term is understandable with GEO, because AI answers don't change overnight. A commitment of a year or more with no way out is a risk. If the work doesn't achieve anything, you should be able to leave. Also ask who owns the content and accounts if you cancel.
+Reine SEO-Preise haben wir nicht getrennt erhoben, fragen Sie deshalb nach, ob die Arbeit an KI-Antworten im Monatspreis enthalten ist.	We didn't collect pure SEO prices separately, so ask whether work on AI answers is included in the monthly price.
+Viele Agenturen bieten neben GEO auch die Betreuung von Anzeigen an, etwa bei Google Ads.	Many agencies also offer ad management alongside GEO, for example for Google Ads.
+Wichtig: Dieser Betrag ist nur die Gebühr für die Betreuung. Das Werbebudget, also das Geld, das an Google oder eine andere Plattform geht, kommt immer dazu. Fragen Sie deshalb nach beiden Zahlen getrennt.	Important: this amount is only the management fee. The ad budget, the money that goes to Google or another platform, always comes on top. So ask for both numbers separately.
+Und fragen Sie, ob die Gebühr fest ist oder als Prozentsatz vom Werbebudget berechnet wird. Im zweiten Fall steigt die Gebühr mit jedem Euro, den Sie in Anzeigen stecken.	And ask whether the fee is fixed or calculated as a percentage of the ad budget. In the second case, the fee goes up with every euro you put into ads.
+Anzeigen und GEO lösen unterschiedliche Aufgaben. Anzeigen bringen sofort Besucher, solange Sie zahlen. GEO baut auf, dass Sie in Antworten genannt werden, ohne dass Sie pro Klick bezahlen. Für viele Unternehmen ist eine Mischung sinnvoll, aber Anzeigen ersetzen keine Sichtbarkeit in KI-Antworten.	Ads and GEO solve different problems. Ads bring visitors immediately, as long as you pay. GEO builds towards you being named in answers without paying per click. For many companies a mix makes sense, but ads don't replace visibility in AI answers.
+Freiberufler, die GEO-Leistungen anbieten, nennen Tagessätze zwischen 550 € und 960 €.	Freelancers who offer GEO services quote day rates between €550 and €960.
+Ein Freiberufler kann eine gute Wahl sein, wenn Sie wissen, was Sie brauchen, und jemanden für eine klar umrissene Aufgabe suchen. Bei einem Tagessatz liegt das Risiko beim Umfang allerdings wieder bei Ihnen. Vereinbaren Sie deshalb auch hier eine Obergrenze oder einen Festpreis für das Ergebnis.	A freelancer can be a good choice if you know what you need and are looking for someone for a clearly defined task. With a day rate, however, the risk around scope is yours again. So agree on an upper limit or a fixed price for the result here too.
+Ein faires Angebot ist eines, das Sie verstehen und vergleichen können. Die folgende Checkliste hilft Ihnen, Angebote nebeneinanderzulegen.	A fair offer is one you can understand and compare. The following checklist helps you put offers side by side.
+Frage	Question
+Gutes Zeichen	Good sign
+Warnsignal	Warning sign
+Kenne ich den Preis vorab?	Do I know the price in advance?
+Preis auf der Website oder schriftlich vor dem Auftrag	Price on the website or in writing before the order
+Preis erst nach mehreren Gesprächen	Price only after several conversations
+Ist der Preis fest?	Is the price fixed?
+Festpreis für eine klare Liste von Arbeiten	Fixed price for a clear list of work
+Offener Stundensatz ohne Obergrenze	Open hourly rate with no upper limit
+Wie lange binde ich mich?	How long am I committed?
+Kurze Mindestlaufzeit, danach monatlich kündbar	Short minimum term, then cancel monthly
+Ein Jahr oder länger ohne Ausstieg	A year or longer with no way out
+Wie wird gemessen?	How is it measured?
+Fragen, die Kunden stellen, in ChatGPT und Google, mit Datum und Wettbewerbern	Questions customers ask, in ChatGPT and Google, with dates and competitors
+Nur Klickzahlen oder allgemeine Berichte	Only click numbers or general reports
+Was wird versprochen?	What is promised?
+Die Arbeit, der Preis und die Zahlen	The work, the price and the figures
+Garantierte Nennung oder Platz 1 in ChatGPT	A guaranteed mention or first place in ChatGPT
+Wem gehört das Ergebnis?	Who owns the result?
+Inhalte und Konten gehören Ihnen	Content and accounts belong to you
+Konten laufen über die Agentur	Accounts run through the agency
+Mit wem arbeite ich?	Who do I work with?
+Sie kennen die Person, die die Arbeit macht	You know the person doing the work
+Unklar, wer am Projekt sitzt	Unclear who is on the project
+Vorsicht bei Garantien	Be careful with guarantees
+Ein Warnsignal verdient besondere Aufmerksamkeit: Garantien für KI-Antworten. Wer Ihnen eine garantierte Nennung verspricht, verspricht etwas, das er nicht in der Hand hat. Seriös ist, die Arbeit zu versprechen, den Preis und eine ehrliche Messung. Mehr dazu lesen Sie im Artikel	One warning sign deserves special attention: guarantees for AI answers. Anyone who promises you a guaranteed mention is promising something out of their hands. It is serious to promise the work, the price and honest measurement. You can read more in the article
+Das lässt sich nicht pauschal sagen, aber Sie können es selbst durchrechnen. Fragen Sie sich zuerst, was ein neuer Kunde für Sie wert ist, nicht als Umsatz, sondern als Gewinn über die gesamte Zusammenarbeit.	There's no blanket answer, but you can work it out yourself. First ask what a new customer is worth to you, as profit over the whole relationship and not as revenue.
+Teilen Sie dann den Preis eines Angebots durch diesen Wert. Das Ergebnis sagt Ihnen, wie viele neue Kunden die Arbeit bringen müsste, damit sie sich bezahlt macht.	Then divide the price of an offer by that value. The result tells you how many new customers the work has to bring to pay for itself.
+Für einen Makler, der mit einem einzigen Verkaufsauftrag eine hohe Provision verdient, rechnet sich eine Investition schon bei wenigen zusätzlichen Aufträgen. Für ein Unternehmen mit kleinen Einzelaufträgen braucht es mehr Kunden. Beide Rechnungen sind ehrlicher als jedes allgemeine Versprechen.	For an estate agent who earns a high commission from a single sale, an investment pays off with just a few extra instructions. A company with small individual orders needs more customers. Both calculations are more honest than any general promise.
+Bedenken Sie dabei auch die andere Seite. Wenn Ihre Kunden ChatGPT oder Google nach einem Anbieter fragen und dort Ihre Wettbewerber genannt werden, verlieren Sie Anfragen, von denen Sie nie erfahren.	Consider the other side too. If your customers ask ChatGPT or Google for a provider and your competitors are named, you lose enquiries you will never hear about.
+Ja, zu einem großen Teil. Leistungsseiten schreiben, das Google-Unternehmensprofil vervollständigen, Einträge in Verzeichnissen prüfen und um Bewertungen bitten: Das können Sie oder Ihr Team selbst. Die Werkzeuge dafür sind oft kostenlos.	Yes, to a large extent. Writing service pages, completing your Google Business Profile, checking directory entries and asking for reviews: you or your team can do that yourselves. The tools for it are often free.
+Schwierig ist meist nicht die einzelne Aufgabe, sondern die Reihenfolge. Welches Ihrer Probleme kostet Sie gerade die meisten Kunden? Was bringt am schnellsten etwas? Hier hilft ein Audit, auch wenn Sie die Umsetzung danach selbst übernehmen. Manche Agenturen bieten dafür eine begleitete Variante an, bei der Ihr Team die Arbeit macht und die Agentur jeden Schritt prüft.	The hard part is usually the order, not the individual task. Which of your problems is costing you the most customers right now? What helps fastest? This is where an audit helps, even if you do the implementation yourself afterwards. Some agencies offer a guided option where your team does the work and the agency checks every step.
+: ab 990 €, fertig in 5 Arbeitstagen	: from €990, ready in 5 working days
+: Komplett-Umsetzung ab 1.900 € (ab 3.500 € mit neuer Website), Begleitete Umsetzung 490 € für zwei Wochen	: full implementation from €1,900 (from €3,500 with a new website), guided implementation €490 for two weeks
+: ab 690 € im Monat, nach drei Monaten monatlich kündbar	: from €690 a month, can be cancelled monthly after three months
+: ab 490 € im Monat, zuzüglich Werbebudget	: from €490 a month, plus ad budget
+Nach der Analyse bekommen Sie einen Festpreis für die Umsetzung. Der Preis ändert sich danach nicht mehr.	After the analysis you get a fixed price for the implementation. The price doesn't change after that.
+Bei 25 geprüften deutschen Agenturen beginnt ein Audit bei 500 €.	Among 25 German agencies we checked, an audit starts at €500.
+Was kostet GEO-Optimierung pro Monat?	What does GEO cost per month?
+Die veröffentlichten Preise für die laufende Betreuung reichen von 249 € bis 4.000 € pro Monat.	Published prices for ongoing support range from €249 to €4,000 a month.
+Ist das Werbebudget im Preis für Google Ads enthalten?	Is the ad budget included in the price for Google Ads?
+In der Regel nicht. Das Werbebudget für Google oder andere Plattformen kommt dazu.	Usually not. The ad budget for Google or other platforms comes on top.
+Warum nennen viele Agenturen keinen Preis?	Why do many agencies not state a price?
+10 von 25 geprüften Agenturen veröffentlichen keinen Preis. Die Gründe kennen wir nicht. Fragen Sie früh nach einer Größenordnung und verlangen Sie das Angebot schriftlich.	10 of the 25 agencies we checked don't publish a price. We don't know the reasons. Ask early for a rough figure and request the offer in writing.
+Kann eine Agentur garantieren, dass ChatGPT mich nennt?	Can an agency guarantee that ChatGPT will name me?
+Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Seriöse Agenturen versprechen die Arbeit, einen festen Preis und eine ehrliche Messung.	No. ChatGPT itself decides which businesses it names. Serious agencies promise the work, a fixed price and honest measurement.
+Wann und wie Sie Kunden um eine Google-Bewertung bitten, was Google verbietet und warum Bewertungen darüber mitentscheiden, welche Firmen die KI empfiehlt.	When and how to ask customers for a Google review, what Google forbids and why reviews help decide which businesses the AI recommends.
+Mehr Eigentümeranfragen für Makler: 8 Wege | Mango Studio	More seller enquiries for estate agents: 8 ways | Mango Studio
+Mehr Eigentümeranfragen bekommen Makler mit Ortsseiten, einer guten Bewertungsseite, vielen Google-Bewertungen und schneller Antwort.	Estate agents get more enquiries from sellers with local pages, a good valuation page, plenty of Google reviews and fast replies.
+Wie bekomme ich als Makler mehr Anfragen von Eigentümern?	How do I get more enquiries from property sellers as an estate agent?
+Mehr Anfragen von Eigentümern bekommen Makler, wenn sie dort sichtbar sind, wo ein Verkauf beginnt: bei der Suche nach dem Wert der Immobilie und nach einem Makler im eigenen Ort. Am meisten bringen Ortsseiten, eine klare Bewertungsseite, viele Google-Bewertungen und ein Rückruf am selben Tag.	Estate agents get more enquiries from sellers when they are visible where a sale begins: when owners look up what their property is worth and search for an agent in their own town. What helps most are local pages, a clear valuation page, plenty of Google reviews and a call back on the same day.
+, 7 Min. Lesezeit	, 7 min read
+Warum bringen Portale so wenige Eigentümer?	Why do property portals bring so few sellers?
+1. Sprechen Sie frühere Kunden an	1. Get in touch with former clients
+2. Antworten Sie, solange der Eigentümer am Telefon sitzt	2. Reply while the owner is still at the phone
+3. Bauen Sie eine Seite für jeden Ort	3. Build a page for every town
+4. Machen Sie die Bewertung zum Einstieg	4. Make the valuation your way in
+5. Sammeln Sie Bewertungen nach jedem Notartermin	5. Collect reviews after every notary appointment
+6. Schreiben Sie für besondere Lagen	6. Write for special situations
+7. Schalten Sie Anzeigen nur für Verkäufer	7. Run ads only for sellers
+8. Erkennen Sie, wo bald verkauft wird	8. Spot where a sale is coming up
+In welcher Reihenfolge fange ich an?	Where do I start?
+Weg	Method
+Wirkt nach	Works after
+Aufwand	Effort
+Frühere Kunden ansprechen	Contact former clients
+Tagen	Days
+Gering	Low
+Schneller antworten	Reply faster
+Google Ads für Eigentümer	Google Ads for sellers
+Tagen bis Wochen	Days to weeks
+Mittel, dazu Werbebudget	Medium, plus ad budget
+Google-Bewertungen	Google reviews
+Wochen	Weeks
+Gering, dafür dauerhaft	Low, but permanent
+Seite zur Immobilienbewertung	Property valuation page
+Mittel	Medium
+Ortsseiten	Local pages
+Wochen bis Monaten	Weeks to months
+Hoch, dafür bleibend	High, but it lasts
+Ratgeber für besondere Lagen	Guides for special situations
+Monaten	Months
+Hinweise auf baldige Verkäufe	Signs of upcoming sales
+Auf Portalen suchen Menschen nach einer Wohnung oder einem Haus. Wer verkaufen will, beginnt mit anderen Fragen: Was ist mein Haus wert? Wie läuft ein Verkauf ab? Welcher Makler kennt meine Straße? Diese Fragen landen bei Google, bei ChatGPT und bei Bekannten. Dort muss Ihr Büro auftauchen.	On portals, people look for an apartment or a house. Anyone who wants to sell starts with other questions: What is my house worth? How does a sale work? Which agent knows my street? These questions go to Google, to ChatGPT and to friends. That is where your office has to show up.
+Der schnellste Weg kostet fast nichts. Schreiben Sie Käufern und Verkäufern der letzten zehn Jahre eine persönliche Nachricht mit den aktuellen Preisen in ihrer Straße. Viele kennen jemanden, der gerade überlegt.	The fastest way costs almost nothing. Send buyers and sellers from the last ten years a personal message with current prices in their street. Many know someone who is thinking about selling.
+Wer abends eine Bewertung anfragt, füllt oft gleich noch ein zweites Formular aus. Eine automatische, persönliche Antwort mit zwei Terminvorschlägen hält das Gespräch bei Ihnen, bis Sie am Morgen anrufen.	Anyone who asks for a valuation in the evening often fills in a second form right away. An automatic, personal reply with two suggested appointments keeps the conversation with you until you call in the morning.
+Eigentümer tippen „Makler“ und ihren Ort. Eine gute Ortsseite nennt typische Häuser, Preisspannen, eigene Verkäufe und einen Ansprechpartner. Wir haben für das Berliner Büro Fischer & Geserich 30 solcher Seiten gebaut. Google zeigte das Büro im Oktober 2026 im Schnitt 42 Mal am Tag und Mitte Dezember 1.017 Mal.	Owners type "estate agent" and the name of their town. A good local page covers typical houses, price ranges, your own sales and a contact person. We built 30 such pages for the Berlin agency Fischer & Geserich. In October 2026 Google showed the agency 42 times a day on average, and in mid-December 1,017 times.
+Eine Seite zur Immobilienbewertung sollte drei Dinge klären: was der Eigentümer bekommt, wie lange es dauert und was es kostet. Fragen Sie im Formular nur, was Sie für den ersten Anruf brauchen: Adresse, Art der Immobilie, Telefonnummer.	A property valuation page should settle three things: what the owner gets, how long it takes and what it costs. In the form, only ask for what you need for the first call: address, type of property, phone number.
+Für Eigentümer und für ChatGPT zählt dasselbe: viele gute Rezensionen. In unserer Prüfung hatte das zuerst genannte Büro in Lüneburg 88 Google-Bewertungen, in Hamburg 175 und in Berlin 1.360. Alle Städte finden Sie unter	Owners and ChatGPT look for the same thing: plenty of good reviews. In our test, the agency named first had 88 Google reviews in Lüneburg, 175 in Hamburg and 1,360 in Berlin. You'll find all the cities in
+Wie erscheine ich als Makler in ChatGPT?	How do I appear in ChatGPT as an estate agent?
+Erbe, Scheidung, Umzug ins Pflegeheim, vermietete Wohnung: In diesen Momenten wird verkauft, und in diesen Momenten wird viel gelesen. Ein klarer Ratgeber dazu bringt weniger Besucher als ein Wohnungsinserat, dafür die richtigen.	Inheritance, divorce, moving into care, an apartment with tenants: these are the moments when people sell, and when they read a lot. A clear guide for them brings fewer visitors than a listing, but the right ones.
+Google Ads lohnt sich für Makler, wenn die Anzeigen bei Suchen wie „Haus verkaufen“ oder „Immobilienbewertung“ mit Ihrem Ort erscheinen. Schließen Sie „mieten“, „Jobs“ und Portalnamen aus. Mehr dazu unter	Google Ads pays off for estate agents when the ads appear for searches such as "sell house" or "property valuation" with your town. Exclude "rent", "jobs" and the names of portals. You can read more in
+Bauanträge, Geschäftsaufgaben oder lange leerstehende Häuser sind öffentliche Hinweise. Ein Lead-Radar sammelt sie für Ihr Gebiet. Achten Sie bei der Ansprache auf die Regeln: Private Eigentümer dürfen Sie zur Werbung nicht ohne Einwilligung anrufen, ein Brief ist meist der bessere Weg.	Building applications, business closures or houses that have been empty for a long time are public signs. A lead radar collects them for your area. Mind the rules when you get in touch: in Germany you may not call private owners for advertising without their consent, so a letter is usually the better way.
+Diese Woche:	This week:
+frühere Kunden anschreiben, Rückrufe am selben Tag, zehn Bitten um eine Bewertung.	write to former clients, call back the same day, ask for ten reviews.
+In diesem Monat:	This month:
+Seite zur Immobilienbewertung, Google-Profil vervollständigen, erste Anzeigen testen.	property valuation page, complete Google profile, first test ads.
+In den nächsten drei Monaten:	In the next three months:
+Ortsseiten für die fünf Orte, in denen Sie am liebsten verkaufen.	local pages for the five towns where you most like to sell.
+Wir bauen Ortsseiten, Bewertungsseite und Anfrageweg und verbinden alles mit Ihrer Maklersoftware. Den Anfang macht oft unser kostenloser Check: Sie sehen, welche Büros ChatGPT in Ihrer Stadt heute nennt.	We build local pages, valuation page and enquiry process, and connect everything to your estate agency software. It often starts with our free check: you see which agencies ChatGPT names in your city today.
+SEO für Immobilienmakler, die Aufträge statt Anfragen zählen	SEO for estate agents who count instructions, not enquiries
+SEO für Immobilienmakler: Ortsseiten, Bewertung, Google-Profil und ChatGPT. Wie Fischer & Geserich bei Google von 42 auf 1.017 Einblendungen am Tag kam.	SEO for estate agents: local pages, valuation, Google profile and ChatGPT. How Fischer & Geserich went from 42 to 1,017 impressions a day on Google.
+Lohnt es sich, Eigentümer-Leads zu kaufen?	Is it worth buying seller leads?
+Als Ergänzung manchmal. Fragen Sie vor dem Kauf, an wie viele Makler derselbe Kontakt geht, und rechnen Sie den Preis pro gewonnenem Auftrag aus, nicht pro Lead.	Sometimes, as an addition. Before you buy, ask how many agents receive the same contact, and work out the price per instruction won, not per lead.
+Wie viele Ortsseiten brauche ich?	How many local pages do I need?
+Beginnen Sie mit fünf Orten, zu denen Sie etwas Eigenes sagen können. Kopierte Seiten mit getauschtem Ortsnamen helfen nicht.	Start with five towns you have something of your own to say about. Copied pages with a different town name don't help.
+Was ist wichtiger, SEO oder Google Ads?	What matters more, SEO or Google Ads?
+Anzeigen bringen schneller Anfragen, Ortsseiten bringen sie dauerhaft. Wer beides verbindet, sieht an den Anzeigen, welche Orte sich lohnen.	Ads bring enquiries faster, local pages bring them for good. If you combine the two, the ads show you which towns are worth it.
+Hilft Social Media bei Eigentümern?	Does social media help with sellers?
+Es schafft Vertrauen bei Menschen, die Sie schon kennen. Für neue Eigentümer sind Suche und Bewertungen meist der direktere Weg.	It builds trust with people who already know you. For new sellers, search and reviews are usually the more direct way.
+Eigene Prüfung von Mango Studio: 48 Antworten von ChatGPT und Google in sechs Städten, Oktober 2026	Mango Studio's own test: 48 answers from ChatGPT and Google in six cities, October 2026
+Google Search Console von Fischer & Geserich, Oktober und Dezember 2026, veröffentlicht mit Zustimmung	Google Search Console of Fischer & Geserich, October and December 2026, published with their consent
+Gesetz gegen den unlauteren Wettbewerb (UWG), § 7	German Act against Unfair Competition (UWG), section 7
+Wie finden Kunden einen Versicherungsmakler oder Finanzberater online?	How do customers find an insurance broker or financial adviser online?
+Kunden finden Makler und Finanzberater über Google, ChatGPT und Portale. Entscheidend sind Ihre Website, Ihr Google-Profil und die Pflichtangaben.	Customers find brokers and financial advisers through Google, ChatGPT and portals. Your website, your Google profile and the mandatory details decide.
+KI-Telefonassistent: Kosten und Preise 2026 | Mango Studio	AI phone assistant: costs and prices in 2026 | Mango Studio
+Fertige KI-Telefonassistenten kosten Ende 2026 meist 49 bis 119 € im Monat zum Einstieg. Mit Einrichtung und Anbindung an Ihre Programme wird es mehr.	At the end of 2026, ready-made AI phone assistants usually start at €49 to €119 a month. With setup and a connection to your programs it costs more.
+Fertige KI-Telefonassistenten beginnen Ende 2026 meist bei 49 bis 119 € im Monat. Wer Einrichtung, eigenen Kalender und eigene Software dazu braucht, zahlt zusätzlich einmalig, je nach Anbieter von wenigen hundert bis zu mehreren tausend Euro.	At the end of 2026, ready-made AI phone assistants usually start at €49 to €119 a month. If you also need setup, your own calendar and your own software, you pay a one-time amount on top, from a few hundred to several thousand euros depending on the provider.
+, 6 Min. Lesezeit	, 6 min read
+Wonach rechnen die Anbieter ab?	How do providers charge?
+Wie viele Minuten braucht mein Betrieb?	How many minutes does my business need?
+Wann lohnt sich die Einrichtung durch eine Agentur?	When is it worth having an agency set it up?
+Ab wann rechnet es sich?	When does it pay for itself?
+Welche Kosten werden oft vergessen?	Which costs are often forgotten?
+Lösung	Solution
+Einmalig	One-time
+Im Monat	Per month
+Passt gut, wenn	A good fit when
+Fertiges Abo, selbst eingerichtet	Ready-made subscription, set up yourself
+meist 0 bis 99 €	usually €0 to €99
+rund 49 bis 119 €	around €49 to €119
+Sie wenige Standardfragen haben	you have a few standard questions
+Fertiges Abo mit vielen Minuten	Ready-made subscription with many minutes
+rund 199 bis 349 €	around €199 to €349
+Ihr Telefon ständig klingelt	your phone never stops ringing
+Für Ihren Betrieb eingerichtet	Set up for your business
+einige hundert bis mehrere tausend Euro	a few hundred to several thousand euros
+Betrieb und Minuten	Running costs and minutes
+Termine, Kundendaten und Software zusammenspielen sollen	appointments, customer data and software should work together
+Die Preise für fertige Abos stammen aus einer Übersicht vom 16. November 2026 und sind netto. Anbieter ändern sie oft, prüfen Sie deshalb die aktuelle Preisliste.	The prices for ready-made subscriptions come from an overview dated 16 November 2026 and exclude VAT. Providers change them often, so check the current price list.
+Die meisten verkaufen ein Paket mit Gesprächsminuten. Der Preis je enthaltener Minute lag im November 2026 zwischen etwa 0,10 und 0,69 €. Zwei Abos mit demselben Monatspreis können sich deshalb um mehrere hundert Minuten unterscheiden.	Most sell a package of call minutes. In November 2026 the price per included minute was between about €0.10 and €0.69. Two subscriptions with the same monthly price can therefore differ by several hundred minutes.
+Achten Sie auf drei Punkte:	Look at three points:
+Was passiert, wenn die Minuten aufgebraucht sind?	What happens when the minutes run out?
+Manche Anbieter berechnen jede weitere Minute, bei anderen endet die Annahme.	Some providers charge for every extra minute, with others the assistant stops answering.
+Was kostet eine zweite Rufnummer?	What does a second phone number cost?
+Einige Anbieter verlangen dafür einen eigenen Betrag.	Some providers charge extra for it.
+Gilt der Preis nur bei jährlicher Zahlung?	Is the price only for annual payment?
+Monatlich kündbar ist oft teurer.	Monthly cancellation often costs more.
+Rechnen Sie so: Anrufe pro Tag mal Arbeitstage mal Minuten pro Gespräch.	Work it out like this: calls per day times working days times minutes per call.
+Minuten im Monat	Minutes per month
+Handwerksbetrieb, 6 Anrufe am Tag	Trade business, 6 calls a day
+Maklerbüro, 15 Anrufe am Tag	Estate agency, 15 calls a day
+Arztpraxis, 60 Anrufe am Tag	Medical practice, 60 calls a day
+Das sind Beispiele. Ihre eigene Zahl steht in der Anrufliste Ihrer Telefonanlage.	These are examples. Your own number is in the call log of your phone system.
+Ein fertiges Abo reicht, wenn der Assistent Fragen beantworten und Rückrufwünsche notieren soll. Sobald er freie Termine kennen, Kunden wiedererkennen oder einen Auftrag in Ihrer Software anlegen soll, braucht er Anschluss an Ihre Programme. Diese Arbeit macht den größten Teil der Einrichtungskosten aus.	A ready-made subscription is enough if the assistant should answer questions and note callback requests. As soon as it needs to know free appointments, recognise customers or create an order in your software, it needs a connection to your programs. That work makes up most of the setup cost.
+Lassen Sie sich vor dem Auftrag drei Dinge zeigen: einen Testanruf mit Ihren eigenen Fragen, die Übergabe an einen Menschen und das, was nach dem Gespräch in Ihrem Kalender oder Programm steht.	Before you order, ask to see three things: a test call with your own questions, the handover to a person, and what appears in your calendar or program after the call.
+Zählen Sie eine Woche lang die Anrufe, die niemand annimmt. Nehmen Sie an, dass aus jedem fünften ein Auftrag geworden wäre, und multiplizieren Sie mit dem Wert eines Auftrags. Bei drei verpassten Anrufen in der Woche und einem Auftragswert von 500 € sind das rund 1.300 € im Monat. Setzen Sie Ihre eigenen Zahlen ein, denn die Quote ist von Betrieb zu Betrieb verschieden.	Count the calls nobody answers for one week. Assume that one in five would have become an order and multiply by the value of an order. With three missed calls a week and an order value of €500, that is around €1,300 a month. Use your own numbers, because the rate differs from business to business.
+Zeit, um Fragen, Preise und Regeln zusammenzustellen	Time to gather questions, prices and rules
+Pflege, wenn sich Öffnungszeiten oder Leistungen ändern	Upkeep when opening hours or services change
+Vertrag zur Auftragsverarbeitung und Hinweis in der Datenschutzerklärung	A data processing agreement and a note in your privacy policy
+Gebühren für Schnittstellen Ihrer Branchensoftware	Fees for interfaces to your industry software
+Wir richten den Assistenten mit den häufigsten Anrufen Ihres Betriebs ein, verbinden ihn mit Kalender und Software und testen ihn, bevor er live geht. Die Einrichtung kostet ab 1.490 € einmalig, Betrieb und Pflege ab 149 € im Monat. Die Gesprächsminuten kommen dazu, und die erwartete Höhe kennen Sie vor dem Start. Reicht für Sie ein fertiges Abo, sagen wir Ihnen das im ersten Gespräch.	We set up the assistant with your business's most common calls, connect it to your calendar and software and test it before it goes live. Setup costs from €1,490 one-time, running and maintenance from €149 a month. Call minutes come on top, and you know the expected amount before we start. If a ready-made subscription is enough for you, we'll tell you in the first conversation.
+Die KI-Agentur für Unternehmen ohne IT-Abteilung	The AI agency for companies without an IT department
+KI-Agentur für kleine Unternehmen: KI-Telefonassistent, Automatisierung und Software, von den Gründern selbst gebaut. Automatisierung ab 1.900 €.	AI agency for small businesses: AI phone assistant, automation and software, built by the founders themselves. Automation from €1,900.
+Gibt es kostenlose KI-Telefonassistenten?	Are there free AI phone assistants?
+Viele Anbieter haben eine Testphase. Für den dauerhaften Betrieb fallen Kosten an, weil Telefonie und Sprachverarbeitung pro Minute bezahlt werden.	Many providers have a trial period. Permanent use costs money, because phone calls and speech processing are paid by the minute.
+Kann ich meine Telefonnummer behalten?	Can I keep my phone number?
+Ja. Sie leiten Anrufe an den Assistenten weiter, immer oder nur, wenn niemand abhebt.	Yes. You forward calls to the assistant, always or only when nobody picks up.
+Ist ein KI-Telefonassistent billiger als eine Bürokraft?	Is an AI phone assistant cheaper than office staff?
+Beim reinen Annehmen von Anrufen meistens. Eine Bürokraft erledigt aber viel mehr. Am besten entlastet der Assistent die Menschen, die Sie schon haben.	For answering calls alone, usually. But an office assistant does much more. The assistant works best when it takes pressure off the people you already have.
+Muss ich Anrufern sagen, dass sie mit einer KI sprechen?	Do I have to tell callers that they are speaking to an AI?
+Ja, das sollten Sie gleich zu Beginn tun. Die KI-Verordnung der EU sieht für solche Systeme eine Kennzeichnung vor.	Yes, you should do so right at the start. The EU AI Act requires such systems to be labelled.
+meetergo: KI-Telefonassistent Kosten 2026, Preise und Minutenpakete	meetergo: AI phone assistant costs 2026, prices and minute packages (in German)
+(Preisübersicht eines Anbieters, geprüft am 16.11.2026)	(price overview by a provider, checked on 16 November 2026)
+Famulor: Was kostet ein KI-Telefonassistent?	Famulor: What does an AI phone assistant cost? (in German)
+(Angaben eines Anbieters, abgerufen im Dezember 2026)	(information from a provider, accessed in December 2026)
+Wen empfiehlt ChatGPT? Test mit 20 Fragen in 8 Städten	Who does ChatGPT recommend? Test with 20 questions in 8 cities
+ChatGPT nannte in unserem Test bei jeder Frage konkrete Betriebe, im Schnitt sechs. Nur rund jeder vierte genannte Betrieb stand in allen drei Wiederholungen derselben Frage, und die häufigste Quelle war die eigene Website der Betriebe.	In our test, ChatGPT named specific businesses for every question, six on average. Only about one in four appeared in all three repeats of the same question, and the most common source was the businesses' own websites.
+Das Ergebnis in fünf Sätzen	The result in five sentences
+Was wir gefragt haben	What we asked
+Warum kommt bei jeder Frage eine andere Liste heraus?	Why is the list different every time?
+Welche Betriebe bleiben auf der Liste?	Which businesses stay on the list?
+Reicht ein guter Platz bei Google Maps?	Is a good position on Google Maps enough?
+Was Sie heute tun können	What you can do today
+So haben wir gemessen	How we measured
+ChatGPT nannte in allen 60 Antworten Betriebe mit Namen, zwischen drei und elf, im Schnitt sechs.	ChatGPT named businesses in all 60 answers, between three and eleven, six on average.
+Wer dieselbe Frage dreimal stellt, bekommt drei verschiedene Listen. Von 197 genannten Betrieben standen 54 in allen drei Antworten, also rund jeder vierte.	If you ask the same question three times, you get three different lists. Of 197 businesses named, 54 were in all three answers, about one in four.
+Bei 9 von 20 Fragen stand immer derselbe Betrieb auf Platz eins, bei den anderen 11 wechselte er.	For 9 of 20 questions the same business was always in first place, for the other 11 it changed.
+Gut die Hälfte der Quellen, die ChatGPT dazu angab, waren die eigenen Websites der Betriebe. Verzeichnisse und Bestenlisten machten zusammen rund ein Drittel aus.	Just over half of the sources ChatGPT gave were the businesses' own websites. Directories and best-of lists together made up about a third.
+Wer bei Google auf der Karte oben steht, wird von ChatGPT nicht automatisch genannt. Nur rund 40 Prozent der Betriebe aus der Kartenansicht kamen auch bei ChatGPT vor.	A business at the top of the Google map isn't automatically named by ChatGPT. Only about 40 percent of the businesses in the map view also appeared in ChatGPT.
+Wir haben 20 Fragen gestellt, wie Kunden sie eintippen, zum Beispiel „Steuerberater in München“ oder „Welche Band für unsere Hochzeit in Hamburg ist gut?“. Es ging um zehn Branchen: Immobilienmakler, Steuerberater, Zahnärzte, Elektriker, Restaurants, Pilates-Studios, Kaffeehändler, Speditionen, Versicherungsmakler und Hochzeitsbands. Die Orte waren Berlin, Hamburg, München, Köln, Hannover, Bielefeld, Lüneburg und Wien.	We asked 20 questions the way customers type them, for example "tax adviser in Munich" or "Which band is good for our wedding in Hamburg?". They covered ten industries: estate agents, tax advisers, dentists, electricians, restaurants, Pilates studios, coffee retailers, haulage companies, insurance brokers and wedding bands. The places were Berlin, Hamburg, Munich, Cologne, Hanover, Bielefeld, Lüneburg and Vienna.
+Jede Frage ging dreimal an ChatGPT, jedes Mal in einem neuen Chat ohne Gedächtnis. Dieselben Fragen haben wir auch bei Google gestellt und dort die KI-Übersicht und die drei ersten Betriebe auf der Karte notiert.	Each question went to ChatGPT three times, each time in a new chat without memory. We also asked Google the same questions and noted the AI Overview and the first three businesses on the map.
+ChatGPT führt keine feste Rangliste. Es sucht bei jeder Frage neu, liest einige Seiten und schreibt daraus eine Antwort. Welche Seiten es dabei findet, ändert sich von Mal zu Mal. Für Sie heißt das: Eine einzelne Abfrage sagt wenig. Erst wenn Sie dieselbe Frage mehrmals stellen, sehen Sie, ob Ihr Betrieb fest dazugehört oder nur einmal Glück hatte.	ChatGPT doesn't keep a fixed ranking. It searches again for every question, reads a few pages and writes an answer from them. Which pages it finds changes from one time to the next. For you that means a single query says little. Only when you ask the same question several times do you see whether your business is a fixture or just got lucky once.
+Einen Hinweis geben die Quellen, die ChatGPT unter seinen Antworten zeigt. Am häufigsten waren es die eigenen Websites der Betriebe, danach Verzeichnisse und Bestenlisten. Wer an mehreren dieser Stellen steht, kann auf mehreren Wegen gefunden werden, auch wenn ChatGPT beim nächsten Mal andere Seiten liest.	The sources ChatGPT shows below its answers give a clue. Most often they were the businesses' own websites, followed by directories and best-of lists. A business that appears in several of these places can be found in several ways, even if ChatGPT reads other pages next time.
+Quelle	Source
+KI-Übersicht von Google	Google AI Overview
+Eigene Website des Betriebs	The business's own website
+Bestenlisten	Best-of lists
+Grundlage sind 244 Quellenangaben bei ChatGPT und 218 in der KI-Übersicht. Der Rest verteilt sich auf Artikel, Marktplätze und einzelne andere Seiten.	Based on 244 sources cited by ChatGPT and 218 in the AI Overview. The rest is spread over articles, marketplaces and individual other pages.
+Für Google ja, für ChatGPT nein. Nur rund 40 Prozent der Betriebe, die Google auf der Karte zeigte, nannte ChatGPT auch. In Köln und Hamburg gab es bei den Restaurants gar keine Überschneidung, bei den Versicherungsmaklern in Lüneburg war sie vollständig. Ein gepflegtes Google-Profil bleibt wichtig für alle, die direkt auf der Karte suchen. Für die Antwort in ChatGPT hilft zusätzlich eine Website, die Fragen beantwortet, und Einträge an anderer Stelle.	For Google yes, for ChatGPT no. ChatGPT also named only about 40 percent of the businesses Google showed on the map. For restaurants in Cologne and Hamburg there was no overlap at all, for insurance brokers in Lüneburg it was complete. A well-kept Google profile stays important for everyone who searches directly on the map. For the answer in ChatGPT, a website that answers questions and entries elsewhere also help.
+Schreiben Sie drei Fragen auf, die Ihre Kunden stellen, mit Leistung und Ort.	Write down three questions your customers ask, with service and place.
+Stellen Sie jede Frage dreimal in einem neuen Chat und notieren Sie, wer genannt wird.	Ask each question three times in a new chat and note who is named.
+Öffnen Sie die Quellen unter der Antwort. Dort sehen Sie, welche Seiten ChatGPT gelesen hat.	Open the sources below the answer. There you see which pages ChatGPT has read.
+Bauen Sie für jede dieser Fragen eine eigene Seite, die in den ersten zwei Sätzen antwortet.	Build a separate page for each of these questions that gives the answer in the first two sentences.
+Tragen Sie sich in die Verzeichnisse und Listen ein, die in den Quellen auftauchen.	Get listed in the directories and lists that appear in the sources.
+Die passenden Fragen zum Kopieren finden Sie in unseren	You'll find the right questions to copy in our
+kostenlosen Vorlagen	free templates
+. Wenn Sie den Test nicht selbst machen möchten, übernehmen wir ihn: Der	(in German). If you don't want to run the test yourself, we'll do it: the
+kostenlose Check	free check
+kommt innerhalb von 24 Stunden.	arrives within 24 hours.
+Der Test lief am 15. Dezember 2026 mit angemeldetem ChatGPT im temporären Chat und eingeschalteter Websuche. Gestellt wurden die Fragen aus dem Ausland, und zwölf Antworten kamen auf Spanisch, obwohl die Frage deutsch war. Schreibweisen von Firmennamen haben wir vereinheitlicht, deshalb sind die Anteile gerundet. Zwanzig Fragen zeigen ein klares Muster, ersetzen aber keine Messung für Ihre eigene Branche und Ihren Ort.	The test ran on 15 December 2026 with ChatGPT logged in, in a temporary chat with web search switched on. The questions were asked from abroad, and twelve answers came back in Spanish although the question was in German. We unified the spelling of company names, so the shares are rounded. Twenty questions show a clear pattern, but they don't replace a measurement for your own industry and place.
+Wie viele Anbieter nennt ChatGPT in einer Antwort?	How many providers does ChatGPT name in one answer?
+In unserem Test waren es im Schnitt sechs, mindestens drei und höchstens elf.	In our test it was six on average, at least three and at most eleven.
+Bekommt jeder dieselbe Empfehlung?	Does everyone get the same recommendation?
+Nein. Schon bei drei Wiederholungen derselben Frage blieb nur rund jeder vierte genannte Betrieb jedes Mal auf der Liste.	No. With just three repeats of the same question, only about one in four of the businesses named stayed on the list every time.
+Welche Quelle ist für ChatGPT am wichtigsten?	Which source matters most to ChatGPT?
+Die eigene Website des Betriebs. Sie machte gut die Hälfte aller Quellenangaben aus, danach folgten Verzeichnisse und Bestenlisten.	The business's own website. It made up just over half of all sources, followed by directories and best-of lists.
+Eigene Erhebung von Mango Studio: 60 Antworten von ChatGPT und die Ergebnisse von Google zu denselben 20 Fragen, 15. Dezember 2026.	Mango Studio's own survey: 60 answers from ChatGPT and Google's results for the same 20 questions, 15 December 2026.
+GEO-Agentur oder SEO-Agentur: Wen brauche ich?	GEO agency or SEO agency: who do I need?
+Kleine Firmen brauchen zuerst SEO mit Google-Profil und Website, GEO baut darauf auf. Was beide Agenturen tun, was Sie selbst tun und wie Sie prüfen.	Small companies first need SEO with a Google profile and a website, and GEO builds on that. What both agencies do, what you can do yourself and how to check.
+Kann eine Agentur garantieren, dass ChatGPT mich empfiehlt?	Can an agency guarantee that ChatGPT recommends me?
+Keine Agentur kann eine Empfehlung durch ChatGPT garantieren. Hier lesen Sie, warum das so ist und welche prüfbaren Zusagen ein gutes Angebot enthält.	No agency can guarantee a recommendation by ChatGPT. Here you can read why, and which verifiable commitments a good offer contains.
+Dafür nutzt es externe Suchanbieter, darunter Bing von Microsoft (	For that it uses external search providers, including Bing from Microsoft (
+Fertige KI-Telefonassistenten kosten Ende 2026 meist 49 bis 119 € im Monat zum Einstieg. Mit Einrichtung und Anbindung an Ihre Programme wird es mehr. So rechnen Sie es für Ihren Betrieb aus.	At the end of 2026, ready-made AI phone assistants usually start at €49 to €119 a month. With setup and a connection to your programs it costs more.
+Mehr Eigentümeranfragen bekommen Makler mit Ortsseiten, einer guten Bewertungsseite, vielen Google-Bewertungen und schneller Antwort. Acht Wege mit Aufwand, Kosten und Reihenfolge.	Estate agents get more enquiries from sellers with local pages, a good valuation page, plenty of Google reviews and fast replies. Eight ways, sorted by effort.
+Insights: KI, Software und Marketing für Unternehmen	Insights: AI, software and marketing for businesses
+Ratgeber für Unternehmen,	Guides for companies
+die neue Kunden und mehr Zeit wollen	that want new customers and more time
+Einfache Antworten auf die Fragen, die Inhaber uns stellen.	Simple answers to the questions owners ask us.
+Was wir beim Bauen von KI, Software und Marketing lernen, in einfachen Worten. Für Inhaber, die Entscheidungen treffen müssen.	What we learn from building AI, software and marketing, in plain words. For owners who have decisions to make.
+Artikel lesen	Read article
+Alle Artikel	All articles
+Ratgeber für Unternehmen, die neue Kunden und mehr Zeit wollen	Guides for companies that want new customers and more time
+Sichtbarkeit in Google und KI, 7 Min.	Visibility in Google and AI, 7 min read
