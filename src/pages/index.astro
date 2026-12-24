@@ -49,7 +49,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <section class="vh" data-hero data-vh aria-labelledby="h1">
     {slides.map((x, i) => <div class:list={['vh-p', i === 0 && 'is-on']} style={i === 0 ? `--d:url(/m/${x.img}.webp);--p:url(/m/${x.img}-phone.webp)` : undefined} data-bg={i ? x.img : undefined} aria-hidden="true"></div>)}
     <div class="wx vh-in">
-      <h1 id="h1">{'Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt'.split(' ').map((w, i) => <><span style={`--i:${i}`}>{w}</span>{' '}</>)}</h1>
+      <h1 id="h1"><span style="--i:0">Die KI-Agentur, die Ihnen Kunden bringt und Arbeit abnimmt</span></h1>
       <div class="vh-l">{slides.map((x, i) => <p class:list={[i === 0 && 'is-on']}>{x.p}</p>)}</div>
       <p class="vh-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="b b-lg b-gl" href="#kunden">Kunden ansehen</a></p>
     </div>

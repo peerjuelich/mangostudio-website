@@ -33,7 +33,7 @@ const mods = {}; for (const f of fs.readdirSync(`${D}/_astro`)) if (/^(Radar|tow
 for (const [a, b] of Object.entries(mods)) { let s = jsTr(fs.readFileSync(`${D}/_astro/${a}`, 'utf8')).replace(/Baujahr um /g, 'Built around ').replace(/, geschätzt/g, ', estimated').replace(/ m² Dachfläche/g, ' m² roof area').replace(/ m² Wohnfläche/g, ' m² living space'); for (const [x, y] of Object.entries(mods)) s = s.split(x).join(y); fs.writeFileSync(`${D}/_astro/${b}`, s); }
 const urls = new Set(all.map((p) => p === 'index' ? '/' : '/' + p));
 for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8');
-  if (p === 'index') h = h.replace(/(<h1 id="h1"[^>]*>)[\s\S]*?(<\/h1>)/, (_, a, b) => a + 'The AI agency that brings you customers and takes work off your hands'.split(' ').map((w, i) => `<span style="--i:${i}" data-t>${w}</span> `).join('') + b);
+  if (p === 'index') h = h.replace(/(<h1 id="h1"[^>]*>)[\s\S]*?(<\/h1>)/, (_, a, b) => a + '<span style=\"--i:0\" data-t>' + 'The AI agency that brings you customers and takes work off your hands' + '</span>' + b);
   let skip = null; h = h.split(/(<[^>]+>)/).map((x) => {
     if (x[0] === '<') {
       const t = (x.match(/^<\/?([a-z0-9]+)/i) || [])[1]; if (skip) { if (x === `</${skip}>`) skip = null; return x; } if ((t === 'script' || t === 'style') && !/^<\//.test(x)) skip = t;
