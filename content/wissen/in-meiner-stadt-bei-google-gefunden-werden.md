@@ -80,7 +80,7 @@ written_on: 15.12.2026
 <p>Strukturierte Daten sind eine Ergänzung und keine Bedingung. Google schreibt in seinen <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=de">allgemeinen Richtlinien für strukturierte Daten</a> (zuletzt aktualisiert am 8. Dezember 2026), dass die Verwendung strukturierter Daten eine Funktion ermöglicht, aber nicht garantiert. Wenn Ihre Website zwar Besucher bringt, aber kaum Anfragen, finden Sie im Beitrag <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a> weitere Ansatzpunkte.</p>
 
 <h2>Wie finden ChatGPT und die KI-Antworten von Google Anbieter in meiner Stadt?</h2>
-<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt, darunter die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung oberhalb der normalen Treffer.</p>
+<p>Wir haben im Oktober 2026 deutsche Kundenfragen an ChatGPT und an die KI von Google gestellt, darunter die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung oberhalb der normalen Treffer.</p>
 
 <p>Verzeichnisse und Kartenlisten spielen bei ChatGPT eine deutlich größere Rolle als bei Google. Gepflegte Einträge wirken also in der Karte von Google und bei ChatGPT.</p>
 <p>Umso wichtiger ist es, dass Ort und Einzugsgebiet klar auf der eigenen Website stehen.</p>
@@ -110,7 +110,7 @@ written_on: 15.12.2026
 <p>Nein, fast gleiche Seiten mit wechselndem Ortsnamen beschreibt Google in seinen Spamrichtlinien (Stand Dezember 2026) als Missbrauch von Brückenseiten. Eine eigene Seite lohnt sich für Orte, in denen Sie Aufträge vorzeigen und Besuchern etwas Eigenes sagen können. Die übrigen Orte nennen Sie auf der Seite zu Ihrem Einzugsgebiet.</p>
 <h3>Darf ich den Namen meiner Stadt in den Firmennamen im Profil schreiben?</h3>
 <p>Nur wenn er zu dem Namen gehört, den Sie auch außerhalb von Google verwenden, etwa auf Schild und Briefpapier. Ortsangaben und Leistungen als Zusatz zum Namen sind laut den Google-Richtlinien (Stand Dezember 2026) nicht erlaubt. Den Ort nennen Sie stattdessen in der Adresse, im Einzugsgebiet und auf Ihrer Website.</p>
-<p>Wenn Sie wissen möchten, wo Ihr Betrieb in Ihrer Stadt und in den Nachbarorten heute bei Google und in KI-Antworten steht, prüft die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> Profil, Website, Einträge und Antworten von ChatGPT in fünf Arbeitstagen ab 990 €. Beide Gründer von Mango Studio führen sie selbst durch und sagen Ihnen, was zuerst zu tun ist, ohne eine Position bei Google oder eine Nennung in ChatGPT zuzusagen.</p>
+<p>Wenn Sie wissen möchten, wo Ihr Betrieb in Ihrer Stadt und in den Nachbarorten heute bei Google und in KI-Antworten steht, prüft die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> Profil, Website, Einträge und Antworten von ChatGPT in fünf Arbeitstagen ab 990 €. Beide Gründer von Mango Studio führen sie selbst durch und sagen Ihnen, was zuerst zu tun ist.</p>
 
 ---SOURCES---
 <ul>

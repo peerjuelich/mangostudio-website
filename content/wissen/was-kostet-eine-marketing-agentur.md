@@ -90,7 +90,7 @@ written_on: 15.12.2026
 
 <h2>Häufige Fragen</h2>
 <h3>Ist eine Agentur für 249 € im Monat eine gute Wahl?</h3>
-<p>Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.</p>
+<p>Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Bei 100 € pro Stunde sind das zweieinhalb Stunden im Monat. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.</p>
 <h3>Sind Agenturpreise netto oder brutto angegeben?</h3>
 <p>Das muss im Angebot eindeutig stehen. Bei einem Nettopreis kommt laut § 12 Absatz 1 UStG (Stand Dezember 2026) die Umsatzsteuer von 19 % hinzu. Fragen Sie im Zweifel nach, bevor Sie mehrere Angebote vergleichen.</p>
 <h3>Kann ich einen Agenturvertrag vorzeitig kündigen?</h3>
@@ -119,7 +119,7 @@ written_on: 15.12.2026
 </ul>
 ---FAQ---
 Q: Ist eine Agentur für 249 € im Monat eine gute Wahl?
-A: Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.
+A: Das lässt sich ohne Stundensatz und Leistungsliste nicht sagen. Bei 100 € pro Stunde sind das zweieinhalb Stunden im Monat. Prüfen Sie, ob diese Zeit für die Leistungen reicht, die Ihnen zugesagt werden.
 Q: Sind Agenturpreise netto oder brutto angegeben?
 A: Das muss im Angebot eindeutig stehen. Bei einem Nettopreis kommt laut § 12 Absatz 1 UStG (Stand Dezember 2026) die Umsatzsteuer von 19 % hinzu. Fragen Sie im Zweifel nach, bevor Sie mehrere Angebote vergleichen.
 Q: Kann ich einen Agenturvertrag vorzeitig kündigen?

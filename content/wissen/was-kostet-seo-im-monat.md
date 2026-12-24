@@ -20,7 +20,7 @@ written_on: 15.12.2026
 <p>Eine veröffentlichte Erhebung zu SEO-Preisen, die nicht von einer Agentur stammt, kommt vom SEO-Softwareanbieter Ahrefs. Für den Beitrag <a href="https://ahrefs.com/blog/seo-pricing/">„SEO Pricing: How Much Does SEO Cost?“</a> befragte Ahrefs 439 Anbieter von SEO-Dienstleistungen, darunter Agenturen, Beratungen und Freelancer aus mehreren Weltregionen wie Indien, den USA, Kanada und Europa. Die Seite trägt den Vermerk, dass sie am 15. August 2024 aktualisiert wurde, das Jahr der Befragung selbst nennt Ahrefs nicht, und alle Preise sind in US-Dollar angegeben.</p>
 <p>Die monatliche Pauschale ist auch international das übliche Modell. Laut der Ahrefs-Umfrage (Stand August 2024) berechnen 78,2 % der befragten Anbieter einen monatlichen Retainer, also einen festen Betrag für eine laufende Betreuung.</p>
 <p>Bei der Höhe dieser Pauschale zeigt die Umfrage eine breite Verteilung. Laut Ahrefs (Stand August 2024) war die Spanne von 501 bis 1.000 US-Dollar im Monat mit 20,4 % der Antworten die häufigste, während der Durchschnitt über alle Antworten bei 2.917 US-Dollar im Monat lag. Für lokale SEO, also die Arbeit für Kunden aus einer bestimmten Stadt oder Region, nennt Ahrefs (Stand August 2024) einen Durchschnitt von 1.557 US-Dollar im Monat.</p>
-<p>Die folgende Tabelle stellt die beiden Quellen nebeneinander.</p>
+
 
 <p>Die internationalen Zahlen lassen sich nicht direkt auf Deutschland übertragen, weil die Preise zwischen den Regionen stark auseinandergehen. Laut Ahrefs (Stand August 2024) verlangten 76 % der Anbieter aus Indien höchstens 1.000 US-Dollar im Monat, während 79,1 % der Anbieter aus den USA und Kanada mindestens 1.001 US-Dollar verlangten. Ahrefs weist selbst darauf hin, dass für einige Regionen nur wenige Antworten vorlagen.</p>
 
@@ -38,7 +38,7 @@ written_on: 15.12.2026
 <p>Ahrefs hat im Juli 2026 zusätzlich einen deutschsprachigen Beitrag <a href="https://ahrefs.com/de/blog/seo-kosten/">„Was kostet SEO?“</a> mit Euro-Spannen nach Anbieterart veröffentlicht. Diese Werte beruhen laut dem Text auf der Einschätzung von Ahrefs und nicht auf einer Befragung, deshalb stehen sie nicht in der Tabelle oben.</p>
 
 <h2>Wie belastbar sind die Preiszahlen in diesem Beitrag?</h2>
-<p>Keine der Quellen in diesem Beitrag ist eine amtliche Statistik, und jede hat Grenzen, die Sie beim Vergleich mit einem Angebot kennen sollten. Die folgende Tabelle fasst zusammen, wer die Zahlen erhoben hat, was sie abdecken und was sie nicht zeigen.</p>
+<p>Keine der Quellen in diesem Beitrag ist eine amtliche Statistik, und jede hat Grenzen, die Sie beim Vergleich mit einem Angebot kennen sollten. Die deutschen Preise haben wir auf den Websites von 25 Agenturen nachgesehen, die internationalen Zahlen stammen aus einer Umfrage von Ahrefs unter 439 Anbietern.</p>
 
 <p>Die Durchschnitte der Ahrefs-Umfrage sind zudem gerechnet und nicht gemessen. Ahrefs schreibt (Stand August 2024), dass für die Durchschnitte angenommen wurde, dass alle Befragten das obere Ende ihrer Preisklasse verlangen, also etwa 1.500 US-Dollar bei der Klasse 1.001 bis 1.500 US-Dollar. Die Durchschnitte liegen deshalb eher zu hoch als zu niedrig.</p>
 <p>Bei den Stundensätzen widerspricht sich die Ahrefs-Seite selbst. In einem Abschnitt nennt sie 75 bis 100 US-Dollar als häufigste Spanne mit 24 % der Befragten, in einem anderen 100 bis 150 US-Dollar mit 25 % (Stand August 2024). Nehmen Sie Stundensätze aus dieser Umfrage deshalb nur als groben Rahmen.</p>
@@ -57,7 +57,7 @@ written_on: 15.12.2026
 <p>Da Google die Optimierung für generative KI ausdrücklich als SEO-Leistung nennt (Stand Dezember 2026), kann zu einem Angebot auch die Sichtbarkeit in ChatGPT und in der KI-Übersicht von Google gehören. Wie sich diese Arbeit von klassischer SEO unterscheidet, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>, und was sie kostet, lesen Sie unter <a href="/wissen/was-kostet-geo-optimierung">Was kostet GEO-Optimierung?</a>.</p>
 
 <h2>Wie viele Stunden Arbeit bekomme ich für mein Monatsbudget?</h2>
-<p>Eine Monatspauschale wird greifbar, wenn Sie sie in Stunden umrechnen.</p>
+<p>Eine Monatspauschale wird greifbar, wenn Sie sie in Stunden umrechnen. SEO-Freelancer im deutschsprachigen Raum verlangen laut freelancermap im Median 80 € pro Stunde. Bei 1.500 € im Monat sind das knapp 19 Stunden.</p>
 <p>Diese Werte gelten für Freelancer und sind Angebotspreise aus ihren Profilen, keine abgerechneten Honorare, wie freelancermap in der Auswertung vom September 2026 selbst festhält. Eine vergleichbare unabhängige Auswertung der Stundensätze deutscher Agenturen haben wir bei der Recherche im Dezember 2026 nicht gefunden. International nennt die Ahrefs-Umfrage (Stand August 2024) 75 bis 100 US-Dollar pro Stunde als häufigste Spanne, die 24 % der Befragten angaben.</p>
 <p>Die rechte Spalte beschreibt, welche Arbeit in dieser Zeit üblicherweise Platz hat. Verlangt ein Anbieter einen höheren Stundensatz, sinkt die Zahl der Stunden entsprechend.</p>
 <table><thead><tr><th>Monatspreis</th><th>Stunden bei 80 €</th><th>Stunden bei 100 €</th><th>Was in dieser Zeit Platz hat</th></tr></thead><tbody>
@@ -110,9 +110,9 @@ written_on: 15.12.2026
 
 <h2>Häufige Fragen</h2>
 <h3>Ist SEO für 249 € im Monat seriös?</h3>
-<p>Der Preis allein macht ein Angebot weder seriös noch unseriös. Das reicht für Kontrolle und kleine Korrekturen, aber kaum für neue Inhalte.</p>
+<p>Der Preis allein macht ein Angebot weder seriös noch unseriös. Bei 80 € pro Stunde sind 249 € gut drei Stunden Arbeit im Monat. Das reicht für Kontrolle und kleine Korrekturen, aber kaum für neue Inhalte.</p>
 <h3>Warum nennen viele Agenturen keinen Preis auf ihrer Website?</h3>
-<p>Bei diesen Anbietern erfahren Sie die Kosten erst im Gespräch. Holen Sie in diesem Fall mehrere schriftliche Angebote mit Leistungsliste ein.</p>
+<p>In unserem Vergleich veröffentlichten 10 von 25 deutschen Agenturen keinen Preis. Bei diesen Anbietern erfahren Sie die Kosten erst im Gespräch. Holen Sie in diesem Fall mehrere schriftliche Angebote mit Leistungsliste ein.</p>
 <h3>Kann ich SEO auch selbst machen?</h3>
 <p>Viele Grundlagen können Sie selbst übernehmen, etwa die Search Console einrichten, das Google-Unternehmensprofil pflegen und für jede Leistung eine eigene Seite anlegen. Google nennt Schulungen ausdrücklich als eine Leistung, die ein SEO anbieten kann (Stand Dezember 2026). Eine Agentur lohnt sich vor allem dann, wenn Ihnen die Zeit oder das technische Wissen fehlt.</p>
 <h3>Wie lange dauert es, bis SEO Ergebnisse bringt?</h3>
@@ -121,7 +121,7 @@ written_on: 15.12.2026
 <p>In der internationalen Ahrefs-Umfrage (Stand August 2024) verlangten Freelancer im Durchschnitt 1.348 US-Dollar im Monat, Agenturen 3.209 US-Dollar und Berater 3.250 US-Dollar. Ahrefs rechnet dabei mit dem oberen Ende jeder Preisklasse und nennt das Jahr der Befragung nicht. Für Deutschland allein gibt es nach unserer Recherche vom 15.12.2026 keine unabhängige Erhebung mit dieser Aufteilung.</p>
 <h3>Ist die Optimierung für ChatGPT im SEO-Preis enthalten?</h3>
 <p>Das hängt vom Angebot ab. Google zählt die Optimierung für generative KI zu den Leistungen eines SEO (Stand Dezember 2026), ob sie in der Pauschale steckt, zeigt aber nur das Angebot selbst. Fragen Sie nach, ob Arbeiten für ChatGPT und die KI-Übersicht von Google in der Monatspauschale stehen.</p>
-<p>Wenn Sie wissen möchten, was eine laufende Betreuung bei uns kostet, finden Sie alle Preise auf der Seite <a href="/preise">Preise</a>: Die monatliche Betreuung von Mango Studio beginnt bei 690 € im Monat, und beide Gründer arbeiten selbst an jedem Projekt. Eine Platzierung bei Google oder eine Nennung in ChatGPT sagen wir dabei nicht zu.</p>
+<p>Wenn Sie wissen möchten, was eine laufende Betreuung bei uns kostet, finden Sie alle Preise auf der Seite <a href="/preise">Preise</a>: Die monatliche Betreuung von Mango Studio beginnt bei 690 € im Monat, und beide Gründer arbeiten selbst an jedem Projekt.</p>
 
 ---SOURCES---
 <ul>
@@ -134,7 +134,7 @@ written_on: 15.12.2026
 </ul>
 ---FAQ---
 Q: Ist SEO für 249 € im Monat seriös?
-A: Der Preis allein macht ein Angebot weder seriös noch unseriös. Das reicht für Kontrolle und kleine Korrekturen, aber kaum für neue Inhalte.
+A: Der Preis allein macht ein Angebot weder seriös noch unseriös. Bei 80 € pro Stunde sind 249 € gut drei Stunden Arbeit im Monat. Das reicht für Kontrolle und kleine Korrekturen, aber kaum für neue Inhalte.
 Q: Warum nennen viele Agenturen keinen Preis auf ihrer Website?
 A: Bei diesen Anbietern erfahren Sie die Kosten erst im Gespräch. Holen Sie in diesem Fall mehrere schriftliche Angebote mit Leistungsliste ein.
 Q: Kann ich SEO auch selbst machen?

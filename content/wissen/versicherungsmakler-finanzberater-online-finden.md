@@ -121,7 +121,7 @@ written_on: 15.12.2026
 <li><strong>Eine Seite „So arbeiten wir“</strong>, die erklärt, wie ein Termin abläuft und wie Sie vergütet werden, in einfachen Worten.</li>
 <li><strong>Eine Kontaktseite</strong> mit vollständiger Adresse, Telefonnummer und Öffnungszeiten, genau wie im Google-Unternehmensprofil.</li>
 </ul>
-<p>Die Adresse verdient besondere Aufmerksamkeit. Wer Kunden im Büro empfängt, sollte die Adresse trotzdem überall vollständig und gleichlautend angeben.</p>
+<p>Die Adresse verdient besondere Aufmerksamkeit. Wer Kunden im Büro empfängt, sollte die Adresse überall vollständig und gleichlautend angeben.</p>
 <p>Der Unterschied zwischen <a href="/glossar/seo">SEO</a> und <a href="/glossar/geo">GEO</a> ist für Makler und Berater kleiner, als die beiden Begriffe vermuten lassen. SEO sorgt dafür, dass Google Ihre Seiten findet und gut einordnet. GEO sorgt dafür, dass KI-Systeme Ihre Seiten als Quelle verwenden. Beides beginnt mit denselben klaren Leistungsseiten. Eine ausführliche Gegenüberstellung finden Sie im Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Wenn Ihre Website zwar besucht wird, aber kaum Anfragen bringt, kann es am Weg zum Termin liegen: Der Kunde findet keine Möglichkeit, direkt einen Termin zu buchen, oder er versteht nicht, was das erste Gespräch kostet. Typische Ursachen und Lösungen beschreibt der Artikel <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a>.</p>
 
@@ -166,7 +166,7 @@ written_on: 15.12.2026
 <h3>Brauche ich als Finanzberater ohne Büro ein Google-Profil?</h3>
 <p>Wenn Sie Kunden persönlich betreuen und während Ihrer Zeiten erreichbar sind, ist ein Profil mit Einzugsgebiet möglich. Die Adresse blenden Sie laut Google aus, wenn Kunden Sie nicht vor Ort besuchen. Ein Angestellter einer Bank oder eines Vertriebs darf laut Google kein eigenes Profil anlegen.</p>
 
-<p>Wenn Sie wissen möchten, wie Ihre Website und Ihr Google-Profil heute dastehen, prüft Mango Studio beides im <a href="/kostenloser-check">kostenlosen Check</a>: Sie geben Ihre Website ein und erhalten das Ergebnis innerhalb eines Tages per WhatsApp, ohne Versprechen, dass eine KI Sie danach nennt.</p>
+<p>Wenn Sie wissen möchten, wie Ihre Website und Ihr Google-Profil heute dastehen, prüft Mango Studio beides im <a href="/kostenloser-check">kostenlosen Check</a>: Sie geben Ihre Website ein und erhalten das Ergebnis innerhalb eines Tages per WhatsApp oder E-Mail.</p>
 
 ---SOURCES---
 <ul>

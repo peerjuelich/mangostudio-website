@@ -163,7 +163,7 @@ written_on: 15.12.2026
 <p>Bestätigen Sie nicht, dass die Person bei Ihnen behandelt wurde, und nennen Sie keine medizinischen Details. Danken Sie sachlich für die Rückmeldung und bieten Sie ein persönliches Gespräch in der Praxis an.</p>
 <h3>Kann eine Agentur garantieren, dass ChatGPT meine Praxis empfiehlt?</h3>
 <p>Nein. Welche Praxen ChatGPT nennt, entscheidet allein das System, und die Antworten ändern sich laufend. Eine seriöse Agentur sagt Ihnen, welche Arbeit sie erledigt, und misst, was sich danach verändert.</p>
-<p>Wenn Sie wissen möchten, wie Ihre Praxis heute bei Google und in KI-Antworten dasteht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a> ein. Sie bekommen das Ergebnis innerhalb von 24 Stunden per WhatsApp und sehen, welche Punkte aus diesem Leitfaden bei Ihrer Praxis zuerst anstehen.</p>
+<p>Wenn Sie wissen möchten, wie Ihre Praxis heute bei Google und in KI-Antworten dasteht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a> ein. Sie bekommen das Ergebnis innerhalb von 24 Stunden per WhatsApp oder E-Mail und sehen, welche Punkte aus diesem Leitfaden bei Ihrer Praxis zuerst anstehen.</p>
 
 ---SOURCES---
 <ul>

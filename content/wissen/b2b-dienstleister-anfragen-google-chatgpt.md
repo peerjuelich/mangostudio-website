@@ -35,7 +35,7 @@ written_on: 15.12.2026
 <p>Geschäftskunden verlassen sich dabei nicht blind auf die KI. Ihre Website muss deshalb gefunden werden und der Prüfung danach standhalten.</p>
 
 <h2>Woher nehmen ChatGPT und Google die Firmen, die sie nennen?</h2>
-<p>Die folgende Tabelle zeigt die Anteile.</p>
+<p>Vor allem von den Websites der Anbieter. In unserem eigenen Test kamen 61 % der Quellen von ChatGPT und 51 % der Quellen von Googles KI von dort.</p>
 
 <p>Wenn auf Ihrer Website keine Seite zu Ihrer Leistung auf Ihrer Strecke existiert, findet die KI dort nichts, das sie über Sie zitieren kann. Den Unterschied zwischen klassischem <a href="/glossar/seo">SEO</a> und <a href="/glossar/geo">GEO</a>, also der Arbeit für Suchergebnisse und der Arbeit für KI-Antworten, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Google schreibt in seinem Leitfaden zu KI-Funktionen in der Google-Suche (zuletzt aktualisiert am 02.12.2026), dass für die KI-Übersicht und den <a href="/glossar/ki-modus">KI-Modus</a> keine eigenen KI-Textdateien, kein besonderes Markup und keine llms.txt nötig sind. Eine Seite muss laut demselben Leitfaden indexiert sein und mit Textauszug in der Suche erscheinen dürfen. Den größten Einfluss hat nach Googles Angaben Inhalt mit eigenem Blickwinkel, etwa ein Erfahrungsbericht aus erster Hand, statt einer Zusammenfassung dessen, was ohnehin überall steht.</p>
@@ -153,7 +153,7 @@ written_on: 15.12.2026
 <p>Ja, wenn Sie dort während der angegebenen Zeiten Kunden empfangen, Personal vor Ort ist und eine dauerhafte Beschilderung mit Ihrem Firmennamen hängt. Empfangen Sie dort keine Kunden, verlangen Googles Richtlinien (abgerufen im Dezember 2026), die Adresse auszublenden und nur das Einzugsgebiet zu zeigen.</p>
 <h3>Kann eine Agentur garantieren, dass ChatGPT mein Unternehmen empfiehlt?</h3>
 <p>Nein. Welche Firmen ChatGPT oder Google nennen, entscheiden diese Systeme selbst, und die Antworten ändern sich je nach Frage und Zeitpunkt. Eine seriöse Agentur sagt Ihnen, welche Arbeit sie übernimmt und was sie in vergleichbaren Fällen verändert hat. Woran Sie das erkennen, steht im Artikel <a href="/wissen/gute-agentur-erkennen">Gute Agentur erkennen</a>.</p>
-<p>Wenn Sie wissen möchten, bei welchen Ihrer Leistungen und Strecken Ihr Unternehmen heute in ChatGPT und Google auftaucht und welche Seiten und Belege Ihnen fehlen, prüft die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> von Mango Studio genau das und gibt Ihnen eine Reihenfolge für die Umsetzung, verständlich und ohne leere Versprechen.</p>
+<p>Wenn Sie wissen möchten, bei welchen Ihrer Leistungen und Strecken Ihr Unternehmen heute in ChatGPT und Google auftaucht und welche Seiten und Belege Ihnen fehlen, prüft die <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> von Mango Studio genau das und gibt Ihnen eine Reihenfolge für die Umsetzung, verständlich erklärt.</p>
 
 ---SOURCES---
 <ul>

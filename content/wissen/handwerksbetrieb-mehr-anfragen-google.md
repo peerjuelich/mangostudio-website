@@ -149,7 +149,7 @@ written_on: 15.12.2026
 <h2>Spielt ChatGPT für Handwerksbetriebe schon eine Rolle?</h2>
 <p>Neben der klassischen Suche beantworten heute ChatGPT und die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den Google-Ergebnissen Fragen nach Handwerkern. Wer also „Welcher Dachdecker in Hannover repariert Sturmschäden?“ fragt, bekommt in der Regel Namen.</p>
 <p>Die Referenzseiten aus dem vorigen Abschnitt sind damit auch das Material, aus dem KI-Antworten entstehen. Eine Seite, die eine Leistung mit Ort, Ablauf und abgeschlossenen Aufträgen beschreibt, lässt sich leichter zitieren als ein allgemeiner Werbetext.</p>
-<p>Das heißt nicht, dass Sie eine Adresse anzeigen sollten, an der Sie keine Kunden empfangen, denn Googles Regeln verlangen dann das Ausblenden. Wenn Sie aber eine Werkstatt oder Ausstellung mit festen Zeiten haben, in die Kunden kommen können, ist das Profil als Hybridunternehmen mit sichtbarer Adresse erlaubt und kann sich lohnen.</p>
+<p>Bei Fragen nach einem Betrieb in der Nähe zählt auch der Karteneintrag. Empfangen Sie keine Kunden, blenden Sie Ihre Adresse aus, so verlangen es Googles Regeln. Wenn Sie aber eine Werkstatt oder Ausstellung mit festen Zeiten haben, in die Kunden kommen können, ist das Profil als Hybridunternehmen mit sichtbarer Adresse erlaubt und kann sich lohnen.</p>
 <p>Niemand kann zusagen, dass ChatGPT oder Google Ihren Betrieb nennt. Was Sie beeinflussen können, sind die Quellen, aus denen diese Antworten entstehen. Wie Sie das prüfen und angehen, erklärt der Artikel <a href="/wissen/bei-chatgpt-gefunden-werden">Wie werde ich bei ChatGPT gefunden?</a> Der Teil der Arbeit, der sich um KI-Antworten dreht, heißt <a href="/glossar/geo">GEO</a>, der Teil für die klassische Google-Suche <a href="/glossar/seo">SEO</a>.</p>
 
 <h2>Häufige Fragen</h2>
@@ -166,7 +166,7 @@ written_on: 15.12.2026
 <h3>Kann ich mir einen besseren Platz in der Google-Kartensuche kaufen?</h3>
 <p>Nein. Google schreibt auf seiner Hilfeseite zum lokalen Ranking, dass ein besseres Ranking nicht eingefordert werden kann, auch nicht gegen Bezahlung. Was Sie beeinflussen können, sind vollständige Angaben im Profil, passende Seiten und Ihre Bewertungen.</p>
 
-<p>Wenn Sie wissen möchten, wo Ihr Betrieb bei Google und in KI-Antworten heute steht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a> ein. Sie bekommen das Ergebnis per WhatsApp, verständlich erklärt und ohne leere Versprechen.</p>
+<p>Wenn Sie wissen möchten, wo Ihr Betrieb bei Google und in KI-Antworten heute steht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a> ein. Sie bekommen das Ergebnis per WhatsApp oder E-Mail, verständlich erklärt.</p>
 
 ---SOURCES---
 <ul>

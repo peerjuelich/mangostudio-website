@@ -31,7 +31,7 @@ written_on: 15.12.2026
 <p>Eine Frage wie „Wo kann ich in Lüneburg gut italienisch essen?“ ist für eine KI eine Frage nach einem Anbieter, und auf solche Fragen antwortet sie meist mit Namen.</p>
 <p>ChatGPT nutzt für lokale Fragen den ungefähren Standort der fragenden Person. Laut OpenAIs Hilfeseite „Searching the web with ChatGPT“ (Stand Dezember 2026) kann ChatGPT einen ungefähren Standort aus der IP-Adresse verwenden, um passende lokale Ergebnisse zu liefern, und auf iOS und Android kann die Antwort eine Karte enthalten. Ein genauer Gerätestandort wird laut derselben Seite nur genutzt, wenn die Person ihn freigibt.</p>
 <p>Für Antworten auf Kartenbasis zählt eine vollständige Adresse. Für ein Restaurant heißt das: Straße, Hausnummer und Ort müssen im Google-Profil, auf der Website und in Verzeichnissen gleich lauten.</p>
-<p>Die folgende Tabelle zeigt die Anteile aus der Erhebung vom Oktober 2026, getrennt nach ChatGPT und Googles KI-Antworten.</p>
+<p>Auch andere Seiten zählen. In unserem eigenen Test im Oktober 2026 kamen bei Googles KI 13 % der Quellen aus Bestenlisten und 11 % aus Artikeln, bei ChatGPT 16 % aus Verzeichnissen und Karteneinträgen.</p>
 
 <p>Ein Restaurant, das in der Lokalpresse oder in einer Liste der besten Lokale seiner Stadt vorkommt, hat damit bei Google eine zusätzliche Chance, zitiert zu werden.</p>
 <p>Google beschreibt die Rolle des Profils selbst. In Googles Leitfaden zur Optimierung für generative KI-Funktionen in der Google Suche (zuletzt aktualisiert am 2. Dezember 2026) steht, dass Unternehmensprofile helfen können, Produkte und Dienstleistungen in KI-Antworten und in anderen Suchergebnissen sichtbar zu machen. Gemeint sind damit die <a href="/glossar/ki-uebersicht">KI-Übersicht</a> über den normalen Suchergebnissen und der <a href="/glossar/ki-modus">KI-Modus</a>, eine eigene Suchansicht, in der Google ganze Antworten formuliert und den Google laut seinem deutschen Blog am 8. Oktober 2025 in Deutschland, Österreich und der Schweiz gestartet hat.</p>
@@ -153,7 +153,7 @@ written_on: 15.12.2026
 <p>Den Eintrag bei Tripadvisor können Sie laut Anbieter kostenlos beanspruchen, und gleiche Angaben auf allen Portalen vermeiden Widersprüche, aus denen eine KI falsche Öffnungszeiten übernimmt.</p>
 <h3>Wie schnell erscheinen Änderungen an der Speisekarte bei Google?</h3>
 <p>Laut der Google-Hilfeseite „Der Menüeditor“ (Stand Dezember 2026) kann es 24 bis 48 Stunden dauern, bis Änderungen in Google Maps und der Google Suche sichtbar sind. Ändern Sie Website und Profil am selben Tag, damit beide Fassungen übereinstimmen.</p>
-<p>Wenn Sie wissen möchten, wie Ihr Restaurant heute bei Google und in KI-Antworten dasteht, nutzen Sie den <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a>: Sie geben die Adresse Ihrer Website ein und erhalten das Ergebnis innerhalb eines Tages per WhatsApp.</p>
+<p>Wenn Sie wissen möchten, wie Ihr Restaurant heute bei Google und in KI-Antworten dasteht, nutzen Sie den <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a>: Sie geben die Adresse Ihrer Website ein und erhalten das Ergebnis innerhalb eines Tages per WhatsApp oder E-Mail.</p>
 
 ---SOURCES---
 <ul>

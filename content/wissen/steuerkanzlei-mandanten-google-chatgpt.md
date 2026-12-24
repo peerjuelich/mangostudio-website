@@ -31,7 +31,7 @@ written_on: 15.12.2026
 <p>Die Auswahl ist groß: Laut Berufsstatistik 2025 der Bundessteuerberaterkammer waren zum Stichtag 1. Januar 2026 insgesamt 89.549 Steuerberaterinnen und Steuerberater Mitglied einer Steuerberaterkammer. Wer online eine Kanzlei sucht, bekommt bei Google eine Karte mit Einträgen und darüber oft eine KI-Antwort, bei ChatGPT eine kurze Liste mit Namen. Beide Wege führen zu wenigen Kanzleien, und die Kanzlei, die dort nicht vorkommt, wird gar nicht erst verglichen.</p>
 <p>Entscheidend ist, wie die Frage gestellt wird.</p>
 <p>Für eine Steuerkanzlei heißt das: Eine Frage wie „Kann ich mein Arbeitszimmer absetzen?“ bringt eine allgemeine Steuerauskunft, aber keinen Kanzleinamen. Eine Frage wie „Steuerberater für Ärzte in Köln“ bringt Namen. Ihre Website und Ihr Google-Profil müssen deshalb die Anbieterfrage beantworten: wer Sie sind, für wen Sie arbeiten, was Sie übernehmen und in welcher Stadt.</p>
-<p>Woher die KI ihr Wissen über Anbieter holt, zeigt die folgende Tabelle.</p>
+<p>Woher holt die KI ihr Wissen über Anbieter? In unserem eigenen Test kamen 61 % der Quellen von ChatGPT und 51 % der Quellen von Googles KI von den Websites der Anbieter selbst.</p>
 
 <p>Die eigene Kanzlei-Website ist damit die wichtigste einzelne Quelle. Eine vollständige Adresse auf Website und Google-Profil gehört deshalb zu den Grundlagen. Wie <a href="/glossar/seo">SEO</a> für Google und <a href="/glossar/geo">GEO</a> für KI-Antworten zusammenhängen, erklärt der Artikel <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 
@@ -123,7 +123,7 @@ written_on: 15.12.2026
 <p>Google erlaubt eigene Profile für unabhängige Fachkräfte mit Kundenverkehr, die am Standort zu den angegebenen Zeiten erreichbar sind, und schließt Angestellte ausdrücklich aus. Steuerberater werden in Googles Beispielliste nicht eigens genannt. Mehrere Profile einer Person für verschiedene Fachgebiete sind nach Googles Richtlinien nicht erlaubt.</p>
 <h3>Kann eine Agentur garantieren, dass ChatGPT meine Kanzlei empfiehlt?</h3>
 <p>Nein. KI-Antworten schwanken, und ChatGPT und Google wählen oft unterschiedliche Anbieter aus. Eine seriöse Agentur sagt Ihnen, welche Arbeit sie übernimmt, und zeigt, was sich in gemessenen Fällen verändert hat. Achten Sie außerdem darauf, dass jeder Text vor der Veröffentlichung zu Ihrem Berufsrecht passt, denn nach § 9 Abs. 1 BOStB dürfen Sie berufswidrige Werbung durch Dritte nicht dulden.</p>
-<p>Wenn Sie wissen möchten, wie Ihre Kanzlei heute bei Google und ChatGPT dasteht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check</a> von Mango Studio ein. Sie bekommen das Ergebnis innerhalb von 24 Stunden per WhatsApp, verständlich erklärt und ohne leere Versprechen.</p>
+<p>Wenn Sie wissen möchten, wie Ihre Kanzlei heute bei Google und ChatGPT dasteht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check</a> von Mango Studio ein. Sie bekommen das Ergebnis innerhalb von 24 Stunden per WhatsApp oder E-Mail, verständlich erklärt.</p>
 
 ---SOURCES---
 <ul>

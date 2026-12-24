@@ -57,7 +57,7 @@ written_on: 15.12.2026
 <p>Die Prognosen im Planer verändern sich laufend. Google schreibt auf der Hilfeseite zum Keyword-Planer (Stand Dezember 2026), dass sie täglich aktualisiert werden und auf den letzten 7 bis 10 Tagen beruhen, angepasst an saisonale Schwankungen. Prüfen Sie die Werte deshalb vor jeder Budgetplanung neu.</p>
 
 <h2>Was kostet die Betreuung durch eine Agentur?</h2>
-<p>Die Gebühr für die Betreuung kommt zum Werbebudget hinzu und wird meist monatlich berechnet. Die folgende Tabelle zeigt die Zeile für die Betreuung von Google Ads.</p>
+<p>Die Gebühr für die Betreuung kommt zum Werbebudget hinzu und wird meist monatlich berechnet. So viel verlangen Agenturen, die ihre Preise veröffentlichen:</p>
 <table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
 <tr><td>Betreuung von Google Ads pro Monat</td><td>490 €</td><td>710 €</td><td>1.500 €</td></tr>
 </tbody></table>

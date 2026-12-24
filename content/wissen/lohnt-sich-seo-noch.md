@@ -62,7 +62,7 @@ written_on: 15.12.2026
 <p>Beide Systeme greifen damit auf Seiten zu, die eine Suchmaschine gefunden, gelesen und eingeordnet hat. Eine Website, die sich technisch gut lesen lässt und klar sagt, was das Unternehmen wo anbietet, ist deshalb die gemeinsame Grundlage für die Google-Treffer, die KI-Übersicht und die Antworten von ChatGPT.</p>
 
 <h2>Welche Rolle spielt die eigene Website in KI-Antworten?</h2>
-<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
+<p>Wir haben im Oktober 2026 deutsche Kundenfragen an ChatGPT und an die KI von Google gestellt und gezählt, welche Seiten als Quelle erscheinen.</p><table><thead><tr><th>Woher die Quellen kommen</th><th>ChatGPT</th><th>KI-Antworten von Google</th></tr></thead><tbody><tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr><tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr><tr><td>Bestenlisten</td><td>6 %</td><td>13 %</td></tr><tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr><tr><td>YouTube</td><td>1 %</td><td>7 %</td></tr></tbody></table><p>Eigener Test von Mango Studio mit deutschen Kundenfragen, Oktober 2026.</p>
 
 
 <p>Die eigene Website war bei beiden Systemen mit Abstand die häufigste Quelle. Wer seine Website für die Suche pflegt, arbeitet also am größten Teil der Belege, die KI-Antworten zitieren.</p>
@@ -118,7 +118,7 @@ written_on: 15.12.2026
 <p>Ja, gerade bei Fragen nach Anbietern in der Nähe zählen die Grundlagen. Eine gepflegte Website und ein vollständiges Google-Unternehmensprofil sind dafür der Anfang.</p>
 <h3>Empfiehlt ChatGPT Betriebe vor Ort so oft, wie Google sie im Kartenteil zeigt?</h3>
 <p>Nein, in der Messung von SOCi nicht. Laut dem Local Visibility Index 2026 von SOCi (Januar 2026) empfahl ChatGPT 1,2 % der untersuchten Standorte, während sie im Kartenteil von Google zu 35,9 % erschienen. Die Daten stammen von Ketten in den USA, für Deutschland nennt SOCi keine Werte.</p>
-<p>Wenn Sie die Arbeit an Website, Einträgen und Messung nicht allein übernehmen möchten, finden Sie unter <a href="/leistungen">Leistungen</a> die einzelnen Angebote von Mango Studio, von der Analyse bis zur monatlichen Betreuung. Beide Gründer arbeiten selbst an jedem Projekt und sagen weder eine Nennung in ChatGPT noch eine bestimmte Position bei Google zu.</p>
+<p>Wenn Sie die Arbeit an Website, Einträgen und Messung nicht allein übernehmen möchten, finden Sie unter <a href="/leistungen">Leistungen</a> die einzelnen Angebote von Mango Studio, von der Analyse bis zur monatlichen Betreuung. Beide Gründer arbeiten selbst an jedem Projekt.</p>
 
 ---SOURCES---
 <ul>

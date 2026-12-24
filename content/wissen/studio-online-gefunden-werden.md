@@ -151,7 +151,7 @@ written_on: 15.12.2026
 <h3>Wie lange dauert es, bis ein Buchungsanbieter in meinem Google-Profil erscheint?</h3>
 <p>Laut Google-Hilfe (Stand Dezember 2026) erscheinen Buchungsanbieter, die über Reserve with Google verbunden sind, innerhalb einer Woche im Profil. Google weist außerdem darauf hin, dass der Anbieter für Buchungen über Google Gebühren verlangen kann. Einen eigenen Buchungslink können Sie jederzeit selbst im Profil hinterlegen.</p>
 
-<p>Wo Ihr Studio heute bei Google und in KI-Antworten steht, zeigt der <a href="/kostenloser-check">kostenlose Check von Mango Studio</a>: Sie geben Ihre Website ein und bekommen das Ergebnis per WhatsApp, verständlich und ohne leere Versprechen.</p>
+<p>Wo Ihr Studio heute bei Google und in KI-Antworten steht, zeigt der <a href="/kostenloser-check">kostenlose Check von Mango Studio</a>: Sie geben Ihre Website ein und bekommen das Ergebnis per WhatsApp oder E-Mail, verständlich erklärt.</p>
 
 ---SOURCES---
 <ul>

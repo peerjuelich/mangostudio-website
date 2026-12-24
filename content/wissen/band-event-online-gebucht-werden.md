@@ -31,7 +31,7 @@ written_on: 15.12.2026
 <p>Bei Google tippen Menschen meist den Anlass, den Ort und den Musikstil ein. Typische Suchanfragen sehen so aus: „Hochzeitsband Köln“, „Coverband für Firmenfeier buchen“, „Jazzband Sektempfang Hamburg“ oder „DJ mit Saxophon Hochzeit“. Diese Beispiele beschreiben ein übliches Muster und keine gemessene Häufigkeit.</p>
 <p>In ChatGPT können Kunden alle Wünsche auf einmal in einen ganzen Satz packen. Eine typische Frage lautet: „Wir heiraten im Juni in der Nähe von Lüneburg und suchen eine Band, die Pop und deutsche Hits spielt. Wen kannst du empfehlen?“ Eine Website, die Anlass, Region und Repertoire klar benennt, liefert für solche Fragen die passenden Informationen.</p>
 <p>Ob eine KI überhaupt Anbieter nennt, hängt stark von der Art der Frage ab. Übertragen auf Ihre Branche heißt das: Die Frage nach einer Band für eine Hochzeit in einer bestimmten Stadt führt eher zu Namen als die Frage, wie eine Feier gute Stimmung bekommt.</p>
-<p>Die Muster zeigen trotzdem, worauf es ankommt: Ihre Seiten sollten die Wörter enthalten, mit denen Kunden nach einem Anbieter fragen, also Anlass, Ort und Stil.</p>
+<p>Für Ihre Website heißt das: Ihre Seiten sollten die Wörter enthalten, mit denen Kunden nach einem Anbieter fragen, also Anlass, Ort und Stil.</p>
 <p>Welche Wörter Ihre eigenen Besucher bei Google eingeben, sehen Sie in der Google Search Console im Leistungsbericht unter „Suchanfragen“; die Standardansicht zeigt laut Google-Hilfe zum Leistungsbericht (geprüft am 15.12.2026) die letzten drei Monate. Diese Liste ist die beste Grundlage, um zu entscheiden, für welche Anlässe und Städte Sie eigene Seiten anlegen.</p>
 
 <h2>Welche Quellen nutzen Google und ChatGPT, wenn jemand nach einer Band fragt?</h2>
@@ -140,7 +140,7 @@ written_on: 15.12.2026
 <p>Nein. Google verbietet laut seiner Richtlinie zu verbotenen und eingeschränkten Inhalten (geprüft am 15.12.2026) Gegenleistungen wie Rabatte oder kostenlose Leistungen für Bewertungen. Erlaubt ist, Kunden einen Link oder QR-Code zu geben und freundlich um eine ehrliche Bewertung zu bitten.</p>
 <h3>Kann mir jemand garantieren, dass ChatGPT meine Band empfiehlt?</h3>
 <p>Nein. Welche Anbieter eine KI nennt, hängt von der Frage, vom Standort und von den Quellen ab, die das System gerade findet. Seriös ist, Ihre Website, Videos, Referenzen und Ihr Google-Profil so aufzubauen, dass sie als Quelle taugen, und die Wirkung regelmäßig zu messen.</p>
-<p>Wenn Sie wissen möchten, wie Ihre Band oder Ihr Eventangebot heute bei Google und in KI-Antworten dasteht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a> ein. Sie bekommen das Ergebnis per WhatsApp und sehen, welche der Schritte aus diesem Leitfaden bei Ihnen zuerst etwas bringen.</p>
+<p>Wenn Sie wissen möchten, wie Ihre Band oder Ihr Eventangebot heute bei Google und in KI-Antworten dasteht, geben Sie Ihre Website beim <a href="/kostenloser-check">kostenlosen Check von Mango Studio</a> ein. Sie bekommen das Ergebnis per WhatsApp oder E-Mail und sehen, welche der Schritte aus diesem Leitfaden bei Ihnen zuerst etwas bringen.</p>
 
 ---SOURCES---
 <ul>

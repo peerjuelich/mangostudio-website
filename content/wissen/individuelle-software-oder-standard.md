@@ -33,7 +33,7 @@ written_on: 16.12.2026
 </ul>
 ---FAQ---
 Q: Ist eigene Software nicht sehr teuer?
-A: Nicht, wenn sie klein anfängt. Ein erstes Werkzeug für eine Aufgabe kostet einen Bruchteil einer großen Lösung, und Sie kennen den Preis vor dem Start.
+A: Nicht, wenn sie klein anfängt. Ein erstes Werkzeug für eine Aufgabe kostet einen Bruchteil einer großen Lösung. Bei uns beginnt eigene Software bei 1.900 €, und Sie kennen den Festpreis vor dem Start.
 Q: Wem gehört die Software?
 A: Ihnen. Was wir für Sie bauen, gehört Ihnen.
 Q: Was ist, wenn sich unser Ablauf ändert?

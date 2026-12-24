@@ -27,7 +27,7 @@ written_on: 15.12.2026
 <h2>Welche Fragen sollte ich ChatGPT über mein Unternehmen stellen?</h2>
 <p>Ihre Kundinnen und Kunden fragen ChatGPT auf sehr unterschiedliche Weise, und Ihr Test sollte diese Unterschiede abbilden.</p>
 <p>Stellen Sie deshalb Fragen aus mehreren Gruppen. Die Angaben in eckigen Klammern ersetzen Sie durch Ihre eigenen, zum Beispiel [Branche] durch „Zahnarztpraxis“ und [Stadt] durch „Lüneburg“. Schreiben Sie die Fragen so, wie Ihre Kunden am Telefon sprechen würden, und vermeiden Sie Fachbegriffe, die nur in Ihrer Branche üblich sind.</p>
-<p>Das ist die Situation, in der die KI am häufigsten Namen ausgibt.</p>
+<p><strong>Anbieterfragen</strong> stellen Kunden, die schon jemanden suchen. Hier nennt die KI am häufigsten Namen.</p>
 <ul>
 <li>„Welche [Branche] in [Stadt] sind empfehlenswert?“</li>
 <li>„Ich suche einen guten [Anbieter, zum Beispiel Steuerberater] in [Stadt]. Wen können Sie empfehlen?“</li>
@@ -127,7 +127,7 @@ written_on: 15.12.2026
 </ul>
 
 
-<p>Deshalb lohnt sich der erste Blick auf die eigenen Seiten: Stehen dort Leistungen, Ort und Kontaktdaten klar lesbar als Text, und beantwortet jede Seite die Fragen, die Kunden stellen?</p>
+<p>Ihre eigene Website ist die Quelle, die ChatGPT und Google am häufigsten lesen. Deshalb lohnt sich der erste Blick auf die eigenen Seiten: Stehen dort Leistungen, Ort und Kontaktdaten klar lesbar als Text, und beantwortet jede Seite die Fragen, die Kunden stellen?</p>
 <p>Die Arbeit daran, dass KI-Antworten Ihre Seiten finden und zitieren, heißt <a href="/glossar/geo">GEO</a>, kurz für Generative Engine Optimization. Sie baut auf <a href="/glossar/seo">SEO</a> auf, der Optimierung Ihrer Website für die klassischen Suchergebnisse. Wie sich beides unterscheidet, erklärt der Leitfaden <a href="/wissen/seo-oder-geo">SEO oder GEO</a>, und was Sie konkret an Ihrer Website ändern können, steht im Leitfaden <a href="/wissen/bei-chatgpt-gefunden-werden">Bei ChatGPT gefunden werden</a>. Für Immobilienmakler gibt es einen eigenen Leitfaden: <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>.</p>
 
 <h2>Häufige Fragen</h2>

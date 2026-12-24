@@ -90,7 +90,7 @@ written_on: 15.12.2026
 </tbody></table>
 
 <p>Wie schnell ein Unternehmen hier aufholt, hängt von der Zahl seiner Aufträge ab und davon, wie konsequent es nach jedem Auftrag um eine Bewertung bittet. Wie Sie dabei vorgehen, lesen Sie im Artikel <a href="/wissen/mehr-google-bewertungen">Wie bekomme ich mehr Google-Bewertungen?</a></p>
-<p>Auch die Art der Frage verändert das Ergebnis. Für Makler gibt es dazu einen eigenen Artikel: <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>.</p>
+<p>Auch die Art der Frage verändert das Ergebnis: Wer nach einem Anbieter fragt, bekommt Namen, wer ein Problem schildert, meist eine Erklärung. Für Makler gibt es dazu einen eigenen Artikel: <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>.</p>
 
 <h2>Wie bringen Sie neue Seiten schneller zu Google und ChatGPT?</h2>
 <p>Beschleunigen lässt sich vor allem der technische Teil, also der Moment, in dem Suchmaschinen und der Crawler von OpenAI eine neue Seite lesen dürfen und können. Dafür brauchen Sie nur Zugriff auf Ihre Website und die Search Console.</p>
@@ -137,7 +137,7 @@ written_on: 15.12.2026
 <p>Das ist nicht dokumentiert. Laut Bing (geprüft am 15.12.2026) meldet IndexNow neue Adressen an teilnehmende Suchmaschinen, garantiert aber weder Crawlen noch Indexierung. OpenAI nennt die Suchanbieter, mit denen ChatGPT arbeitet, in seinen Hilfeseiten nicht beim Namen, deshalb ist für ChatGPT die Freigabe für OAI-SearchBot der dokumentierte Weg.</p>
 <h3>Wie lange dauert es, bis eine neue Google-Bewertung sichtbar ist?</h3>
 <p>Google prüft neue Bewertungen auf Einhaltung seiner Richtlinien. Laut der Hilfe zum Google-Unternehmensprofil (Stand Dezember 2026) kann diese Prüfung in manchen Fällen einige Tage dauern, bevor die Bewertung im Profil erscheint.</p>
-<p>Wenn Sie Ihre Seiten, Einträge und Bewertungen nicht allein laufend pflegen und messen möchten, können Sie das in der <a href="/preise">monatlichen Betreuung</a> von Mango Studio begleiten lassen. Die beiden Gründer übernehmen diese Arbeit selbst und sagen weder einen festen Zeitpunkt noch eine Nennung durch ChatGPT zu.</p>
+<p>Wenn Sie Ihre Seiten, Einträge und Bewertungen nicht allein laufend pflegen und messen möchten, können Sie das in der <a href="/preise">monatlichen Betreuung</a> von Mango Studio begleiten lassen. Die beiden Gründer übernehmen diese Arbeit selbst und zeigen Ihnen jeden Monat, was sich bewegt.</p>
 
 ---SOURCES---
 <ul>

@@ -43,7 +43,7 @@ written_on: 23.12.2026
 <h3>HECHT INS GEFECHT</h3>
 <p>Zwei Brüder haben die Agentur 2021 in Bremen gegründet. Der Schwerpunkt liegt auf inhabergeführten Online-Shops mit Shopware, Shopify oder WooCommerce.</p>
 <h3>Mango Studio</h3>
-<p>Das sind wir. Die Gründer Peer Jülich und Jesús Agamez arbeiten selbst an jedem Projekt und bauen neben der Sichtbarkeit auch Websites, KI-Assistenten und Software. Die Betreuung ist nach drei Monaten monatlich kündbar. Gegründet 2025, sind wir jünger als die meisten Agenturen in dieser Liste und für Konzerne mit eigener SEO-Abteilung selten die beste Wahl.</p>
+<p>Das sind wir. Die Gründer Peer Jülich und Jesús Agamez arbeiten selbst an jedem Projekt und bauen neben der Sichtbarkeit auch Websites, KI-Assistenten und Software. Die Betreuung ist nach drei Monaten monatlich kündbar. Braucht ein Ergebnis mehr Arbeit als geplant, arbeiten wir zum selben Preis weiter. Gegründet 2025, sind wir eine der jüngsten Agenturen in dieser Liste.</p>
 <h3>Netzbekannt</h3>
 <p>Das Berliner Team mit sechs bis zehn Personen betreut vor allem lokale Dienstleister. Auf Wunsch arbeitet es nur mit einem Kunden pro Branche und Gebiet.</p>
 <h3>schmidtmedia</h3>

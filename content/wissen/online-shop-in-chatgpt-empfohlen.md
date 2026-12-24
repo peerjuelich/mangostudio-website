@@ -138,7 +138,7 @@ written_on: 15.12.2026
 <h3>Wie schnell wirken Änderungen?</h3>
 <p>Eine geänderte robots.txt berücksichtigt ChatGPT laut OpenAI (geprüft am 15.12.2026) nach rund 24 Stunden. Für Produktdaten und Inhalte nennen weder OpenAI noch Google eine feste Frist. Planen Sie deshalb wiederholte Tests ein, statt nach einem Tag ein Urteil zu fällen.</p>
 
-<p>Wenn Sie wissen möchten, wie Ihr Shop heute in ChatGPT und bei Google dasteht und welche Produktdaten, Seiten und Quellen fehlen, prüfen wir das in der <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a>: ab 990 €, fertig in 5 Arbeitstagen, mit einer klaren Liste der Schritte in der Reihenfolge ihrer Wirkung und ohne Versprechen, die niemand halten kann.</p>
+<p>Wenn Sie wissen möchten, wie Ihr Shop heute in ChatGPT und bei Google dasteht und welche Produktdaten, Seiten und Quellen fehlen, prüfen wir das in der <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse von Mango Studio</a>: ab 990 €, fertig in 5 Arbeitstagen, mit einer klaren Liste der Schritte in der Reihenfolge ihrer Wirkung.</p>
 
 ---SOURCES---
 <ul>

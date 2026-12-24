@@ -53,8 +53,8 @@ written_on: 15.12.2026
 <p>Das größte Risiko bei der Agentur ist eine unbemerkte Bindung. Achten Sie auf Mindestlaufzeiten, auf eigene Systeme der Agentur, ohne die Ihre Website nicht weiterläuft, und darauf, ob Teile der Arbeit an Subunternehmer gehen.</p>
 
 <h2>Was kosten Agentur und Freelancer im Vergleich?</h2>
-<p>Für Freelancer gibt es eine aktuelle, offen veröffentlichte Auswertung. Laut dem Beitrag „So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026“ von freelancermap vom 28.</p>
-<p>Erfahrung schlägt sich im Preis nieder. Es sind laut freelancermap die in den Profilen hinterlegten Wunschsätze, keine abgerechneten Preise. Einen eigenen Stundensatz für reine Webdesign-Freelancer nennt diese Auswertung nicht.</p>
+<p>Für Freelancer gibt es eine aktuelle, offen veröffentlichte Auswertung. Laut dem Beitrag „So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026“ von freelancermap vom 28. September 2026 verlangen SEO-Freelancer im deutschsprachigen Raum im Median 80 € pro Stunde.</p>
+<p>Erfahrung schlägt sich im Preis nieder. Es sind laut freelancermap die in den Profilen hinterlegten Wunschsätze, keine abgerechneten Preise. Einen eigenen Stundensatz für reine Webdesign-Freelancer nennt diese Auswertung nicht.</p><p>Für Agenturen haben wir im Oktober 2026 die veröffentlichten Preise von 25 deutschen Agenturen verglichen:</p>
 
 <table><thead><tr><th>Angebot</th><th>Niedrigster Preis</th><th>Median</th><th>Höchster Preis</th></tr></thead><tbody>
 <tr><td>Analyse (Audit)</td><td>500 €</td><td>2.500 €</td><td>3.990 €</td></tr>

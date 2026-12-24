@@ -17,11 +17,11 @@ written_on: 15.12.2026
 
 
 <h2>Woher stammen die Quellen, die ChatGPT bei Empfehlungen zitiert?</h2>
-<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
+<p>Wir haben im Oktober 2026 deutsche Kundenfragen an ChatGPT und an die KI von Google gestellt und gezählt, welche Seiten in den Antworten als Quelle stehen. Die Website des Anbieters selbst liegt bei beiden vorn.</p><table><thead><tr><th>Woher die Quellen kommen</th><th>ChatGPT</th><th>KI-Antworten von Google</th></tr></thead><tbody><tr><td>Eigene Website des Anbieters</td><td>61 %</td><td>51 %</td></tr><tr><td>Verzeichnisse und Karteneinträge</td><td>16 %</td><td>3 %</td></tr><tr><td>Bestenlisten</td><td>6 %</td><td>13 %</td></tr><tr><td>Artikel</td><td>4 %</td><td>11 %</td></tr><tr><td>YouTube</td><td>1 %</td><td>7 %</td></tr></tbody></table><p>Eigener Test von Mango Studio mit deutschen Kundenfragen, Oktober 2026.</p>
 
 
 
-<p>Deutlich unterscheiden sich die beiden Systeme bei den übrigen Quellen.</p>
+<p>Bei den übrigen Quellen unterscheiden sich die beiden deutlich: ChatGPT liest eher Verzeichnisse und Karteneinträge, Google eher Bestenlisten, Artikel und Videos.</p>
 
 
 <h2>Wie sucht ChatGPT im Internet nach Anbietern?</h2>
@@ -41,10 +41,9 @@ written_on: 15.12.2026
 <h2>Welche Quellen nutzt ChatGPT bei Fragen nach Firmen vor Ort?</h2>
 <p>Für Empfehlungen von Betrieben vor Ort kommen bei ChatGPT mehrere Arten von Daten zusammen.</p>
 
-<p>Die Zahlen von BrightLocal stammen aus den USA, aus Großbritannien und aus Australien.</p>
-<p>Yelp ist eine Plattform mit Firmeneinträgen und Bewertungen.</p>
+<p>Dazu gehören die Website des Betriebs, Einträge in Karten und Verzeichnissen und Bewertungsplattformen.</p>
 <p>Für Ihre Arbeit folgt daraus, dass Sie sich bei ChatGPT nicht allein auf das Google-Unternehmensprofil verlassen sollten. Laut der Auswertung von BrightLocal (26.08.2026) war das Profil für die KI-Übersicht und den KI-Modus von Google die meistzitierte Quelle, für ChatGPT dagegen nicht. Einträge in Apple Karten, in Bing Maps und auf den Plattformen Ihrer Branche gehören deshalb mit auf die Liste der Einträge, die Sie regelmäßig pflegen.</p>
-<p>Zur Rolle von Bing gibt es heute keine Aussage von OpenAI. Die Hilfeseite zur Websuche spricht im Dezember 2026 nur von Suchanbietern von Drittfirmen, ohne einen Namen zu nennen. Die Ankündigung von Microsoft stammt aus dem Mai 2023, also aus der Zeit vor der heutigen ChatGPT-Suche, die OpenAI am 31.10.2024 vorstellte.</p>
+<p>Bing gehört ebenfalls dazu. In der <a href="https://help.openai.com/en/articles/10093903-chatgpt-search">Hilfe für Firmenkonten</a> schreibt OpenAI im Dezember 2026, dass ChatGPT Suchanfragen an Bing weitergeben kann. In der allgemeinen Hilfe ist von Suchanbietern die Rede, ohne einen Namen zu nennen.</p>
 
 <h2>Wie erlaube ich ChatGPT, meine Website zu lesen?</h2>
 <p>Ob ChatGPT eine Website in seinen Suchantworten zeigen darf, steuert der Betreiber über die Datei robots.txt. Die <a href="/glossar/robots-txt">robots.txt</a> ist eine kleine Textdatei im Hauptverzeichnis der Domain, in der Sie festlegen, welche Programme Ihre Seiten lesen dürfen. Nach dem Standard <a href="https://www.rfc-editor.org/rfc/rfc9309.html">RFC 9309 vom September 2022</a> liegt sie immer unter der Adresse /robots.txt Ihrer Domain.</p>
@@ -80,7 +79,7 @@ written_on: 15.12.2026
 <h2>Was sollte auf meiner eigenen Website stehen?</h2>
 <p>Die Arbeit an Inhalten für KI-Antworten heißt <a href="/glossar/geo">GEO</a>, kurz für Generative Engine Optimization, also die Optimierung für Antworten von KI-Systemen. Sie baut auf <a href="/glossar/seo">SEO</a> auf, der Optimierung für die klassischen Suchergebnisse bei Google. Wie beides zusammenhängt, erklärt der Beitrag <a href="/wissen/seo-oder-geo">SEO oder GEO</a>.</p>
 <p>Wie Kunden fragen, macht einen großen Unterschied. Ihre Website sollte deshalb beides abdecken: die Leistung mit Ort für Suchende, die schon einen Anbieter wollen, und das Problem in Alltagssprache für alle, die noch eine Lösung suchen.</p>
-<p>Diese Punkte sollten auf der Website als lesbarer Text auf der Website stehen, weil Angaben in Bildern oder PDF-Dateien schwerer auszulesen sind:</p>
+<p>Diese Punkte sollten als lesbarer Text auf der Website stehen, weil Angaben in Bildern oder PDF-Dateien schwerer auszulesen sind:</p>
 <ul>
 <li>Der vollständige Firmenname mit Straße, Postleitzahl und Ort, gleichlautend mit Ihren Karteneinträgen.</li>
 <li>Eine eigene Seite für jede Leistung, deren Überschrift die Leistung und den Ort nennt.</li>

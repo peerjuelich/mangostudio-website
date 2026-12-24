@@ -89,7 +89,7 @@ written_on: 15.12.2026
 <p>Nicht automatisch. Vergleichen Sie jeden Monat, bei welchen Begriffen Ihre Website in den unbezahlten Treffern Anfragen bringt, und senken Sie dort die Gebote schrittweise. Begriffe, bei denen Sie unbezahlt nicht sichtbar sind, können Sie weiter bewerben, solange die Rechnung aufgeht.</p>
 <h3>Was ist für einen kleinen Betrieb vor Ort der beste Start?</h3>
 <p>Für die meisten Betriebe vor Ort sind eine eigene Seite für die wichtigste Leistung und ein vollständiges Google-Unternehmensprofil der Start, weil beide für Anzeigen und unbezahlte Treffer zählen. Ob danach Anzeigen dazukommen, hängt davon ab, wie dringend Sie Anfragen brauchen und ob der Klickpreis zu Ihrem Gewinn pro Auftrag passt.</p>
-<p>Wenn Sie Ihre Lage nicht allein einordnen möchten, finden Sie unter <a href="/leistungen">Leistungen</a> die Angebote von Mango Studio, von der Analyse über die Arbeit an Website und Profil bis zur Betreuung von Google Ads. Welche Reihenfolge sinnvoll ist, klären die beiden Gründer anhand Ihrer Zahlen, ohne eine Position bei Google oder eine Nennung in ChatGPT zuzusagen.</p>
+<p>Wenn Sie Ihre Lage nicht allein einordnen möchten, finden Sie unter <a href="/leistungen">Leistungen</a> die Angebote von Mango Studio, von der Analyse über die Arbeit an Website und Profil bis zur Betreuung von Google Ads. Welche Reihenfolge sinnvoll ist, klären die beiden Gründer anhand Ihrer Zahlen.</p>
 
 ---SOURCES---
 <ul>

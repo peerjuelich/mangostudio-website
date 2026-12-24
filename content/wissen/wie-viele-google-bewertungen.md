@@ -32,7 +32,7 @@ written_on: 15.12.2026
 <p>Die Bewertungen erscheinen in Ihrem <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, also dem kostenlosen Eintrag Ihres Betriebs in der Google-Suche und in Google Maps mit Adresse, Öffnungszeiten, Fotos und Rezensionen. Dort sehen Interessenten neben der Durchschnittsnote auch die Zahl der Bewertungen und wie lange jede einzelne Rezension zurückliegt.</p>
 
 <h2>Wie viele Bewertungen hatten die Makler, die ChatGPT zuerst nannte?</h2>
-<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
+<p>Das haben wir im Oktober 2026 in sechs Städten gezählt. Die Tabelle zeigt, wie viele Google-Bewertungen das zuerst genannte Maklerbüro hatte.</p>
 
 <table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Oktober 2026</th></tr></thead><tbody>
 <tr><td>Lüneburg</td><td>rund 88</td></tr>

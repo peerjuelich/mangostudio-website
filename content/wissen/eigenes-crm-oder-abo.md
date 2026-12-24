@@ -30,13 +30,13 @@ written_on: 16.12.2026
 <h2>Ein Rechenbeispiel über drei Jahre</h2>
 <p>Die Zahlen in dieser Tabelle sind ein Beispiel und keine Marktpreise. Setzen Sie Ihre eigenen Werte ein: den Preis pro Nutzer aus Ihrer aktuellen Rechnung und das Angebot, das Sie für ein eigenes CRM bekommen.</p>
 <table><thead><tr><th>Posten</th><th>Standard-CRM im Abo</th><th>Eigenes CRM</th></tr></thead><tbody>
-<tr><td>Annahme</td><td>8 Nutzer, 60 € pro Nutzer im Monat</td><td>Einmal 9.000 €, danach 150 € Betreuung im Monat</td></tr>
-<tr><td>Jahr 1</td><td>5.760 €</td><td>10.800 €</td></tr>
+<tr><td>Annahme</td><td>8 Nutzer, 60 € pro Nutzer im Monat</td><td>Einmal 4.500 €, danach 150 € Betreuung im Monat</td></tr>
+<tr><td>Jahr 1</td><td>5.760 €</td><td>6.300 €</td></tr>
 <tr><td>Jahr 2</td><td>5.760 €</td><td>1.800 €</td></tr>
 <tr><td>Jahr 3</td><td>5.760 €</td><td>1.800 €</td></tr>
-<tr><td>Summe nach drei Jahren</td><td>17.280 €</td><td>14.400 €</td></tr>
+<tr><td>Summe nach drei Jahren</td><td>17.280 €</td><td>9.900 €</td></tr>
 </tbody></table>
-<p>In diesem Beispiel ist das eigene CRM im ersten Jahr teurer und nach drei Jahren günstiger. Mit vier Nutzern statt acht wäre das Abo über drei Jahre klar günstiger. Die Rechnung kippt also mit der Zahl der Nutzer und mit dem, was Sie für Zusatzmodule zahlen.</p>
+<p>In diesem Beispiel kostet das eigene CRM im ersten Jahr etwas mehr und ist nach drei Jahren gut 7.000 € günstiger. Mit vier Nutzern statt acht läge das Abo über drei Jahre leicht vorn. Bei Mango Studio beginnt ein eigenes CRM bei 1.900 €, je nachdem, was es können soll. Die Rechnung kippt also mit der Zahl der Nutzer und mit dem, was Sie für Zusatzmodule zahlen.</p>
 
 <h2>Was ein eigenes CRM können muss</h2>
 <ul>

@@ -17,9 +17,9 @@ written_on: 15.12.2026
 
 
 <h2>Wie oft nennen ChatGPT und Google dieselben Firmen?</h2>
-<p>Oktober 2026 deutsche Fragen an ChatGPT ohne Anmeldung und an die KI-Antworten von Google gestellt.</p>
-<p>Die Überschneidung zwischen beiden Systemen war gering. Ein Fragepaar steht dabei für eine Frage, die beiden Systemen gestellt wurde.</p>
-<p>Gezählt wurde dabei, ob in den Antworten beider Systeme mindestens ein gleiches Unternehmen stand, nicht ob beide Listen gleich waren. Gestellt wurden die Fragen auf Deutsch am 15. und 20. Oktober 2026, bei ChatGPT ohne Anmeldung.</p>
+
+<p>Selten. Wir haben im Oktober 2026 deutsche Kundenfragen an ChatGPT und an die KI von Google gestellt. Nur bei 32 von 91 Fragen, also bei etwa jeder dritten, nannten beide mindestens ein gleiches Unternehmen.</p>
+<p>Gezählt wurde dabei, ob in den Antworten beider Systeme mindestens ein gleiches Unternehmen stand, nicht ob beide Listen gleich waren.</p>
 <p>Dieser Beitrag zeigt keine einzelnen Firmenlisten zu einer Beispielfrage, weil eine solche Liste nur für einen Tag, einen Ort und eine Formulierung gilt. Die Zahl von 32 aus 91 Fragepaaren ist die gemessene Grundlage, und wie Sie denselben Vergleich für Ihre eigene Branche und Stadt machen, beschreibt der Abschnitt zum Vergleich Seite an Seite weiter unten.</p>
 <p>Für ein Unternehmen heißt das: Ein Test bei nur einem System zeigt bloß einen Teil des Bildes. Wer in den KI-Antworten von Google genannt wird, kann bei ChatGPT fehlen, und eine Nennung bei ChatGPT sagt ebenso wenig über Google aus.</p>
 <p>Beide Systeme nennen durchaus Firmen, wenn nach einer Firma gefragt wird. Entscheidend ist deshalb meist, welche Firmen in der Antwort stehen.</p>
@@ -37,7 +37,7 @@ written_on: 15.12.2026
 <p>ChatGPT durchsucht für viele Fragen das Internet und zeigt dazu Quellenangaben, die sich anklicken lassen. Laut dem Hilfeartikel <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt">„Searching the web with ChatGPT“</a> von OpenAI (Stand Dezember 2026) arbeitet die Suche von ChatGPT mit Suchanbietern anderer Firmen zusammen und schreibt die Frage meist in eine oder mehrere gezielte Suchanfragen um, die an diese Anbieter gehen.</p>
 <p>Bei Fragen nach Anbietern in der Nähe kommt der Standort ins Spiel. OpenAI schreibt im selben Hilfeartikel (Stand Dezember 2026), dass ChatGPT einen ungefähren Standort aus der IP-Adresse ableiten kann, um passende lokale Ergebnisse zu liefern, und diesen Standort mit vertrauenswürdigen Anbietern teilen kann, etwa für Unternehmenseinträge in der Nähe. Welche Anbieter von Unternehmenseinträgen das sind, nennt OpenAI auf dieser Seite nicht.</p>
 
-<p>Auch Bewertungen in diesen Einträgen fielen auf.</p>
+<p>Auch Bewertungen in diesen Einträgen fielen auf: Die Makler, die ChatGPT zuerst nannte, hatten 4,9 bis 5,0 Sterne.</p>
 <p>Damit ChatGPT eine Website als Quelle zeigen kann, muss OpenAI sie lesen dürfen. Laut der <a href="https://developers.openai.com/api/docs/bots">Crawler-Übersicht von OpenAI</a> (Stand Dezember 2026) ist der Crawler OAI-SearchBot für die Suche zuständig, und Websites, die ihn ausschließen, erscheinen nicht in den Suchantworten von ChatGPT, höchstens als reiner Navigationslink. Ein Crawler ist ein Programm, das Websites automatisch abruft, und ob er das darf, legt die Datei robots.txt im Hauptverzeichnis der Domain fest.</p>
 <p>In der <a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq">Publisher-FAQ von OpenAI</a> (Stand Dezember 2026) steht, dass jede öffentliche Website in der Suche von ChatGPT erscheinen kann, sofern OAI-SearchBot nicht blockiert wird. Zur Reihenfolge schreibt OpenAI im Hilfeartikel zur Websuche (Stand Dezember 2026) nur, dass ChatGPT Suchergebnisse nach mehreren Faktoren ordnet und eine Platzierung nicht zugesagt ist.</p>
 
@@ -145,8 +145,8 @@ written_on: 15.12.2026
 <h3>Warum nennt ChatGPT bei derselben Frage nicht immer dieselben Firmen?</h3>
 <p>OpenAI schreibt im Hilfeartikel zur Websuche (Stand Dezember 2026), dass ChatGPT Suchergebnisse nach mehreren Faktoren ordnet und eine Platzierung nicht zugesagt ist. Für lokale Ergebnisse kann ChatGPT laut OpenAI zudem den ungefähren Standort der fragenden Person nutzen. Stellen Sie die Frage deshalb mehrmals und notieren Sie jedes Ergebnis.</p>
 <h3>Welche Quelle sollte ich zuerst verbessern?</h3>
-<p>Danach folgen die Karteneinträge für ChatGPT und die Bestenlisten und Artikel für Google.</p>
-<p>Wenn Sie wissen möchten, wo Ihr Unternehmen bei ChatGPT und bei Google heute steht und welche Quellen dafür fehlen, können Sie das in einer <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> von Mango Studio prüfen lassen. Beide Gründer erledigen diese Prüfung selbst und sagen keine Nennung durch ChatGPT oder Google zu.</p>
+<p>Beginnen Sie mit der eigenen Website, denn sie ist bei beiden Systemen die häufigste Quelle. Danach folgen die Karteneinträge für ChatGPT und die Bestenlisten und Artikel für Google.</p>
+<p>Wenn Sie wissen möchten, wo Ihr Unternehmen bei ChatGPT und bei Google heute steht und welche Quellen dafür fehlen, können Sie das in einer <a href="/leistungen/sichtbarkeit-google-ki">Sichtbarkeits-Analyse</a> von Mango Studio prüfen lassen. Beide Gründer erledigen diese Prüfung selbst und erklären Ihnen, was zuerst zu tun ist.</p>
 
 ---SOURCES---
 <ul>

@@ -25,11 +25,11 @@ written_on: 15.12.2026
 <p>Erfundene Expertise erkennt Google als Täuschung. Auf der Seite „Creating helpful, reliable, people-first content“ (Stand Dezember 2026) nennt Google erfundene Autorenprofile, etwa mit KI-erzeugten Porträtfotos, ausgedachten Namen oder falschen Qualifikationen, als Täuschung und als Zeichen einer Seite geringer Qualität. Schreiben Sie deshalb nur auf, was Sie mit einem Zeugnis, einer Urkunde oder einem Link belegen können.</p>
 
 <h2>Warum reicht ein guter Fachbeitrag auf der eigenen Website nicht aus?</h2>
-<p>Die Tabelle zeigt, woher die zitierten Quellen stammten.</p>
+<p>In unserem eigenen Test stammten 61 % der Quellen von ChatGPT und 51 % der Quellen von Googles KI von der Website des Anbieters selbst. Der Rest kam von fremden Seiten.</p>
 
-<p>Ihre Personenseite und Ihre Fachbeiträge stehen also dort, wo beide Systeme am häufigsten zitieren.</p>
+<p>Ihre Personenseite und Ihre Fachbeiträge stehen also genau dort, wo beide Systeme am häufigsten zitieren.</p>
 <p>Bei Google kommt ein großer Teil der Belege von fremden Seiten. Erwähnungen in Fachmedien, Listen und Videos zählen deshalb vor allem für die <a href="/glossar/ki-uebersicht">KI-Übersicht</a>, also die KI-Zusammenfassung über den Google-Treffern, und für den <a href="/glossar/ki-modus">KI-Modus</a>, den Suchbereich im Gesprächsstil.</p>
-<p>Auch die Art der Frage zählt. Auf Problemfragen antwortet die KI also vor allem mit Erklärungen.</p>
+<p>Auch die Art der Frage zählt. Wer nach einem Anbieter fragt, bekommt fast immer Namen. Wer ein Problem schildert, bekommt vor allem eine Erklärung, und dafür liefern Fachbeiträge unter Ihrem Namen den Stoff.</p>
 
 <h2>Wie baue ich eine Autoren- und Personenseite, die Suchmaschinen verstehen?</h2>
 <p>Eine Personenseite ist eine Seite Ihrer Website, die nur von Ihnen als Fachperson handelt, etwa unter /ueber-mich. Auf sie verweisen jeder Autorenname, jedes Profil und jede Erwähnung. Die Rater-Richtlinien von Google (Fassung vom 10. Dezember 2026) nennen genau diese Profilseite als Ausgangspunkt für die Prüfung einer Person.</p>
@@ -73,7 +73,7 @@ written_on: 15.12.2026
 </ol>
 
 <h2>Wie komme ich in Fachmedien, Bestenlisten, Vorträge und Podcasts?</h2>
-<p>Erwähnungen auf fremden Seiten sind der Teil, den Sie nicht allein auf Ihrer Website erledigen können. Die Rater-Richtlinien von Google (Fassung vom 10.</p>
+<p>Erwähnungen auf fremden Seiten sind der Teil, den Sie nicht allein auf Ihrer Website erledigen können. So gehen Sie vor:</p>
 
 <ol>
 <li>Schreiben Sie eine Liste der Fachzeitschriften, Verbandsmagazine, Branchenportale und Lokalzeitungen, die Ihre Kunden lesen.</li>
