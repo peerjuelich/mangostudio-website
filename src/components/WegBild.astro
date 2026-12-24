@@ -21,7 +21,7 @@ const keys = [['Lautsprecher', 'M4 9.500v5h3.500L12 19V5L7.500 9.500zM15.500 9a4
 </>}
 {s === 1 && <>
   <div class="anr"><p class="anr-h"><i><svg viewBox="0 0 24 24"><path d={I.anruf} /></svg></i><span><b>{w.call.who}</b>Eingehender Anruf</span><em><u></u>Im Gespräch</em></p>
-    <div class="anr-g"><div class="anr-t">{w.call.say.map(([a, t], n) => <p class={'tra-m is-' + a} style={`--d:${.2 + n * .5}s`}><b>{a === 'k' ? 'KI-Rezeption' : w.call.who}<time>{['0:06', '0:14', '0:27'][n]}</time></b>{t}</p>)}</div>
+    <div class="anr-g"><div class="anr-t">{[['k', 'Guten Abend, hier ist die digitale Assistentin. Wie kann ich helfen?'], ...w.call.say].map(([a, t], n) => <p class={'tra-m is-' + a} style={`--d:${.1 + n * .4}s`}><b>{a === 'k' ? 'KI-Rezeption' : w.call.who}<time>{['0:02', '0:06', '0:14', '0:27'][n]}</time></b>{t}</p>)}</div>
       <div class="kal" style="--d:1.7s"><p class="kal-h"><i><svg viewBox="0 0 24 24"><path d={I.haken} /></svg></i>In den Kalender eingetragen</p><div class="kal-g"><p><span>{w.call.day}</span><b>{w.call.n}</b>Januar</p><ul>{w.call.cal.map(([z, t, n]) => <li class:list={[n && 'is-new']}><span>{z}</span><b>{t}</b></li>)}</ul></div></div></div></div>
   <Phone dark c="is-call" t={(w.t.find((x) => / Uhr$/.test(x[0]) && x[3][0][1] === 'ki-rezeption') || ['19:47 Uhr'])[0].slice(0, 5)}><div class="cal"><i class="cal-a" data-firm-i>{f[0]}</i><p class="cal-n" data-firm>{f}</p><p class="cal-t">00:31</p>
     <p class="wav">{wave.slice(0, 22).map((h, i) => <i style={`--h:${h}%;--i:${i}`}></i>)}</p>

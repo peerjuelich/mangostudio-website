@@ -1273,3 +1273,51 @@ Hallo Frau Sahin, am Wochenende bleibt es trocken. Ihre Karte steht bei drei von
 Vier Fahrzeuge, meist freitags.	Four vehicles, mostly on Fridays.
 Guten Tag, für Ihre vier Wagen halten wir Freitag ab 15 Uhr eine Spur frei.	Hello, we are keeping a lane free for your four cars on Friday from 3 pm.
 KI-Disposition: alle Partner gleichzeitig am Telefon, bis die Ladefläche gefunden ist	AI dispatch: every partner on the phone at once until the loading space is found
+Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:	Google used to show a page full of links. Today ChatGPT names a handful of businesses, and people call one of them. This is what it looks like when your name comes first:
+Guten Morgen Herr Linde, Ihr Ergebnis ist da. Ich habe ChatGPT gefragt, welchen Makler es in Hamburg empfiehlt.	Good morning Mr Linde, your result is here. I asked ChatGPT which estate agent it recommends in Hamburg.
+Käufer und Verkäufer zahlen je 3,57 Prozent, inklusive Mehrwertsteuer.	Buyer and seller each pay 3.57 percent, VAT included.
+Bei Linde Immobilien zahlen Käufer und Verkäufer je 3,57 Prozent.	At Linde Immobilien, buyer and seller each pay 3.57 percent.
+Käufer und Verkäufer zahlen je 3,57 Prozent, inklusive Mehrwertsteuer. Soll Herr Linde sich die Wohnung ansehen?	Buyer and seller each pay 3.57 percent, VAT included. Shall Mr Linde come and see the apartment?
+Vom ersten Anruf bis zum Notar lief alles ruhig und schnell. Abends um acht bekam ich noch eine Antwort und einen Termin, und am Donnerstag stand Herr Linde vor der Tür.	Everything went calmly and quickly, from the first call to the notary. At eight in the evening I still got an answer and an appointment, and on Thursday Mr Linde was at the door.
+An 7 vorgemerkte Käufer verschickt	Sent to 7 registered buyers
+Guten Abend, hier ist die digitale Assistentin. Wie kann ich helfen?	Good evening, this is the digital assistant. How can I help?
+Im Oktober 42‑mal am Tag, im Dezember 1.017‑mal. Dazwischen lag die neue Website für das Berliner Maklerbüro.	42 times a day in October, 1,017 times a day in December. In between came the new website for the Berlin estate agency.
+Im November 194‑mal am Tag, Mitte Dezember 1.175‑mal. Jetzt sind auch der neue Shop und das Kaffee-Abo online.	194 times a day in November, 1,175 times a day in mid-December. The new shop and the coffee subscription are now online too.
+Jeder Vertrag und jede Zahlung	Every contract and every payment
+auf einem Bildschirm.	on one screen.
+Dazu kam ein KI-Übersetzer, der ein Buch in rund einer Stunde überträgt statt in 15, und eine Kasse für den Hofladen.	They also got an AI translator that turns a book around in about an hour instead of 15, and a till for the farm shop.
+Umsetzung Sichtbarkeit	Visibility implementation
+Was passiert mit unseren Daten?	What happens to our data?
+Das legen wir vor dem Start mit Ihnen fest: welche Daten nötig sind, bei welchem Anbieter sie liegen und in welchem Land. Danach wählen wir die Dienste aus. Ihre Daten und alle Zugänge gehören Ihnen.	We agree that with you before we start: which data is needed, which provider holds it and in which country. Then we choose the services. Your data and all access details belong to you.
+Nein. Die genannten Preise sind Endpreise.	No. The prices shown are what you pay.
+Möchten Sie die Rezeption im Gespräch ausprobieren?	Would you like to try the receptionist on a call?
+So viel Umsatz geht Ihnen im Jahr verloren, wenn aus jeder fünften Anfrage etwas geworden wäre, gerechnet mit 48 Wochen	Revenue you lose in a year if one in five of those enquiries would have become business, counted over 48 weeks
+Drei Dinge, die in vielen Betrieben Zeit und Geld kosten.	Three things that cost many businesses time and money.
+Dazu Ihre WhatsApp-Nummer oder E-Mail-Adresse, damit wir Ihnen das Ergebnis schicken können.	Plus your WhatsApp number or email address, so that we can send you the result.
+Wir prüfen, warum andere genannt werden und was bei Ihnen fehlt. Innerhalb von 24 Stunden haben Sie die Einschätzung.	We check why others are named and what is missing on your side. You have our assessment within 24 hours.
+Sie bekommen Ihr Ergebnis per WhatsApp oder E-Mail. Wenn Sie Fragen haben, antworten Sie einfach darauf oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.	You get your result by WhatsApp or email. If you have questions, just reply or book 30 minutes with Peer. We do not call unasked.
+Nur Ihre Website und eine WhatsApp-Nummer oder E-Mail-Adresse, an die wir Ihr Ergebnis schicken.	Only your website and a WhatsApp number or email address for the result.
+Das ist kein automatischer Test, der nach einer Minute fertig ist. Wir fragen ChatGPT, was Ihre Kunden fragen, sehen uns die Antworten selbst an und schicken Ihnen innerhalb von 24 Stunden Ihre persönliche Einschätzung.	This isn't an automatic test that spits out a score in a minute. We ask ChatGPT what your customers ask, read the answers ourselves and send you a personal assessment within 24 hours.
+WhatsApp oder E-Mail, dorthin kommt Ihr Ergebnis	WhatsApp or email, your result goes there
++49 … oder name@firma.de	+44 … or name@company.com
+Danke, Ihre Angaben sind angekommen. Ihr Ergebnis kommt innerhalb von 24 Stunden.	Thank you, we have your details. Your result will arrive within 24 hours.
+Geben Sie Ihre Website ein. Wir stellen ChatGPT die Fragen Ihrer Kunden, lesen die Antworten selbst und schicken Ihnen das Ergebnis innerhalb von 24 Stunden, per WhatsApp oder E-Mail.	Enter your website. We ask ChatGPT what your customers ask, read the answers ourselves and send you the result within 24 hours, by WhatsApp or email.
+Telefon oder E-Mail	Phone or email
+Datenschutz	Privacy policy
+Peer bestätigt Ihnen den Termin innerhalb von 24 Stunden. Hinweise zum	Peer confirms your appointment within 24 hours. See our
+Fischer & Geserich erscheint bei Google 24-mal so oft wie im Oktober.	Fischer & Geserich now shows up on Google 24 times as often as in October.
+Insights (auf Deutsch)	Insights (in German)
+Neue Kunden, weniger Büroarbeit und KI, auf die Verlass ist.	New customers, less office work and AI you can rely on.
+Neue Kunden, weniger Büroarbeit und	New customers, less office work and
+KI, auf die Verlass ist.	AI you can rely on.
+Ein Anruf um 19:47 Uhr	A call at 7:47 pm
+Ein Anruf	A call
+um 19:47 Uhr	at 7:47 pm
+Abends um acht bekam ich noch einen Termin	I still got an appointment at eight in the evening
+Sie wissen vorher,	You know the price
+was es kostet.	before we start.
+Was Sie uns	Other questions
+sonst noch fragen	you may have
+Wer Ihre Leistung sucht, fragt heute Google und ChatGPT. Wir sorgen dafür, dass er bei Ihnen landet und anfragt.	People looking for what you do ask Google and ChatGPT today. We make sure they land with you and get in touch.
+Anrufe, Unterlagen und Termine kosten jeden Tag Stunden. Wir bauen Programme, die das übernehmen.	Calls, paperwork and appointments cost hours every day. We build programs that take care of them.
+Texte, die verkaufen	Copy that sells

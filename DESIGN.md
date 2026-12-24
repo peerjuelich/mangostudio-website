@@ -120,3 +120,11 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - One very large headline per section (`.big`), the rest quiet. Client work: one large, two beside each other.
 - Demos look like the owner's own software: a list, a document, a phone. No illustrations.
 - Changed German texts need a line in tools/en/4.txt and content/en.json.
+
+## After the outside review (24 December 2026)
+- Order on the homepage: question, what AI reads, free check, clients, story of one enquiry, demos.
+- Say "a handful of businesses", never "one name": our own study shows several names per answer.
+- The AI on the phone always says first that it is a digital assistant.
+- One contact field for WhatsApp or email (`check-form.js`, `book.js`; the worker gets "per E-Mail" as number).
+- Client websites stand on paper, not on client colours. Main button is always ember.
+- English: words from CSS sit under `:lang(en)` in detail.css, script words in tools/en/js2.txt, preview pictures are `shot-*-en.webp`.

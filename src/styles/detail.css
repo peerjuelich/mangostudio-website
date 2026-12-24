@@ -172,3 +172,22 @@ main .lgz h2#h-lg { font-weight: 400 !important; } .lgz { padding: clamp(40px, 3
 /* Words that come from the stylesheet, in English */
 :lang(en) .gw-l .is-ja em::after { content: "Meeting set"; } :lang(en) .gw-l .is-no em::after { content: "Again tomorrow"; } :lang(en) .st7-g i::after { content: "stays away"; } :lang(en) .st7-g .is-s i::after { content: "invited"; } :lang(en) .st7-g .is-b i::after { content: "is back"; } :lang(en) .hq li::before, :lang(en) .hrx li::before { content: "“"; } :lang(en) .hq li::after, :lang(en) .hrx li::after { content: "”"; }
 @media (max-width: 900px) { .skd .dsk-t [data-s]:not(:empty) { white-space: nowrap; font-size: 13px; padding: 4px 9px; } }
+
+/* Corrections after the outside review */
+.gw-l .is-ja em, .gw-l .is-no em { font-size: 0 !important; }
+.wbs { margin-top: clamp(40px, 4.4vw, 64px); }
+@media (max-width: 900px) { .bkf .bkf-d, .bkf .bkf-z { margin: 0; padding: 0; width: 100%; } }
+.stg > img { height: clamp(340px, 34vw, 500px); }
+.lgp.is-full { display: block; margin-top: 28px; }
+.wbs a { border-radius: var(--mc, 24px); color: var(--ink) !important; } .wbs img { height: calc(100% - 92px); object-fit: cover; object-position: 50% 0; }
+.stl-w .wk-d2 { left: 8%; width: 84%; border-radius: 10px 10px 0 0; }
+@media (min-width: 901px) { .dm-angebot .dm-s, .dm-s.ag { height: 760px; } }
+@media (max-width: 900px) {
+  .app { grid-template-columns: minmax(0, 1fr); } .app-m > ol { display: flex; overflow-x: auto; scrollbar-width: none; gap: 6px; } .app-m > ol li { flex: none; padding-left: 14px; padding-right: 14px; } .app-o img { width: 100%; }
+  .dsk-h { padding: 18px 16px 16px; }
+  .gw-d { margin: 10px; } .dy-g button[style*="span 1"] span, .dy-g button[style*="span 2"] span { display: none; }
+}
+.stl-w, .stl-w.stl-v, .rk-v.is-work { background: #F5F3EF !important; } .stl-w .wk-d2 { height: 86%; object-fit: cover; object-position: 0 0; box-shadow: 0 30px 60px -30px rgba(18,18,18,.45); }
+.wk { background: #F5F3EF !important; } .wk .wk-d { height: 89%; object-fit: cover; object-position: 50% 0; } .wk:not(:has(.wk-p)) .wk-d { left: 8%; width: 84%; }
+@media (min-width: 901px) { .dm-angebot .dm-s, .dm-s.ag { height: 710px; } }
+.sh-v[data-f=story] > img { object-position: 72% 50%; }

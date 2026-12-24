@@ -4,15 +4,15 @@ import Faq from '../components/Faq.astro';
 import Steps from '../components/Steps.astro';
 import LogoRow from '../components/LogoRow.astro';
 const steps = [
-  ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer, damit wir Ihnen das Ergebnis schicken können.'],
+  ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer oder E-Mail-Adresse, damit wir Ihnen das Ergebnis schicken können.'],
   ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
-  ['Wir sehen uns Ihr Ergebnis selbst an', 'Wir prüfen, warum andere genannt werden und was bei Ihnen fehlt. Innerhalb von 24 Stunden haben Sie die Einschätzung auf WhatsApp.'],
+  ['Wir sehen uns Ihr Ergebnis selbst an', 'Wir prüfen, warum andere genannt werden und was bei Ihnen fehlt. Innerhalb von 24 Stunden haben Sie die Einschätzung.'],
 ];
 const faq = [
   ['Warum bekomme ich das Ergebnis nicht sofort?', 'Weil wir für Sie recherchieren. Ein automatischer Test gibt Ihnen eine Zahl. Wir lesen die Antworten von ChatGPT, vergleichen Sie mit den Firmen, die genannt werden, und sagen Ihnen, was Sie als Erstes ändern sollten. Das dauert bis zu 24 Stunden und kostet Sie nichts.'],
   ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche lassen uns bauen. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
-  ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp. Wenn Sie Fragen haben, antworten Sie einfach dort oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
-  ['Welche Daten brauchen Sie?', 'Nur Ihre Website und Ihre WhatsApp-Nummer. Ihr Ergebnis schicken wir Ihnen per WhatsApp.'],
+  ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp oder E-Mail. Wenn Sie Fragen haben, antworten Sie einfach darauf oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
+  ['Welche Daten brauchen Sie?', 'Nur Ihre Website und eine WhatsApp-Nummer oder E-Mail-Adresse, an die wir Ihr Ergebnis schicken.'],
   ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir bauen das, worauf sich solche Antworten stützen, und zeigen Ihnen, was sich bewegt.'],
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
@@ -22,15 +22,15 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     <div class="wx ckh-g">
       <div>
         <h1 id="h1">Wen empfiehlt ChatGPT statt <em>Ihnen?</em></h1>
-        <p class="ph-l">Das ist kein automatischer Test, der nach einer Minute fertig ist. Wir fragen ChatGPT, was Ihre Kunden fragen, sehen uns die Antworten selbst an und schicken Ihnen innerhalb von 24 Stunden Ihre persönliche Einschätzung per WhatsApp.</p>
+        <p class="ph-l">Das ist kein automatischer Test, der nach einer Minute fertig ist. Wir fragen ChatGPT, was Ihre Kunden fragen, sehen uns die Antworten selbst an und schicken Ihnen innerhalb von 24 Stunden Ihre persönliche Einschätzung.</p>
         <div class="ckh-f"><form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
             <div class="ck-row is-full"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
-            <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp, dorthin kommt Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="tel" autocomplete="tel" maxlength="256" placeholder="+49 …" required /></div>
+            <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp oder E-Mail, dorthin kommt Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="text" maxlength="160" placeholder="+49 … oder name@firma.de" required /></div>
             <input type="hidden" name="Branche" id="ck-branche" value="" />
-            <input class="ck-go is-full" type="submit" value="Kostenlos prüfen" data-wait="Einen Moment bitte" />
+            <input class="ck-go is-full" type="submit" value="Kostenlos prüfen lassen" data-wait="Einen Moment bitte" />
             <p class="ck-legal is-full">Hinweise zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
           </form>
-          <div class="w-form-done ck-done" tabindex="-1" role="status"><p>Danke, Ihre Angaben sind angekommen. Ihr Ergebnis kommt innerhalb von 24 Stunden per WhatsApp.</p></div>
+          <div class="w-form-done ck-done" tabindex="-1" role="status"><p>Danke, Ihre Angaben sind angekommen. Ihr Ergebnis kommt innerhalb von 24 Stunden.</p></div>
           <div class="w-form-fail ck-fail" role="alert"><p>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a>.</p></div></div>
       </div>
       <div><div class="ckr" role="img" aria-label="Beispiel für ein Ergebnis: 2 von 5. ChatGPT kennt das Unternehmen, empfiehlt aber drei Wettbewerber.">

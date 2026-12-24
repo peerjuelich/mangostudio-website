@@ -18,7 +18,7 @@ import { byslug, own } from '../data/cases.js';
 export function getStaticPaths() { return all.map((d) => ({ params: { branche: d.slug }, props: { d } })); }
 const { d } = Astro.props;
 const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
-const cards = d.work.map((w) => {
+const cards = d.work.filter((w) => w.case).map((w) => {
   if (w.case) { const c = { ...byslug[w.case] }; if (w.built) c.built = w.built; if (w.gainText) c.gainText = w.gainText; if (w.nogain || (w.built && !w.gainText && w.case !== 'juan-valdez-nz')) { c.gain = ''; c.gainText = ''; } return c; }
   if (w.card) return { ...w.card, tags: [] };
   if (w.own) return own(w.own, w.t);
@@ -50,7 +50,7 @@ const schema = [
 
   <section class="trx" id="hoeren" aria-labelledby="h-ho">
     <div class="wx">
-      <div class="trx-h"><h2 id="h-ho">Kommt Ihnen das bekannt vor?</h2><p>Das hören wir von {d.heard_label} in fast jedem ersten Gespräch.</p></div>
+      <div class="trx-h"><h2 id="h-ho">Kommt Ihnen das bekannt vor?</h2><p>Drei Dinge, die in vielen Betrieben Zeit und Geld kosten.</p></div>
       <ul class="hrx">{d.heard.slice(0, 3).map((h) => <li>{h}</li>)}</ul>
     </div>
   </section>
@@ -99,13 +99,13 @@ const schema = [
     </div>
   </section>
 
-  <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
+  {d.work.some((w) => w.case) && <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">
       <h2 class="h2" id="h-er" style="margin-bottom:40px">{d.work_label} <em>gebaut</em></h2>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
       {d.slug === 'immobilienmakler' && <p class="ib-more"><a href="/ergebnisse">Weitere Makler-Projekte, zum Beispiel Immobilien Klose und Maak Immobilien, finden Sie bei den Kundenergebnissen.</a></p>}
     </div>
-  </section>
+  </section>}
 
   <Ask topic={`Was möchten Sie als Erstes verbessern?`} />
   <div id="fragen"><Faq faq={d.faq} h={`Fragen von ${d.heard_label}`} /></div>

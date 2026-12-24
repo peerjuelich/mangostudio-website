@@ -27,6 +27,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (fail) fail.style.display = 'none';
+    var ct = form.elements['WhatsApp'], cv = String(ct.value || '').trim(); ct.setCustomValidity(!cv || /^\S+@\S+\.\S+$/.test(cv) || cv.replace(/\D/g, '').length > 6 ? '' : (document.documentElement.lang === 'en' ? 'Please enter a phone number or an email address.' : 'Bitte geben Sie eine Telefonnummer oder eine E-Mail-Adresse ein.')); ct.oninput = function () { ct.setCustomValidity(''); };
     if (!form.reportValidity()) return;
     var showDone = function () { form.style.display = 'none'; if (done) { done.style.display = 'block'; done.focus(); } };
     // Filled trap or a submit within two seconds of loading: treat as a program, send nothing.
@@ -36,9 +37,10 @@
     // The Worker wants an email, so it gets a placeholder on .invalid, a domain that can never receive mail.
     // One per phone number, so two leads are never merged in Mango Loop.
     var site = v('Website').replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#]/)[0];
+    var to = v('WhatsApp'), mail = /^\S+@\S+\.\S+$/.test(to) ? to : ''; // one field for both
     var data = {
       'Website': v('Website'), 'Vorname': v('Vorname') || 'Ohne Namen', 'Firmenname': v('Firmenname') || site || v('Website'),
-      'WhatsApp': v('WhatsApp'), 'E-Mail': v('E-Mail') || 'keine-email-' + (v('WhatsApp').replace(/\D/g, '') || Date.now()) + '@mangostudio.invalid',
+      'WhatsApp': mail ? 'per E-Mail' : to, 'E-Mail': mail || 'keine-email-' + (v('WhatsApp').replace(/\D/g, '') || Date.now()) + '@mangostudio.invalid',
       'Follow-up-E-Mails': form.elements['Follow-up-E-Mails'] && form.elements['Follow-up-E-Mails'].checked ? 'true' : 'false',
       'Branche': v('Branche')
     };

@@ -12,7 +12,7 @@ import Radar from '../components/Radar.astro';
 import Logos from '../components/Logos.astro';
 import { review } from '../data/reviews.js';
 
-const prices = [['Kostenloser Check', '0 €', '/kostenloser-check'], ['Sichtbarkeits-Analyse', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'], ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'], ['Umsetzung', 'ab 1.900 €', '/preise'], ['Neue Website', 'ab 3.500 €', '/leistungen/websites']];
+const prices = [['Kostenloser Check', '0 €', '/kostenloser-check'], ['Sichtbarkeits-Analyse', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'], ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'], ['Umsetzung Sichtbarkeit', 'ab 1.900 €', '/preise'], ['Neue Website', 'ab 3.500 €', '/leistungen/websites']];
 const voice = { 'fischer-geserich': review.timon, 'michaelshof-sammatz': review.ilyes };
 const slides = [
   { k: 'Sichtbarkeit', img: 'hero-strasse', p: 'Wir machen Sie bei Google und ChatGPT sichtbar und bauen die Website, die aus Besuchern Kunden macht.' },
@@ -39,6 +39,7 @@ const faq = [
   ['Kann ich das mit ChatGPT nicht selbst machen?', 'Einen Teil davon, ja. ChatGPT schreibt Ihnen Texte und Code, sagt Ihnen aber nicht, welches Ihrer Probleme gerade Kunden kostet und was zuerst gebaut werden muss. Das finden wir mit Ihnen heraus, bauen es und sorgen dafür, dass es jeden Tag läuft.'],
   ['Wie schnell ist etwas fertig?', 'Eine KI-Rezeption oder eine Automatisierung läuft oft nach wenigen Wochen. Größere Software planen wir in Abschnitten, damit Sie früh etwas nutzen können. Den Zeitplan kennen Sie vor dem Start.'],
   ['Gehört mir die Software, die Sie bauen?', 'Ja. Was wir für Sie bauen, gehört Ihnen. Sie bekommen den Zugang zu allen Systemen und können jederzeit selbst entscheiden, wer daran weiterarbeitet.'],
+  ['Was passiert mit unseren Daten?', 'Das legen wir vor dem Start mit Ihnen fest: welche Daten nötig sind, bei welchem Anbieter sie liegen und in welchem Land. Danach wählen wir die Dienste aus. Ihre Daten und alle Zugänge gehören Ihnen.'],
   ['Ich wurde von Agenturen schon enttäuscht. Was ist bei Ihnen anders?', 'Sie zahlen für ein Ergebnis, nicht für Stunden. Sie kennen den Preis vor dem Start, und braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen. Außerdem sprechen Sie mit den Menschen, die Ihr Projekt bauen.'],
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
@@ -59,29 +60,29 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <Antwort />
 
-  <Weg />
-
   <section class="kd2" id="kunden" aria-labelledby="h-k">
     <div class="wx">
       <h2 class="big" id="h-k">Bei diesen Betrieben <i class="aw">läuft es schon.</i></h2>
       <article class="knd is-a">
         <div class="knd-t"><img class="knd-l" src="/m/6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad.svg" alt="Fischer & Geserich Real Estate" loading="lazy" />
-          <h3>Google zeigt das Büro <i class="aw">24‑mal so oft.</i></h3><p class="knd-u">Im Oktober 42‑mal am Tag, heute 1.017‑mal. Dazwischen lag die neue Website für das Berliner Maklerbüro.</p>
+          <h3>Google zeigt das Büro <i class="aw">24‑mal so oft.</i></h3><p class="knd-u">Im Oktober 42‑mal am Tag, im Dezember 1.017‑mal. Dazwischen lag die neue Website für das Berliner Maklerbüro.</p>
           <blockquote>„{voice['fischer-geserich'].q}“<footer><b>{voice['fischer-geserich'].n}</b>{voice['fischer-geserich'].r}</footer></blockquote>
           <a class="tl-a" href="/ergebnisse/fischer-geserich">Geschichte lesen</a></div>
         <div class="knd-v"><a class="win" href="/ergebnisse/fischer-geserich" tabindex="-1" aria-hidden="true"><p class="win-b"><i></i><i></i><i></i><span>fg-realestate.de</span></p><img src="/m/work-fg-start.webp" alt="" loading="lazy" width="1280" height="800" /></a><Phone c="is-kn"><img src="/m/work-fg-phone.webp" alt="" loading="lazy" width="520" height="1126" /></Phone></div>
       </article>
       <div class="knd-2">
         <article class="knd is-b"><div class="knd-t"><img class="knd-l is-jv" src="/m/6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg" alt="Juan Valdez Neuseeland" loading="lazy" />
-            <h3>Ein Kaffee-Shop, den Google <i class="aw">sechsmal so oft zeigt.</i></h3><p class="knd-u">Im November 194‑mal am Tag, heute 1.175‑mal, mit neuem Shop und Kaffee-Abo.</p><a class="tl-a" href="/ergebnisse/juan-valdez-nz">Geschichte lesen</a></div>
+            <h3>Ein Kaffee-Shop, den Google <i class="aw">sechsmal so oft zeigt.</i></h3><p class="knd-u">Im November 194‑mal am Tag, Mitte Dezember 1.175‑mal. Jetzt sind auch der neue Shop und das Kaffee-Abo online.</p><a class="tl-a" href="/ergebnisse/juan-valdez-nz">Geschichte lesen</a></div>
           <div class="knd-v"><a class="win" href="/ergebnisse/juan-valdez-nz" tabindex="-1" aria-hidden="true"><p class="win-b"><i></i><i></i><i></i><span>nz.juanvaldez.com</span></p><img src="/m/work-jv-feld.webp" alt="" loading="lazy" width="1280" height="800" /></a></div></article>
         <article class="knd is-b"><div class="knd-t"><img class="knd-l is-mh" src="/m/6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg" alt="Michaelshof Sammatz" loading="lazy" />
-            <h3>Ein Buch übersetzen? <i class="aw">Eine Stunde statt 15.</i></h3><p class="knd-u">Die Hofgemeinschaft arbeitet heute mit eigenen KI-Werkzeugen, von der Bibliothek über die Kasse bis zu den Finanzen.</p><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
+            <h3>Jeder Vertrag und jede Zahlung <i class="aw">auf einem Bildschirm.</i></h3><p class="knd-u">Dazu kam ein KI-Übersetzer, der ein Buch in rund einer Stunde überträgt statt in 15, und eine Kasse für den Hofladen.</p><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
           <div class="knd-v"><a class="win" href="/ergebnisse/michaelshof-sammatz" tabindex="-1" aria-hidden="true"><Finanz /></a></div></article>
       </div>
       <p class="more"><a class="b b-line" href="/ergebnisse">Alle Kunden ansehen</a></p>
     </div>
   </section>
+
+  <Weg />
 
   <section class="px" id="demos" aria-labelledby="h-tr" data-px>
     <div class="wx">

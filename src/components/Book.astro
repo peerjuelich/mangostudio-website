@@ -7,7 +7,7 @@ const { bare = false } = Astro.props;
   <div class="bkf-a">
     <fieldset><legend>Welcher Tag passt Ihnen?</legend><div class="bkf-d"></div></fieldset>
     <fieldset><legend>Und welche Uhrzeit?</legend><div class="bkf-z">{[9, 10, 11, 12, 13, 14, 15, 16].map((h) => <label class="o"><input type="radio" name="Zeit" required value={`${h}:00 Uhr`} /><span><b>{h}:00</b></span></label>)}</div></fieldset>
-    <div class="bkf-i"><label>Name<input name="Name" autocomplete="name" required maxlength="80" /></label><label>Firma oder Website<input name="Firma" autocomplete="organization" required maxlength="160" /></label><label>Telefon oder WhatsApp<input name="Telefon" type="tel" autocomplete="tel" required maxlength="40" /></label></div>
+    <div class="bkf-i"><label>Name<input name="Name" autocomplete="name" required maxlength="80" /></label><label>Firma oder Website<input name="Firma" autocomplete="organization" required maxlength="160" /></label><label>Telefon oder E-Mail<input name="Telefon" type="text" required maxlength="120" /></label></div>
     <input name="Faxnummer" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
     <p class="bkf-e" role="alert" hidden>Das hat nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie uns per WhatsApp.</p>
     <p class="bkf-g"><button class="b b-ember b-lg" type="submit">Termin anfragen</button><a href="https://wa.me/4915783923929">Lieber per WhatsApp</a></p>

@@ -3,7 +3,7 @@ const M = '/m/';
 export const stories = [
   {
     slug: 'fischer-geserich', work: { d: 'work-fg-start', p: 'work-fg-phone', bg: '#0B0C33', alt: 'Startseite von Fischer & Geserich, gebaut von Mango Studio' }, detail: ['work-fg-gebiet', 'Eine von 30 Gebietsseiten: Charlottenburg-Wilmersdorf'], client: 'Fischer & Geserich', growth: 'fg', photo: M + 'case-fischer-geserich.webp', alt: 'Wohnhaus in Berlin',
-    h: 'Fischer & Geserich erscheint bei Google fast 24-mal so oft wie im Oktober.',
+    h: 'Fischer & Geserich erscheint bei Google 24-mal so oft wie im Oktober.',
     lead: 'Das inhabergeführte Maklerbüro verkauft, vermietet und finanziert Immobilien von Berlin bis Dresden. Wir haben die Website neu gebaut, sie für 30 Gebiete geöffnet und bauen jede Woche weiter.',
     glance: [['Branche', 'Immobilien'], ['Ort', 'Berlin'], ['Status', 'Laufende Betreuung'], ['Website', 'fg-realestate.de', 'https://fg-realestate.de']],
     who: 'Timon Fischer und Lennart Geserich führen ihr Büro selbst. Timon kümmert sich um die Finanzierung, Lennart um Verkauf und Vermietung. Wer dort anruft, spricht mit einem der beiden, vom ersten Gespräch bis zum Notartermin.',
@@ -19,7 +19,7 @@ export const stories = [
     built: ['Neue Website', '30 Gebietsseiten', 'Cockpit für das Büro'], services: ['websites', 'sichtbarkeit-google-ki', 'ki-software'],
   },
   {
-    slug: 'juan-valdez-nz', work: { d: 'work-jv-start', bg: '#8E1B1B', alt: 'Online-Shop von Juan Valdez Neuseeland, gebaut von Mango Studio' }, detail: ['work-jv-hell2', 'Der Einstieg in den Shop'], client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
+    slug: 'juan-valdez-nz', work: { d: 'work-jv-feld', bg: '#8E1B1B', alt: 'Online-Shop von Juan Valdez Neuseeland, gebaut von Mango Studio' }, detail: ['work-jv-hell2', 'Der Einstieg in den Shop'], client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
     h: 'Juan Valdez verkauft in Neuseeland mit neuem Online-Shop und Kaffee-Abo.',
     lead: 'Die bekannteste Kaffeemarke Kolumbiens beliefert ganz Neuseeland online. Wir haben den Shop neu gebaut und sorgen dafür, dass Kaffeetrinker ihn bei Google finden.',
     glance: [['Branche', 'Online-Handel'], ['Ort', 'Neuseeland'], ['Status', 'Laufende Betreuung'], ['Website', 'nz.juanvaldez.com', 'https://nz.juanvaldez.com']],

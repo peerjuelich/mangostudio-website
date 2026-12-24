@@ -19,7 +19,7 @@ const why = [
 <section class="kiq" id="antwort" aria-labelledby="h-aq">
   <div class="wx">
     <div class="kiq-h"><h2 class="big" id="h-aq">Jemand fragt gerade nach Ihrer Leistung. <i class="aw">Sind Sie die Antwort?</i></h2>
-      <p>Früher zeigte Google eine Liste mit Links. Heute nennt eine KI einen Namen, und bei dem ruft man an. Drei Beispiele:</p></div>
+      <p>Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:</p></div>
     <div class="kiq-p" data-kiq>{shots.map(([c, s, who, q, alt, dark, t]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} dark={!!dark} t={t} /><figcaption><b>{who}</b><span>{q}</span></figcaption></figure>)}</div>
     <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
       <ol>{why.map(([b, t], i) => <li class={'k' + i}><div class="kiq-x"><h4>{b}</h4><p>{t}</p></div><div class="kiq-v" aria-hidden="true"><Quelle i={i} /></div></li>)}</ol></div>
@@ -28,7 +28,7 @@ const why = [
     <div class="wx">
       <form action="/kostenloser-check" method="get">
         <h3><label for="chk-w">Und was sagt ChatGPT <i class="aw">über Sie?</i></label></h3>
-        <p>Geben Sie Ihre Website ein. Wir stellen ChatGPT die Fragen Ihrer Kunden, lesen die Antworten selbst und schicken Ihnen das Ergebnis innerhalb von 24 Stunden per WhatsApp.</p>
+        <p>Geben Sie Ihre Website ein. Wir stellen ChatGPT die Fragen Ihrer Kunden, lesen die Antworten selbst und schicken Ihnen das Ergebnis innerhalb von 24 Stunden, per WhatsApp oder E-Mail.</p>
         <div class="chq-i"><input id="chk-w" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" placeholder="ihre-firma.de" required /><button class="b b-ember b-lg" type="submit">Kostenlos prüfen lassen</button></div>
       </form>
       <div class="chq-v" aria-hidden="true"><Wa /></div>

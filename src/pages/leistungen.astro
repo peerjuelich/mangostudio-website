@@ -3,27 +3,32 @@ import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Steps from '../components/Steps.astro';
 import Stage from '../components/Stage.astro';
+import WegBild from '../components/WegBild.astro';
+import { wege } from '../data/weg.js';
 import { svc } from '../data/live.js';
 import services from '../../content/services.json';
 import { serviceGroups } from '../data/nav.js';
 const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `https://mangostudio.ai/leistungen/${s.slug}` })) }];
+// Each group opens with the thing itself: [trade, picture of the story, sentence]
+const pics = [['handwerk', 0, 'Wer Ihre Leistung sucht, fragt heute Google und ChatGPT. Wir sorgen dafür, dass er bei Ihnen landet und anfragt.'], ['praxis', 2, 'Anrufe, Unterlagen und Termine kosten jeden Tag Stunden. Wir bauen Programme, die das übernehmen.']];
 const show = [svc['sichtbarkeit-google-ki'], svc['ki-software'], svc['ki-sicherheit']];
 ---
 <Base title="Leistungen: KI, Software, Websites und Marketing | Mango Studio" description="Zehn Leistungen aus einem Team: Lead-Radare, Websites, Sichtbarkeit in Google und ChatGPT, KI-Rezeption, Software nach Maß, CRM, Automatisierung, Beratung und Sicherheit." schema={schema}>
   <section class="ph" aria-labelledby="h1">
     <div class="wx ph-g is-solo"><div>
-      <h1 id="h1">Alles, was Ihr Unternehmen zum Wachsen braucht.</h1>
+      <h1 id="h1">Neue Kunden, weniger Büroarbeit und <em>KI, auf die Verlass ist.</em></h1>
       <p class="ph-l">Wir beraten, bauen und betreuen. Software, KI, Websites und Werbung kommen aus einem Team, damit alles zusammenpasst.</p>
-      <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a></div>
+      <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
     </div></div>
   </section>
   {serviceGroups.map((g, i) => (
     <section class="s-x is-lg" aria-label={g.h}>
-      <Stage {...show[i]} steps={undefined} />
-      <div class="wx lgp"><h2 class="d2">{g.h}</h2>
+      {pics[i] ? <div class="wx"><div class={'wg-c is-one c' + pics[i][1]} data-wc><div class="wg-t"><h2>{g.h}</h2><p>{pics[i][2]}</p></div><div class="wg-v" aria-hidden="true"><WegBild w={wege.find((w) => w.k === pics[i][0])} s={pics[i][1]} /></div></div></div> : <Stage {...show[i]} steps={undefined} />}
+      <div class={'wx lgp' + (pics[i] ? ' is-full' : '')}>{!pics[i] && <h2 class="d2">{g.h}</h2>}
         <ul class="big">{g.items.map(([n, d, u]) => <li><a href={u}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>
     </section>
   ))}
+  <script is:inline src="/js/weg.js" defer></script>
   <Steps />
   <Cta />
 </Base>

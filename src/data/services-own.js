@@ -15,11 +15,11 @@ export const extra = {
   },
   'ki-rezeption': {
     who: ['Das Telefon klingelt, während Sie gerade einen Kunden bedienen.', 'Wer abends anfragt, bekommt erst am nächsten Tag eine Antwort und hat dann oft schon woanders gebucht.', 'Ihr Empfang beantwortet zwanzigmal am Tag dieselben Fragen zu Preisen, Zeiten und Anfahrt.'],
-    own: { type: 'flow', h: 'Ein Anruf um 20:40 Uhr', p: 'Ihr Betrieb hat geschlossen. So läuft das Gespräch trotzdem ab.', rows: [
-      ['20:40', 'Eine Kundin ruft an. Die Rezeption nimmt sofort ab und stellt sich als digitale Assistenz vor.'],
-      ['20:41', 'Sie fragt nach einem Termin in dieser Woche. Die Rezeption sieht in Ihrem Kalender nach und nennt zwei freie Zeiten.'],
-      ['20:42', 'Die Kundin nimmt Donnerstag, 10 Uhr. Der Termin steht im Kalender, die Bestätigung kommt per WhatsApp.'],
-      ['20:43', 'Sie hat noch eine Frage, die ein Mensch klären soll. Die Rezeption schreibt sie auf und verspricht einen Rückruf.'],
+    own: { type: 'flow', h: 'Ein Anruf um 19:47 Uhr', p: 'Ihr Betrieb hat geschlossen. So läuft das Gespräch trotzdem ab.', rows: [
+      ['19:47', 'Eine Kundin ruft an. Die Rezeption nimmt sofort ab und stellt sich als digitale Assistenz vor.'],
+      ['19:48', 'Sie fragt nach einem Termin in dieser Woche. Die Rezeption sieht in Ihrem Kalender nach und nennt zwei freie Zeiten.'],
+      ['19:49', 'Die Kundin nimmt Donnerstag, 10 Uhr. Der Termin steht im Kalender, die Bestätigung kommt per WhatsApp.'],
+      ['19:50', 'Sie hat noch eine Frage, die ein Mensch klären soll. Die Rezeption schreibt sie auf und verspricht einen Rückruf.'],
       ['08:00', 'Ihr Team sieht am Morgen den neuen Termin und eine Notiz für den Rückruf, mit Name, Nummer und Anliegen.'],
     ] },
     steps: [['Fragen sammeln', 'Wir hören uns an, was Ihre Kunden am häufigsten wissen wollen.'], ['Regeln festlegen', 'Sie bestimmen, was die Rezeption sagen und buchen darf und wann sie an einen Menschen übergibt.'], ['Probe anrufen', 'Sie und Ihr Team rufen selbst an und stellen schwierige Fragen, bevor Kunden es tun.'], ['Einschalten', 'Zuerst nach Feierabend, dann so weit, wie Sie möchten.']],
