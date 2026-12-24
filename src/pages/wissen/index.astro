@@ -1,7 +1,7 @@
 ---
 import Cta from '../../components/Cta.astro';
 import Base from '../../layouts/Base.astro';
-import ArticleCard from '../../components/ArticleCard.astro';
+import { cover } from '../../data/covers.js';
 import { getArticles, getCategories } from '../../lib/articles.js';
 const articles = getArticles();
 const cats = getCategories().filter((c) => articles.some((a) => a.categorySlug === c.slug));
@@ -15,18 +15,16 @@ const more = articles.filter((a) => !top.includes(a) && !picks.includes(a));
   <section class="ph is-c" aria-labelledby="h1">
     <div class="wx">
       <h1 id="h1">Ratgeber für Unternehmen, die neue Kunden und mehr Zeit wollen</h1>
-      <p class="ph-l">Einfache Antworten auf die Fragen, die Inhaber uns stellen. Dazu <a href="/vorlagen">kostenlose Vorlagen</a> zum Kopieren.</p>
+      <p class="ph-l">Einfache Antworten auf die Fragen, die Inhaber uns stellen.</p>
     </div>
   </section>
   <section class="sx" aria-label="Alle Artikel">
     <div class="wx">
       <nav class="pl is-c" aria-label="Kategorien"><a class="is-on" href="/wissen">Alle</a>{cats.map((c) => <a href={`/kategorie/${c.slug}`}>{c.name}</a>)}</nav>
-      <div class="at">
-        <ArticleCard a={top[0]} i={0} big />
-        <div>{top.slice(1).map((a, i) => <ArticleCard a={a} i={i + 1} />)}</div>
-      </div>
-      <ul class="in is-grid">{picks.map((a, i) => <li><ArticleCard a={a} i={i} /></li>)}</ul>
-      <div class="ixl">{cats.map((c) => <section><h2>{c.name}</h2><ul>{more.filter((a) => a.categorySlug === c.slug).map((a) => <li><a href={`/wissen/${a.slug}`}>{a.name}<span>{a.readingTime} Min.</span></a></li>)}</ul></section>)}</div>
+      <a class="ins-a" href={`/wissen/${top[0].slug}`}><img src={cover(top[0].slug)} alt="" fetchpriority="high" width="1400" height="933" /><div><p>{top[0].category}, {top[0].readingTime} Min.</p><h2>{top[0].name}</h2><p>{top[0].description}</p><span class="tl-a">Artikel lesen</span></div></a>
+      <ul class="ins-g">{[...top.slice(1), ...picks].map((a) => <li><a href={`/wissen/${a.slug}`}><img src={cover(a.slug)} alt="" loading="lazy" width="1400" height="933" /><h3>{a.name}</h3><p>{a.category}, {a.readingTime} Min.</p></a></li>)}</ul>
+      <a class="ins-v glw" href="/vorlagen"><div><h2>Texte zum Kopieren, <i class="aw">kostenlos.</i></h2><p>Bitte um eine Bewertung, Antwort auf eine schlechte Bewertung, Nachfassen nach dem Angebot und mehr.</p><span class="b b-ember b-lg">Vorlagen ansehen</span></div><div class="ins-n" aria-hidden="true"><p><b>Bitte um eine Bewertung</b>Guten Tag Frau Berger, schön, dass alles geklappt hat. Würden Sie anderen kurz erzählen, wie es für Sie war? Hier geht es direkt zu Google.</p></div></a>
+      <div class="ins-l">{cats.map((c) => <section><h2><a href={`/kategorie/${c.slug}`}>{c.name}</a></h2><ul>{more.filter((a) => a.categorySlug === c.slug).map((a) => <li><a href={`/wissen/${a.slug}`}>{a.name}<span>{a.readingTime} Min.</span></a></li>)}</ul></section>)}</div>
     </div>
   </section>
   <Cta />

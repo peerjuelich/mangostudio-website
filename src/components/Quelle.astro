@@ -1,0 +1,34 @@
+---
+// "An AI recommends what it can read enough about": four cards, one object each. The marked sentence is the one the AI picks up.
+const { i } = Astro.props;
+const star = 'M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z';
+const Star5 = [0, 22, 44, 66, 88];
+const gpt = 'M12 2.500l1.900 5.600 5.600 1.900-5.600 1.900L12 17.500l-1.900-5.600L4.500 10l5.600-1.900zM18.500 15.500l.9 2.600 2.600.9-2.600.9-.9 2.600-.9-2.600-2.600-.9 2.600-.9z';
+---
+{i === 0 && <div class="kvx q-web">
+  <div class="qw"><p class="qw-b"><i></i><i></i><i></i><span><svg viewBox="0 0 16 16"><path d="M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z" /></svg>linde-immobilien.de/verkaufen</span></p>
+    <p class="qw-n"><b>Linde Immobilien</b><span>Verkaufen</span><span>Kaufen</span><span>Unser Büro</span></p>
+    <h4>Was Verkäufer uns fragen</h4>
+    <div class="qw-q is-o"><p>Was kostet der Verkauf einer Wohnung?<i></i></p><p><mark>Die Provision beträgt 3,57 Prozent, und Käufer und Verkäufer teilen sie sich.</mark></p></div>
+    <div class="qw-q"><p>Wie lange dauert es bis zum Notar?<i></i></p></div><div class="qw-q"><p>Muss ich vorher renovieren?<i></i></p></div><div class="qw-q"><p>Welche Unterlagen brauchen Sie?<i></i></p></div></div>
+  <div class="qa"><p class="qa-f">Was kostet ein Makler in Hamburg?</p><p class="qa-a"><i><svg viewBox="0 0 24 24"><path d={gpt} /></svg></i><span>Bei Linde Immobilien sind es 3,57 Prozent, die sich Käufer und Verkäufer teilen. <u>linde-immobilien.de</u></span></p></div>
+</div>}
+{i === 1 && <div class="kvx q-rev">
+  <div class="qr-s"><p><b>4,9</b><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><span>Google-Rezensionen</span></p><ul>{[92, 6, 2, 0, 0].map((w, n) => <li><span>{5 - n}</span><i><u style={`width:${w}%`}></u></i></li>)}</ul></div>
+  <div class="qr"><p class="qr-h"><i>F</i><span><b>Franziska Berger</b>vor einer Stunde</span></p><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p><mark>Abends um acht ging noch jemand ans Telefon</mark>, und am Donnerstag stand Herr Linde schon vor der Tür.</p></div>
+  <div class="qr is-2"><p class="qr-h"><i>M</i><span><b>Matthias Kern</b>vor drei Tagen</span></p><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p>Drei Besichtigungen, ein fairer Preis, alles in einem Monat.</p></div>
+</div>}
+{i === 2 && <div class="kvx q-map">
+  <svg class="qm" viewBox="0 92 640 460" preserveAspectRatio="xMidYMid slice"><rect width="640" height="560" fill="#EFECE6" />
+    <path d="M-20 372C90 330 150 402 262 372S470 300 660 336V580H-20z" fill="#BFDCE8" /><path d="M404 24h150l34 96-98 74-104-40z" fill="#CFE3C4" /><path d="M36 214l96-20 24 78-98 26z" fill="#CFE3C4" />
+    <g fill="#E2DDD3">{[[30, 40, 78, 52], [122, 28, 58, 60], [36, 110, 66, 62], [118, 108, 72, 58], [214, 36, 74, 46], [306, 30, 66, 56], [222, 104, 62, 60], [304, 108, 56, 48], [200, 226, 72, 56], [290, 214, 60, 66], [372, 232, 82, 48], [476, 222, 60, 58], [558, 206, 70, 60]].map(([x, y, w, h]) => <rect x={x} y={y} width={w} height={h} rx="5" />)}</g>
+    <g fill="none" stroke="#fff" stroke-linecap="round"><path d="M-20 194C120 176 250 190 380 196s190-6 290-34" stroke-width="20" /><path d="M196-20c4 90 0 200-10 330" stroke-width="15" /><path d="M296-20c-6 80-2 160 6 240M366 196c4 60-2 100-20 150M468 194c12 50 16 90 10 130M-20 98c130-10 260-6 396-2M-20 312c120-20 230-14 330-24s210-8 360-26" stroke-width="9" /></g>
+    <path d="M-20 194C120 176 250 190 380 196s190-6 290-34" fill="none" stroke="#F3C77B" stroke-width="13" /><g class="qm-t"><text x="150" y="193" transform="rotate(2 150 193)">Marktstraße</text><text x="446" y="128" fill="#4F7A45">Stadtpark</text></g>
+    <g transform="translate(316 190)"><ellipse cy="4" rx="13" ry="4" fill="rgba(18,18,18,.22)" /><path d="M0 0c-6-18-25-24-25-45a25 25 0 0 1 50 0c0 21-19 27-25 45z" fill="#FF582D" /><circle cy="-45" r="10" fill="#fff" /></g></svg>
+  <div class="qm-c"><p><b>Linde Immobilien</b>Marktstraße 8, 20095 Hamburg</p><ul>{['Google-Profil', 'Karten auf dem iPhone', 'Branchenbuch', 'Maklerverzeichnis'].map((n) => <li><i><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg></i>{n}<span>Marktstraße 8</span></li>)}</ul></div>
+</div>}
+{i === 3 && <div class="kvx q-mag">
+  <div class="qz"><p class="qz-k"><span>Wohnen</span><b>Stadtmagazin</b><span>Dezember</span></p>
+    <div class="qz-g"><div><h4>Fünf Makler, die Altbau verstehen</h4><p>Stuck und Dielen brauchen jemanden, der ihren Wert erkennt.</p><ol><li><b><mark>Linde Immobilien</mark></b><span>Seit 1998 in der Altstadt, ruhig im Ton und schnell beim Notar.</span></li><li><b>Haus &amp; Hof</b><span>Kennt jede Straße in Eimsbüttel.</span></li></ol></div>
+      <img src="/m/demo-altbau-nord.webp" alt="" loading="lazy" width="1536" height="1024" /></div></div>
+</div>}

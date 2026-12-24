@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import LogoRow from '../components/LogoRow.astro';
+import Logos from '../components/Logos.astro';
+import Finanz from '../components/Finanz.astro';
+import { review } from '../data/reviews.js';
 const founders = [
   { n: 'Jesús Agamez', r: 'Mitgründer für Strategie, Marketing und Marke', chips: ['Strategie', 'Marketing', 'Marke und Texte'], l: 'Spanisch, Englisch', p: 'Jesús verantwortet Strategie und Marketing bei Mango Studio. Er entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/gruender-jesus-agamez.webp', u: '/team/jesus-agamez' },
   { n: 'Peer Jülich', r: 'Mitgründer für Technik, Software und KI', chips: ['KI-Software', 'Automatisierung', 'Websites'], l: 'Deutsch, Englisch', p: 'Peer verantwortet die Technik bei Mango Studio. Er baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/gruender-peer-juelich.webp', u: '/team/peer-juelich' },
@@ -12,57 +14,45 @@ const values = [
   ['Sicherheit ab dem ersten Tag', 'Jedes System geht vor dem Start durch eine Sicherheitsprüfung. Ihre Daten bleiben Ihre Daten.'],
   ['Wir nutzen selbst, was wir bauen', 'Unsere Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen.'],
 ];
+const ico = ['M5 12.500l4.500 4.500L19 7.500', 'M12 3v18M7 7.500h7a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8', 'M12 3l8 3v6c0 5-3.500 7.500-8 9-4.500-1.500-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5', 'M4 12a8 8 0 0 1 14-5.300L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.300L4 15M4 20v-5h5'];
 const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Mango Studio', url: 'https://mangostudio.ai/ueber-uns', mainEntity: { '@id': 'https://mangostudio.ai/#organization' } }];
 ---
 <Base title="Über Mango Studio: KI, Software und Marketing" description="Mango Studio wurde von Peer Jülich und Jesús Agamez gegründet. Wir bauen KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien." schema={schema}>
-  <section class="phx" aria-labelledby="h1">
+  <section class="hof" aria-labelledby="h1">
     <img src="/m/foto-getreidefeld.webp" alt="Getreidefeld im Abendlicht" fetchpriority="high" />
-    <div class="phx-c">
-      <h1 id="h1">Angefangen hat Mango Studio auf einem Bauernhof</h1>
-      <p class="ph-l">Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut. Dabei haben wir gesehen, wie viel leichter ein Betrieb läuft, wenn beides zusammenpasst.</p>
-      <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Was wir dort gebaut haben</a></div>
-    </div>
+    <div><h1 id="h1">Angefangen hat Mango Studio auf einem Bauernhof</h1></div>
   </section>
 
-  <section class="trx" aria-labelledby="h-st">
+  <section class="hof-t" aria-label="Wie alles anfing">
     <div class="wx">
-      <div class="trx-h"><h2 id="h-st">Heute machen wir das für Betriebe in sieben Ländern</h2><p>Mango Studio ist eine Agentur für KI, Software, Websites und Marketing. Wir arbeiten für Maklerbüros, Handwerker, Studios, Online-Shops und viele andere, von Deutschland bis Neuseeland.</p></div>
-      <ul class="hrx"><li>Kunden bewerten uns mit 4,9 von 5 Sternen auf Google.</li><li>Sie sprechen mit uns Deutsch, Englisch oder Spanisch.</li><li>Radare, CRM und Assistenten, die wir verkaufen, nutzen wir jeden Tag selbst.</li></ul>
+      <p class="hof-g">Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut.</p>
+      <div><p>Zwischen Hofladen, Café und Bibliothek haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem.</p><p>Deshalb machen wir heute beides, für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.</p><p class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></p></div>
     </div>
   </section>
 
-  <section class="sx" aria-labelledby="h-fo">
-    <div class="wx abf">
-      <h2 class="h2" id="h-fo">Mit wem Sie sprechen</h2>
-      <ul>{[...founders].reverse().map((f) => <li><img src={f.img} alt={f.n} loading="lazy" width="88" height="88" /><div><h3>{f.n}</h3><p class="abf-r">{f.r}</p><p>{f.p}</p><p class="abf-r">Spricht {f.l.replace(', ', ' und ')}. <a href={f.u}>Zum Profil</a></p></div></li>)}</ul>
-    </div>
+  <section class="hof-w" aria-labelledby="h-st">
+    <div class="wx"><article class="knd is-a">
+      <div class="knd-t"><h2 id="h-st">Was wir dort <i class="aw">gebaut haben</i></h2><ul class="hof-l"><li><b>Bücher in einer Stunde übersetzt</b>Vorher saß jemand rund 15 Stunden an einem Buch.</li><li><b>Alle Finanzen auf einem Bildschirm</b>Einnahmen, Rechnungen und Fristen aus jedem Bereich.</li><li><b>Eine eigene Kasse für den Hofladen</b>Gebaut für die Leute, die dort jeden Tag verkaufen.</li></ul><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
+      <div class="knd-v"><div class="win" aria-hidden="true"><Finanz /></div></div>
+    </article></div>
   </section>
 
-  <section class="vl-s" aria-labelledby="h-vl">
-    <div class="vl">
-      <h2 class="h2" id="h-vl">Darauf können Sie sich verlassen</h2>
-      <ul>{values.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
-    </div>
-  </section>
-
-  <section class="sx kq" style="padding-bottom:40px" aria-label="Kunden">
+  <section class="hof-f" aria-labelledby="h-fo">
     <div class="wx">
-      <blockquote>„Das Team arbeitete strukturiert, transparent und auf Augenhöhe, ohne Fachjargon, dafür mit konkreten Handlungsempfehlungen, die wir direkt umsetzen konnten.“</blockquote>
-      <p class="kq-n">Andreas Klose, Inhaber, Immobilien Klose</p>
+      <h2 class="big" id="h-fo">Das sind <i class="aw">Peer und Jesús</i></h2>
+      <ul>{[...founders].reverse().map((f) => <li><img src={f.img} alt={f.n} loading="lazy" width="160" height="160" /><div><h3>{f.n}</h3><p class="hof-r">{f.r}</p><p>{f.p}</p><p class="hof-s"><span>{f.l.replace(', ', ' und ')}</span><a href={f.u}>Zum Profil</a></p></div></li>)}</ul>
     </div>
   </section>
-  <LogoRow centre n={9} label="Unternehmen in sieben Ländern arbeiten mit uns" />
 
-  <section class="sx is-tight" aria-labelledby="h-wo">
-    <div class="wx"><div class="wo">
-      <div>
-        <h2 id="h-wo">Zuhause im Wendland, unterwegs für Kunden weltweit</h2>
-        <p>Unser Sitz ist Neu Darchau in Niedersachsen. Wir arbeiten mit Kunden vor Ort und per Video, auf Deutsch, Englisch und Spanisch.</p>
-        <p class="wo-a">Mango Studio, Im Dorfe 11, 29490 Neu Darchau</p>
-      </div>
-      <div class="wo-v has-ph" style="background-image:url(/m/foto-landschaft.webp)" aria-hidden="true"></div>
-    </div></div>
+  <section class="hof-v" aria-labelledby="h-vl">
+    <div class="wx">
+      <h2 class="big" id="h-vl">Darauf können Sie <i class="aw">sich verlassen</i></h2>
+      <ul>{values.map(([t, p], i) => <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ico[i]} /></svg></i><h3>{t}</h3><p>{p}</p></li>)}</ul>
+      <div class="hof-2"><figure><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
+        <div class="hof-o"><img src="/m/foto-landschaft.webp" alt="Weg im Wendland bei Sonnenaufgang" loading="lazy" /><p><b>Zuhause im Wendland</b>Im Dorfe 11, 29490 Neu Darchau. Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.</p></div></div>
+    </div>
   </section>
+  <Logos />
 
   <Cta h="Lernen wir uns <em>kennen</em>." />
 </Base>

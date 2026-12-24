@@ -1,32 +1,28 @@
 ---
-// Under the hero: three untouched screenshots in which an AI recommends one of our clients, what makes it do so, and the free check.
+// Under the hero: three questions people ask an AI, each answered with the name of a (made-up) business, what makes an AI do so, and the free check.
+// The screenshots were taken in ChatGPT and Gemini. scripts/en.mjs swaps them for the English ones (…-en.webp).
 import Phone from './Phone.astro';
+import Quelle from './Quelle.astro';
+import Wa from './Wa.astro';
 const shots = [
-  ['is-l', 'ki-google-valdez', 'Google', 'Juan Valdez', 'Kolumbianischer Kaffee, Neuseeland', 'Google im KI-Modus nennt auf die Frage nach kolumbianischem Kaffee in Neuseeland zuerst den Shop von Juan Valdez NZ.'],
-  ['is-m', 'ki-chatgpt-klose', 'ChatGPT', 'Immobilien Klose', 'Praxisräume, Bielefeld', 'ChatGPT empfiehlt auf die Frage nach einem Makler für Praxisräume in Bielefeld als Erstes Immobilien Klose.'],
-  ['is-r', 'ki-gemini-klose', 'Gemini', 'Immobilien Klose', 'Praxisräume, Bielefeld', 'Gemini führt auf dieselbe Frage Immobilien Klose an erster Stelle auf.'],
+  ['is-l', 'ki-dach', 'Ein Dach ist undicht', 'ChatGPT nennt einen Dachdecker in München', 'Beispiel: ChatGPT empfiehlt auf die Frage nach einem schnellen Dachdecker in München die Dachdeckerei Brandt.', 1, '19:42'],
+  ['is-m', 'ki-makler', 'Eine Wohnung soll verkauft werden', 'ChatGPT nennt ein Maklerbüro in Hamburg', 'Beispiel: ChatGPT empfiehlt auf die Frage nach einem Makler für eine Altbauwohnung in Hamburg das Büro Linde Immobilien.', 0, '9:41'],
+  ['is-r', 'ki-praxis', 'Jemand ist neu in der Stadt', 'Gemini nennt eine Zahnarztpraxis in Köln', 'Beispiel: Gemini nennt auf die Frage nach einer Zahnarztpraxis mit freien Plätzen in Köln die Zahnarztpraxis am Park.', 0, '12:06'],
 ];
 const why = [
-  ['Ihre Website', 'Sie beantwortet, was Kunden fragen', 'Leistungen, Ablauf und Preise stehen dort in klaren Sätzen.'],
-  ['Bewertungen', 'Kunden erzählen von Ihnen', 'Nach jedem Auftrag geht eine freundliche Bitte hinaus.'],
-  ['Verzeichnisse', 'Überall steht dasselbe', 'Google-Profil, Karten und Branchenbücher sind sich einig.'],
-  ['Fachartikel', 'Andere schreiben über Sie', 'Sie stehen in den Listen, in denen ChatGPT nachliest.'],
+  ['Ihre Website beantwortet, was Kunden fragen', 'Steht der Preis in einem klaren Satz auf Ihrer Seite, gibt die KI genau diesen Satz weiter.'],
+  ['Ihre Kunden erzählen von Ihnen', 'Nach jedem Auftrag geht eine freundliche Bitte um eine Bewertung hinaus.'],
+  ['Überall steht dieselbe Adresse', 'Google-Profil, Karten und Branchenbücher sind sich über Sie einig.'],
+  ['Andere schreiben über Sie', 'Sie stehen in den Artikeln und Listen, in denen ChatGPT nachliest, bevor es jemanden empfiehlt.'],
 ];
-const star = 'M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z';
 ---
 <section class="kiq" id="antwort" aria-labelledby="h-aq">
   <div class="wx">
     <div class="kiq-h"><h2 class="big" id="h-aq">Jemand fragt gerade nach Ihrer Leistung. <i class="aw">Sind Sie die Antwort?</i></h2>
-      <p>ChatGPT, Google und Gemini nennen heute Namen statt Linklisten. Bei diesen drei Fragen nennen sie zuerst unsere Kunden.</p></div>
-    <div class="kiq-p" data-kiq>{shots.map(([c, s, ai, who, q, alt]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} /><figcaption><b>{ai}</b> empfiehlt {who}<span>{q}</span></figcaption></figure>)}</div>
+      <p>Früher zeigte Google eine Liste mit Links. Heute nennt eine KI einen Namen, und bei dem ruft man an. Drei Beispiele:</p></div>
+    <div class="kiq-p" data-kiq>{shots.map(([c, s, who, q, alt, dark, t]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} dark={!!dark} t={t} /><figcaption><b>{who}</b><span>{q}</span></figcaption></figure>)}</div>
     <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
-      <ol>{why.map(([k, b, t], i) => <li><span class="mo">{k}</span><b>{b}</b><p>{t}</p>
-        <div class={'src is-' + i} aria-hidden="true">{[
-          <div class="src-a"><p class="src-u"><i></i><i></i><i></i>linde-immobilien.de</p><div><h4>Was kostet der Verkauf einer Wohnung?</h4><p><mark>Die Provision beträgt 3,57 Prozent und wird zwischen Käufer und Verkäufer geteilt.</mark> Bewertung, Fotos und Exposé sind enthalten.</p><h4>Wie lange dauert es?</h4><p>Im Durchschnitt 34 Tage vom ersten Termin bis zur Unterschrift beim Notar.</p></div></div>,
-          <div class="src-b">{[['Frau Berger', 'B', 'Abends um acht ging noch jemand ans Telefon.'], ['M. Kern', 'K', 'Drei Besichtigungen, ein fairer Preis, alles in einem Monat.'], ['T. Aydin', 'A', 'Ehrlich beraten und nie gedrängt.']].map(([n, l, q]) => <div><p><i>{l}</i><b>{n}</b></p><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p>{q}</p></div>)}</div>,
-          <div class="src-c">{['Google-Profil', 'Karten auf dem iPhone', 'Branchenbuch', 'Maklerverzeichnis'].map((n) => <p><i><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg></i><span><b>{n}</b>Marktstraße 8, Altstadt</span></p>)}</div>,
-          <div class="src-d"><p>Stadtmagazin<span>Wohnen</span></p><h4>Fünf Makler, die Altbau verstehen</h4><ol><li><mark>Linde Immobilien</mark></li><li><u></u></li><li><u></u></li></ol><div><u></u><u></u><u></u></div></div>,
-        ][i]}</div></li>)}</ol></div>
+      <ol>{why.map(([b, t], i) => <li class={'k' + i}><div class="kiq-x"><h4>{b}</h4><p>{t}</p></div><div class="kiq-v" aria-hidden="true"><Quelle i={i} /></div></li>)}</ol></div>
   </div>
   <div class="chq" id="check">
     <div class="wx">
@@ -35,15 +31,7 @@ const star = 'M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.600 3.100 1.200-6.3
         <p>Geben Sie Ihre Website ein. Wir stellen ChatGPT die Fragen Ihrer Kunden, lesen die Antworten selbst und schicken Ihnen das Ergebnis innerhalb von 24 Stunden per WhatsApp.</p>
         <div class="chq-i"><input id="chk-w" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" placeholder="ihre-firma.de" required /><button class="b b-ember b-lg" type="submit">Kostenlos prüfen lassen</button></div>
       </form>
-      <div class="chq-v" aria-hidden="true"><Phone c="is-wa">
-        <p class="wa-h"><i>Ms</i><b>Mango Studio</b><span>Beispiel eines Ergebnisses</span></p>
-        <div class="wa-b">
-          <p class="wa-m"><span>Guten Morgen, Ihr Ergebnis ist da. Wir haben ChatGPT gefragt, wen es in Ihrer Stadt empfiehlt.</span></p>
-          <div class="wa-m wa-k"><p><b>Nicht genannt</b>Zwei andere Betriebe stehen an Ihrer Stelle.</p><ul><li class="is-no">Preise fehlen auf der Website</li><li class="is-no">Zwei verschiedene Adressen im Netz</li><li>Gute Bewertungen bei Google</li></ul></div>
-          <p class="wa-m"><span>Ändern Sie zuerst die Adresse. Das dauert zehn Minuten, und ich schreibe Ihnen gleich, wo.</span></p>
-          <p class="wa-m is-me"><span>Das wusste ich nicht. Danke!</span></p>
-        </div>
-      </Phone></div>
+      <div class="chq-v" aria-hidden="true"><Wa /></div>
     </div>
   </div>
 </section>

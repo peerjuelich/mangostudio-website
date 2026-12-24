@@ -5,7 +5,7 @@ const D = 'dist', { text, js, data } = JSON.parse(fs.readFileSync('content/en.js
 const pages = ['index', 'leistungen', 'branchen', 'preise', 'ueber-uns', 'kontakt', 'kostenloser-check', 'ergebnisse', 'demos', ...(process.env.EN_ALL ? [] : [])];
 const more = fs.existsSync('content/en-pages.json') ? JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')) : []; const all = [...pages, ...more].filter((p) => fs.existsSync(`${D}/${p}.html`));
 const dec = (s) => s.replace(/&#39;|&apos;/g, "'").replace(/&quot;|&#34;/g, '"').replace(/&nbsp;/g, '\u00a0').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)), enc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), att = (s) => enc(s).replace(/"/g, '&quot;');
-const word = { und: 'and', bringt: 'time', ihnen: 'will', Kontrolle: 'check-up', Beratung: 'consultation', Implantat: 'implant', 'Füllung': 'filling', Krone: 'crown', Zahnreinigung: 'cleaning', Bleaching: 'whitening', Mai: 'May', Okt: 'Oct', Dez: 'Dec', Vorlagen: 'Templates', Komfort: 'Comfort', Basis: 'Basic', Name: 'Name' };
+const word = { Hamburg: 'Hamburg', 'München': 'Munich', Bielefeld: 'Bielefeld', Wien: 'Vienna', 'Köln': 'Cologne', Berlin: 'Berlin', und: 'and', bringt: 'time', ihnen: 'will', Kontrolle: 'check-up', Beratung: 'consultation', Implantat: 'implant', 'Füllung': 'filling', Krone: 'crown', Zahnreinigung: 'cleaning', Bleaching: 'whitening', Mai: 'May', Okt: 'Oct', Dez: 'Dec', Vorlagen: 'Templates', Komfort: 'Comfort', Basis: 'Basic', Name: 'Name' };
 const months = { Januar: 'January', Februar: 'February', 'März': 'March', Mai: 'May', Juni: 'June', Juli: 'July', Oktober: 'October', Dezember: 'December' };
 const money = (s) => s.replace(/(\d{1,3}(?:\.\d{3})*)(?:,(\d{2}))?[\s\u00a0]€/g, (_, a, b) => '€' + a.replace(/\./g, ',') + (b ? '.' + b : ''));
 const rule = (s) => { let m;
@@ -13,6 +13,7 @@ const rule = (s) => { let m;
   if ((m = s.match(/^(\d\d:\d\d) Uhr, (.+?), (.+)\. Termin absagen$/))) return `${m[1]}, ${word[m[2]] || m[2]}, ${m[3]}. Cancel appointment`;
   if ((m = s.match(/^(\d\d:\d\d), (.+)$/)) && word[m[2]]) return `${m[1]}, ${word[m[2]]}`;
   if ((m = s.match(/^Gespräch mit (.+) lesen$/))) return `Read conversation with ${m[1]}`;
+  if ((m = s.match(/^([A-Z]\S+) nach ([A-Z]\S+)$/)) && word[m[1]]) return `${word[m[1]]} to ${word[m[2]]}`;
   if ((m = s.match(/^Tisch (\d+)$/))) return `Table ${m[1]}`;
   if ((m = s.match(/^vor (\d+) Wochen?$/))) return m[1] === '1' ? '1 week ago' : `${m[1]} weeks ago`;
   if ((m = s.match(/^Artikel, (\d+) Min\. Lesezeit$/))) return `Article, ${m[1]} min read`;
@@ -50,7 +51,7 @@ for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8'
       x = x.replace(/\shref="(\/[^"#?]*)([#?][^"]*)?"/, (m, u, r = '') => { const c = u.length > 1 ? u.replace(/\/$/, '') : u; return urls.has(c) ? ` href="/en${c === '/' ? '' : c}${r}"` : m; }).replace(/\saction="\/kostenloser-check"/, ' action="/en/kostenloser-check"').replace(/src="\/js\/(demo|demo-more|book)\.js/, 'src="/js/en/$1.js').replace(/src="\/_astro\/([^"?]+)/, (m, f) => mods[f] ? `src="/_astro/${mods[f]}` : m);
       x = x.replace(/\sdata-src-b="([^"]*)"/, (m, v) => ` data-src-b="${att({ 'Ihre Website': 'Your website', 'Google-Bewertungen': 'Google reviews', Verzeichnisse: 'Directories', Fachartikel: 'Articles' }[v] || v)}"`); return x; }
     if (skip) return x; const o = tr(dec(x)); return o === dec(x) ? x : enc(o); }).join('');
-  h = h.replace('<html lang="de"', '<html lang="en"').replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (_, j) => ld(j)).replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="https://mangostudio.ai/en${p === 'index' ? '' : '/' + p}">${alt(p)}`).replace('content="de_DE"', 'content="en_GB"');
+  h = h.replace(/\/m\/ki-(dach|makler|praxis)\.webp/g, '/m/ki-$1-en.webp'); h = h.replaceAll('/og.png', '/og-en.png').replace('<html lang="de"', '<html lang="en"').replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (_, j) => ld(j)).replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="https://mangostudio.ai/en${p === 'index' ? '' : '/' + p}">${alt(p)}`).replace('content="de_DE"', 'content="en_GB"');
   h = h.replace(/(<\/em>)\s+([.,?!])/g, '$1$2').replace(/([a-z]) <em>([A-Z])([a-z]+)(<\/em>)/g, (_, a, b, c, d) => `${a} <em>${b.toLowerCase()}${c}${d}`); h = h.replace(/>privacy notice<\/a><\/(li|p|span|div)>/g, '>Privacy</a></$1>'); h = h.replace(LNG, lng(de(p), en(p), true)); const o = p === 'index' ? `${D}/en.html` : `${D}/en/${p}.html`; fs.mkdirSync(path.dirname(o), { recursive: true }); fs.writeFileSync(o, h); }
 // German pages: the selector leads to the same page in English, or to the English homepage where there is none yet
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? (d === D && /^(en|m|js|img|fonts|_astro|legacy)$/.test(e.name) ? [] : walk(path.join(d, e.name))) : e.name.endsWith('.html') && e.name !== 'en.html' ? [path.join(d, e.name)] : []), has = new Set(all);

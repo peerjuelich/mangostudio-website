@@ -88,6 +88,15 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - Never write how many Google reviews we have, only "4,9 von 5 auf Google".
 
 
+## Sixth pass, 24 December 2026 (`src/styles/detail.css`, loaded last; wins over everything below)
+- Phones: `Phone.astro` only. Thin bezel, titanium edge, small Island, status bar, home line. Never draw another phone frame.
+- The three AI answers are screenshots of ChatGPT and Gemini that answered with the invented businesses of the story (ki-dach, ki-makler, ki-praxis, each also as -en). They are called examples in the text. Screenshots that name clients belong on the client's story page.
+- One object per card, zoomed in and cut by the edge. The marked sentence (#FFD9CB) is what the AI picks up.
+- Interfaces: icon on every field, small coloured tags (rust = topic, green = good), initials in coloured circles, checkboxes, one photo. Selected = white with an outline, never a black box with letters. Chat: the AI in pale rust, the person in white.
+- Clients: the result as a sentence ("24-mal so oft"), the numbers below it. No "example figures" label: the dashboard (`Finanz.astro`) belongs to an invented farm instead.
+- Logos on a hairline grid (`Logos.astro`). Stories for all ten trades: `weg.js` (three, also on the homepage) and `weg-mehr.js` (seven, three pictures each).
+- Icon: `icon-ms.svg` and its PNGs, "Ms" in white on ink.
+
 ## Fourth pass, 24 December 2026: the look of our current documents (valid now, replaces the third pass)
 - Source: the latest offers, analyses and call decks, not the Brand Book. White or Paper pages, Ink type, very little Rust and Ember.
 - Colours: Ink #121212, White, Paper #F5F3EF, Rust #A8380B (italics, small labels on light), Ember #FF582D (buttons, one bar), Line #E3DFD8, Graphite #5F5D5A. No large orange or peach areas.

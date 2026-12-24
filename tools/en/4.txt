@@ -398,3 +398,451 @@ Eine Minute Sprachnotiz wird zum fertigen Angebot. Das Programm bereitet vor, Ih
 So oft am Tag zeigt Google Fischer & Geserich: im Oktober und heute, im Durchschnitt der 28 Tage bis 19. Dezember 2026.	How often a day Google shows Fischer & Geserich: in October and today, averaged over the 28 days to 19 December 2026.
 So oft am Tag zeigt Google Juan Valdez: im November und heute, im Durchschnitt der Woche vom 14. bis 20. Dezember 2026.	How often a day Google shows Juan Valdez: in November and today, averaged over the week of 14 to 20 December 2026.
 So bewerten uns unsere Kunden bei Google.	This is how our clients rate us on Google.
+Diese Betriebe arbeiten mit uns	These businesses work with us
+Was wir für sie gebaut haben	What we built for them
+Früher zeigte Google eine Liste mit Links. Heute nennt eine KI einen Namen, und bei dem ruft man an. Drei Beispiele:	Google used to show a list of links. Today an AI gives one name, and that is who people call. Three examples:
+Beispiel: ChatGPT empfiehlt auf die Frage nach einem schnellen Dachdecker in München die Dachdeckerei Brandt.	Example: asked for a fast roofer in Munich, ChatGPT recommends Dachdeckerei Brandt.
+Ein Dach ist undicht	A roof is leaking
+ChatGPT nennt einen Dachdecker in München	ChatGPT names a roofer in Munich
+Beispiel: ChatGPT empfiehlt auf die Frage nach einem Makler für eine Altbauwohnung in Hamburg das Büro Linde Immobilien.	Example: asked for an estate agent for a period apartment in Hamburg, ChatGPT recommends Linde Immobilien.
+Eine Wohnung soll verkauft werden	An apartment is for sale
+ChatGPT nennt ein Maklerbüro in Hamburg	ChatGPT names an estate agent in Hamburg
+Beispiel: Gemini nennt auf die Frage nach einer Zahnarztpraxis mit freien Plätzen in Köln die Zahnarztpraxis am Park.	Example: asked for a dentist in Cologne taking new patients, Gemini names Zahnarztpraxis am Park.
+Jemand ist neu in der Stadt	Someone is new in town
+Gemini nennt eine Zahnarztpraxis in Köln	Gemini names a dentist in Cologne
+Ihre Website beantwortet, was Kunden fragen	Your website answers what customers ask
+Steht der Preis in einem klaren Satz auf Ihrer Seite, gibt die KI genau diesen Satz weiter.	If your price is on the page in one clear sentence, the AI passes on exactly that sentence.
+Was Verkäufer uns fragen	What sellers ask us
+Die Provision beträgt 3,57 Prozent, und Käufer und Verkäufer teilen sie sich.	Our commission is 3.57 percent, shared between buyer and seller.
+Wie lange dauert es bis zum Notar?	How long until we sign?
+Muss ich vorher renovieren?	Do I need to renovate first?
+Welche Unterlagen brauchen Sie?	Which documents do you need?
+Was kostet ein Makler in Hamburg?	What does an estate agent in Hamburg cost?
+Bei Linde Immobilien sind es 3,57 Prozent, die sich Käufer und Verkäufer teilen.	At Linde Immobilien it is 3.57 percent, shared between buyer and seller.
+Ihre Kunden erzählen von Ihnen	Your customers talk about you
+Nach jedem Auftrag geht eine freundliche Bitte um eine Bewertung hinaus.	After every job, a friendly request for a review goes out.
+Abends um acht ging noch jemand ans Telefon	Someone still picked up the phone at eight in the evening
+, und am Donnerstag stand Herr Linde schon vor der Tür.	, and on Thursday Mr Linde was already at the door.
+vor drei Tagen	three days ago
+Überall steht dieselbe Adresse	Your address is the same everywhere
+Google-Profil, Karten und Branchenbücher sind sich über Sie einig.	Google profile, maps and directories all agree about you.
+Sie stehen in den Artikeln und Listen, in denen ChatGPT nachliest, bevor es jemanden empfiehlt.	You appear in the articles and lists ChatGPT reads before it recommends anyone.
+Dezember	December
+Stuck und Dielen brauchen jemanden, der ihren Wert erkennt.	Stucco and old floors need someone who sees their value.
+Seit 1998 in der Altstadt, ruhig im Ton und schnell beim Notar.	In the old town since 1998, calm in tone and quick to close.
+Kennt jede Straße in Eimsbüttel.	Knows every street in Eimsbüttel.
+Guten Morgen Frau Berger, Ihr Ergebnis ist da. Ich habe ChatGPT gefragt, welchen Makler es in Hamburg empfiehlt.	Good morning Ms Berger, your result is in. I asked ChatGPT which estate agent it recommends in Hamburg.
+Welchen Makler in Hamburg empfiehlst du?	Which estate agent in Hamburg do you recommend?
+Ihr Name fehlt hier noch	Your name is still missing here
+Drei andere Büros stehen vor Ihnen. Das liegt an zwei Dingen, und beide lassen sich ändern.	Three other agencies come before you. There are two reasons, and both can be changed.
+Ihr Ergebnis.pdf	Your result.pdf
+2 Seiten	2 pages
+Das wusste ich nicht. Was mache ich zuerst?	I had no idea. What do I do first?
+Eingehender Anruf	Incoming call
+Im Gespräch	On the call
+In den Kalender eingetragen	Added to the calendar
+Januar	January
+Mehr	More
+Beenden	End
+Suchen	Search
+Büro	Office
+Wohnung verkaufen	Selling an apartment
+Über ChatGPT	Via ChatGPT
+Anruf von gestern, zusammengefasst	Yesterday's call, summarised
+Nachricht zusammengefasst	Message, summarised
+Nächste Schritte	Next steps
+Besichtigung vorbereiten	Prepare the viewing
+Donnerstag, 10:00	Thursday, 10:00
+Grundbuchauszug anfordern	Request the land register extract
+Herr Linde, heute	Mr Linde, today
+Drei Vergleichspreise heraussuchen	Find three comparable prices
+Lena, morgen	Lena, tomorrow
+Verlauf	History
+Unterlagen für Herrn Linde vorbereitet	Documents prepared for Mr Linde
+Undichtes Dach	Leaking roof
+Fotos vom Schaden ansehen	Look at the photos of the damage
+Herr Brandt, 7:00	Mr Brandt, 7:00
+Bleiblech ins Auto laden	Load the lead flashing
+Vor der Abfahrt	Before leaving
+Leiter und Gerüst einplanen	Plan ladder and scaffolding
+Lena, heute	Lena, today
+Fragebogen prüfen	Check the questionnaire
+Empfang, heute	Reception, today
+Röntgenbilder anfragen	Request X-rays
+Beim früheren Zahnarzt	From the previous dentist
+Erinnerung per SMS	Reminder by text
+Montag, 9:00	Monday, 9:00
+Google zeigt das Büro	Google shows this agency
+24‑mal so oft.	24 times as often.
+Im Oktober 42‑mal am Tag, heute 1.017‑mal. Dazwischen lag die neue Website für das Berliner Maklerbüro.	42 times a day in October, 1,017 times today. What came in between was a new website for the Berlin estate agency.
+Ein Kaffee-Shop, den Google	A coffee shop Google shows
+sechsmal so oft zeigt.	six times as often.
+Im November 194‑mal am Tag, heute 1.175‑mal, mit neuem Shop und Kaffee-Abo.	194 times a day in November, 1,175 times today, with a new shop and a coffee subscription.
+Ein Buch übersetzen?	Translating a book?
+Eine Stunde statt 15.	One hour instead of 15.
+Die Hofgemeinschaft arbeitet heute mit eigenen KI-Werkzeugen, von der Bibliothek über die Kasse bis zu den Finanzen.	The farm community now works with its own AI tools, from the library to the till to the finances.
+Finanz-Dashboard mit Einnahmen, Ausgaben, offenen Rechnungen, Budgets und Verträgen aller Bereiche	Finance dashboard with income, costs, open invoices, budgets and contracts for every area
+Hof am Wald	Forest Farm
+Finanzen	Finance
+Guten Morgen, Anna	Good morning, Anna
+Bericht erstellen	Create report
+Einnahmen im Dezember	Income in December
+11 % mehr als im November	11% more than in November
+Es bleiben	Left over
+Wartet auf Sie	Waiting for you
+3 Rechnungen	3 invoices
+Saatgut	Seeds
+Landwirtschaft, 18. Dez.	Farming, 18 Dec
+Druckerei	Printer
+Bibliothek, 19. Dez.	Library, 19 Dec
+Gebäude, 22. Dez.	Buildings, 22 Dec
+Alle freigeben	Approve all
+Einzeln prüfen	Check each one
+Budget der Bereiche	Budget by area
+genutzt bis heute	used so far
+Fristen	Deadlines
+Verlängert sich in 12 Tagen um ein Jahr. Soll ich die Kündigung vorbereiten?	Renews for a year in 12 days. Shall I prepare the cancellation?
+Ja, vorbereiten	Yes, prepare it
+Vertrag öffnen	Open contract
+Frau Marin	Ms Marin
+Hohes Risiko	High risk
+Mittleres Risiko	Medium risk
+Köln	Cologne
+Besuche in acht Wochen	Visits in eight weeks
+Wie alles anfing	How it all began
+Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut.	More than 300 people work at Michaelshof Sammatz in northern Germany. Jesús ran the marketing there and Peer built the technology.
+Zwischen Hofladen, Café und Bibliothek haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem.	Between a farm shop, a café and a library we learned what helps a business: customers have to find it, and the work behind it has to run smoothly. Anyone who can only do one of the two solves half the problem.
+Deshalb machen wir heute beides, für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.	That is why we do both today, for estate agents, trades, studios and online shops in seven countries.
+Was wir dort	What we
+gebaut haben	built there
+Bücher in einer Stunde übersetzt	Books translated in an hour
+Vorher saß jemand rund 15 Stunden an einem Buch.	Before, one book took someone around 15 hours.
+Alle Finanzen auf einem Bildschirm	All finances on one screen
+Einnahmen, Rechnungen und Fristen aus jedem Bereich.	Income, invoices and deadlines from every area.
+Eine eigene Kasse für den Hofladen	A till of its own for the farm shop
+Gebaut für die Leute, die dort jeden Tag verkaufen.	Built for the people who sell there every day.
+Das sind	Meet
+Peer und Jesús	Peer and Jesús
+Deutsch und Englisch	German and English
+Spanisch und Englisch	Spanish and English
+Darauf können Sie	What you
+sich verlassen	can count on
+Weg im Wendland bei Sonnenaufgang	A path in the Wendland at sunrise
+Zuhause im Wendland	At home in the Wendland
+Im Dorfe 11, 29490 Neu Darchau. Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.	Im Dorfe 11, 29490 Neu Darchau, Germany. We come to you or meet by video, in German, English and Spanish.
+Was kostet Sie gerade	What is costing you
+Zeit oder Kunden?	time or customers?
+Erzählen Sie es Peer in 30 Minuten. Danach wissen Sie, was sich zuerst lohnt und was es kostet.	Tell Peer in 30 minutes. Afterwards you know what is worth doing first and what it costs.
+Ein Finanz-Dashboard wie dieses haben wir für den Michaelshof Sammatz gebaut.	We built a finance dashboard like this one for Michaelshof Sammatz.
+18:20 Uhr	6:20 pm
+Ein Unternehmer ruft an,	A business owner calls,
+und alle sind im Termin	and everyone is in a meeting
+Die KI-Rezeption nimmt ab, fragt nach dem Anliegen und trägt das Erstgespräch ein. Rechtsrat gibt sie keinen, den bekommt er von Ihnen.	The AI receptionist picks up, asks what it is about and books the first meeting. It gives no advice, that comes from you.
+Herr Lammers	Mr Lammers
+Ich habe einen Bescheid vom Finanzamt bekommen und verstehe ihn nicht.	I got a tax assessment and I don't understand it.
+Dann schaut Frau Hartwig ihn sich an. Passt Ihnen Mittwoch um 9 Uhr?	Ms Hartwig will take a look at it. Does Wednesday at 9 work for you?
+Ja. Kann ich ihn vorher schicken?	Yes. Can I send it ahead?
+Fristen der Woche	This week's deadlines
+Erstgespräch mit Herrn Lammers	First meeting with Mr Lammers
+Jahresabschluss Tischlerei Voss	Annual accounts, Voss Joinery
+Die Unterlagen	The documents
+liegen schon bereit	are already there
+Der Mandant hat seinen Bescheid abends hochgeladen. Die Frist steht im Kalender, und Ihr Team hat niemanden erinnern müssen.	The client uploaded his assessment in the evening. The deadline is in the calendar, and your team did not have to chase anyone.
+Mandanten	Clients
+Dokumente	Documents
+Steuerbescheid	Tax assessment
+Unterlagen	Documents
+Prüfung	Review
+Dokument	Document
+Bescheid, 6 Seiten	Assessment, 6 pages
+Frist	Deadline
+28. Januar	28 January
+Tischlerei, 9 Leute	Joinery, 9 people
+Vollmacht	Authorisation
+Unterschrieben	Signed
+Versteht die Nachzahlung nicht und möchte wissen, ob sich ein Einspruch lohnt. Alle Belege liegen digital vor.	Does not understand the back payment and wants to know if an appeal is worth it. All receipts are digital.
+Frist im Kalender prüfen	Check the deadline in the calendar
+Sekretariat, heute	Front office, today
+Bescheid mit Vorjahr vergleichen	Compare with last year's assessment
+Frau Hartwig, morgen	Ms Hartwig, tomorrow
+Fehlende Belege anfordern	Request missing receipts
+Automatisch, Dienstag	Automatic, Tuesday
+Erstgespräch am Mittwoch eingetragen	First meeting booked for Wednesday
+Link zum Hochladen verschickt	Upload link sent
+Bescheid und Vollmacht eingegangen	Assessment and authorisation received
+Ihr Name	Your name
+macht die Runde	gets around
+Gute Bewertungen und Fachartikel sind die Quellen, die ChatGPT liest, bevor es eine Kanzlei nennt. Um beides kümmern wir uns.	Good reviews and expert articles are the sources ChatGPT reads before it names a firm. We take care of both.
+Am Abend angerufen, am Mittwoch saß ich schon im Gespräch. Frau Hartwig kannte den Bescheid Seite für Seite und hat mir in zehn Minuten erklärt, was zu tun ist.	I called in the evening and by Wednesday I was in the meeting. Ms Hartwig knew the assessment page by page and explained in ten minutes what to do.
+Vielen Dank, Herr Lammers. Den nächsten Bescheid öffnen wir gemeinsam.	Thank you, Mr Lammers. We will open the next one together.
+Eine GmbH sucht eine neue Steuerkanzlei	A company is looking for a new tax firm
+Frau Reuter sucht	Ms Reuter is looking for
+einen Tisch für zehn	a table for ten
+ChatGPT hat Ihr Haus genannt. Auf Ihrer Website sieht sie den Saal, die Karte und einen freien Abend, und die Portale verdienen an dieser Buchung nichts.	ChatGPT named your place. On your website she sees the dining hall, the menu and a free evening, and the booking portals earn nothing from this one.
+Karte	Menu
+Räume	Rooms
+Ihr Fest im alten Saal.	Your party in the old hall.
+Wählen Sie einen Abend aus. Wir melden uns mit einem Menüvorschlag, meist noch am selben Tag.	Pick an evening. We get back to you with a menu, usually the same day.
+Datum und Personen	Date and guests
+Abend anfragen	Request the evening
+Bis 60 Gäste	Up to 60 guests
+im alten Saal	in the old hall
+8 Zimmer	8 rooms
+im Haus	in the house
+Am selben Abend	The same evening
+Ihr Team kennt	Your team knows
+die ganze Runde	the whole party
+Anlass, Allergien, Sitzplan und Anzahlung liegen in der Reservierung. Die Küche weiß Bescheid, bevor jemand nachfragt.	Occasion, allergies, seating plan and deposit are in the reservation. The kitchen knows before anyone has to ask.
+Frau Reuter	Ms Reuter
+Geburtstag	Birthday
+Menü	Menu
+Anzahlung	Deposit
+Abend	Evening
+10 Personen	10 people
+Drei Gänge	Three courses
+Beginn	Start
+18:30 Uhr	6:30 pm
+Feiert den 70. Geburtstag ihrer Mutter. Zwei Gäste essen vegetarisch, einer verträgt keine Nüsse.	Celebrating her mother's 70th birthday. Two guests are vegetarian, one is allergic to nuts.
+Sitzplan vorbereiten	Prepare the seating plan
+Service, Freitag	Service, Friday
+Torte bestellen	Order the cake
+Küche, morgen	Kitchen, tomorrow
+Zwei Zimmer freihalten	Hold two rooms
+Alter Saal für Samstag vorgemerkt	Old hall held for Saturday
+Menüvorschlag per WhatsApp verschickt	Menu suggestion sent by WhatsApp
+Hinweis auf Nüsse an die Küche	Nut allergy passed to the kitchen
+Nach dem Fest	After the party
+Die Gäste	The guests
+erzählen es weiter	spread the word
+Das Programm bittet freundlich um eine Bewertung. Solche Bewertungen liest ChatGPT, bevor es das nächste Restaurant nennt.	The program kindly asks for a review. ChatGPT reads reviews like this before it names the next restaurant.
+Restaurant mit Zimmern	Restaurant with rooms
+Zehn Leute, drei Generationen und eine Nussallergie, und trotzdem lief der Abend ganz ruhig. Meine Mutter redet heute noch vom Nachtisch.	Ten people, three generations and a nut allergy, and still the evening went calmly. My mother is still talking about the dessert.
+Liebe Frau Reuter, es war uns eine Freude. Grüße an Ihre Mutter!	Dear Ms Reuter, it was a pleasure. Our best to your mother!
+Eine Firma sucht einen Saal für ihre Feier	A company needs a hall for its party
+16:45 Uhr	4:45 pm
+Ein Kunde braucht	A customer needs
+morgen einen Wagen	a truck tomorrow
+Die KI-Rezeption nimmt ab, fragt nach Strecke, Gewicht und Ladezeit und sagt sofort, wann das Angebot kommt. Der Kunde ruft niemand anderen mehr an.	The AI receptionist picks up, asks for route, weight and loading time and says right away when the quote will arrive. The customer calls nobody else.
+Frau Petersen	Ms Petersen
+Wir haben acht Paletten von Bremen nach Kassel, am besten morgen früh.	We have eight pallets from Bremen to Kassel, ideally tomorrow morning.
+Das geht. Ab wann kann der Wagen bei Ihnen laden?	That works. From what time can the truck load?
+Ab sieben Uhr. Schicken Sie mir den Preis?	From seven. Will you send me the price?
+Freitag	Friday
+Tour Hannover	Hanover tour
+Laden in Bremen, 8 Paletten	Loading in Bremen, 8 pallets
+Rückladung ab Kassel	Return load from Kassel
+Um fünf	At five
+Das Angebot	The quote
+ist schon draußen	is already out
+Strecke, Paletten und Preis stehen im Programm. Ihre Disposition prüft einmal und schickt es ab, statt drei Tabellen abzutippen.	Route, pallets and price are in the program. Your dispatcher checks once and sends it, instead of retyping three spreadsheets.
+Touren	Tours
+Bremen nach Kassel	Bremen to Kassel
+Rechnung	Invoice
+280 Kilometer	280 kilometres
+Ladung	Load
+8 Paletten	8 pallets
+Abholung	Pickup
+Freitag, 7:00	Friday, 7:00
+Maschinenteile, nicht stapelbar. Der Hof hat eine Rampe, der Fahrer meldet sich beim Pförtner.	Machine parts, not stackable. The yard has a ramp, the driver reports to the gate.
+Preis freigeben	Approve the price
+Disposition, 16:55	Dispatch, 16:55
+Rückladung ab Kassel suchen	Find a return load from Kassel
+KI, läuft gerade	AI, running now
+Fahrer informieren	Inform the driver
+Automatisch, 18:00	Automatic, 18:00
+Anfrage mit allen Maßen angelegt	Request created with all measurements
+Freier Wagen in Bremen gefunden	Free truck found in Bremen
+Angebot per E-Mail verschickt	Quote sent by email
+Nach der Tour	After the tour
+Aus einer Fahrt	One trip
+wird ein fester Kunde	becomes a regular customer
+Das Programm meldet die Ankunft, bittet um eine Bewertung und erinnert Sie, wenn der Kunde sich länger nicht meldet.	The program reports the arrival, asks for a review and reminds you when a customer goes quiet.
+Spedition	Freight company
+Kurz vor Feierabend angerufen, eine Viertelstunde später hatte ich den Preis. Der Wagen stand am nächsten Morgen pünktlich um sieben an der Rampe.	I called just before closing time and had the price a quarter of an hour later. The truck was at the ramp at seven sharp the next morning.
+Danke, Frau Petersen. Die nächste Tour ist schon eingeplant.	Thank you, Ms Petersen. The next tour is already planned.
+Ein Hersteller sucht eine feste Spedition	A manufacturer wants a regular carrier
+20:15 Uhr	8:15 pm
+Jemand sucht	Someone is looking for
+eine Vase zum Verschenken	a vase to give away
+ChatGPT hat Ihren Shop genannt. Größe, Material und Lieferzeit stehen auf der Seite, und bis zur Kasse sind es zwei Klicks.	ChatGPT named your shop. Size, material and delivery time are on the page, and checkout is two clicks away.
+Vasen	Vases
+Geschirr	Tableware
+Werkstatt	Workshop
+Von Hand gedreht, in drei Tagen bei Ihnen.	Thrown by hand, with you in three days.
+Jede Vase ist ein Einzelstück. Auf Wunsch legen wir eine handgeschriebene Karte dazu.	Every vase is one of a kind. We can add a handwritten card if you like.
+Vase Nordlicht, 89 €	Northern Light vase, €89
+In den Warenkorb	Add to basket
+3 Tage	3 days
+bis zur Haustür	to your door
+30 Tage	30 days
+Rückgabe	to return it
+Am nächsten Tag	The next day
+Die Bestellung	The order
+packt sich fast allein	almost packs itself
+Etikett, Rechnung und Grußkarte sind vorbereitet. Fragen nach dem Paket beantwortet das Programm, bevor sie bei Ihnen landen.	Label, invoice and greeting card are ready. The program answers questions about the parcel before they reach you.
+Bestellungen	Orders
+Lager	Stock
+Erste Bestellung	First order
+Bestellt	Ordered
+Verpackt	Packed
+Unterwegs	On its way
+Bewertung	Review
+Artikel	Item
+Vase Nordlicht	Northern Light vase
+Lieferung	Delivery
+Grußkarte	Greeting card
+Ja, handgeschrieben	Yes, handwritten
+Hat im Chat gefragt, ob die Vase dicht ist und wie groß der Strauß sein darf. Beides hat die KI beantwortet.	Asked in the chat if the vase is watertight and how big the bouquet can be. The AI answered both.
+Vase polstern und verpacken	Wrap and pack the vase
+Werkstatt, 9:00	Workshop, 9:00
+Grußkarte schreiben	Write the greeting card
+Heute Vormittag	This morning
+Zwei Vasen nachdrehen	Throw two more vases
+Bestand reicht 5 Tage	Stock lasts 5 days
+Bestellung und Zahlung eingegangen	Order and payment received
+Bestätigung per E-Mail verschickt	Confirmation sent by email
+Etikett und Rechnung vorbereitet	Label and invoice prepared
+Eine Woche später	One week later
+Aus einem Geschenk	A gift
+wird eine Stammkundin	becomes a regular
+Das Programm bittet um eine Bewertung und meldet sich, wenn das passende Stück wieder da ist. Beides hilft ChatGPT bei der nächsten Empfehlung.	The program asks for a review and gets in touch when the matching piece is back. Both help ChatGPT with its next recommendation.
+Keramik und Geschenke	Ceramics and gifts
+Am Dienstag bestellt, am Donnerstag ausgepackt, und die Karte war mit der Hand geschrieben. Meine Schwester hat die Vase gleich auf den Tisch gestellt.	Ordered on Tuesday, unwrapped on Thursday, and the card was written by hand. My sister put the vase on the table right away.
+Liebe Mira, das freut uns sehr. Zum Frühling kommt eine neue Glasur.	Dear Mira, that makes us happy. A new glaze is coming in spring.
+Ein Café möchte zwölf Tassen bestellen	A café wants to order twelve cups
+21:10 Uhr	9:10 pm
+Frau Adam sucht	Ms Adam is looking for
+ein Reformer-Studio	a reformer studio
+ChatGPT hat Ihres genannt. Auf der Website sieht sie freie Plätze für diese Woche und bucht ihre Probestunde, bevor sie es sich anders überlegt.	ChatGPT named yours. On the website she sees free spots this week and books a trial class before she changes her mind.
+Kurse	Classes
+Trainerinnen	Trainers
+Ihre erste Stunde ist diese Woche frei.	Your first class is free this week.
+Suchen Sie sich eine Zeit aus. Socken und Wasser haben wir da.	Pick a time. We have socks and water.
+Donnerstag, 18:00 Uhr	Thursday, 6 pm
+Platz buchen	Book a spot
+8 Plätze	8 spots
+je Kurs	per class
+Ab 6:30 Uhr	From 6:30 am
+Am nächsten Morgen	The next morning
+Ihre Trainerin	Your trainer
+weiß Bescheid	already knows
+Erfahrung, Ziele und Wunschzeiten stehen in der Kundenkarte. Die Begrüßung klingt, als würden Sie sich schon kennen.	Experience, goals and preferred times are in her profile. The welcome sounds as if you already know each other.
+Kursplan	Schedule
+Frau Adam	Ms Adam
+Probestunde	Trial class
+Gebucht	Booked
+Mitglied	Member
+Treue	Loyalty
+Ziel	Goal
+Rücken stärken	Stronger back
+Nach 18 Uhr	After 6 pm
+Reformer Basis	Reformer basics
+Per WhatsApp	By WhatsApp
+Sitzt viel am Schreibtisch und war noch nie auf dem Reformer. Möchte zweimal die Woche kommen.	Sits at a desk a lot and has never been on a reformer. Wants to come twice a week.
+Platz am Fenster reservieren	Reserve the spot by the window
+Jule, Donnerstag	Jule, Thursday
+Nach der Stunde anrufen	Call after the class
+Lena, Freitag	Lena, Friday
+Zehnerkarte vorbereiten	Prepare the ten-class pass
+Automatisch	Automatic
+Platz am Donnerstag gebucht	Spot booked for Thursday
+Bestätigung mit Wegbeschreibung verschickt	Confirmation with directions sent
+Notiz an Trainerin Jule	Note to trainer Jule
+Nach vier Wochen	After four weeks
+bringt eine Freundin mit	brings a friend
+Das Programm merkt, wer wegbleibt, lädt persönlich ein und bittet zufriedene Mitglieder um eine Bewertung.	The program notices who stays away, invites them personally and asks happy members for a review.
+Pilatesstudio	Pilates studio
+Jule kannte meinen Namen und wusste, dass ich viel sitze. Nach vier Wochen merke ich den Unterschied im Rücken, und meine Freundin ist jetzt auch dabei.	Jule knew my name and that I sit a lot. After four weeks my back feels different, and my friend has joined too.
+Liebe Nina, wir freuen uns auf euch beide. Bis Donnerstag!	Dear Nina, we look forward to seeing you both. Until Thursday!
+Zwei Freundinnen möchten eine Probestunde	Two friends would like a trial class
+17:50 Uhr	5:50 pm
+Ein junges Paar	A young couple
+baut ein Haus	is building a house
+Die KI-Rezeption nimmt ab, fragt nach dem Vorhaben und trägt den Termin ein. Die Beratung übernehmen Sie, mit allen Zahlen auf dem Tisch.	The AI receptionist picks up, asks about the plan and books the meeting. The advice comes from you, with all the numbers on the table.
+Herr Wendt	Mr Wendt
+Wir wollen bauen und brauchen jemanden für die Finanzierung.	We want to build and need someone for the financing.
+Gern. Haben Sie das Grundstück schon, und wann soll es losgehen?	Gladly. Do you have the land already, and when would you like to start?
+Ja, im Frühjahr. Geht ein Termin am Abend?	Yes, in spring. Is an evening meeting possible?
+Jahresgespräch Frau Ott	Annual review, Ms Ott
+Baufinanzierung, Familie Wendt	Home financing, the Wendts
+Rückruf Herr Lange	Call back Mr Lange
+Sie kennen	You know
+die ganze Situation	the whole situation
+Einkommen, Eigenkapital und bestehende Verträge liegen geordnet vor. Im Termin sprechen Sie über das Haus und nicht über Formulare.	Income, equity and existing contracts are in order. In the meeting you talk about the house and not about forms.
+Anlässe	Occasions
+Familie Wendt	The Wendts
+Baufinanzierung	Home financing
+Abschluss	Closing
+Vorhaben	Plan
+Neubau, 140 m²	New build, 140 m²
+Eigenkapital	Equity
+Baubeginn	Start of work
+Schutz	Cover
+Noch offen	Still open
+Grundstück ist gekauft, das zweite Kind kommt im Sommer. Beide möchten eine Rate, die auch in der Elternzeit passt.	The land is bought, a second child is due in summer. Both want a rate that also works during parental leave.
+Unterlagen auf Vollständigkeit prüfen	Check that the documents are complete
+Büro, heute	Office, today
+Drei Banken vergleichen	Compare three banks
+Herr Albrecht, Montag	Mr Albrecht, Monday
+Bauherrenhaftpflicht ansprechen	Raise builder's liability cover
+Im Termin	In the meeting
+Termin am Dienstag um 18:00 Uhr eingetragen	Meeting booked for Tuesday at 6 pm
+Liste der Unterlagen verschickt	List of documents sent
+Gehaltsnachweise eingegangen	Payslips received
+Ein Jahr später	One year later
+Sie melden sich	You get in touch
+im richtigen Moment	at the right moment
+Das Programm erinnert an Zinsbindung, Nachwuchs und Vertragsende. Zufriedene Kunden bewerten Sie, und ChatGPT liest mit.	The program reminds you of fixed-rate periods, new children and expiring contracts. Happy clients review you, and ChatGPT reads along.
+Finanzberatung	Financial advice
+Herr Albrecht hatte alles vorbereitet und uns die Rate so erklärt, dass wir danach ruhig schlafen konnten. Er hat sogar an die Elternzeit gedacht.	Mr Albrecht had everything ready and explained the rate so well that we slept soundly afterwards. He even thought of parental leave.
+Lieber Herr Wendt, alles Gute zum Baubeginn. Wir bleiben in Kontakt.	Dear Mr Wendt, all the best for the start of the build. We will stay in touch.
+Ein Betrieb möchte seine Verträge prüfen lassen	A business wants its contracts checked
+Sonntagabend	Sunday evening
+Ein Brautpaar sucht	A couple is looking for
+Musik für den Sommer	music for the summer
+ChatGPT hat Ihre Band genannt. Auf der Website hören die beiden rein, sehen freie Termine und fragen an, solange die Stimmung noch da ist.	ChatGPT named your band. On the website the two listen in, see free dates and get in touch while the mood is still there.
+Am Montag	On Monday
+ist schon fertig	is already done
+Datum, Ort, Besetzung und Technik stehen in der Anfrage. Aus Ihren Preisen entsteht ein Angebot, das Sie nur noch lesen.	Date, place, line-up and equipment are in the request. Your prices become a quote that you only have to read.
+Die Gäste fragen	The guests ask
+nach Ihrem Namen	for your name
+Das Programm schickt den Dank mit Fotos und bittet um eine Bewertung. Danach nennt ChatGPT Sie beim nächsten Brautpaar.	The program sends a thank-you with photos and asks for a review. That helps ChatGPT name you to the next couple.
+Hören	Listen
+Besetzung	Line-up
+Musik, bei der niemand sitzen bleibt.	Music that gets everyone on their feet.
+Hören Sie rein und prüfen Sie Ihr Datum. Das Angebot kommt am nächsten Werktag.	Listen in and check your date. The quote arrives the next working day.
+14. August	14 August
+Datum prüfen	Check the date
+3 bis 7	3 to 7
+Musiker	musicians
+120 Lieder	120 songs
+im Programm	in the repertoire
+Auftritte	Gigs
+Hochzeit	Wedding
+Vertrag	Contract
+Auftritt	Gig
+Datum	Date
+Ort	Place
+Gutshof, draußen	Country estate, outdoors
+Fünf Musiker	Five musicians
+120 Personen	120 people
+Trauung draußen mit ruhiger Musik, abends soll getanzt werden. Für den ersten Tanz wünschen sie sich ein Lied, das Sie noch nicht spielen.	Outdoor ceremony with quiet music, dancing in the evening. For the first dance they want a song you do not play yet.
+Datum geprüft, alle fünf sind frei	Date checked, all five are free
+Eingangsbestätigung mit Hörproben verschickt	Confirmation with samples sent
+Angebot vorbereitet	Quote prepared
+Angebot lesen und senden	Read and send the quote
+Heute, 10:00	Today, 10:00
+Strom am Gutshof erfragen	Ask about power at the estate
+Technik, diese Woche	Sound team, this week
+Lied für den ersten Tanz proben	Rehearse the first-dance song
+Bis Juli	By July
+Liveband	Live band
+Am Montagmorgen hatten wir ein Angebot, und im August stand unsere Oma auf der Tanzfläche. Den ersten Tanz haben sie extra für uns geprobt.	We had a quote on Monday morning, and in August our grandma was on the dance floor. They rehearsed the first dance just for us.
+Danke, ihr zwei. Grüßt die Oma von uns!	Thank you, you two. Say hi to grandma from us!
+Ein Hotel plant ein Sommerfest	A hotel is planning a summer party
+Lea und Jonas	Lea and Jonas
+24‑mal	24 times
+Sechsmal	Six times
+so oft	as often
+Im Oktober zeigte Google Fischer & Geserich 42‑mal am Tag, heute 1.017‑mal, im Durchschnitt der 28 Tage bis 19. Dezember 2026.	In October Google showed Fischer & Geserich 42 times a day, today 1,017 times, averaged over the 28 days to 19 December 2026.
+Im November zeigte Google Juan Valdez 194‑mal am Tag, heute 1.175‑mal, im Durchschnitt der Woche vom 14. bis 20. Dezember 2026.	In November Google showed Juan Valdez 194 times a day, today 1,175 times, averaged over the week of 14 to 20 December 2026.

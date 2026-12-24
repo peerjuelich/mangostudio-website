@@ -83,7 +83,7 @@ const schema = [
     </div>
     {show && <div class="wx px-solo"><Demo k={show[0]} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demoPageBy[show[0]].s}`, `${demoPageBy[show[0]].n}: Ablauf und Preis`]} /></div>}
     {s.slug === 'lead-radare' && <Radar title="Welche Häuser brauchen Sie als Nächstes?" text="So sieht ein Radar für Handwerker aus. Wählen Sie ein Gewerk und tippen Sie auf ein leuchtendes Haus." link />}
-    {s.slug === 'ki-software' && <div class="fr"><div class="fnz-s"><Finanz /><p>Das Finanz-Dashboard, das wir für den Michaelshof Sammatz gebaut haben, hier mit Beispielzahlen. <a href="/ergebnisse/michaelshof-sammatz">Zur Geschichte</a></p></div></div>}
+    {s.slug === 'ki-software' && <div class="fr"><div class="fnz-s"><Finanz /><p>Ein Finanz-Dashboard wie dieses haben wir für den Michaelshof Sammatz gebaut. <a href="/ergebnisse/michaelshof-sammatz">Zur Geschichte</a></p></div></div>}
     {s.slug === 'websites' && <div class="wbs">{[['fischer-geserich', true], ['juan-valdez-nz'], ['', false, 'Daniel Schütz', 'Samtgemeinde Elbtalaue', '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', '#2F6B4F']].map(([k, light, n, o, m, bg]) => { const q = stories.find((x) => x.slug === k); return <a href={q ? `/ergebnisse/${k}` : '/ergebnisse'} class={light ? 'is-light' : undefined} style={`--bg:${light ? '#D3B26C' : q ? q.work.bg : bg}`}><span><b>{q ? q.client : n}</b><i>{q ? q.glance[1][1] : o}</i></span><img src={`/m/${q ? q.work.d : m}.webp`} alt={`Website von ${q ? q.client : n}`} /></a>; })}</div>}
     {photo && <div class="stg"><img src={`/m/${photo}.webp`} alt="" fetchpriority="high" width="1336" height="888" /></div>}
   </section>

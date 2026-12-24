@@ -4,6 +4,8 @@ import { roofs, contract, tables, calls, day, waiting, partners } from '../data/
 import DemoMore from './DemoMore.astro';
 const { k, tip, link } = Astro.props;
 const pts = (a) => a.map((p) => p.join(',')).join(' ');
+const col = ['#1D7A72', '#7B4FA6', '#A8380B', '#3D6FB4', '#8A6A1F', '#5A5F66'];
+const risk = { 1: 'Hohes Risiko', 2: 'Hohes Risiko', 4: 'Mittleres Risiko' };
 const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + p[1] / 8], [0, 0]);
 ---
 <div class={`dm dm-${k}`} data-dm={k}>
@@ -12,10 +14,10 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
   <div class="dm-a"><img src="/m/demo-altbau-warm.webp" alt="Dasselbe Zimmer, digital mit Sofa, Teppich und Bild eingerichtet" width="1536" height="1024" loading="lazy" /><img data-src="/m/demo-altbau-nord.webp" alt="Dasselbe Zimmer, digital mit Esstisch und Papierleuchte eingerichtet" width="1536" height="1024" hidden /></div>
   <input type="range" min="0" max="100" step="0.5" value="42" aria-label="Zwischen leerem und eingerichtetem Raum wechseln" />
   <i class="dm-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" /></svg></i>
-  <button class="b dm-xb" type="button" data-ex>Exposé erstellen</button>
+  <button class="b b-ember dm-xb" type="button" data-ex>Exposé erstellen</button>
   <div class="dm-c ex" data-o="e" hidden><button type="button" class="twn-x" data-exx aria-label="Exposé schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button><div class="ex-i"><img alt="" data-o="i" /><b data-firm>Ihr Maklerbüro</b></div><p class="dm-n">Altbau mit Stuck und Abendsonne</p><p class="ex-t" data-o="t"></p><ul><li><b>4</b>Zimmer</li><li><b>112 m²</b>Wohnfläche</li><li><b>1904</b>Baujahr</li></ul><p class="ex-k"><b>7 vorgemerkte Käufer</b> suchen genau das. Die Einladungen zur Besichtigung sind vorbereitet.</p></div>
   <span class="dm-tg is-l">Foto vom Handy</span><span class="dm-tg is-r">Digital eingerichtet</span>
-  <div class="dm-sg" role="group" aria-label="Einrichtungsstil"><button type="button" class="is-on" aria-pressed="true">Warm und ruhig</button><button type="button" aria-pressed="false">Hell und nordisch</button></div>
+  <div class="dm-sg" role="group" aria-label="Einrichtungsstil"><button type="button" class="is-on" aria-pressed="true"><i style="background-image:url(/m/demo-altbau-warm-s.webp)"></i>Warm und ruhig</button><button type="button" aria-pressed="false"><i style="background-image:url(/m/demo-altbau-nord-s.webp)"></i>Hell und nordisch</button></div>
 </div>}
 
 {k === 'dach' && <div class="dm-s">
@@ -37,11 +39,11 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
 {k === 'fracht' && <div class="dm-s dsk dsk-f">
   <div class="dsk-h"><b>Disposition</b><span>Ladung 4471, zwölf Paletten, heute 14 Uhr</span><em data-o="z">0 von 9 Partnern erreicht</em></div>
   <div class="dsk-l"><p class="dsk-k">Strecke</p>
-    <div class="fr-r" role="group" aria-label="Strecke">{[['Hamburg', 'München'], ['Bielefeld', 'Wien'], ['Köln', 'Berlin']].map((r, i) => <button type="button" data-r={r.join('|')} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{r[0]} nach {r[1]}</button>)}</div>
+    <div class="fr-r" role="group" aria-label="Strecke">{[['Hamburg', 'München'], ['Bielefeld', 'Wien'], ['Köln', 'Berlin']].map((r, i) => <button type="button" data-r={r.join('|')} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'} aria-label={`${r[0]} nach ${r[1]}`}><b>{r[0]}</b><i></i><b>{r[1]}</b></button>)}</div>
     <label class="fr-c"><span>Ihr Höchstpreis <b data-o="x">1.180 €</b></span><input type="range" min="90" max="115" value="100" aria-label="Höchstpreis" /></label>
     <div class="fr-w" data-o="w" hidden><p class="dsk-k">Bestes Angebot</p><p class="fr-n" data-o="p"></p><p class="dm-f" data-o="i"></p><button class="b b-ember" type="button" data-ok>Fahrer buchen</button></div>
   </div>
-  <table class="dsk-t"><thead><tr><th>Partner</th><th>Fahrzeug</th><th>Entfernung</th><th>Gespräch</th><th>Preis</th></tr></thead><tbody>{partners.map(([n, v, km], i) => <tr data-p={i} tabindex="0" role="button" aria-label={`Gespräch mit ${n} lesen`}><td>{n}</td><td>{v}</td><td>{km} km</td><td><i data-s></i></td><td data-e></td></tr>)}</tbody></table>
+  <table class="dsk-t"><thead><tr><th>Partner</th><th>Fahrzeug</th><th>Entfernung</th><th>Gespräch</th><th>Preis</th></tr></thead><tbody>{partners.map(([n, v, km], i) => <tr data-p={i} tabindex="0" role="button" aria-label={`Gespräch mit ${n} lesen`}><td data-a={n.replace(' und', '').split(' ').map((x) => x[0]).slice(0, 2).join('').toUpperCase()} style={`--a:${col[i % 6]}`}>{n}</td><td>{v}</td><td>{km} km</td><td><i data-s></i></td><td data-e></td></tr>)}</tbody></table>
   <div class="dsk-r"><p class="dsk-k" data-o="k">Gespräch</p><div class="dsk-c" data-o="t" aria-live="polite"></div></div>
 </div>}
 
@@ -54,7 +56,7 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
   <div class="dm-c dm-e" aria-live="polite">
     <p class="dm-k" data-o="k">Drei Stellen weichen von Ihren Standards ab</p>
     <div class="dm-sg is-in cl-s" role="group" aria-label="Haltung">{['Für Ihren Mandanten', 'Ausgewogen'].map((x, i) => <button type="button" data-hold={i} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div>
-    {contract.map(([h, , f, a, b, w, b2], i) => f && <div data-ce={i} data-alt={JSON.stringify([b, b2])} hidden><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-o">{a}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
+    {contract.map(([h, , f, a, b, w, b2], i) => f && <div data-ce={i} data-alt={JSON.stringify([b, b2])} hidden><p class:list={['cl-t', risk[i][0] === 'M' && 'is-m']}><span>{h}</span><b>{risk[i]}</b></p><p class="dm-n">{f}</p><p class="dm-f">{w}</p><p class="cl-o">{a}</p><p class="cl-n">{b}</p><button class="b b-ember" type="button" data-take={i}>Vorschlag übernehmen</button></div>)}
     <div data-ce="ok" hidden><p class="dm-n">Der Brief an die Gegenseite liegt bereit</p><p class="cl-n is-l">Sehr geehrte Damen und Herren, unsere Mandantin ist mit dem Vertrag grundsätzlich einverstanden. Zu den §§ 2, 3 und 5 bitten wir um die beigefügten Änderungen und um Rückmeldung bis zum <span data-o="d"></span>.</p><p class="dm-f">Die Frist steht schon in Ihrem Kalender.</p><button class="b b-line" type="button" data-again>Noch einmal ansehen</button></div>
   </div>
 </div>}
@@ -62,7 +64,7 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
 {k === 'restaurant' && <div class="dm-s dsk dsk-r7">
   <div class="dsk-h"><b>Reservierungen</b><span>Samstag, 16. Januar</span><em data-o="f">10 Tische</em></div>
   <div class="rs-g"><div class="rs-x" aria-hidden="true">{[17, 18, 19, 20, 21, 22].map((h) => <span>{h}:00</span>)}</div>
-    {tables.map(([id, , , n, , g, t], i) => <div class="rs-l" data-t={id}><p><b>Tisch {i + 1}</b>{n} Plätze</p><div>{g && <span class="rs-b" style={`left:${(t[0] - 17) / 6 * 100}%;width:${(Math.min(t[1], 23) - t[0]) / 6 * 100}%`}><b>{g}</b>{n} Personen</span>}</div></div>)}</div>
+    {tables.map(([id, , , n, , g, t], i) => <div class="rs-l" data-t={id}><p><b>Tisch {i + 1}</b>{n} Plätze</p><div>{g && <span class="rs-b" data-k={i % 3} style={`left:${(t[0] - 17) / 6 * 100}%;width:${(Math.min(t[1], 23) - t[0]) / 6 * 100}%`}><b>{g}</b>{n} Personen</span>}</div></div>)}</div>
   <div class="dsk-r rs-c">
     <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg>{c.b}</button>)}</div>
     <p class="dsk-k" data-o="k" data-calls={JSON.stringify(calls)}>Drei Anrufe warten</p><div class="dsk-c" data-o="m" aria-live="polite"></div>
@@ -70,12 +72,12 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
 </div>}
 
 {k === 'praxis' && <div class="dm-s">
-  <div class="dm-dy"><div class="dy-h"><span></span>{day.map(([r]) => <b>{r}</b>)}</div>
+  <div class="dm-dy"><div class="dy-h"><span></span>{day.map(([r], i) => <b>{r}<span>{['Dr. Lenz', 'Dr. Osei', 'Frau Marin'][i]}</span></b>)}</div>
     <div class="dy-g">{['08:00', '09:00', '10:00', '11:00'].map((h, i) => <i style={`grid-row:${i * 2 + 1}`}>{h}</i>)}
-      {day.map(([r, a], c) => a.map(([t, n, w, p]) => { const row = (+t.slice(0, 2) - 8) * 2 + (t.slice(3) === '30' ? 1 : 0) + 1; return <button type="button" style={`grid-column:${c + 2};grid-row:${row} / span ${n}`} data-slot={`${t}|${r}|${w}`} aria-label={`${t} Uhr, ${w}, ${p}. Termin absagen`}><b>{p}</b><span>{t}, {w}</span></button>; }))}
+      {day.map(([r, a], c) => a.map(([t, n, w, p]) => { const row = (+t.slice(0, 2) - 8) * 2 + (t.slice(3) === '30' ? 1 : 0) + 1; return <button type="button" style={`grid-column:${c + 2};grid-row:${row} / span ${n}`} data-slot={`${t}|${r}|${w}`} data-t={w} aria-label={`${t} Uhr, ${w}, ${p}. Termin absagen`}><b>{p}</b><span>{t}, {w}</span></button>; }))}
     </div>
   </div>
-  <div class="dm-c dm-wa"><p class="dm-k" data-o="k">Warteliste</p><ul>{waiting.map(([n, w, fit, why]) => <li data-fit={fit} data-why={why}><i>{n.split(' ')[1][0]}</i><span><b>{n}</b><span data-w={w}>{w}</span></span></li>)}</ul><p class="dm-t"><span data-o="z">Freie Lücken heute</span><b data-o="c">0</b></p></div>
+  <div class="dm-c dm-wa"><p class="dm-k" data-o="k">Warteliste</p><ul>{waiting.map(([n, w, fit, why], i) => <li data-fit={fit} data-why={why}><i style={`--a:${col[i % 6]}`}>{n.split(' ')[1][0]}</i><span><b>{n}</b><span data-w={w}>{w}</span></span></li>)}</ul><p class="dm-t"><span data-o="z">Freie Lücken heute</span><b data-o="c">0</b></p></div>
 </div>}
 <DemoMore k={k} />
 {tip && <p class="dm-tip"><i></i>{tip}{link && <a class="tl-a" href={link[0]}>{link[1]}</a>}</p>}
