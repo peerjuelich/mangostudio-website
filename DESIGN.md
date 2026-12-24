@@ -96,6 +96,9 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - An AI answer is always an untouched screenshot of ChatGPT, Google or Gemini, taken signed out, in a phone (`Phone.astro`). Never a drawn chat. Google wears a Christmas logo in the current one: take it again in January.
 - Pictures of programs look like a program someone uses: window, sidebar, dates, times, names that match across the steps. Sizes in em so that they scale with their stage (`WegBild.astro`, `neu.css`).
 - Glass only on what floats over the page: the menu bar and the small notices. Never behind long text, never on cards.
+- Every section shows an object (window, phone, sheet, card with a big number). A section of text columns only is unfinished. Same object, same names and times across a page.
+- Centred headline, then one stage or a grid of 24px cards on Paper. Results are set as "42 *auf* 1.017" with one sentence of context, never as a chart.
+- Language selector DE/EN sits in the menu on every width; `scripts/en.mjs` sets its links and hreflang.
 - Demo pictures (`public/m/shot-*.webp`) are taken from the demos and must be taken again when the look changes.
 
 ## The brand is back (24 December, third pass, `src/styles/marke.css`, `src/components/Weg.astro`)

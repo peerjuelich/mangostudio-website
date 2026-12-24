@@ -5,6 +5,7 @@ import Demo from '../components/Demo.astro';
 import { demosFor } from '../data/demo-pages.js';
 import Cta from '../components/Cta.astro';
 import Build from '../components/Build.astro';
+import Weg from '../components/Weg.astro';
 import { sceneOf } from '../data/branchen-home.js';
 import Calc from '../components/Calc.astro';
 import Ask from '../components/Ask.astro';
@@ -26,7 +27,7 @@ const cards = d.work.map((w) => {
 // What one customer is worth in this trade: a starting value, the visitor sets the own one.
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
 const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
-const url = `https://mangostudio.ai/${d.slug}`, scene = sceneOf[d.slug];
+const url = `https://mangostudio.ai/${d.slug}`, scene = sceneOf[d.slug], way = { immobilienmakler: 'makler', 'handwerk-und-werkstaetten': 'handwerk', 'aerzte-und-praxen': 'praxis' }[d.slug];
 const beside = { immobilienmakler: 'live-altbau', 'steuerberater-und-kanzleien': 'live-kanzlei', 'versicherungs-und-finanzberater': 'foto-ladenstrasse', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
 const mine = demosFor('/' + d.slug), demo = mine.find((x) => x.k !== 'radar');
 const schema = [
@@ -53,6 +54,8 @@ const schema = [
       <ul class="hrx">{d.heard.slice(0, 3).map((h) => <li>{h}</li>)}</ul>
     </div>
   </section>
+
+  {way && <Weg only={way} />}
 
   <section class="trx" aria-labelledby="h-de">
     <div class="wx"><div class="trx-h"><h2 id="h-de">{demo.h}</h2><p>{demo.l}</p></div></div>

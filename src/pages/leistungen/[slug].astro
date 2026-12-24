@@ -1,5 +1,7 @@
 ---
 import { updated } from '../../data/updated.js';
+import WegBild from '../../components/WegBild.astro';
+import { wege } from '../../data/weg.js';
 import Base from '../../layouts/Base.astro';
 import Demo from '../../components/Demo.astro';
 import Radar from '../../components/Radar.astro';
@@ -58,6 +60,7 @@ const demos = ({ 'lead-radare': ['radar', 'gewerbe', 'dach'], 'ki-rezeption': ['
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
 const deeper = ({ 'sichtbarkeit-google-ki': ['geo-agentur', 'seo-agentur-kleine-unternehmen', 'ki-sichtbarkeit-immobilienmakler', 'geo-agentur-schweiz', 'lokale-seo', 'seo-immobilienmakler', 'seo-onlineshop'], websites: ['website-immobilienmakler', 'website-onoffice', 'website-handwerker', 'shopify-agentur', 'webdesign-lueneburg', 'webdesign-hamburg', 'webdesign-berlin', 'webdesign-bielefeld', 'webdesign-wien'], 'google-ads': ['google-ads-immobilienmakler', 'zahnarzt-marketing', 'kanzleimarketing', 'restaurant-marketing', 'hotelmarketing'], 'ki-rezeption': ['ki-telefonassistent-arztpraxis', 'ki-telefonassistent-handwerk'], 'ki-beratung': ['ki-schulung', 'ki-agentur-kleine-unternehmen'], 'backoffice-automatisierung': ['ki-agentur-kleine-unternehmen'], 'ki-software': ['ki-agentur-kleine-unternehmen', 'website-onoffice'], 'lead-radare': ['b2b-leadgenerierung'], crm: ['b2b-leadgenerierung'], 'ki-sicherheit': ['ki-schulung'] }[s.slug] || []).map((k) => landingBy[k]);
+const pic = { 'ki-rezeption': ['makler', 1], crm: ['makler', 2], 'backoffice-automatisierung': ['handwerk', 3], websites: ['handwerk', 0] }[s.slug];
 const prices = { 'sichtbarkeit-google-ki': [990, 1900], websites: [1900, 3500], 'google-ads': [490], 'ki-rezeption': [1490], 'backoffice-automatisierung': [1900] }[s.slug];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
@@ -68,6 +71,7 @@ const schema = [
 ];
 ---
 <Base title={s.title} description={s.lead} schema={schema}>
+  {pic && <script is:inline src="/js/weg.js" defer></script>}
   <section class="ph" aria-labelledby="h1">
     <div class="wx ph-g is-solo">
       <div>
@@ -96,8 +100,8 @@ const schema = [
 
     <section class:list={['sv-o', 'is-' + o.type]} aria-labelledby="h-ow">
       <div class="wx">
-        <h2 class="h2" id="h-ow">{o.h}</h2>
-        {o.p && <p class="sv-p">{o.p}</p>}
+        {pic ? <div class={'wg-c is-one c' + pic[1]} data-wc><div class="wg-t"><h2 id="h-ow">{o.h}</h2><p>{o.p}</p></div><div class="wg-v" aria-hidden="true"><WegBild w={wege.find((w) => w.k === pic[0])} s={pic[1]} /></div></div>
+          : <><h2 class="h2" id="h-ow">{o.h}</h2>{o.p && <p class="sv-p">{o.p}</p>}</>}
         {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
         {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t]) => <li><h3>{k}</h3><p>{t}</p></li>)}</ul>}
         {o.type === 'table' && <div class="sv-t"><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{a}</td><td data-l={o.b}>{b}</td></tr>)}</tbody></table></div>}

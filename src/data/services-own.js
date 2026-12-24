@@ -63,7 +63,7 @@ export const extra = {
   },
   'backoffice-automatisierung': {
     who: ['Tagsüber arbeiten Sie für Ihre Kunden, abends für die Ablage.', 'Aufträge kommen als Foto, Sprachnachricht oder Zettel, und jemand muss sie abtippen.', 'Am Monatsende suchen Sie Belege zusammen, die in vier Postfächern liegen.'],
-    own: { type: 'table', h: 'Wer macht was?', a: 'Das übernimmt der Assistent', b: 'Das entscheiden Sie', rows: [
+    own: { type: 'table', h: 'Wer macht was?', p: 'Eine Minute Sprachnotiz wird zum fertigen Angebot. Das Programm bereitet vor, Ihr Team entscheidet.', a: 'Das übernimmt der Assistent', b: 'Das entscheiden Sie', rows: [
       ['Belege', 'Erkennen, zuordnen und ablegen', 'Einen Blick auf die unklaren Fälle'],
       ['Aufträge', 'Aus Foto oder Sprachnachricht anlegen', 'Ob der Auftrag so angenommen wird'],
       ['Angebote', 'Entwurf mit Ihren Preisen vorbereiten', 'Preis und Freigabe'],

@@ -9,6 +9,9 @@ const articleDates = Object.fromEntries(fs.readdirSync('content/wissen').filter(
   return [slug && slug.trim(), d[3] ? `${d[3]}-${d[2]}-${d[1]}` : null];
 }).filter(([s, d]) => s && d));
 
+// The English pages are written by scripts/en.mjs after the build, so the sitemap gets them here.
+const enPages = ['', '/leistungen', '/branchen', '/preise', '/ueber-uns', '/kontakt', '/kostenloser-check', '/ergebnisse', '/demos', ...JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')).map((p) => '/' + p)].map((p) => 'https://mangostudio.ai/en' + p);
+
 export default defineConfig({
   site: 'https://mangostudio.ai',
   trailingSlash: 'never',
@@ -24,6 +27,6 @@ export default defineConfig({
     '/kategorie/ki-sichtbarkeit': '/kategorie/sichtbarkeit', '/kategorie/google-seo': '/kategorie/sichtbarkeit', '/kategorie/preise-agenturwahl': '/kategorie/websites-und-werbung',
     '/kategorie/website-anfragen': '/kategorie/websites-und-werbung', '/kategorie/google-ads': '/kategorie/websites-und-werbung', '/kategorie/automatisierung': '/kategorie/software-und-automatisierung',
   },
-  integrations: [sitemap({ serialize(item) { const m = item.url.match(/\/wissen\/([^/]+)$/); if (m && articleDates[m[1]]) item.lastmod = articleDates[m[1]]; else if (/^\/($|leistungen|preise$|branchen$|ergebnisse|[a-z-]+$)/.test(new URL(item.url).pathname) && !/impressum|datenschutz|agb|bildnachweise/.test(item.url)) item.lastmod = '2026-12-24'; return item; } })],
+  integrations: [sitemap({ customPages: enPages, serialize(item) { const m = item.url.match(/\/wissen\/([^/]+)$/); if (m && articleDates[m[1]]) item.lastmod = articleDates[m[1]]; else if (/^\/($|leistungen|preise$|branchen$|ergebnisse|[a-z-]+$)/.test(new URL(item.url).pathname) && !/impressum|datenschutz|agb|bildnachweise/.test(item.url)) item.lastmod = '2026-12-24'; return item; } })],
   vite: { build: { rollupOptions: { output: { assetFileNames: '_astro/[name][extname]' } } } },
 });

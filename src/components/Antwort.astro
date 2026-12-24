@@ -7,11 +7,12 @@ const shots = [
   ['is-r', 'ki-gemini-klose', 'Gemini', 'Immobilien Klose', 'Praxisräume, Bielefeld', 'Gemini führt auf dieselbe Frage Immobilien Klose an erster Stelle auf.'],
 ];
 const why = [
-  ['Ihre Website', 'Sie beantwortet, was Kunden fragen', 'Leistungen, Ablauf und Preise stehen so auf der Seite, dass eine KI sie versteht und zitiert.'],
-  ['Bewertungen', 'Kunden erzählen von Ihnen', 'Nach jedem Auftrag geht die Bitte um eine Bewertung freundlich und von selbst hinaus.'],
-  ['Verzeichnisse', 'Überall steht dasselbe', 'Google-Profil, Karten und Branchenverzeichnisse nennen dieselbe Adresse und dieselben Leistungen.'],
-  ['Fachartikel', 'Andere schreiben über Sie', 'Wir bringen Sie in die Artikel und Listen, in denen ChatGPT nachliest.'],
+  ['Ihre Website', 'Sie beantwortet, was Kunden fragen', 'Leistungen, Ablauf und Preise stehen dort in klaren Sätzen.'],
+  ['Bewertungen', 'Kunden erzählen von Ihnen', 'Nach jedem Auftrag geht eine freundliche Bitte hinaus.'],
+  ['Verzeichnisse', 'Überall steht dasselbe', 'Google-Profil, Karten und Branchenbücher sind sich einig.'],
+  ['Fachartikel', 'Andere schreiben über Sie', 'Sie stehen in den Listen, in denen ChatGPT nachliest.'],
 ];
+const star = 'M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z';
 ---
 <section class="kiq" id="antwort" aria-labelledby="h-aq">
   <div class="wx">
@@ -19,7 +20,13 @@ const why = [
       <p>ChatGPT, Google und Gemini nennen heute Namen statt Linklisten. Bei diesen drei Fragen nennen sie zuerst unsere Kunden.</p></div>
     <div class="kiq-p" data-kiq>{shots.map(([c, s, ai, who, q, alt]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} /><figcaption><b>{ai}</b> empfiehlt {who}<span>{q}</span></figcaption></figure>)}</div>
     <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
-      <ol>{why.map(([k, b, t]) => <li><span class="mo">{k}</span><b>{b}</b><p>{t}</p></li>)}</ol></div>
+      <ol>{why.map(([k, b, t], i) => <li><span class="mo">{k}</span><b>{b}</b><p>{t}</p>
+        <div class={'src is-' + i} aria-hidden="true">{[
+          <div class="src-a"><p class="src-u"><i></i><i></i><i></i>linde-immobilien.de</p><div><h4>Was kostet der Verkauf einer Wohnung?</h4><p><mark>Die Provision beträgt 3,57 Prozent und wird zwischen Käufer und Verkäufer geteilt.</mark> Bewertung, Fotos und Exposé sind enthalten.</p><h4>Wie lange dauert es?</h4><p>Im Durchschnitt 34 Tage vom ersten Termin bis zur Unterschrift beim Notar.</p></div></div>,
+          <div class="src-b">{[['Frau Berger', 'B', 'Abends um acht ging noch jemand ans Telefon.'], ['M. Kern', 'K', 'Drei Besichtigungen, ein fairer Preis, alles in einem Monat.'], ['T. Aydin', 'A', 'Ehrlich beraten und nie gedrängt.']].map(([n, l, q]) => <div><p><i>{l}</i><b>{n}</b></p><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p>{q}</p></div>)}</div>,
+          <div class="src-c">{['Google-Profil', 'Karten auf dem iPhone', 'Branchenbuch', 'Maklerverzeichnis'].map((n) => <p><i><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg></i><span><b>{n}</b>Marktstraße 8, Altstadt</span></p>)}</div>,
+          <div class="src-d"><p>Stadtmagazin<span>Wohnen</span></p><h4>Fünf Makler, die Altbau verstehen</h4><ol><li><mark>Linde Immobilien</mark></li><li><u></u></li><li><u></u></li></ol><div><u></u><u></u><u></u></div></div>,
+        ][i]}</div></li>)}</ol></div>
   </div>
   <div class="chq" id="check">
     <div class="wx">

@@ -20,6 +20,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
         <button type="button" class:list={['hd-i', (at('/wissen') || at('/kategorie') || at('/glossar')) && 'is-on']} aria-expanded="false" aria-controls="hd-m-i" data-hd-open="hd-m-i">Insights<i aria-hidden="true"></i></button>
         <a class:list={['hd-i', at('/ueber-uns') && 'is-on']} href="/ueber-uns">Über uns</a>
       </nav>
+      <p class="lng" data-lng><a href="/" lang="de" hreflang="de" aria-current="true" aria-label="Deutsch">DE</a><a href="/en" lang="en" hreflang="en" aria-label="English">EN</a></p>
       <button type="button" class="hd-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hd-mm" data-hd-burger><i></i><i></i></button>
     </div>
     <div class="isl-p"><div>

@@ -2,16 +2,19 @@
 // The story of one enquiry: five large panels that slide over one another. Behaviour: public/js/weg.js.
 import { wege } from '../data/weg.js';
 import WegBild from './WegBild.astro';
+const { only } = Astro.props;
+const list = only ? wege.filter((w) => w.k === only) : wege;
 const em = (t) => t.replace(/\*(.+?)\*/, '<i class="aw">$1</i>');
 ---
-<section class="wg" id="leistungen" aria-labelledby="h-wg" data-wg>
+<section class:list={['wg', only && 'is-solo']} id={only ? 'ablauf' : 'leistungen'} aria-labelledby="h-wg" data-wg>
   <div class="wx">
     <div class="wg-h"><h2 class="big" id="h-wg">Ihr Name ist gefallen. <i class="aw">Und dann?</i></h2>
       <p>Ein genannter Name ist noch kein Auftrag. Folgen Sie einer Anfrage vom ersten Klick bis zur Empfehlung.</p>
-      <div class="wg-n" role="group" aria-label="Beispiel wählen">{wege.map((w, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-w={w.k}>{w.l}</button>)}</div></div>
-    {wege.map((w, i) => <ol class="wg-g" data-wv={w.k} hidden={i > 0}>{w.t.map(([z, h, p, l], k) => <li class={'wg-c c' + k} data-wc>
+      {!only && <div class="wg-n" role="group" aria-label="Beispiel wählen">{wege.map((w, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-w={w.k}>{w.l}</button>)}</div>}</div>
+    {list.map((w, i) => <ol class="wg-g" data-wv={w.k} hidden={i > 0}>{w.t.map(([z, h, p, l], k) => <li class={'wg-c c' + k} data-wc>
       <div class="wg-t"><p class="mo">{z}</p><h3 set:html={em(h)} /><p>{p}</p><p class="wg-l">{l.map(([n, u]) => <a href={'/leistungen/' + u}>{n}</a>)}</p></div>
       <div class="wg-v" aria-hidden="true"><WegBild w={w} s={k} /></div>
     </li>)}</ol>)}
   </div>
 </section>
+{only && <script is:inline src="/js/weg.js" defer></script>}
