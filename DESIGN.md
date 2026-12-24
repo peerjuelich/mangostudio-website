@@ -94,7 +94,7 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - One object per card, zoomed in and cut by the edge. The marked sentence (#FFD9CB) is what the AI picks up.
 - Interfaces: icon on every field, small coloured tags (rust = topic, green = good), initials in coloured circles, checkboxes, one photo. Selected = white with an outline, never a black box with letters. Chat: the AI in pale rust, the person in white.
 - Clients: the result as a sentence ("24-mal so oft"), the numbers below it. No "example figures" label: the dashboard (`Finanz.astro`) belongs to an invented farm instead.
-- Logos on a hairline grid (`Logos.astro`). Stories for all ten trades: `weg.js` (three, also on the homepage) and `weg-mehr.js` (seven, three pictures each).
+- Logos on a one slow line (`.lgz`), no boxes, no table look (`Logos.astro`). Stories for all ten trades: `weg.js` (three, also on the homepage) and `weg-mehr.js` (seven, three pictures each).
 - Icon: `icon-ms.svg` and its PNGs, "Ms" in white on ink.
 
 ## Fourth pass, 24 December 2026: the look of our current documents (valid now, replaces the third pass)

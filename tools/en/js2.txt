@@ -1,0 +1,22 @@
+ Kunde bleibt	 customer is
+ Kunden bleiben	 customers are
+ gerade weg	 staying away right now
+. Der Bühnenplan liegt bei. Beispielpreise.	. The stage plan is included. Example prices.
+Alle kommen wieder	Everyone is coming back
+Angebot annehmen	Accept quote
+Angenommen, 14. August ist eingetragen	Accepted, 14 August is booked
+Einladung schicken	Send invitation
+Hier ist nichts zu tun.	Nothing to do here.
+Ist unterwegs	On its way
+War heute wieder da.	Was back today.
+bleibt weg	stays away
+kommt regelmäßig	comes regularly
+kommt wieder	is back
+Seien Sie die Antwort	Be the answer
+heute	today
+eingeladen	invited
+spricht	talking
+wartet	waiting
+pauschal	flat rate
+mehr	more
+weniger	less
