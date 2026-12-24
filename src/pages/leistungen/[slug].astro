@@ -44,8 +44,8 @@ const glance = ({
   'google-ads': ['ab 490 € im Monat, plus Werbebudget', 'Nach 3 Monaten monatlich kündbar', 'Das Google-Konto mit allen Daten'],
   'lead-radare': ['Einmaliger Aufbau, danach fester Monatspreis', 'Den Zeitplan kennen Sie vor dem Start', 'Alle gefundenen Kontakte'],
   'ki-rezeption': ['ab 1.490 € Einrichtung, ab 149 € im Monat', 'Oft nach wenigen Wochen am Telefon', 'Rezeption, Regeln und Zugänge'],
-  'ki-software': ['ab 4.900 €, Festpreis vor dem Start', 'Früh eine erste Version zum Ausprobieren', 'Die Software mit allen Zugängen'],
-  crm: ['ab 4.900 €, Festpreis vor dem Start', 'Früh eine erste Version zum Ausprobieren', 'Das CRM und Ihre Kundendaten'],
+  'ki-software': ['ab 1.900 €, Festpreis vor dem Start', 'Früh eine erste Version zum Ausprobieren', 'Die Software mit allen Zugängen'],
+  crm: ['ab 1.900 €, Festpreis vor dem Start', 'Früh eine erste Version zum Ausprobieren', 'Das CRM und Ihre Kundendaten'],
   'backoffice-automatisierung': ['ab 1.900 €, Festpreis vor dem Start', 'Oft nach wenigen Wochen im Einsatz', 'Jede Automatisierung mit Zugängen'],
   'ki-beratung': [FP, 'Erste Werkzeuge nach wenigen Wochen', 'Der Fahrplan und alle Vorlagen'],
   'ki-sicherheit': [FP, 'Umfang und Termin vorab vereinbart', 'Der Bericht und alle Änderungen'],
@@ -62,7 +62,7 @@ const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
 const deeper = ({ 'sichtbarkeit-google-ki': ['geo-agentur', 'seo-agentur-kleine-unternehmen', 'ki-sichtbarkeit-immobilienmakler', 'geo-agentur-schweiz', 'lokale-seo', 'seo-immobilienmakler', 'seo-onlineshop'], websites: ['website-immobilienmakler', 'website-onoffice', 'website-handwerker', 'shopify-agentur', 'webdesign-lueneburg', 'webdesign-hamburg', 'webdesign-berlin', 'webdesign-bielefeld', 'webdesign-wien'], 'google-ads': ['google-ads-immobilienmakler', 'zahnarzt-marketing', 'kanzleimarketing', 'restaurant-marketing', 'hotelmarketing'], 'ki-rezeption': ['ki-telefonassistent-arztpraxis', 'ki-telefonassistent-handwerk'], 'ki-beratung': ['ki-schulung', 'ki-agentur-kleine-unternehmen'], 'backoffice-automatisierung': ['ki-agentur-kleine-unternehmen'], 'ki-software': ['ki-agentur-kleine-unternehmen', 'website-onoffice'], 'lead-radare': ['b2b-leadgenerierung'], crm: ['b2b-leadgenerierung'], 'ki-sicherheit': ['ki-schulung'] }[s.slug] || []).map((k) => landingBy[k]);
 const pic = { 'ki-rezeption': ['makler', 1], crm: ['makler', 2], 'backoffice-automatisierung': ['handwerk', 3], websites: ['handwerk', 0] }[s.slug];
-const prices = { 'sichtbarkeit-google-ki': [990, 1900], websites: [1900, 3500], 'google-ads': [490], 'ki-rezeption': [1490], 'backoffice-automatisierung': [1900], 'ki-software': [4900], crm: [4900] }[s.slug];
+const prices = { 'sichtbarkeit-google-ki': [990, 1900], websites: [1900, 3500], 'google-ads': [490], 'ki-rezeption': [1490], 'backoffice-automatisierung': [1900], 'ki-software': [1900], crm: [1900] }[s.slug];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.lead, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: ['DE', 'AT', 'CH'], ...(prices ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: prices[0], url } } : {}) },
