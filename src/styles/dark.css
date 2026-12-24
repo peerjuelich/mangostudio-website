@@ -42,5 +42,5 @@
   .wax { background-color: #0B141A; background-image: none; } .wax .dsk-k { background: #202C33; border-color: #2A3942; color: #F5F3EF; } .wax .dsk-c p, .st7-m p { background: #202C33; color: #F5F3EF; } .wax .dsk-c .is-k, .st7-m .is-k { background: #005C4B; color: #F5F3EF; }
   .ntz-h { color: #FFC83D; } .ntz .ag-x { background: #5A4413; color: #F5F3EF; } .ntz .ag-x button { color: #F5F3EF; } .ntz .ag-x.is-hot { background: #7A5C17; } .prb-b i { background: #4A4742; }
   /* Finance dashboard: quiet bars, the used part of a budget is the light one */
-  .fz-b > div:not(.is-on) i { background: #4A4742 !important; } .fz-b > div:not(.is-on) i + i { background: #35332F !important; } .fz-a s { background: #35332F !important; } .fz-a li:not(.is-r) u { background: #D6D2CB !important; }
+  .fz-b > div:not(.is-on) i { background: #4A4742 !important; } .fz-b > div:not(.is-on) i + i { background: #35332F !important; } .fz .is-a s { background: #35332F !important; } .fz .is-a li:not(.is-r) u { background: #D6D2CB !important; }
 }
