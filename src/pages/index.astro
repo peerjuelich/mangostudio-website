@@ -8,6 +8,7 @@ import Demo from '../components/Demo.astro';
 import Weg from '../components/Weg.astro';
 import Phone from '../components/Phone.astro';
 import { demoPageBy } from '../data/demo-pages.js';
+import Idee from '../components/Idee.astro';
 import Radar from '../components/Radar.astro';
 import Logos from '../components/Logos.astro';
 import { review } from '../data/reviews.js';
@@ -33,7 +34,7 @@ const tabs = [
   ['studio', 'Studio', 'ein Studio', 'Mitglieder zurückholen, bevor sie kündigen', 'Für Fitness- und Pilatesstudios: Das Programm merkt, wer nicht mehr kommt, und schickt eine persönliche Einladung in den Kurs, den das Mitglied früher besucht hat.', 'Klicken Sie auf ein Mitglied oder laden Sie alle auf einmal ein.'],
   ['gewerbe', 'Versicherung', 'ein Versicherungsbüro', 'Neue Firmen als Erster ansprechen', 'Für Versicherungs- und Finanzberater: Jeden Morgen steht auf Ihrer Liste, welche Betriebe in Ihrer Region neu gegründet haben, bald eröffnen oder einstellen, und was sie jetzt brauchen.', 'Wählen Sie einen Betrieb und halten Sie das Ergebnis Ihres Anrufs fest.'],
 ];
-const steps = [['Wir sprechen 30 Minuten', 'Sie erzählen, was Sie Zeit oder Kunden kostet. Das Gespräch ist kostenlos.'], ['Sie bekommen einen Festpreis', 'Mit Plan und Termin. Er gilt, auch wenn wir länger brauchen.'], ['Wir bauen, Sie probieren aus', 'Sie sehen früh eine erste Version. Was wir bauen, gehört Ihnen.']];
+const steps = [['Wir sprechen 30 Minuten', 'Sie erzählen, was Sie Zeit oder Kunden kostet. Das Gespräch ist kostenlos.'], ['Sie bekommen einen Festpreis', 'Mit Plan und Termin. Kommt etwas dazwischen, das niemand beeinflussen kann, bleibt Ihr Preis trotzdem gleich.'], ['Wir bauen, Sie probieren aus', 'Sie sehen früh eine erste Version. Was wir bauen, gehört Ihnen.']];
 const faq = [
   ['Was kostet die Zusammenarbeit?', 'Das hängt davon ab, was wir für Sie bauen. Sie bekommen vor dem Start einen Festpreis, und dieser Preis gilt. Einstiegspreise für unsere häufigsten Leistungen finden Sie auf unserer Preisseite.'],
   ['Kann ich das mit ChatGPT nicht selbst machen?', 'Einen Teil davon, ja. ChatGPT schreibt Ihnen Texte und Code, sagt Ihnen aber nicht, welches Ihrer Probleme gerade Kunden kostet und was zuerst gebaut werden muss. Das finden wir mit Ihnen heraus, bauen es und sorgen dafür, dass es jeden Tag läuft.'],
@@ -75,7 +76,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
             <h3>Ein Kaffee-Shop, den Google <i class="aw">sechsmal so oft zeigt.</i></h3><p class="knd-u">Im November 194‑mal am Tag, Mitte Dezember 1.175‑mal. Jetzt sind auch der neue Shop und das Kaffee-Abo online.</p><a class="tl-a" href="/ergebnisse/juan-valdez-nz">Geschichte lesen</a></div>
           <div class="knd-v"><a class="win" href="/ergebnisse/juan-valdez-nz" tabindex="-1" aria-hidden="true"><p class="win-b"><i></i><i></i><i></i><span>nz.juanvaldez.com</span></p><img src="/m/work-jv-feld.webp" alt="" loading="lazy" width="1280" height="800" /></a></div></article>
         <article class="knd is-b"><div class="knd-t"><img class="knd-l is-mh" src="/m/6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg" alt="Michaelshof Sammatz" loading="lazy" />
-            <h3>Jeder Vertrag und jede Zahlung <i class="aw">auf einem Bildschirm.</i></h3><p class="knd-u">Dazu kam ein KI-Übersetzer, der ein Buch in rund einer Stunde überträgt statt in 15, und eine Kasse für den Hofladen.</p><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
+            <h3>Jeder Vertrag und jede Zahlung <i class="aw">auf einem Bildschirm.</i></h3><p class="knd-u">Dazu kam ein KI-Übersetzer, der ein Buch in rund einer Stunde überträgt statt in 15, und ein Shop, der von heute auf morgen gebraucht wurde.</p><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
           <div class="knd-v"><a class="win" href="/ergebnisse/michaelshof-sammatz" tabindex="-1" aria-hidden="true"><Finanz /></a></div></article>
       </div>
       <p class="more"><a class="b b-line" href="/ergebnisse">Alle Kunden ansehen</a></p>
@@ -86,13 +87,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
 
   <section class="px" id="demos" aria-labelledby="h-tr" data-px>
     <div class="wx">
-      <div class="px-t is-mid"><h2 class="big" id="h-tr">Und wie sieht das <i class="aw">in Ihrem Betrieb aus?</i></h2><p>Wählen Sie Ihre Branche und probieren Sie es aus. Die Daten sind erfunden, Ihre Version bekommt Ihre Abläufe, Ihre Preise und Ihr Logo.</p></div>
-      <div class="px-r"><div class="px-n" role="tablist" aria-label="Branche">{tabs.map(([k, l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}</div></div>
-      <div class="px-b">{tabs.map(([k, , , h, p, tip], i) => { const d = demoPageBy[k]; return (
+      <div class="px-t is-mid"><h2 class="big" id="h-tr">Und wie sieht das <i class="aw">in Ihrem Betrieb aus?</i></h2><p>Wählen Sie Ihre Branche und probieren Sie es aus. Es sind Beispiele mit erfundenen Daten. Wir bauen, was Ihr Betrieb braucht, auch wenn es hier nicht steht.</p></div>
+      <div class="px-r"><div class="px-n" role="tablist" aria-label="Branche">{tabs.map(([k, l, t], i) => <button type="button" role="tab" id={`px-t-${k}`} aria-controls={`px-p-${k}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1} data-k={k} data-trade={t}>{l}</button>)}<button type="button" role="tab" id="px-t-idee" aria-controls="px-p-idee" aria-selected="false" tabindex="-1" data-k="idee" data-trade="einen Betrieb">Ihre Idee</button></div></div>
+      <div class="px-b">{tabs.map(([k, , t, h, p, tip], i) => { const d = demoPageBy[k]; return (
         <div role="tabpanel" id={`px-p-${k}`} aria-labelledby={`px-t-${k}`} hidden={i > 0}>
           {k === 'radar' ? <Radar h="h4" title="Auftrags-Radar" text="Beispielstadt mit Gebäuden aus allen Baujahren" /> : <Demo k={k} />}
-          <div class="px-3"><h3>{h}</h3><p>{p}</p><div><p><b>So probieren Sie es aus:</b> {tip}</p><a class="tl-a" href={`/demos/${d.s}`}>{d.n}: Ablauf und Preis</a></div></div>
-        </div>); })}</div>
+          <div class="px-3"><h3>{h}</h3><p>{p}</p><div><p><b>So probieren Sie es aus:</b> {tip}</p><p class="px-a"><a class="b b-ember" href="/kontakt" data-book data-trade={t}>{`Für ${t.replace(/^ein/, 'mein')} anfragen`}</a><a class="tl-a" href={`/demos/${d.s}`}>{d.n}: Ablauf und Preis</a></p></div></div>
+        </div>); })}
+        <div role="tabpanel" id="px-p-idee" aria-labelledby="px-t-idee" hidden><Idee /></div></div>
     </div>
   </section>
 

@@ -6,6 +6,8 @@ import PrBoard from '../../components/PrBoard.astro';
 import Finanz from '../../components/Finanz.astro';
 import { growth } from '../../data/growth.js';
 import services from '../../../content/services.json';
+import Teil from '../../components/Teil.astro';
+import Buch from '../../components/Buch.astro';
 import StoryTile from '../../components/StoryTile.astro';
 import { byslug } from '../../data/cases.js';
 import { stories } from '../../data/stories.js';
@@ -13,44 +15,50 @@ import { serviceGroups } from '../../data/nav.js';
 export function getStaticPaths() { return stories.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
 const { s } = Astro.props;
 const i = stories.indexOf(s), c = byslug[s.slug];
-const more = [1, 2, 3].map((k) => stories[(i + k) % stories.length]);
+const main = stories.filter((x) => !x.of), hub = s.of && stories.find((x) => x.slug === s.of), j = main.indexOf(hub || s);
+const more = hub ? stories.filter((x) => x.of === s.of && x !== s).slice(0, 3) : [1, 2, 3].map((k) => main[(j + k) % main.length]);
+const nw = s.parts.filter((p) => !['finanz', 'pr', 'buch', 'cockpit'].includes(p[2][0])).length;
 const names = Object.fromEntries(serviceGroups.flatMap((g) => g.items).map(([n, , u]) => [u.split('/').pop(), n]));
 const url = `https://mangostudio.ai/ergebnisse/${s.slug}`;
-const toc = [['kunde', 'Der Kunde'], ['warum', 'Warum es das brauchte'], ['gebaut', 'Was wir gebaut haben'], ['gehoert', 'Was dem Kunden gehört']];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: s.h, description: s.lead, url, image: `https://mangostudio.ai${s.photo}`, author: { '@id': 'https://mangostudio.ai/#organization' }, publisher: { '@id': 'https://mangostudio.ai/#organization' }, about: s.client },
-  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kundenergebnisse', item: 'https://mangostudio.ai/ergebnisse' }, { '@type': 'ListItem', position: 2, name: s.client, item: url }] },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kundenergebnisse', item: 'https://mangostudio.ai/ergebnisse' }, { '@type': 'ListItem', position: 2, name: s.name || s.client, item: url }] },
 ];
 ---
-<Base title={`${s.client}: ${s.built.slice(0, 2).join(' und ')}`} description={s.lead} schema={schema} type="article">
+<Base title={s.of ? `${s.name}${s.client === 'Pavone' ? '' : ' für den Michaelshof Sammatz'}` : `${s.client}: ${s.built.slice(0, 2).join(' und ')}`} description={s.lead} schema={schema} type="article">
   <section class="ph st-h" aria-labelledby="h1">
     <div class="wx">
-      <p class="crumb"><a href="/ergebnisse">Kundenergebnisse</a> / {s.client}</p>
+      <p class="crumb"><a href="/ergebnisse">Kundenergebnisse</a> / {hub && <><a href={`/ergebnisse/${hub.slug}`}>{hub.client}</a> / </>}{s.name || s.client}</p>
       <h1 id="h1">{s.h}</h1>
       <p class="ph-l">{s.lead}</p>
       <dl class="st-g">{s.glance.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u} target="_blank" rel="noopener">{v}</a> : v}</dd></div>)}</dl>
     </div>
-    {s.work ? <div class="fr"><Work w={s.work} /></div> : s.screen ? <div class="fr"><div class="fnz-s"><Finanz /></div></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /></div>}
+    {s.work ? <div class="fr"><Work w={s.work} /></div> : s.screen ? <div class="fr"><div class="fnz-s is-st">{s.screen === 'pr' ? <PrBoard /> : s.screen === 'buch' ? <Buch /> : <Finanz />}<p>Nachgebaut mit Beispieldaten</p></div></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /></div>}
   </section>
 
-  <div class="wx st-b">
-    <nav class="st-n" aria-label="In dieser Geschichte"><p>In dieser Geschichte</p>{toc.map(([a, n]) => <a href={'#' + a}>{n}</a>)}</nav>
-    <div class="st-t">
-      <section id="kunde"><h2>Der Kunde</h2><p>{s.who}</p></section>
-      <section id="warum"><h2>Warum es das brauchte</h2><p>{s.why}</p></section>
-      <section id="gebaut"><h2>Was wir gebaut haben</h2><ol class="st-p">{s.parts.map(([t, d], k) => <li><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol></section>
-      {s.growth && <section id="google" class="st-z"><h2>Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p>{`Im ${growth[s.growth].before.match(/^Im (\S+)/)[1]} zeigte Google ${s.client} ${growth[s.growth].before.match(/waren es ([\d.]+)/)[1]}‑mal am Tag, heute ${growth[s.growth].now}‑mal, im ${growth[s.growth].span}.`}</p></div></section>}
-      {s.slug === 'michaelshof-sammatz' && <figure class="wk-f"><PrBoard /><figcaption>So sieht das PR-Dashboard aus, hier mit Beispieldaten</figcaption></figure>}
-      {s.detail && <figure class="wk-f"><img src={`/m/${s.detail[0]}.webp`} alt={s.detail[1]} loading="lazy" /><figcaption>{s.detail[1]}</figcaption></figure>}
-      <section id="gehoert"><h2>Was dem Kunden gehört</h2><ul class="st-o">{s.owns.map((o) => <li>{o}</li>)}</ul></section>
-      {s.quote && <figure class="st-q"><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}</figcaption></figure>}
-      <p class="st-s">Passende Leistungen: {s.services.map((x, k) => <>{k > 0 && (k === s.services.length - 1 ? ' und ' : ', ')}<a href={`/leistungen/${x}`}>{names[x]}</a></>)}</p>
-    </div>
-  </div>
+  <section class="stx" aria-label="Ausgangslage"><div class="wx stx-a">
+    <div><h2>Der Kunde</h2><p>{s.who}</p></div>
+    <div class="is-w"><h2>Warum es das brauchte</h2><p>{s.why}</p></div>
+  </div></section>
+
+  {s.needs && <section class="stx" aria-labelledby="h-nd"><div class="wx"><h2 class="big" id="h-nd">Der Hof brauchte <i class="aw">vier Dinge</i></h2><ul class="stx-n">{s.needs.map(([t, u]) => <li><a href={`/ergebnisse/${u}`}><b>{t}</b><span>So haben wir es gelöst</span></a></li>)}</ul></div></section>}
+
+  <section class="stx" id="gebaut" aria-labelledby="h-gb"><div class="wx">
+    <h2 class="big" id="h-gb">{s.needs ? <>So haben wir <i class="aw">jeden Punkt gelöst</i></> : <>Das ist <i class="aw">dabei entstanden</i></>}</h2>
+    <ol class={`stx-p ${nw % 3 === 0 ? 'is-3' : nw === 1 ? 'is-1' : ''}`}>{s.parts.map(([t, d, v, u]) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide']}><Teil v={v} /><div><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div></li>)}</ol>
+    {s.parts.some(([, , v]) => ['cockpit', 'finanz', 'pr'].includes(v[0])) && <p class="stx-x">Alle Namen und Zahlen in den gezeigten Programmen sind erfunden. Kundendaten zeigen wir nicht.</p>}
+  </div></section>
+
+  {s.growth && <section class="stx" id="google" aria-labelledby="h-gg"><div class="wx"><div class="st-z stx-g"><h2 id="h-gg">Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p>{`Im ${growth[s.growth].before.match(/^Im (\S+)/)[1]} zeigte Google ${s.client} ${growth[s.growth].before.match(/waren es ([\d.]+)/)[1]}‑mal am Tag, heute ${growth[s.growth].now}‑mal, im ${growth[s.growth].span}.`}</p></div></div></div></section>}
+
+  <section class="stx" aria-label="Ergebnis"><div class:list={['wx stx-e', !s.quote && 'is-1']}>
+    {s.quote && <figure><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}</figcaption></figure>}
+    <div><h2>Was dem Kunden gehört</h2><ul>{s.owns.map((o) => <li>{o}</li>)}</ul><p>Passende Leistungen: {s.services.map((x, k) => <>{k > 0 && (k === s.services.length - 1 ? ' und ' : ', ')}<a href={`/leistungen/${x}`}>{names[x]}</a></>)}</p></div>
+  </div></section>
 
   <section class="sx is-tight" aria-labelledby="h-m">
     <div class="wx">
-      <div class="hrow is-btn"><h2 class="h2" id="h-m">Weitere Kunden</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
+      <div class="hrow is-btn"><h2 class="h2" id="h-m">{hub ? 'Mehr vom Michaelshof Sammatz' : 'Weitere Kunden'}</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class="tk is-3">{more.map((m) => <li><StoryTile s={m} /></li>)}</ul>
     </div>
   </section>

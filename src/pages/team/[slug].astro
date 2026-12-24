@@ -1,12 +1,15 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
+import StoryTile from '../../components/StoryTile.astro';
+import { storyOf } from '../../data/stories.js';
+import { review } from '../../data/reviews.js';
 export function getStaticPaths() {
   const mods = import.meta.glob('../../../content/team/*.json', { eager: true });
   return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { p: m.default } }));
 }
 const { p } = Astro.props;
-const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: 'Mitgründer', worksFor: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, url: `https://mangostudio.ai/team/${p.slug}`, description: p.description, sameAs: p.rows.filter((r) => r[2] && r[2].startsWith('http')).map((r) => r[2]) }];
+const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: 'Mitgründer', worksFor: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, url: `https://mangostudio.ai/team/${p.slug}`, description: p.description, sameAs: [...p.rows, ...(p.slug === 'peer-juelich' ? [['', '', 'https://www.instagram.com/peerjuelich/']] : [])].filter((r) => r[2] && r[2].startsWith('http')).map((r) => r[2]) }];
 ---
 <Base title={p.title} description={p.description} schema={schema}>
   <section class="ph" aria-labelledby="h1">
@@ -17,15 +20,14 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.n
         <h1 id="h1">{p.name}</h1>
         <p class="ph-l">{p.lead}</p>
         <p class="chips">{p.focus.map((f) => <span>{f}</span>)}</p>
-        <dl class="tm-d">{p.rows.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u}>{v}</a> : v}</dd></div>)}</dl>
+        <dl class="tm-d">{p.rows.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u} target={u.startsWith('http') ? '_blank' : undefined} rel={u.startsWith('http') ? 'noopener' : undefined}>{v}</a> : v}</dd></div>)}</dl>
         <div class="ph-b"><a class="b b-ink" href="/kontakt">Gespräch buchen</a></div>
       </div>
     </div>
   </section>
-  <div class="ab"><div class="ar-body" set:html={p.bio} /></div>
-  {p.quotes && p.quotes.length > 0 && (
-    <section class="sx is-tight" aria-label="Kundenstimmen"><div class="wx">{p.quotes.map((q) => <figure class="qs" style="margin:0"><blockquote>{q[0]}</blockquote><p><b>{q[1]}</b>{q[2] ? ', ' + (Array.isArray(q[2]) ? q[2][0] : q[2]) : ''}</p></figure>)}</div></section>
-  )}
+  <section class="stx"><div class="wx tmx"><ul>{p.facts.map(([k, v]) => <li><span>{k}</span><b>{v}</b></li>)}</ul><div class="ar-body" set:html={p.bio} /></div></section>
+  <section class="sx is-tight" aria-labelledby="h-wk"><div class="wx"><h2 class="h2" id="h-wk" style="margin-bottom:32px">Daran hat {p.name.split(' ')[0]} gearbeitet</h2><ul class="tk is-4">{p.work.map((k) => <li><StoryTile s={storyOf[k]} /></li>)}</ul></div></section>
+  <section class="sx is-tight" aria-labelledby="h-sd"><div class="wx"><h2 class="h2" id="h-sd" style="margin-bottom:32px">Was Kunden sagen</h2><ul class:list={['rv2 is-t', p.said.length === 1 && 'is-1']}>{p.said.map((k) => review[k]).map((r) => <li><figure><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure></li>)}</ul></div></section>
   {p.articles.length > 0 && (
     <section class="sx is-tight" aria-labelledby="h-ar"><div class="wx"><h2 class="h2" id="h-ar" style="margin-bottom:32px">Artikel von {p.name.split(' ')[0]}</h2><div class="rel">{p.articles.slice(0, 8).map(([u, t]) => <a href={u}><div><b>{t}</b></div></a>)}</div></div></section>
   )}

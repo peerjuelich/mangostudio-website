@@ -1,0 +1,31 @@
+{
+ "slug": "ki-slop",
+ "title": "KI-Slop: einfach erklärt | Mango Studio",
+ "description": "KI-Slop sind massenhaft erzeugte Texte, Bilder und Videos aus KI, die niemand geprüft hat. So erkennen Sie ihn, und so nutzen Sie KI, ohne ihn zu produzieren.",
+ "name": "KI-Slop",
+ "def": "KI-Slop nennt man Texte, Bilder und Videos, die mit KI in großer Menge erzeugt und ungeprüft veröffentlicht werden.",
+ "updated": "25.12.2026",
+ "article": [
+  "/wissen/gute-agentur-erkennen",
+  "Woran erkenne ich eine gute SEO- und GEO-Agentur?"
+ ],
+ "related": [
+  [
+   "/glossar/llm",
+   "LLM"
+  ],
+  [
+   "/glossar/e-e-a-t",
+   "E-E-A-T"
+  ],
+  [
+   "/glossar/geo",
+   "GEO"
+  ],
+  [
+   "/glossar/ki-sichtbarkeit",
+   "KI-Sichtbarkeit"
+  ]
+ ],
+ "body": "<p>Das englische Wort „slop“ bedeutet so viel wie Matsch oder Abfall. Das US-Wörterbuch Merriam-Webster hat es zum <a href=\"https://www.cbsnews.com/news/slop-merriam-webster-2025-word-of-the-year\">Wort des Jahres 2025</a> gewählt, für minderwertige digitale Inhalte, die massenhaft mit KI entstehen.</p><p>Ob ein Inhalt Slop ist, hängt nicht am Werkzeug. Ein Text, den die KI entwirft und ein Mensch mit eigenem Wissen prüft und ergänzt, kann sehr gut sein. Slop entsteht, wenn niemand mehr hinsieht.</p><h2>Woran Sie KI-Slop erkennen</h2><ul><li>Viele Wörter, aber keine Zahl, kein Beispiel und kein Name.</li><li>Sätze, die auf jede andere Firma genauso passen würden.</li><li>Bilder mit glatten Gesichtern, falschen Händen oder unlesbarer Schrift.</li><li>Dutzende Seiten, die sich nur im Ortsnamen unterscheiden.</li></ul><h2>Warum das Kunden kostet</h2><p>Besucher merken schnell, dass ihnen niemand etwas sagen wollte, und gehen. Google zählt massenhaft erstellte Inhalte ohne Nutzen in seinen <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\">Spam-Richtlinien</a> zu den Verstößen, egal ob ein Mensch oder eine KI sie geschrieben hat.</p><h2>So nutzen Sie KI richtig</h2><p>Geben Sie der KI, was nur Sie wissen: Ihre Preise, Ihre häufigsten Kundenfragen, Fotos von Ihren Aufträgen. Lassen Sie jeden Text von jemandem lesen, der das Fach kennt, und veröffentlichen Sie lieber eine gute Seite als zwanzig beliebige.</p>"
+}

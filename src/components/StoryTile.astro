@@ -1,13 +1,13 @@
 ---
 // A client: the finished website on their own colour, or a photograph from their world. The result underneath.
-import Finanz from './Finanz.astro';
+import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; import Buch from './Buch.astro';
 const { s, h = 'h3' } = Astro.props;
 const H = h;
 ---
 <a class="stl" href={`/ergebnisse/${s.slug}`}>
   {s.work ? <div class="stl-v stl-w" style={`--bg:${s.work.bg}`}><img class="wk-d2" src={`/m/${s.work.d}.webp`} alt="" loading="lazy" />{s.work.p && <img class="wk-p2" src={`/m/${s.work.p}.webp`} alt="" loading="lazy" />}</div>
-  : s.screen ? <div class="stl-v stl-w is-f"><Finanz /></div>
+  : s.screen ? <div class={`stl-v stl-w is-f is-${s.screen}`}>{s.screen === 'pr' ? <PrBoard /> : s.screen === 'buch' ? <Buch /> : <Finanz />}</div>
   : <div class="stl-v"><img class="stl-p" src={s.photo} alt="" loading="lazy" /></div>}
-  <p class="stl-n">{s.client}, {s.glance[1][1]}</p>
+  <p class="stl-n">{s.of ? s.name : `${s.client}, ${s.glance[1][1]}`}</p>
   <H>{s.h}</H>
 </a>

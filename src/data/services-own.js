@@ -40,18 +40,13 @@ export const extra = {
   },
   'ki-software': {
     who: ['Für Ihre Aufgabe gibt es kein fertiges Werkzeug, oder es kann nur die Hälfte.', 'Ihr Team liest, vergleicht oder überträgt stundenlang Dokumente von Hand.', 'Ein Mitarbeiter weiß alles, und wenn er im Urlaub ist, steht die Arbeit still.'],
-    own: { type: 'flow', h: 'Aus unserer Arbeit: ein Buch in rund einer Stunde', p: 'Für den Michaelshof Sammatz haben wir einen Übersetzer für ganze Bücher gebaut.', rows: [
-      ['Vorher', 'Eine Übersetzung hat rund 15 Stunden Arbeit gekostet.'],
-      ['Aufgabe', 'Ganze Bücher übersetzen, ohne dass es jedes Mal Tage kostet.'],
-      ['Gebaut', 'Ein Werkzeug, in das man das Buch hineingibt und das fertig übersetzte Buch zurückbekommt.'],
-      ['Heute', 'Ein ganzes Buch ist in rund einer Stunde übersetzt.'],
-    ] },
+    own: { type: 'buch', h: 'Aus unserer Arbeit: ein Buch in rund einer Stunde', p: 'Für den Michaelshof Sammatz haben wir einen Übersetzer für ganze Bücher gebaut. So läuft er ab.', link: ['/ergebnisse/sammatz-buch-uebersetzer', 'Die ganze Geschichte'] },
     steps: [['Aufgabe verstehen', 'Sie zeigen uns die Arbeit an Beispielen aus Ihrem Alltag.'], ['Erste Version', 'Sie testen früh mit Ihren eigenen Unterlagen, bevor wir alles ausbauen.'], ['Fertig bauen', 'Wir verbinden das Werkzeug mit Ihrer Software und prüfen es auf Sicherheit.'], ['Übergeben', 'Ihr Team lernt es kennen, und alle Zugänge gehören Ihnen.']],
     read: ['individuelle-software-oder-standard', 'ki-automatisierung-kleine-unternehmen', 'firmendaten-chatgpt-sicher', 'software-verbinden'],
   },
   'crm': {
     who: ['Anfragen kommen über fünf Wege herein, und manche werden erst Tage später gesehen.', 'Sie schicken Angebote hinaus und haken selten nach, weil im Alltag die Zeit fehlt.', 'Ihr jetziges CRM kostet pro Nutzer, und die Hälfte des Teams schreibt trotzdem auf Zettel.'],
-    own: { type: 'flow', h: 'Der Weg einer Anfrage', p: 'Von der ersten Nachricht bis zum Auftrag, ohne dass jemand etwas abtippt.', rows: [
+    own: { type: 'wege', h: 'Der Weg einer Anfrage', p: 'Von der ersten Nachricht bis zum Auftrag, ohne dass jemand etwas abtippt. Wählen Sie Ihre Branche.', rows: [
       ['Eingang', 'Jemand füllt Ihr Formular aus oder schreibt per WhatsApp. Der Kontakt steht sofort im CRM.'],
       ['Zuständig', 'Die Anfrage landet bei der richtigen Person, und sie bekommt eine Nachricht aufs Handy.'],
       ['Angebot', 'Preis, Datum und Dokument liegen beim Kontakt, sodass jeder im Team Bescheid weiß.'],
@@ -81,7 +76,7 @@ export const extra = {
       ['Neuer Standort', 'Bei Google Maps erscheint eine zweite Adresse.'],
       ['Wachstum', 'Ein Betrieb schreibt plötzlich fünf Stellen gleichzeitig aus.'],
       ['Bauvorhaben', 'Eine Ausschreibung oder Genehmigung kündigt Bedarf an.'],
-      ['Schwacher Auftritt', 'Die Firma hat gute Bewertungen, aber eine Website von gestern.'],
+      ['Schwacher Auftritt', 'Die Firma hat gute Bewertungen, aber eine Website von 2018.'],
     ] },
     steps: [['Wunschkunden beschreiben', 'Sie nennen uns Kunden, von denen Sie gern mehr hätten.'], ['Probelauf', 'Das Radar sucht einmal, und Sie sagen uns, welche Treffer passen.'], ['Schärfen', 'Wir stellen die Suche nach, bis die Liste zu Ihrem Vertrieb passt.'], ['Täglich liefern', 'Neue Treffer kommen auf Ihre Seite oder direkt ins CRM.']],
     read: ['lead-radar', 'automatisch-neue-kunden-finden', 'b2b-dienstleister-anfragen-google-chatgpt', 'eigenes-crm-oder-abo'],
@@ -89,7 +84,7 @@ export const extra = {
   'sichtbarkeit-google-ki': {
     cta: 'Sorgen wir dafür, dass Ihr Name *fällt*.',
     who: ['Sie fragen ChatGPT nach einem Anbieter in Ihrer Stadt, und Ihr Name fehlt.', 'Ein Wettbewerber mit schwächerer Arbeit steht bei Google vor Ihnen.', 'Neue Kunden kommen nur über Empfehlungen, und Sie wollen nicht davon abhängen.'],
-    own: { type: 'list', h: 'Worauf Google und ChatGPT achten', p: 'An diesen Punkten arbeiten wir, in der Reihenfolge, die bei Ihnen am meisten bewegt.', rows: [
+    own: { type: 'list', h: 'Worauf Google und ChatGPT achten', link: ['/wissen/bei-chatgpt-gefunden-werden', 'Ausführlich erklärt in unserem Artikel'], p: 'An diesen Punkten arbeiten wir, in der Reihenfolge, die bei Ihnen am meisten bewegt.', rows: [
       ['Eine Seite pro Frage', 'Jede Leistung und jeder Ort bekommt eine eigene Seite mit einer klaren Antwort.'],
       ['Überall dieselben Angaben', 'Name, Adresse und Leistungen stimmen auf der Website, bei Google und in Verzeichnissen überein.'],
       ['Bewertungen', 'Regelmäßig neue Stimmen von Kunden, auf die Sie antworten.'],

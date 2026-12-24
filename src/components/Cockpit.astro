@@ -1,0 +1,16 @@
+---
+// The cockpit of the Berlin agency, redrawn for an invented one. Names, streets and figures are made up.
+const nav = [['Heute', 'M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z'], ['Anfragen', 'M4 6h16v12H4zM4 7l8 6 8-6', 4], ['Sichtbarkeit', 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM16 16l5 5'], ['Bewertungen', 'M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z'], ['Artikel', 'M6 3h9l4 4v14H6zM9 12h7M9 16h5']];
+const an = [['Verkauf', 'Frau Winter', 'Wohnung in Pankow, 3 Zimmer', 'vor 8 Min.', '#1D7A72'], ['Bewertung', 'Herr Osei', 'Haus in Falkensee, Baujahr 1994', 'vor 40 Min.', '#7B4FA6'], ['Finanzierung', 'Familie Brandt', 'Rückruf morgen ab 9 Uhr', 'gestern', '#A8380B']];
+const su = [['wohnung verkaufen pankow', 3, 82], ['makler falkensee', 2, 90], ['immobilie bewerten teltow', 5, 64], ['haus verkaufen oranienburg', 6, 56]];
+---
+<div class="fz cpt" role="img" aria-label="Cockpit für ein Maklerbüro mit neuen Anfragen, Plätzen bei Google und Bewertungen, hier mit erfundenen Daten"><div class="fz-i" aria-hidden="true">
+  <div class="fz-n"><p class="fz-f"><i>L</i><b>Linden & Söhne</b></p><ul>{nav.map(([n, p, z], i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg>{n}{z && <u>{z}</u>}</li>)}</ul><p class="fz-w"><i>M</i><span><b>Marie</b>Verkauf</span></p></div>
+  <div class="fz-m"><div class="fz-t"><p>Guten Morgen, Marie</p><span class="fk-q"><svg viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" /></svg>Zuerst Frau Winter anrufen, sie will bis März verkaufen</span></div>
+    <div class="fz-g">
+      <div class="fz-p cp-a"><p class="fz-h"><b>Neue Anfragen</b><span>4 seit gestern</span></p><ul>{an.map(([a, n, t, z, c]) => <li><i style={`background-color:${c}`}>{n.split(' ')[1][0]}</i><span><b>{n}<em>{a}</em></b>{t}</span><u>{z}</u></li>)}</ul></div>
+      <div class="fz-p cp-b"><p class="fz-h"><b>Bewertungen</b></p><p class="cp-s"><b>4,9</b><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg></p><p class="cp-q">„Von der Bewertung bis zum Notar immer dieselbe Ansprechpartnerin.“</p><p class="fz-x"><u class="is-b">Antwort ansehen</u></p></div>
+      <div class="fz-p cp-c"><p class="fz-h"><b>Ihre Plätze bei Google</b><span>diese Woche</span></p><ul>{su.map(([t, p, w]) => <li><span>{t}</span><i><u style={`width:${w}%`}></u></i><b>Platz {p}</b></li>)}</ul></div>
+      <div class="fz-p cp-d"><p class="fz-h"><b>Artikel der Woche</b></p><p class="cp-q">Wer zahlt die Maklerprovision?</p><p class="fz-x"><u class="is-b">Freigeben</u><u>Lesen</u></p></div>
+    </div></div>
+</div></div>

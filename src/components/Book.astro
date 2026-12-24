@@ -7,11 +7,11 @@ const { bare = false } = Astro.props;
   <div class="bkf-a">
     <fieldset><legend>Welcher Tag passt Ihnen?</legend><div class="bkf-d"></div></fieldset>
     <fieldset><legend>Und welche Uhrzeit?</legend><div class="bkf-z">{[9, 10, 11, 12, 13, 14, 15, 16].map((h) => <label class="o"><input type="radio" name="Zeit" required value={`${h}:00 Uhr`} /><span><b>{h}:00</b></span></label>)}</div></fieldset>
-    <div class="bkf-i"><label>Name<input name="Name" autocomplete="name" required maxlength="80" /></label><label>Firma oder Website<input name="Firma" autocomplete="organization" required maxlength="160" /></label><label>Telefon oder E-Mail<input name="Telefon" type="text" required maxlength="120" /></label></div>
+    <div class="bkf-i"><label>Name<input name="Name" autocomplete="name" required maxlength="80" /></label><label>Ihre Website<input name="Website" autocomplete="url" inputmode="url" maxlength="160" placeholder="ihre-firma.de" /></label><label>WhatsApp oder E-Mail<input name="Telefon" type="text" required maxlength="120" /></label></div>
     <input name="Faxnummer" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
     <p class="bkf-e" role="alert" hidden>Das hat nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie uns per WhatsApp.</p>
-    <p class="bkf-g"><button class="b b-ember b-lg" type="submit">Termin anfragen</button><a href="https://wa.me/4915783923929">Lieber per WhatsApp</a></p>
+    <p class="bkf-g"><button class="b b-ember b-lg" type="submit">Termin anfragen</button><a href="https://wa.me/4915783923929" target="_blank" rel="noopener">Lieber per WhatsApp</a></p>
     <p class="bkf-l">Peer bestätigt Ihnen den Termin innerhalb von 24 Stunden. Hinweise zum <a href="/datenschutz">Datenschutz</a></p>
   </div>
-  <div class="bkf-k" tabindex="-1" role="status" hidden><h3>Ihre Anfrage ist angekommen</h3><p>Ihr Wunsch: <span data-w></span>. Peer meldet sich innerhalb von 24 Stunden und bestätigt Ihnen den Termin.</p></div>
+  <div class="bkf-k" tabindex="-1" role="status" hidden><p class="bkf-s"><i></i><span data-s0>Wird gesendet</span><span data-s1 hidden>Ist bei Peer angekommen</span></p><h3>Danke, Peer meldet sich bei Ihnen</h3><p>Ihr Wunsch: <span data-w></span>. Die Bestätigung kommt innerhalb von 24 Stunden per WhatsApp oder E-Mail.</p></div>
 </form>

@@ -1,0 +1,21 @@
+---
+// The way of one enquiry, shown for every trade: the visitor picks the own one, picture and steps change with it.
+import WegBild from './WegBild.astro';
+import { wege } from '../data/weg.js';
+import { wegeMehr } from '../data/weg-mehr.js';
+const { rows } = Astro.props;
+const em = (t) => t.replace(/\*(.+?)\*/, '<i class="aw">$1</i>');
+// [key, tab, enquiry, order: what the five steps are called in this trade]
+const T = [['makler', 'Immobilien', 'Anfrage', 'Besichtigung', 'Vermarktung', 'Notartermin'], ['handwerk', 'Handwerk', 'Anfrage', 'Ortstermin', 'Angebot', 'Auftrag'], ['praxis', 'Praxis', 'Anruf', 'Termin', 'Behandlung', 'Kontrolle'], ['gastro', 'Gastronomie', 'Anfrage', 'Reservierung', 'Besuch', 'Bewertung'], ['kanzlei', 'Kanzlei', 'Anruf', 'Erstgespräch', 'Unterlagen', 'Mandat'], ['logistik', 'Logistik', 'Anfrage', 'Angebot', 'Fahrt', 'Rechnung'], ['shop', 'Online-Shop', 'Bestellung', 'Versand', 'Bewertung', 'Nachkauf'], ['studio', 'Studio', 'Anfrage', 'Probestunde', 'Angebot', 'Mitglied'], ['versicherung', 'Versicherung', 'Anfrage', 'Beratung', 'Angebot', 'Vertrag'], ['band', 'Bands', 'Anfrage', 'Angebot', 'Vertrag', 'Auftritt']];
+const all = [...wege, ...wegeMehr], list = T.map(([k, n, ...st]) => { const w = all.find((x) => x.k === k), i = w.pic ? w.pic.indexOf(2) : 2; return { k, n, st, w, t: w.t[i] }; });
+---
+<div class="wgs" data-wgs>
+  <div class="wgs-n" role="tablist" aria-label="Branche">{list.map((x, i) => <button type="button" role="tab" id={`wt-${x.k}`} aria-controls={`wp-${x.k}`} aria-selected={i ? 'false' : 'true'} tabindex={i ? -1 : undefined}>{x.n}</button>)}</div>
+  {list.map((x, i) => <div role="tabpanel" id={`wp-${x.k}`} aria-labelledby={`wt-${x.k}`} hidden={i > 0}>
+    <div class="wg-c is-one c2 is-in" data-wc><div class="wg-t"><ol class="wgs-s">{x.st.map((t) => <li>{t}</li>)}</ol><h3 set:html={em(x.t[1])} /><p>{x.t[2]}</p></div><div class="wg-v" aria-hidden="true"><WegBild w={x.w} s={2} /></div></div>
+  </div>)}
+  <ol class="sv-f">{rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>
+</div>
+<script is:inline>
+  document.querySelectorAll('[data-wgs]').forEach(function (r) { var t = [].slice.call(r.querySelectorAll('[role=tab]')), p = [].slice.call(r.querySelectorAll('[role=tabpanel]')); var go = function (n) { t.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; p[i].hidden = i !== n; }); }; t.forEach(function (b, i) { b.addEventListener('click', function () { go(i); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + t.length) % t.length; go(n); t[n].focus(); } }); }); r.addEventListener('pointerenter', function () { r.querySelectorAll('[hidden] img').forEach(function (m) { m.loading = 'eager'; new Image().src = m.src; }); }, { once: true }); });
+</script>

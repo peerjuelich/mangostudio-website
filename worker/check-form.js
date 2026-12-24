@@ -16,7 +16,7 @@ const clean = (v, max = 300) => String(v == null ? '' : v).replace(/[\u0000-\u00
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const origin = request.headers.get('Origin') || '';
     const allowed = (env.ALLOWED_ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean);
     const cors = {
@@ -82,9 +82,10 @@ export default {
       }).then((r) => r.ok).catch(() => false)));
 
     // 2. Mango Loop, in the flat shape of the Loop form ai-visibility.
+    // The visitor does not wait for it: once Telegram has the message, Loop is saved in the background.
     let loop = false;
     if (env.LOOP_URL) {
-      loop = await fetch(env.LOOP_URL, {
+      const save = fetch(env.LOOP_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', [env.LOOP_AUTH_NAME]: env.LOOP_AUTH_VALUE },
         body: JSON.stringify({
@@ -95,6 +96,7 @@ export default {
           page_url: lead.page || 'https://mangostudio.ai/kostenloser-check',
         }),
       }).then((r) => r.ok).catch(() => false);
+      if (telegram.some(Boolean) && ctx) { ctx.waitUntil(save); loop = 'saving'; } else loop = await save;
     }
 
     // The visitor sees success if the lead reached at least one place. Nothing reached: say so.

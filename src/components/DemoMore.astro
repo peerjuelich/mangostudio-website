@@ -1,6 +1,7 @@
 ---
 // The newer demos. Behaviour: public/js/demo-more.js. Content: src/data/demos-more.js.
 import { jobs, firms, band, scenes, guests } from '../data/demos-more.js';
+import Phone from './Phone.astro';
 const { k } = Astro.props;
 const first = ['Jana', 'Tobias', 'Merve', 'Lukas', 'Sophie', 'Emre', 'Klara', 'Jonas', 'Alina', 'Felix', 'Miriam', 'David', 'Nora', 'Philipp', 'Lea', 'Tarek', 'Paula', 'Simon', 'Ella', 'Marco', 'Greta', 'Nils', 'Aylin', 'Hannes'];
 const R = (s) => () => { s = Math.imul(s ^ s >>> 15, s | 1); s ^= s + Math.imul(s ^ s >>> 7, s | 61); return ((s ^ s >>> 14) >>> 0) / 4294967296; };
@@ -18,7 +19,7 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     <p class="ag-h">Ändern Sie eine Zahl, und das Angebot rechnet neu.</p>
   </div>
   <div class="ag-r">
-    <div class="ag-v" role="group" aria-label="Ausführung">{['Basis', 'Komfort', 'Premium'].map((x, i) => <button type="button" class:list={[i === 1 && 'is-on']} aria-pressed={i === 1 ? 'true' : 'false'}><span>{x}</span><b data-sum></b></button>)}</div>
+    <p class="ag-w"><span>Angebot liegt bereit</span><span>Mit Ihren Preisen gerechnet</span></p>
     <div class="ag-p"><div class="ag-ph"><b data-firm>Ihr Unternehmen</b><span>Angebot <i data-o="d"></i></span></div><p class="ag-t" data-o="t"></p><div class="ag-g" data-o="p"></div>
       <div class="ag-s"><dl><div><dt>Netto</dt><dd data-o="ne"></dd></div><div><dt data-o="mt">19 % MwSt.</dt><dd data-o="mw"></dd></div><div><dt>Gesamt</dt><dd data-o="su"></dd></div></dl><div class="ag-u"><canvas width="560" height="190" aria-label="Unterschriftsfeld"></canvas><span data-o="u">Hier unterschreibt Ihr Kunde</span></div></div>
     </div>
@@ -42,10 +43,11 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
   <div class="dsk-h"><b>Stammkunden</b><span data-o="z"></span><div class="skd-n" role="group" aria-label="Beispiel wählen">{guests.map((g, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} class:list={[i === 0 && 'is-on']}>{g.l}</button>)}</div></div>
   <div class="skd-l"><table class="dsk-t"><thead><tr><th>Name</th><th>Besuche im Monat</th><th>Zuletzt da</th><th>Status</th></tr></thead><tbody>{guests[0].p.map(() => <tr tabindex="0"><td></td><td></td><td></td><td><i data-s></i></td></tr>)}</tbody></table>
     <div class="skd-a"><p><b data-o="n"></b><span data-o="i"></span></p><button class="b b-ember" type="button" data-send>Einladung schicken</button></div></div>
-  <div class="skd-r glw"><div class="skd-p" data-o="k"><p class="skd-t">8:42</p>
-    <div class="skd-m" data-o="m" hidden><b data-firm data-o="f1">Bäckerei Hansen</b><span data-o="v"></span></div>
-    <div class="skd-k"><p><b data-firm data-o="f2">Bäckerei Hansen</b><span>Stammkarte</span></p><p class="skd-w"><b data-o="c"></b><span data-o="q"></span></p><div class="skd-b"><i data-o="b"></i></div><svg viewBox="0 0 120 26" preserveAspectRatio="none" aria-hidden="true">{Array.from({ length: 34 }, (_, i) => <rect x={i * 3.55} y="0" width={[1, 2, 1, 1.6, 2.4][(i * 7) % 5]} height="26" />)}</svg></div>
-    <p class="skd-x">Neben der Bankkarte, ohne App</p></div></div>
+  <div class="skd-r glw"><Phone c="is-lk" dark t="8:42"><div class="lk" data-o="k">
+    <p class="lk-d">Samstag, 16. Januar</p><p class="lk-t">8:42</p>
+    <div class="lk-m" data-o="m" hidden><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM3 11h18M7 15h4" /></svg></i><p><b data-firm data-o="f1">Bäckerei Hansen</b><em>jetzt</em><span data-o="v"></span></p></div>
+    <div class="lk-c"><p class="lk-n"><b data-firm data-o="f2">Bäckerei Hansen</b><span>Stammkarte</span></p><p class="lk-w"><b data-o="c"></b><span data-o="q"></span></p><div class="lk-p" data-o="b">{Array.from({ length: 10 }, () => <i></i>)}</div><svg class="lk-q" viewBox="0 0 21 21" aria-hidden="true">{Array.from({ length: 21 * 21 }, (_, i) => { const x = i % 21, y = (i / 21) | 0, eye = (a, b) => x >= a && x < a + 7 && y >= b && y < b + 7, ring = (a, b) => { const p = x - a, q = y - b; return p === 0 || q === 0 || p === 6 || q === 6 || (p > 1 && p < 5 && q > 1 && q < 5); }; const on = eye(0, 0) ? ring(0, 0) : eye(14, 0) ? ring(14, 0) : eye(0, 14) ? ring(0, 14) : x === 7 && y < 8 || y === 7 && x < 8 || x === 13 && y < 8 || y === 7 && x > 12 || x === 7 && y > 12 || y === 13 && x < 8 ? false : ((x * 7 + y * 13 + x * y * 3) % 5) < 2; return on && <rect x={x} y={y} width="1.03" height="1.03" />; })}</svg></div>
+  </div></Phone><p class="skd-x">Liegt neben der Bankkarte, in Apple Wallet und in Google Wallet. Ihre Kunden brauchen keine App.</p></div>
 </div>}
 
 {k === 'studio' && <div class="dm-s dsk dsk-m">
@@ -57,7 +59,12 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
 </div>}
 
 {k === 'shop' && <div class="dm-s sh" data-sc={JSON.stringify(scenes)}>
-  <div class="sh-v" data-f="shop">{scenes.map(([f, n], i) => <img src={i ? undefined : `/m/demo-vase-${f}.webp`} data-src={i ? `/m/demo-vase-${f}.webp` : undefined} alt={i ? `Vase, Szene ${n}` : 'Einfaches Handyfoto einer Vase'} class={i === 0 ? 'is-on' : undefined} width="1344" height="896" loading="lazy" />)}<i class="sh-b" aria-hidden="true"></i><div class="sh-x"><b data-o="h"></b><span data-o="p"></span><em><i data-firm>Ihr Shop</i></em></div></div>
+  <div class="sh-v is-raw" data-f="shop">
+    <div class="sh-f is-raw"><span class="sh-i"><img src="/m/demo-vase-foto.webp" alt="Einfaches Handyfoto einer Vase" width="1344" height="896" loading="lazy" /></span><p>So kam das Foto vom Handy</p></div>
+    <div class="sh-f is-shop"><p class="win-b"><i></i><i></i><i></i><span>ihr-shop.de/vasen</span></p><div class="sh-g"><span class="sh-i"><img alt="" /><img alt="" /></span><div class="sh-p"><p class="sh-k">Vasen</p><h4 data-h></h4><p class="sh-e">68 €</p><p data-p></p><u>In den Warenkorb</u><p class="sh-l">In drei Tagen bei Ihnen</p></div></div></div>
+    <div class="sh-f is-story"><Phone c="is-st" dark t="9:41"><span class="sh-i"><img alt="" /><img alt="" /></span><div class="st-o"><p class="st-b"><i></i><i></i><i></i></p><p class="st-w"><i data-l>I</i><b data-firm>Ihr Shop</b><span>2 Std.</span><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg></p><p class="st-h" data-h></p><p class="st-c"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1" /></svg>Zur Vase</p></div><p class="st-s"><span>Nachricht senden</span><svg viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.500A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.500C20 15 12 20 12 20z" /></svg><svg viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z" /></svg></p></Phone></div>
+    <div class="sh-f is-ad"><div class="pst"><p class="pst-h"><i data-l>I</i><span><b data-firm>Ihr Shop</b>Anzeige</span></p><p class="pst-t" data-p></p><span class="sh-i"><img alt="" /><img alt="" /></span><p class="pst-b"><span><em>ihr-shop.de</em><b data-h></b></span><u>Mehr dazu</u></p></div></div>
+  </div>
   <div class="dm-c sh-c"><p class="dm-k">Ein Foto, jede Szene</p><div class="sh-t">{scenes.map(([f, n], i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}><img src={`/m/demo-vase-${f}-s.webp`} alt="" width="150" height="100" loading="lazy" />{n}</button>)}</div>
     <div class="dm-sg is-in" role="group" aria-label="Format">{[['shop', 'Shop'], ['story', 'Story'], ['ad', 'Anzeige']].map(([f, n], i) => <button type="button" data-fm={f} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
     <dl><div><dt>Text für die Produktseite</dt><dd data-o="d"></dd></div><div><dt>Wonach Kunden suchen</dt><dd data-o="s"></dd></div></dl></div>

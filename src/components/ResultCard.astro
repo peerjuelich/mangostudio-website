@@ -1,15 +1,15 @@
 ---
 // One result card for the whole site: colour panel with a small product card, logo plate, what we built, chips, gain.
 import { chipUrl } from '../data/cases.js';
-import Finanz from './Finanz.astro';
+import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; import Buch from './Buch.astro';
 import { storyOf } from '../data/stories.js';
 const { c, link = true } = Astro.props;
-const w = storyOf[c.slug]?.work;
+const w = storyOf[c.slug]?.work, z = storyOf[c.slug]?.screen;
 const Tag = link && c.href ? 'a' : 'div';
 ---
 <Tag class:list={['rk', c.own && 'is-own']} href={link && c.href ? c.href : undefined} data-tags={(c.tags || []).join('|')}>
   {w ? <div class="rk-v is-work" style={`--bg:${w.bg}`} aria-hidden="true"><img src={`/m/${w.d}.webp`} alt="" loading="lazy" /></div>
-  : c.slug === 'michaelshof-sammatz' ? <div class="rk-v is-work is-fz" aria-hidden="true"><Finanz /></div>
+  : z ? <div class={`rk-v is-work is-fz is-${z}`} aria-hidden="true">{z === 'pr' ? <PrBoard /> : z === 'buch' ? <Buch /> : <Finanz />}</div>
   : <div class:list={['rk-v', 'is-' + c.panel, c.photo && 'has-ph']} style={c.photo ? `background-image:linear-gradient(180deg,rgba(18,18,18,.05),rgba(18,18,18,.3)),url(${c.photo})` : undefined} aria-hidden="true"><span class:list={['rk-logo', c.sq && 'is-sq']}>{c.logo ? <img src={c.logo} alt="" loading="lazy" /> : <b>{c.word}</b>}</span></div>}
   <div class="rk-t">
     <p class="rk-m">{c.client}, {c.country}</p>

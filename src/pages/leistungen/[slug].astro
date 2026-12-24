@@ -23,6 +23,8 @@ import { serviceGroups } from '../../data/nav.js';
 
 import { landingBy } from '../../data/landing.js';
 import { extra } from '../../data/services-own.js';
+import Buch from '../../components/Buch.astro';
+import Wege from '../../components/Wege.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { demoPageBy } from '../../data/demo-pages.js';
 import { getArticles } from '../../lib/articles.js';
@@ -62,7 +64,7 @@ const demos = ({ 'lead-radare': ['radar', 'gewerbe', 'dach'], 'ki-rezeption': ['
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
 const deeper = ({ 'sichtbarkeit-google-ki': ['geo-agentur', 'seo-agentur-kleine-unternehmen', 'ki-sichtbarkeit-immobilienmakler', 'geo-agentur-schweiz', 'lokale-seo', 'seo-immobilienmakler', 'seo-onlineshop'], websites: ['website-immobilienmakler', 'website-onoffice', 'website-handwerker', 'shopify-agentur', 'webdesign-lueneburg', 'webdesign-hamburg', 'webdesign-berlin', 'webdesign-bielefeld', 'webdesign-wien'], 'google-ads': ['google-ads-immobilienmakler', 'zahnarzt-marketing', 'kanzleimarketing', 'restaurant-marketing', 'hotelmarketing'], 'ki-rezeption': ['ki-telefonassistent-arztpraxis', 'ki-telefonassistent-handwerk'], 'ki-beratung': ['ki-schulung', 'ki-agentur-kleine-unternehmen'], 'backoffice-automatisierung': ['ki-agentur-kleine-unternehmen'], 'ki-software': ['ki-agentur-kleine-unternehmen', 'website-onoffice'], 'lead-radare': ['b2b-leadgenerierung'], crm: ['b2b-leadgenerierung'], 'ki-sicherheit': ['ki-schulung'] }[s.slug] || []).map((k) => landingBy[k]);
-const pic = { 'ki-rezeption': ['makler', 1], crm: ['makler', 2], 'backoffice-automatisierung': ['handwerk', 3], websites: ['handwerk', 0] }[s.slug];
+const pic = { 'ki-rezeption': ['makler', 1], 'backoffice-automatisierung': ['handwerk', 3], websites: ['handwerk', 0] }[s.slug];
 const prices = { 'sichtbarkeit-google-ki': [990, 1900], websites: [1900, 3500], 'google-ads': [490], 'ki-rezeption': [1490], 'backoffice-automatisierung': [1900], 'ki-software': [1900], crm: [1900] }[s.slug];
 const url = `https://mangostudio.ai/leistungen/${s.slug}`;
 const schema = [
@@ -83,7 +85,7 @@ const schema = [
         <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
       </div>
     </div>
-    {show && <div class="wx px-solo"><Demo k={show[0]} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demoPageBy[show[0]].s}`, `${demoPageBy[show[0]].n}: Ablauf und Preis`]} /></div>}
+    {show && <div class="wx px-solo">{s.slug === 'crm' && <div class="sv-i"><h2>Ein CRM, das morgens schon weiß, wen Sie anrufen</h2><p>Links stehen Firmen, die gerade neu gegründet haben oder bald eröffnen. Gefunden hat sie unser Gewerbe-Radar, den wir auf Wunsch an Ihr CRM anschließen. Rechts sehen Sie, was der Betrieb jetzt braucht, und halten fest, was der Anruf ergeben hat. Klicken Sie sich durch.</p></div>}<Demo k={show[0]} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demoPageBy[show[0]].s}`, s.slug === 'crm' ? 'Mehr über den Gewerbe-Radar' : `${demoPageBy[show[0]].n}: Ablauf und Preis`]} /></div>}
     {s.slug === 'lead-radare' && <Radar title="Welche Häuser brauchen Sie als Nächstes?" text="So sieht ein Radar für Handwerker aus. Wählen Sie ein Gewerk und tippen Sie auf ein leuchtendes Haus." link />}
     {s.slug === 'ki-software' && <div class="fr"><div class="fnz-s"><Finanz /><p>Ein Finanz-Dashboard wie dieses haben wir für den Michaelshof Sammatz gebaut. <a href="/ergebnisse/michaelshof-sammatz">Zur Geschichte</a></p></div></div>}
     {s.slug === 'websites' && <div class="wbs">{[['fischer-geserich', true], ['juan-valdez-nz'], ['', false, 'Daniel Schütz', 'Samtgemeinde Elbtalaue', '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', '#2F6B4F']].map(([k, light, n, o, m, bg]) => { const q = stories.find((x) => x.slug === k); return <a href={q ? `/ergebnisse/${k}` : '/ergebnisse'} class="is-light" style="--bg:#F5F3EF"><span><b>{q ? q.client : n}</b><i>{q ? q.glance[1][1] : o}</i></span><img src={`/m/${q ? q.work.d : m}.webp`} alt={`Website von ${q ? q.client : n}`} /></a>; })}</div>}
@@ -105,15 +107,18 @@ const schema = [
       <div class="wx">
         {pic ? <div class={'wg-c is-one c' + pic[1]} data-wc><div class="wg-t"><h2 id="h-ow">{o.h}</h2><p>{o.p}</p>{s.slug === 'ki-rezeption' && <Anhoeren />}</div><div class="wg-v" aria-hidden="true"><WegBild w={wege.find((w) => w.k === pic[0])} s={pic[1]} /></div></div>
           : <><h2 class="h2" id="h-ow">{o.h}</h2>{o.p && <p class="sv-p">{o.p}</p>}</>}
+        {o.type === 'buch' && <Buch />}
+        {o.type === 'wege' && <Wege rows={o.rows} />}
         {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
         {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t]) => <li><h3>{k}</h3><p>{t}</p></li>)}</ul>}
         {o.type === 'table' && <div class="sv-t"><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{a}</td><td data-l={o.b}>{b}</td></tr>)}</tbody></table></div>}
+        {o.link && <p class="sv-u"><a class="b b-line" href={o.link[0]}>{o.link[1]}</a></p>}
       </div>
     </section>
 
     <section class="sx sv-b" aria-labelledby="h-bu">
       <div class="wx">
-        <h2 class="h2" id="h-bu">{s.slug === 'ki-beratung' ? 'Was Sie bekommen' : 'Was wir für Sie bauen'}</h2>
+        <h2 class="h2" id="h-bu">{{ 'ki-beratung': 'Was Sie bekommen', 'ki-sicherheit': 'Was wir für Sie machen' }[s.slug] || 'Was wir für Sie bauen'}</h2>
         <Build items={s.build} photo={beside} />
         {deeper.length > 0 && <div class="lnd-m"><h3>Für Ihre Branche oder Ihren Ort</h3><ul>{deeper.map((l) => <li><a href={'/' + l.s}>{l.city ? 'Webdesign ' + l.city : l.c}</a></li>)}</ul></div>}
       </div>
@@ -121,7 +126,7 @@ const schema = [
   </div>
 
   {demos.length > 0 && <section class="sx is-tight" aria-labelledby="h-dm"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-dm">Zum Ausprobieren</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
-    <ul class="dms">{demos.map((q) => <li><a href={`/demos/${q.s}`}><img src={`/m/shot-${q.k}.webp`} alt={`Demo ${q.n}`} width="1200" height="750" loading="lazy" /><span>{q.c}</span><b>{q.t.split(':')[0]}</b></a></li>)}</ul></div></section>}
+    <ul class="dms">{demos.map((q) => <li><a href={`/demos/${q.s}`}><img src={`/m/shot-${q.k}.webp`} alt={`Demo ${q.n}`} width="1200" height="750" loading="lazy" /><span>{q.c}</span><b>{q.t.split(':')[0]}</b><p>{q.l.split('. ')[0].replace(/\.?$/, '.')}</p></a></li>)}</ul></div></section>}
   {calc && <Calc kind={calc} />}
   <Ask topic={ask} />
 

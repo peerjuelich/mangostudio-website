@@ -5,7 +5,7 @@
     "title": "KI, Software und Marketing für Online-Shops und Marken",
     "description": "Mango Studio baut KI-Kundenservice, Abo-Systeme, Dashboards und Marketing für Online-Shops und Marken, damit mehr Bestellungen im eigenen Shop ankommen.",
     "h1": "KI und Marketing für Online-Shops, die mehr selbst verkaufen wollen",
-    "lead": "Wir bauen die Software, die Abläufe und das Marketing, mit denen Ihr Shop wächst, ohne dass Ihr Team mehr arbeiten muss.",
+    "lead": "Wir richten Shopify mit Ihnen ein oder bauen Ihren Shop aus, nehmen Ihrem Team die Handarbeit ab und sorgen dafür, dass Kunden bei Ihnen selbst bestellen.",
     "hero_cards": [
       {
         "t": "Bestellungen heute",
@@ -105,33 +105,33 @@
     "software": [
       [
         "Shopify, WooCommerce, Shopware",
-        "Shop und Kasse",
-        "Wir bauen direkt in Ihrem Shop",
-        "verbinden"
+        "Ihr Shop bleibt, wo er ist",
+        "Wir helfen beim Einrichten und bauen in Ihrem Shopify oder Shopware aus, was fehlt: Abo, Pakete, bessere Produktseiten.",
+        "Mehr Bestellungen im selben Shop, ohne teuren Neubau."
       ],
       [
         "JTL, plentymarkets, Xentral",
-        "Warenwirtschaft",
-        "Produktdaten an einer Stelle pflegen",
-        "verbinden"
+        "Ein Ort für alle Produktdaten",
+        "Preis, Bestand und Text werden in der Warenwirtschaft gepflegt und laufen von dort in Shop, Google und Marktplatz.",
+        "Niemand trägt einen Preis dreimal ein, und kein Kunde bestellt etwas, das ausverkauft ist."
       ],
       [
         "Helpdesk-Abos",
-        "Kundenanfragen",
-        "Eigener KI-Kundenservice statt Kosten pro Ticket",
-        "ersetzen"
+        "Ein eigener KI-Kundenservice",
+        "Er kennt Lieferstatus, Rückgabe und Ihre Produkte und antwortet im Shop und per WhatsApp.",
+        "Ihr Team liest nur noch die Fälle, die einen Menschen brauchen, und Sie zahlen nicht mehr pro Ticket."
       ],
       [
         "Newsletter-Tools",
-        "E-Mails und Abos",
-        "Abläufe, die von selbst laufen",
-        "verbinden"
+        "E-Mails, die zum Kauf passen",
+        "Wer Kaffee für vier Wochen gekauft hat, bekommt nach drei Wochen die Erinnerung mit fertigem Warenkorb.",
+        "Kunden kaufen wieder, ohne dass jemand einen Newsletter schreiben muss."
       ],
       [
         "Google Merchant Center",
-        "Google Shopping",
-        "Vollständige Produktdaten",
-        "verbinden"
+        "Alle Produkte vollständig bei Google",
+        "Wir ergänzen fehlende Angaben wie Größe, Material und Lieferzeit und beheben abgelehnte Artikel.",
+        "Ihre Produkte erscheinen in Google Shopping, auch in den kostenlosen Einträgen."
       ]
     ],
     "work": [
@@ -140,8 +140,8 @@
         "built": "Neuer Online-Shop und Kaffee-Abo in Neuseeland"
       },
       {
-        "case": "michaelshof-sammatz",
-        "built": "Online-Shop und Kassensystem für den Markt des Hofs",
+        "case": "sammatz-pavone-shop",
+        "built": "Notfall-Shop auf Shopify für den Laden Pavone",
         "nogain": true
       },
       {
@@ -249,7 +249,7 @@
     ],
     "heard_label": "Maklern",
     "heard": [
-      "Auf den Portalen steht oben, wer am meisten zahlt.",
+      "Bei ImmoScout24 und Immowelt steht oben, wer für den Platz bezahlt.",
       "Käufer finden wir. Eigentümer sind das Problem.",
       "Unsere Website zeigt Objekte, aber nichts über uns.",
       "Abends ruft ein Eigentümer an, und am nächsten Morgen hat er schon einen anderen Makler.",
@@ -298,33 +298,33 @@
     "software": [
       [
         "onOffice, FLOWFACT, Propstack",
-        "Kontakte, Objekte, Exposés",
-        "Anfragen landen direkt als Kontakt",
-        "verbinden"
+        "Jede Anfrage steht als Kontakt im CRM",
+        "Website, Telefon und E-Mail schreiben in Ihre Maklersoftware: Name, Wunsch und Objekt, mit einer Aufgabe für die richtige Person.",
+        "Niemand tippt etwas ab, und Sie rufen zurück, solange der Eigentümer noch am Handy sitzt."
       ],
       [
         "Justimmo, CASAONE",
-        "Maklersoftware in Österreich und der Schweiz",
-        "Gleiche Anbindung für Büros in Österreich und der Schweiz",
-        "verbinden"
+        "Dasselbe für Büros in Österreich und der Schweiz",
+        "Anfragen landen als Kontakt in Ihrer Software, und neue Objekte erscheinen von selbst auf Ihrer Website.",
+        "Ein Objekt einmal anlegen, überall aktuell."
       ],
       [
         "ImmoScout24, Immowelt",
-        "Portale",
-        "Eigener Weg zu Eigentümern daneben",
-        "verbinden"
+        "Ein eigener Weg zu Eigentümern",
+        "Die Portale bringen weiter Käufer. Daneben bauen wir Seiten für Ihre Stadtteile und eine Wertermittlung, die Eigentümer direkt zu Ihnen führt.",
+        "Sie bekommen Verkaufsaufträge, für die Sie keinem Portal etwas zahlen."
       ],
       [
         "Telefon und Anrufbeantworter",
-        "Erreichbarkeit",
-        "KI-Rezeption rund um die Uhr",
-        "ersetzen"
+        "Eine KI-Rezeption, die abends abnimmt",
+        "Sie meldet sich mit Ihrem Büronamen, fragt nach Adresse und Anliegen und trägt einen Termin in Ihren Kalender ein.",
+        "Morgens liegen Termine auf dem Tisch statt Nachrichten auf dem Band."
       ],
       [
         "Google-Unternehmensprofil",
-        "Bewertungen und Suche",
-        "Vollständig und aktuell",
-        "verbinden"
+        "Nach jedem Notartermin eine Bewertung",
+        "Das Programm bittet zufriedene Verkäufer am richtigen Tag um eine Bewertung und legt Ihnen eine Antwort bereit.",
+        "Ihr Büro sammelt Monat für Monat Stimmen, auf die Google und ChatGPT achten."
       ]
     ],
     "work": [
@@ -483,33 +483,33 @@
     "software": [
       [
         "Doctolib",
-        "Online-Terminbuchung",
-        "Buchung auf Ihrer Website und bei Google",
-        "verbinden"
+        "Mehr Patienten bis zum Buchungsknopf",
+        "Ihre Termine bleiben bei Doctolib. Wir bauen davor eine Seite für jede Behandlung, die bei Google gefunden wird und mit einem Klick in Ihren Kalender führt.",
+        "Die Termine füllen sich mit den Behandlungen, die Sie anbieten wollen."
       ],
       [
         "Praxisverwaltungssystem",
-        "Patientenakte und Abrechnung",
-        "Wir bauen außen herum, Ihre Akte bleibt, wo sie ist",
-        "verbinden"
+        "Ein Posteingang neben Ihrer Patientenakte",
+        "Rezept, Überweisung, Formular und Rückruf kommen fertig ausgefüllt an einem Ort an. Ihre Akte fassen wir nicht an.",
+        "Am Empfang wird geprüft und freigegeben, das Abschreiben vom Telefon fällt weg."
       ],
       [
         "jameda",
-        "Bewertungen und Profil",
-        "Gleiche Angaben wie überall",
-        "verbinden"
+        "Überall dieselben Sprechzeiten",
+        "Wir gleichen Ihr Profil bei jameda mit Website und Google ab und melden uns, sobald etwas voneinander abweicht.",
+        "Kein Patient steht vor verschlossener Tür, und ChatGPT nennt die richtigen Zeiten."
       ],
       [
         "Telefonanlage und Ansage",
-        "Erreichbarkeit",
-        "KI-Rezeption statt Warteschleife",
-        "ersetzen"
+        "Eine KI-Rezeption statt Warteschleife",
+        "Sie nimmt jeden Anruf an, vergibt Termine, notiert Rezeptwünsche und gibt Dringendes sofort an Ihr Team.",
+        "Morgens um acht kommt jeder durch, und am Empfang ist Ruhe."
       ],
       [
         "Google-Unternehmensprofil",
-        "Suche in der Nähe",
-        "Sprechzeiten und Leistungen aktuell",
-        "verbinden"
+        "Ein Profil, das neue Patienten bringt",
+        "Behandlungen, Fotos, Urlaubszeiten und Antworten auf Bewertungen: Sie geben frei, wir pflegen ein.",
+        "Wer in Ihrer Nähe sucht, sieht eine Praxis, die erreichbar ist und Patienten aufnimmt."
       ]
     ],
     "work": [
@@ -620,7 +620,7 @@
     "build": [
       [
         "Angebots-Assistent",
-        "Schreibt Angebote in drei Preisstufen aus Ihren Positionen, fertig zur Prüfung.",
+        "Schreibt aus Ihrer Notiz ein Angebot mit Ihren Positionen und Preisen, fertig zur Prüfung.",
         "Angebote gehen am selben Tag raus.",
         "/leistungen/ki-software"
       ],
@@ -658,32 +658,32 @@
     "software": [
       [
         "HERO, plancraft, Craftnote",
-        "Angebote, Rechnungen, Baustellen",
-        "Anfragen landen dort, wo Sie Angebote schreiben",
-        "verbinden"
+        "Aus der Anfrage wird ein fertiger Auftrag",
+        "Das Formular auf Ihrer Website fragt nach Adresse, Fotos und Maßen und legt alles als Projekt in Ihrer Software an.",
+        "Sie schreiben das Angebot, ohne vorher dreimal nachzufragen."
       ],
       [
         "TAIFUN, pds, Label",
-        "Auftragsabwicklung für größere Betriebe",
-        "Formulare liefern alle Angaben für die Kalkulation",
-        "verbinden"
+        "Angebote aus der Sprachnotiz",
+        "Sie sprechen nach dem Termin auf, was zu tun ist. Der Assistent sucht Ihre Positionen heraus und übergibt sie an Ihr Programm.",
+        "Das Angebot geht am selben Tag hinaus, und der Feierabend gehört Ihnen."
       ],
       [
         "WhatsApp",
-        "Kundenkontakt",
-        "Anfragen mit Fotos und Adresse vollständig",
-        "verbinden"
+        "Fotos und Nachrichten am richtigen Auftrag",
+        "Ein Assistent antwortet Ihren Kunden, fragt nach, was fehlt, und legt Bilder und Adresse beim Auftrag ab.",
+        "Niemand sucht mehr im Handy nach dem Foto vom Badezimmer."
       ],
       [
         "Zettel und Tabellen",
-        "Planung und Belege",
-        "Büro-Assistent statt Abtippen",
-        "ersetzen"
+        "Ein Büro-Assistent im Chat",
+        "Beleg fotografieren, Stunden ansagen, Termin durchgeben: Er trägt es dort ein, wo es hingehört.",
+        "Am Monatsende liegt alles sortiert bei der Steuerberatung."
       ]
     ],
     "work": [
       {
-        "own": "Angebots-Assistent für Sanitär, Heizung und Elektro: schreibt Angebote in drei Preisstufen mit Ihren Preisen und legt sie Ihnen zur Freigabe hin.",
+        "own": "Angebots-Assistent für Sanitär, Heizung und Elektro: schreibt aus Ihrer Notiz ein Angebot mit Ihren Preisen und legt es Ihnen zur Freigabe hin.",
         "t": "Ein Angebots-Assistent für das Handwerk"
       }
     ],
@@ -832,27 +832,27 @@
     "software": [
       [
         "DATEV, ADDISON, Agenda",
-        "Rechnungswesen und Lohn",
-        "Wir bauen um Ihre Kanzleisoftware herum",
-        "verbinden"
+        "Ein Überblick über alle Fristen",
+        "Neben Ihrer Kanzleisoftware bauen wir ein Dashboard: was fällig ist, wer daran sitzt und worauf der Mandant noch antworten muss.",
+        "Ihr Team sieht am Morgen, was zuerst drankommt, und keine Frist rutscht durch."
       ],
       [
         "DATEV Unternehmen online, Mandantenportale",
-        "Belegaustausch",
-        "Automatische Erinnerungen an Mandanten",
-        "verbinden"
+        "Fehlende Belege fordert das Programm an",
+        "Es erkennt, welche Rechnung zu einer Buchung fehlt, und bittet den Mandanten freundlich darum, bis sie da ist.",
+        "Ihre Mitarbeiter laufen keinem Beleg mehr hinterher."
       ],
       [
         "BMD, Abacus",
-        "Kanzleisoftware in Österreich und der Schweiz",
-        "Gleiche Vorgehensweise",
-        "verbinden"
+        "Dasselbe für Österreich und die Schweiz",
+        "Fristen, Belege und Mandantenfragen laufen in einem Überblick zusammen, der neben BMD oder Abacus arbeitet.",
+        "Ihre Software bleibt, und die Handarbeit drumherum wird weniger."
       ],
       [
         "E-Mail-Postfach",
-        "Mandantenfragen",
-        "Mandanten-Assistent für Standardfragen",
-        "ersetzen"
+        "Ein Assistent für wiederkehrende Fragen",
+        "Er entwirft Antworten aus Ihren eigenen Texten: welche Unterlagen fehlen, wann der Bescheid kommt, wie man etwas hochlädt.",
+        "Sie lesen, geben frei und haben den Kopf für Beratung frei."
       ]
     ],
     "work": [
@@ -1001,27 +1001,27 @@
     "software": [
       [
         "gastronovi, resmio, OpenTable",
-        "Reservierungen",
-        "Reservierung auf Website und Google",
-        "verbinden"
+        "Reservieren, wo der Gast gerade ist",
+        "Der Knopf zum Reservieren sitzt auf Ihrer Website, bei Google und auf Instagram, und jede Reservierung steht im selben Buch.",
+        "Mehr Gäste kommen direkt zu Ihnen, und kein Tisch wird doppelt vergeben."
       ],
       [
         "orderbird",
-        "Kasse",
-        "Speisekarte und Preise überall gleich",
-        "verbinden"
+        "Eine Karte, die überall stimmt",
+        "Sie ändern Gericht oder Preis einmal, und Website, Google und QR-Karte ziehen nach.",
+        "Gäste sehen, was es heute gibt, und ChatGPT nennt die richtigen Preise."
       ],
       [
         "Mews, CASABLANCA, DIRS21, SiteMinder",
-        "Hotelsoftware und Buchung",
-        "Direktbuchung auf Ihrer Website",
-        "verbinden"
+        "Direkt buchen, ohne Umweg über Portale",
+        "Wir bauen Seiten für Zimmer, Anlässe und Jahreszeiten mit Ihrer Buchung darin und zeigen dort den Vorteil der Direktbuchung.",
+        "Jede direkte Buchung spart Ihnen die Provision."
       ],
       [
         "Telefon im Service",
-        "Reservierungen",
-        "KI-Rezeption statt verpasster Anrufe",
-        "ersetzen"
+        "Eine KI-Rezeption am Samstagabend",
+        "Sie nimmt Reservierungen an, kennt Karte und Allergene und trägt den Tisch in Ihr Buch ein.",
+        "Ihr Team bleibt bei den Gästen, und kein Anruf geht verloren."
       ]
     ],
     "work": [
@@ -1174,27 +1174,27 @@
     "software": [
       [
         "Eversports, bsport, Mindbody",
-        "Kursplan und Buchung",
-        "Jede Kursseite führt zur Buchung",
-        "verbinden"
+        "Der Kursplan wird bei Google gefunden",
+        "Aus jedem Kurs machen wir eine eigene Seite mit Zeiten, Preis und Trainerin, die direkt zur Buchung führt.",
+        "Wer nach Reformer für Anfänger sucht, landet in Ihrer nächsten freien Stunde."
       ],
       [
         "Magicline, Virtuagym, SportsNow",
-        "Mitglieder und Verträge",
-        "Interessenten landen direkt im System",
-        "verbinden"
+        "Das Programm merkt, wer wegbleibt",
+        "Es sieht, wer drei Wochen nicht da war, und schickt eine persönliche Einladung per WhatsApp in den Lieblingskurs.",
+        "Mitglieder kommen zurück, bevor sie kündigen."
       ],
       [
         "Urban Sports Club, ClassPass",
-        "Plattformen",
-        "Eigener Weg zu Mitgliedern daneben",
-        "verbinden"
+        "Aus Gästen werden Mitglieder",
+        "Wer über eine Plattform kommt, bekommt nach dem zweiten Besuch ein Angebot, das nur in Ihrem Studio gilt.",
+        "Sie verdienen an einer Mitgliedschaft statt an einzelnen Besuchen."
       ],
       [
         "Tabellen für Probetrainings",
-        "Nachfassen",
-        "Automatischer Ablauf",
-        "ersetzen"
+        "Nachfassen, das von selbst läuft",
+        "Erinnerung am Tag davor, ein kurzer Gruß danach und das passende Angebot, solange die Stunde noch in Erinnerung ist.",
+        "Mehr Probetrainings enden mit einer Mitgliedschaft."
       ]
     ],
     "work": [
@@ -1356,27 +1356,27 @@
     "software": [
       [
         "CarLo, WinSped, CargoSoft",
-        "Disposition und Abrechnung",
-        "Anfragen kommen mit allen Angaben an",
-        "verbinden"
+        "Anfragen, mit denen die Disposition rechnen kann",
+        "Das Formular fragt nach Strecke, Gewicht, Maßen und Ladezeit und legt den Auftrag so an, dass niemand nachtelefoniert.",
+        "Der Preis ist beim Kunden, bevor der nächste Anbieter zurückruft."
       ],
       [
         "TIMOCOM, Trans.eu",
-        "Frachtenbörsen",
-        "Eigener Weg zu Direktkunden daneben",
-        "verbinden"
+        "Eine KI, die Ihre Partner anruft",
+        "Sie fragt Ihre festen Frachtführer gleichzeitig nach freier Ladefläche, verhandelt bis zu Ihrer Grenze und legt Ihnen das beste Angebot vor.",
+        "Die Börse brauchen Sie nur noch für den Rest."
       ],
       [
         "Transporeon, Cargoclix",
-        "Ausschreibungen",
-        "Bleibt, wie es ist",
-        "verbinden"
+        "Direkte Kunden neben den Ausschreibungen",
+        "Ihre Ausschreibungen laufen weiter. Daneben meldet ein Lead-Radar neue Lager und Firmen in Ihrer Region.",
+        "Ihr Umsatz hängt nicht mehr an wenigen großen Verladern."
       ],
       [
         "Excel-Listen im Vertrieb",
-        "Kontakte und Angebote",
-        "CRM nach Maß",
-        "ersetzen"
+        "Ein CRM, gebaut für Ihren Vertrieb",
+        "Kunden, Strecken, Angebote und Rückrufe an einem Ort, mit einer Erinnerung, wenn auf ein Angebot niemand antwortet.",
+        "Jeder weiß, wen er heute anruft, und kein Angebot bleibt liegen."
       ]
     ],
     "work": [
@@ -1432,9 +1432,9 @@
   {
     "slug": "versicherungs-und-finanzberater",
     "crumb": "Versicherung und Finanzen",
-    "title": "Marketing für Versicherungsmakler und Finanzberater",
+    "title": "Marketing und Software für Versicherungsmakler",
     "description": "Mango Studio baut für Versicherungsmakler und Finanzberater Terminbuchung, Kundenportale, KI-Assistenten und eine eigene Website, die Vertrauen schafft.",
-    "h1": "Marketing für Versicherungsmakler, die mehr Beratungstermine wollen",
+    "h1": "Marketing und Software für Versicherungsmakler, die mehr Beratungstermine wollen",
     "lead": "Wir bauen die Website, die Abläufe und die Sichtbarkeit, mit denen Kunden Sie finden, Ihnen vertrauen und direkt einen Termin buchen.",
     "hero_cards": [
       {
@@ -1531,27 +1531,27 @@
     "software": [
       [
         "AMEISE, Professional works, AMS, Keasy",
-        "Maklerverwaltung",
-        "Anfragen landen in der Kundenakte",
-        "verbinden"
+        "Anfragen direkt in der Kundenakte",
+        "Formular, Telefon und WhatsApp schreiben in Ihr Maklerprogramm: Anliegen, Vertrag und Rückrufnummer.",
+        "Sie gehen vorbereitet ins Gespräch und tippen nichts ab."
       ],
       [
         "VEMAoffice, SMART ADMIN",
-        "Verwaltung und Vergleich",
-        "Rechner auf Ihrer eigenen Website",
-        "verbinden"
+        "Erinnerungen an jedes Jahresgespräch",
+        "Das Programm sieht, bei wem ein Vertrag ausläuft oder das Gespräch ein Jahr her ist, und schlägt dem Kunden einen Termin vor.",
+        "Ihr Bestand wird betreut, auch wenn viel los ist."
       ],
       [
         "meetergo",
-        "Terminbuchung",
-        "Buchung auf Website und Google",
-        "verbinden"
+        "Termine dort, wo Kunden suchen",
+        "Ihr Kalender sitzt auf der Website, bei Google und in jeder Mail, mit einer kurzen Frage nach dem Anliegen.",
+        "Junge Kunden buchen abends auf dem Sofa, und Sie wissen, worum es geht."
       ],
       [
         "Pool-Baukasten-Website",
-        "Auftritt",
-        "Eigene Website",
-        "ersetzen"
+        "Eine eigene Website",
+        "Mit Ihrem Gesicht, Ihren Schwerpunkten und Seiten für die Fragen, die Ihre Kunden stellen.",
+        "Google und ChatGPT können Sie von fünfzig Kollegen unterscheiden."
       ]
     ],
     "work": [
@@ -1710,27 +1710,27 @@
     "software": [
       [
         "GigPlanner, BandHelper, Gigwell",
-        "Kalender und Buchungen",
-        "Anfragen landen mit Datum und Anlass",
-        "verbinden"
+        "Anfragen mit Datum, Anlass und Budget",
+        "Das Formular fragt alles Wichtige ab, prüft den Kalender und legt den Auftritt als Anfrage an.",
+        "Sie antworten nur noch auf Termine, an denen Sie frei sind."
       ],
       [
         "Bandsintown, Eventbrite, pretix",
-        "Termine und Tickets",
-        "Termine auf Ihrer Website",
-        "verbinden"
+        "Termine, die überall gleich sind",
+        "Sie tragen ein Konzert einmal ein, und Website, Google und Ticketseite zeigen es.",
+        "Ihr Publikum findet den nächsten Auftritt, ohne zu suchen."
       ],
       [
         "sevdesk, Lexware Office",
-        "Rechnungen",
-        "Angebote und Rechnungen aus einem Ablauf",
-        "verbinden"
+        "Vom Angebot zur Rechnung in einem Ablauf",
+        "Sagt der Kunde zu, gehen Vertrag und Anzahlungsrechnung hinaus, und nach dem Auftritt folgt der Rest.",
+        "Mehr Zeit für Proben, weniger für Papier."
       ],
       [
         "Vermittlungsportale",
-        "Anfragen",
-        "Eigener Weg zu Veranstaltern",
-        "ersetzen"
+        "Ein eigener Weg zu Veranstaltern",
+        "Seiten für Hochzeit, Firmenfeier und Festival, dazu ein Konfigurator, mit dem Kunden Besetzung und Preis selbst sehen.",
+        "Anfragen kommen direkt zu Ihnen, ohne Vermittlungsgebühr."
       ]
     ],
     "work": [

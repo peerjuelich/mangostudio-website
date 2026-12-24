@@ -1,0 +1,13 @@
+---
+// "Your idea": the visitor writes to Peer in the look of WhatsApp. The button opens the real WhatsApp in a new tab with the text filled in.
+const ideas = ['Angebote schreiben', 'Anrufe annehmen', 'Belege sortieren', 'Termine planen', 'Neue Kunden finden'];
+---
+<div class="dm idx" data-idee>
+  <div class="idx-l"><h3>Ihr Betrieb ist anders? Gut.</h3><p>Die Beispiele zeigen nur einen Teil von dem, was möglich ist. Schreiben Sie Peer, was bei Ihnen jede Woche Zeit frisst, und er sagt Ihnen, was sich dafür bauen lässt.</p><p class="idx-o">Oder Sie erzählen es ihm am Telefon.</p><a class="b b-line" href="/kontakt">Gespräch buchen</a></div>
+  <div class="idx-r"><div class="idx-c">
+    <p class="idx-h"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><span><b>Peer Jülich</b>Mango Studio</span></p>
+    <div class="idx-m"><p>Hallo, hier ist Peer. Was würden Sie in Ihrem Betrieb gern nie wieder von Hand machen?</p>
+      <div class="idx-i" role="group" aria-label="Vorschläge">{ideas.map((x) => <button type="button">{x}</button>)}</div></div>
+    <form><label class="vh-x" for="idee-t">Ihre Nachricht an Peer</label><textarea id="idee-t" rows="2" maxlength="600" placeholder="Schreiben Sie es in eigenen Worten"></textarea><button type="submit" aria-label="In WhatsApp öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5l18-8.500L3 3.500l2.200 7L14 12l-8.800 1.500z" /></svg></button></form>
+  </div><p class="idx-f">Öffnet WhatsApp mit Ihrem Text. Abgeschickt wird erst, wenn Sie dort auf Senden tippen.</p></div>
+</div>

@@ -11,6 +11,10 @@
     var stop = function () { b.classList.remove('is-play'); box.classList.remove('is-hear'); if (a.ended) { a.currentTime = 0; if (t) t.textContent = t0; b.style.setProperty('--w', '0%'); } };
     b.addEventListener('click', function () { if (!a) { a = new Audio(b.dataset.hoer); a.addEventListener('timeupdate', show); a.addEventListener('pause', stop); a.addEventListener('ended', stop); } if (a.paused) { a.play(); b.classList.add('is-play'); box.classList.add('is-hear', 'is-in'); if (window.gtag) window.gtag('event', 'anruf_angehoert'); } else a.pause(); });
   });
-  if (!r) return; var g = all('[data-wv]', r), b = all('[data-w]', r);
+  if (!r) return;
+  // The pictures of the other trades are ready before anyone clicks on them
+  var warm = function () { all('[data-wv][hidden] img', r).forEach(function (m) { m.loading = 'eager'; new Image().src = m.currentSrc || m.src; }); all('[data-wv][hidden] [style*="url("]', r).forEach(function (e) { var u = /url\(["']?([^"')]+)/.exec(e.getAttribute('style')); if (u) new Image().src = u[1]; }); };
+  if ('IntersectionObserver' in window) { var wo = new IntersectionObserver(function (x) { if (x[0].isIntersecting) { wo.disconnect(); warm(); } }, { rootMargin: '1600px 0px' }); wo.observe(r); }
+  var g = all('[data-wv]', r), b = all('[data-w]', r);
   b.forEach(function (e) { e.addEventListener('click', function () { b.forEach(function (x) { x.setAttribute('aria-pressed', x === e); }); g.forEach(function (x) { x.hidden = x.dataset.wv !== e.dataset.w; }); }); });
 })();

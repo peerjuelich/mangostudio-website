@@ -147,3 +147,14 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 - Every client on a result card has a story (`src/data/stories.js`), so every card can be clicked.
 - The CRM demo has a fixed height: nothing may move while clicking through the list.
 - Pictures of a demo load 1800 px before it comes into view.
+
+## Second walk with Peer (25 December 2026)
+- Farm shop: we built no till. Peer set up an emergency Shopify shop for Pavone. The farm has one overview story and four stories of its own (`of:` in `stories.js`), so services can link to the right one.
+- Client stories: every part has a picture (`Teil.astro`, third entry in `parts`). Programs of clients are redrawn with invented data (`Finanz`, `PrBoard`, `Buch`, `Cockpit`).
+- Trade pages, software list: `[programs, what we build, how it works, what the visitor gets]`. Never a bare "we connect it".
+- A quote has one price. No Basis, Komfort, Premium.
+- The booking form asks for the website, never the company, and confirms at once; the tick follows when the message has arrived, a failure brings the form back.
+- WhatsApp links open in a new tab. The page behind the booking window does not scroll.
+- The town on the radar moves only when someone drags it.
+- Pictures wipe in only after they have loaded.
+- Almost white greys get a dark partner on their own (`rest` in `scripts/dark.mjs`), so hover states stay readable at night.

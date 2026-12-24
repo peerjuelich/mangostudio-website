@@ -1,0 +1,13 @@
+---
+// How the book translator works, as four steps on one line. The figures (15 hours, about one) are the client's.
+const { story = false } = Astro.props;
+---
+<div class="buf" role="img" aria-label="So läuft eine Übersetzung: Buch einscannen, hochladen, die KI übersetzt, fertiges Dokument nach rund einer Stunde">
+  <ol aria-hidden="true">
+    <li><div class="buf-a"><i></i><i></i><i><b>Kapitel 1</b><s></s><s></s><s></s><s></s><s></s></i></div><p><b>Buch einscannen</b>Alle Seiten kommen als Datei hinein.</p></li>
+    <li><div class="buf-c"><p><span>Seite 148 von 214</span><b>gelesen</b></p><i><u></u></i></div><p><b>Hochladen</b>Das Programm liest jede Seite und erkennt den Text.</p></li>
+    <li><div class="buf-b"><p>Original<s></s><s></s><s></s><s></s></p><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg><p class="is-n">Deutsch<s></s><s></s><s></s><s></s></p></div><p><b>Die KI übersetzt</b>Das ganze Buch in einem Durchgang.</p></li>
+    <li><div class="buf-d"><i><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 14l2 2 4-5" /></svg></i><p><b>Fertiges Buch</b>Dokument zum Drucken</p></div><p><b>Fertiges Buch</b>Als Dokument, bereit zum Lesen und Drucken.</p></li>
+  </ol>
+  <p class="buf-z" aria-hidden="true"><span><b>rund 15 Stunden</b> von Hand</span><i><u></u></i><span class="is-e"><b>rund eine Stunde</b> mit dem Übersetzer</span></p>
+</div>

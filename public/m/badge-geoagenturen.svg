@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="54" viewBox="0 0 220 54" role="img" aria-label="Eintrag in Prüfung – geoagenturen.de">
-  <rect x=".5" y=".5" width="219" height="53" fill="#F4F2EC" stroke="#0A0A0A"/>
-  <rect x="1" y="1" width="52" height="52" fill="#A8E06A"/>
-  <path d="M36.5 18.5A13 13 0 1 0 39.8 24.5" fill="none" stroke="#0A0A0A" stroke-width="2.2"/>
-  <path d="M21 26.5l5.5 5.5L41 16.5" fill="none" stroke="#0A0A0A" stroke-width="3.4"/>
-  <text x="65" y="22" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8.5" font-weight="700" letter-spacing=".6" fill="#3F3F3A" textLength="108" lengthAdjust="spacingAndGlyphs">EINTRAG IN PRÜFUNG</text>
-  <text x="65" y="39" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="-.3" fill="#0A0A0A">geoagenturen.de</text>
-</svg>

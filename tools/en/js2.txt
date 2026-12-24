@@ -20,3 +20,10 @@ wartet	waiting
 pauschal	flat rate
 mehr	more
 weniger	less
+Kaya, 12 Personen	Kaya, party of 12
+Tische 7, 8 und 9 zusammengestellt	Tables 7, 8 and 9 put together
+Geburtstag, Torte um 21 Uhr	Birthday, cake at 9 pm
+Ihr Dach hat viel erlebt.	Your roof has seen a lot.
+Wie lange hält Ihre Heizung noch?	How long will your heating last?
+Ihr Dach steht genau richtig zur Sonne.	Your roof is in just the right place for the sun.
+Spüren Sie den Zug am Fenster?	Can you feel the draught at the window?

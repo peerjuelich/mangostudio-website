@@ -18,6 +18,8 @@ const FG = [
   [/var\(--(?:line|hair|edge)\)|#(?:E3DFD8|D8D2C8|CFCAC2|C9C2B7|E3E3E3|D6D1C8|DDD8CF|E5E1DA|D9D4CB|E2E0DC)\b/gi, 'l'],
 ];
 const swap = (v, list) => { const kept = []; for (const [re, k] of list) v = v.replace(re, (m) => { kept.push(`var(--d-${k}, ${m})`); return `\u0001${kept.length - 1}\u0002`; }); return v.replace(/\u0001(\d+)\u0002/g, (_, i) => kept[+i]); };
+// Any other almost white grey (hover states, old greys) counts as paper, so that light text never lands on it.
+const rest = (v) => v.replace(/(var\(--d-\w, )?#([0-9a-f]{6})\b/gi, (m, done, h) => { if (done) return m; const c = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); return Math.min(...c) >= 0xDC && Math.max(...c) - Math.min(...c) <= 8 ? `var(--d-p, ${m})` : m; });
 const glass = (v) => v.replace(/rgba\(\s*255,\s*255,\s*255,\s*(\.\d+|0\.\d+)\s*\)/g, (m, a) => +a >= .6 ? `var(--d-c, ${m})` : m);
 const veil = (v) => v.replace(/rgba\(\s*(?:18,\s*18,\s*18|17,\s*17,\s*19|0,\s*0,\s*0),\s*(\.\d+|0\.\d+)\s*\)/g, (m, a) => +a <= .16 ? `var(--d-h, ${m})` : m);
 const plugin = () => ({ postcssPlugin: 'mango-dark', Declaration(d) {
@@ -28,7 +30,7 @@ const plugin = () => ({ postcssPlugin: 'mango-dark', Declaration(d) {
   const line = d.parent.nodes?.some((n) => /^(width|height)$/.test(n.prop || '') && /^(1|1\.5|2|2\.5|3)px$/.test(n.value)); // plus signs, menu lines, dividers
   if (/^background(-color)?$/.test(p) && line && /ink|#1/i.test(d.value)) d.value = swap(d.value, FG);
   else if (/^border/.test(p) && /rgba\(255/.test(d.value)) d.value = d.value.replace(/rgba\(\s*255,\s*255,\s*255,\s*(\.[4-9]\d*|0\.[4-9]\d*)\s*\)/g, (m) => `var(--d-h, ${m})`);
-  else if (/^background(-color|-image)?$/.test(p) && !pic) d.value = swap(grad ? d.value : veil(glass(d.value)), BG);
+  else if (/^background(-color|-image)?$/.test(p) && !pic) d.value = rest(swap(grad ? d.value : veil(glass(d.value)), BG));
   else if (/^(color|fill|stroke|border.*|outline.*|text-decoration.*|caret-color|column-rule.*)$/.test(p) && !/radius|width$/.test(p)) { if (onEmber && p === 'color') return; d.value = swap(p === 'color' ? d.value : veil(d.value), p === 'color' ? FG.slice(0, -1) : FG); }
   else if (p === 'box-shadow') { let v = d.value.replace(/rgba\(\s*255,\s*255,\s*255,\s*(\.[4-9]\d*|0\.[4-9]\d*)\s*\)/g, (m) => `var(--d-h, ${m})`).replace(/#fff\b(?!f)/gi, (m) => `var(--d-w, ${m})`);
     if (/0 0 0 (1|1\.5|2|\.1em)/.test(v)) v = v.split(/,(?![^(]*\))/).map((x) => /0 0 0 (1|1\.5|2|\.1em)/.test(x) && !/d-[hw]/.test(x) ? swap(veil(x), FG) : x).join(','); d.value = v; }

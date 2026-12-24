@@ -17,10 +17,18 @@ const trades = [['dach', 'Dach'], ['heizung', 'Heizung'], ['solar', 'Solar'], ['
   </div>
   <div class="twn-c" data-r="c" hidden>
     <button type="button" class="twn-x" data-r="x" aria-label="Zurück zur Stadt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
-    <p class="twn-a" data-r="a"></p><p class="twn-v" data-r="v"></p>
-    <ul data-r="f"></ul>
-    <div class="twn-k"><div class="twn-ki" data-r="k"><div class="twn-kf"><img alt="" data-r="i" /><b data-firm>Ihr Unternehmen</b></div><div class="twn-kb"><p><span data-r="t"></span><b data-firm>Ihr Unternehmen</b></p><p><span>An die Eigentümer</span><b data-r="ad"></b></p></div></div></div>
-    <button class="b b-ember" type="button" data-r="p">Postkarte schreiben</button>
+    <div class="twn-h"><img alt="" data-r="hi" /><span data-r="a"></span></div>
+    <div class="twn-d"><p class="twn-v"><span>Möglicher Auftrag</span><b data-r="v"></b></p>
+      <ul data-r="f">{['M4 21V9l8-6 8 6v12M10 21v-6h4v6', 'M4 20L20 4M4 14v6h6M14 4h6v6', 'M12 8v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z'].map((d) => <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d={d} /></svg></i><span></span></li>)}</ul>
+      <button class="b b-ember" type="button" data-r="p">Postkarte schreiben</button></div>
+  </div>
+  <div class="twn-pc" data-r="pc" role="dialog" aria-label="Fertige Postkarte" hidden>
+    <div class="twn-w"><div class="twn-ki" data-r="k">
+      <div class="twn-kf"><img alt="" data-r="i" /><p data-r="fr"></p><b data-firm>Ihr Unternehmen</b></div>
+      <div class="twn-kb"><div class="twn-q"><p data-r="t"></p><b data-firm>Ihr Unternehmen</b></div>
+        <div class="twn-e"><i class="twn-st" aria-hidden="true"><svg viewBox="0 0 44 52"><path d="M8 40V24l14-11 14 11v16zM18 40V30h8v10" /></svg></i><svg class="twn-pm" viewBox="0 0 120 60" aria-hidden="true"><circle cx="30" cy="30" r="24" /><circle cx="30" cy="30" r="17" /><path d="M58 18q8-6 16 0t16 0 16 0M58 28q8-6 16 0t16 0 16 0M58 38q8-6 16 0t16 0 16 0" /></svg><p><span>An die Eigentümer</span><b data-r="ad"></b></p></div></div>
+    </div></div>
+    <div class="twn-g"><p><b>Druckfertig</b><span>Jede Karte bekommt einen eigenen Text zum Haus.</span></p><button class="b" type="button" data-r="pb">Zurück</button><button class="b b-ember" type="button" data-r="nx">Nächstes Haus</button></div>
   </div>
   <p class="twn-s" data-r="s" hidden></p>
 </section>
@@ -29,17 +37,21 @@ const trades = [['dach', 'Dach'], ['heizung', 'Heizung'], ['solar', 'Solar'], ['
   import { TRADES } from '../scripts/town-data.js';
   document.querySelectorAll('[data-rd]').forEach((r) => {
     const $ = (k) => r.querySelector(`[data-r="${k}"]`), cv = r.querySelector('canvas'), rg = r.querySelector('input[type=range]'), tb = [...r.querySelectorAll('[data-rt]')], still = matchMedia('(prefers-reduced-motion: reduce)').matches, phone = matchMedia('(max-width: 900px)').matches;
-    let api, cur = 'dach', near = false, shown = [0, 0], raf, pic; const nf = (x) => Math.round(x).toLocaleString('de-DE');
+    let api, cur = 'dach', near = false, shown = [0, 0], raf; const nf = (x) => Math.round(x).toLocaleString('de-DE');
     const money = (v) => v >= 1e6 ? (v / 1e6).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '\u00a0Mio.\u00a0€' : nf(v) + '\u00a0€';
     const count = (n, v) => { const a = shown.slice(), t0 = performance.now(); cancelAnimationFrame(raf); const s = (t) => { const p = still ? 1 : Math.min(1, (t - t0) / 700), q = 1 - (1 - p) ** 3; shown = [a[0] + (n - a[0]) * q, a[1] + (v - a[1]) * q]; $('n').textContent = nf(shown[0]); $('m').textContent = money(shown[1]); if (p < 1) raf = requestAnimationFrame(s); }; s(t0); ['best', 'send'].forEach((k) => { $(k).disabled = !n; }); $('w').textContent = (n === 1 ? 'Haus ' : 'Häuser ') + TRADES[cur].what; };
     const fill = () => rg.style.setProperty('--f', (rg.value - 1900) / 1.2 + '%');
-    const pick = (h) => { $('c').hidden = !h; r.classList.toggle('is-pick', !!h); if (!h) return; pic = null; $('c').style.animation = 'none'; void $('c').offsetWidth; $('c').style.animation = ''; $('k').classList.remove('is-flip', 'is-on'); $('p').hidden = false; $('a').textContent = h.addr; $('v').textContent = 'Auftrag rund ' + nf(h.money) + '\u00a0€'; $('f').replaceChildren(...h.facts.map((x) => Object.assign(document.createElement('li'), { textContent: x }))); $('t').textContent = h.post; $('ad').textContent = h.addr; };
+    let tm = []; const wait = (ms, f) => still ? f() : tm.push(setTimeout(f, ms)), off = () => { tm.forEach(clearTimeout); tm = []; };
+    const pick = (h) => { off(); $('c').hidden = !h; $('pc').hidden = true; r.classList.toggle('is-pick', !!h); r.classList.remove('is-card'); if (!h) return; $('c').style.animation = 'none'; void $('c').offsetWidth; $('c').style.animation = ''; $('a').textContent = h.addr; $('v').textContent = nf(h.money) + '\u00a0€'; [...$('f').children].forEach((l, i) => { l.lastElementChild.textContent = h.facts[i]; }); $('t').dataset.t = h.post; $('fr').textContent = TRADES[cur].front; $('ad').textContent = h.addr; $('hi').classList.remove('is-in'); wait(1500, () => { $('hi').src = api.shot(); $('hi').classList.add('is-in'); }); };
+    // The postcard: front, turn over, the text writes itself, the stamp lands
+    const card = () => { off(); $('i').src = api.shot(1120, 750); const k = $('k'), t = $('t'); k.className = 'twn-ki'; $('pc').hidden = false; r.classList.add('is-card'); if (phone) r.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' }); void k.offsetWidth; if (!still) k.classList.add('is-on'); t.textContent = still ? t.dataset.t : ''; wait(1500, () => { k.classList.add('is-flip'); if (!still) t.dataset.t.split(' ').forEach((w, i) => wait(750 + i * 55, () => { t.textContent += w + ' '; })); wait(2700, () => k.classList.add('is-st')); }); };
     const load = async () => { if (api) return; let m; try { m = await import('../scripts/town.js'); api = m.town(cv, { still, phone, onCount: count, onPick: pick }); } catch (e) { r.classList.add('is-flat'); return; } api.start(); api.trade(cur); requestAnimationFrame(() => r.classList.add('is-in')); if (!near) api.stop(); };
     tb.forEach((b) => b.addEventListener('click', () => { cur = b.dataset.rt; tb.forEach((x) => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', String(x === b)); }); if (!api) return; rg.value = api.trade(cur); $('y').textContent = rg.value; fill(); $('s').hidden = true; }));
     rg.addEventListener('input', () => { $('y').textContent = rg.value; fill(); $('s').hidden = true; api && api.year(+rg.value); });
     $('best').onclick = () => { $('s').hidden = true; api && api.best(); }; $('x').onclick = () => api && api.back();
-    $('p').onclick = () => { $('i').src = api.shot(); $('k').classList.add('is-on'); $('p').hidden = true; setTimeout(() => $('k').classList.add('is-flip'), still ? 0 : 1300); };
+    $('p').onclick = card; $('pb').onclick = () => { off(); $('pc').hidden = true; r.classList.remove('is-card'); }; $('nx').onclick = () => api && api.next();
     $('send').onclick = () => { if (!api) return; const n = api.send(); $('s').hidden = false; $('s').textContent = (n === 1 ? 'Eine Postkarte ist' : nf(n) + ' Postkarten sind') + ' druckfertig, jede mit einem Text zum Haus'; };
+    document.addEventListener('mango-town', () => { import('../scripts/town.js'); }, { once: true });
     fill(); const arm = () => new IntersectionObserver((e) => { if (e[0].isIntersecting) load(); }, { rootMargin: '120px' }).observe(r), later = () => (window.requestIdleCallback || setTimeout)(arm); document.readyState === 'complete' ? later() : window.addEventListener('load', later);
     new IntersectionObserver((e) => { near = e[0].isIntersecting; if (api) near ? api.start() : api.stop(); }).observe(r);
   });

@@ -60,28 +60,23 @@
   ],
   [
    "LinkedIn",
-   "LinkedIn-Profil",
+   "peerjuelich",
    "https://www.linkedin.com/in/peerjuelich/"
   ],
   [
-   "Instagram auf Deutsch",
+   "Instagram",
    "@juelichai",
    "https://www.instagram.com/juelichai/"
   ],
   [
-   "YouTube",
-   "YouTube-Kanal",
-   "https://www.youtube.com/@peerjuelic"
-  ],
-  [
-   "TikTok auf Englisch",
-   "TikTok-Profil",
+   "TikTok",
+   "@peerjuelich",
    "https://www.tiktok.com/@peerjuelich"
   ],
   [
-   "Instagram auf Englisch",
-   "@peerjuelich",
-   "https://www.instagram.com/peerjuelich/"
+   "YouTube",
+   "@peerjuelic",
+   "https://www.youtube.com/@peerjuelic"
   ]
  ],
  "quotes": [
@@ -116,5 +111,31 @@
   "Was sollte die erste Zeile meiner Website für ChatGPT sagen? Länge 0:42",
   "Was ist ein KI Audit für meine Website und was bringt es? Länge 1:02"
  ],
- "bio": "<p>Peer Jülich ist Mitgründer von Mango Studio (mangostudio.ai) und baut jede Website und jedes Tool, das wir einsetzen: vom Kostenlosen Check, der zeigt, was ChatGPT über ein Unternehmen sagt, bis zu den Websites unserer Kunden. Wenn Sie mit Mango arbeiten, sprechen Sie mit ihm.</p><p>Bevor er Mango gegründet hat, hat Peer die Technik beim Michaelshof Sammatz verantwortet, einer Organisation mit 300 Menschen in Norddeutschland. Er hat dort die Dashboards, Automatisierungen und Systeme gebaut, mit denen das Team jeden Tag arbeitet.</p><p>Heute beschäftigt ihn vor allem eine Frage: Warum nennen ChatGPT und Google ein Unternehmen und ein anderes nicht? Auf TikTok prüft er live die Websites von Unternehmern, und auf YouTube beantwortet er in kurzen Videos die Fragen, die sie ihm dabei stellen.</p>"
+ "bio": "<p>Peer Jülich baut bei Mango Studio alles, was unsere Kunden am Ende benutzen: Websites, Dashboards, Automatisierungen und KI-Assistenten. Wer mit uns arbeitet, spricht mit ihm.</p><h2>Vom Hof zur Agentur</h2><p>Peer ist auf dem Michaelshof Sammatz im Wendland groß geworden, einer Gemeinschaft mit Menschen aus über 70 Ländern. Später hat er dort die Technik verantwortet und gesehen, wie viel Zeit ein Betrieb mit Abtippen, Suchen und Nachfragen verliert. Das Finanz-Dashboard, der Übersetzer für ganze Bücher und viele Abläufe im Büro stammen aus dieser Zeit.</p><p>In den letzten zwei Jahren kamen über 20 Projekte für Unternehmen in Deutschland, Österreich, Neuseeland, Kolumbien und den USA dazu.</p><h2>Womit er sich beschäftigt</h2><p>Warum nennt ChatGPT ein Unternehmen und ein anderes nicht? Dieser Frage geht Peer jeden Tag nach. Auf TikTok sieht er sich live die Websites von Zuschauern an, und auf YouTube und Instagram erklärt er in kurzen Videos, was Google und KI-Assistenten auf einer Website suchen.</p><h2>Wie er arbeitet</h2><p>Zuerst hört er zu, dann baut er eine kleine Version, die man ausprobieren kann. Gibt es ein fertiges Programm, das die Aufgabe gut löst, empfiehlt er das fertige Programm.</p>",
+ "work": [
+  "fischer-geserich",
+  "juan-valdez-nz",
+  "sammatz-finanz-dashboard",
+  "sammatz-buch-uebersetzer"
+ ],
+ "said": [
+  "timon",
+  "klose",
+  "ilyes",
+  "boris"
+ ],
+ "facts": [
+  [
+   "Aufgewachsen",
+   "auf einem Hof im Wendland, zusammen mit Menschen aus über 70 Ländern"
+  ],
+  [
+   "Gebaut",
+   "jede Website und jedes Programm von Mango Studio"
+  ],
+  [
+   "Live",
+   "prüft er auf TikTok Websites, die ihm Zuschauer schicken"
+  ]
+ ]
 }

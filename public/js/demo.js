@@ -71,8 +71,8 @@
     },
     restaurant: function (r) {
       var c = clock(), o = O(r), D = JSON.parse(one('[data-calls]', r).dataset.calls), b = all('[data-call]', r), n = 0;
-      var book = function (k, at, len, name, note) { var l = one('[data-t=' + k + '] > div', r), e = tag('span', 'rs-b is-new', '', l); e.style.left = (at - 17) / 6 * 100 + '%'; e.style.width = len / 6 * 100 + '%'; tag('b', '', name, e); e.append(note); };
-      var act = [function () { book('e', 20, 2.5, 'Albers', '4 Personen'); }, function () { ['f', 'g', 'h'].forEach(function (k) { book(k, 19.5, 3.5, 'Kaya', '12 Personen, Torte'); }); }, function () { book('c', 19, 2, 'Weber', '2 Personen, glutenfrei'); }], did = {};
+      var book = function (k, at, len, name, note, more) { var l = one('[data-t=' + k + '] > div', r), e = tag('span', 'rs-b is-new', '', l); e.style.left = (at - 17) / 6 * 100 + '%'; e.style.width = len / 6 * 100 + '%'; tag('b', '', name, e); e.append(note); if (more) { e.classList.add('is-3'); tag('em', '', more, e); } };
+      var act = [function () { book('e', 20, 2.5, 'Albers', '4 Personen'); }, function () { book('f', 19.5, 3.4, 'Kaya, 12 Personen', 'Tische 7, 8 und 9 zusammengestellt', 'Geburtstag, Torte um 21 Uhr'); }, function () { book('c', 19, 2, 'Weber', '2 Personen, glutenfrei'); }], did = {};
       var play = function (i) { c.off(); var d = D[i], m = o('m'); m.textContent = ''; b.forEach(function (e, j) { e.classList.toggle('is-on', j === i); }); o('k').textContent = d.who + ' ruft an'; r.classList.add('is-live');
         d.t.forEach(function (x, q) { c.at(400 + q * 1200, function () { tag('p', x[0] === 'k' ? 'is-k' : '', x[1].replace('von {f}', firm() ? 'von ' + firm() : 'vom Restaurant Linde'), m); m.scrollTop = m.scrollHeight; if (q === d.t.length - 1) { if (!did[i]) { did[i] = 1; n++; act[i](); } c.at(400, function () { o('k').textContent = d.end; o('f').textContent = n + (n > 1 ? ' neue Reservierungen' : ' neue Reservierung') + ' am Telefon'; b[i].classList.add('is-ok'); r.classList.remove('is-live'); }); } }); }); };
       b.forEach(function (e, i) { e.addEventListener('click', function () { r.classList.add('is-used'); play(i); }); });
@@ -102,10 +102,22 @@
   if (px) {
     var tb = all('[role=tab]', px), pn = all('[role=tabpanel]', px), live = false;
     var trd = function () { return keep('trade'); };
-    var pick = function (n, by) { pn.forEach(function (e, i) { if (!e.hidden && i !== n) all('[data-dm]', e).forEach(function (d) { d.dispatchEvent(new Event('dm-leave')); }); }); tb.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; pn[i].hidden = i !== n; }); if (by) { keep('trade', tb[n].dataset.trade); all('[data-for]').forEach(function (e) { e.textContent = 'Für ' + trd().replace(/^ein(en|e)?/, 'Ihr$1') + '. '; }); if (tb[n].scrollIntoView && matchMedia('(max-width: 900px)').matches) tb[n].parentNode.scrollTo({ left: tb[n].offsetLeft - 20, behavior: 'smooth' }); } if (live) (start[tb[n].dataset.k] || Boolean)(); };
+    var pick = function (n, by) { pn.forEach(function (e, i) { if (!e.hidden && i !== n) all('[data-dm]', e).forEach(function (d) { d.dispatchEvent(new Event('dm-leave')); }); }); tb.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; pn[i].hidden = i !== n; }); if (by) { keep('trade', tb[n].dataset.trade); all('[data-for]').forEach(function (e) { if (document.documentElement.lang !== 'en') e.textContent = 'Für ' + trd().replace(/^ein(en|e)?/, 'Ihr$1') + '. '; }); if (tb[n].scrollIntoView && matchMedia('(max-width: 900px)').matches) tb[n].parentNode.scrollTo({ left: tb[n].offsetLeft - 20, behavior: 'smooth' }); } if (live) (start[tb[n].dataset.k] || Boolean)(); };
     tb.forEach(function (b, i) { b.addEventListener('click', function () { live = true; pick(i, true); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + tb.length) % tb.length; live = true; pick(n, true); tb[n].focus(); } }); if (b.dataset.trade === trd()) pick(i); });
     seen(one('.px-b', px), function () { if (!live) { live = true; (start[one('[aria-selected=true]', px).dataset.k] || Boolean)(); } });
   }
+
+  // Asking for one of the examples keeps the trade for the booking window
+  all('[data-book][data-trade]').forEach(function (a) { a.addEventListener('click', function () { keep('trade', a.dataset.trade); all('[data-for]').forEach(function (e) { if (document.documentElement.lang !== 'en') e.textContent = 'Für ' + a.dataset.trade.replace(/^ein(en|e)?/, 'Ihr$1') + '. '; }); }, true); });
+  // The pictures behind the other tabs, and the town, as soon as the visitor points at the row of tabs
+  if (px) { var tl = one('.px-n', px), early = function () { warm(px); document.dispatchEvent(new Event('mango-town')); }; tl.addEventListener('pointerenter', early, { once: true }); tl.addEventListener('focusin', early, { once: true }); }
+
+  // "Your idea": a chat with Peer that opens WhatsApp in a new tab with the text filled in
+  all('[data-idee]').forEach(function (r) { var t = one('textarea', r), l = all('.idx-i button', r), en = document.documentElement.lang === 'en', go = one('form button', r);
+    var say = function (x) { t.value = x; go.classList.toggle('is-on', !!x.trim()); };
+    l.forEach(function (b) { b.addEventListener('click', function () { l.forEach(function (x) { x.classList.toggle('is-on', x === b); }); say((en ? 'Hello Peer, I would like to hand this over: ' : 'Hallo Peer, das würde ich gern abgeben: ') + b.textContent + '. '); t.focus(); t.setSelectionRange(t.value.length, t.value.length); }); });
+    t.addEventListener('input', function () { go.classList.toggle('is-on', !!t.value.trim()); });
+    one('form', r).addEventListener('submit', function (e) { e.preventDefault(); if (!t.value.trim()) return t.focus(); window.open('https://wa.me/4915783923929?text=' + encodeURIComponent(t.value.trim()), '_blank', 'noopener'); if (window.gtag) window.gtag('event', 'idee_whatsapp'); }); });
 
   // "Seien Sie die Antwort": four sources, each one the visitor switches on makes the answer better.
   var an = one('[data-an]');

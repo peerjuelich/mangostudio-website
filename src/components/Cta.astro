@@ -9,7 +9,7 @@ const [x, y] = [[-22, 14], [24, 12], [-18, -16], [20, -14], [2, 22], [-6, -20]][
     <h2 class="big" id={id} set:html={h} />
     <div class="fin3-c">
       <p>Sie erzählen, was Sie Zeit oder Kunden kostet. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.</p>
-      <p class="fin3-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="https://wa.me/4915783923929">Per WhatsApp schreiben</a></p>
+      <p class="fin3-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="https://wa.me/4915783923929" target="_blank" rel="noopener">Per WhatsApp schreiben</a></p>
       {check && <form action="/kostenloser-check" method="get">
         <label for={id + '-w'}>Lieber erst einmal schauen? Wir prüfen kostenlos, was ChatGPT und Google über Ihre Firma sagen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.</label>
         <div><input id={id + '-w'} name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ink" type="submit">Kostenlos prüfen</button></div>

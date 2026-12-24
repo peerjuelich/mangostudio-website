@@ -11,12 +11,11 @@ const chip = {
 export const chipUrl = (n) => chip[n];
 
 export const cases = [
-  {
-    photo: M + 'foto-getreidefeld.webp', slug: 'michaelshof-sammatz', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg',
-    panel: 'sun', ui: { t: 'KI-Übersetzer', b: 'FERTIG', rows: [['Buch, 214 Seiten', 'übersetzt', 1], ['Englisch → Deutsch', '59 Min.']] },
-    built: 'Finanz-Dashboard, KI-Übersetzer und Kasse für einen Hof mit über 300 Mitarbeitern', chips: ['KI-Übersetzer', 'PR-Dashboard', 'Kassensystem', 'Online-Shop'],
-    gain: '15-mal schneller', gainText: 'Ein Buch ist jetzt in rund einer Stunde übersetzt statt in 15 Stunden.', tags: ['KI und Software', 'Websites', 'Marketing'],
-  },
+  { photo: M + 'sammatz-waldsee.webp', slug: 'michaelshof-sammatz', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', panel: 'sun', built: 'Vier Lösungen für einen Hof mit über 300 Mitarbeitern', chips: [], gain: '', gainText: 'Finanz-Dashboard, Übersetzer für Bücher, PR-Dashboard und ein Shop für den Notfall.', tags: ['KI und Software'] },
+  { photo: M + 'sammatz-waldsee.webp', slug: 'sammatz-finanz-dashboard', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', panel: 'sun', built: 'Finanz-Dashboard für alle Verträge und Zahlungen', chips: [], gain: '', gainText: 'Was fällig ist, was ausläuft und was eine Entscheidung braucht, auf einem Bildschirm.', tags: ['KI und Software'] },
+  { photo: M + 'sammatz-waldsee.webp', slug: 'sammatz-buch-uebersetzer', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', panel: 'sun', built: 'KI-Übersetzer für ganze Bücher', chips: [], gain: '15-mal schneller', gainText: 'Ein Buch ist jetzt in rund einer Stunde übersetzt statt in 15 Stunden.', tags: ['KI und Software'] },
+  { photo: M + 'sammatz-waldsee.webp', slug: 'sammatz-pr-dashboard', client: 'Michaelshof Sammatz', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', panel: 'sun', built: 'PR-Dashboard mit Empfehlungen für jede Woche', chips: [], gain: '', gainText: 'Bewertungen, Kommentare und Presse auf einen Blick.', tags: ['KI und Software'] },
+  { photo: M + 'foto-landschaft.webp', slug: 'sammatz-pavone-shop', client: 'Pavone', country: 'Deutschland', logo: M + '6af625a4dd3f802be2147292-logo-michaelshof-sammatz-ink-9fcbb1.svg', panel: 'sun', built: 'Notfall-Shop auf Shopify', chips: [], gain: '', gainText: 'Schnell eingerichtet, damit der Laden weiter verkaufen konnte.', tags: ['KI und Software'] },
   {
     photo: M + 'foto-kaffeebohnen.webp', slug: 'juan-valdez-nz', client: 'Juan Valdez', country: 'Neuseeland', logo: M + '6af8714cd998f1596d857b42-r19-logo-juan-valdez-nz-ink-7d8b4f.svg', sq: true,
     panel: 'red', ui: { t: 'Kaffee-Abo', b: 'AKTIV', rows: [['Alle 4 Wochen', 'Medium Roast'], ['Nächste Lieferung', 'geplant', 2]] },

@@ -1,7 +1,9 @@
 ---
 // The finance dashboard we built, redrawn as one calm screen for an invented farm. No figure here comes from a client.
 // Everything is sized in em, so the screen scales like a picture with the width of its frame.
-const months = [['Jul', 176, 144], ['Aug', 169, 151], ['Sep', 162, 134], ['Okt', 174, 141], ['Nov', 168, 137], ['Dez', 186, 143]];
+const pt = [[0, 108], [52, 96], [104, 118], [156, 84], [208, 92], [260, 62], [312, 78], [364, 44], [416, 58], [468, 34]], fc = [[468, 34], [530, 52], [592, 24], [660, 14]];
+const curve = (p) => p.reduce((d, [x, y], i) => i ? `${d}C${(p[i - 1][0] + x) / 2} ${p[i - 1][1]} ${(p[i - 1][0] + x) / 2} ${y} ${x} ${y}` : `M${x} ${y}`, '');
+const gid = 'fk' + (globalThis.__fk = (globalThis.__fk || 0) + 1);
 const areas = [['Landwirtschaft', '48.200 €', 86, 'M12 21V10M12 13c0-4-3-6-7-6 0 4 3 6 7 6zM12 10c0-4 3-6 7-6 0 4-3 6-7 6z'], ['Hofladen', '36.900 €', 97, 'M4 9l1.500-5h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6'], ['Café', '24.100 €', 83, 'M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 10.500h2a2 2 0 0 1 0 5h-2M8 3v2.500M12 3v2.500'], ['Bibliothek', '13.900 €', 104, 'M5 4h5v16H5zM10 6h4v14h-4zM14.500 7.500l3.500-1 3 13-3.500 1z']];
 const open = [['Saatgut', 'Landwirtschaft, 18. Dez.', '4.260,00 €', 'S', '#1D7A72'], ['Druckerei', 'Bibliothek, 19. Dez.', '642,50 €', 'D', '#7B4FA6'], ['Heizung', 'Gebäude, 22. Dez.', '1.095,00 €', 'W', '#A8380B']];
 const nav = [['Übersicht', 'M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z'], ['Rechnungen', 'M6 3h9l4 4v14H6zM9 12h7M9 16h5', 3], ['Zahlungen', 'M3 7h18v11H3zM3 11h18'], ['Verträge', 'M5 4h14v16H5zM8 9h8M8 13h8'], ['Bereiche', 'M12 3v9l7 5M12 3a9 9 0 1 0 9 9'], ['Berichte', 'M5 20V10M12 20V4M19 20v-7']];
@@ -9,12 +11,14 @@ const nav = [['Übersicht', 'M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4
 <div class="fz" role="img" aria-label="Finanz-Dashboard mit Einnahmen, Ausgaben, offenen Rechnungen, Budgets und Verträgen aller Bereiche"><div class="fz-i" aria-hidden="true">
   <div class="fz-n"><p class="fz-f"><i>H</i><b>Hof am Wald</b></p><ul>{nav.map(([n, p, z], i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg>{n}{z && <u>{z}</u>}</li>)}</ul><p class="fz-w"><i>A</i><span><b>Anna</b>Finanzen</span></p></div>
   <div class="fz-m">
-    <div class="fz-t"><p>Guten Morgen, Anna</p><span>Dezember</span><span class="is-b">Bericht erstellen</span></div>
+    <div class="fz-t"><p>Guten Morgen, Anna</p><span class="fk-q"><svg viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" /></svg>Was hat das Café im Dezember verdient?</span></div>
     <div class="fz-g">
-      <div class="fz-p is-c"><div class="fz-k"><p>Einnahmen im Dezember<b>186.420 €</b><em>11 % mehr als im November</em></p><p>Ausgaben<b>142.900 €</b></p><p>Es bleiben<b>43.520 €</b></p></div>
-        <div class="fz-b">{months.map(([m, a, b], i) => <div class={i === 5 ? 'is-on' : undefined}><span><i style={`height:${a / 1.86}%`}></i><i style={`height:${b / 1.86}%`}></i></span>{m}</div>)}</div></div>
+      <div class="fz-p is-k"><div class="fk-h"><p>Kontostand<b>318.260 €</b></p><p class="fk-t"><span>Woche</span><span class="is-on">Monat</span><span>Jahr</span></p></div>
+        <div class="fk-g"><svg viewBox="0 0 660 150" preserveAspectRatio="none"><defs><linearGradient id={gid} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF582D" stop-opacity=".26" /><stop offset="1" stop-color="#FF582D" stop-opacity="0" /></linearGradient></defs>{[30, 70, 110].map((y) => <path class="g" d={`M0 ${y}H660`} />)}<path fill={`url(#${gid})`} d={curve(pt) + 'L468 150L0 150Z'} /><path class="l" d={curve(pt)} /><path class="f" d={curve(fc)} /></svg><i class="fk-d" style="left:70.9%;top:22.7%"></i><p class="fk-n" style="left:70.9%;top:22.7%"><b>Heute</b>43.520 € mehr als am Monatsanfang</p><p class="fk-v">Vorschau</p></div>
+        <p class="fk-x"><span>1. Dez.</span><span>8. Dez.</span><span>15. Dez.</span><span>22. Dez.</span><span>31. Dez.</span></p>
+        <div class="fk-k"><p><i class="is-u"></i>Einnahmen<b>186.420 €</b></p><p><i></i>Ausgaben<b>142.900 €</b></p><p><i class="is-e"></i>Es bleiben<b>43.520 €</b></p></div></div>
       <div class="fz-p is-o"><p class="fz-h"><b>Wartet auf Sie</b><span>3 Rechnungen</span></p><ul>{open.map(([n, d, p, l, c]) => <li><i style={`background:${c}`}>{l}</i><span><b>{n}</b>{d}</span><b>{p}</b></li>)}</ul><p class="fz-x"><u class="is-b">Alle freigeben</u><u>Einzeln prüfen</u></p></div>
-      <div class="fz-p is-a"><p class="fz-h"><b>Budget der Bereiche</b><span>genutzt bis heute</span></p><ul>{areas.map(([n, a, w, d]) => <li class={w > 100 ? 'is-r' : undefined}><i><svg viewBox="0 0 24 24"><path d={d} /></svg></i><span><b>{n}<em>{a}</em></b><s><u style={`width:${Math.min(100, w)}%`}></u></s></span><em>{w} %</em></li>)}</ul></div>
+      <div class="fz-p is-r"><p class="fz-h"><b>Budget der Bereiche</b><span>genutzt bis heute</span></p><ul>{areas.map(([n, a, w, d]) => <li class={w > 100 ? 'is-r' : undefined}><span><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" /><circle class="v" cx="22" cy="22" r="19" pathLength="100" stroke-dasharray={`${Math.min(100, w)} 100`} /></svg><svg viewBox="0 0 24 24"><path d={d} /></svg></span><b>{n}</b><em>{a}</em><i>{w} %</i></li>)}</ul></div>
       <div class="fz-p is-v"><p class="fz-h"><b>Fristen</b></p><p class="fz-l"><i><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 21h4" /></svg></i><span><b>Leasing Traktor</b>Verlängert sich in 12 Tagen um ein Jahr. Soll ich die Kündigung vorbereiten?</span></p><p class="fz-x"><u class="is-b">Ja, vorbereiten</u><u>Vertrag öffnen</u></p></div>
     </div>
   </div>

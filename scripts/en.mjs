@@ -55,6 +55,8 @@ for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8'
       .replace(/href="\/geo-agentur"/g, 'href="/leistungen/sichtbarkeit-google-ki"').replace(/href="\/ki-agentur-kleine-unternehmen"/g, 'href="/leistungen"').replace(/href="\/seo-immobilienmakler"/g, 'href="/immobilienmakler"')
       .replace(/(<a [^>]*href="\/((?:wissen\/)?[a-z0-9-]+)"[^>]*>[^<]*)(<\/a>)/g, (x, a, u, b) => all.includes(u) || u === 'vorlagen' || a.includes('class=') ? x : a + '<span data-t> (in German)</span>' + b));
   if (p.startsWith('wissen/')) h = h.replace(/(<ul class="in is-grid">)[\s\S]*?(<\/ul>)/, (_, a, b) => a + Object.entries(acs).filter(([k]) => k !== p).slice(0, 3).map(([, v]) => v).join('') + b);
+  // On the English page Peer's Instagram is the English one
+  if (p === 'team/peer-juelich') h = h.replace('href="https://www.instagram.com/juelichai/"', 'href="https://www.instagram.com/peerjuelich/"').replace('>@juelichai<', '>@peerjuelich<');
   if (p === 'index') h = h.replace(/(<h1 id="h1"[^>]*>)[\s\S]*?(<\/h1>)/, (_, a, b) => a + '<span style=\"--i:0\" data-t>' + 'The AI agency that brings you customers and takes work off your hands' + '</span>' + b);
   h = h.replace(/ihre-domain\.de\/sitemap/g, 'your-domain.com/sitemap').replace(/<th>Rechnung<\/th>/g, '<th><span data-t>Calculation</span></th>'); let skip = null; h = h.split(/(<[^>]+>)/).map((x) => {
     if (x[0] === '<') {

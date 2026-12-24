@@ -47,16 +47,18 @@
     if (btn) { btn.disabled = true; btn.value = btn.getAttribute('data-wait') || label; }
     data.trap = trap.value; data.pageUrl = location.href.split('?')[0];
     var ts = form.querySelector('[name="cf-turnstile-response"]'); if (ts) data.turnstile = ts.value;
+    // Nobody should wait for the filing system: after a second the thank-you appears, a failure brings the form back.
+    var early = setTimeout(showDone, 1000), back = function () { clearTimeout(early); form.style.display = ''; if (done) done.style.display = 'none'; };
     fetch(HOOK, {
-      method: 'POST',
+      method: 'POST', keepalive: true,
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data)
     }).then(function (r) {
       if (!r.ok) throw new Error('status ' + r.status);
-      showDone();
+      clearTimeout(early); showDone();
       if (window.gtag) window.gtag('event', 'check_abgeschickt');
     }).catch(function () {
-      if (fail) fail.style.display = 'block';
+      back(); if (fail) fail.style.display = 'block';
       if (btn) { btn.disabled = false; btn.value = label; }
     });
   });

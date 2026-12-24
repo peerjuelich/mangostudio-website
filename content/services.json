@@ -137,7 +137,7 @@
   "vis": "trans",
   "title": "Software nach Maß und KI-Software für Unternehmen | Mango Studio",
   "h1": "Software, gebaut für Ihre *Abläufe*.",
-  "lead": "Vom ersten Anruf bis zur bezahlten Rechnung in einem Programm: Wir bauen Dashboards, Portale, Kassen und KI-Assistenten, die genau so arbeiten wie Ihr Betrieb.",
+  "lead": "Vom ersten Anruf bis zur bezahlten Rechnung in einem Programm: Wir bauen Dashboards, Portale, Shops und KI-Assistenten, die genau so arbeiten wie Ihr Betrieb.",
   "who": [
    "Sie zahlen für Werkzeuge, die nur halb zu Ihrer Arbeit passen.",
    "Eine Aufgabe kostet Ihr Team jede Woche viele Stunden.",
@@ -160,8 +160,8 @@
     "Weniger Rückfragen per Telefon und Mail."
    ],
    [
-    "Kassen und Verkaufssysteme",
-    "Eine Kasse für Ihren Laden oder Hofladen, verbunden mit Lager und Buchhaltung.",
+    "Shops und Verkaufssysteme",
+    "Ein Shop für Ihren Laden oder Hofladen, verbunden mit Lager und Buchhaltung.",
     "Jeder Verkauf ist sofort überall eingetragen."
    ],
    [
@@ -177,7 +177,8 @@
   ],
   "steps": null,
   "results": [
-   "michaelshof-sammatz"
+   "sammatz-pr-dashboard",
+   "sammatz-buch-uebersetzer"
   ],
   "faq": [
    [
@@ -294,7 +295,7 @@
    ],
    [
     "Angebotsentwürfe",
-    "Angebote in mehreren Preisstufen, fertig zur Prüfung.",
+    "Aus Ihrer Notiz wird ein Angebot mit Ihren Preisen, fertig zur Prüfung.",
     "Angebote gehen schneller raus."
    ],
    [
@@ -315,9 +316,8 @@
   ],
   "steps": null,
   "results": [
-   {
-    "own": "Unsere Lead-Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen."
-   }
+   "sammatz-buch-uebersetzer",
+   "sammatz-finanz-dashboard"
   ],
   "faq": [
    [
@@ -456,9 +456,9 @@
     "Kunden vertrauen Ihnen schneller."
    ],
    [
-    "Texte, die verkaufen",
-    "Wir schreiben, was Ihre Kunden wissen wollen, bevor sie anfragen.",
-    "Mehr Anfragen pro Besucher."
+    "Rechner und Konfiguratoren",
+    "Besucher stellen sich ihr Angebot selbst zusammen und sehen sofort, was es kostet.",
+    "Anfragen kommen mit allen Angaben."
    ],
    [
     "Technik für Google und KI",
@@ -618,7 +618,9 @@
   ],
   "steps": null,
   "results": [
-   "michaelshof-sammatz"
+   "sammatz-finanz-dashboard",
+   "sammatz-buch-uebersetzer",
+   "sammatz-pr-dashboard"
   ],
   "faq": [
    [

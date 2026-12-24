@@ -3,7 +3,7 @@
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches, all = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   all('[data-calc]').forEach(function (c) {
     var k = c.getAttribute('data-calc'), r = all('input[type=range]', c), out = c.querySelector('[data-out]'), en = document.documentElement.lang === 'en', nf = function (x) { return Math.round(x).toLocaleString(en ? 'en-GB' : 'de-DE'); };
-    var run = function () { var a = +r[0].value, b = +r[1].value; r.forEach(function (e) { var o = e.parentNode.querySelector('output'), u = o.getAttribute('data-u'); o.textContent = en && u === '€' ? '€' + nf(+e.value) : nf(+e.value) + (u ? ' ' + (en && u === 'Std.' ? 'hrs' : u) : ''); e.style.setProperty('--f', (e.value - e.min) / (e.max - e.min) * 100 + '%'); }); out.textContent = (en ? '€' : '') + nf(k === 'hours' ? a * b * 46 : k === 'market' ? a * 12 * b * .15 : k === 'missed' ? a * 48 * b / 5 : a / 100 * 12 * b / 5); };
+    var run = function () { var a = +r[0].value, b = +r[1].value; r.forEach(function (e) { var o = e.parentNode.querySelector('output'), u = o.getAttribute('data-u'); o.textContent = en && u === '€' ? '€' + nf(+e.value) : nf(+e.value) + (u ? ' ' + (en && u === 'Std.' ? 'hrs' : u) : ''); e.style.setProperty('--f', (e.value - e.min) / (e.max - e.min) * 100 + '%'); }); out.textContent = (en ? '€' : '') + nf(k === 'hours' ? a * b * 46 : k === 'market' ? a * 12 * b * .15 : k === 'noshow' ? a * 46 * b : k === 'cancel' ? a * 12 * b * 12 : k === 'missed' ? a * 48 * b / 5 : a / 100 * 12 * b / 5); };
     r.forEach(function (e) { e.addEventListener('input', run); });
   });
   if (!still && window.IntersectionObserver) {
@@ -20,7 +20,7 @@
   // The visitor's trade and company name, kept for this visit only, so every scene speaks about their own business.
   var keep = function (k, v) { try { if (v === undefined) return sessionStorage.getItem('mango-' + k) || ''; sessionStorage.setItem('mango-' + k, v); } catch (e) {} return v || ''; };
   window.mangoTrade = function () { return keep('trade'); };
-  var mine = function () { var t = keep('trade'), f = keep('firm'); if (f) all('[data-firm]').forEach(function (e) { e.textContent = f; }); all('[data-for]').forEach(function (e) { e.textContent = t ? 'Für ' + t.replace(/^ein(en|e)?/, 'Ihr$1') + '. ' : ''; }); };
+  var mine = function () { var t = keep('trade'), f = keep('firm'); if (f) all('[data-firm]').forEach(function (e) { e.textContent = f; }); all('[data-for]').forEach(function (e) { e.textContent = t && document.documentElement.lang !== 'en' ? 'Für ' + t.replace(/^ein(en|e)?/, 'Ihr$1') + '. ' : ''; }); };
   all('[data-kx]').forEach(function (x) {
     var sel = x.querySelector('select'), name = x.querySelector('[data-tr-n]'), p = x.querySelector('.kx-p'), im = all('img[data-src], .kx-p > img', x).filter(function (i) { return i.parentNode === p; }), g = all('.kx-g', x), first = all('.kx-s', p), tpl = all('template[data-tpl]', x), k = 0, on = false, tm;
     var go = function (n) { var sc = all('.kx-s', p), bt = g[gi()]; k = n % sc.length; clearTimeout(tm); x.classList.remove('is-play');
