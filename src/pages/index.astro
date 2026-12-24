@@ -11,7 +11,7 @@ import { demoPageBy } from '../data/demo-pages.js';
 import Idee from '../components/Idee.astro';
 import Radar from '../components/Radar.astro';
 import Logos from '../components/Logos.astro';
-import { review } from '../data/reviews.js';
+import { review, google } from '../data/reviews.js';
 
 const prices = [['Kostenloser Check', '0 €', '/kostenloser-check'], ['Sichtbarkeits-Analyse', 'ab 990 €', '/leistungen/sichtbarkeit-google-ki'], ['Google Ads', 'ab 490 € im Monat', '/leistungen/google-ads'], ['Umsetzung Sichtbarkeit', 'ab 1.900 €', '/preise'], ['Neue Website', 'ab 3.500 €', '/leistungen/websites'], ['Software nach Maß', 'ab 1.900 €', '/leistungen/ki-software']];
 const voice = { 'fischer-geserich': review.timon, 'michaelshof-sammatz': review.ilyes };
@@ -103,7 +103,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <h2 class="big" id="h-rv">Fragen Sie nicht uns. <i class="aw">Fragen Sie unsere Kunden.</i></h2>
       <div class="vox-g">
         <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
-        <div class="vox-n"><p><b>4,9</b> <i class="aw">von 5</i></p><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><span>So bewerten uns unsere Kunden bei Google.</span></div>
+        <div class="vox-n"><p><b>4,9</b> <i class="aw">von 5</i></p><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><span>So bewerten uns unsere Kunden bei Google.</span><a class="vox-u" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></div>
         {['kim', 'boris', 'gary'].map((id) => review[id]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption></figure>)}
       </div>
     </div>
