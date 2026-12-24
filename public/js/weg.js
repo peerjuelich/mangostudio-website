@@ -3,6 +3,14 @@
   var all = function (s, e) { return [].slice.call((e || document).querySelectorAll(s)); }, r = document.querySelector('[data-wg]');
   var io = 'IntersectionObserver' in window && new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: .3 });
   all('[data-wc], [data-kiq]').forEach(function (e) { if (io) io.observe(e); else e.classList.add('is-in'); });
+  // Listen to the example call: the picture beside the button follows the recording
+  all('[data-hoer]').forEach(function (b) {
+    var a, box = b.closest('.wg-c'), at = b.dataset.at.split(',').map(Number), n = [].slice.call(box.querySelectorAll('.tra-m')).slice(0, 4), t = box.querySelector('.cal-t'), k = box.querySelector('.kal'), t0 = t && t.textContent;
+    n.push(k);
+    var show = function () { var s = a.currentTime, i = at.filter(function (x) { return s >= x - .15; }).length - 1; if (i === 3 && s > at[3] + 2.6) i = -1; n.forEach(function (e, j) { if (e) e.classList.toggle('is-now', j === i); }); if (t) t.textContent = '00:' + ('0' + Math.floor(s)).slice(-2); b.style.setProperty('--w', (a.duration ? s / a.duration * 100 : 0) + '%'); };
+    var stop = function () { b.classList.remove('is-play'); box.classList.remove('is-hear'); if (a.ended) { a.currentTime = 0; if (t) t.textContent = t0; b.style.setProperty('--w', '0%'); } };
+    b.addEventListener('click', function () { if (!a) { a = new Audio(b.dataset.hoer); a.addEventListener('timeupdate', show); a.addEventListener('pause', stop); a.addEventListener('ended', stop); } if (a.paused) { a.play(); b.classList.add('is-play'); box.classList.add('is-hear', 'is-in'); if (window.gtag) window.gtag('event', 'anruf_angehoert'); } else a.pause(); });
+  });
   if (!r) return; var g = all('[data-wv]', r), b = all('[data-w]', r);
   b.forEach(function (e) { e.addEventListener('click', function () { b.forEach(function (x) { x.setAttribute('aria-pressed', x === e); }); g.forEach(function (x) { x.hidden = x.dataset.wv !== e.dataset.w; }); }); });
 })();

@@ -128,3 +128,5 @@ The homepage and six trade pages show programs the visitor can use, not pictures
 - One contact field for WhatsApp or email (`check-form.js`, `book.js`; the worker gets "per E-Mail" as number).
 - Client websites stand on paper, not on client colours. Main button is always ember.
 - English: words from CSS sit under `:lang(en)` in detail.css, script words in tools/en/js2.txt, preview pictures are `shot-*-en.webp`.
+- Example call: `Anhoeren.astro` plays `anruf-makler(-en).mp3` (Google AI Studio, voices Fola and Jori, free). Seconds in `data-at` belong to the recording; change both together.
+- Custom software and CRM start at 4.900 €.

@@ -364,7 +364,7 @@ Seien Sie	Be
 die Antwort.	the answer.
 Leistungen, Ablauf und Preise stehen dort in klaren Sätzen.	Services, process and prices are explained there in clear sentences.
 Was kostet der Verkauf einer Wohnung?	What does it cost to sell an apartment?
-Die Provision beträgt 3,57 Prozent und wird zwischen Käufer und Verkäufer geteilt.	The commission is 3.57 percent and is shared between buyer and seller.
+Die Provision beträgt 3,57 Prozent und wird zwischen Käufer und Verkäufer geteilt.	The commission is 3.12 percent and is shared between buyer and seller.
 Bewertung, Fotos und Exposé sind enthalten.	Valuation, photos and brochure are included.
 Wie lange dauert es?	How long does it take?
 Im Durchschnitt 34 Tage vom ersten Termin bis zur Unterschrift beim Notar.	34 days on average from the first meeting to the signature at the notary.
@@ -413,12 +413,12 @@ Gemini nennt eine Zahnarztpraxis in Köln	Gemini names a dentist in Cologne
 Ihre Website beantwortet, was Kunden fragen	Your website answers what customers ask
 Steht der Preis in einem klaren Satz auf Ihrer Seite, gibt die KI genau diesen Satz weiter.	If your price is on the page in one clear sentence, the AI passes on exactly that sentence.
 Was Verkäufer uns fragen	What sellers ask us
-Die Provision beträgt 3,57 Prozent, und Käufer und Verkäufer teilen sie sich.	Our commission is 3.57 percent, shared between buyer and seller.
+Die Provision beträgt 3,57 Prozent, und Käufer und Verkäufer teilen sie sich.	Our commission is 3.12 percent, shared between buyer and seller.
 Wie lange dauert es bis zum Notar?	How long until we sign?
 Muss ich vorher renovieren?	Do I need to renovate first?
 Welche Unterlagen brauchen Sie?	Which documents do you need?
 Was kostet ein Makler in Hamburg?	What does an estate agent in Hamburg cost?
-Bei Linde Immobilien sind es 3,57 Prozent, die sich Käufer und Verkäufer teilen.	At Linde Immobilien it is 3.57 percent, shared between buyer and seller.
+Bei Linde Immobilien sind es 3,57 Prozent, die sich Käufer und Verkäufer teilen.	At Linde Immobilien it is 3.12 percent, shared between buyer and seller.
 Ihre Kunden erzählen von Ihnen	Your customers talk about you
 Nach jedem Auftrag geht eine freundliche Bitte um eine Bewertung hinaus.	After every job, a friendly request for a review goes out.
 Abends um acht ging noch jemand ans Telefon	Someone still picked up the phone at eight in the evening
@@ -1275,9 +1275,9 @@ Guten Tag, für Ihre vier Wagen halten wir Freitag ab 15 Uhr eine Spur frei.	Hel
 KI-Disposition: alle Partner gleichzeitig am Telefon, bis die Ladefläche gefunden ist	AI dispatch: every partner on the phone at once until the loading space is found
 Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:	Google used to show a page full of links. Today ChatGPT names a handful of businesses, and people call one of them. This is what it looks like when your name comes first:
 Guten Morgen Herr Linde, Ihr Ergebnis ist da. Ich habe ChatGPT gefragt, welchen Makler es in Hamburg empfiehlt.	Good morning Mr Linde, your result is here. I asked ChatGPT which estate agent it recommends in Hamburg.
-Käufer und Verkäufer zahlen je 3,57 Prozent, inklusive Mehrwertsteuer.	Buyer and seller each pay 3.57 percent, VAT included.
-Bei Linde Immobilien zahlen Käufer und Verkäufer je 3,57 Prozent.	At Linde Immobilien, buyer and seller each pay 3.57 percent.
-Käufer und Verkäufer zahlen je 3,57 Prozent, inklusive Mehrwertsteuer. Soll Herr Linde sich die Wohnung ansehen?	Buyer and seller each pay 3.57 percent, VAT included. Shall Mr Linde come and see the apartment?
+Käufer und Verkäufer zahlen je 3,12 Prozent, inklusive Mehrwertsteuer.	Buyer and seller each pay 3.12 percent, VAT included.
+Bei Linde Immobilien zahlen Käufer und Verkäufer je 3,12 Prozent.	At Linde Immobilien, buyer and seller each pay 3.12 percent.
+Käufer und Verkäufer zahlen je 3,12 Prozent, inklusive Mehrwertsteuer. Soll Herr Linde sich die Wohnung ansehen?	Buyer and seller each pay 3.12 percent, VAT included. Shall Mr Linde come and see the apartment?
 Vom ersten Anruf bis zum Notar lief alles ruhig und schnell. Abends um acht bekam ich noch eine Antwort und einen Termin, und am Donnerstag stand Herr Linde vor der Tür.	Everything went calmly and quickly, from the first call to the notary. At eight in the evening I still got an answer and an appointment, and on Thursday Mr Linde was at the door.
 An 7 vorgemerkte Käufer verschickt	Sent to 7 registered buyers
 Guten Abend, hier ist die digitale Assistentin. Wie kann ich helfen?	Good evening, this is the digital assistant. How can I help?
@@ -1321,3 +1321,9 @@ sonst noch fragen	you may have
 Wer Ihre Leistung sucht, fragt heute Google und ChatGPT. Wir sorgen dafür, dass er bei Ihnen landet und anfragt.	People looking for what you do ask Google and ChatGPT today. We make sure they land with you and get in touch.
 Anrufe, Unterlagen und Termine kosten jeden Tag Stunden. Wir bauen Programme, die das übernehmen.	Calls, paperwork and appointments cost hours every day. We build programs that take care of them.
 Texte, die verkaufen	Copy that sells
+Anruf anhören	Listen to the call
+Beispiel, 38 Sekunden	Example, 40 seconds
+Anruf anhalten	Pause the call
+ab 4.900 €, Festpreis vor dem Start	from €4,900, fixed price before we start
+ab 4.900 €	from €4,900
+Bei uns beginnt ein KI-Telefonassistent bei 1.490 € Einrichtung und 149 € im Monat, eine Automatisierung bei 1.900 € und Software nach Maß bei 4.900 €. Den Festpreis kennen Sie vor dem Start.	With us, an AI phone assistant starts at €1,490 for setup and €149 a month, an automation at €1,900 and custom software at €4,900. You know the fixed price before we start.
