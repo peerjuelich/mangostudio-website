@@ -16,22 +16,26 @@
    [
     "Signale festlegen",
     "Wir klären mit Ihnen, woran man Ihren nächsten Kunden früh erkennt: ein Eintrag im Handelsregister, eine Stellenanzeige, ein neuer Standort bei Google Maps.",
-    "Sie suchen gezielt."
+    "/wissen/lead-radar",
+    "Artikel lesen"
    ],
    [
     "Quellen beobachten",
     "Das Radar durchsucht die öffentlichen Quellen, in denen diese Signale auftauchen, in dem Rhythmus, den Sie brauchen.",
-    "Nichts geht durch."
+    "/wissen/automatisch-neue-kunden-finden",
+    "Artikel lesen"
    ],
    [
     "Liste liefern",
     "Sie bekommen eine Liste mit Unternehmen, Anlass und Kontakt, auf einer geschützten Seite mit Filtern und Export nach Excel.",
-    "Eine fertige Liste jeden Morgen."
+    "/leistungen/crm",
+    "CRM nach Maß"
    ],
    [
     "Zuerst anrufen",
     "Ihr Vertrieb meldet sich, bevor es andere tun. Wie der erste Kontakt aussieht, entscheiden Sie.",
-    "Sie sind vor der Konkurrenz da."
+    "/wissen/neukundengewinnung-kleine-unternehmen",
+    "Artikel lesen"
    ]
   ],
   "steps": null,
@@ -82,22 +86,26 @@
    [
     "Antworten auf allen Kanälen",
     "Telefon, WhatsApp, E-Mail und Website-Chat mit einer Rezeption, die Ihr Angebot kennt.",
-    "Keine Anfrage bleibt unbeantwortet."
+    "/wissen/ki-rezeption",
+    "Artikel lesen"
    ],
    [
     "Termine direkt im Kalender",
     "Die Rezeption bietet freie Zeiten an und trägt den Termin ein.",
-    "Weniger Telefonate, mehr gebuchte Termine."
+    "/leistungen/backoffice-automatisierung",
+    "Automatisierung"
    ],
    [
     "Übergabe an Ihr Team",
     "Was ein Mensch klären muss, kommt mit allen Angaben bei der richtigen Person an.",
-    "Name, Nummer und Anliegen stehen schon dabei."
+    "/leistungen/crm",
+    "CRM nach Maß"
    ],
    [
     "Ihre Regeln, Ihre Sprache",
     "Sie legen fest, was die Rezeption sagt und was nicht. Sie antwortet auf Deutsch, Englisch und weiteren Sprachen.",
-    "Sie bestimmen Anrede, Ton und Grenzen."
+    "/wissen/was-kostet-ki-telefonassistent",
+    "Artikel lesen"
    ]
   ],
   "steps": null,
@@ -147,32 +155,38 @@
    [
     "KI-Assistenten für Ihr Team",
     "Ein Assistent, der Ihre Unterlagen kennt und Fragen Ihres Teams beantwortet.",
-    "Wissen ist sofort da, statt gesucht zu werden."
+    "/wissen/firmendaten-chatgpt-sicher",
+    "Artikel lesen"
    ],
    [
     "Dashboards",
     "Umsatz, Zahlungen, Aufträge und Lager auf einen Blick, jeden Morgen aktuell.",
-    "Entscheidungen auf Grundlage von Zahlen."
+    "/ergebnisse/sammatz-finanz-dashboard",
+    "Beispiel ansehen"
    ],
    [
     "Kunden- und Mitarbeiterportale",
     "Ein Ort, an dem Kunden oder Mitarbeiter Unterlagen, Termine und Status sehen.",
-    "Weniger Rückfragen per Telefon und Mail."
+    "/wissen/individuelle-software-oder-standard",
+    "Artikel lesen"
    ],
    [
     "Shops und Verkaufssysteme",
     "Ein Shop für Ihren Laden oder Hofladen, verbunden mit Lager und Buchhaltung.",
-    "Jeder Verkauf ist sofort überall eingetragen."
+    "/ergebnisse/sammatz-pavone-shop",
+    "Beispiel ansehen"
    ],
    [
     "Dokumente lesen und ablegen",
     "Rechnungen, Verträge und Formulare werden erkannt, ausgelesen und richtig abgelegt.",
-    "Keine Abtipparbeit mehr."
+    "/leistungen/backoffice-automatisierung",
+    "Automatisierung"
    ],
    [
     "Eigene Werkzeuge für Ihren Vertrieb",
     "Angebote in Minuten, passende Texte für jeden Kunden, Auswertungen auf Knopfdruck.",
-    "Mehr Zeit für Kunden."
+    "/leistungen/crm",
+    "CRM nach Maß"
    ]
   ],
   "steps": null,
@@ -225,22 +239,26 @@
    [
     "Ihre Vertriebsschritte als Ablauf",
     "Jede Anfrage durchläuft genau die Schritte, die Ihr Vertrieb geht.",
-    "Sie sehen jederzeit, wo jeder Kunde steht."
+    "/wissen/eigenes-crm-oder-abo",
+    "Artikel lesen"
    ],
    [
     "Anfragen landen automatisch",
     "Website, E-Mail, Telefon und WhatsApp schreiben direkt ins CRM.",
-    "Keine Anfrage geht verloren."
+    "/wissen/software-verbinden",
+    "Artikel lesen"
    ],
    [
     "Erinnerungen zum Nachfassen",
     "Offene Angebote melden sich nach ein paar Tagen von selbst.",
-    "Mehr Angebote werden zu Aufträgen."
+    "/leistungen/backoffice-automatisierung",
+    "Automatisierung"
    ],
    [
     "Auswertung auf einen Blick",
     "Wie viele Anfragen, wie viele Angebote, wie viele Aufträge, aus welcher Quelle.",
-    "Sie wissen, welcher Kanal sich lohnt."
+    "/leistungen/ki-software",
+    "Software nach Maß"
    ]
   ],
   "steps": null,
@@ -286,32 +304,38 @@
    [
     "Büro-Assistent im Chat",
     "Sie schicken ein Foto oder eine Sprachnachricht, der Assistent legt den Auftrag an.",
-    "Aufträge sind erfasst, ohne dass jemand tippen muss."
+    "/wissen/ki-automatisierung-kleine-unternehmen",
+    "Artikel lesen"
    ],
    [
     "Belege und Kontoauszüge ordnen",
     "Belege werden erkannt, zugeordnet und für die Steuerberatung vorbereitet.",
-    "Der Monatsabschluss wird kürzer."
+    "/ergebnisse/sammatz-finanz-dashboard",
+    "Beispiel ansehen"
    ],
    [
     "Angebotsentwürfe",
     "Aus Ihrer Notiz wird ein Angebot mit Ihren Preisen. Ihr Kunde nimmt es online an und kann gleich anzahlen.",
-    "Angebote gehen schneller raus."
+    "/demos/angebote-schreiben-mit-ki",
+    "Demo ansehen"
    ],
    [
     "Bewertungen und Nachfassen",
     "Nach jedem Auftrag geht die Bitte um eine Bewertung raus, offene Angebote werden freundlich erinnert.",
-    "Mehr Bewertungen, mehr Aufträge."
+    "/wissen/mehr-google-bewertungen",
+    "Artikel lesen"
    ],
    [
     "Automatische Datenübergabe",
     "Eine neue Bestellung, ein neuer Kunde oder ein neuer Termin landet sofort in allen Programmen, die ihn brauchen.",
-    "Keine Abtipparbeit mehr."
+    "/wissen/software-verbinden",
+    "Artikel lesen"
    ],
    [
     "Berichte aus allen Programmen",
     "Zahlen aus Shop, Buchhaltung und Werbung in einem Bericht.",
-    "Ein Blick statt fünf Logins."
+    "/leistungen/ki-software",
+    "Software nach Maß"
    ]
   ],
   "steps": null,
@@ -457,22 +481,26 @@
    [
     "Design, das zu Ihrer Marke passt",
     "Kein Baukasten-Look, sondern eine Website, die nach Ihnen aussieht.",
-    "Kunden vertrauen Ihnen schneller."
+    "/wissen/was-kostet-eine-website",
+    "Artikel lesen"
    ],
    [
     "Rechner und Konfiguratoren",
     "Besucher stellen sich ihr Angebot selbst zusammen und sehen sofort, was es kostet.",
-    "Anfragen kommen mit allen Angaben."
+    "/demos/angebot-band-buchen",
+    "Demo ansehen"
    ],
    [
     "Technik für Google und KI",
     "Schnell, sauber aufgebaut und für Suchmaschinen lesbar.",
-    "Besser gefunden."
+    "/wissen/website-relaunch-seo",
+    "Artikel lesen"
    ],
    [
     "Anfragen direkt ins CRM",
     "Formulare, WhatsApp und Terminbuchung, verbunden mit Ihrer Software.",
-    "Keine Anfrage geht verloren."
+    "/leistungen/crm",
+    "CRM nach Maß"
    ]
   ],
   "steps": null,
@@ -518,32 +546,38 @@
    [
     "Kampagnen für die richtigen Suchen",
     "Wir wählen Suchbegriffe, hinter denen Kaufabsicht steht.",
-    "Weniger Streuverlust."
+    "/wissen/was-kostet-google-ads",
+    "Artikel lesen"
    ],
    [
     "Seiten, die zur Anzeige passen",
     "Jede Anzeige führt auf eine Seite, die genau dieses Angebot zeigt.",
-    "Mehr Anfragen pro Klick."
+    "/leistungen/websites",
+    "Websites"
    ],
    [
     "Messung von Anfragen und Anrufen",
     "Wir messen Formulare, Anrufe und WhatsApp-Nachrichten.",
-    "Sie wissen, was jede Anfrage kostet."
+    "/wissen/lohnt-sich-google-ads",
+    "Artikel lesen"
    ],
    [
     "Monatsbericht in einfachen Worten",
     "Jeden Monat sehen Sie Budget, Anfragen und unsere nächsten Schritte.",
-    "Volle Klarheit über Ihr Budget."
+    "/wissen/google-ads-oder-seo",
+    "Artikel lesen"
    ],
    [
     "Kurzvideos",
     "Ideen, Skripte und Schnitt für Videos, die zu Ihrer Marke passen.",
-    "Mehr Reichweite."
+    "/wissen/lohnt-sich-tiktok-fuer-unternehmen",
+    "Artikel lesen"
    ],
    [
     "Newsletter und Abläufe",
     "E-Mails, die zur richtigen Zeit an die richtigen Kunden gehen.",
-    "Mehr Wiederkäufe."
+    "/leistungen/backoffice-automatisierung",
+    "Automatisierung"
    ]
   ],
   "steps": null,
@@ -592,32 +626,38 @@
    [
     "Ablauf-Analyse",
     "Wir gehen mit Ihnen durch Ihre wichtigsten Abläufe und markieren, wo Zeit verloren geht.",
-    "Sie sehen schwarz auf weiß, wo sich KI lohnt."
+    "/wissen/ki-einfuehren-plan",
+    "Artikel lesen"
    ],
    [
     "KI-Fahrplan",
     "Ein Plan mit den drei Projekten, die Ihnen am meisten bringen, mit Aufwand, Kosten und Reihenfolge.",
-    "Sie investieren zuerst dort, wo es sich am schnellsten rechnet."
+    "/wissen/ki-automatisierung-kleine-unternehmen",
+    "Artikel lesen"
    ],
    [
     "Prototyp mit Ihren Daten",
     "Für das wichtigste Projekt bauen wir eine erste Version, damit Sie sehen, wie es im Alltag arbeitet.",
-    "Sie entscheiden auf Grundlage eines laufenden Systems."
+    "/leistungen/ki-software",
+    "Software nach Maß"
    ],
    [
     "Eingerichtete KI-Arbeitsplätze",
     "Ein gemeinsamer Zugang für Ihr Team mit Vorlagen für Ihre häufigsten Aufgaben.",
-    "Alle arbeiten auf dieselbe Weise und mit denselben Regeln."
+    "/wissen/firmendaten-chatgpt-sicher",
+    "Artikel lesen"
    ],
    [
     "Anbindung an Ihre Software",
     "Die KI greift auf die Daten zu, die sie braucht, und auf keine anderen.",
-    "Antworten auf Grundlage Ihrer eigenen Unterlagen."
+    "/wissen/software-verbinden",
+    "Artikel lesen"
    ],
    [
     "Schulung mit Ihren Aufgaben",
     "Wir üben mit Beispielen aus Ihrem Alltag, nicht mit Theorie.",
-    "Ihr Team kann das Gelernte am nächsten Tag anwenden."
+    "/wissen/ki-schulung-mitarbeiter",
+    "Artikel lesen"
    ]
   ],
   "steps": null,

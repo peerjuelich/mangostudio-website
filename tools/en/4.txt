@@ -3453,3 +3453,5 @@ peerjuelich.com	peerjuelich.com
 Handy wählen	Choose a phone
 In der Apple Wallet, neben der Bankkarte. Ihre Kunden brauchen keine App.	In Apple Wallet, next to the bank card. Your customers need no app.
 In der Google Wallet, neben der Bankkarte. Ihre Kunden brauchen keine App.	In Google Wallet, next to the bank card. Your customers need no app.
+Demo ansehen	See the demo
+Beispiel ansehen	See the example
