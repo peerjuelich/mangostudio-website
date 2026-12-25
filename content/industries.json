@@ -190,6 +190,11 @@
         "Bestenlisten und Reddit fließen vor allem bei Google mit ein.",
         "Wir bringen Ihre Produkte dorthin, wo über Ihre Kategorie gesprochen wird."
       ]
+    ],
+    "heard_fix": [
+      "Eigener Shop, bei dem die ganze Marge bei Ihnen bleibt",
+      "Seiten, die auch ohne Anzeigen gefunden werden",
+      "Ein Kundenservice, der Lieferfragen sofort beantwortet"
     ]
   },
   {
@@ -379,6 +384,11 @@
         "Google zitiert Makler, die Fragen zu ihrem Stadtteil und zur Bewertung selbst beantworten.",
         "Wir bauen Ihnen eine Seite je Stadtteil und eine zur Immobilienbewertung."
       ]
+    ],
+    "heard_fix": [
+      "Eigene Seiten, über die Eigentümer Sie direkt finden",
+      "Ein Lead-Radar, der Eigentümer in Ihrem Gebiet meldet",
+      "Eine Website, die Ihr Büro und Ihre Erfolge zeigt"
     ]
   },
   {
@@ -554,6 +564,11 @@
         "Jameda und Doctolib tauchen in den Antworten regelmäßig auf.",
         "Wir bringen Ihre Profile dort auf denselben Stand wie Ihre Website."
       ]
+    ],
+    "heard_fix": [
+      "Eine KI-Rezeption, die jeden Anruf annimmt",
+      "Eine Website, die bei Google und ChatGPT erscheint",
+      "Online-Termine und Rezeptanfragen, die ohne Anruf laufen"
     ]
   },
   {
@@ -724,6 +739,11 @@
         "Deutschlands Experten, Handwerksratgeber und in Österreich Herold werden mitgelesen.",
         "Wir tragen Sie ein und halten Adresse und Telefon überall gleich."
       ]
+    ],
+    "heard_fix": [
+      "Angebote aus einer Sprachnotiz, noch auf der Baustelle",
+      "Ein Formular, das nach Adresse, Maßen und Fotos fragt",
+      "Eine eigene Seite für die Arbeiten, die Sie machen wollen"
     ]
   },
   {
@@ -897,6 +917,11 @@
         "Die Suche der Steuerberaterkammer und Seiten wie Trustlocal stützen die Empfehlung.",
         "Wir gleichen Ihre Einträge dort mit Ihrer Website ab."
       ]
+    ],
+    "heard_fix": [
+      "Ein Assistent, der fehlende Belege selbst anfordert",
+      "Weniger Handarbeit im Team, also Platz für neue Mandate",
+      "Eine Liste für jeden Mandanten, die sich selbst abhakt"
     ]
   },
   {
@@ -1070,6 +1095,11 @@
         "ChatGPT zeigt Preisniveau und Lage direkt neben dem Namen, auch wenn sie veraltet sind.",
         "Wir sorgen dafür, dass überall dieselben, aktuellen Angaben stehen."
       ]
+    ],
+    "heard_fix": [
+      "Direkte Buchung auf Ihrer Website, ohne Provision",
+      "Eine KI-Rezeption, die Reservierungen annimmt",
+      "Eine Website, die Lust auf Ihr Haus macht"
     ]
   },
   {
@@ -1242,6 +1272,11 @@
         "Schon Studios mit wenigen Dutzend Bewertungen werden empfohlen, wenn die Sterne stimmen.",
         "Wir fragen Ihre Mitglieder im richtigen Moment."
       ]
+    ],
+    "heard_fix": [
+      "Nachrichten, die nach dem Probetraining zum Vertrag führen",
+      "Ein Assistent, der Preise und Kurse sofort nennt",
+      "Ein Weg vom Gast der Plattform zum eigenen Mitglied"
     ]
   },
   {
@@ -1427,6 +1462,11 @@
         "ChatGPT zeigt Telefonnummer und Adresse gleich mit an.",
         "Wir sorgen dafür, dass jede Anfrage in Minuten beantwortet wird."
       ]
+    ],
+    "heard_fix": [
+      "Ein Lead-Radar, der jede Woche neue Verlader meldet",
+      "Eine Website, die Verlader bei Google und ChatGPT finden",
+      "Eigene Kunden, die direkt bei Ihnen anfragen"
     ]
   },
   {
@@ -1596,6 +1636,11 @@
         "Das Vermittlerregister und Das Örtliche werden mitgelesen.",
         "Wir gleichen Name, Adresse und Telefon überall ab."
       ]
+    ],
+    "heard_fix": [
+      "Seiten für Ihre Region, auf denen Sie vorn stehen können",
+      "Eine eigene Website statt Baukasten",
+      "Eine Bitte um Bewertung nach jedem guten Gespräch"
     ]
   },
   {
@@ -1778,6 +1823,11 @@
         "Brautpaare fragen nach Hochzeit und Ort zusammen.",
         "Wir bauen eine Seite für jede Stadt und jeden Anlass, für den Sie gebucht werden wollen."
       ]
+    ],
+    "heard_fix": [
+      "Eine Website, die zeigt, wie Sie klingen",
+      "Seiten für Firmenfeiern und Winterfeste",
+      "Ein Formular, das nach Datum, Ort und Budget fragt"
     ]
   }
 ]

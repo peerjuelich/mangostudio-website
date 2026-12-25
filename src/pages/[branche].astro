@@ -7,6 +7,7 @@ import Cta from '../components/Cta.astro';
 import Build from '../components/Build.astro';
 import Weg from '../components/Weg.astro';
 import { sceneOf } from '../data/branchen-home.js';
+import Wen from '../components/Wen.astro';
 import Calc from '../components/Calc.astro';
 import Ask from '../components/Ask.astro';
 import Faq from '../components/Faq.astro';
@@ -51,8 +52,8 @@ const schema = [
 
   <section class="trx" id="hoeren" aria-labelledby="h-ho">
     <div class="wx">
-      <div class="trx-h"><h2 id="h-ho">Kommt Ihnen das bekannt vor?</h2><p>Drei Dinge, die in vielen Betrieben Zeit und Geld kosten.</p></div>
-      <ul class="hrx">{d.heard.slice(0, 3).map((h) => <li>{h}</li>)}</ul>
+      <div class="trx-h"><h2 id="h-ho">Kommt Ihnen das bekannt vor?</h2><p>Drei Sätze, die wir oft hören, und was dagegen hilft.</p></div>
+      <ul class="hrz">{d.heard.slice(0, 3).map((h, i) => <li><p class="hrz-q">„{h}“</p><p class="hrz-a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg><span>Das bauen wir dafür</span>{d.heard_fix[i]}</p></li>)}</ul>
     </div>
   </section>
 
@@ -78,7 +79,7 @@ const schema = [
   <section class="s-x wn" id="empfohlen" aria-labelledby="h-wn">
     <div class="wx">
       <h2 class="h2" id="h-wn">Was entscheidet, wen ChatGPT in Ihrer Branche nennt</h2>
-      <ol>{d.named.map(([t, w, we]) => <li><h3>{t}</h3><p>{w}</p><p class="wn-w">{we}</p></li>)}</ol>
+      <ol>{d.named.map(([t, w, we], i) => <li><Wen slug={d.slug} n={i} /><h3>{t}</h3><p>{w}</p><p class="wn-w">{we}</p></li>)}</ol>
       {d.slug === 'immobilienmakler' && <div class="wn-t">
         <div><h3>Wie viele Bewertungen brauchen Sie in Ihrer Stadt?</h3><p>So viele Google-Bewertungen hat das Maklerbüro, das ChatGPT dort zuerst nennt.</p><a class="tl-a" href="/wissen/makler-in-chatgpt">Den ganzen Vergleich lesen</a></div>
         <table><caption class="vh-x">Google-Bewertungen des zuerst genannten Maklerbüros je Stadt</caption><tbody>{[['Lüneburg', '88'], ['Hannover', '106'], ['Hamburg', '175'], ['München', '214'], ['Bielefeld', '405'], ['Berlin', '1.360']].map(([c, n]) => <tr><th scope="row">{c}</th><td>{n}</td></tr>)}</tbody></table>
@@ -90,7 +91,7 @@ const schema = [
   <section class="sx" id="software" aria-labelledby="h-so">
     <div class="wx swx">
       <div class="swx-h"><h2 class="h2" id="h-so">Ihre Software bleibt. <em>Das bauen wir dazu.</em></h2><p>Zu jedem Programm sehen Sie, was wir daran anschließen und was Sie davon haben.</p></div>
-      <ul>{d.software.map(([n, h, w, g]) => <li><div class="app-ic">{apps(n).map((a) => <span><i style={a.c && `--c:${a.c}`} class:list={[a.d && 'is-d', a.p && 'is-l']} aria-hidden="true">{a.s || <svg viewBox="0 0 24 24"><path d={a.d || a.p} /></svg>}</i>{a.n}</span>)}</div><div><h3>{h}</h3><p>{w}</p></div><p class="swx-g"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg>{g}</p></li>)}</ul>
+      <ul>{d.software.map(([n, h, w, g]) => <li><div class="app-ic">{apps(n).map((a) => <span><i style={a.c && `--c:${a.c}`} class:list={[a.d && 'is-d', a.p && 'is-l', a.i && 'is-i']} aria-hidden="true">{a.i ? <img src={`/m/app/${a.i}.webp`} alt="" width="96" height="96" loading="lazy" /> : <svg viewBox="0 0 24 24"><path d={a.d || a.p} /></svg>}</i>{a.n}</span>)}</div><div><h3>{h}</h3><p>{w}</p></div><p class="swx-g"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg>{g}</p></li>)}</ul>
       <p class="swx-x">Ihr Programm steht nicht dabei? Wir prüfen vor dem Festpreis, wie es sich anschließen lässt. <a href="https://wa.me/4915783923929" target="_blank" rel="noopener">Kurz fragen</a></p>
     </div>
   </section>

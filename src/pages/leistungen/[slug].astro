@@ -116,6 +116,12 @@ const schema = [
       </div>
     </section>
 
+    {s.slug === 'backoffice-automatisierung' && <section class="bux" aria-labelledby="h-bx"><div class="wx">
+      <h2 class="h2" id="h-bx">Aus unserer Arbeit: <em>ein Buch in rund einer Stunde</em></h2>
+      <p class="sv-p">Für den Michaelshof Sammatz haben wir eine Automatisierung gebaut, die eingescannte Bücher übersetzt. Von Hand dauerte ein Buch rund 15 Stunden.</p>
+      <Buch /><p class="sv-u"><a class="b b-line" href="/ergebnisse/sammatz-buch-uebersetzer">Die ganze Geschichte</a></p>
+    </div></section>}
+
     <section class="sx sv-b" aria-labelledby="h-bu">
       <div class="wx">
         <h2 class="h2" id="h-bu">{{ 'ki-beratung': 'Was Sie bekommen', 'ki-sicherheit': 'Was wir für Sie machen' }[s.slug] || 'Was wir für Sie bauen'}</h2>

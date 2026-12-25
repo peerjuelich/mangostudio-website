@@ -28,15 +28,18 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
 </div>}
 
 {k === 'gewerbe' && <div class="dm-s gw" data-firms={JSON.stringify(firms)}>
-  <div class="gw-l"><div class="gw-h"><p><b data-o="z">{firms.length}</b> neue Betriebe heute Morgen</p><div class="dm-sg" role="group" aria-label="Signal">{[['', 'Alle'], ['bald', 'Eröffnet bald'], ['neu', 'Neu gegründet'], ['team', 'Stellt ein']].map(([g, x], i) => <button type="button" data-g={g} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div></div>
-    <ul>{firms.map((f, i) => <li data-g={f.g}><button type="button" data-f={i} class:list={[i === 0 && 'is-on']}><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" /><circle class="v" cx="22" cy="22" r="19" pathLength="100" stroke-dasharray={`${f.c} 100`} /><text x="22" y="27" text-anchor="middle">{f.c}</text></svg><span><b>{f.n}</b><i>{f.b}, {f.o}</i></span><em>{f.s}</em></button></li>)}</ul></div>
-  <div class="gw-d"><p class="gw-s" data-o="s"></p><p class="gw-n" data-o="n"></p><p class="gw-b" data-o="b"></p>
+  <div class="gw-n1" aria-hidden="true"><p><i data-firm-i>I</i><b data-firm>Ihr Büro</b></p><ul>{[['Heute', 'M12 4v2M12 18v2M4 12h2M18 12h2M6.500 6.500l1.400 1.400M16.100 16.100l1.400 1.400M6.500 17.500l1.400-1.400M16.100 7.900l1.400-1.400M12 8.500a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7z', 6], ['Kontakte', 'M9 11.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM3 20c0-3.500 2.500-5.500 6-5.500s6 2 6 5.500M16 5a3.500 3.500 0 0 1 0 6.500M17.500 15c2 .700 3.500 2.300 3.500 5'], ['Angebote', 'M6 3h9l4 4v14H6zM9 12h7M9 16h5'], ['Termine', 'M4 6h16v14H4zM4 10h16M8 3.500V8M16 3.500V8'], ['Verträge', 'M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6zM9 12l2 2 4-4'], ['Auswertung', 'M5 20V10M12 20V4M19 20v-7']].map(([n, d, z], i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={d} /></svg>{n}{z && <u>{z}</u>}</li>)}</ul><p class="gw-me"><i>L</i><span><b>Lena</b>Vertrieb</span></p></div>
+  <div class="gw-t"><p><span>Neu heute Morgen</span><b><u data-o="z">{firms.length}</u> Betriebe</b></p><p><span>Möglich im Jahr</span><b data-o="m"></b></p><p><span>Vereinbart</span><b data-o="v">0 €</b><i><u data-o="w"></u></i></p><p><span>Angerufen</span><b data-o="a">0 von {firms.length}</b><i class="is-p" aria-hidden="true">{firms.map(() => <s></s>)}</i></p></div>
+  <div class="gw-l"><div class="gw-h"><p>Wen Sie heute anrufen</p><div class="dm-sg" role="group" aria-label="Signal">{[['', 'Alle'], ['bald', 'Eröffnet bald'], ['neu', 'Neu gegründet'], ['team', 'Stellt ein']].map(([g, x], i) => <button type="button" data-g={g} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div></div>
+    <ul>{firms.map((f, i) => <li data-g={f.g}><button type="button" data-f={i} class:list={[i === 0 && 'is-on']}><u class="gw-i" style={`--a:${col[i % 6]}`} aria-hidden="true">{f.w.replace('Dr. ', '').split(' ').map((x) => x[0]).join('')}</u><span><b>{f.n}</b><i>{f.b}, {f.o}</i></span><em>{f.s}</em><svg viewBox="0 0 44 44" aria-label={`Chance ${f.c} von 100`}><circle cx="22" cy="22" r="19" /><circle class="v" cx="22" cy="22" r="19" pathLength="100" stroke-dasharray={`${f.c} 100`} /><text x="22" y="27" text-anchor="middle">{f.c}</text></svg></button></li>)}</ul></div>
+  <div class="gw-d"><div class="gw-k"><p class="gw-n" data-o="n"></p><p class="gw-b" data-o="b"></p><p class="gw-s" data-o="s"></p></div>
+    <p class="gw-c"><i data-o="i" aria-hidden="true"></i><span><b data-o="p1"></b><u data-o="p2"></u></span></p>
+    <div class="gw-v"><p>Was der Radar gesehen hat</p><ol data-o="ev"></ol></div>
     <div class="gw-p"><p>Was der Betrieb jetzt braucht</p><div data-o="p"></div></div>
-    <blockquote data-o="f"></blockquote>
+    <div class="gw-f"><p>So fangen Sie an</p><blockquote data-o="f"></blockquote></div>
     <div class="gw-a"><button class="b b-ember" type="button" data-a="ja">Termin vereinbart</button><button class="b" type="button" data-a="no">Nicht erreicht</button></div>
     <div class="gw-e"><p data-o="e"></p><p>Morgen früh stehen hier die nächsten Betriebe.</p><button class="b" type="button" data-re>Noch einmal</button></div>
   </div>
-  <div class="gw-t"><p><span>Möglich heute</span><b data-o="m"></b></p><p><span>Vereinbart</span><b data-o="v">0 €</b></p><i><u data-o="w"></u></i></div>
 </div>}
 
 {k === 'karte' && <div class="dm-s dsk skd" data-c={JSON.stringify(guests)}>

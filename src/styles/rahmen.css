@@ -1,0 +1,34 @@
+/* Client work in cards: the whole screen is visible, with air around it, never cut at the edge. */
+.rk-v.is-work, .rc.is-1 .rk-v.is-work, .rc.is-2 .rk-v.is-work, .stl-v.stl-w, .tk.is-3 .stl-v.stl-w, .tk.is-4 .stl-v.stl-w { height: auto; min-height: 0; aspect-ratio: 16 / 11.300; padding: 0; border-radius: 20px !important; }
+.rk-v.is-work > img, .stl-w .wk-d2 { position: absolute; inset: 0; left: 0; top: 0; margin: auto; width: 86%; height: auto; max-width: none; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; border-radius: 11px; box-shadow: 0 0 0 1px rgba(18, 18, 18, .07), 0 22px 44px -22px rgba(18, 18, 18, .42); }
+.rk-v.is-fz > .fz, .stl-w > .fz, .tk.is-4 .stl-w > .fz { left: 0; right: 0; top: 50%; translate: 0 -50%; margin: 0 auto; width: 83%; }
+.rk-v.is-fz > :is(.prb, .buf), .stl-w > :is(.prb, .buf), .tk.is-3 .stl-w > :is(.prb, .buf), .tk.is-4 .stl-w > :is(.prb, .buf) { left: 7%; right: 7%; top: 50%; translate: 0 -50%; width: auto; transform: none; }
+.is-fz .buf > ol, .stl-w .buf > ol { display: block !important; } .is-fz .buf > ol > li:not(:nth-child(3)), .stl-w .buf > ol > li:not(:nth-child(3)) { display: none; } .is-fz .buf > ol > li::after, .stl-w .buf > ol > li::after { display: none; } .is-fz .buf .buf-z, .stl-w .buf .buf-z { margin-top: 10px; padding: 13px 18px; font-size: 14px; } .is-fz .buf .buf-z b, .stl-w .buf .buf-z b { font-size: 18px; } .is-fz .buf li > p, .stl-w .buf li > p { display: none; }
+.is-fz .prb .prb-t, .stl-w .prb .prb-t { display: none; } @container (max-width: 560px) { .is-fz .prb-n, .stl-w .prb-n { display: none; } } .is-fz .prb-b, .stl-w .prb-b { height: 92px; }
+/* Two clients: two large pictures side by side, one client: picture and text share the row */
+.rc.is-2 .rk { flex-direction: column; } .rc.is-2 .rk:not(.is-own) .rk-t { padding: 18px 0 0 !important; justify-content: flex-start; } .rc.is-2 .rk-v, .rc.is-2 .rk-v.has-ph { flex: none; width: 100%; height: auto; min-height: 0; aspect-ratio: 16 / 11.300; border-radius: 20px; } .rc.is-1 .rk-v { flex-basis: 50%; aspect-ratio: 16 / 10; }
+.rk-v.has-ph { border-radius: 20px; } .rc:not(.is-1):not(.is-2) .rk-v.has-ph { height: auto; aspect-ratio: 16 / 11.300; }
+/* The three sites at the top of /leistungen/websites */
+.wbs a, .wbs a:first-child, .wbs a:not(:first-child) { height: auto; padding: 88px clamp(20px, 5%, 72px) clamp(24px, 4%, 56px); box-sizing: border-box; } .wbs a img, .wbs a:first-child img, .wbs a:not(:first-child) img { position: static; display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; border-radius: 14px; }
+@media (max-width: 900px) { .wbs a, .wbs a:first-child, .wbs a:not(:first-child) { height: auto; padding: 68px 16px 16px; } }
+@media (max-width: 767px) { .rc.is-1 .rk-v { flex-basis: auto; } }
+/* Book translator on the automation page */
+.bux { padding-top: var(--air); } .bux .buf { margin-top: 36px; }
+@media (prefers-color-scheme: dark) { .rk-v.is-work > img, .stl-w .wk-d2 { box-shadow: 0 0 0 1px rgba(255, 255, 255, .09), 0 24px 48px -20px #000; } }
+/* The booking button in the header has the size of the large button on the pages; once the visitor scrolls, the bar gets slimmer */
+@media (min-width: 1200px) { .hd { --hh: 96px; transition: height .3s var(--go, ease); } .hd > .hd-book { height: 56px; padding: 0 30px; font-size: 17px; transition: color .28s .04s, height .3s, padding .3s, font-size .3s; } .vh { margin-top: -96px; } .hd.is-low { --hh: 72px; } .hd.is-low > .hd-book { height: 46px; padding: 0 22px; font-size: 16px; } }
+.rk-v.is-work > img, .stl-w .wk-d2, .wbs a img, .wbs a:first-child img, .wbs a:not(:first-child) img { aspect-ratio: 16 / 9.300; }
+@media (min-width: 768px) { .tk:not(.is-3):not(.is-4) .stl-v.stl-w { aspect-ratio: auto; height: clamp(300px, 34vw, 560px); } }
+.stl-w .wk-p2 { left: auto !important; right: 5% !important; }
+/* Calendar of the practice: half hours need room for two lines, a slot that was just filled keeps its colour under the mouse */
+@media (min-width: 901px) { .dm-praxis .dm-s { height: 728px !important; } }
+.dy-g button.is-new, .dy-g button.is-new:hover { background: #FF582D !important; }
+@container (max-width: 380px) { .stl-w .buf .buf-z { display: none; } }
+.vox-g.is-team { margin-top: 0; }
+.vox-g.is-team blockquote { margin-left: 0; margin-right: 0; } .vox-g.is-team figure { background: var(--panel); border-radius: 24px; } .vox-g.is-team .vox-b { padding: 30px 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; } .vox-g.is-team figcaption { display: grid; gap: 2px; color: var(--graphite); } .vox-g.is-team figcaption b { color: var(--ink); }
+:is(.rk-v, .stl-w) .buf > ol > li:nth-child(3) { padding: 0; background: none; box-shadow: none !important; border: 0; } :is(.rk-v, .stl-w) .buf > ol > li > div { margin-bottom: 0; background: #fff; }
+.stx .we, .vox-g.is-team .vox-n { border-radius: 24px; }
+.vox-g.is-team > * { margin: 0; } .vox-g.is-team { gap: 16px; }
+.fz .fz-x { gap: .5em; } .fz .fz-x u { padding-left: .85em; padding-right: .85em; white-space: nowrap; }
+/* Check marks beside text: one and a half times the height of a capital letter */
+.qm-c li i { width: 1.080em; height: 1.080em; }

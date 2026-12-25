@@ -37,3 +37,13 @@
   all('.cst').forEach(function (e) { seen(e, function () { if (!e.classList.contains('go')) play(e); }); });
   mine();
 })();
+
+// Pictures further down load long before the visitor gets there, so none appears late.
+(function () {
+  if (!window.IntersectionObserver || (navigator.connection && navigator.connection.saveData)) return;
+  var go = function () {
+    var io = new IntersectionObserver(function (x) { x.forEach(function (e) { if (e.isIntersecting) { e.target.loading = 'eager'; io.unobserve(e.target); } }); }, { rootMargin: (innerWidth < 800 ? 1600 : 3200) + 'px 0px' });
+    document.querySelectorAll('img[loading=lazy]').forEach(function (i) { io.observe(i); });
+  };
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();

@@ -158,3 +158,12 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 - The town on the radar moves only when someone drags it.
 - Pictures wipe in only after they have loaded.
 - Almost white greys get a dark partner on their own (`rest` in `scripts/dark.mjs`), so hover states stay readable at night.
+
+## 25 December 2026, Peer's list checked sentence by sentence
+- Client screens in cards are shown whole (`rahmen.css`), never cut at the edge.
+- The three points "Was entscheidet, wen ChatGPT nennt" each carry a drawing: `src/data/wen.js`, `Wen.astro`, `wen.css`.
+- Worries ("Kommt Ihnen das bekannt vor?") always stand with their answer: `heard_fix` in `content/industries.json`.
+- Program logos: `public/m/app/NAME.webp`, 96 pixels, name in lower case without spaces.
+- CRM demo and the WhatsApp look: `crm.css`. Demo previews show the readable part of the screen, not the whole one.
+- The header button has the size of the large page button (56), 46 while scrolling.
+- `public/_headers` lets browsers keep fonts and pictures. A picture that changes under the same name reaches returning visitors up to a week later, so give it a new name if it matters.
