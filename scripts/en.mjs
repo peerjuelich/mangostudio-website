@@ -67,7 +67,7 @@ for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8'
       x = x.replace(/\shref="(\/[^"#?]*)([#?][^"]*)?"/, (m, u, r = '') => { const c = u.length > 1 ? u.replace(/\/$/, '') : u; return urls.has(c) ? ` href="/en${c === '/' ? '' : c}${r}"` : m; }).replace(/\saction="\/kostenloser-check"/, ' action="/en/kostenloser-check"').replace(/src="\/js\/(demo|demo-more|book)\.js/, 'src="/js/en/$1.js').replace(/src="\/_astro\/([^"?]+)/, (m, f) => mods[f] ? `src="/_astro/${mods[f]}` : m);
       x = x.replace(/\sdata-src-b="([^"]*)"/, (m, v) => ` data-src-b="${att({ 'Ihre Website': 'Your website', 'Google-Bewertungen': 'Google reviews', Verzeichnisse: 'Directories', Fachartikel: 'Articles' }[v] || v)}"`); return x; }
     if (skip) return x; const o = tr(dec(x)); return o === dec(x) ? x : enc(o); }).join('');
-  h = h.replace(/<b data-out>([\d.]+)<\/b> €/g, (_, n) => `<b data-out>€${n.replace(/\./g, ',')}</b>`).replace(/(<output[^>]*>)([\d.]+) €/g, (_, a, n) => `${a}€${n.replace(/\./g, ',')}`).replace(/(<output[^>]*>\d+) Std\./g, '$1 hrs').replace(/<td>1\.360</g, '<td>1,360<');
+  h = h.replace(/<b data-out>([\d.]+)<\/b> €/g, (_, n) => `<b data-out>€${n.replace(/\./g, ',')}</b>`).replace(/(<output[^>]*>)([\d.]+) €/g, (_, a, n) => `${a}€${n.replace(/\./g, ',')}`).replace(/(<output[^>]*>\d+) Std\./g, '$1 hrs').replace(/<td>(\d)\.(\d{3})</g, '<td>$1,$2<');
   h = h.replace(/anruf-makler\.mp3" data-at="[^"]*"/g, 'anruf-makler-en.mp3" data-at="0,4.7,13,20.1,29.2"');
   h = h.replace(/value="Kostenlos prüfen lassen" data-wait="[^"]*"/g, 'value="Get my free check" data-wait="One moment please"');
   h = h.replace(/(<img[^>]*src="\/m\/shot-)([a-z]+)\.webp/g, (m, a, k) => fs.existsSync(`${D}/m/shot-${k}-en.webp`) ? `${a}${k}-en.webp` : m);

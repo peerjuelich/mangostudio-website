@@ -79,14 +79,14 @@ written_on: 15.12.2026
 <h2>Wie viele Bewertungen hatten die Anbieter, die ChatGPT zuerst nannte?</h2>
 <p>Bewertungen sind der Faktor, den Sie am wenigsten beschleunigen können, weil jede einzelne von einem Kunden kommt.</p>
 
-<table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Oktober 2026</th></tr></thead><tbody>
-<tr><td>Lüneburg</td><td>etwa 88</td></tr>
+<table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Dezember 2026</th></tr></thead><tbody>
+<tr><td>Lüneburg</td><td>115</td></tr>
 <tr><td>Hannover</td><td>106</td></tr>
-<tr><td>Hamburg</td><td>175</td></tr>
-<tr><td>München</td><td>214</td></tr>
-<tr><td>Bielefeld</td><td>405</td></tr>
-<tr><td>Berlin</td><td>1.360</td></tr>
-<tr><td>Alle sechs Städte</td><td>150</td></tr>
+<tr><td>Hamburg</td><td>156</td></tr>
+<tr><td>München</td><td>763</td></tr>
+<tr><td>Bielefeld</td><td>634</td></tr>
+<tr><td>Berlin</td><td>1.407</td></tr>
+<tr><td>Alle sechs Städte</td><td>230</td></tr>
 </tbody></table>
 
 <p>Wie schnell ein Unternehmen hier aufholt, hängt von der Zahl seiner Aufträge ab und davon, wie konsequent es nach jedem Auftrag um eine Bewertung bittet. Wie Sie dabei vorgehen, lesen Sie im Artikel <a href="/wissen/mehr-google-bewertungen">Wie bekomme ich mehr Google-Bewertungen?</a></p>

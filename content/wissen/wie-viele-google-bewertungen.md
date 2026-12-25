@@ -32,20 +32,20 @@ written_on: 15.12.2026
 <p>Die Bewertungen erscheinen in Ihrem <a href="/glossar/google-unternehmensprofil">Google-Unternehmensprofil</a>, also dem kostenlosen Eintrag Ihres Betriebs in der Google-Suche und in Google Maps mit Adresse, Öffnungszeiten, Fotos und Rezensionen. Dort sehen Interessenten neben der Durchschnittsnote auch die Zahl der Bewertungen und wie lange jede einzelne Rezension zurückliegt.</p>
 
 <h2>Wie viele Bewertungen hatten die Makler, die ChatGPT zuerst nannte?</h2>
-<p>Das haben wir im Oktober 2026 in sechs Städten gezählt. Die Tabelle zeigt, wie viele Google-Bewertungen das zuerst genannte Maklerbüro hatte.</p>
+<p>Das haben wir im Dezember 2026 in sechs Städten gezählt. Die Tabelle zeigt, wie viele Google-Bewertungen das zuerst genannte Maklerbüro hatte.</p>
 
-<table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Oktober 2026</th></tr></thead><tbody>
-<tr><td>Lüneburg</td><td>rund 88</td></tr>
+<table><thead><tr><th>Stadt</th><th>Median der Google-Bewertungen des zuerst genannten Maklers, Dezember 2026</th></tr></thead><tbody>
+<tr><td>Lüneburg</td><td>115</td></tr>
 <tr><td>Hannover</td><td>106</td></tr>
-<tr><td>Hamburg</td><td>175</td></tr>
-<tr><td>München</td><td>214</td></tr>
-<tr><td>Bielefeld</td><td>405</td></tr>
-<tr><td>Berlin</td><td>1.360</td></tr>
-<tr><td>Alle sechs Städte</td><td>150</td></tr>
+<tr><td>Hamburg</td><td>156</td></tr>
+<tr><td>München</td><td>763</td></tr>
+<tr><td>Bielefeld</td><td>634</td></tr>
+<tr><td>Berlin</td><td>1.407</td></tr>
+<tr><td>Alle sechs Städte</td><td>230</td></tr>
 </tbody></table>
-<p>Die Durchschnittsnoten lagen dabei eng beieinander.</p>
+
 <p>Die Spanne zwischen den Städten ist groß. Eine Zahl, die in einer kleineren Stadt weit vorne liegt, kann in einer Großstadt unter dem Niveau der Mitbewerber bleiben. Das ist der wichtigste Grund, warum es keine allgemeine Antwort auf die Frage im Titel gibt.</p>
-<p>Die Grenzen dieser Daten sollten Sie kennen, bevor Sie daraus ein Ziel ableiten. Die Werte betreffen eine Branche, nämlich Immobilienmakler, in 6 Städten, nur die Antworten von ChatGPT und nur den Erhebungszeitraum im Oktober 2026. Sie zeigen, welche Profile die zuerst genannten Makler hatten, und belegen nicht, dass diese Zahl der Grund für die Nennung war. Für andere Branchen, andere Städte und die Google-Suche selbst liefern sie keinen Wert.</p>
+<p>Die Grenzen dieser Daten sollten Sie kennen, bevor Sie daraus ein Ziel ableiten. Die Werte betreffen eine Branche, nämlich Immobilienmakler, in 6 Städten, nur die Antworten von ChatGPT und nur den Erhebungszeitraum im Dezember 2026. Sie zeigen, welche Profile die zuerst genannten Makler hatten, und belegen nicht, dass diese Zahl der Grund für die Nennung war. Für andere Branchen, andere Städte und die Google-Suche selbst liefern sie keinen Wert.</p>
 <p>Wie Makler bei ChatGPT insgesamt vorkommen, beschreibt der Beitrag <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>. Für Maklerbüros gibt es zudem eine eigene Seite zu <a href="/immobilienmakler">Sichtbarkeit für Immobilienmakler</a>.</p>
 
 <h2>Wie finde ich die passende Zahl für mein Unternehmen?</h2>

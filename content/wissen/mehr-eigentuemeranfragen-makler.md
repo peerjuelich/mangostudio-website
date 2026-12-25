@@ -31,7 +31,7 @@ written_on: 23.12.2026
 <p>Eine Seite zur Immobilienbewertung sollte drei Dinge klären: was der Eigentümer bekommt, wie lange es dauert und was es kostet. Fragen Sie im Formular nur, was Sie für den ersten Anruf brauchen: Adresse, Art der Immobilie, Telefonnummer.</p>
 
 <h2>5. Sammeln Sie Bewertungen nach jedem Notartermin</h2>
-<p>Für Eigentümer und für ChatGPT zählt dasselbe: viele gute Rezensionen. In unserer Prüfung hatte das zuerst genannte Büro in Lüneburg 88 Google-Bewertungen, in Hamburg 175 und in Berlin 1.360. Alle Städte finden Sie unter <a href="/wissen/makler-in-chatgpt">Wie erscheine ich als Makler in ChatGPT?</a></p>
+<p>Für Eigentümer und für ChatGPT zählt dasselbe: viele gute Rezensionen. In unserer Prüfung hatte das zuerst genannte Büro in Lüneburg 115 Google-Bewertungen, in Hamburg 156 und in Berlin 1.407. Alle Städte finden Sie unter <a href="/wissen/makler-in-chatgpt">Wie erscheine ich als Makler in ChatGPT?</a></p>
 
 <h2>6. Schreiben Sie für besondere Lagen</h2>
 <p>Erbe, Scheidung, Umzug ins Pflegeheim, vermietete Wohnung: In diesen Momenten wird verkauft, und in diesen Momenten wird viel gelesen. Ein klarer Ratgeber dazu bringt weniger Besucher als ein Wohnungsinserat, dafür die richtigen.</p>

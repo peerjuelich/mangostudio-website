@@ -65,7 +65,7 @@ Dachdeckerei Brandt	Brandt Roofing
 Dach undicht? Wir kommen diese Woche.	Roof leaking? We come this week.
 Ihre Postleitzahl	Your postcode
 Termin finden	Find a time
-Familie Seidel	The Seidel family
+Familie Seidel	the Seidel family
 Bei uns tropft es durch die Decke. Wann kann jemand kommen?	Water is coming through our ceiling. When can someone come?
 Das klingt dringend. Morgen um 8 Uhr ist Herr Brandt in Ihrer Nähe. Passt das?	That sounds urgent. Mr Brandt is near you tomorrow at 8 am. Does that work?
 Ja, bitte. Ich schicke Ihnen Fotos.	Yes, please. I'll send you photos.
@@ -1604,7 +1604,7 @@ Der schnellste Weg kostet fast nichts. Schreiben Sie Käufern und Verkäufern de
 Wer abends eine Bewertung anfragt, füllt oft gleich noch ein zweites Formular aus. Eine automatische, persönliche Antwort mit zwei Terminvorschlägen hält das Gespräch bei Ihnen, bis Sie am Morgen anrufen.	Anyone who asks for a valuation in the evening often fills in a second form right away. An automatic, personal reply with two suggested appointments keeps the conversation with you until you call in the morning.
 Eigentümer tippen „Makler“ und ihren Ort. Eine gute Ortsseite nennt typische Häuser, Preisspannen, eigene Verkäufe und einen Ansprechpartner. Wir haben für das Berliner Büro Fischer & Geserich 30 solcher Seiten gebaut. Google zeigte das Büro im Oktober 2026 im Schnitt 42 Mal am Tag und Mitte Dezember 1.017 Mal.	Owners type "estate agent" and the name of their town. A good local page covers typical houses, price ranges, your own sales and a contact person. We built 30 such pages for the Berlin agency Fischer & Geserich. In October 2026 Google showed the agency 42 times a day on average, and in mid-December 1,017 times.
 Eine Seite zur Immobilienbewertung sollte drei Dinge klären: was der Eigentümer bekommt, wie lange es dauert und was es kostet. Fragen Sie im Formular nur, was Sie für den ersten Anruf brauchen: Adresse, Art der Immobilie, Telefonnummer.	A property valuation page should settle three things: what the owner gets, how long it takes and what it costs. In the form, only ask for what you need for the first call: address, type of property, phone number.
-Für Eigentümer und für ChatGPT zählt dasselbe: viele gute Rezensionen. In unserer Prüfung hatte das zuerst genannte Büro in Lüneburg 88 Google-Bewertungen, in Hamburg 175 und in Berlin 1.360. Alle Städte finden Sie unter	Owners and ChatGPT look for the same thing: plenty of good reviews. In our test, the agency named first had 88 Google reviews in Lüneburg, 175 in Hamburg and 1,360 in Berlin. You'll find all the cities in
+Für Eigentümer und für ChatGPT zählt dasselbe: viele gute Rezensionen. In unserer Prüfung hatte das zuerst genannte Büro in Lüneburg 115 Google-Bewertungen, in Hamburg 156 und in Berlin 1.407. Alle Städte finden Sie unter	Owners and ChatGPT look for the same thing: plenty of good reviews. In our test, the agency named first had 115 Google reviews in Lüneburg, 156 in Hamburg and 1,407 in Berlin. You'll find all the cities in
 Wie erscheine ich als Makler in ChatGPT?	How do I appear in ChatGPT as an estate agent?
 Erbe, Scheidung, Umzug ins Pflegeheim, vermietete Wohnung: In diesen Momenten wird verkauft, und in diesen Momenten wird viel gelesen. Ein klarer Ratgeber dazu bringt weniger Besucher als ein Wohnungsinserat, dafür die richtigen.	Inheritance, divorce, moving into care, an apartment with tenants: these are the moments when people sell, and when they read a lot. A clear guide for them brings fewer visitors than a listing, but the right ones.
 Google Ads lohnt sich für Makler, wenn die Anzeigen bei Suchen wie „Haus verkaufen“ oder „Immobilienbewertung“ mit Ihrem Ort erscheinen. Schließen Sie „mieten“, „Jobs“ und Portalnamen aus. Mehr dazu unter	Google Ads pays off for estate agents when the ads appear for searches such as "sell house" or "property valuation" with your town. Exclude "rent", "jobs" and the names of portals. You can read more in
@@ -2780,3 +2780,56 @@ Vor 4 Wochen	4 weeks ago
 „Über Portale kommen Anfragen für Musik, die wir gar nicht spielen.“	“Portals bring us enquiries for music we do not even play.”
 „Von Oktober bis März ist es ruhig.“	“It is quiet from October to March.”
 „Jede zweite Anfrage hat kein Datum und kein Budget.“	“Every second enquiry has no date and no budget.”
+Angebot als eigene Seite für den Kunden, mit Extras, Beginn und Anzahlung	The quote as a page of its own for the customer, with extras, start date and deposit
+Annehmen und anzahlen	Accept and pay the deposit
+Ansicht	View
+Anzahlung heute	Deposit today
+Auftrag angenommen	Job accepted
+Aus Ihrer Notiz wird ein Angebot mit Ihren Preisen. Ihr Kunde nimmt es online an und kann gleich anzahlen.	Your note becomes a quote with your prices. Your customer accepts it online and can pay the deposit straight away.
+Bonus für Gäste, die jemanden mitbringen, in der Höhe, die Sie festlegen	A bonus for guests who bring someone along, set at the level you choose
+Der Kunde öffnet das Angebot auf seinem Handy, wählt Extras dazu und nimmt es an.	The customer opens the quote on their phone, adds extras and accepts it.
+Festpreis mit Mehrwertsteuer	Fixed price including VAT
+Freigeben und annehmen lassen	Approve it and let the customer accept
+Gäste bekommen Einladungen zu Anlässen und Saison. Wer Freunde mitbringt, bekommt einen Bonus.	Guests receive invitations for occasions and seasons. Anyone who brings friends gets a bonus.
+Im Preis enthalten	Included in the price
+Ja. Er bekommt einen Link, wählt Extras und den Beginn aus und zahlt auf Wunsch per Karte, PayPal oder Überweisung an. Wer lieber Papier hat, bekommt dasselbe Angebot als PDF. Ob Sie eine Anzahlung anbieten und wie hoch sie ist, legen Sie fest.	Yes. They receive a link, choose extras and a start date and, if you like, pay a deposit by card, PayPal or bank transfer. Anyone who prefers paper gets the same quote as a PDF. You decide whether to offer a deposit and how much it is.
+Ja. Ihre Stammkunden bekommen eine Einladung zum Weitergeben. Kommt jemand damit vorbei, landet der Bonus auf beiden Karten. Was es gibt, entscheiden Sie: ein Frühstück, einen Nachlass oder eine Extrarunde Stempel.	Yes. Your regulars get an invitation to pass on. When someone comes in with it, the bonus lands on both cards. You decide what it is: a breakfast, a discount or extra stamps.
+Kann ich Empfehlungen belohnen?	Can I reward referrals?
+Kann mein Kunde das Angebot online annehmen und anzahlen?	Can my customer accept the quote and pay a deposit online?
+Newsletter und Empfehlungen	Newsletter and referrals
+Oder das Angebot als PDF unterschreiben	Or sign the quote as a PDF
+Seite für Ihren Kunden	Page for your customer
+Wann sollen wir anfangen?	When should we start?
+Wie möchten Sie anzahlen?	How would you like to pay the deposit?
+Wählen Sie dazu, was Sie möchten. Der Preis rechnet mit.	Add whatever you like. The price updates as you go.
+Zahlungsart	Payment method
+angebot.ihr-betrieb.de	quote.your-business.com
+für	for
+Überweisung	Bank transfer
+Familie Seidel	the Seidel family
+Familie Kolb	the Kolb family
+Familie Ott	the Ott family
+Ihr neues Bad	Your new bathroom
+Ihre neue Heizung	Your new heating
+Ihre Solaranlage	Your solar system
+Regendusche	Rain shower
+Handtuchheizkörper	Towel radiator
+Spiegel mit Licht	Mirror with light
+Thermostate fürs Handy	Thermostats you control by phone
+Kühlung im Sommer	Cooling in summer
+Wartung für zwei Jahre	Two years of maintenance
+Strom auch bei Stromausfall	Power during an outage
+Zweite Wallbox	Second wallbox
+Mo 18. Januar	Mon 18 January
+Mo 25. Januar	Mon 25 January
+Di 2. Februar	Tue 2 February
+Di 9. Februar	Tue 9 February
+Mo 15. Februar	Mon 15 February
+Mo 22. Februar	Mon 22 February
+Kommen Sie am Samstag zu zweit, und das Frühstück geht auf uns.	Bring someone along on Saturday, and breakfast is on us.
+Empfehlen Sie uns einer Freundin, und Sie bekommen beide 10 € Nachlass.	Recommend us to a friend, and you both get €10 off.
+Empfehlen Sie uns weiter, und Sie bekommen beide eine Wäsche geschenkt.	Recommend us, and you both get a free wash.
+Frau Klein	Ms Klein
+Herr Klein	Mr Klein
+war zum ersten Mal da	came in for the first time
+hat einen Termin gebucht	booked an appointment

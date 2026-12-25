@@ -13,12 +13,14 @@ import Ask from '../components/Ask.astro';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
 import { apps } from '../data/apps.js';
+import rev from '../../content/bewertungen.json';
 import all from '../../content/industries.json';
 import { landing } from '../data/landing.js';
 import { byslug, own } from '../data/cases.js';
 
 export function getStaticPaths() { return all.map((d) => ({ params: { branche: d.slug }, props: { d } })); }
 const { d } = Astro.props;
+const reviewCounts = Object.entries(rev.antworten).map(([c, v]) => [c, [...v].sort((a, b) => a - b)[Math.floor(v.length / 2)]]).sort((a, b) => a[1] - b[1]).map(([c, n]) => [c, n.toLocaleString('de-DE', { useGrouping: 'always' })]);
 const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
 const cards = d.work.filter((w) => w.case).map((w) => {
   if (w.case) { const c = { ...byslug[w.case] }; if (w.built) c.built = w.built; if (w.gainText) c.gainText = w.gainText; if (w.nogain || (w.built && !w.gainText && w.case !== 'juan-valdez-nz')) { c.gain = ''; c.gainText = ''; } return c; }
@@ -82,7 +84,7 @@ const schema = [
       <ol>{d.named.map(([t, w, we], i) => <li><Wen slug={d.slug} n={i} /><h3>{t}</h3><p>{w}</p><p class="wn-w">{we}</p></li>)}</ol>
       {d.slug === 'immobilienmakler' && <div class="wn-t">
         <div><h3>Wie viele Bewertungen brauchen Sie in Ihrer Stadt?</h3><p>So viele Google-Bewertungen hat das Maklerbüro, das ChatGPT dort zuerst nennt.</p><a class="tl-a" href="/wissen/makler-in-chatgpt">Den ganzen Vergleich lesen</a></div>
-        <table><caption class="vh-x">Google-Bewertungen des zuerst genannten Maklerbüros je Stadt</caption><tbody>{[['Lüneburg', '88'], ['Hannover', '106'], ['Hamburg', '175'], ['München', '214'], ['Bielefeld', '405'], ['Berlin', '1.360']].map(([c, n]) => <tr><th scope="row">{c}</th><td>{n}</td></tr>)}</tbody></table>
+        <table><caption class="vh-x">Google-Bewertungen des zuerst genannten Maklerbüros je Stadt</caption><tbody>{reviewCounts.map(([c, n]) => <tr><th scope="row">{c}</th><td>{n}</td></tr>)}</tbody></table>
       </div>}
       <p class="wn-c"><a class="b b-ink b-lg" href="/kostenloser-check">Werden Sie genannt? Prüfen</a></p>
     </div>
