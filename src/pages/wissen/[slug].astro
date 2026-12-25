@@ -30,7 +30,7 @@ const offerUrl = main ? '/' + main.s : svcOf || a.offerPage === '/leistungen' ? 
 const more = [...fits.filter((l) => l !== main).map((l) => [l.city ? 'Webdesign ' + l.city : l.c, '/' + l.s]), ...(trade ? [[trade[0], trade[2]]] : []), ...(svcOf ? [[svcOf.name, a.offerPage]] : []), ['Preise', '/preise']].slice(0, 4);
 const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, image: `https://mangostudio.ai${cover(a.slug)}`, description: a.description, datePublished: a.date, dateModified: a.date, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, image: `https://mangostudio.ai${cover(a.slug)}`, description: a.description, datePublished: a.date, dateModified: a.changed, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
   ...(a.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Insights', item: 'https://mangostudio.ai/wissen' },
@@ -46,7 +46,7 @@ const schema = [
         <p class="crumb"><a href="/wissen">Insights</a> / <a href={`/kategorie/${a.categorySlug}`}>{a.category}</a></p>
         <h1>{a.name}</h1>
         <p class="ph-l">{a.answer}</p>
-        <p class="ah-m">Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a>, <time datetime={a.date}>{a.writtenOn}</time>, {a.readingTime} Min. Lesezeit</p>
+        <p class="ah-m">Von <a href="/team/peer-juelich">Peer Jülich</a> und <a href="/team/jesus-agamez">Jesús Agamez</a>, <time datetime={a.date}>{a.writtenOn}</time>, {a.updatedOn && <><span>aktualisiert am</span> <time datetime={a.changed}>{a.updatedOn}</time>, </>}{a.readingTime} Min. Lesezeit</p>
       </div>
     </header>
     <div class="wx"><img class="ah-img" src={cover(a.slug)} alt="" width="1400" height="933" fetchpriority="high" /></div>

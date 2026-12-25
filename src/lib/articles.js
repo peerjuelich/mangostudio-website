@@ -36,7 +36,7 @@ function parse(file) {
   return {
     slug: data.slug, name: data.name, category: data.category, categorySlug: (categories.find((c) => c.name === data.category) || {}).slug || slugify(data.category),
     seoTitle: data.seo_title, description: data.meta_description || desc(data.answer), answer: data.answer,
-    readingTime: data.reading_time, offerPage: data.offer_page, writtenOn: String(data.written_on), date: iso(data.written_on), cover: String(data.cover_words || '').split('|').map((x) => x.trim()),
+    readingTime: data.reading_time, offerPage: data.offer_page, writtenOn: String(data.written_on), date: iso(data.written_on), updatedOn: data.updated_on ? String(data.updated_on) : '', changed: iso(data.updated_on || data.written_on), cover: String(data.cover_words || '').split('|').map((x) => x.trim()),
     body, sources: sources.trim(), faq,
   };
 }

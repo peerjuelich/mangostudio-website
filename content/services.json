@@ -346,7 +346,7 @@
   "faq": [
    [
     "Was kostet eine Automatisierung?",
-    "Ab 1.900 € einmalig für eine Aufgabe, die danach von selbst läuft. Den Festpreis kennen Sie vor dem Start. Kosten für KI-Dienste oder Schnittstellen nennen wir im Angebot."
+    "Ab 1.900 € einmalig für eine Aufgabe, die danach von selbst läuft. Den Festpreis kennen Sie vor dem Start. Laufende Kosten für KI-Dienste nennen wir im Angebot."
    ],
    [
     "Müssen wir unsere Software wechseln?",
@@ -358,11 +358,11 @@
    ],
    [
     "Welche Programme können Sie verbinden?",
-    "Fast alle, die eine Schnittstelle haben, zum Beispiel Shopify, DATEV, lexoffice, Google, Microsoft, WhatsApp und viele Branchenprogramme. Wir prüfen das im ersten Gespräch."
+    "Fast alle, die sich mit anderen Programmen verbinden lassen, zum Beispiel Shopify, DATEV, lexoffice, Google, Microsoft, WhatsApp und viele Branchenprogramme. Wir prüfen das im ersten Gespräch."
    ],
    [
-    "Was, wenn ein Programm keine Schnittstelle hat?",
-    "Dann suchen wir einen anderen Weg, zum Beispiel über Exporte, und sagen Ihnen ehrlich, was möglich ist."
+    "Was, wenn sich ein Programm nicht verbinden lässt?",
+    "Dann suchen wir einen anderen Weg, zum Beispiel über eine Datei, die es ausgibt, und sagen Ihnen ehrlich, was möglich ist."
    ]
   ],
   "cta": "Welche Aufgabe wollen Sie *abgeben*?",
@@ -378,7 +378,7 @@
   "vis": "chat",
   "title": "SEO- und GEO-Agentur: gefunden in Google und ChatGPT",
   "h1": "Empfohlen in Google und *ChatGPT*.",
-  "lead": "Mango Studio ist die SEO- und GEO-Agentur, die Ihr Unternehmen zur Antwort macht. Wenn Ihre Kunden Google oder ChatGPT fragen, wen sie beauftragen sollen, soll Ihr Name fallen. Wir zeigen Ihnen, wo Sie heute stehen, und bauen Ihre Sichtbarkeit aus.",
+  "lead": "Mango Studio sorgt dafür, dass Google und ChatGPT Ihren Namen nennen. Fachleute nennen das SEO und GEO. Wenn Ihre Kunden Google oder ChatGPT fragen, wen sie beauftragen sollen, soll Ihr Name fallen. Wir zeigen Ihnen, wo Sie heute stehen, und bauen Ihre Sichtbarkeit aus.",
   "who": [
    "Ihre Kunden fragen ChatGPT und Google nach Empfehlungen.",
    "Ihre Wettbewerber werden genannt, Sie nicht.",
@@ -636,7 +636,7 @@
     "Artikel lesen"
    ],
    [
-    "Prototyp mit Ihren Daten",
+    "Erste Version mit Ihren Daten",
     "Für das wichtigste Projekt bauen wir eine erste Version, damit Sie sehen, wie es im Alltag arbeitet.",
     "/leistungen/ki-software",
     "Software nach Maß"
@@ -705,7 +705,7 @@
   "vis": "safe",
   "title": "KI-Sicherheit für Unternehmen | Mango Studio",
   "h1": "Schutz vor Angriffen mit und auf *KI*.",
-  "lead": "Angreifer nutzen KI, um schneller und gezielter anzugreifen. Wir prüfen Ihre Systeme, schließen Lücken und schützen die KI, die Sie selbst einsetzen.",
+  "lead": "Angreifer nutzen KI, um schneller und gezielter anzugreifen. Wir prüfen Website, Konten und Programme, schließen Lücken und schützen die KI, die Sie selbst einsetzen.",
   "who": [
    "Sie setzen KI ein und wollen sicher sein, dass Ihre Daten geschützt sind.",
    "Sie wissen nicht, wie verwundbar Ihre Website, Ihre Konten und Ihre Software sind.",
@@ -719,14 +719,14 @@
     "Artikel lesen"
    ],
    [
-    "Schutz für Ihre KI-Systeme",
-    "Wir sichern Chatbots, Assistenten und Automatisierungen gegen Manipulation und Datenabfluss.",
+    "Schutz für Chatbots und Assistenten",
+    "Wir machen es schwer, Ihren Chatbot zu überreden, und halten Kundendaten außerhalb seiner Reichweite.",
     "/wissen/chatbot-ki-assistent-absichern",
     "Artikel lesen"
    ],
    [
-    "Vorbereitung auf neue Verschlüsselung",
-    "Wir zeigen Ihnen, welche Daten Sie schon heute gegen künftige Quantencomputer schützen sollten.",
+    "Daten, die lange geheim bleiben müssen",
+    "Künftige Computer können heutige Schlösser öffnen. Wir zeigen Ihnen, was Sie schon jetzt besser sichern.",
     "/wissen/post-quanten-kryptografie",
     "Artikel lesen"
    ],

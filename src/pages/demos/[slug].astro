@@ -4,6 +4,7 @@ import { updated } from '../../data/updated.js';
 import Base from '../../layouts/Base.astro';
 import Demo from '../../components/Demo.astro';
 import Radar from '../../components/Radar.astro';
+import Weg from '../../components/Weg.astro';
 import Faq from '../../components/Faq.astro';
 import Ask from '../../components/Ask.astro';
 import Cta from '../../components/Cta.astro';
@@ -38,6 +39,8 @@ const schema = [
   <section class="sx is-tight" aria-labelledby="h-an"><div class="wx lnd-a"><h2 class="h2" id="h-an">{d.q}</h2><p>{d.a}</p></div></section>
 
   <section class="sx is-tight" aria-labelledby="h-st"><div class="wx"><h2 class="h2" id="h-st">So läuft es bei Ihnen</h2><ol class="dpg-s">{d.st.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol></div></section>
+
+  {d.k === 'fracht' && <Weg only="logistik" />}
 
   <section class="sx is-tight" id="preise" aria-labelledby="h-pr"><div class="wx lnd-a">
     <div><h2 class="h2" id="h-pr">Was Sie bekommen und was es kostet</h2><p class="lnd-n">Den Festpreis kennen Sie, bevor wir anfangen. Umsatzsteuer kommt nicht dazu.</p></div>

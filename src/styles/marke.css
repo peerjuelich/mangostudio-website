@@ -13,7 +13,7 @@ mark { background: #FBE3D8; color: var(--rust); padding: .06em .34em .1em; borde
 .b { border-radius: var(--mb) !important; } .dm-s, .twn, .kn-v > img:first-child, .fin2, .phx, .hrx li, .stl-v, .ac-img, .bnt > *, .rk-t img, .pz > li, .pm a, .clc, .ask { border-radius: var(--mc) !important; } .px-r .px-n button, .wg-n button { border-radius: var(--mb); }
 
 /* The black block with one quiet light in a corner, as on the covers of our documents */
-.glw { position: relative; isolation: isolate; overflow: hidden; background: #121212; color: #fff; } .glw::before { content: ""; position: absolute; z-index: -1; width: 86%; aspect-ratio: 1; left: calc(50% + var(--gx, 30%)); top: calc(50% + var(--gy, -60%)); translate: -50% -50%; background: radial-gradient(closest-side, rgba(255,88,45,.5) 0, rgba(255,88,45,.28) 26%, rgba(255,88,45,.1) 58%, rgba(18,18,18,0) 100%); } .glw .aw { color: var(--ember); }
+.glw { position: relative; isolation: isolate; overflow: hidden; overflow: clip; background: #121212; color: #fff; } .glw::before { content: ""; position: absolute; z-index: -1; width: 86%; aspect-ratio: 1; left: calc(50% + var(--gx, 30%)); top: calc(50% + var(--gy, -60%)); translate: -50% -50%; background: radial-gradient(closest-side, rgba(255,88,45,.5) 0, rgba(255,88,45,.28) 26%, rgba(255,88,45,.1) 58%, rgba(18,18,18,0) 100%); } .glw .aw { color: var(--ember); }
 .qb-r.glw { background: var(--panel); color: var(--ink); } .qb-r.glw::before { display: none; }
 
 /* 3 Clients: one large, two beside each other */

@@ -134,3 +134,28 @@
 .skd-r:not(.is-and) .lk .lk-t { font-size: 4.3em; } .skd-r:not(.is-and) .lk-m { margin-top: 1em; } .skd-r:not(.is-and) .lk-q { width: 5em; margin-top: .8em; }
 .is-and .lk-q { width: 6.4em; padding: .65em; margin-top: .9em; } .is-and .lk-c { padding-bottom: 1.5em; }
 @media (min-width: 561px) { .stx-l .tlx:is(.is-liste, .is-kette) { height: auto; min-height: 400px; padding: 40px 0; box-sizing: border-box; } } .tl-kt .is-wa i { background: #E3DFD8; } .tl-kt .is-wa svg { opacity: 0; }
+
+/* Security checks and consulting questions as picture rows (Bilder.astro) */
+.hg-2 li { position: relative; } .hg-2 .hg-v.is-a { background: var(--panel); }
+.hg-2.is-2 .hg-h, .hg-2.is-2 li { grid-template-columns: minmax(200px, .8fr) repeat(2, minmax(0, 1fr)); } .hg-2.is-2 .hg-c::after { display: none; } .hg-2.is-2 .hg-v.is-a { background: #FFE9E0; } .hg-2.is-2 .hg-h b:last-child { color: var(--graphite); } .hg-2.is-2 .hg-h b:nth-child(2) { color: #A8380B; }
+.hg-2 .hg-f p { font-size: 15px; } .hg-2 .hg-f .is-k { color: var(--ink); } .hg-2 .hg-f p span { font-size: 14px; color: var(--graphite); } .hg-2 .hg-f mark { padding: 1px 4px; border-radius: 4px; background: #FFD9CB; color: #8F2F08; }
+.hg-2 .hg-f .is-k svg { width: 24px; margin: 0 -2px; stroke-width: 2.8; } .hg-2 .hg-f .is-o i { flex: none; }
+.hb-b p:first-child { margin: -4px -8px 6px; padding: 6px 8px 8px; border-bottom: 1px solid var(--line); } .hb-b p:first-child i { width: 8px; height: 8px; margin-right: -4px; border-radius: 50%; background: #D6D1C8; } .hg-2 .hb-b p:first-child span { margin: 0 auto; }
+.hg-2 .hb-u p { gap: 0; } .hg-2 .hb-u p + p { margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--line); }
+.hb-c { width: min(270px, 88%); display: grid; gap: 9px; } .hg .hb-c p { justify-self: start; max-width: 88%; padding: 10px 14px; border-radius: 16px 16px 16px 4px; background: #fff; box-shadow: 0 0 0 1px var(--line) !important; font-size: 15px; } .hg .hb-c .is-r { justify-self: end; border-radius: 16px 16px 4px 16px; background: #121212; color: #fff; box-shadow: none !important; }
+.hb-l { display: grid; justify-items: center; gap: 12px; text-align: center; font-size: 18px; letter-spacing: -.02em; } .hb-l svg { width: 62px; height: 62px; padding: 14px; box-sizing: border-box; border-radius: 50%; background: #FF582D; fill: none; stroke: rgb(18,18,18); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.hb-w { display: flex; gap: 9px; } .hg .hb-w p { display: grid; gap: 7px; justify-items: center; font-size: 14px; color: var(--graphite); } .hb-w i { width: 38px; height: 46px; border-radius: 9px; background: #fff; box-shadow: 0 0 0 1px var(--line) !important; } .hb-w .is-1 { background: #FF582D; box-shadow: none !important; } .hb-w.is-y { display: grid; grid-template-columns: repeat(6, auto); gap: 8px 9px; } .hb-w.is-y i { width: 28px; height: 28px; border-radius: 7px; } .hg .hb-w.is-y p { gap: 4px; }
+.hg-f.hb-t b { display: block; font-size: 27px; letter-spacing: -.035em; line-height: 1.15; } .hg-f.hb-t > i { display: block; height: 8px; margin: 10px 0 4px; border-radius: 8px; background: #ECE8E1; overflow: hidden; } .hg-f.hb-t u { display: block; height: 100%; border-radius: 8px; background: #FF582D; }
+@media (max-width: 900px) { .hg-2 li { grid-template-columns: 1fr !important; } .hg-2 .hg-c > p::before { content: attr(data-l); display: block; margin-bottom: 3px; font-size: 14.500px; color: #A8380B; } }
+/* Caption directly under a dashboard with invented figures */
+.stx-b { margin: 14px 0 0 !important; font-size: 15px; line-height: 1.45; color: var(--graphite); }
+/* The booking button stays close to the height of the logo; the click area stays larger */
+@media (min-width: 1024px) { .hd > .hd-book { position: relative; height: 30px; padding: 0 15px; font-size: 14px; } .hd > .hd-book::after { content: ""; position: absolute; inset: -8px -4px; } }
+/* Below 1360 px the CRM drops its menu, so names stay whole */
+.dm .gw .gw-d { height: auto; }
+/* Check marks without a circle: always a little taller than the capital letters beside them (about 1.2 times) */
+.app-m li.is-ok svg { scale: 2.1; stroke-width: 2.1 !important; } .fz-n li svg { scale: 1.75; stroke-width: 2.2 !important; } .fz-p.prd-t li i svg { scale: 2.1; stroke-width: 2.1 !important; } .hg .is-k svg { scale: 1.75; stroke-width: 2 !important; } .hg-2 .hg-f .is-k svg { scale: 1.36; stroke-width: 2.3 !important; } .qm-c li i svg { scale: 1.9; stroke-width: 2.1 !important; } .cw-z li i svg { scale: 1.9; stroke-width: 2.1 !important; }
+.hg-2 .hg-f .is-k { gap: 12px; } .qm-c li { gap: 1em; }
+.hg-2 .hg-f .is-o { gap: 12px; }
+@media (min-width: 700px) { .px-solo.is-top .dm-f a, .px-solo.is-top p a { white-space: nowrap; } }
+@media (max-width: 900px) { .gw .gw-l li { flex-basis: 312px; } }

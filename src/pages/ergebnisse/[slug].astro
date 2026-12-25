@@ -45,9 +45,8 @@ const schema = [
 
   <section class="stx" id="gebaut" aria-labelledby="h-gb"><div class="wx">
     <h2 class="big" id="h-gb">So haben wir <i class="aw">jeden Punkt gelöst</i></h2>
-    <ol class="stx-l">{s.parts.map(([t, d, v, u], n) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide']}><div><p class="stx-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" /></svg><span><b>Vorher</b>{s.pain[n]}</span></p><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div><Teil v={v} /></li>)}</ol>
+    <ol class="stx-l">{s.parts.map(([t, d, v, u], n) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide']}><div><p class="stx-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" /></svg><span><b>Vorher</b>{s.pain[n]}</span></p><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div><div><Teil v={v} />{['cockpit', 'finanz', 'pr', 'buch'].includes(v[0]) && <p class="stx-b">Beispielansicht. Name und Zahlen sind erfunden, Kundendaten zeigen wir nicht.</p>}</div></li>)}</ol>
     {s.slug === 'sammatz-buch-uebersetzer' && <Spart />}
-    {s.parts.some(([, , v]) => ['cockpit', 'finanz', 'pr', 'buch'].includes(v[0])) && <p class="stx-x">Alle Namen und Zahlen in den gezeigten Programmen sind erfunden. Kundendaten zeigen wir nicht.</p>}
   </div></section>
 
   {s.growth && <section class="stx" id="google" aria-labelledby="h-gg"><div class="wx"><div class="st-z stx-g"><h2 id="h-gg">Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p>{`Im ${growth[s.growth].before.match(/^Im (\S+)/)[1]} zeigte Google ${s.client} ${growth[s.growth].before.match(/waren es ([\d.]+)/)[1]}‑mal am Tag, heute ${growth[s.growth].now}‑mal, im ${growth[s.growth].span}.`}</p></div></div></div></section>}

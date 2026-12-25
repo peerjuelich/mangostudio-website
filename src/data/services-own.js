@@ -3,13 +3,7 @@
 export const extra = {
   'ki-beratung': {
     who: ['Alle reden über KI, aber niemand hat Ihnen bisher gesagt, was sie in Ihrem Betrieb bringt.', 'Es gibt mehrere Ideen im Haus, und Sie wollen wissen, welche sich zuerst rechnet.', 'Sie haben schon Abos für KI-Werkzeuge bezahlt, die kaum jemand nutzt.'],
-    own: { type: 'list', h: 'Danach fragen wir bei jeder Aufgabe', p: 'Eine Aufgabe kommt nur auf Ihren Fahrplan, wenn die Antworten dafür sprechen.', rows: [
-      ['Wie oft kommt sie vor?', 'Eine Aufgabe, die jeden Tag anfällt, lohnt sich früher als eine, die zweimal im Jahr kommt.'],
-      ['Wie lange dauert sie heute?', 'Wir rechnen mit den Stunden Ihres Teams, damit Sie den Nutzen in Euro sehen.'],
-      ['Was passiert bei einem Fehler?', 'Wo ein Fehler teuer wäre, bereitet die KI vor und ein Mensch entscheidet.'],
-      ['Liegen die Daten bereit?', 'Wenn Unterlagen verstreut sind, bringen wir zuerst Ordnung hinein.'],
-      ['Gibt es das schon zu kaufen?', 'Reicht ein fertiges Werkzeug, empfehlen wir Ihnen das fertige Werkzeug.'],
-    ] },
+    own: { type: 'fragen', h: 'Lohnt sich KI für diese Aufgabe?', p: 'Fünf Fragen, die wir bei jeder Aufgabe mit Ihnen durchgehen.' },
     steps: [['Zuhören', 'Wir sprechen mit den Menschen, die die Arbeit machen, und sehen uns die Abläufe an.'], ['Rechnen', 'Für jede Aufgabe schätzen wir Aufwand, Kosten und gesparte Zeit.'], ['Ordnen', 'Sie bekommen die drei Projekte mit dem größten Nutzen in der richtigen Reihenfolge.'], ['Ausprobieren', 'Das erste Projekt bauen wir als kleine Version mit Ihren eigenen Daten.']],
     read: ['ki-einfuehren-plan', 'ki-automatisierung-kleine-unternehmen', 'firmendaten-chatgpt-sicher'],
   },
@@ -27,14 +21,7 @@ export const extra = {
   },
   'ki-sicherheit': {
     who: ['Ihre Website, Ihre Konten und Ihre Software hat noch nie jemand von außen geprüft.', 'Ein Kunde, eine Bank oder eine Versicherung fragt, wie Sie Ihre Daten schützen.', 'Sie setzen einen Chatbot oder KI-Assistenten ein und wissen nicht, was man ihm alles entlocken kann.'],
-    own: { type: 'list', h: 'Was wir prüfen', p: 'Mit Ihrer Erlaubnis und so geplant, dass Ihr Betrieb weiterläuft.', rows: [
-      ['Website und Shop', 'Veraltete Bausteine, offene Formulare und Seiten, die niemand sehen sollte.'],
-      ['Konten und Zugänge', 'Alte Benutzer, schwache Passwörter und fehlende zweite Bestätigung beim Anmelden.'],
-      ['E-Mail', 'Ob jemand Nachrichten in Ihrem Namen verschicken kann.'],
-      ['Eigene Software und Schnittstellen', 'Wer welche Daten abrufen kann, und ob jemand mehr sieht, als er sehen darf.'],
-      ['Chatbots und KI-Assistenten', 'Ob sie sich zu Aussagen oder Aktionen überreden lassen, die Sie nie erlaubt haben.'],
-      ['Ihr Team', 'Ob gefälschte Rechnungen, Mails und Stimmen im Alltag auffallen würden.'],
-    ] },
+    own: { type: 'sicher', h: 'Was wir prüfen', p: 'Mit Ihrer Erlaubnis und so geplant, dass Ihr Betrieb weiterläuft.' },
     steps: [['Umfang festlegen', 'Wir vereinbaren schriftlich, was geprüft wird und was nicht.'], ['Prüfen', 'Wir suchen die Lücken so, wie es ein Angreifer tun würde.'], ['Erklären', 'Sie bekommen eine Liste in einfachen Worten, sortiert nach Dringlichkeit.'], ['Schließen', 'Wir beheben die Lücken oder begleiten Ihren Dienstleister und prüfen danach noch einmal.']],
     read: ['angreifer-nutzen-ki', 'chatbot-ki-assistent-absichern', 'ki-verteidigung-claude-mythos'],
   },
