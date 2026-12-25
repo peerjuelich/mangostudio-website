@@ -45,6 +45,7 @@ window.MD = {
     var firm = function () { ['f1', 'f2'].forEach(function (k) { o(k).dataset.d = D[b].f; }); window.mangoName && window.mangoName(); };
     tr.forEach(function (t, i) { var f = function () { r.classList.add('is-used'); pick(i); }; t.addEventListener('click', f); t.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }); });
     send.onclick = function () { r.classList.add('is-used'); go(); }; var set = function (i) { b = i; H.press(tb, i); H.one('.skd', r).style.setProperty('--kc', D[i].c); firm(); list(); pick(0); }; tb.forEach(function (e, i) { e.onclick = function () { c.off(); r.classList.add('is-used'); set(i); }; });
+    var os = H.all('.skd-os button', r), ph = H.one('.skd-r', r), tx = H.all('.skd-x span', r); os.forEach(function (e, i) { e.onclick = function () { r.classList.add('is-used'); H.press(os, i); ph.classList.toggle('is-and', i === 1); tx.forEach(function (x, j) { x.hidden = j !== i; }); }; });
     set(0); return function () { st = {}; set(0); c.at(1600, go); };
   },
   studio: function (r, H) {

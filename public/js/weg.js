@@ -10,7 +10,7 @@
     var clear = function () { n.forEach(function (e) { if (e) e.classList.remove('is-da', 'is-now'); }); box.classList.remove('is-voll'); };
     if (t) t.textContent = '00:00';
     // Each sentence appears when it is spoken, the calendar entry comes last
-    var show = function () { var s = a.currentTime, i = at.filter(function (x) { return s >= x - .15; }).length - 1; n.forEach(function (e, j) { if (e) { e.classList.toggle('is-da', j <= i); e.classList.toggle('is-now', j === i); } }); if (t) t.textContent = '00:' + ('0' + Math.floor(s)).slice(-2); b.style.setProperty('--w', (a.duration ? s / a.duration * 100 : 0) + '%'); };
+    var show = function () { if (a.paused) return; var s = a.currentTime, i = at.filter(function (x) { return s >= x - .15; }).length - 1; n.forEach(function (e, j) { if (e) { e.classList.toggle('is-da', j <= i); e.classList.toggle('is-now', j === i); } }); if (t) t.textContent = '00:' + ('0' + Math.floor(s)).slice(-2); b.style.setProperty('--w', (a.duration ? s / a.duration * 100 : 0) + '%'); };
     var stop = function () { b.classList.remove('is-play'); box.classList.remove('is-hear'); if (a.ended) { n.forEach(function (e) { if (e) { e.classList.add('is-da'); e.classList.remove('is-now'); } }); box.classList.add('is-voll'); a.currentTime = 0; b.style.setProperty('--w', '0%'); } };
     b.addEventListener('click', function () { if (!a) { a = new Audio(b.dataset.hoer); a.addEventListener('timeupdate', show); a.addEventListener('pause', stop); a.addEventListener('ended', stop); } if (a.paused) { if (!a.currentTime) clear(); box.classList.add('is-los'); a.play(); b.classList.add('is-play'); box.classList.add('is-hear', 'is-in'); if (window.gtag) window.gtag('event', 'anruf_angehoert'); } else a.pause(); });
   });
