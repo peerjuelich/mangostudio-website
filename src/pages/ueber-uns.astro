@@ -1,4 +1,5 @@
 ---
+import Beleg from '../components/Beleg.astro';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Logos from '../components/Logos.astro';
@@ -55,9 +56,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
   <section class="vox" id="stimmen" aria-labelledby="h-st2"><div class="wx">
     <h2 class="big" id="h-st2">Was Kunden <i class="aw">über uns sagen</i></h2>
     <div class="vox-g">
-      <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
+      <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}<Beleg n={review.klose.n} /></figcaption></figure>
       <div class="vox-n"><p><b>4,9</b> <i class="aw">von 5</i></p><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><span>So bewerten uns unsere Kunden bei Google.</span><a class="vox-u" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></div>
-      {['gary', 'kim', 'ilyes'].map((k) => review[k]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}{r.u && <a class="vox-l" href={r.u} target="_blank" rel="noopener">Auf Google ansehen</a>}</figcaption></figure>)}
+      {['gary', 'kim', 'ilyes'].map((k) => review[k]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} c="vox-l" /></figcaption></figure>)}
     </div>
   </div></section>
   <Logos />

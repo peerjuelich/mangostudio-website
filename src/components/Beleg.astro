@@ -1,0 +1,7 @@
+---
+// Where a client's quote can be read in the original: Google or LinkedIn. `n` is the client's name.
+import { reviews } from '../data/reviews.js';
+const { n, c = 'vox-l' } = Astro.props;
+const r = reviews.find((x) => x.n === n);
+---
+{r && r.u && <a class={c} href={r.u} target="_blank" rel="noopener">{r.u.includes('linkedin') ? 'Auf LinkedIn ansehen' : 'Auf Google ansehen'}</a>}

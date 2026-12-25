@@ -1,4 +1,5 @@
 ---
+import Beleg from '../components/Beleg.astro';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import StoryTile from '../components/StoryTile.astro';
@@ -21,7 +22,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
   <section class="s-x" aria-labelledby="h-rv">
     <div class="wx">
       <div class="rv2-h"><h2 class="h2" id="h-rv">Was Kunden über uns sagen</h2><p><a href={google} target="_blank" rel="noopener"><b>4,9 von 5 Sternen</b> auf Google</a></p></div>
-      <ul class="rv2">{reviews.map((r) => <li><figure><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption>{r.u && <a class="tl-a" href={r.u} target="_blank" rel="noopener">{r.u.includes('linkedin') ? 'Auf LinkedIn ansehen' : 'Auf Google ansehen'}</a>}</figure></li>)}</ul>
+      <ul class="rv2">{reviews.map((r) => <li><figure><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}</figcaption><Beleg n={r.n} c="tl-a" /></figure></li>)}</ul>
     </div>
   </section>
   <Cta h="Was sollen wir für Sie bauen?" />

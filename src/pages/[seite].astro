@@ -1,6 +1,7 @@
 ---
 import { updated } from '../data/updated.js';
 // One page for one thing people type into Google. Content in src/data/landing.js.
+import Beleg from '../components/Beleg.astro';
 import Base from '../layouts/Base.astro';
 import Stage from '../components/Stage.astro';
 import Ask from '../components/Ask.astro';
@@ -57,7 +58,7 @@ const schema = [
     <div class="wx">
       <div class="hrow is-btn"><h2 class="h2" id="h-er">{l.ph}</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
-      {voice && <figure class="vq"><blockquote>„{voice[0]}“</blockquote><figcaption><b>{voice[1]}</b>{voice[2]}</figcaption></figure>}
+      {voice && <figure class="vq"><blockquote>„{voice[0]}“</blockquote><figcaption><b>{voice[1]}</b>{voice[2]}<Beleg n={voice[1]} /></figcaption></figure>}
     </div>
   </section>}
 

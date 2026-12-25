@@ -1,4 +1,5 @@
 ---
+import Beleg from '../../components/Beleg.astro';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
 import Work from '../../components/Work.astro';
@@ -52,7 +53,7 @@ const schema = [
   {s.growth && <section class="stx" id="google" aria-labelledby="h-gg"><div class="wx"><div class="st-z stx-g"><h2 id="h-gg">Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p>{`Im ${growth[s.growth].before.match(/^Im (\S+)/)[1]} zeigte Google ${s.client} ${growth[s.growth].before.match(/waren es ([\d.]+)/)[1]}‑mal am Tag, heute ${growth[s.growth].now}‑mal, im ${growth[s.growth].span}.`}</p></div></div></div></section>}
 
   <section class="stx" aria-label="Ergebnis"><div class:list={['wx stx-e', !s.quote && 'is-1']}>
-    {s.quote && <figure><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}</figcaption></figure>}
+    {s.quote && <figure><blockquote>„{s.quote[0]}“</blockquote><figcaption><b>{s.quote[1]}</b>{s.quote[2]}<Beleg n={s.quote[1]} /></figcaption></figure>}
     <div><h2>Was dem Kunden gehört</h2><ul>{s.owns.map((o) => <li>{o}</li>)}</ul><p>Passende Leistungen: {s.services.map((x, k) => <>{k > 0 && (k === s.services.length - 1 ? ' und ' : ', ')}<a href={`/leistungen/${x}`}>{names[x]}</a></>)}</p></div>
   </div></section>
 

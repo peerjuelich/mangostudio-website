@@ -1,4 +1,5 @@
 ---
+import Beleg from '../components/Beleg.astro';
 import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import Antwort from '../components/Antwort.astro';
@@ -67,7 +68,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <article class="knd is-a">
         <div class="knd-t"><img class="knd-l" src="/m/6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad.svg" alt="Fischer & Geserich Real Estate" loading="lazy" />
           <h3>Google zeigt das Büro <i class="aw">24‑mal so oft.</i></h3><p class="knd-u">Im Oktober 42‑mal am Tag, im Dezember 1.017‑mal. Dazwischen lag die neue Website für das Berliner Maklerbüro.</p>
-          <blockquote>„{voice['fischer-geserich'].q}“<footer><b>{voice['fischer-geserich'].n}</b>{voice['fischer-geserich'].r}</footer></blockquote>
+          <blockquote>„{voice['fischer-geserich'].q}“<footer><b>{voice['fischer-geserich'].n}</b>{voice['fischer-geserich'].r}<Beleg n={voice['fischer-geserich'].n} /></footer></blockquote>
           <a class="tl-a" href="/ergebnisse/fischer-geserich">Geschichte lesen</a></div>
         <div class="knd-v"><a class="win" href="/ergebnisse/fischer-geserich" tabindex="-1" aria-hidden="true"><p class="win-b"><i></i><i></i><i></i><span>fg-realestate.de</span></p><img src="/m/work-fg-start.webp" alt="" loading="lazy" width="1280" height="800" /></a><Phone c="is-kn"><img src="/m/work-fg-phone.webp" alt="" loading="lazy" width="520" height="1126" /></Phone></div>
       </article>
@@ -102,9 +103,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     <div class="wx">
       <h2 class="big" id="h-rv">Fragen Sie nicht uns. <i class="aw">Fragen Sie unsere Kunden.</i></h2>
       <div class="vox-g">
-        <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
+        <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}<Beleg n={review.klose.n} /></figcaption></figure>
         <div class="vox-n"><p><b>4,9</b> <i class="aw">von 5</i></p><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><span>So bewerten uns unsere Kunden bei Google.</span><a class="vox-u" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></div>
-        {['kim', 'boris', 'gary'].map((id) => review[id]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}{r.u && <a class="vox-l" href={r.u} target="_blank" rel="noopener">Auf Google ansehen</a>}</figcaption></figure>)}
+        {['kim', 'boris', 'gary'].map((id) => review[id]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} c="vox-l" /></figcaption></figure>)}
       </div>
     </div>
   </section>
