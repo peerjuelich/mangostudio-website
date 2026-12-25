@@ -3433,3 +3433,18 @@ Artikel lesen	Read the article
 Heute 9:38	Today 9:38
 Was Kunden	What clients
 über uns sagen	say about us
+16:38 Uhr	4:38 pm
+Frau Petersen landet	Ms Petersen lands
+auf Ihrer Website	on your website
+ChatGPT hat Ihre Spedition genannt. Auf der Website sieht sie, welche Strecken Sie fahren, und fragt einen Preis an oder ruft gleich an.	ChatGPT named your freight company. On the website she sees which routes you drive, and asks for a price or calls straight away.
+spedition-nordweg.de	nordweg-freight.com
+Strecken	Routes
+Fuhrpark	Fleet
+Heute angefragt, morgen geladen.	Ask today, load tomorrow.
+Nennen Sie Strecke und Gewicht. Der Preis kommt meist noch in derselben Stunde.	Tell us the route and weight. The price usually arrives within the hour.
+Bremen nach Kassel	Bremen to Kassel
+Preis anfragen	Ask for a price
+24 Wagen	24 lorries
+im eigenen Fuhrpark	in our own fleet
+Täglich	Daily
+nach Süden	heading south
