@@ -15,8 +15,8 @@
 /* Book translator on the automation page */
 .bux { padding-top: var(--air); } .bux .buf { margin-top: 36px; }
 @media (prefers-color-scheme: dark) { .rk-v.is-work > img, .stl-w .wk-d2 { box-shadow: 0 0 0 1px rgba(255, 255, 255, .09), 0 24px 48px -20px #000; } }
-/* The booking button in the header has the size of the large button on the pages; once the visitor scrolls, the bar gets slimmer */
-@media (min-width: 1200px) { .hd { --hh: 96px; transition: height .3s var(--go, ease); } .hd > .hd-book { height: 56px; padding: 0 30px; font-size: 17px; transition: color .28s .04s, height .3s, padding .3s, font-size .3s; } .vh { margin-top: -96px; } .hd.is-low { --hh: 72px; } .hd.is-low > .hd-book { height: 46px; padding: 0 22px; font-size: 16px; } }
+/* The booking button in the header is slim, with air above and below */
+@media (min-width: 1024px) { .hd { --hh: 84px; } .hd > .hd-book { height: 40px; padding: 0 22px; font-size: 15px; } .vh { margin-top: -84px; } }
 .rk-v.is-work > img, .stl-w .wk-d2, .wbs a img, .wbs a:first-child img, .wbs a:not(:first-child) img { aspect-ratio: 16 / 9.300; }
 @media (min-width: 768px) { .tk:not(.is-3):not(.is-4) .stl-v.stl-w { aspect-ratio: auto; height: clamp(300px, 34vw, 560px); } }
 .stl-w .wk-p2 { left: auto !important; right: 5% !important; }

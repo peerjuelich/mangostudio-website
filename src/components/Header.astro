@@ -88,7 +88,6 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 <script is:inline>
   (function () {
     var h = document.querySelector('[data-hd]'); if (!h) return;
-    var low = function () { h.classList.toggle('is-low', window.scrollY > 60); }; window.addEventListener('scroll', low, { passive: true }); low();
     if (h.classList.contains('is-top')) { var top = function () { h.classList.toggle('is-top', window.scrollY < 24); }; window.addEventListener('scroll', top, { passive: true }); top(); }
     var open = null, timer;
     var btn = function (id) { return h.querySelector('[data-hd-open="' + id + '"]'); };

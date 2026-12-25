@@ -91,10 +91,10 @@ const schema = [
   </section>
 
   <section class="sx" id="software" aria-labelledby="h-so">
-    <div class="wx swx">
-      <div class="swx-h"><h2 class="h2" id="h-so">Ihre Software bleibt. <em>Das bauen wir dazu.</em></h2><p>Zu jedem Programm sehen Sie, was wir daran anschließen und was Sie davon haben.</p></div>
-      <ul>{d.software.map(([n, h, w, g]) => <li><div class="app-ic">{apps(n).map((a) => <span><i style={a.c && `--c:${a.c}`} class:list={[a.d && 'is-d', a.p && 'is-l', a.i && 'is-i']} aria-hidden="true">{a.i ? <img src={`/m/app/${a.i}.webp`} alt="" width="96" height="96" loading="lazy" /> : <svg viewBox="0 0 24 24"><path d={a.d || a.p} /></svg>}</i>{a.n}</span>)}</div><div><h3>{h}</h3><p>{w}</p></div><p class="swx-g"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg>{g}</p></li>)}</ul>
-      <p class="swx-x">Ihr Programm steht nicht dabei? Wir prüfen vor dem Festpreis, wie es sich anschließen lässt. <a href="https://wa.me/4915783923929" target="_blank" rel="noopener">Kurz fragen</a></p>
+    <div class="wx swl">
+      <div class="swl-h"><h2 class="h2" id="h-so">Die Software, die Sie <em>heute</em> nutzen</h2><p>Sie müssen nichts wechseln. Wir verbinden, was Sie haben, und bauen dazu, was fehlt.</p><p>Ihr Programm steht nicht dabei? <a href="https://wa.me/4915783923929" target="_blank" rel="noopener">Kurz fragen</a></p></div>
+      <div class="swl-t"><p class="swl-k" aria-hidden="true"><span>Software</span><span>Was wir für Sie tun</span></p>
+      <ul>{d.software.map(([n, h, w]) => <li><div class="swl-n">{apps(n).map((a) => <span><i style={a.c && `--c:${a.c}`} class:list={[a.d && 'is-d', a.p && 'is-l', a.i && 'is-i']} aria-hidden="true">{a.i ? <img src={`/m/app/${a.i}.webp`} alt="" width="96" height="96" loading="lazy" /> : <svg viewBox="0 0 24 24"><path d={a.d || a.p} /></svg>}</i>{a.n}</span>)}</div><p><b>{h}</b>{w}</p></li>)}</ul></div>
     </div>
   </section>
 

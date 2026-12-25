@@ -1,6 +1,6 @@
 ---
 // The picture of one part of a client's project. [type, ...content]; content repeats what the text says, nothing more.
-import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; import Buch from './Buch.astro'; import Cockpit from './Cockpit.astro'; import Phone from './Phone.astro';
+import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; import Buch from './BuchApp.astro'; import Cockpit from './Cockpit.astro'; import Phone from './Phone.astro';
 const { v } = Astro.props; const [k, ...d] = v;
 const ok = 'M6.500 12.500l3.500 3.500 7.500-8';
 ---
@@ -14,5 +14,8 @@ const ok = 'M6.500 12.500l3.500 3.500 7.500-8';
   {k === 'post' && <div class="tl-m"><p class="tl-mh"><i>{d[0][0]}</i><span><b>{d[0]}</b>{d[1]}</span></p><p class="tl-mt">{d[2]}</p>{d[3] && <p>{d[3]}</p>}<p class="tl-mb"><u>{d[4]}</u></p></div>}
   {k === 'kette' && <ol class="tl-kt">{d.map(([a, b]) => <li><i><svg viewBox="0 0 24 24"><path d={ok} /></svg></i><span><b>{a}</b>{b}</span></li>)}</ol>}
   {k === 'suche' && <div class="tl-g"><p><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM16 16l5 5" /></svg>{d[0]}</p><div><span>{d[1]}</span><b>{d[2]}</b><em>{d[3]}</em></div></div>}
+  {k === 'scan' && <div class="tb"><div class="tb-p is-alt"><b>4</b><em>The old pear tree</em><p>Nobody remembered who had planted it. It stood at the end of the wall, older than the house.</p><i></i></div><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg><div class="tb-t"><span>Erkannter Text</span><b>The old pear tree</b><p>Nobody remembered who had planted it. It stood at the end of the wall, older than the house.</p></div></div>}
+  {k === 'lauf' && <div class="tb-l"><p><b>Ein ganzes Buch</b><span>214 Seiten, 12 Kapitel</span></p><ol>{Array.from({ length: 12 }, (_, n) => <li class:list={[n < 8 && 'is-ok', n === 8 && 'is-on']}><i></i><span>{n + 1}</span></li>)}</ol><p class="tb-u"><span>Gestartet 9:00 Uhr</span><b>Fertig gegen 10:00 Uhr</b></p></div>}
+  {k === 'doc' && <div class="tb is-d"><div class="tb-p is-de"><b>4</b><em>Der alte Birnbaum</em><p>Niemand wusste mehr, wer ihn gepflanzt hatte. Er stand am Ende der Mauer, älter als das Haus.</p><i></i></div><div class="tb-a"><b>Der stille Obstgarten</b><span>Deutsch, 221 Seiten</span><u class="is-1">Als Word öffnen</u><u>Als PDF speichern</u><u>Drucken</u></div></div>}
   {k === 'finanz' && <Finanz />}{k === 'pr' && <PrBoard />}{k === 'buch' && <Buch />}{k === 'cockpit' && <Cockpit />}
 </div>

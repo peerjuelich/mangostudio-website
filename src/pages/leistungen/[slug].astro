@@ -24,6 +24,7 @@ import { serviceGroups } from '../../data/nav.js';
 import { landingBy } from '../../data/landing.js';
 import { extra } from '../../data/services-own.js';
 import Buch from '../../components/Buch.astro';
+import Handgriff from '../../components/Handgriff.astro';
 import Wege from '../../components/Wege.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { demoPageBy } from '../../data/demo-pages.js';
@@ -58,7 +59,20 @@ const calc = { 'ki-rezeption': 'missed', 'ki-software': 'hours', crm: 'missed', 
 const ask = { 'lead-radare': 'Welche Signale verraten Ihren nächsten Kunden?', 'ki-rezeption': 'Möchten Sie die Rezeption im Gespräch ausprobieren?', 'ki-software': 'Haben Sie schon eine Idee im Kopf?', crm: 'Womit arbeitet Ihr Vertrieb heute?', 'backoffice-automatisierung': 'Welche Aufgabe nervt Ihr Team am meisten?', 'sichtbarkeit-google-ki': 'Möchten Sie wissen, warum ChatGPT andere nennt?', websites: 'Was soll Ihre neue Website für Sie tun?', 'google-ads': 'Lohnen sich Anzeigen für Ihr Angebot?', 'ki-beratung': 'Wo würden Sie mit KI anfangen?', 'ki-sicherheit': 'Hatten Sie schon einen verdächtigen Vorfall?' }[s.slug];
 // What opens each page: the thing itself, not a picture of it.
 const show = { 'google-ads': ['shop'], 'ki-rezeption': ['restaurant'], crm: ['gewerbe'], 'backoffice-automatisierung': ['angebot'] }[s.slug];
-const photo = { 'ki-beratung': 'bild-versicherung', 'ki-sicherheit': 'hero-tresor' }[s.slug];
+const hero = { 'lead-radare': 'svc-lead-radare-berlin', websites: 'svc-websites', 'google-ads': 'foto-ladenstrasse', 'ki-rezeption': 'hero-empfang', 'ki-software': 'svc-unternehmenssoftware', crm: 'svc-crm', 'backoffice-automatisierung': 'svc-backoffice-automatisierung', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' }[s.slug];
+const sites = [
+  { k: 'fischer-geserich', p: 'Wer in Pankow oder Falkensee nach einem Makler suchte, landete bei anderen. Heute hat jede Gegend ihre eigene Seite, und das Büro sieht jede Anfrage auf einem Bildschirm.', l: ['Neues Design und neue Texte', '30 Seiten für die eigenen Gebiete', 'Cockpit für das Büro'] },
+  { k: 'juan-valdez-nz', p: 'Der alte Shop erklärte zu wenig, worin sich die Kaffees unterscheiden. Heute führt ein kurzer Test zur passenden Sorte.', l: ['Neuer Online-Shop auf Shopify', 'Kaffee-Abo mit zehn Prozent Nachlass', 'Ratgeber, die Google zeigt'] },
+  { k: 'daniel-schuetz', p: 'Wer online nach ihm suchte, fand so gut wie nichts. Auf seiner Website konnten Wähler ihn kennenlernen und ihm direkt eine Frage stellen.', l: ['Sieben Seiten zu Person und Themen', 'Termine der Kennenlern-Tour', 'Fragen direkt an den Kandidaten'] },
+];
+const top = {
+  websites: ['Drei Websites, die wir gebaut haben', 'Ein Maklerbüro, ein Kaffee-Shop und eine Bürgermeisterwahl.'],
+  'google-ads': ['Ein Handyfoto wird zur ganzen Kampagne', 'Wählen Sie eine Szene und sehen Sie, wie daraus Shop, Story und Anzeige werden.'],
+  'ki-rezeption': ['Hören Sie zu, wie drei Anrufe zu Reservierungen werden', 'Tippen Sie auf einen Anruf. Die Rezeption spricht mit dem Gast und trägt den Tisch ein.'],
+  'ki-software': ['Ein Blick am Morgen, und Sie wissen, was zu tun ist', 'Rechnungen, Verträge und Budgets auf einem Bildschirm, statt in zehn Ordnern.'],
+  crm: ['Ein CRM, das morgens schon weiß, wen Sie anrufen', 'Links stehen Firmen, die gerade neu gegründet haben oder bald eröffnen. Rechts sehen Sie, was sie jetzt brauchen, und halten fest, was der Anruf ergeben hat.'],
+  'backoffice-automatisierung': ['Aus der Notiz vom Termin wird ein fertiges Angebot', 'Ändern Sie links eine Zahl, und rechts rechnet das Angebot neu.'],
+}[s.slug];
 const beside = { 'lead-radare': 'bild-handwerk', 'sichtbarkeit-google-ki': 'bild-abend', websites: 'svc-vertrieb-und-marketing', 'google-ads': 'bild-shop', 'ki-rezeption': 'bild-praxis', 'ki-software': 'bild-spedition', crm: 'bild-versicherung', 'backoffice-automatisierung': 'bild-kanzlei', 'ki-beratung': 'bild-studio', 'ki-sicherheit': 'svc-ki-sicherheit' }[s.slug];
 const demos = ({ 'lead-radare': ['radar', 'gewerbe', 'dach'], 'ki-rezeption': ['restaurant', 'fracht', 'praxis'], 'ki-software': ['kanzlei', 'karte', 'dach'], 'backoffice-automatisierung': ['angebot', 'praxis', 'studio'], websites: ['band', 'dach', 'makler'], 'google-ads': ['shop', 'radar', 'karte'], crm: ['gewerbe', 'studio', 'angebot'], 'ki-beratung': ['angebot', 'kanzlei', 'shop'] }[s.slug] || []).map((k) => demoPageBy[k]);
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
@@ -76,29 +90,32 @@ const schema = [
 ---
 <Base title={s.title} description={s.lead} schema={schema}>
   {s.slug !== 'sichtbarkeit-google-ki' && <script is:inline src="/js/weg.js" defer></script>}
-  <section class="ph" aria-labelledby="h1">
-    <div class="wx ph-g is-solo">
-      <div>
-        <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
-        <h1 id="h1" set:html={em(s.h1)} />
-        <p class="ph-l">{s.lead}</p>
-        <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
-      </div>
+  {/* One photo, one headline, a short explanation, one button. The visibility page opens with the question itself. */}
+  {hero ? <section class="phx" aria-labelledby="h1">
+    <img src={`/m/${hero}.webp`} alt="" fetchpriority="high" width="1336" height="888" />
+    <div class="phx-c">
+      <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
+      <h1 id="h1" set:html={em(s.h1)} />
+      <p class="ph-l">{s.lead}</p>
+      <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
     </div>
-    {show && <div class="wx px-solo">{s.slug === 'crm' && <div class="sv-i"><h2>Ein CRM, das morgens schon weiß, wen Sie anrufen</h2><p>Links stehen Firmen, die gerade neu gegründet haben oder bald eröffnen. Gefunden hat sie unser Gewerbe-Radar, den wir auf Wunsch an Ihr CRM anschließen. Rechts sehen Sie, was der Betrieb jetzt braucht, und halten fest, was der Anruf ergeben hat. Klicken Sie sich durch.</p></div>}<Demo k={show[0]} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demoPageBy[show[0]].s}`, s.slug === 'crm' ? 'Mehr über den Gewerbe-Radar' : `${demoPageBy[show[0]].n}: Ablauf und Preis`]} /></div>}
-    {s.slug === 'lead-radare' && <Radar title="Welche Häuser brauchen Sie als Nächstes?" text="So sieht ein Radar für Handwerker aus. Wählen Sie ein Gewerk und tippen Sie auf ein leuchtendes Haus." link />}
-    {s.slug === 'ki-software' && <div class="fr"><div class="fnz-s"><Finanz /><p>Ein Finanz-Dashboard wie dieses haben wir für den Michaelshof Sammatz gebaut. <a href="/ergebnisse/michaelshof-sammatz">Zur Geschichte</a></p></div></div>}
-    {s.slug === 'websites' && <div class="wbs">{[['fischer-geserich', true], ['juan-valdez-nz'], ['', false, 'Daniel Schütz', 'Samtgemeinde Elbtalaue', '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', '#2F6B4F']].map(([k, light, n, o, m, bg]) => { const q = stories.find((x) => x.slug === k); return <a href={q ? `/ergebnisse/${k}` : '/ergebnisse'} class="is-light" style="--bg:#F5F3EF"><span><b>{q ? q.client : n}</b><i>{q ? q.glance[1][1] : o}</i></span><img src={`/m/${q ? q.work.d : m}.webp`} alt={`Website von ${q ? q.client : n}`} /></a>; })}</div>}
-    {photo && <div class="stg"><img src={`/m/${photo}.webp`} alt="" fetchpriority="high" width="1336" height="888" /></div>}
-  </section>
+  </section> : <Antwort h="h1" />}
 
-  {s.slug === 'sichtbarkeit-google-ki' && <Antwort />}
+  {top && <section class="svx" aria-labelledby="h-tp">
+    <div class="wx"><div class="trx-h"><h2 id="h-tp">{top[0]}</h2><p>{top[1]}</p></div></div>
+    {show && <div class="wx px-solo is-top"><Demo k={show[0]} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={[`/demos/${demoPageBy[show[0]].s}`, s.slug === 'crm' ? 'Mehr über den Gewerbe-Radar' : `${demoPageBy[show[0]].n}: Ablauf und Preis`]} /></div>}
+    {s.slug === 'ki-software' && <div class="fr"><div class="fnz-s"><Finanz /><p>Ein Finanz-Dashboard wie dieses haben wir für den Michaelshof Sammatz gebaut. <a href="/ergebnisse/michaelshof-sammatz">Zur Geschichte</a></p></div></div>}
+    {s.slug === 'websites' && <div class="wbs">{sites.map((w) => { const q = stories.find((y) => y.slug === w.k); return <a href={`/ergebnisse/${w.k}`} class="is-light" style="--bg:#F5F3EF"><span><b>{q.client}</b><i>{q.glance[1][1]}</i></span><img src={`/m/${q.work.d}.webp`} alt={`Website von ${q.client}`} width="1440" height="837" fetchpriority={w.k === 'fischer-geserich' ? 'high' : undefined} /><div class="wbs-d"><p>{w.p}</p><ul>{w.l.map((t) => <li>{t}</li>)}</ul><u>Geschichte lesen</u></div></a>; })}</div>}
+  </section>}
+  {s.slug === 'lead-radare' && <Radar title="Welche Häuser brauchen Sie als Nächstes?" text="So sieht ein Radar für Handwerker aus. Wählen Sie ein Gewerk und tippen Sie auf ein leuchtendes Haus." link />}
+
 
   <div class="sv">
     <section class="sx is-tight sv-w" aria-labelledby="h-fw">
       <div class="wx">
         <h2 class="h2" id="h-fw">Auf einen Blick</h2>
-        <Blick g={glance} />
+        {!hero && <p class="sv-p">{s.lead}</p>}
+        <Blick g={glance} steps={steps} />
         <div class="blw"><h3>Wann sich das für Sie lohnt</h3><ul>{x.who.map((w) => <li>{w}</li>)}</ul></div>
       </div>
     </section>
@@ -110,7 +127,8 @@ const schema = [
         {o.type === 'buch' && <Buch />}
         {o.type === 'wege' && <Wege rows={o.rows} />}
         {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
-        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t]) => <li><h3>{k}</h3><p>{t}</p></li>)}</ul>}
+        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t, u]) => <li><h3>{k}</h3><p>{t}</p>{u && <a class="bld-a" href={u}>Artikel lesen</a>}</li>)}</ul>}
+        {o.type === 'hand' && <Handgriff />}
         {o.type === 'table' && <div class="sv-t"><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{a}</td><td data-l={o.b}>{b}</td></tr>)}</tbody></table></div>}
         {o.link && <p class="sv-u"><a class="b b-line" href={o.link[0]}>{o.link[1]}</a></p>}
       </div>

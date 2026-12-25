@@ -1,0 +1,9 @@
+---
+// What the translator saves: the hours are the client's figures, the money is a sum the reader can follow.
+const rows = [['Ein Buch', 14], ['Zehn Bücher', 140]];
+---
+<div class="spa">
+  <div><h3>Was das spart</h3><p>Von Hand dauerte eine Übersetzung rund 15 Stunden, mit dem Programm rund eine.</p>
+    <div class="spa-b" aria-hidden="true"><p><span>Von Hand</span><i><u style="width:100%"></u></i><b>15 Stunden</b></p><p class="is-n"><span>Mit dem Programm</span><i><u style="width:6.7%"></u></i><b>1 Stunde</b></p></div></div>
+  <div class="spa-g">{rows.map(([n, h]) => <p><span>{n}</span><b>{h} Stunden</b><em>{(h * 45).toLocaleString('de-DE')} €</em></p>)}<p class="spa-n">Gerechnet mit 45 € pro Arbeitsstunde.</p></div>
+</div>

@@ -364,22 +364,26 @@
    [
     "Sichtbarkeits-Analyse",
     "Wir prüfen, wen ChatGPT und Google in Ihrer Branche empfehlen und warum.",
-    "Sie wissen, was zuerst zu tun ist."
+    "/wissen/was-sagt-chatgpt-ueber-mein-unternehmen",
+    "Artikel lesen"
    ],
    [
     "Seiten, die Fragen beantworten",
     "Inhalte für Ihre Leistungen, Orte und häufigen Fragen.",
-    "Mehr Gründe, Sie zu empfehlen."
+    "/wissen/bei-chatgpt-gefunden-werden",
+    "Artikel lesen"
    ],
    [
     "Google-Unternehmensprofil und Bewertungen",
     "Vollständig, aktuell und mit mehr Bewertungen.",
-    "Mehr Anrufe aus der Suche."
+    "/wissen/google-unternehmensprofil-optimieren",
+    "Artikel lesen"
    ],
    [
     "Monatliche Betreuung",
     "Wir bauen jeden Monat weiter und zeigen Ihnen, was sich verändert hat.",
-    "Ihr Vorsprung wächst."
+    "/wissen/was-kostet-seo-im-monat",
+    "Artikel lesen"
    ]
   ],
   "steps": [
@@ -671,22 +675,26 @@
    [
     "Sicherheitsprüfung",
     "Wir prüfen Website, Konten, Zugänge und Software so, wie es ein Angreifer tun würde.",
-    "Sie kennen Ihre Lücken, bevor sie jemand ausnutzt."
+    "/wissen/penetrationstest-unternehmen",
+    "Artikel lesen"
    ],
    [
     "Schutz für Ihre KI-Systeme",
     "Wir sichern Chatbots, Assistenten und Automatisierungen gegen Manipulation und Datenabfluss.",
-    "Ihre KI tut nur, was sie soll."
+    "/wissen/chatbot-ki-assistent-absichern",
+    "Artikel lesen"
    ],
    [
     "Vorbereitung auf neue Verschlüsselung",
     "Wir zeigen Ihnen, welche Daten Sie schon heute gegen künftige Quantencomputer schützen sollten.",
-    "Was heute vertraulich ist, bleibt es."
+    "/wissen/post-quanten-kryptografie",
+    "Artikel lesen"
    ],
    [
     "Schulung gegen KI-Betrug",
     "Ihr Team erkennt gefälschte Stimmen, Mails und Rechnungen.",
-    "Weniger Erfolg für Betrugsversuche."
+    "/wissen/ki-stimmen-betrug",
+    "Artikel lesen"
    ]
   ],
   "steps": null,

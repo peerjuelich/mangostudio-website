@@ -3,7 +3,9 @@
 // The screenshots were taken in ChatGPT and Gemini. scripts/en.mjs swaps them for the English ones (…-en.webp).
 import Phone from './Phone.astro';
 import Quelle from './Quelle.astro';
-import Wa from './Wa.astro';
+import Gpt from './Gpt.astro';
+const { h = 'h2' } = Astro.props;
+const T = h, id = h === 'h1' ? 'h1' : 'h-aq';
 const shots = [
   ['is-l', 'ki-dach', 'Ein Dach ist undicht', 'ChatGPT nennt einen Dachdecker in München', 'Beispiel: ChatGPT empfiehlt auf die Frage nach einem schnellen Dachdecker in München die Dachdeckerei Brandt.', 1, '19:42'],
   ['is-m', 'ki-makler', 'Eine Wohnung soll verkauft werden', 'ChatGPT nennt ein Maklerbüro in Hamburg', 'Beispiel: ChatGPT empfiehlt auf die Frage nach einem Makler für eine Altbauwohnung in Hamburg das Büro Linde Immobilien.', 0, '9:41'],
@@ -16,9 +18,9 @@ const why = [
   ['Andere schreiben über Sie', 'Sie stehen in den Artikeln und Listen, in denen ChatGPT nachliest, bevor es jemanden empfiehlt.'],
 ];
 ---
-<section class="kiq" id="antwort" aria-labelledby="h-aq">
+<section class:list={["kiq", h === "h1" && "is-top"]} id="antwort" aria-labelledby={id}>
   <div class="wx">
-    <div class="kiq-h"><h2 class="big" id="h-aq">Jemand fragt gerade nach Ihrer Leistung. <i class="aw">Sind Sie die Antwort?</i></h2>
+    <div class="kiq-h"><T class="big" id={id}>Jemand fragt gerade nach Ihrer Leistung. <i class="aw">Sind Sie die Antwort?</i></T>
       <p>Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:</p></div>
     <div class="kiq-p" data-kiq>{shots.map(([c, s, who, q, alt, dark, t]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} dark={!!dark} t={t} /><figcaption><b>{who}</b><span>{q}</span></figcaption></figure>)}</div>
     <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
@@ -31,7 +33,7 @@ const why = [
         <p>Geben Sie Ihre Website ein. Wir stellen ChatGPT die Fragen Ihrer Kunden, lesen die Antworten selbst und schicken Ihnen das Ergebnis innerhalb von 24 Stunden, per WhatsApp oder E-Mail.</p>
         <div class="chq-i"><input id="chk-w" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" placeholder="ihre-firma.de" required /><button class="b b-ember b-lg" type="submit">Kostenlos prüfen lassen</button></div>
       </form>
-      <div class="chq-v" data-kiq aria-hidden="true"><Wa /></div>
+      <div class="chq-v" data-kiq aria-hidden="true"><Gpt /></div>
     </div>
   </div>
 </section>

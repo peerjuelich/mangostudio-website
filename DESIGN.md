@@ -167,3 +167,11 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 - CRM demo and the WhatsApp look: `crm.css`. Demo previews show the readable part of the screen, not the whole one.
 - The header button has the size of the large page button (56), 46 while scrolling.
 - `public/_headers` lets browsers keep fonts and pictures. A picture that changes under the same name reaches returning visitors up to a week later, so give it a new name if it matters.
+
+## 25 Dec 2026: Peer's list of 88 points
+- `src/styles/liste.css` holds the CSS of this round and loads just before `dark.css`.
+- Service pages open with `.phx` (photo, headline, one button), then the demo with its own heading (`.svx`), then `Blick.astro` (three facts and the timeline).
+- Case pages: "Das hat gefehlt" (`pain` in `src/data/stories.js`, one line for each entry of `parts`), then every point with "Vorher" and its solution.
+- Trade pages: `Build.astro` links each entry to its service page; the software section is a plain list with logos; "Was entscheidet" has a big picture and two short lines.
+- No green ticks. Ticks are ember. WhatsApp keeps its own colours.
+- Pictures of our screens on small cards (`shot-finanz`, `shot-pr`, `shot-buch`) have dark and English twins. Retake them when the screen changes.

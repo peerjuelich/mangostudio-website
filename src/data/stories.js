@@ -218,9 +218,9 @@ export const stories = [
     who: 'Zum Michaelshof gehört eine große Bibliothek, und jedes Jahr kommen Freiwillige aus aller Welt auf den Hof.',
     why: 'Eine Übersetzung kostete rund 15 Stunden Arbeit. Bei einer ganzen Bibliothek kommt so mehr zusammen, als ein Mensch schaffen kann.',
     parts: [
-      ['Vom Scan zum Text', 'Eingescannte Seiten genügen. Das Programm liest sie und macht daraus Text, mit dem es arbeiten kann.', ['kette', ['Seiten einscannen', 'das ganze Buch'], ['Hochladen', 'eine Datei'], ['Text erkannt', 'bereit zum Übersetzen']]],
-      ['Ein ganzes Buch in einem Durchgang', 'Niemand kopiert mehr Absatz für Absatz in ein Übersetzungsprogramm und wieder zurück.', ['liste', 'Ein Buch', ['Kapitel 1 bis 4', 'übersetzt'], ['Kapitel 5 bis 8', 'übersetzt'], ['Kapitel 9 bis 12', 'läuft', 'wa']]],
-      ['Ein Dokument, das man drucken kann', 'Am Ende liegt die Übersetzung als fertiges Dokument da.', ['post', 'KI-Übersetzer', 'Fertig', 'Ihr Buch ist übersetzt', 'Das Dokument ist bereit zum Lesen und Drucken.', 'Dokument öffnen']],
+      ['Vom Scan zum Text', 'Eingescannte Seiten genügen. Das Programm liest sie und macht daraus Text, mit dem es arbeiten kann.', ['scan']],
+      ['Ein ganzes Buch in einem Durchgang', 'Das Programm übersetzt alle Kapitel nacheinander. Nach rund einer Stunde ist das Buch fertig.', ['lauf']],
+      ['Ein Dokument, das man drucken kann', 'Am Ende liegt die Übersetzung als fertiges Dokument da, zum Lesen und Drucken.', ['doc']],
     ],
     owns: ['Der Übersetzer', 'Alle übersetzten Bücher'],
     built: ['KI-Übersetzer für Bücher'], services: ['backoffice-automatisierung', 'ki-software'],
@@ -256,4 +256,96 @@ export const stories = [
     built: ['Notfall-Shop auf Shopify'], services: ['websites', 'ki-software'],
   },
 ];
+// What was missing before, one line for each entry of `parts`, taken from the client's situation
+const pain = {
+ "fischer-geserich": [
+  "Die Seiten für die eigenen Gebiete waren auf der Website nicht verlinkt",
+  "Google zeigte das Büro in Pankow, Teltow oder Falkensee kaum",
+  "Fragen zu Provision und Eigenkapital brauchten eine gute Antwort",
+  "Anfragen, Sichtbarkeit und Bewertungen standen an verschiedenen Orten"
+ ],
+ "juan-valdez-nz": [
+  "Der Shop erklärte zu wenig, worin sich die Kaffees unterscheiden",
+  "Wer Nachschub wollte, musste jedes Mal neu bestellen",
+  "Google zeigte den Shop vor allem Menschen, die den Namen schon kannten",
+  "Ohne Filiale im Land fehlten Anlässe, sich bei Kunden zu melden"
+ ],
+ "michaelshof-sammatz": [
+  "Verträge und Rechnungen lagen an vielen Stellen",
+  "Ein Buch zu übersetzen dauerte rund 15 Stunden",
+  "Was über den Hof gesagt wurde, sah niemand auf einen Blick",
+  "Pavone brauchte sofort Ersatz für sein System"
+ ],
+ "immobilien-klose": [
+  "ChatGPT nannte ihn auf dem letzten von sechs Plätzen",
+  "Das Kontaktformular funktionierte nicht",
+  "Seine Stärke bei Praxisräumen war online kaum zu erkennen",
+  "Neue Texte mussten her, ohne das vertraute Design zu verlieren"
+ ],
+ "calla-ref": [
+  "Niemand wusste, wann ChatGPT und Google die App nennen",
+  "Das Team wusste nicht, was es zuerst ändern soll",
+  "Studios, Hotels und Fitnessclubs fanden keine eigene Seite"
+ ],
+ "maak-immobilien": [
+  "ChatGPT nannte für die Elbvororte meist andere Namen",
+  "Über seine Erfahrung in den Stadtteilen stand kaum etwas im Netz",
+  "Zu Verkauf und Bewertung gab es keine eigene Seite",
+  "Jeder Eintrag im Netz beschrieb das Büro anders"
+ ],
+ "cargobolt": [
+  "Die Anzeigen brachten viele private Einzelanfragen",
+  "Bei Expressfracht zählen Minuten, und jede Anfrage brauchte schnell eine Antwort",
+  "Google erfuhr nie, welche Anfrage eine gute war",
+  "Auch Suchen nach großen Paketdiensten lösten die Anzeigen aus"
+ ],
+ "the-jetset-society": [
+  "Niemand wusste, bei welchen Anlässen eine KI die Band nennt",
+  "In Portalen standen alte oder unterschiedliche Angaben",
+  "Jeder Eintrag beschrieb die Band anders",
+  "Für Hochzeit, Ball und Firmenfeier fehlte eine eigene Seite"
+ ],
+ "autorenexpress": [
+  "Viele wissen nicht, dass es Briefabos gibt",
+  "Bei Geschenkfragen nannten Google und ChatGPT nur andere Ideen",
+  "Google erkannte nicht, dass Autorin und Shop zusammengehören",
+  "Vor dem Kauf konnte niemand hören, wie so ein Brief klingt"
+ ],
+ "daniel-schuetz": [
+  "Wer online nach ihm suchte, fand so gut wie nichts",
+  "Wähler fanden nirgends, wofür er steht",
+  "KI-Assistenten konnten nicht sagen, wer er ist"
+ ],
+ "your-web-team": [
+  "Die Videos erreichten nur wenige Menschen",
+  "Welche Fassung am besten ankommt, war offen",
+  "Das Team berät selbst Kunden und wollte beim Thema Sichtbarkeit sicher sein"
+ ],
+ "hanseherz-immobilien": [
+  "Im Netz stand noch ihr früheres Unternehmen",
+  "Fragen zum Verkauf im Alter oder zum Erbe hatten keine Seite",
+  "Eigentümer aus Bramfeld fanden nichts über ihren Stadtteil",
+  "Telefonnummer und Adresse führten zur alten Firma"
+ ],
+ "sammatz-finanz-dashboard": [
+  "Rechnungen aus allen Bereichen lagen an vielen Stellen",
+  "Wann ein Vertrag ausläuft, musste jemand nachsehen",
+  "Bei so vielen Bereichen kostet jede Suche Zeit"
+ ],
+ "sammatz-buch-uebersetzer": [
+  "Ein gedrucktes Buch lässt sich nicht einfach übersetzen",
+  "Ein einziges Buch kostete rund 15 Stunden Arbeit",
+  "Wer die Sprache nicht spricht, konnte die Bücher nicht lesen"
+ ],
+ "sammatz-pr-dashboard": [
+  "Bewertungen, Kommentare und Artikel standen an vielen Orten",
+  "Wer nicht alles liest, übersieht das Wichtige",
+  "Der Hof stand öffentlich unter großem Druck"
+ ],
+ "sammatz-pavone-shop": [
+  "Eigene Software zu bauen hätte zu lange gedauert",
+  "Der Laden musste schnell wieder verkaufen"
+ ]
+};
+stories.forEach((x) => { x.pain = pain[x.slug]; });
 export const storyOf = Object.fromEntries(stories.map((s) => [s.slug, s]));

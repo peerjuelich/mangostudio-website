@@ -1,13 +1,18 @@
 ---
-// "Auf einen Blick" as four small widgets beside one another: price, timeline, what the client owns, how it starts.
-const { g } = Astro.props;
+// "Auf einen Blick": three facts in one row, below them the way from the first talk to the finished work, as a line that fills up.
+const { g, steps } = Astro.props;
 const cut = (t) => { const i = t.indexOf(', '); return i < 0 ? [t, ''] : [t.slice(0, i), t.slice(i + 2)]; };
 const up = (t) => t && t[0].toUpperCase() + t.slice(1);
 const [p, p2] = cut(g[0]);
+const facts = [['Preis', up(p), p2 ? up(p2) : 'Steht vor dem Start fest', 'M20.500 13.200l-7.300 7.300a2 2 0 0 1-2.800 0L3.500 13.600V3.500h10.100l6.900 6.900a2 2 0 0 1 0 2.800zM8.300 8.300h.01'], ['Zeitplan', g[1], '', 'M4 6.500h16v14H4zM4 10.500h16M8.500 3.500v5M15.500 3.500v5M8.500 15l2.300 2.300 4.700-4.700'], ['Gehört Ihnen', g[2], '', 'M14.500 9.500a5 5 0 1 0-4.300 4.950L12 16.200h2.300v2.300h2.300v2h4v-3.300l-6.400-6.400c.2-.4.3-.9.300-1.300zM8.200 8.700h.01']];
 ---
-<ul class="blk" data-kiq>
-  <li class="blk-p"><p class="blk-k">Preis</p><p class="blk-b">{up(p)}</p>{p2 && <p class="blk-s">{up(p2)}</p>}<p class="blk-f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500" /></svg>Steht vor dem Start fest</p></li>
-  <li class="blk-z"><p class="blk-k">Zeitplan</p><p class="blk-b">{g[1]}</p><ol aria-hidden="true"><li>Gespräch</li><li>Erste Version</li><li>Im Einsatz</li></ol></li>
-  <li class="blk-o"><p class="blk-k">Gehört Ihnen</p><p class="blk-b">{g[2]}</p><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M8 20h30l7 8h67v32H8z" /><path class="b" d="M8 34h104" /><circle cx="60" cy="46" r="4" /></svg></li>
-  <li class="blk-g"><p class="blk-k">So fangen wir an</p><p class="blk-b">30 Minuten mit Peer, kostenlos</p><a class="b b-ember" href="/kontakt">Gespräch buchen</a></li>
-</ul>
+<div class="ueb" data-kiq>
+  <dl class="ueb-f">{facts.map(([k, v, s, d]) => <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg><dt>{k}</dt><dd><b>{v}</b>{s && <span>{s}</span>}</dd></div>)}</dl>
+  <div class="ueb-z">
+    <h3>So läuft es ab</h3>
+    <ol style={`--k:${steps.length + 1}`}>
+      <li style="--i:0"><i><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /></i><b>30 Minuten mit Peer</b><p>Kostenlos, per Telefon oder Video. Danach kennen Sie den Festpreis.</p><a class="b b-ember" href="/kontakt">Gespräch buchen</a></li>
+      {steps.map(([t, d], i) => <li style={`--i:${i + 1}`}><i>{i === steps.length - 1 ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.500 12.500l4.500 4.500L18.800 8" /></svg> : i + 1}</i><b>{t}</b><p>{d}</p></li>)}
+    </ol>
+  </div>
+</div>

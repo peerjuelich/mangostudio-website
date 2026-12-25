@@ -3,8 +3,8 @@
 :root { color-scheme: light dark; }
 @media (prefers-color-scheme: dark) {
   :root {
-    --d-w: #141312; --d-p: #201F1D; --d-k: #34322E; --d-l: #35332F; --d-c: rgba(32, 31, 29, .88); --d-h: rgba(255, 255, 255, .1); --d-e: #43261A; --d-n: #1D3527;
-    --d-t: #F5F3EF; --d-s: #D6D2CB; --d-g: #A9A49C; --d-r: #FF8A69; --d-q: #7FCB9B;
+    --d-w: #141312; --d-p: #201F1D; --d-k: #34322E; --d-l: #35332F; --d-c: rgba(32, 31, 29, .88); --d-h: rgba(255, 255, 255, .1); --d-e: #43261A; --d-n: #3A3733;
+    --d-t: #F5F3EF; --d-s: #D6D2CB; --d-g: #A9A49C; --d-r: #FF8A69; --d-q: #D9D4CB;
   }
   /* Pictures of light things keep their light look: client websites, paper, chats with their own background */
   :where(.win:not(.is-app):not(:has(.fnz, .fz, [class*="fz-"])), .fon:not(.is-dark), .dok, .twn, .lk, .fon.is-st, .tl-g) {
@@ -48,8 +48,8 @@
   .bkf .o input:checked + span, .bkf .o input:checked + span b { color: #121212 !important; }
   .dy-g button:hover { background: var(--tb); }
   .stx-a .is-w { background: #33211A; } .stx-p > li:nth-child(4n+2) .tlx { background: #1C2620; } .stx-p > li:nth-child(4n+3) .tlx { background: #2C211B; } .stx-p > li:nth-child(4n+4) .tlx { background: #1D232B; }
-  .buf .buf-d, .ag-w span:first-child { background: #1D3527; color: #7FCB9B; } .buf .buf-b .is-n { color: #121212; } .tl-l li b { color: #7FCB9B; } .tl-l .is-no b { color: #FF8A69; } .tl-l .is-wa b { color: #E6C268; } .tl-kt span { color: #A9A49C; } .tl-g { background: #fff; }
-  .stx-p .tl-q .is-r { background: #3A3733; color: #fff; } .cp-c li > i { background: #35332F; } .rk-v.is-fz.is-pr, .stl-w.is-pr { background: #1C2620 !important; } .fk-t { background: #2B2926; } .fk-t .is-on { background: #4A4742; } .buf s, .buf-c > i, .buf-z > i { background: #4A4742; } .rs-b.is-new { background: #4A2A1D; }
+  .buf .buf-d, .ag-w span:first-child { background: #3A3733; color: #D9D4CB; } .buf .buf-b .is-n { color: #121212; } .tl-l li b { color: #D9D4CB; } .tl-l .is-no b { color: #FF8A69; } .tl-l .is-wa b { color: #E6C268; } .tl-kt span { color: #A9A49C; } .tl-g { background: #fff; }
+  :is(.stx-p, .stx-l) .tl-q .is-r { background: #3A3733; color: #fff; } .cp-c li > i { background: #35332F; } .rk-v.is-fz.is-pr, .stl-w.is-pr { background: #201F1D !important; } .fk-t { background: #2B2926; } .fk-t .is-on { background: #4A4742; } .buf s, .buf-c > i, .buf-z > i { background: #4A4742; } .rs-b.is-new { background: #4A2A1D; }
   .stx-n a:hover { background: #43261A; }
   .dms-e .b.b-ink { color: #121212; }
 }

@@ -1,0 +1,18 @@
+---
+// The book translator as a whole screen: the scanned page on the left, the translation on the right, chapters and word list beside them.
+// The book, its text and all figures are invented.
+const nav = [['Bücher', 'M5 4h5v16H5zM10 6h4v14h-4zM14.500 7.500l3.500-1 3 13-3.500 1z'], ['Hochladen', 'M12 16V5M7.500 9L12 4.500 16.500 9M5 19h14'], ['In Arbeit', 'M12 3a9 9 0 1 0 9 9M12 7v5l3 2', 1], ['Fertig', 'M5 12.500l4.500 4.500L19 7.500'], ['Wörterliste', 'M5 5h14M5 10h14M5 15h9M5 20h6']];
+const kap = [['1', 'The gate', 'fertig'], ['2', 'First frost', 'fertig'], ['3', 'Grafting', 'fertig'], ['4', 'The old pear tree', 'läuft'], ['5', 'Harvest', 'wartet']];
+---
+<div class="fz ba" role="img" aria-label="KI-Übersetzer: links die eingescannte Buchseite, rechts die deutsche Übersetzung, daneben Kapitel und Wörterliste"><div class="fz-i" aria-hidden="true">
+  <div class="fz-n"><p class="fz-f"><i>H</i><b>Hof am Wald</b></p><ul>{nav.map(([n, p, z], i) => <li class={i === 2 ? 'is-on' : undefined}><svg viewBox="0 0 24 24"><path d={p} /></svg>{n}{z && <u>{z}</u>}</li>)}</ul><p class="fz-w"><i>M</i><span><b>Marie</b>Bibliothek</span></p></div>
+  <div class="fz-m">
+    <div class="fz-t"><p lang="en">The Quiet Orchard</p><span>Englisch nach Deutsch</span></div>
+    <div class="ba-p"><p><b>Seite 148 von 214</b><span>noch rund 18 Minuten</span></p><i><u></u></i></div>
+    <div class="ba-g">
+      <div class="ba-o"><p class="ba-k">Eingescannt</p><div class="ba-s" lang="en"><b>4</b><h5>The old pear tree</h5><p>Nobody remembered who had planted it. It stood at the end of the wall, older than the house, and every autumn it gave more than we could carry.</p><p class="is-m">My grandmother said a tree like that does not belong to you. You only look after it for a while.</p><em>148</em></div></div>
+      <div class="ba-o"><p class="ba-k">Übersetzt</p><div class="ba-s is-n" lang="de" translate="no"><b>4</b><h5 data-de>Der alte Birnbaum</h5><p data-de>Niemand wusste mehr, wer ihn gepflanzt hatte. Er stand am Ende der Mauer, älter als das Haus, und trug jeden Herbst mehr, als wir tragen konnten.</p><p class="is-m" data-de>Meine Großmutter sagte, so ein Baum gehört einem nicht. Man passt nur eine Weile auf ihn auf.</p><p class="is-w"><s></s><s></s></p><em>148</em></div></div>
+      <div class="ba-r"><p class="ba-k">Kapitel</p><ul>{kap.map(([n, t, s]) => <li class={'is-' + s[0]}><i>{s === 'fertig' ? <svg viewBox="0 0 24 24"><path d="M5.500 12.500l4 4L18.500 8" /></svg> : n}</i><span lang="en">{t}</span><em>{s}</em></li>)}</ul><p class="ba-k">Wörterliste</p><p class="ba-w"><span lang="en">orchard</span><b data-de>Obstgarten</b></p><p class="ba-w"><span lang="en">grafting</span><b data-de>Veredeln</b></p><p class="fz-x"><u class="is-b">Als Word öffnen</u><u>Drucken</u></p></div>
+    </div>
+  </div>
+</div></div>

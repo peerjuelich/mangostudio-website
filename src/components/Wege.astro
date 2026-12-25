@@ -1,21 +1,38 @@
 ---
-// The way of one enquiry, shown for every trade: the visitor picks the own one, picture and steps change with it.
-import WegBild from './WegBild.astro';
-import { wege } from '../data/weg.js';
-import { wegeMehr } from '../data/weg-mehr.js';
-const { rows } = Astro.props;
-const em = (t) => t.replace(/\*(.+?)\*/, '<i class="aw">$1</i>');
-// [key, tab, enquiry, order: what the five steps are called in this trade]
-const T = [['makler', 'Immobilien', 'Anfrage', 'Besichtigung', 'Vermarktung', 'Notartermin'], ['handwerk', 'Handwerk', 'Anfrage', 'Ortstermin', 'Angebot', 'Auftrag'], ['praxis', 'Praxis', 'Anruf', 'Termin', 'Behandlung', 'Kontrolle'], ['gastro', 'Gastronomie', 'Anfrage', 'Reservierung', 'Besuch', 'Bewertung'], ['kanzlei', 'Kanzlei', 'Anruf', 'Erstgespräch', 'Unterlagen', 'Mandat'], ['logistik', 'Logistik', 'Anfrage', 'Angebot', 'Fahrt', 'Rechnung'], ['shop', 'Online-Shop', 'Bestellung', 'Versand', 'Bewertung', 'Nachkauf'], ['studio', 'Studio', 'Anfrage', 'Probestunde', 'Angebot', 'Mitglied'], ['versicherung', 'Versicherung', 'Anfrage', 'Beratung', 'Angebot', 'Vertrag'], ['band', 'Bands', 'Anfrage', 'Angebot', 'Vertrag', 'Auftritt']];
-const all = [...wege, ...wegeMehr], list = T.map(([k, n, ...st]) => { const w = all.find((x) => x.k === k), i = w.pic ? w.pic.indexOf(2) : 2; return { k, n, st, w, t: w.t[i] }; });
+// The way of one enquiry: a large timeline with five steps, and below it the CRM that shows exactly the chosen step. The visitor picks the own trade.
+import { steps, trades } from '../data/crm-weg.js';
+const ok = 'M5.500 12.500l4 4L18.500 8';
+const from = [['ChatGPT', 9], ['Google', 14], ['Empfehlung', 6], ['Website', 5]];
+const ini = (t) => t.replace(/^(Frau|Herr|Familie|Möbel|Café|Bäckerei) /, '')[0];
 ---
-<div class="wgs" data-wgs>
-  <div class="wgs-n" role="tablist" aria-label="Branche">{list.map((x, i) => <button type="button" role="tab" id={`wt-${x.k}`} aria-controls={`wp-${x.k}`} aria-selected={i ? 'false' : 'true'} tabindex={i ? -1 : undefined}>{x.n}</button>)}</div>
-  {list.map((x, i) => <div role="tabpanel" id={`wp-${x.k}`} aria-labelledby={`wt-${x.k}`} hidden={i > 0}>
-    <div class="wg-c is-one c2 is-in" data-wc><div class="wg-t"><ol class="wgs-s">{x.st.map((t) => <li>{t}</li>)}</ol><h3 set:html={em(x.t[1])} /><p>{x.t[2]}</p></div><div class="wg-v" aria-hidden="true"><WegBild w={x.w} s={2} /></div></div>
+<div class="cw" data-cw>
+  <div class="wgs-n" role="tablist" aria-label="Branche">{trades.map((x, i) => <button type="button" role="tab" id={`wt-${x.k}`} aria-controls={`wp-${x.k}`} aria-selected={i ? 'false' : 'true'} tabindex={i ? -1 : undefined}>{x.n}</button>)}</div>
+  <ol class="cw-z" style="--p:0">{steps.map(([t, d], i) => <li class:list={[!i && 'is-on']}><button type="button" data-st={i} aria-pressed={i ? 'false' : 'true'}><i><span>{i + 1}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ok} /></svg></i><b>{t}</b></button><p>{d}</p></li>)}</ol>
+  {trades.map((x, i) => <div class="cw-p" role="tabpanel" id={`wp-${x.k}`} aria-labelledby={`wt-${x.k}`} data-s="0" hidden={i > 0}>
+    <div class="cw-h"><i>{x.f[0]}</i><b>{x.f}</b><span>Anfragen</span><em>{x.who}</em></div>
+    <ol class="cw-b" aria-hidden="true">{steps.map(([t], n) => <li data-n={n}><svg viewBox="0 0 24 24"><path d={ok} /></svg>{t}</li>)}</ol>
+    <div class="cw-g">
+      <div class="cw-l">
+        <div data-w="0"><p class="cw-k">Neue Nachricht über {x.src}</p><p class="cw-m">{x.msg}<time>19:42</time></p><p class="cw-o"><svg viewBox="0 0 24 24"><path d={ok} /></svg><span><b>Kontakt angelegt</b>Name, Anliegen und Nachricht stehen schon in der Karte.</span></p></div>
+        <div data-w="1"><p class="cw-k">Automatisch zugeteilt</p><div class="cw-u"><i>{ini(x.own[0])}</i><p><b>{x.own[0]}</b>{x.own[1]}</p><em>Zuständig</em></div><div class="cw-n"><i>{x.f[0]}</i><p><b>Neue Anfrage für Sie<time>jetzt</time></b>{x.who}: {x.facts[0][1]}</p></div></div>
+        <div data-w="2"><p class="cw-k">Angebot verschickt</p><div class="cw-d2"><div class="cw-d"><p><b>{x.offer[0]}</b><span>{x.f}</span></p><p>{x.offer[1][0]}<span>{x.offer[1][1]}</span></p><p>{x.offer[2][0]}<span>{x.offer[2][1]}</span></p><p class="is-s">{x.offer[3]}</p></div><p class="cw-o"><svg viewBox="0 0 24 24"><path d={ok} /></svg><span><b>Gelesen um 9:02 Uhr</b>Sie sehen, ob das Angebot angekommen ist.</span></p></div></div>
+        <div data-w="3"><p class="cw-k">Seit drei Tagen keine Antwort</p><div class="cw-r"><p><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 21h4" /></svg><b>Heute bei {x.who} melden</b></p><blockquote>{x.nud}</blockquote><p><u class="is-b">Senden</u><u>Text ändern</u></p></div></div>
+        <div data-w="4"><p class="cw-k">Gewonnen</p><div class="cw-w"><b>{x.win[1]}</b><p>{x.win[0]}</p></div><p class="cw-k">Woher Ihre Aufträge in diesem Monat kommen</p><ul class="cw-q">{from.map(([a, n]) => <li class={a === x.src || (x.src !== 'ChatGPT' && x.src !== 'Google' && x.src !== 'Website' && a === 'Empfehlung') ? 'is-on' : undefined}>{x.src !== 'ChatGPT' && x.src !== 'Google' && x.src !== 'Website' && a === 'Empfehlung' ? x.src : a}<i><u style={`width:${n * 7}%`}></u></i><b>{n}</b></li>)}</ul></div>
+      </div>
+      <div class="cw-c"><p class="cw-a"><i>{ini(x.who)}</i><span><b>{x.who}</b>Über {x.src}</span></p>
+        <dl>{x.facts.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+        <p class="cw-k">Verlauf</p><ol>{[['19:42', 'Anfrage eingegangen'], ['19:43', `${x.own[0]} ist zuständig`], ['8:15', 'Angebot verschickt'], ['Nach 3 Tagen', 'Freundlich nachgefragt'], ['Am selben Tag', 'Zugesagt']].map(([z, t], n) => <li data-e={n}><time>{z}</time>{t}</li>)}</ol></div>
+    </div>
   </div>)}
-  <ol class="sv-f">{rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>
 </div>
 <script is:inline>
-  document.querySelectorAll('[data-wgs]').forEach(function (r) { var t = [].slice.call(r.querySelectorAll('[role=tab]')), p = [].slice.call(r.querySelectorAll('[role=tabpanel]')); var go = function (n) { t.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; p[i].hidden = i !== n; }); }; t.forEach(function (b, i) { b.addEventListener('click', function () { go(i); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + t.length) % t.length; go(n); t[n].focus(); } }); }); r.addEventListener('pointerenter', function () { r.querySelectorAll('[hidden] img').forEach(function (m) { m.loading = 'eager'; new Image().src = m.src; }); }, { once: true }); });
+  document.querySelectorAll('[data-cw]').forEach(function (r) {
+    var q = function (s) { return [].slice.call(r.querySelectorAll(s)); }, t = q('[role=tab]'), p = q('[role=tabpanel]'), l = q('.cw-z > li'), z = r.querySelector('.cw-z'), k = 0, tm, own = false, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var step = function (n) { k = n; z.style.setProperty('--p', n / 4); l.forEach(function (e, i) { e.classList.toggle('is-on', i === n); e.classList.toggle('is-ok', i < n); e.firstElementChild.setAttribute('aria-pressed', i === n); }); p.forEach(function (e) { e.dataset.s = n; }); };
+    var run = function () { clearTimeout(tm); if (!own && !still) tm = setTimeout(function () { step((k + 1) % 5); run(); }, 4200); };
+    var go = function (n) { t.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; p[i].hidden = i !== n; }); step(0); run(); };
+    t.forEach(function (b, i) { b.addEventListener('click', function () { go(i); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + t.length) % t.length; go(n); t[n].focus(); } }); });
+    q('[data-st]').forEach(function (b, i) { b.addEventListener('click', function () { own = true; clearTimeout(tm); step(i); }); });
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { e[0].isIntersecting ? run() : clearTimeout(tm); }, { threshold: .3 }).observe(r);
+  });
 </script>

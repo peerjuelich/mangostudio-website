@@ -6,6 +6,7 @@ const reuse = {
   'ki-verteidigung-claude-mythos': 'foto-server',
   'firmendaten-chatgpt-sicher': 'hero-tresor',
   'angreifer-nutzen-ki': 'nacht-fenster',
+  'chatbot-ki-assistent-absichern': 'svc-ki-software',
   'ki-schulung-mitarbeiter': 'svc-ki-schulung',
   'ki-einfuehren-plan': 'svc-ki-einfuehrung',
   'ki-rezeption': 'svc-ki-rezeption',

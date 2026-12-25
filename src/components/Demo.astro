@@ -5,13 +5,15 @@ import DemoMore from './DemoMore.astro';
 const { k, tip, link } = Astro.props;
 const pts = (a) => a.map((p) => p.join(',')).join(' ');
 const col = ['#1D7A72', '#7B4FA6', '#A8380B', '#3D6FB4', '#8A6A1F', '#5A5F66'];
+// A blurred miniature of both photos is part of the page, so neither half is ever empty
+const tiny = {'leer': 'data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoYABAAPtFUpEuoJKOhsAgBABoJZQC+SA9/m2KMu/vAEdAA/I27UKo3f3buqJm8bMW+oavQMFZrpx8Ba4GH5rE/eK2mFtfKv46HfnP6npadPZS+kTreKN3eJDbypXUAAAA=', 'warm': 'data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoYABAAPtFUo0uoJKMhsAgBABoJQBOgAuCsus9+7/Rlv5QA/eL+FvB2Rc2+sxcNhj0CUIddBPnS1+bbNcGtXWYn4m+9HgZNjXTbaabuR5QX+WGjUML2PfgfTcuX4ADwfteqNJOmT0CD3Lj3uhWJL2N9wZXlkMwjzixIELdB3m2wksvxgAA='};
 const risk = { 1: 'Hohes Risiko', 2: 'Hohes Risiko', 4: 'Mittleres Risiko' };
 const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + p[1] / 8], [0, 0]);
 ---
 <div class={`dm dm-${k}`} data-dm={k}>
-{k === 'makler' && <div class="dm-s" data-x style="--x:42%">
-  <img src="/m/demo-altbau-leer.webp" alt="Leeres Altbauzimmer mit Stuck und Parkett" width="1536" height="1024" loading="lazy" />
-  <div class="dm-a"><img src="/m/demo-altbau-warm.webp" alt="Dasselbe Zimmer, digital mit Sofa, Teppich und Bild eingerichtet" width="1536" height="1024" loading="lazy" /><img data-src="/m/demo-altbau-nord.webp" alt="Dasselbe Zimmer, digital mit Esstisch und Papierleuchte eingerichtet" width="1536" height="1024" hidden /></div>
+{k === 'makler' && <div class="dm-s" data-x style={`--x:42%;--v0:url(${tiny.leer});--v1:url(${tiny.warm})`}>
+  <img src="/m/demo-altbau-leer.webp" alt="Leeres Altbauzimmer mit Stuck und Parkett" width="1536" height="1024" fetchpriority="high" />
+  <div class="dm-a"><img src="/m/demo-altbau-warm.webp" alt="Dasselbe Zimmer, digital mit Sofa, Teppich und Bild eingerichtet" width="1536" height="1024" /><img data-src="/m/demo-altbau-nord.webp" alt="Dasselbe Zimmer, digital mit Esstisch und Papierleuchte eingerichtet" width="1536" height="1024" hidden /></div>
   <input type="range" min="0" max="100" step="0.5" value="42" aria-label="Zwischen leerem und eingerichtetem Raum wechseln" />
   <i class="dm-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" /></svg></i>
   <button class="b b-ember dm-xb" type="button" data-ex>Exposé erstellen</button>
@@ -63,11 +65,12 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
 
 {k === 'restaurant' && <div class="dm-s dsk dsk-r7">
   <div class="dsk-h"><b>Reservierungen</b><span>Samstag, 16. Januar</span><em data-o="f">10 Tische</em></div>
+  <ol class="rs-s" data-o="st"><li class="is-on"><i>1</i><span><b>Anruf antippen</b>Rechts warten drei Gäste am Telefon.</span></li><li><i>2</i><span><b>Gespräch mitlesen</b>Die Rezeption fragt nach, was sie wissen muss.</span></li><li><i>3</i><span><b>Tisch ist eingetragen</b>Die Reservierung leuchtet links im Plan auf.</span></li></ol>
   <div class="rs-g"><div class="rs-x" aria-hidden="true">{[17, 18, 19, 20, 21, 22].map((h) => <span>{h}:00</span>)}</div>
     {tables.map(([id, , , n, , g, t], i) => <div class="rs-l" data-t={id}><p><b>Tisch {i + 1}</b>{n} Plätze</p><div>{g && <span class="rs-b" data-k={i % 3} style={`left:${(t[0] - 17) / 6 * 100}%;width:${(Math.min(t[1], 23) - t[0]) / 6 * 100}%`}><b>{g}</b>{n} Personen</span>}</div></div>)}</div>
   <div class="dsk-r rs-c">
-    <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg>{c.b}</button>)}</div>
-    <div class="wax"><p class="dsk-k" data-o="k" data-calls={JSON.stringify(calls)}>Drei Anrufe warten</p><div class="dsk-c" data-o="m" aria-live="polite"></div></div>
+    <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg><span>{c.b}<em></em></span></button>)}</div>
+    <div class="wax"><p class="dsk-k" data-o="k" data-calls={JSON.stringify(calls)}>Drei Anrufe warten</p><div class="dsk-c" data-o="m" aria-live="polite"><p class="rs-0">Tippen Sie oben auf einen Anruf. Das Gespräch erscheint dann hier.</p></div></div>
   </div>
 </div>}
 

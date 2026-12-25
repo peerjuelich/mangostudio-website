@@ -56,10 +56,12 @@ for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8'
       .replace(/(<a [^>]*href="\/((?:wissen\/)?[a-z0-9-]+)"[^>]*>[^<]*)(<\/a>)/g, (x, a, u, b) => all.includes(u) || u === 'vorlagen' || a.includes('class=') ? x : a + '<span data-t> (in German)</span>' + b));
   if (p.startsWith('wissen/')) h = h.replace(/(<ul class="in is-grid">)[\s\S]*?(<\/ul>)/, (_, a, b) => a + Object.entries(acs).filter(([k]) => k !== p).slice(0, 3).map(([, v]) => v).join('') + b);
   // On the English page Peer's Instagram is the English one
+  // Entries that lead to an article we only have in German say so
+  h = h.replace(/(<a [^>]*href="(?:\/en)?\/(wissen\/[a-z0-9-]+)"[^>]*>(?:(?!<\/a>)[\s\S])*?)(Artikel lesen|Read the article)/g, (x, a, u, t) => all.includes(u) ? x : `${a}<span>${t}</span><span data-t> (in German)</span>`);
   if (p === 'team/peer-juelich') h = h.replace('href="https://www.instagram.com/juelichai/"', 'href="https://www.instagram.com/peerjuelich/"').replace('>@juelichai<', '>@peerjuelich<');
   if (p === 'index') h = h.replace(/(<h1 id="h1"[^>]*>)[\s\S]*?(<\/h1>)/, (_, a, b) => a + '<span style=\"--i:0\" data-t>' + 'The AI agency that brings you customers and takes work off your hands' + '</span>' + b);
-  h = h.replace(/ihre-domain\.de\/sitemap/g, 'your-domain.com/sitemap').replace(/<th>Rechnung<\/th>/g, '<th><span data-t>Calculation</span></th>'); let skip = null; h = h.split(/(<[^>]+>)/).map((x) => {
-    if (x[0] === '<') {
+  h = h.replace(/ihre-domain\.de\/sitemap/g, 'your-domain.com/sitemap').replace(/<th>Rechnung<\/th>/g, '<th><span data-t>Calculation</span></th>'); let skip = null; h = h.split(/(<script(?![^>]*\ssrc=)[^>]*>[\s\S]*?<\/script>|<[^>]+>)/).map((x) => {
+    if (x[0] === '<') { if (/^<script[\s\S]*<\/script>$/.test(x)) return x;
       const t = (x.match(/^<\/?([a-z0-9]+)/i) || [])[1]; if (skip) { if (x === `</${skip}>`) skip = null; return x; } if ((t === 'script' || t === 'style' || t === 'pre') && !/^<\//.test(x)) skip = t;
       if (/\sdata-t>/.test(x)) { skip = 'span'; return x.replace(' data-t', ''); }
       x = x.replace(/\s(alt|aria-label|placeholder)="([^"]+)"/g, (_, a, v) => ` ${a}="${att(tr(dec(v)))}"`).replace(/\s(data-(?:jobs|calls|firms|sc|b|c|alt))="([^"]*)"/g, (_, a, v) => { try { return ` ${a}="${att(JSON.stringify(deep(JSON.parse(dec(v)))))}"`; } catch { return _; } });

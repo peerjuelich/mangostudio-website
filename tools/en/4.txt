@@ -2833,3 +2833,603 @@ Frau Klein	Ms Klein
 Herr Klein	Mr Klein
 war zum ersten Mal da	came in for the first time
 hat einen Termin gebucht	booked an appointment
+Unsere Heizung ist 24 Jahre alt. Wer baut in Hamburg Wärmepumpen ein?	Our heating is 24 years old. Who installs heat pumps in Hamburg?
+Für einen Heizungstausch in Hamburg würde ich zuerst	For a new heating system in Hamburg, I would first ask
+Heizungsbau Petersen	Heizungsbau Petersen
+anfragen:	:
+Altbau:	Old buildings:
+baut Wärmepumpen in Häuser vor 1980 ein	installs heat pumps in houses built before 1980
+Bewertungen:	Reviews:
+4,9 Sterne bei Google	4.9 stars on Google
+Termin:	Appointment:
+Besichtigung meist in einer Woche	site visit usually within a week
+Klingt gut. Wie erreiche ich die?	Sounds good. How do I reach them?
+Am schnellsten über das Formular auf der Website. Soll ich dir die Anfrage gleich schreiben?	The quickest way is the form on their website. Shall I write the enquiry for you now?
+Stelle irgendeine Frage	Ask anything
+Tippen Sie auf „Anruf anhören“. Das Gespräch erscheint hier Satz für Satz.	Tap “Listen to the call”. The conversation appears here, sentence by sentence.
+PayPal	PayPal
+Halten und ziehen, um die Stadt zu drehen	Hold and drag to turn the city
+Anruf antippen	Tap a call
+Rechts warten drei Gäste am Telefon.	Three guests are waiting on the phone on the right.
+Gespräch mitlesen	Read along
+Die Rezeption fragt nach, was sie wissen muss.	The assistant asks for whatever it needs to know.
+Tisch ist eingetragen	The table is booked
+Die Reservierung leuchtet links im Plan auf.	The reservation lights up in the plan on the left.
+Tippen Sie oben auf einen Anruf. Das Gespräch erscheint dann hier.	Tap a call above. The conversation then appears here.
+IHR-SHOP.DE	YOUR-SHOP.COM
+Bei Google	On Google
+Bilder	Images
+Shopping	Shopping
+Maps	Maps
+Gesponsert	Sponsored
+https://www.ihr-shop.de	https://www.your-shop.com
+Alle Vasen	All vases
+Neu im Shop	New in the shop
+Geschenkideen	Gift ideas
+Bei Instagram	On Instagram
+Jetzt einkaufen	Shop now
+Ein Blick am Morgen, und Sie wissen, was zu tun ist	One look in the morning and you know what to do
+Rechnungen, Verträge und Budgets auf einem Bildschirm, statt in zehn Ordnern.	Invoices, contracts and budgets on one screen instead of in ten folders.
+So läuft es ab	How it works
+Kostenlos, per Telefon oder Video. Danach kennen Sie den Festpreis.	Free, by phone or video. Afterwards you know the fixed price.
+Aufgabe verstehen	Understand the task
+Sie zeigen uns die Arbeit an Beispielen aus Ihrem Alltag.	You show us the work with examples from your day.
+Sie testen früh mit Ihren eigenen Unterlagen, bevor wir alles ausbauen.	You test early with your own documents, before we build out the rest.
+Fertig bauen	Finish building
+Wir verbinden das Werkzeug mit Ihrer Software und prüfen es auf Sicherheit.	We connect the tool to your software and check it for security.
+Übergeben	Hand over
+Ihr Team lernt es kennen, und alle Zugänge gehören Ihnen.	Your team gets to know it, and every login belongs to you.
+PR-Dashboard mit Bewertungen, Kommentaren, Presse, Antworten von KI-Assistenten und Empfehlungen für die Woche	PR dashboard with reviews, comments, press, answers from AI assistants and recommendations for the week
+Kommentare	Comments
+Presse	Press
+KI-Antworten	AI answers
+Lea	Lea
+Öffentlichkeit	Public relations
+Was man über uns sagt	What people say about us
+14. bis 20. Dezember	14 to 20 December
+9 mehr als zuvor	9 more than before
+Google-Sterne	Google stars
+aus 212 Rezensionen	from 212 reviews
+31 von 38 Stimmen	31 of 38 voices
+Offene Antworten	Open replies
+2 davon heute	2 of them today
+Erwähnungen pro Tag	Mentions per day
+Öffnungszeiten auf der Website ändern	Change the opening hours on the website
+Morgen	Tomorrow
+Hofladen wunderbar, Parkplatz voll	Lovely farm shop, car park full
+Antwort bereit	Reply ready
+Neue Bibliothek öffnet am Wochenende	New library opens this weekend
+Kommentar bei Instagram	Comment on Instagram
+Kann man eine Woche mithelfen?	Can I come and help for a week?
+ChatGPT, Ausflug ins Wendland	ChatGPT, day trips in the Wendland
+Hof genannt, Öffnungszeiten veraltet	Farm mentioned, opening hours out of date
+Prüfen	Check
+Antwort an M. Krüger	Reply to M. Krüger
+Danke für den Besuch und den Hinweis. Ab Samstag öffnen wir die Wiese hinter der Scheune als zweiten Parkplatz. Bis bald!	Thank you for your visit and the tip. From Saturday we are opening the meadow behind the barn as a second car park. See you soon!
+Ändern	Change
+KI-Übersetzer: links die eingescannte Buchseite, rechts die deutsche Übersetzung, daneben Kapitel und Wörterliste	AI translator: the scanned page on the left, the German translation on the right, chapters and word list beside them
+Bücher	Books
+In Arbeit	In progress
+Wörterliste	Word list
+The Quiet Orchard	The Quiet Orchard
+Englisch nach Deutsch	English to German
+noch rund 18 Minuten	about 18 minutes left
+Eingescannt	Scanned
+The old pear tree	The old pear tree
+Nobody remembered who had planted it. It stood at the end of the wall, older than the house, and every autumn it gave more than we could carry.	Nobody remembered who had planted it. It stood at the end of the wall, older than the house, and every autumn it gave more than we could carry.
+My grandmother said a tree like that does not belong to you. You only look after it for a while.	My grandmother said a tree like that does not belong to you. You only look after it for a while.
+Übersetzt	Translated
+Der alte Birnbaum	Der alte Birnbaum
+Niemand wusste mehr, wer ihn gepflanzt hatte. Er stand am Ende der Mauer, älter als das Haus, und trug jeden Herbst mehr, als wir tragen konnten.	Niemand wusste mehr, wer ihn gepflanzt hatte. Er stand am Ende der Mauer, älter als das Haus, und trug jeden Herbst mehr, als wir tragen konnten.
+Meine Großmutter sagte, so ein Baum gehört einem nicht. Man passt nur eine Weile auf ihn auf.	Meine Großmutter sagte, so ein Baum gehört einem nicht. Man passt nur eine Weile auf ihn auf.
+Kapitel	Chapters
+The gate	The gate
+First frost	First frost
+Grafting	Grafting
+Harvest	Harvest
+wartet	waiting
+orchard	orchard
+Obstgarten	Obstgarten
+grafting	grafting
+Veredeln	Veredeln
+Als Word öffnen	Open in Word
+Drucken	Print
+Aus der Notiz vom Termin wird ein fertiges Angebot	The note from your site visit becomes a finished quote
+Ändern Sie links eine Zahl, und rechts rechnet das Angebot neu.	Change a number on the left and the quote on the right recalculates.
+Eine Woche mitlesen	Watch for a week
+Sie notieren, welche Büroarbeit immer wiederkommt.	You note down which office work keeps coming back.
+Eine Aufgabe auswählen	Pick one task
+Wir beginnen mit der, die am meisten nervt und am leichtesten abzugeben ist.	We start with the one that annoys you most and is easiest to hand over.
+Nebeneinander laufen lassen	Run side by side
+Der Assistent arbeitet mit, während Sie die Ergebnisse vergleichen.	The assistant works alongside you while you compare the results.
+Abgeben	Hand it over
+Stimmt die Qualität, übernimmt er, und die nächste Aufgabe kommt dran.	Once the quality is right, it takes over, and the next task is up.
+Eine Minute Sprachnotiz wird zum fertigen Angebot. Der Assistent bereitet vor, Sie entscheiden.	A one-minute voice note becomes a finished quote. The assistant prepares, you decide.
+Das kommt herein	What comes in
+Das macht der Assistent	What the assistant does
+Farben Kruse	Kruse Paints
+2 × Wandfarbe	2 × wall paint
+1 × Rolle	1 × roller
+Summe	Total
+Sie fotografieren den Kassenzettel.	You take a photo of the receipt.
+Material, Dezember	Materials, December
+Holz Meyer	Meyer Timber
+Er liest den Betrag und legt den Zettel in den richtigen Ordner.	It reads the amount and files the receipt in the right folder.
+Gehört das zu Material?	Does this belong to materials?
+Sie schauen nur hin, wenn etwas unklar ist.	You only look when something is unclear.
+„Frau Ott, die Dachrinne tropft, Lindenweg 4, am besten Dienstag.“	“Ms Ott, the gutter is dripping, Lindenweg 4, ideally Tuesday.”
+Sie sprechen kurz ins Handy.	You say it into your phone.
+Neuer Auftrag	New job
+Wer	Who
+Frau Ott	Ms Ott
+Lindenweg 4	Lindenweg 4
+Was	What
+Dachrinne tropft	Gutter dripping
+Wann	When
+Er schreibt Name, Adresse und Arbeit auf eine Karte.	It puts the name, address and work on a card.
+Auftrag annehmen?	Take the job?
+Annehmen	Accept
+Ablehnen	Decline
+Sie sagen, ob Sie den Auftrag annehmen.	You say whether you take the job.
+Notiz	Note
+Bad, 6 m²	Bathroom, 6 m²
+Neue Dusche	New shower
+Neues WC	New toilet
+Sie tippen drei Stichworte vom Termin.	You type three keywords from the visit.
+Dusche	Shower
+Fliesen, 6 m²	Tiles, 6 m²
+Zusammen	Total
+Er sucht Ihre Preise heraus und rechnet das Angebot zusammen.	It finds your prices and adds up the quote.
+Stimmt der Preis?	Is the price right?
+Abschicken	Send
+Sie prüfen den Preis und schicken es ab.	You check the price and send it.
+Rechnung 218	Invoice 218
+Herr Kolb	Mr Kolb
+14 Tage offen	14 days overdue
+Ein Kunde hat seit 14 Tagen nicht bezahlt.	A customer has not paid for 14 days.
+Guten Tag Herr Kolb,	Dear Mr Kolb,
+vielleicht ist unsere Rechnung im Alltag untergegangen. Sie liegt hier noch einmal bei.	our invoice may have slipped through in a busy week. You will find it enclosed once more.
+Er merkt es und schreibt eine freundliche Erinnerung.	It notices and writes a friendly reminder.
+Heute erinnern?	Send a reminder today?
+Ja, heute	Yes, today
+Noch warten	Wait a little
+Sie bestimmen, ob und wann sie hinausgeht.	You decide whether and when it goes out.
+Kassenzettel	Receipts
+Kontoauszug	Bank statement
+Der Monat ist zu Ende.	The month is over.
+Es fehlt	Missing
+Tankbeleg 12.12.	Fuel receipt, 12 Dec
+Er sammelt alle Belege und sagt, was noch fehlt.	It gathers every receipt and tells you what is missing.
+Dezember übergeben?	Hand over December?
+Ansehen	View
+Sie geben alles mit einem Tippen weiter.	You pass everything on with one tap.
+Hören Sie zu, wie drei Anrufe zu Reservierungen werden	Hear three calls turn into reservations
+Tippen Sie auf einen Anruf. Die Rezeption spricht mit dem Gast und trägt den Tisch ein.	Tap a call. The assistant speaks to the guest and books the table.
+Fragen sammeln	Collect the questions
+Wir hören uns an, was Ihre Kunden am häufigsten wissen wollen.	We find out what your customers ask most often.
+Regeln festlegen	Set the rules
+Sie bestimmen, was die Rezeption sagen und buchen darf und wann sie an einen Menschen übergibt.	You decide what the assistant may say and book, and when it hands over to a person.
+Probe anrufen	Make test calls
+Sie und Ihr Team rufen selbst an und stellen schwierige Fragen, bevor Kunden es tun.	You and your team call it yourselves and ask difficult questions before customers do.
+Einschalten	Switch it on
+Zuerst nach Feierabend, dann so weit, wie Sie möchten.	First after hours, then as far as you like.
+Zuhören	Listen
+Wir sprechen mit den Menschen, die die Arbeit machen, und sehen uns die Abläufe an.	We talk to the people who do the work and look at how things run.
+Rechnen	Calculate
+Für jede Aufgabe schätzen wir Aufwand, Kosten und gesparte Zeit.	For each task we estimate effort, cost and time saved.
+Ordnen	Put in order
+Sie bekommen die drei Projekte mit dem größten Nutzen in der richtigen Reihenfolge.	You get the three projects with the greatest benefit, in the right order.
+Das erste Projekt bauen wir als kleine Version mit Ihren eigenen Daten.	We build the first project as a small version with your own data.
+Ein Handyfoto wird zur ganzen Kampagne	A phone photo becomes a whole campaign
+Wählen Sie eine Szene und sehen Sie, wie daraus Shop, Story und Anzeige werden.	Pick a scene and see it turn into a shop page, a story and an ad.
+Konto ansehen	Look at the account
+Läuft schon Werbung, prüfen wir zuerst, wo Geld verloren geht.	If ads are already running, we first check where money is being lost.
+Messung einrichten	Set up measurement
+Anrufe, Formulare und WhatsApp werden gezählt, bevor die erste Anzeige läuft.	Calls, forms and WhatsApp messages are counted before the first ad runs.
+Klein starten	Start small
+Wenige Suchbegriffe, eine passende Seite, ein klares Budget.	A few search terms, one matching page, a clear budget.
+Nachsteuern	Adjust
+Was Anfragen bringt, bekommt mehr Budget, der Rest wird abgeschaltet.	What brings enquiries gets more budget, the rest is switched off.
+Will jemand einen Maler?	Does this person want a painter?
+Ist er in Ihrer Nähe?	Are they near you?
+Sucht er Hilfe oder Farbe?	Do they want help or paint?
+Sucht er einen Job?	Are they looking for a job?
+Wunschkunden beschreiben	Describe your ideal customers
+Sie nennen uns Kunden, von denen Sie gern mehr hätten.	You name customers you would like more of.
+Probelauf	Trial run
+Das Radar sucht einmal, und Sie sagen uns, welche Treffer passen.	The radar searches once, and you tell us which results fit.
+Schärfen	Sharpen
+Wir stellen die Suche nach, bis die Liste zu Ihrem Vertrieb passt.	We adjust the search until the list suits your sales team.
+Täglich liefern	Deliver daily
+Neue Treffer kommen auf Ihre Seite oder direkt ins CRM.	New results arrive on your page or straight in your CRM.
+Die Firma hat gute Bewertungen, aber eine Website von 2025, die auf dem Handy hakt.	The company has good reviews but a website from 2025 that struggles on a phone.
+Umfang festlegen	Set the scope
+Wir vereinbaren schriftlich, was geprüft wird und was nicht.	We agree in writing what is tested and what is not.
+Wir suchen die Lücken so, wie es ein Angreifer tun würde.	We look for the gaps the way an attacker would.
+Erklären	Explain
+Sie bekommen eine Liste in einfachen Worten, sortiert nach Dringlichkeit.	You get a list in plain words, sorted by urgency.
+Wir beheben die Lücken oder begleiten Ihren Dienstleister und prüfen danach noch einmal.	We close the gaps or support your provider, then check again.
+Wie schütze ich meinen Chatbot oder KI-Assistenten vor Manipulation?	How do I protect my chatbot or AI assistant from manipulation?
+Ein Chatbot lässt sich mit geschickten Sätzen überreden, Regeln zu brechen. Sechs Schritte, mit denen Sie Ihren KI-Assistenten absichern, und ein Test, den Sie heute selbst machen können.	A chatbot can be talked into breaking its rules. Six steps to secure your AI assistant, and a test you can run yourself today.
+KI-Verteidigung mit Claude Mythos: Was das für die Sicherheit von Unternehmen bedeutet	AI defence with Claude Mythos: what it means for company security
+KI-Modelle wie Claude Mythos finden Sicherheitslücken in Software schneller als Menschen. Anthropic gibt Verteidigern über ein eigenes Programm Zugang. Für Unternehmen heißt das: Lücken lassen sich früher finden, und sie müssen schneller geschlossen werden.	AI models like Claude Mythos find security gaps in software faster than people do. Anthropic gives defenders access through its own programme. For companies this means gaps can be found earlier and need to be closed faster.
+Fragen stellen	Ask the questions
+Wir fragen ChatGPT und Google, was Ihre Kunden fragen, und halten die Antworten fest.	We ask ChatGPT and Google what your customers ask and record the answers.
+Vergleichen	Compare
+Sie sehen, wer genannt wird und was diese Anbieter besser machen.	You see who is named and what those providers do better.
+Umsetzen	Put into practice
+Wir ändern Seiten, Profile und Einträge, oder Ihr Team macht es und wir begleiten.	We change pages, profiles and listings, or your team does it with our support.
+Neu messen	Measure again
+Dieselben Fragen stellen wir jeden Monat wieder, damit Sie die Veränderung sehen.	We ask the same questions every month so you can see what has changed.
+Drei Websites, die wir gebaut haben	Three websites we have built
+Ein Maklerbüro, ein Kaffee-Shop und eine Bürgermeisterwahl.	An estate agency, a coffee shop and a mayoral campaign.
+Wer in Pankow oder Falkensee nach einem Makler suchte, landete bei anderen. Heute hat jede Gegend ihre eigene Seite, und das Büro sieht jede Anfrage auf einem Bildschirm.	Anyone looking for an estate agent in Pankow or Falkensee ended up elsewhere. Today every area has its own page, and the office sees every enquiry on one screen.
+Neues Design und neue Texte	New design and new copy
+Der alte Shop erklärte zu wenig, worin sich die Kaffees unterscheiden. Heute führt ein kurzer Test zur passenden Sorte.	The old shop said too little about how the coffees differ. Today a short quiz leads to the right one.
+Neuer Online-Shop auf Shopify	New online shop on Shopify
+Kaffee-Abo mit zehn Prozent Nachlass	Coffee subscription with ten percent off
+Ratgeber, die Google zeigt	Guides that Google shows
+Wer online nach ihm suchte, fand so gut wie nichts. Auf seiner Website konnten Wähler ihn kennenlernen und ihm direkt eine Frage stellen.	Anyone who searched for him online found next to nothing. On his website, voters could get to know him and ask him a question directly.
+Sieben Seiten zu Person und Themen	Seven pages on the person and his topics
+Termine der Kennenlern-Tour	Dates of the meet-the-candidate tour
+Fragen direkt an den Kandidaten	Questions straight to the candidate
+Ihre Kunden verstehen	Understand your customers
+Sie erzählen, wer anrufen soll und warum Kunden sich für Sie entscheiden.	You tell us who should call and why customers choose you.
+Texte und Entwurf	Copy and design
+Sie sehen die Startseite mit fertigen Texten, bevor wir den Rest bauen.	You see the homepage with finished copy before we build the rest.
+Bauen und prüfen	Build and check
+Wir bauen alle Seiten und testen sie auf Handy und Computer.	We build every page and test it on phones and computers.
+Online gehen	Go live
+Wir ziehen um, melden die Seiten bei Google und Bing an und zeigen Ihnen, wie Sie Inhalte ändern.	We move the site, submit the pages to Google and Bing and show you how to change content.
+Ihre Kunden verstehen: Sie erzählen, wer anrufen soll und warum Kunden sich für Sie entscheiden. Texte und Entwurf: Sie sehen die Startseite mit fertigen Texten, bevor wir den Rest bauen. Bauen und prüfen: Wir bauen alle Seiten und testen sie auf Handy und Computer. Online gehen: Wir ziehen um, melden die Seiten bei Google und Bing an und zeigen Ihnen, wie Sie Inhalte ändern.	Understand your customers: You tell us who should call and why customers choose you. Copy and design: You see the homepage with finished copy before we build the rest. Build and check: We build every page and test it on phones and computers. Go live: We move the site, submit the pages to Google and Bing and show you how to change content.
+Links stehen Firmen, die gerade neu gegründet haben oder bald eröffnen. Rechts sehen Sie, was sie jetzt brauchen, und halten fest, was der Anruf ergeben hat.	On the left are companies that have just been founded or are about to open. On the right you see what they need now, and note how the call went.
+Vertrieb verstehen	Understand your sales
+Wir schreiben auf, wie bei Ihnen aus einer Anfrage ein Auftrag wird.	We write down how an enquiry becomes a job in your company.
+Kontakte aufräumen	Tidy up contacts
+Doppelte und alte Einträge fliegen raus, bevor sie umziehen.	Duplicate and old entries are removed before the move.
+Kanäle anschließen	Connect the channels
+Website, E-Mail, Telefon und WhatsApp laufen an einem Ort zusammen.	Website, email, phone and WhatsApp come together in one place.
+Gemeinsam starten	Start together
+Ihr Team arbeitet eine Woche damit, und wir passen an, was stört.	Your team works with it for a week, and we adjust whatever gets in the way.
+Fünf Schritte von der ersten Nachricht bis zum Auftrag. Wählen Sie Ihre Branche und tippen Sie auf einen Schritt, das Programm zeigt ihn darunter.	Five steps from the first message to the signed job. Choose your industry and tap a step to see it in the program below.
+Jemand schreibt oder ruft an. Der Kontakt steht sofort im CRM, niemand tippt etwas ab.	Someone writes or calls. The contact is in the CRM straight away, and nobody types anything.
+Die Anfrage landet bei der richtigen Person, und ihr Handy meldet sich.	The enquiry reaches the right person, and their phone lets them know.
+Preis und Datum liegen beim Kontakt. Jeder im Team sieht, was vereinbart ist.	Price and date sit with the contact. Everyone on the team sees what was agreed.
+Bleibt es still, erinnert das CRM und hat den Text schon geschrieben.	If it goes quiet, the CRM reminds you and has already written the message.
+Der Auftrag steht, und Sie sehen, woher der Kunde kam.	The job is signed, and you see where the customer came from.
+Neue Nachricht über ChatGPT	New message via ChatGPT
+Guten Abend, ich möchte meine Altbauwohnung verkaufen. Was wäre sie wert?	Good evening, I would like to sell my period flat. What is it worth?
+Kontakt angelegt	Contact created
+Name, Anliegen und Nachricht stehen schon in der Karte.	Name, request and message are already on the card.
+Automatisch zugeteilt	Assigned automatically
+Herr Linde	Mr Linde
+betreut die Altstadt	looks after the old town
+Neue Anfrage für Sie	New enquiry for you
+Frau Berger: Altbau, 4 Zimmer	Ms Berger: period flat, 4 rooms
+Angebot verschickt	Quote sent
+Maklervertrag	Agency agreement
+Provision Verkäufer	Seller’s commission
+Exposé, Fotos, Besichtigungen	Listing, photos, viewings
+inklusive	included
+640.000 € Verkaufspreis	€640,000 sale price
+Gelesen um 9:02 Uhr	Read at 9:02 am
+Sie sehen, ob das Angebot angekommen ist.	You can see whether the quote has arrived.
+Seit drei Tagen keine Antwort	No reply for three days
+Heute bei Frau Berger melden	Contact Ms Berger today
+Guten Morgen Frau Berger, haben Sie noch Fragen zum Vertrag? Ich habe Donnerstag um 10 Uhr Zeit für Sie.	Good morning Ms Berger, do you have any questions about the agreement? I have time for you on Thursday at 10.
+Senden	Send
+Text ändern	Change text
+Gewonnen	Won
+19.970 € Provision	€19,970 commission
+Alleinauftrag unterschrieben	Sole agency agreement signed
+Woher Ihre Aufträge in diesem Monat kommen	Where your jobs come from this month
+Größe	Size
+Wunsch	Wish
+Verkauf bis Sommer	Sell by summer
+Anfrage eingegangen	Enquiry received
+Herr Linde ist zuständig	Mr Linde is responsible
+Nach 3 Tagen	After 3 days
+Freundlich nachgefragt	Friendly follow-up
+Am selben Tag	Same day
+Zugesagt	Accepted
+Neue Nachricht über Google	New message via Google
+Bei uns tropft es durch die Decke. Können Sie diese Woche kommen?	Water is dripping through our ceiling. Can you come this week?
+Herr Brandt	Mr Brandt
+ist morgen in der Nähe	is nearby tomorrow
+Familie Seidel: Einfamilienhaus, 1978	Seidel family: detached house, 1978
+Blei und 12 Ziegel	Lead and 12 tiles
+Arbeit, zwei Personen	Labour, two people
+1.480 € Festpreis	€1,480 fixed price
+Heute bei Familie Seidel melden	Contact the Seidel family today
+Guten Tag Frau Seidel, der Freitag ist bei uns noch frei. Sollen wir das Dach dann dicht machen?	Hello Ms Seidel, we still have Friday free. Shall we fix the roof then?
+1.480 € Auftrag	€1,480 job
+Reparatur am Freitag	Repair on Friday
+Über Google	Via Google
+Haus	House
+Am Schornstein	At the chimney
+Herr Brandt ist zuständig	Mr Brandt is responsible
+Nehmen Sie noch neue Patienten auf? Ich hätte gern eine Kontrolle.	Are you taking new patients? I would like a check-up.
+macht die Prophylaxe	does the cleanings
+Herr Neumann: Kontrolle, Reinigung	Mr Neumann: check-up, cleaning
+Kostenplan	Treatment plan
+zahlt die Kasse	covered by insurance
+95 € für den Patienten	€95 for the patient
+Heute bei Herr Neumann melden	Contact Mr Neumann today
+Guten Tag Herr Neumann, am Dienstag um 9:30 Uhr ist ein Platz frei. Passt Ihnen das?	Hello Mr Neumann, there is a slot on Tuesday at 9:30 am. Does that suit you?
+95 € Behandlung	€95 treatment
+Termin am Dienstag, 9:30 Uhr	Appointment on Tuesday, 9:30 am
+Kontrolle, Reinigung	Check-up, cleaning
+Patient	Patient
+Neu in der Praxis	New to the practice
+Frau Marin ist zuständig	Ms Marin is responsible
+Restaurant Linde	Linde Restaurant
+Frau Albers	Ms Albers
+Neue Nachricht über Website	New message via website
+Wir suchen einen Raum für eine Hochzeit mit 60 Gästen im Juni.	We are looking for a room for a wedding with 60 guests in June.
+Frau Costa	Ms Costa
+plant die Feiern	plans the events
+Frau Albers: Hochzeit	Ms Albers: wedding
+Menü für 60 Gäste	Menu for 60 guests
+Drei Gänge, je Gast	Three courses, per guest
+Saal und Terrasse	Hall and terrace
+4.740 € gesamt	€4,740 in total
+Heute bei Frau Albers melden	Contact Ms Albers today
+Guten Tag Frau Albers, der 12. Juni ist noch frei. Möchten Sie vorher zum Probeessen kommen?	Hello Ms Albers, 12 June is still free. Would you like to come for a tasting first?
+4.740 € Feier	€4,740 event
+Hochzeit am 12. Juni	Wedding on 12 June
+Über Website	Via website
+Anlass	Occasion
+Juni, mit Terrasse	June, with terrace
+Frau Costa ist zuständig	Ms Costa is responsible
+Kanzlei Reimers	Reimers Tax Advisers
+Herr Aydin	Mr Aydin
+Ich gründe eine GmbH und brauche eine Steuerkanzlei. Nehmen Sie neue Mandanten?	I am founding a limited company and need a tax adviser. Do you take new clients?
+Frau Reimers	Ms Reimers
+betreut Gründer	looks after founders
+Herr Aydin: Gründung einer GmbH	Mr Aydin: founding a limited company
+Buchhaltung im Monat	Bookkeeping per month
+Jahresabschluss	Annual accounts
+4.780 € im Jahr	€4,780 per year
+Heute bei Herr Aydin melden	Contact Mr Aydin today
+Guten Tag Herr Aydin, für den Start im Februar brauchen wir die Vollmacht bis Freitag. Soll ich sie Ihnen schicken?	Hello Mr Aydin, to start in February we need the authorisation by Friday. Shall I send it to you?
+Mandat ab Februar	Client from February
+Gründung einer GmbH	Founding a limited company
+Buchhaltung	Bookkeeping
+Digital	Digital
+Frau Reimers ist zuständig	Ms Reimers is responsible
+Möbel Hansen	Hansen Furniture
+Wir brauchen zwölf Paletten von Hamburg nach München, Abholung am Donnerstag.	We need twelve pallets taken from Hamburg to Munich, pick-up on Thursday.
+fährt die Strecke Süd	drives the southern route
+Möbel Hansen: Hamburg, München	Hansen Furniture: Hamburg, Munich
+Transport	Transport
+12 Paletten	12 pallets
+Maut	Toll
+1.180 € Festpreis	€1,180 fixed price
+Heute bei Möbel Hansen melden	Contact Hansen Furniture today
+Guten Morgen Herr Hansen, der Wagen für Donnerstag ist noch frei. Soll ich ihn für Sie festhalten?	Good morning Mr Hansen, the lorry for Thursday is still free. Shall I hold it for you?
+1.180 € Transport	€1,180 transport
+Fahrt am Donnerstag	Trip on Thursday
+Hamburg, München	Hamburg, Munich
+Donnerstag, 14 Uhr	Thursday, 2 pm
+Herr Kern ist zuständig	Mr Kern is responsible
+Rösterei Nord	Nord Coffee Roasters
+Café Morgenrot	Café Morgenrot
+Beliefern Sie auch Cafés? Wir brauchen etwa 40 Kilo Kaffee im Monat.	Do you supply cafés too? We need about 40 kilos of coffee a month.
+betreut Geschäftskunden	looks after business customers
+Café Morgenrot: Café in Kiel	Café Morgenrot: café in Kiel
+Lieferung im Monat	Monthly delivery
+40 kg Espresso	40 kg espresso
+760 € im Monat	€760 per month
+Heute bei Café Morgenrot melden	Contact Café Morgenrot today
+Guten Tag Frau Thiel, wie hat Ihnen die Probe geschmeckt? Die erste Lieferung könnte Montag bei Ihnen sein.	Hello Ms Thiel, how did you like the samples? The first delivery could reach you on Monday.
+9.120 € im Jahr	€9,120 per year
+Lieferung ab Montag	Delivery from Monday
+Café in Kiel	Café in Kiel
+Menge	Quantity
+40 kg im Monat	40 kg per month
+Sorte	Type
+Espresso, dunkel	Espresso, dark
+Frau Vogt ist zuständig	Ms Vogt is responsible
+Pilates am Kanal	Canal Pilates
+Neue Nachricht über Instagram	New message via Instagram
+Ich sitze viel am Schreibtisch und würde Reformer gern ausprobieren.	I sit at a desk a lot and would like to try Reformer.
+Jule	Jule
+gibt den Kurs am Donnerstag	teaches the Thursday class
+Frau Novak: Rücken stärken	Ms Novak: a stronger back
+Mitgliedschaft	Membership
+kostenlos	free
+Zwei Kurse pro Woche	Two classes a week
+89 € im Monat	€89 per month
+Heute bei Frau Novak melden	Contact Ms Novak today
+Hallo Frau Novak, wie war die Probestunde? Am Donnerstag um 18:30 Uhr ist wieder ein Platz frei.	Hi Ms Novak, how was the trial class? There is a place free again on Thursday at 6:30 pm.
+1.068 € im Jahr	€1,068 per year
+Mitglied seit Donnerstag	Member since Thursday
+Über Instagram	Via Instagram
+Erfahrung	Experience
+Noch keine	None yet
+Jule ist zuständig	Jule is responsible
+Finanzbüro Hartmann	Hartmann Insurance
+Neue Nachricht über Lead-Radar	New message via lead radar
+Wir eröffnen im Januar und brauchen Schutz für Laden und Inventar.	We open in January and need cover for the shop and its contents.
+Frau Hartmann	Ms Hartmann
+betreut Gastronomie	looks after hospitality
+Bäckerei Sommerfeld: Bäckerei, 7 Mitarbeiter	Sommerfeld Bakery: bakery, 7 employees
+Schutz für den Betrieb	Cover for the business
+Inventar im Jahr	Contents per year
+Haftpflicht im Jahr	Liability per year
+730 € im Jahr	€730 per year
+Heute bei Bäckerei Sommerfeld melden	Contact Sommerfeld Bakery today
+Guten Morgen Frau Sommerfeld, bis zur Eröffnung sind es neun Tage. Sollen wir den Vertrag heute abschließen?	Good morning Ms Sommerfeld, you open in nine days. Shall we finalise the policy today?
+Vertrag ab 3. Januar	Policy from 3 January
+Über Lead-Radar	Via lead radar
+Bäckerei, 7 Mitarbeiter	Bakery, 7 employees
+Eröffnung	Opening
+3. Januar	3 January
+Bedarf	Needs
+Inventar, Haftpflicht	Contents, liability
+Frau Hartmann ist zuständig	Ms Hartmann is responsible
+Saxophon & Friends	Saxophon & Friends
+Spielt ihr auch auf Hochzeiten? Wir feiern am 14. August mit 120 Gästen.	Do you play at weddings too? We are celebrating on 14 August with 120 guests.
+Tom	Tom
+plant die Sommertermine	plans the summer dates
+Familie Kolb: Hochzeit	Kolb family: wedding
+Auftritt mit vier Musikern	Performance with four musicians
+Drei Stunden Musik	Three hours of music
+Tonanlage	Sound system
+2.790 € Festpreis	€2,790 fixed price
+Heute bei Familie Kolb melden	Contact the Kolb family today
+Hallo Frau Kolb, für den 14. August fragt noch jemand an. Wollen wir den Tag für euch festmachen?	Hello Ms Kolb, someone else is asking about 14 August. Shall we hold the day for you?
+2.790 € Gage	€2,790 fee
+Auftritt am 14. August	Performance on 14 August
+Tom ist zuständig	Tom is responsible
+4,9 Sterne und meist mehr als 100 Stimmen.	4.9 stars and usually more than 100 reviews.
+Wir fragen jeden Kunden zur richtigen Zeit.	We ask every client at the right moment.
+MaklerRank zählt mehr als ImmoScout24.	MaklerRank counts for more than ImmoScout24.
+Wir legen Ihre Profile dort an.	We set up your profiles there.
+Google zitiert, wer die Frage beantwortet.	Google quotes whoever answers the question.
+Wir bauen eine Seite je Stadtteil.	We build a page for each district.
+Ihr Programm steht nicht dabei?	Your program is not listed?
+Software	Software
+Was wir für Sie tun	What we do for you
+Wer Altbau sucht, findet Betriebe, die Altbau zeigen.	Ask about old buildings and you get firms that show old buildings.
+Wir bauen eine Seite je Arbeit.	We build a page for each kind of work.
+4,8 bis 5 Sterne, oft mit wenigen Stimmen.	4.8 to 5 stars, often with only a few reviews.
+Wir fragen nach jeder fertigen Baustelle.	We ask after every finished job.
+Verzeichnisse für Handwerker werden mitgelesen.	Trade directories are read too.
+Wir tragen Sie ein, überall gleich.	We list you there, with the same details everywhere.
+Dieser Satz entscheidet oft.	This sentence often decides.
+Wir schreiben ihn gut sichtbar auf Ihre Website.	We put it where everyone sees it on your website.
+Die wichtigste Quelle, weit vor jedem Portal.	The most important source, far ahead of any portal.
+Wir bauen eine Seite je Behandlung.	We build a page for each treatment.
+Jameda und Doctolib werden mitgelesen.	Jameda and Doctolib are read too.
+Wir halten Ihre Profile dort aktuell.	We keep your profiles there up to date.
+Selbstständige bekommen Kanzleien für Selbstständige genannt.	Freelancers are shown firms that work for freelancers.
+Wir bauen eine Seite je Mandantengruppe.	We build a page for each client group.
+Rund die Hälfte der Quellen sind Kanzleiseiten.	About half the sources are firms’ own websites.
+Wir schreiben auf, welche Fälle Sie annehmen.	We write down which cases you take on.
+Sie stützen die Empfehlung.	They back up the recommendation.
+Wir gleichen Ihre Einträge dort ab.	We align your entries there.
+Falstaff, Michelin und Tripadvisor zählen am meisten.	Falstaff, Michelin and Tripadvisor count most.
+Wir pflegen Ihre Einträge mit Bildern und Karte.	We maintain your listings with photos and menu.
+Gäste fragen nach Geburtstag oder Geschäftsessen.	Guests ask about birthdays or business dinners.
+Wir bauen eine Seite je Anlass.	We build a page for each occasion.
+ChatGPT zeigt beides direkt neben dem Namen.	ChatGPT shows both right next to the name.
+Wir halten die Angaben überall aktuell.	We keep the details current everywhere.
+Sieben von zehn Quellen sind Websites von Anbietern.	Seven out of ten sources are providers’ own websites.
+Wir bauen eine Seite je Strecke und Leistung.	We build a page for each route and service.
+Wer es sagt, wird Firmen genannt.	If you say so, companies are shown your name.
+Wir schreiben für den Einkäufer, der Sie sucht.	We write for the buyer who is looking for you.
+ChatGPT zeigt Telefon und Adresse gleich mit.	ChatGPT shows phone and address right away.
+Wir sorgen dafür, dass schnell jemand antwortet.	We make sure someone answers quickly.
+Hier liest ChatGPT am meisten.	This is what ChatGPT reads most.
+Wir schreiben, wofür und für wen ein Produkt gut ist.	We write what a product is good for, and for whom.
+Beides steht oft direkt in der Antwort.	Both often appear in the answer itself.
+Wir holen Preis und Bestand aus Ihrem Shop.	We take price and stock from your shop.
+Sie zählen vor allem bei Google.	They count most on Google.
+Wir bringen Ihre Produkte dorthin.	We get your products there.
+ClassPass und Eversports werden viel gelesen.	ClassPass and Eversports are read a lot.
+Wir halten Ihre Profile vollständig.	We keep your profiles complete.
+Anfänger bekommen Studios für Anfänger genannt.	Beginners are shown studios for beginners.
+Wir bauen eine Seite je Gruppe.	We build a page for each group.
+Ein paar Dutzend genügen, wenn die Sterne stimmen.	A few dozen are enough if the stars are right.
+Wir fragen Mitglieder im richtigen Moment.	We ask members at the right moment.
+Wer es erklärt, wird genannt.	Explain it, and you are named.
+Wir schreiben auf, wie Sie arbeiten.	We write down how you work.
+Fast alle Genannten haben 4,9 oder 5 Sterne.	Almost everyone named has 4.9 or 5 stars.
+Wir fragen nach jedem geregelten Schaden.	We ask after every settled claim.
+Vermittlerregister und Das Örtliche werden mitgelesen.	The broker register and Das Örtliche are read too.
+Wir gleichen Ihre Angaben dort ab.	We align your details there.
+Eventpeppers und Eventzone zählen am meisten.	Eventpeppers and Eventzone count most.
+Wir füllen Ihre Profile mit Videos und Besetzung.	We fill your profiles with videos and line-up.
+ChatGPT übernimmt ihn in die Antwort.	ChatGPT copies it into the answer.
+Wir bauen eine klare Preisseite.	We build a clear price page.
+Brautpaare fragen nach beidem zusammen.	Couples ask about both together.
+Wir bauen eine Seite je Stadt und Anlass.	We build a page for each city and occasion.
+Das	What
+hat gefehlt	was missing
+Niemand wusste, wann ChatGPT und Google die App nennen	Nobody knew when ChatGPT and Google name the app
+Das Team wusste nicht, was es zuerst ändern soll	The team did not know what to change first
+Studios, Hotels und Fitnessclubs fanden keine eigene Seite	Studios, hotels and gyms found no page of their own
+Die Seiten für die eigenen Gebiete waren auf der Website nicht verlinkt	The pages for the firm’s own areas were not linked on the website
+Google zeigte das Büro in Pankow, Teltow oder Falkensee kaum	Google hardly showed the firm in Pankow, Teltow or Falkensee
+Fragen zu Provision und Eigenkapital brauchten eine gute Antwort	Questions about commission and equity needed a good answer
+Anfragen, Sichtbarkeit und Bewertungen standen an verschiedenen Orten	Enquiries, visibility and reviews were kept in different places
+Im Netz stand noch ihr früheres Unternehmen	Her former company was still all over the web
+Fragen zum Verkauf im Alter oder zum Erbe hatten keine Seite	Questions about selling in old age or inheriting had no page
+Eigentümer aus Bramfeld fanden nichts über ihren Stadtteil	Owners in Bramfeld found nothing about their district
+Telefonnummer und Adresse führten zur alten Firma	Phone number and address led to the old company
+ChatGPT nannte ihn auf dem letzten von sechs Plätzen	ChatGPT named him last out of six
+Das Kontaktformular funktionierte nicht	The contact form did not work
+Seine Stärke bei Praxisräumen war online kaum zu erkennen	His strength in medical space was hard to spot online
+Neue Texte mussten her, ohne das vertraute Design zu verlieren	New copy was needed without losing the familiar design
+Der Shop erklärte zu wenig, worin sich die Kaffees unterscheiden	The shop said too little about how the coffees differ
+Wer Nachschub wollte, musste jedes Mal neu bestellen	Anyone who wanted more had to order again every time
+Google zeigte den Shop vor allem Menschen, die den Namen schon kannten	Google mostly showed the shop to people who already knew the name
+Ohne Filiale im Land fehlten Anlässe, sich bei Kunden zu melden	With no café in the country, there were few reasons to get in touch with customers
+Verträge und Rechnungen lagen an vielen Stellen	Contracts and invoices were kept in many places
+Ein Buch zu übersetzen dauerte rund 15 Stunden	Translating one book took around 15 hours
+Was über den Hof gesagt wurde, sah niemand auf einen Blick	Nobody could see at a glance what was being said about the farm
+Pavone brauchte sofort Ersatz für sein System	Pavone needed a replacement system straight away
+ChatGPT nannte für die Elbvororte meist andere Namen	For the Elbe suburbs, ChatGPT mostly named others
+Über seine Erfahrung in den Stadtteilen stand kaum etwas im Netz	There was hardly anything online about his experience in the districts
+Zu Verkauf und Bewertung gab es keine eigene Seite	Selling and valuation had no page of their own
+Jeder Eintrag im Netz beschrieb das Büro anders	Every listing on the web described the office differently
+Die Anzeigen brachten viele private Einzelanfragen	The ads brought in many private one-off enquiries
+Bei Expressfracht zählen Minuten, und jede Anfrage brauchte schnell eine Antwort	In express freight, minutes count, and every enquiry needed a quick answer
+Google erfuhr nie, welche Anfrage eine gute war	Google never learned which enquiry was a good one
+Auch Suchen nach großen Paketdiensten lösten die Anzeigen aus	Searches for large parcel services triggered the ads too
+Niemand wusste, bei welchen Anlässen eine KI die Band nennt	Nobody knew for which occasions an AI names the band
+In Portalen standen alte oder unterschiedliche Angaben	Portals showed old or conflicting details
+Jeder Eintrag beschrieb die Band anders	Every listing described the band differently
+Für Hochzeit, Ball und Firmenfeier fehlte eine eigene Seite	Weddings, balls and company parties had no page of their own
+Viele wissen nicht, dass es Briefabos gibt	Many people do not know that letter subscriptions exist
+Bei Geschenkfragen nannten Google und ChatGPT nur andere Ideen	Asked for gift ideas, Google and ChatGPT only named other things
+Google erkannte nicht, dass Autorin und Shop zusammengehören	Google did not see that the author and the shop belong together
+Vor dem Kauf konnte niemand hören, wie so ein Brief klingt	Nobody could hear what such a letter sounds like before buying
+Wer online nach ihm suchte, fand so gut wie nichts	Anyone who searched for him online found next to nothing
+Wähler fanden nirgends, wofür er steht	Voters could not find out what he stands for
+KI-Assistenten konnten nicht sagen, wer er ist	AI assistants could not say who he is
+Die Videos erreichten nur wenige Menschen	The videos reached only a few people
+Welche Fassung am besten ankommt, war offen	It was unclear which version works best
+Das Team berät selbst Kunden und wollte beim Thema Sichtbarkeit sicher sein	The team advises clients itself and wanted to be sure about visibility
+jesusagamez.com	jesusagamez.com
+Rechnungen aus allen Bereichen lagen an vielen Stellen	Invoices from every department were kept in many places
+Wann ein Vertrag ausläuft, musste jemand nachsehen	Someone had to look up when a contract ends
+Bei so vielen Bereichen kostet jede Suche Zeit	With so many departments, every search takes time
+Ein gedrucktes Buch lässt sich nicht einfach übersetzen	A printed book is not easy to translate
+Ein einziges Buch kostete rund 15 Stunden Arbeit	A single book took around 15 hours of work
+Wer die Sprache nicht spricht, konnte die Bücher nicht lesen	Anyone who did not speak the language could not read the books
+Nobody remembered who had planted it. It stood at the end of the wall, older than the house.	Nobody remembered who had planted it. It stood at the end of the wall, older than the house.
+Erkannter Text	Recognised text
+Nobody remembered who had planted it. It stood at the end of the	Nobody remembered who had planted it. It stood at the end of the
+wall	wall
+, older than the house.	, older than the house.
+Das Programm übersetzt alle Kapitel nacheinander. Nach rund einer Stunde ist das Buch fertig.	The program translates all chapters one after another. After about an hour, the book is done.
+Ein ganzes Buch	A whole book
+214 Seiten, 12 Kapitel	214 pages, 12 chapters
+Gestartet 9:00 Uhr	Started at 9:00 am
+Fertig gegen 10:00 Uhr	Done around 10:00 am
+Am Ende liegt die Übersetzung als fertiges Dokument da, zum Lesen und Drucken.	In the end the translation is a finished document, ready to read and print.
+Niemand wusste mehr, wer ihn gepflanzt hatte. Er stand am Ende der Mauer, älter als das Haus.	Niemand wusste mehr, wer ihn gepflanzt hatte. Er stand am Ende der Mauer, älter als das Haus.
+Der stille Obstgarten	Der stille Obstgarten
+Deutsch, 221 Seiten	German, 221 pages
+Als PDF speichern	Save as PDF
+Was das spart	What this saves
+Von Hand dauerte eine Übersetzung rund 15 Stunden, mit dem Programm rund eine.	By hand, a translation took around 15 hours, with the program about one.
+Von Hand	By hand
+15 Stunden	15 hours
+Mit dem Programm	With the program
+1 Stunde	1 hour
+14 Stunden	14 hours
+Zehn Bücher	Ten books
+140 Stunden	140 hours
+Gerechnet mit 45 € pro Arbeitsstunde.	Calculated at €45 per working hour.
+Bewertungen, Kommentare und Artikel standen an vielen Orten	Reviews, comments and articles were in many places
+Wer nicht alles liest, übersieht das Wichtige	If you do not read everything, you miss what matters
+Der Hof stand öffentlich unter großem Druck	The farm was under heavy public pressure
+Eigene Software zu bauen hätte zu lange gedauert	Building custom software would have taken too long
+Der Laden musste schnell wieder verkaufen	The shop had to start selling again quickly
+Artikel lesen	Read the article
+Heute 9:38	Today 9:38
+Was Kunden	What clients
+über uns sagen	say about us

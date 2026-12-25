@@ -1,5 +1,5 @@
 /* Rebuild, December 2026: centred, visual, rounded. Paper, Ink, Ember, Sun. */
-:root { --stone: #E7E3DC; --ok: #1F8A4C; --okbg: #E6F4EA; --rr: 2px; }
+:root { --stone: #E7E3DC; --ok: #FF582D; --okbg: #EFECE6; --rr: 2px; }
 .wx { max-width: 1368px; margin: 0 auto; padding: 0 24px; }
 .sx { padding: 120px 0; }
 .sx.is-tight { padding: 88px 0; }

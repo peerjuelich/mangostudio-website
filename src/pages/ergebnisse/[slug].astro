@@ -7,7 +7,8 @@ import Finanz from '../../components/Finanz.astro';
 import { growth } from '../../data/growth.js';
 import services from '../../../content/services.json';
 import Teil from '../../components/Teil.astro';
-import Buch from '../../components/Buch.astro';
+import BuchApp from '../../components/BuchApp.astro';
+import Spart from '../../components/Spart.astro';
 import StoryTile from '../../components/StoryTile.astro';
 import { byslug } from '../../data/cases.js';
 import { stories } from '../../data/stories.js';
@@ -17,7 +18,6 @@ const { s } = Astro.props;
 const i = stories.indexOf(s), c = byslug[s.slug];
 const main = stories.filter((x) => !x.of), hub = s.of && stories.find((x) => x.slug === s.of), j = main.indexOf(hub || s);
 const more = hub ? stories.filter((x) => x.of === s.of && x !== s).slice(0, 3) : [1, 2, 3].map((k) => main[(j + k) % main.length]);
-const nw = s.parts.filter((p) => !['finanz', 'pr', 'buch', 'cockpit'].includes(p[2][0])).length;
 const names = Object.fromEntries(serviceGroups.flatMap((g) => g.items).map(([n, , u]) => [u.split('/').pop(), n]));
 const url = `https://mangostudio.ai/ergebnisse/${s.slug}`;
 const schema = [
@@ -33,20 +33,20 @@ const schema = [
       <p class="ph-l">{s.lead}</p>
       <dl class="st-g">{s.glance.map(([k, v, u]) => <div><dt>{k}</dt><dd>{u ? <a href={u} target="_blank" rel="noopener">{v}</a> : v}</dd></div>)}</dl>
     </div>
-    {s.work ? <div class="fr"><Work w={s.work} /></div> : s.screen ? <div class="fr"><div class="fnz-s is-st">{s.screen === 'pr' ? <PrBoard /> : s.screen === 'buch' ? <Buch /> : <Finanz />}<p>Nachgebaut mit Beispieldaten</p></div></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /></div>}
+    {s.work ? <div class="fr"><Work w={s.work} /></div> : s.screen ? <div class="fr"><div class="fnz-s is-st">{s.screen === 'pr' ? <PrBoard /> : s.screen === 'buch' ? <BuchApp /> : <Finanz />}<p>Nachgebaut mit Beispieldaten</p></div></div> : <div class="fr stl-v is-big"><img class="stl-p" src={s.photo} alt={s.alt} /></div>}
   </section>
 
-  <section class="stx" aria-label="Ausgangslage"><div class="wx stx-a">
-    <div><h2>Der Kunde</h2><p>{s.who}</p></div>
-    <div class="is-w"><h2>Warum es das brauchte</h2><p>{s.why}</p></div>
+  <section class="stx" aria-labelledby="h-nd"><div class="wx">
+    <p class="stx-k">{s.who}</p>
+    <h2 class="big" id="h-nd">Das <i class="aw">hat gefehlt</i></h2>
+    <ul class={`stx-m is-${s.pain.length}`}>{s.pain.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" /></svg>{t}</li>)}</ul>
   </div></section>
 
-  {s.needs && <section class="stx" aria-labelledby="h-nd"><div class="wx"><h2 class="big" id="h-nd">Der Hof brauchte <i class="aw">vier Dinge</i></h2><ul class="stx-n">{s.needs.map(([t, u]) => <li><a href={`/ergebnisse/${u}`}><b>{t}</b><span>So haben wir es gelöst</span></a></li>)}</ul></div></section>}
-
   <section class="stx" id="gebaut" aria-labelledby="h-gb"><div class="wx">
-    <h2 class="big" id="h-gb">{s.needs ? <>So haben wir <i class="aw">jeden Punkt gelöst</i></> : <>Das ist <i class="aw">dabei entstanden</i></>}</h2>
-    <ol class={`stx-p ${nw % 3 === 0 ? 'is-3' : nw === 1 ? 'is-1' : ''}`}>{s.parts.map(([t, d, v, u]) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide']}><Teil v={v} /><div><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div></li>)}</ol>
-    {s.parts.some(([, , v]) => ['cockpit', 'finanz', 'pr'].includes(v[0])) && <p class="stx-x">Alle Namen und Zahlen in den gezeigten Programmen sind erfunden. Kundendaten zeigen wir nicht.</p>}
+    <h2 class="big" id="h-gb">So haben wir <i class="aw">jeden Punkt gelöst</i></h2>
+    <ol class="stx-l">{s.parts.map(([t, d, v, u], n) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide']}><div><p class="stx-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" /></svg><span><b>Vorher</b>{s.pain[n]}</span></p><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div><Teil v={v} /></li>)}</ol>
+    {s.slug === 'sammatz-buch-uebersetzer' && <Spart />}
+    {s.parts.some(([, , v]) => ['cockpit', 'finanz', 'pr', 'buch'].includes(v[0])) && <p class="stx-x">Alle Namen und Zahlen in den gezeigten Programmen sind erfunden. Kundendaten zeigen wir nicht.</p>}
   </div></section>
 
   {s.growth && <section class="stx" id="google" aria-labelledby="h-gg"><div class="wx"><div class="st-z stx-g"><h2 id="h-gg">Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p>{`Im ${growth[s.growth].before.match(/^Im (\S+)/)[1]} zeigte Google ${s.client} ${growth[s.growth].before.match(/waren es ([\d.]+)/)[1]}‑mal am Tag, heute ${growth[s.growth].now}‑mal, im ${growth[s.growth].span}.`}</p></div></div></div></section>}

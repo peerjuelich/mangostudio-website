@@ -1,0 +1,33 @@
+---
+// "Who does what", as pictures: what comes in, what the assistant does with it, what the owner decides. Everyday words, invented examples.
+const wave = [30, 62, 44, 88, 54, 72, 38, 95, 60, 42, 78, 50, 34, 66, 46, 28];
+const rows = [
+  ['Belege', 'Sie fotografieren den Kassenzettel.', 'Er liest den Betrag und legt den Zettel in den richtigen Ordner.', 'Sie schauen nur hin, wenn etwas unklar ist.', ['Gehört das zu Material?', 'Ja', 'Ändern']],
+  ['Aufträge', 'Sie sprechen kurz ins Handy.', 'Er schreibt Name, Adresse und Arbeit auf eine Karte.', 'Sie sagen, ob Sie den Auftrag annehmen.', ['Auftrag annehmen?', 'Annehmen', 'Ablehnen']],
+  ['Angebote', 'Sie tippen drei Stichworte vom Termin.', 'Er sucht Ihre Preise heraus und rechnet das Angebot zusammen.', 'Sie prüfen den Preis und schicken es ab.', ['Stimmt der Preis?', 'Abschicken', 'Ändern']],
+  ['Offene Rechnungen', 'Ein Kunde hat seit 14 Tagen nicht bezahlt.', 'Er merkt es und schreibt eine freundliche Erinnerung.', 'Sie bestimmen, ob und wann sie hinausgeht.', ['Heute erinnern?', 'Ja, heute', 'Noch warten']],
+  ['Steuerberatung', 'Der Monat ist zu Ende.', 'Er sammelt alle Belege und sagt, was noch fehlt.', 'Sie geben alles mit einem Tippen weiter.', ['Dezember übergeben?', 'Übergeben', 'Ansehen']],
+];
+const ok = 'M5.500 12.500l4 4L18.500 8';
+---
+<div class="hg">
+  <p class="hg-h" aria-hidden="true"><span></span><b>Das kommt herein</b><b>Das macht der Assistent</b><b>Das entscheiden Sie</b></p>
+  <ol>{rows.map(([n, a, b, c, q], i) => <li>
+    <h3>{n}</h3>
+    <div class="hg-c"><div class="hg-v" aria-hidden="true">
+      {i === 0 && <div class="hg-z"><b>Farben Kruse</b><p>2 × Wandfarbe<span>39,90</span></p><p>1 × Rolle<span>6,90</span></p><p class="is-s">Summe<span>46,80 €</span></p></div>}
+      {i === 1 && <div class="hg-m"><p class="hg-w">{wave.map((h) => <i style={`height:${h}%`}></i>)}</p><p>„Frau Ott, die Dachrinne tropft, Lindenweg 4, am besten Dienstag.“</p></div>}
+      {i === 2 && <div class="hg-n"><b>Notiz</b><p>Bad, 6 m²</p><p>Neue Dusche</p><p>Neues WC</p></div>}
+      {i === 3 && <div class="hg-r"><p>Rechnung 218<b>1.240 €</b></p><p>Herr Kolb<em>14 Tage offen</em></p></div>}
+      {i === 4 && <div class="hg-s"><i>Rechnungen</i><i>Kassenzettel</i><i>Kontoauszug</i></div>}
+    </div><p>{a}</p></div>
+    <div class="hg-c"><div class="hg-v is-a" aria-hidden="true">
+      {i === 0 && <div class="hg-f"><p><svg viewBox="0 0 24 24"><path d="M3 6h6l2 2.500h10V19H3z" /></svg><b>Material, Dezember</b></p><p class="is-n">Farben Kruse<span>46,80 €</span></p><p>Holz Meyer<span>128,00 €</span></p></div>}
+      {i === 1 && <div class="hg-f"><p><b>Neuer Auftrag</b></p><p>Wer<span>Frau Ott</span></p><p>Wo<span>Lindenweg 4</span></p><p>Was<span>Dachrinne tropft</span></p><p>Wann<span>Dienstag</span></p></div>}
+      {i === 2 && <div class="hg-f"><p><b>Angebot</b></p><p>Dusche<span>2.640 €</span></p><p>WC<span>890 €</span></p><p>Fliesen, 6 m²<span>876 €</span></p><p class="is-s">Zusammen<span>4.406 €</span></p></div>}
+      {i === 3 && <div class="hg-f is-t"><p><b>Guten Tag Herr Kolb,</b></p><p>vielleicht ist unsere Rechnung im Alltag untergegangen. Sie liegt hier noch einmal bei.</p></div>}
+      {i === 4 && <div class="hg-f"><p><b>Dezember</b></p>{[['Rechnungen', '41'], ['Kassenzettel', '22'], ['Kontoauszug', 'da']].map(([x, y]) => <p class="is-k"><svg viewBox="0 0 24 24"><path d={ok} /></svg>{x}<span>{y}</span></p>)}<p class="is-o"><i>!</i>Es fehlt<span>Tankbeleg 12.12.</span></p></div>}
+    </div><p>{b}</p></div>
+    <div class="hg-c"><div class="hg-v is-d" aria-hidden="true"><div class="hg-q"><b>{q[0]}</b><p><u>{q[1]}</u><u>{q[2]}</u></p></div></div><p>{c}</p></div>
+  </li>)}</ol>
+</div>

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Logos from '../components/Logos.astro';
 import Finanz from '../components/Finanz.astro';
-import { review } from '../data/reviews.js';
+import { review, google } from '../data/reviews.js';
 const founders = [
   { n: 'Jesús Agamez', r: 'Mitgründer für Strategie, Marketing und Marke', chips: ['Strategie', 'Marketing', 'Marke und Texte'], l: 'Spanisch, Englisch', p: 'Jesús verantwortet Strategie und Marketing bei Mango Studio. Er entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/gruender-jesus-agamez.webp', u: '/team/jesus-agamez' },
   { n: 'Peer Jülich', r: 'Mitgründer für Technik, Software und KI', chips: ['KI-Software', 'Automatisierung', 'Websites'], l: 'Deutsch, Englisch', p: 'Peer verantwortet die Technik bei Mango Studio. Er baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/gruender-peer-juelich.webp', u: '/team/peer-juelich' },
@@ -48,10 +48,18 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
     <div class="wx">
       <h2 class="big" id="h-vl">Darauf können Sie <i class="aw">sich verlassen</i></h2>
       <ul>{values.map(([t, p], i) => <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ico[i]} /></svg></i><h3>{t}</h3><p>{p}</p></li>)}</ul>
-      <div class="hof-2"><figure><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
+      <div class="hof-2 is-1">
         <div class="hof-o"><img src="/m/foto-landschaft.webp" alt="Weg im Wendland bei Sonnenaufgang" loading="lazy" /><p><b>Zuhause im Wendland</b>Im Dorfe 11, 29490 Neu Darchau. Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.</p></div></div>
     </div>
   </section>
+  <section class="vox" id="stimmen" aria-labelledby="h-st2"><div class="wx">
+    <h2 class="big" id="h-st2">Was Kunden <i class="aw">über uns sagen</i></h2>
+    <div class="vox-g">
+      <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}</figcaption></figure>
+      <div class="vox-n"><p><b>4,9</b> <i class="aw">von 5</i></p><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><span>So bewerten uns unsere Kunden bei Google.</span><a class="vox-u" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></div>
+      {['gary', 'kim', 'ilyes'].map((k) => review[k]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}{r.u && <a class="vox-l" href={r.u} target="_blank" rel="noopener">Auf Google ansehen</a>}</figcaption></figure>)}
+    </div>
+  </div></section>
   <Logos />
 
   <Cta h="Lernen wir uns <em>kennen</em>." />

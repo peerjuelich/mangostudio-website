@@ -40,3 +40,5 @@ Empfehlung anbieten	Offer a referral bonus
  anzahlen	, pay now
 Überweisung	Bank transfer
  steht im Kalender. Die Rechnung über die Anzahlung ist unterwegs.	 is in the calendar. The invoice for the deposit is on its way.
+Eingetragen: 	Booked: 
+Tische 7, 8 und 9	Tables 7, 8 and 9

@@ -68,38 +68,38 @@
       [
         "KI-Kundenservice",
         "Beantwortet Fragen zu Lieferung, Rückgabe und Produkten rund um die Uhr, im Shop und per WhatsApp.",
-        "Ihr Team bekommt nur noch die Fälle, die einen Menschen brauchen.",
-        "/leistungen/ki-rezeption"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Abo und Wiederkauf",
         "Abos, Erinnerungen und Newsletter, die Kunden zurück in Ihren Shop holen.",
-        "Mehr Umsatz von Kunden, die Sie schon haben.",
-        "/leistungen/google-ads"
+        "/leistungen/google-ads",
+        "Google Ads und Marketing"
       ],
       [
         "Produktdaten an einem Ort",
         "Shop, Google Shopping und Marktplätze zeigen überall dieselben, vollständigen Angaben.",
-        "Weniger abgelehnte Produkte, weniger Handarbeit.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/ki-software",
+        "Software nach Maß"
       ],
       [
         "Sichtbar in Google und ChatGPT",
         "Ratgeber und Produktseiten, die Fragen Ihrer Kunden beantworten und empfohlen werden.",
-        "Bestellungen, die nicht vom Werbebudget abhängen.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "Google Ads und Shopping",
         "Anzeigen für die Produkte mit der besten Marge, gemessen am Umsatz.",
-        "Jeder Euro Werbung zeigt, was er bringt.",
-        "/leistungen/google-ads"
+        "/leistungen/google-ads",
+        "Google Ads und Marketing"
       ],
       [
         "Dashboard für Ihre Zahlen",
         "Umsatz, Kanäle und Lagerbestand auf einen Blick, jeden Morgen aktuell.",
-        "Entscheidungen auf Grundlage von Zahlen, nicht von Bauchgefühl.",
-        "/leistungen/ki-software"
+        "/leistungen/ki-software",
+        "Software nach Maß"
       ]
     ],
     "software": [
@@ -177,18 +177,18 @@
     "named": [
       [
         "Ihre Produktseite",
-        "Bei Produkten liest ChatGPT vor allem die Shops selbst, viel mehr als Testberichte.",
-        "Wir schreiben Produktseiten, die sagen, wofür und für wen ein Produkt gut ist."
+        "Hier liest ChatGPT am meisten.",
+        "Wir schreiben, wofür und für wen ein Produkt gut ist."
       ],
       [
         "Preis und Verfügbarkeit",
-        "Preis und Packungsgröße stehen oft direkt in der Antwort.",
-        "Preis und Bestand kommen direkt aus Ihrem Shop."
+        "Beides steht oft direkt in der Antwort.",
+        "Wir holen Preis und Bestand aus Ihrem Shop."
       ],
       [
         "Listen und Foren",
-        "Bestenlisten und Reddit fließen vor allem bei Google mit ein.",
-        "Wir bringen Ihre Produkte dorthin, wo über Ihre Kategorie gesprochen wird."
+        "Sie zählen vor allem bei Google.",
+        "Wir bringen Ihre Produkte dorthin."
       ]
     ],
     "heard_fix": [
@@ -266,38 +266,38 @@
       [
         "Website, die Eigentümer überzeugt",
         "Ihr Büro, Ihre Erfolge und Ihre Stadtteile, so gezeigt, dass Eigentümer Ihnen vertrauen.",
-        "Mehr Bewertungsanfragen über die Website.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Seiten für jeden Stadtteil",
         "Für jeden Stadtteil eine Seite mit Preisen, Lage und Ihren verkauften Objekten.",
-        "Gefunden, wenn Eigentümer in ihrem Viertel suchen.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "KI-Rezeption",
         "Beantwortet Anrufe und WhatsApp rund um die Uhr und vereinbart Bewertungstermine.",
-        "Kein Eigentümer landet mehr bei der Konkurrenz, weil niemand abgehoben hat.",
-        "/leistungen/ki-rezeption"
+        "/leistungen/ki-rezeption",
+        "KI-Rezeption"
       ],
       [
         "Anfragen direkt ins CRM",
         "Website, Telefon und WhatsApp schreiben direkt in onOffice, FLOWFACT oder Propstack.",
-        "Keine Abtipparbeit, kein vergessener Kontakt.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/crm",
+        "CRM nach Maß"
       ],
       [
         "Sichtbar in Google und ChatGPT",
         "Google-Profil, Bewertungen und Inhalte, mit denen Sie empfohlen werden.",
-        "Ihr Büro wird genannt, wenn Eigentümer fragen.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "Lead-Radar für Eigentümer",
         "Meldet Ihnen Signale, dass in Ihrem Gebiet bald verkauft wird.",
-        "Sie sprechen Eigentümer an, bevor es andere tun.",
-        "/leistungen/lead-radare"
+        "/leistungen/lead-radare",
+        "Lead-Radare"
       ]
     ],
     "software": [
@@ -371,18 +371,18 @@
     "named": [
       [
         "Bewertungen",
-        "ChatGPT nennt zuerst Büros mit 4,9 oder 5 Sternen und meist mehr als 100 Google-Bewertungen.",
-        "Wir bauen den Ablauf, der jeden zufriedenen Kunden zur richtigen Zeit fragt."
+        "4,9 Sterne und meist mehr als 100 Stimmen.",
+        "Wir fragen jeden Kunden zur richtigen Zeit."
       ],
       [
         "Maklerlisten",
-        "Seiten wie MaklerRank oder Deutschlands Experten werden ständig gelesen, Portale wie ImmoScout24 kaum.",
-        "Wir legen Ihre Profile dort an und halten alle Angaben gleich."
+        "MaklerRank zählt mehr als ImmoScout24.",
+        "Wir legen Ihre Profile dort an."
       ],
       [
         "Seiten für Ihre Orte",
-        "Google zitiert Makler, die Fragen zu ihrem Stadtteil und zur Bewertung selbst beantworten.",
-        "Wir bauen Ihnen eine Seite je Stadtteil und eine zur Immobilienbewertung."
+        "Google zitiert, wer die Frage beantwortet.",
+        "Wir bauen eine Seite je Stadtteil."
       ]
     ],
     "heard_fix": [
@@ -456,38 +456,38 @@
       [
         "KI-Rezeption für die Praxis",
         "Beantwortet Anrufe, nimmt Terminwünsche und Rezeptanfragen auf und leitet Dringendes an Ihr Team weiter.",
-        "Ihr Telefon ist entlastet, Patienten kommen durch.",
-        "/leistungen/ki-rezeption"
+        "/leistungen/ki-rezeption",
+        "KI-Rezeption"
       ],
       [
         "Online-Termine",
         "Termine buchen über Website und Google, verbunden mit Doctolib oder Ihrem Kalender.",
-        "Weniger Anrufe für Terminvergabe.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Rezept- und Überweisungsanfragen",
         "Patienten stellen die Anfrage online, Ihr Team bekommt sie fertig vorbereitet.",
-        "Weniger Unterbrechungen am Tresen.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Website, die Behandlungen erklärt",
         "Für jede Behandlung eine Seite: für wen sie passt, wie sie abläuft und was die Kasse übernimmt.",
-        "Patienten kommen gut informiert.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Google-Profil und Bewertungen",
         "Richtige Sprechzeiten, vollständige Leistungen, mehr Bewertungen.",
-        "Besser gefunden bei der Suche nach einer Praxis in der Nähe.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "KI-Schulung für das Praxisteam",
         "Ihr Team nutzt KI sicher für Briefe, Dokumentation und Organisation, ohne Patientendaten preiszugeben.",
-        "Mehr Zeit, weniger Risiko.",
-        "/leistungen/ki-beratung"
+        "/leistungen/ki-beratung",
+        "KI-Beratung und Schulung"
       ]
     ],
     "software": [
@@ -551,18 +551,18 @@
     "named": [
       [
         "Nehmen Sie neue Patienten auf?",
-        "ChatGPT empfiehlt Praxen, bei denen dieser Satz deutlich auf der Website steht.",
-        "Wir schreiben ihn dorthin, wo ihn Patienten und Google sofort finden."
+        "Dieser Satz entscheidet oft.",
+        "Wir schreiben ihn gut sichtbar auf Ihre Website."
       ],
       [
         "Ihre eigene Website",
-        "Sie ist die wichtigste Quelle, weit vor jeder Bewertungsseite.",
-        "Wir bauen eine Seite für jede Behandlung, mit Kassen, Zeiten und Terminbuchung."
+        "Die wichtigste Quelle, weit vor jedem Portal.",
+        "Wir bauen eine Seite je Behandlung."
       ],
       [
         "Arztportale",
-        "Jameda und Doctolib tauchen in den Antworten regelmäßig auf.",
-        "Wir bringen Ihre Profile dort auf denselben Stand wie Ihre Website."
+        "Jameda und Doctolib werden mitgelesen.",
+        "Wir halten Ihre Profile dort aktuell."
       ]
     ],
     "heard_fix": [
@@ -636,38 +636,38 @@
       [
         "Angebots-Assistent",
         "Schreibt aus Ihrer Notiz ein Angebot mit Ihren Positionen und Preisen, fertig zur Prüfung.",
-        "Angebote gehen am selben Tag raus.",
-        "/leistungen/ki-software"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Anfragen mit allen Angaben",
         "Formular und WhatsApp fragen Adresse, Fotos und Wunschtermin direkt ab.",
-        "Kein Nachtelefonieren mehr.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Büro-Assistent",
         "Aufträge aus Fotos oder Sprachnachrichten anlegen, Belege ordnen, Unterlagen für die Steuerberatung vorbereiten.",
-        "Das Büro ist abends fertig.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Website für die Aufträge, die Sie wollen",
         "Eine Seite pro Leistung mit Ablauf, Preisrahmen und Fotos Ihrer Arbeiten.",
-        "Mehr passende Anfragen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Google-Profil und Bewertungen",
         "Nach jedem Auftrag geht die Bitte um eine Bewertung raus.",
-        "Mehr Vertrauen in Ihrer Region.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "Seite für Bewerber",
         "Eine Karriereseite, die zeigt, warum man bei Ihnen arbeiten will.",
-        "Mehr Bewerbungen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ]
     ],
     "software": [
@@ -726,18 +726,18 @@
     "named": [
       [
         "Ihr Spezialgebiet",
-        "Wer nach Altbau fragt, bekommt Betriebe genannt, die Altbau auf ihrer Website zeigen.",
-        "Wir bauen eine Seite für jede Arbeit, für die Sie angerufen werden wollen."
+        "Wer Altbau sucht, findet Betriebe, die Altbau zeigen.",
+        "Wir bauen eine Seite je Arbeit."
       ],
       [
         "Bewertungen",
-        "Fast alle genannten Betriebe haben zwischen 4,8 und 5 Sterne. Die Zahl der Bewertungen darf kleiner sein, als viele denken.",
-        "Wir bauen die Nachfrage nach jeder fertigen Baustelle ein."
+        "4,8 bis 5 Sterne, oft mit wenigen Stimmen.",
+        "Wir fragen nach jeder fertigen Baustelle."
       ],
       [
         "Betriebslisten",
-        "Deutschlands Experten, Handwerksratgeber und in Österreich Herold werden mitgelesen.",
-        "Wir tragen Sie ein und halten Adresse und Telefon überall gleich."
+        "Verzeichnisse für Handwerker werden mitgelesen.",
+        "Wir tragen Sie ein, überall gleich."
       ]
     ],
     "heard_fix": [
@@ -815,38 +815,38 @@
       [
         "Beleg-Automatisierung",
         "Belege werden erkannt, zugeordnet und fehlende automatisch beim Mandanten angefragt.",
-        "Weniger Nachlaufen.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Mandanten-Assistent",
         "Beantwortet Standardfragen und schickt jedem Mandanten seine Unterlagenliste.",
-        "Weniger Anrufe.",
-        "/leistungen/ki-software"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Fristen-Dashboard",
         "Alle Fristen und offenen Punkte der Kanzlei auf einen Blick.",
-        "Nichts geht durch.",
-        "/leistungen/ki-software"
+        "/leistungen/ki-software",
+        "Software nach Maß"
       ],
       [
         "Website für Ihre Wunschmandanten",
         "Inhalte für Unternehmer und Freiberufler, die zeigen, wofür Ihre Kanzlei steht.",
-        "Passendere Anfragen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "KI-Schulung für das Kanzleiteam",
         "Sicherer Umgang mit KI, mit klaren Regeln zu Verschwiegenheit und Datenschutz.",
-        "KI nutzen, ohne Risiko.",
-        "/leistungen/ki-beratung"
+        "/leistungen/ki-beratung",
+        "KI-Beratung und Schulung"
       ],
       [
         "Karriereseite",
         "Zeigt Bewerbern, warum Ihre Kanzlei ein guter Arbeitsplatz ist.",
-        "Mehr Bewerbungen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ]
     ],
     "software": [
@@ -904,18 +904,18 @@
     "named": [
       [
         "Für wen Sie arbeiten",
-        "Fragt ein Selbstständiger, gewinnt die Kanzlei, die Selbstständige auf ihrer Website nennt.",
-        "Wir bauen eine Seite für jede Mandantengruppe, die Sie wollen."
+        "Selbstständige bekommen Kanzleien für Selbstständige genannt.",
+        "Wir bauen eine Seite je Mandantengruppe."
       ],
       [
         "Ihre eigene Website",
-        "Rund die Hälfte der Quellen sind Websites von Kanzleien.",
-        "Wir schreiben klar auf, welche Fälle Sie annehmen und wie ein Mandat beginnt."
+        "Rund die Hälfte der Quellen sind Kanzleiseiten.",
+        "Wir schreiben auf, welche Fälle Sie annehmen."
       ],
       [
         "Kammer und Verzeichnisse",
-        "Die Suche der Steuerberaterkammer und Seiten wie Trustlocal stützen die Empfehlung.",
-        "Wir gleichen Ihre Einträge dort mit Ihrer Website ab."
+        "Sie stützen die Empfehlung.",
+        "Wir gleichen Ihre Einträge dort ab."
       ]
     ],
     "heard_fix": [
@@ -989,38 +989,38 @@
       [
         "KI-Rezeption für Reservierungen",
         "Nimmt Reservierungen per Telefon und WhatsApp an, auch wenn der Service voll ist.",
-        "Kein verpasster Tisch mehr.",
-        "/leistungen/ki-rezeption"
+        "/leistungen/ki-rezeption",
+        "KI-Rezeption"
       ],
       [
         "Direktbuchung auf Website und Google",
         "Reservierung und Zimmerbuchung direkt bei Ihnen.",
-        "Weniger Provision an Portale.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Newsletter und Empfehlungen",
         "Gäste bekommen Einladungen zu Anlässen und Saison. Wer Freunde mitbringt, bekommt einen Bonus.",
-        "Mehr Stammgäste.",
-        "/leistungen/google-ads"
+        "/leistungen/google-ads",
+        "Google Ads und Marketing"
       ],
       [
         "Bewertungsablauf",
         "Nach dem Besuch geht eine freundliche Bitte um eine Bewertung raus.",
-        "Mehr Bewertungen, bessere Sichtbarkeit.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "Website mit Karte und Stimmung",
         "Fotos, Speisekarte und Angebote, immer aktuell.",
-        "Gäste wissen, was sie erwartet.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Sichtbar in Google und ChatGPT",
         "Gefunden, wenn Gäste nach einem Restaurant oder Hotel in Ihrer Gegend fragen.",
-        "Mehr neue Gäste.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ]
     ],
     "software": [
@@ -1082,18 +1082,18 @@
     "named": [
       [
         "Restaurantführer",
-        "Beim Essen verlässt sich ChatGPT vor allem auf andere: Falstaff, Michelin, OpenTable und Tripadvisor.",
-        "Wir pflegen Ihre Einträge und liefern Bilder, Karte und Angaben, die überzeugen."
+        "Falstaff, Michelin und Tripadvisor zählen am meisten.",
+        "Wir pflegen Ihre Einträge mit Bildern und Karte."
       ],
       [
         "Der Anlass",
-        "Gäste fragen nach Geschäftsessen, Geburtstag oder einem besonderen Abend.",
-        "Wir bauen eine Seite für jeden Anlass, mit Karte, Räumen und Reservierung."
+        "Gäste fragen nach Geburtstag oder Geschäftsessen.",
+        "Wir bauen eine Seite je Anlass."
       ],
       [
         "Preise und Zeiten",
-        "ChatGPT zeigt Preisniveau und Lage direkt neben dem Namen, auch wenn sie veraltet sind.",
-        "Wir sorgen dafür, dass überall dieselben, aktuellen Angaben stehen."
+        "ChatGPT zeigt beides direkt neben dem Namen.",
+        "Wir halten die Angaben überall aktuell."
       ]
     ],
     "heard_fix": [
@@ -1167,38 +1167,38 @@
       [
         "Probetraining bis Mitgliedschaft",
         "Erinnerungen, Nachfassen und ein Angebot zur richtigen Zeit.",
-        "Mehr Probetrainings werden zu Mitgliedschaften.",
-        "/leistungen/crm"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Studio-Assistent",
         "Beantwortet Fragen zu Kursen, Preisen und Zeiten und bucht direkt.",
-        "Weniger Fragen am Tresen.",
-        "/leistungen/ki-rezeption"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Kursplan lesbar für Google und KI",
         "Kurse, Zeiten und Preise als lesbare Seiten neben Ihrer Buchung.",
-        "Gefunden bei Suchen nach Ihrem Kursangebot.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "Website mit Buchung",
         "Jede Kursseite führt direkt zur passenden Buchung.",
-        "Kürzerer Weg vom Interesse zur Buchung.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Kampagnen für ruhige Monate",
         "Anzeigen und Newsletter für Sommer und Neustarts.",
-        "Gleichmäßiger gefüllte Kurse.",
-        "/leistungen/google-ads"
+        "/leistungen/google-ads",
+        "Google Ads und Marketing"
       ],
       [
         "Dashboard für Ihre Zahlen",
         "Neue Mitglieder, Kündigungen und Quellen auf einen Blick.",
-        "Sie wissen, was wirkt.",
-        "/leistungen/ki-software"
+        "/leistungen/ki-software",
+        "Software nach Maß"
       ]
     ],
     "software": [
@@ -1259,18 +1259,18 @@
     "named": [
       [
         "Kursportale",
-        "ClassPass, Studiomaps und Eversports gehören zu den meistgelesenen Quellen.",
-        "Wir halten Ihre Profile dort vollständig und führen Interessenten auf Ihre eigene Buchung."
+        "ClassPass und Eversports werden viel gelesen.",
+        "Wir halten Ihre Profile vollständig."
       ],
       [
         "Für wen der Kurs ist",
-        "Wer als Anfänger fragt, bekommt Studios genannt, die Anfänger ausdrücklich ansprechen.",
-        "Wir bauen Seiten für Einsteiger, Schwangere, Rücken und jede Gruppe, die Sie suchen."
+        "Anfänger bekommen Studios für Anfänger genannt.",
+        "Wir bauen eine Seite je Gruppe."
       ],
       [
         "Gute Bewertungen",
-        "Schon Studios mit wenigen Dutzend Bewertungen werden empfohlen, wenn die Sterne stimmen.",
-        "Wir fragen Ihre Mitglieder im richtigen Moment."
+        "Ein paar Dutzend genügen, wenn die Sterne stimmen.",
+        "Wir fragen Mitglieder im richtigen Moment."
       ]
     ],
     "heard_fix": [
@@ -1354,38 +1354,38 @@
       [
         "Lead-Radar",
         "Meldet neue Lager, Standorte und Firmen in Ihrer Region.",
-        "Ihr Vertrieb ruft als Erster an.",
-        "/leistungen/lead-radare"
+        "/leistungen/lead-radare",
+        "Lead-Radare"
       ],
       [
         "Anfrageformular mit allen Angaben",
         "Maße, Gewicht, Strecke und Termin werden direkt abgefragt.",
-        "Angebote am selben Tag.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Angebots-Rechner",
         "Ein Rechner, der aus den Angaben einen Preisvorschlag macht.",
-        "Schnellere Angebote, weniger Rechnen.",
-        "/leistungen/ki-software"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "CRM für Ihren Vertrieb",
         "Jede Anfrage und jedes Angebot an einem Ort, mit Erinnerungen.",
-        "Mehr Angebote werden zu Aufträgen.",
-        "/leistungen/crm"
+        "/leistungen/crm",
+        "CRM nach Maß"
       ],
       [
         "Website für Verlader",
         "Leistungen, Strecken und Branchen klar erklärt.",
-        "Gefunden, wenn Verlader einen neuen Partner suchen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Google Ads für Ihre Strecken",
         "Anzeigen für die Leistungen mit der besten Marge.",
-        "Planbare Anfragen.",
-        "/leistungen/google-ads"
+        "/leistungen/google-ads",
+        "Google Ads und Marketing"
       ]
     ],
     "software": [
@@ -1449,18 +1449,18 @@
     "named": [
       [
         "Ihre eigene Website",
-        "Sieben von zehn Quellen in ChatGPT sind hier Websites von Anbietern, so viele wie in kaum einer anderen Branche.",
-        "Wir bauen eine Seite für jede Leistung und jede Strecke, die Sie verkaufen wollen."
+        "Sieben von zehn Quellen sind Websites von Anbietern.",
+        "Wir bauen eine Seite je Strecke und Leistung."
       ],
       [
         "Das Wort Geschäftskunden",
-        "ChatGPT hebt Anbieter hervor, die feste Touren und Firmenkunden ausdrücklich ansprechen.",
-        "Wir schreiben Ihre Website für den Einkäufer, der Sie sucht."
+        "Wer es sagt, wird Firmen genannt.",
+        "Wir schreiben für den Einkäufer, der Sie sucht."
       ],
       [
         "Ein direkter Kontakt",
-        "ChatGPT zeigt Telefonnummer und Adresse gleich mit an.",
-        "Wir sorgen dafür, dass jede Anfrage in Minuten beantwortet wird."
+        "ChatGPT zeigt Telefon und Adresse gleich mit.",
+        "Wir sorgen dafür, dass schnell jemand antwortet."
       ]
     ],
     "heard_fix": [
@@ -1534,38 +1534,38 @@
       [
         "Eigene Website statt Baukasten",
         "Ihre Person, Ihre Schwerpunkte und Ihre Kunden im Mittelpunkt.",
-        "Kunden wissen, warum sie zu Ihnen kommen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Online-Terminbuchung",
         "Kunden buchen Beratungstermine direkt, mit Unterlagenliste vorab.",
-        "Besser vorbereitete Gespräche.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Kunden-Assistent",
         "Nimmt Adressänderungen, Schadensmeldungen und Fragen auf und gibt sie weiter.",
-        "Weniger Routine-Anrufe.",
-        "/leistungen/ki-rezeption"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Erinnerungen für Jahresgespräche",
         "Jeder Kunde bekommt zur richtigen Zeit seine Einladung.",
-        "Mehr Gespräche mit Bestandskunden.",
-        "/leistungen/crm"
+        "/leistungen/crm",
+        "CRM nach Maß"
       ],
       [
         "Bewertungen sammeln",
         "Nach jedem Gespräch geht die Bitte um eine Bewertung raus.",
-        "Mehr Vertrauen bei neuen Kunden.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ],
       [
         "Sichtbar in Google und ChatGPT",
         "Inhalte zu den Fragen, die Ihre Kunden stellen.",
-        "Gefunden neben den Portalen.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ]
     ],
     "software": [
@@ -1623,18 +1623,18 @@
     "named": [
       [
         "Das Wort unabhängig",
-        "Wer einen unabhängigen Makler sucht, bekommt Büros genannt, die ihre Unabhängigkeit erklären.",
-        "Wir schreiben auf, wie Sie arbeiten und wer Sie bezahlt, in einfachen Worten."
+        "Wer es erklärt, wird genannt.",
+        "Wir schreiben auf, wie Sie arbeiten."
       ],
       [
         "Bewertungen",
-        "Fast alle genannten Büros haben 4,9 oder 5 Sterne.",
-        "Wir fragen Ihre Kunden nach jedem geregelten Schaden und jedem Abschluss."
+        "Fast alle Genannten haben 4,9 oder 5 Sterne.",
+        "Wir fragen nach jedem geregelten Schaden."
       ],
       [
         "Verzeichnisse",
-        "Das Vermittlerregister und Das Örtliche werden mitgelesen.",
-        "Wir gleichen Name, Adresse und Telefon überall ab."
+        "Vermittlerregister und Das Örtliche werden mitgelesen.",
+        "Wir gleichen Ihre Angaben dort ab."
       ]
     ],
     "heard_fix": [
@@ -1718,38 +1718,38 @@
       [
         "Website, die nach Ihnen klingt",
         "Videos, Setlist, Referenzen und Pakete an einem Ort.",
-        "Veranstalter sehen sofort, ob Sie passen.",
-        "/leistungen/websites"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Anfrage mit allen Angaben",
         "Datum, Ort, Anlass, Gästezahl und Budget werden direkt abgefragt.",
-        "Sie antworten nur noch auf passende Anfragen.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Seiten für Firmenfeiern und Winter",
         "Angebote für Weihnachtsfeiern, Firmenevents und Wintermonate.",
-        "Ein volleres Jahr.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/websites",
+        "Websites"
       ],
       [
         "Automatische Antworten und Angebote",
         "Jede Anfrage bekommt sofort eine Antwort mit Verfügbarkeit und Paketen.",
-        "Weniger Mails, schnellere Zusagen.",
-        "/leistungen/backoffice-automatisierung"
+        "/leistungen/backoffice-automatisierung",
+        "Automatisierung"
       ],
       [
         "Kurzvideos und Social Media",
         "Ein Ablauf, mit dem jede Woche Ausschnitte online gehen.",
-        "Mehr Reichweite.",
-        "/leistungen/google-ads"
+        "/leistungen/google-ads",
+        "Google Ads und Marketing"
       ],
       [
         "Sichtbar in Google und ChatGPT",
         "Gefunden, wenn jemand eine Band für ein Event in Ihrer Region sucht.",
-        "Mehr direkte Anfragen.",
-        "/leistungen/sichtbarkeit-google-ki"
+        "/leistungen/sichtbarkeit-google-ki",
+        "Sichtbarkeit in Google und KI"
       ]
     ],
     "software": [
@@ -1810,18 +1810,18 @@
     "named": [
       [
         "Buchungsportale",
-        "Eventpeppers und Eventzone sind die wichtigsten Quellen, noch vor den Websites der Bands.",
-        "Wir füllen Ihre Profile mit Videos, Besetzung und Bewertungen."
+        "Eventpeppers und Eventzone zählen am meisten.",
+        "Wir füllen Ihre Profile mit Videos und Besetzung."
       ],
       [
         "Ein sichtbarer Preis",
-        "Wo ein Preis ab einer Summe steht, übernimmt ihn ChatGPT in die Antwort.",
-        "Wir bauen eine Preisseite, die Anfragen bringt, die zu Ihnen passen."
+        "ChatGPT übernimmt ihn in die Antwort.",
+        "Wir bauen eine klare Preisseite."
       ],
       [
         "Anlass und Stadt",
-        "Brautpaare fragen nach Hochzeit und Ort zusammen.",
-        "Wir bauen eine Seite für jede Stadt und jeden Anlass, für den Sie gebucht werden wollen."
+        "Brautpaare fragen nach beidem zusammen.",
+        "Wir bauen eine Seite je Stadt und Anlass."
       ]
     ],
     "heard_fix": [
