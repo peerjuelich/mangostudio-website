@@ -3589,3 +3589,47 @@ Di	Tu
 Mi	We
 Do	Th
 zu leicht	too easy
+Jede Anfrage von Website, Telefon und E-Mail steht sofort als Kontakt in Ihrem Programm	Every enquiry from website, phone and email appears in your program as a contact right away
+Dasselbe für Büros in Österreich und der Schweiz: Anfragen kommen als Kontakt an	The same for agencies in Austria and Switzerland: enquiries arrive as contacts
+Wir bauen daneben Seiten und eine Wertermittlung, über die Eigentümer direkt zu Ihnen kommen	Alongside them we build pages and a valuation tool that bring owners straight to you
+Eine KI nimmt jeden Anruf an, auch abends, und trägt den Termin in Ihren Kalender ein	An AI answers every call, evenings included, and puts the appointment in your calendar
+Zufriedene Verkäufer werden nach dem Notartermin um eine Bewertung gebeten	Happy sellers are asked for a review after the signing
+Anfragen kommen mit Adresse, Fotos und Maßen als neues Projekt in Ihrem Programm an	Enquiries arrive in your program as a new project with address, photos and measurements
+Sie sprechen auf, was zu tun ist, und das Angebot steht fertig in Ihrem Programm	You record what needs doing, and the finished quote is in your program
+Ein Assistent antwortet Ihren Kunden und legt Fotos und Adresse beim richtigen Auftrag ab	An assistant replies to your customers and files photos and address with the right job
+Sie fotografieren den Beleg oder sagen Stunden an, und der Assistent trägt alles ein	You photograph the receipt or dictate your hours, and the assistant enters everything
+Ihre Termine bleiben dort. Wir bauen Seiten, über die neue Patienten bei Google zu Ihrer Buchung finden	Your appointments stay there. We build pages that lead new patients from Google to your booking
+Rezeptwünsche und Formulare kommen fertig ausgefüllt an. Ihre Akte fassen wir nicht an	Prescription requests and forms arrive filled in. We do not touch your patient files
+Wir sorgen dafür, dass Sprechzeiten und Leistungen dort und bei Google gleich sind	We make sure opening hours and services are the same there and on Google
+KI-Rezeption statt Warteschleife: Jeder Anruf wird angenommen, jeder Termin eingetragen	An AI reception instead of a waiting line: every call answered, every appointment entered
+Wir pflegen Zeiten, Fotos und Behandlungen ein, damit Patienten in der Nähe Sie finden	We keep hours, photos and treatments up to date so patients nearby find you
+Wir bauen daneben eine Übersicht, die jeden Morgen zeigt, welche Frist zuerst dran ist	Alongside it we build an overview that shows every morning which deadline comes first
+Fehlt ein Beleg, wird der Mandant automatisch und freundlich daran erinnert	When a receipt is missing, the client gets a friendly reminder automatically
+Dieselbe Übersicht über Fristen und Belege für Kanzleien in Österreich und der Schweiz	The same overview of deadlines and receipts for firms in Austria and Switzerland
+Ein Assistent schreibt Antworten auf Standardfragen vor, und Sie geben sie frei	An assistant drafts answers to routine questions, and you approve them
+Gäste reservieren auf Ihrer Website, bei Google und Instagram, und alles steht in einem Buch	Guests book on your website, Google and Instagram, and everything is in one book
+Sie ändern ein Gericht oder einen Preis einmal, und Website und Google zeigen es	You change a dish or price once, and website and Google show it
+Gäste buchen direkt auf Ihrer Website, und Sie sparen die Provision der Portale	Guests book directly on your website, and you save the portals' commission
+Eine KI nimmt Reservierungen am Telefon an, während Ihr Team bei den Gästen ist	An AI takes phone reservations while your team looks after the guests
+Anfragen kommen mit Strecke, Gewicht und Ladezeit an, fertig zum Kalkulieren	Enquiries arrive with route, weight and loading time, ready to be priced
+Eine KI ruft Ihre festen Frachtführer an und legt Ihnen das beste Angebot vor	An AI calls your regular carriers and brings you the best offer
+Ihre Ausschreibungen laufen weiter. Daneben melden wir Ihnen neue Firmen in Ihrer Region	Your tenders carry on. Alongside them we tell you about new companies in your region
+Ein eigenes Programm für Kunden und Angebote, das ans Nachfassen erinnert	Your own program for customers and quotes that reminds you to follow up
+Wir bauen in Ihrem Shop dazu, was fehlt, zum Beispiel ein Abo oder bessere Produktseiten	We add what your shop is missing, for example a subscription or better product pages
+Sie ändern Preis und Bestand einmal, und Shop und Google zeigen es sofort	You change price and stock once, and shop and Google show it right away
+Ein KI-Kundenservice beantwortet Fragen zu Lieferung und Rückgabe, ohne Kosten pro Ticket	An AI customer service answers questions about delivery and returns, without a fee per ticket
+Kunden bekommen von selbst eine Erinnerung, wenn ihr Vorrat zu Ende geht	Customers are reminded automatically when they are running low
+Google Shopping	Google Shopping
+Wir ergänzen fehlende Angaben, damit alle Ihre Produkte bei Google erscheinen	We add missing details so that all your products appear on Google
+Jeder Kurs bekommt eine eigene Seite, die bei Google gefunden wird und zur Buchung führt	Every class gets its own page that is found on Google and leads to the booking
+Wer drei Wochen fehlt, bekommt von selbst eine persönliche Einladung per WhatsApp	Anyone away for three weeks automatically gets a personal invitation on WhatsApp
+Gäste der Plattformen bekommen nach dem zweiten Besuch ein Angebot für Ihre Mitgliedschaft	Platform guests get an offer for your membership after their second visit
+Erinnerung, Gruß nach der Stunde und Angebot gehen von selbst hinaus	Reminder, a note after the class and the offer go out by themselves
+Anfragen von Website, Telefon und WhatsApp stehen direkt in der Kundenakte	Enquiries from website, phone and WhatsApp go straight into the client file
+Läuft ein Vertrag aus, bekommt der Kunde von selbst einen Terminvorschlag	When a contract is ending, the client automatically gets a suggested appointment
+Kunden buchen Ihren Termin direkt auf der Website und bei Google	Clients book an appointment with you on your website and on Google
+Eine eigene Website mit Ihrem Gesicht und Ihren Schwerpunkten	Your own website with your face and your specialities
+Anfragen kommen mit Datum, Anlass und Budget an, und der Kalender ist schon geprüft	Enquiries arrive with date, occasion and budget, and the calendar is already checked
+Sie tragen ein Konzert einmal ein, und Website, Google und Ticketseite zeigen es	You enter a concert once, and website, Google and ticket page show it
+Sagt der Kunde zu, gehen Vertrag und Rechnung von selbst hinaus	When the client says yes, contract and invoice go out by themselves
+Eigene Seiten für Hochzeit, Firmenfeier und Festival bringen Anfragen ohne Vermittlungsgebühr	Your own pages for weddings, company parties and festivals bring enquiries without an agency fee

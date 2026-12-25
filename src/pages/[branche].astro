@@ -91,10 +91,15 @@ const schema = [
   </section>
 
   <section class="sx" id="software" aria-labelledby="h-so">
-    <div class="wx swl">
-      <div class="swl-h"><h2 class="h2" id="h-so">Die Software, die Sie <em>heute</em> nutzen</h2><p>Sie müssen nichts wechseln. Wir verbinden, was Sie haben, und bauen dazu, was fehlt.</p><p>Ihr Programm steht nicht dabei? <a href="https://wa.me/4915783923929" target="_blank" rel="noopener">Kurz fragen</a></p></div>
-      <div class="swl-t"><p class="swl-k" aria-hidden="true"><span>Software</span><span>Was wir für Sie tun</span></p>
-      <ul>{d.software.map(([n, h, w]) => <li><div class="swl-n">{apps(n).map((a) => <span><i style={a.c && `--c:${a.c}`} class:list={[a.d && 'is-d', a.p && 'is-l', a.i && 'is-i']} aria-hidden="true">{a.i ? <img src={`/m/app/${a.i}.webp`} alt="" width="96" height="96" loading="lazy" /> : <svg viewBox="0 0 24 24"><path d={a.d || a.p} /></svg>}</i>{a.n}</span>)}</div><p><b>{h}</b>{w}</p></li>)}</ul></div>
+    <div class="wx so">
+      <div>
+        <h2 class="h2" id="h-so">Die Software, die Sie <em>heute</em> nutzen</h2>
+        <p class="lead is-under">Sie müssen nichts wechseln. Wir verbinden, was Sie haben, und bauen dazu, was fehlt.</p>
+      </div>
+      <div class="so-t" role="table">
+        <div class="so-r is-h" role="row"><span role="columnheader">Software</span><span role="columnheader">Wofür</span><span role="columnheader">Was wir tun</span></div>
+        {d.software.map(([n, f, w]) => { const logos = apps(n).filter((a) => a.i || a.p); return <div class="so-r" role="row"><div role="cell"><b>{n}</b>{logos.length > 0 && <p class="so-i" aria-hidden="true">{logos.map((a) => <span style={a.c && `--c:${a.c}`}>{a.i ? <img src={`/m/app/${a.i}.webp`} alt="" width="96" height="96" loading="lazy" /> : <svg viewBox="0 0 24 24"><path d={a.p} /></svg>}</span>)}</p>}</div><span role="cell">{f}</span><span role="cell">{w}</span></div>; })}
+      </div>
     </div>
   </section>
 
