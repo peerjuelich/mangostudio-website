@@ -3162,7 +3162,7 @@ Kontrolle, Reinigung	Check-up, cleaning
 Patient	Patient
 Neu in der Praxis	New to the practice
 Frau Marin ist zuständig	Ms Marin is responsible
-Restaurant Linde	Linde Restaurant
+Restaurant Linde	Restaurant Linde
 Frau Albers	Ms Albers
 Neue Nachricht über Website	New message via website
 Wir suchen einen Raum für eine Hochzeit mit 60 Gästen im Juni.	We are looking for a room for a wedding with 60 guests in June.
@@ -4279,3 +4279,4 @@ Wunderbar, ich habe es eingetragen. Die Bestätigung kommt gleich per WhatsApp.	
 Haben Sie sonst noch eine Frage?	Is there anything else you would like to know?
 Nein, das war’s schon. Vielen Dank.	No, that was everything. Thank you.
 Gerne, Frau Berger. Einen schönen Abend noch.	You are welcome, Ms Berger. Have a lovely evening.
+Anrufe heute Abend	Calls this evening
