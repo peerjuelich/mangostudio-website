@@ -1,0 +1,17 @@
+---
+// The work for a client as a small board: logo and headline on the left, the thing itself on the right. Content: src/data/werk.js
+import Ico from './Ico.astro';
+import { werk } from '../data/werk.js';
+const { k, logo, word } = Astro.props; const { t, k: art, d } = werk[k];
+const wave = [6, 10, 16, 9, 20, 26, 14, 8, 18, 24, 12, 7, 15, 22, 11, 17, 9, 13, 6];
+---
+<div class={`wrk w-${art}`}>
+  <div class="wrk-l">{logo && k !== 'sammatz-pavone-shop' ? <img src={logo} alt="" loading="lazy" /> : <b class="wrk-w">{word}</b>}<p>{t}</p></div>
+  <div class="wrk-r">
+    {art === 'list' && <ul>{d.map(([a, b, ok]) => <li class={ok ? 'is-ok' : 'is-x'}><i><svg viewBox="0 0 24 24"><path d={ok ? 'M6 12.500l4 4L18 8' : 'M12 6v8M12 18h.01'} /></svg></i><span>{a}</span><em>{b}</em></li>)}</ul>}
+    {art === 'chat' && <div class="wrk-c">{d.map((x) => <p>{x}</p>)}</div>}
+    {art === 'ad' && <div class="wrk-a"><p><Ico n="google" /><span>{d[0]}</span><Ico n="search" /></p><div><small><b>Gesponsert</b>{d[1]}</small><strong>{d[2]}</strong><span>{d[3]}</span></div></div>}
+    {art === 'brief' && <div class="wrk-b"><p>{d[0]}</p><div><i><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg></i><s>{wave.map((h) => <u style={`height:${h / 16}em`}></u>)}</s></div><span>{d[1]}</span></div>}
+    {art === 'video' && <div class="wrk-v">{d.map(([a, b], i) => <div class={i === 1 ? 'is-on' : undefined}><b>{a}</b><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg><span>{b}</span></div>)}</div>}
+  </div>
+</div>

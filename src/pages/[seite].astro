@@ -24,6 +24,7 @@ const voice = l.cs.map((s) => storyOf[s]?.quote).find(Boolean);
 const url = `https://mangostudio.ai/${l.s}`;
 const nums = l.pr.map(([n, p, w]) => [n, w, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
 const name = l.city ? `Webdesign und SEO in ${l.city}` : l.c;
+const [, first, rest] = l.a.match(/^(.+?[.?!])(?:\s+(?=[A-ZÄÖÜ])(.+))?$/s);
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name, serviceType: name, description: l.d, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: l.city ? { '@type': 'City', name: l.city } : ['DE', 'AT', 'CH'],
     ...(nums.length ? { hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Preise', itemListElement: nums.map(([n, w, v]) => ({ '@type': 'Offer', name: n, ...(w ? { description: w } : {}), priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url })) } } : {}) },
@@ -39,14 +40,14 @@ const schema = [
         <p class="crumb"><a href={l.p[1]}>{l.p[0]}</a> / {name}</p>
         <h1 id="h1">{l.h}</h1>
         <p class="ph-l">{l.l}</p>
-        <div class="ph-b"><a class="b b-ink b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#preise">Preise ansehen</a></div>
+        <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#preise">Preise ansehen</a></div>
       </div>
     </div>
     <Stage img={l.img} scenes={l.sc} steps={l.st} />
   </section>
 
   <section class="sx is-tight" aria-labelledby="h-an">
-    <div class="wx lnd-a"><h2 class="h2" id="h-an" set:html={l.q.replace(/KI-Telefonassistent/, '<span class="nw">KI-Telefonassistent</span>')} /><p>{l.a}</p></div>
+    <div class="wx lnd-a"><h2 class="h2" id="h-an" set:html={l.q.replace(/KI-Telefonassistent/, '<span class="nw">KI-Telefonassistent</span>')} /><div class="lnd-q"><p>{first}</p>{rest && <p>{rest}</p>}</div></div>
   </section>
 
   <section class="sx is-tight" aria-labelledby="h-in">

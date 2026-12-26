@@ -4,7 +4,7 @@ import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; impo
 import Ico from './Ico.astro'; import { icon } from '../data/ikone.js';
 const { v } = Astro.props; const [k, ...d] = v;
 // Where a step stands: a plan starts with its first step, finished work is done
-const plan = d.some((x) => /Nächstes|^Heute$|^Diesen Monat$/.test(x[0] + '\n' + x[1]) || x[0] === 'Heute' || /Nächstes/.test(x[1]));
+const plan = d.some((x) => /Nächstes|^Heute$|^Diesen Monat$/.test(x[0] + '\n' + x[1]) || x[0] === 'Heute' || x[0] === 'Zuerst' || /Nächstes/.test(x[1]));
 const when = (a, b, n) => !plan ? 'ok' : n === 0 ? 'on' : 'wa';
 const ok = 'M6.500 12.500l3.500 3.500 7.500-8';
 ---

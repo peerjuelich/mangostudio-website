@@ -15,7 +15,7 @@ const reuse = {
   'eigenes-crm-oder-abo': 'svc-crm',
   'software-verbinden': 'svc-software-verbinden',
   'lead-radar': 'svc-lead-radare-berlin',
-  'google-ads-oder-seo': 'svc-google-ads',
+  'google-ads-oder-seo': 'art-was-kostet-seo-im-monat',
   'was-kostet-eine-website': 'svc-websites',
   'was-kostet-seo-im-monat': 'svc-sichtbarkeit-google-ki',
   'was-kostet-geo-optimierung': 'foto-team',

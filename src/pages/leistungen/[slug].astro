@@ -64,7 +64,7 @@ const calc = { 'ki-rezeption': 'missed', 'ki-software': 'hours', crm: 'missed', 
 const ask = { 'lead-radare': 'Welche Signale verraten Ihren nächsten Kunden?', 'ki-rezeption': 'Möchten Sie die Rezeption im Gespräch ausprobieren?', 'ki-software': 'Haben Sie schon eine Idee im Kopf?', crm: 'Womit arbeitet Ihr Vertrieb heute?', 'backoffice-automatisierung': 'Welche Aufgabe nervt Ihr Team am meisten?', 'sichtbarkeit-google-ki': 'Möchten Sie wissen, warum ChatGPT andere nennt?', websites: 'Was soll Ihre neue Website für Sie tun?', 'google-ads': 'Lohnen sich Anzeigen für Ihr Angebot?', 'ki-beratung': 'Wo würden Sie mit KI anfangen?', 'ki-sicherheit': 'Hatten Sie schon einen verdächtigen Vorfall?' }[s.slug];
 // What opens each page: the thing itself, not a picture of it.
 const show = { 'google-ads': ['shop'], 'ki-rezeption': ['restaurant'], crm: ['gewerbe'], 'backoffice-automatisierung': ['angebot'] }[s.slug];
-const hero = { 'lead-radare': 'svc-lead-radare-berlin', websites: 'svc-websites', 'google-ads': 'foto-ladenstrasse', 'ki-rezeption': 'hero-empfang', 'ki-software': 'svc-unternehmenssoftware', crm: 'svc-crm', 'backoffice-automatisierung': 'svc-backoffice-automatisierung', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' }[s.slug];
+const hero = { 'lead-radare': 'svc-lead-radare-berlin', websites: 'svc-websites', 'google-ads': 'svc-google-ads', 'ki-rezeption': 'hero-empfang', 'ki-software': 'svc-unternehmenssoftware', crm: 'svc-crm', 'backoffice-automatisierung': 'svc-backoffice-automatisierung', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' }[s.slug];
 const sites = [
   { k: 'fischer-geserich', p: 'Wer in Pankow oder Falkensee nach einem Makler suchte, landete bei anderen. Heute hat jede Gegend ihre eigene Seite, und das Büro sieht jede Anfrage auf einem Bildschirm.', l: ['Neues Design und neue Texte', '30 Seiten für die eigenen Gebiete', 'Cockpit für das Büro'] },
   { k: 'juan-valdez-nz', p: 'Der alte Shop erklärte zu wenig, worin sich die Kaffees unterscheiden. Heute führt ein kurzer Test zur passenden Sorte.', l: ['Neuer Online-Shop auf Shopify', 'Kaffee-Abo mit zehn Prozent Nachlass', 'Ratgeber, die Google zeigt'] },
@@ -78,7 +78,7 @@ const top = {
   crm: ['Ein CRM, das morgens schon weiß, wen Sie anrufen', 'Firmen, die gerade neu gegründet haben oder bald eröffnen, und was sie jetzt brauchen.'],
   'backoffice-automatisierung': ['Aus der Notiz vom Termin wird ein fertiges Angebot'],
 }[s.slug];
-const beside = { 'lead-radare': 'bild-handwerk', 'sichtbarkeit-google-ki': 'bild-abend', websites: 'svc-vertrieb-und-marketing', 'google-ads': 'bild-shop', 'ki-rezeption': 'bild-praxis', 'ki-software': 'bild-spedition', crm: 'bild-versicherung', 'backoffice-automatisierung': 'bild-kanzlei', 'ki-beratung': 'bild-studio', 'ki-sicherheit': 'svc-ki-sicherheit' }[s.slug];
+const beside = { 'lead-radare': 'bild-handwerk', 'sichtbarkeit-google-ki': 'bild-abend', websites: 'svc-vertrieb-und-marketing', 'google-ads': 'bild-shop', 'ki-rezeption': 'bild-praxis', 'ki-software': 'bild-spedition', crm: 'bild-versicherung', 'backoffice-automatisierung': 'bild-kanzlei', 'ki-beratung': 'svc-ki-schulung', 'ki-sicherheit': 'svc-ki-sicherheit' }[s.slug];
 const demos = ({ 'lead-radare': ['radar', 'gewerbe', 'dach'], 'ki-rezeption': ['restaurant', 'fracht', 'praxis'], 'ki-software': ['kanzlei', 'karte', 'dach'], 'backoffice-automatisierung': ['angebot', 'praxis', 'studio'], websites: ['band', 'dach', 'makler'], 'google-ads': ['shop', 'radar', 'karte'], crm: ['gewerbe', 'studio', 'angebot'], 'ki-beratung': ['angebot', 'kanzlei', 'shop'] }[s.slug] || []).map((k) => demoPageBy[k]);
 const steps = x.steps || (s.steps ?? s.build.map(([t, d]) => [t, d]));
 const faq = [['Wie läuft ein Projekt ab?', steps.map(([t, d]) => `${t}: ${d}`).join(' ')], ...s.faq];
@@ -132,10 +132,10 @@ const schema = [
         {o.type === 'buch' && <Buch />}
         {o.type === 'wege' && <Wege rows={o.rows} />}
         {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
-        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t, u]) => <li><i class="ikt" aria-hidden="true"><Ico n={icon(k)} /></i><h3>{k}</h3><p>{t}</p>{u && <a class="bld-a" href={u}>Artikel lesen</a>}</li>)}</ul>}
+        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t, u]) => <li><Szene t={k} /><h3>{k}</h3><p>{t}</p>{u && <a class="bld-a" href={u}>Artikel lesen</a>}</li>)}</ul>}
         {o.type === 'hand' && <Handgriff />}
         {['sicher', 'fragen'].includes(o.type) && <Bilder k={o.type} />}
-        {o.type === 'table' && <div class="sv-t"><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{a}</td><td data-l={o.b}>{b}</td></tr>)}</tbody></table></div>}
+        {o.type === 'table' && <div class:list={['sv-t', s.slug === 'google-ads' && 'is-ads']}><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{s.slug === 'google-ads' ? <span><Ico n="search" />{a}</span> : a}</td><td data-l={o.b}>{s.slug === 'google-ads' ? <span><Ico n="google" />{b}</span> : b}</td></tr>)}</tbody></table></div>}
         {o.link && <p class="sv-u"><a class="b b-line" href={o.link[0]}>{o.link[1]}</a></p>}
       </div>
     </section>

@@ -20,7 +20,7 @@ const facts = [['Preis', up(p), p2 ? up(p2) : 'Steht vor dem Start fest', 'M20.5
   (function () {
     var z = document.querySelector('.ueb-z'); if (!z || z._on) return; z._on = 1;
     var ol = z.querySelector('ol'), li = ol.children, n = li.length - 1, was;
-    var step = function () { var r = ol.getBoundingClientRect(), h = innerHeight, tall = r.height > h * .6, a = h * .86, b = tall ? h * .55 - r.height : h * .34, p = Math.max(0, Math.min(1, (a - r.top) / (a - b)));
+    var step = function () { var r = ol.getBoundingClientRect(), h = innerHeight, tall = r.height > h * .6, a = h * .9, b = tall ? h * .66 - r.height : h * .52, p = Math.max(0, Math.min(1, (a - r.top) / (a - b)));
       if (scrollY + h > document.documentElement.scrollHeight - 4) p = 1; if (p === was) return; was = p; ol.style.setProperty('--p', p.toFixed(4)); for (var i = 0; i <= n; i++) li[i].classList.toggle('is-da', p * n >= i - .02); };
     z.classList.add('is-go'); addEventListener('scroll', step, { passive: true }); addEventListener('resize', step); step();
   })();

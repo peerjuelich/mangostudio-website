@@ -1,12 +1,52 @@
 ---
-// A small drawn scene for one problem: three things that belong to the sentence, arranged so that the trouble shows. v picks the arrangement.
+// A small, specific piece of interface for one sentence. Content: src/data/szenen.js. Styles: src/styles/szenen.css.
 import Ico from './Ico.astro';
-import { trio } from '../data/ikone.js';
-const { t, v = 0 } = Astro.props; const [a, b, c] = trio(t), k = v % 4;
+import { szenen } from '../data/szenen.js';
+const { t } = Astro.props; const z = szenen[t]; if (!z) throw new Error('szenen.js: no scene for "' + t + '"');
+const [k, a, b, c, d, e] = z; const X = 'M7 7l10 10M17 7L7 17', V = 'M6 12.500l4 4L18 8';
+const M = 'JFMAMJJASOND';
 ---
-<div class={`sze is-${k}`} aria-hidden="true">
-  {k === 0 && <><i class="s-b"><Ico n={b} /></i><i class="s-a"><Ico n={a} /></i><i class="s-c"><Ico n={c} /></i><s></s><s></s></>}
-  {k === 1 && <><u></u><u></u><i class="s-a"><Ico n={a} /></i><i class="s-b"><Ico n={b} /></i><em><Ico n="warn" /></em></>}
-  {k === 2 && <ul><li><i><Ico n={b} /></i><span></span></li><li class="is-q"><i><Ico n={a} /></i><span></span><em>?</em></li><li><i><Ico n={c} /></i><span></span></li></ul>}
-  {k === 3 && <><i class="s-a"><Ico n={a} /></i><s></s><em><svg class="ico" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" /></svg></em><s></s><i class="s-b"><Ico n={b} /></i></>}
+<div class={`szn z-${k}`} aria-hidden="true">
+  {k === 'mail' && <div class="zc"><p class="zh"><b>{a}</b>{c && <span>{c}</span>}</p><ul class="zl">{b.map(([i, h, s, w, x]) => <li class={x === 1 ? 'is-x' : x === 2 ? 'is-ok' : undefined}><i><Ico n={i} /></i><p><b>{h}</b><span>{s}</span></p>{w && <time>{w}</time>}{x && <u><svg viewBox="0 0 24 24"><path d={x === 1 ? X : V} /></svg></u>}</li>)}</ul></div>}
+  {k === 'dir' && <div class="zc"><p class="zh"><b>{a}</b></p><ul class="zl">{b.map(([i, h, s, o]) => <li class={o ? 'is-ok' : c ? 'is-n' : 'is-x'}><i><Ico n={i} /></i><p><b>{h}</b></p><em>{s}</em></li>)}</ul></div>}
+  {k === 'tbl' && <div class="zc zt" style={`--n:${a.filter((x, i) => x || i < 2).length}`}><p class="is-h">{a.map((x) => <span>{x}</span>)}</p>{b.map((r, i) => <p class={e === i ? 'is-me' : undefined}>{r.map((x, j) => <span class={c.includes(j) ? 'is-r' : undefined}>{x}</span>)}</p>)}</div>}
+  {k === 'calls' && <div class="zc"><p class="zh"><b>{b || 'Verpasste Anrufe'}</b><span class="zn">{a.length}</span></p><ul class="zl">{a.map(([h, w]) => <li class="is-x"><i class="is-tel"><Ico n="tel" /></i><p><b>{h}</b><span>Verpasst</span></p><time>{w}</time></li>)}</ul></div>}
+  {k === 'wa' && <div class="zw">{a.map(([w, x, h]) => <p class={w === 'a' ? 'is-a' : w === '3' ? 'is-3' : w === 'p' ? 'is-p' : w === 'v' ? 'is-v' : undefined}>{w === '3' ? x.map((f) => <img src={`/m/${f}.webp`} alt="" loading="lazy" />) : w === 'p' ? <img src={`/m/${x}.webp`} alt="" loading="lazy" /> : w === 'v' ? <><i><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg></i><s>{[5, 9, 14, 8, 12, 16, 10, 6, 13, 9, 15, 7, 11, 5, 8].map((v) => <u style={`height:${v}px`}></u>)}</s><b>{x}</b></> : x}{h && <time>{h}</time>}</p>)}{b && <span class="zw-n">{a.length} ungelesen</span>}</div>}
+  {k === 'zettel' && <><div class="zz">{a.map((x) => <p>{x}</p>)}</div><b class="zz-q">{b}</b></>}
+  {k === 'doc' && <div class="zc zd"><p class="zh"><i><Ico n="doc" /></i><b>{a}</b></p>{b.map(([x, m]) => <p class={m ? 'is-m' : undefined}>{x}{!m && x.endsWith('?') && <s></s>}</p>)}{c && <p class="zd-f">{c}</p>}</div>}
+  {k === 'bot' && <div class="zc zb"><p class="zh"><i><Ico n="spark" /></i><b>{a}</b></p><p class="is-q">{b}</p><p class="is-r">{c}<s></s><s></s></p></div>}
+  {k === 'check' && <div class="zc"><p class="zh"><b>{a}</b></p><ul class="zk">{b.map(([x, o]) => <li class={o ? 'is-ok' : 'is-x'}><u><svg viewBox="0 0 24 24"><path d={o ? V : X} /></svg></u>{x}<em>{o ? '' : 'fehlt'}</em></li>)}</ul></div>}
+  {k === 'copy' && <div class="zy"><div class="zy-a"><b>{a}</b>{b.map((x) => x ? <p>{x}</p> : <s></s>)}</div><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg><div class="zy-b"><b>{c}</b>{d ? <p>{d}</p> : b.map((x, i) => <p class={i === 1 ? 'is-c' : undefined}>{i < 1 ? x : i === 1 ? x.slice(0, 4) : ''}</p>)}</div></div>}
+  {k === 'fee' && <div class="zc zf"><p class="zh"><b>{a}</b></p>{b.map(([x, p, m]) => <p class={m ? 'is-m' : undefined}><span>{x}</span><b>{p}</b></p>)}<p class="is-s"><span>{c[0]}</span><b>{c[1]}</b></p>{d && <em class="zf-z">{d}</em>}</div>}
+  {k === 'uhr' && <><img class="z-bg" src={`/m/${c}.webp`} alt="" loading="lazy" /><div class="zu"><b>{a}</b><p><i><Ico n="alarm" /></i><span>{b}</span></p></div></>}
+  {k === 'zeit' && <div class="zc zi"><p class="zh"><b>{a}</b></p><ol>{b.map(([x, y]) => <li><u></u><b>{x}</b><span>{y}</span></li>)}</ol><p class="zi-f">{c}</p></div>}
+  {k === 'karte' && <div class="zc zp"><img src={`/m/${a}.webp`} alt="" loading="lazy" /><div><b>{b}</b><em>{c}</em>{d.map((x) => <span>{x}</span>)}</div></div>}
+  {k === 'map' && <><svg class="z-bg" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><rect width="400" height="220" class="m0" /><path class="m1" d="M250 0h150v86l-96 26z" /><path class="m2" d="M0 176c80-26 150 18 236-4s110-20 170-8v60H0z" /><path class="m3" d="M-10 92c110-22 210 14 420-22M96-10c8 80-14 150-6 240M250-10c-10 80 10 160-14 240M-10 30c90 12 200-6 420 6" /></svg><p class="zm-q"><Ico n="search" />{a}</p>{b.map((x, i) => <div class={`zm-p is-${i}${d && i === 1 ? ' is-off' : ''}`}><svg viewBox="0 0 24 30"><path d="M12 30C9 22 1 19 1 11.500a11 11 0 0 1 22 0C23 19 15 22 12 30z" /><circle cx="12" cy="11.500" r="4.200" /></svg><p><b>{x}</b>{(d ? i === 0 : i === 1) && <em>{c}</em>}</p></div>)}</>}
+  {k === 'alt' && <div class="za"><p class="win-b"><i></i><i></i><i></i></p><div><b>{a}</b>{b ? <span class="za-s">{b} <svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg></span> : <p>Start | Über uns | Gästebuch | Links</p>}<p class="za-f">{b && <u></u>}{c}</p></div></div>}
+  {k === 'gpt' && <div class="zg"><p class="is-q">{a}</p><div class="zg-a"><i><Ico n="chatgpt" /></i><ol>{b.map((x) => <li>{x || <s></s>}</li>)}</ol><p class="zg-x">{c}</p></div></div>}
+  {k === 'serp' && <div class="zc zs"><p class="zs-q"><Ico n="google" /><span>{a}</span><Ico n="search" /></p>{b.map(([h, s, m]) => m === 2 ? <p class="zs-0">{h}</p> : <p class={m ? 'is-me' : undefined}>{h ? <b>{h}</b> : <s></s>}{h ? <span>{/^\d,\d$/.test(s) ? <><svg viewBox="0 0 20 20"><path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" /></svg>{s}</> : s}</span> : <s class="is-k"></s>}</p>)}</div>}
+  {k === 'bars' && <div class="zc zr"><p class="zh"><b>{a}</b>{c && <span>{c}</span>}</p>{b.map(([x, p, l], i) => <div class={i ? 'is-l' : undefined}><p><span>{x}</span><b>{l || p + ' %'}</b></p><s><u style={`width:${p}%`}></u></s></div>)}</div>}
+  {k === 'web' && <div class="zc zq"><p class="win-b"><i></i><i></i><i></i><span>{a}</span></p><div style={e && `background-image:linear-gradient(90deg,rgba(16,12,9,.86),rgba(16,12,9,.35)),url(/m/${e}.webp)`} class={e ? 'has-p' : undefined}><b>{b}</b><p>{e ? c : <mark>{c}</mark>}</p>{d && <u>{d}</u>}</div></div>}
+  {k === 'rev' && <div class="zc zv"><p class="zv-h"><i>{a[0]}</i><b>{a}</b><Ico n="google" /></p><svg viewBox="0 0 110 20">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><p>{b}</p><p class="zv-a"><b>Ihre Antwort</b>{c}</p></div>}
+  {k === 'code' && <div class="zc zo">{a.map(([x, y]) => <p><span>{x}</span><b>{y}</b></p>)}<em><svg viewBox="0 0 24 24"><path d={V} /></svg>Für Google und ChatGPT lesbar</em></div>}
+  {k === 'form' && <div class="zc ze"><p class="zh"><b>{a}</b></p>{b.map((x) => <p class:list={['ze-i', x[0] === '!' && 'is-x', !x.startsWith('!') && x.includes(':') && 'is-v']}><span>{x.replace('!', '')}</span>{x[0] === '!' && <em>leer</em>}</p>)}<p class:list={['ze-f', d && 'is-e']}>{d && <Ico n="warn" />}{c}</p></div>}
+  {k === 'weg' && <div class="zc zx">{a.map(([x, y], i) => <p><span class={b ? 'is-s' : undefined}>{b && <i>{i + 1}</i>}{x}</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg><b>{y}</b></p>)}{b && <em class="zx-r"><Ico n="repeat" />Und jeden Monat von vorn</em>}</div>}
+  {k === 'handy' && <><img class="z-bg is-d" src={`/m/${c}.webp`} alt="" loading="lazy" /><div class="zu"><b>{a}</b><p><i><Ico n="bolt" /></i><span>{b}</span></p></div></>}
+  {k === 'tage' && <div class="zc zj"><p class="zh"><b>{a}</b><span>{c}</span></p><div>{b.map(([x, v], i) => <p class={i >= d ? 'is-0' : undefined}><b>{v}</b><u style={`height:${Math.max(3, v * 5.4)}px`}></u><span>{x}</span></p>)}</div></div>}
+  {k === 'jahr' && <div class="zc zj"><p class="zh"><b>{a}</b></p><div class="is-12">{b.map((v, i) => <p class={v < 3 ? 'is-0' : undefined}><u style={`height:${Math.max(3, v * 9)}px`}></u><span>{M[i]}</span></p>)}</div></div>}
+  {k === 'list' && <div class="zc"><ul class="zl zl-p">{a.map(([f, h, s, w, x]) => <li class={x === 1 ? 'is-me' : undefined}><img src={`/m/${f}.webp`} alt="" loading="lazy" /><p><b>{h}</b><span>{s}</span></p>{w && <em>{w}</em>}</li>)}</ul></div>}
+  {k === 'gitter' && <div class="zc zq"><p class="win-b"><i></i><i></i><i></i><span>{a}</span></p><div class="zq-g">{b.map((f) => <img src={`/m/${f}.webp`} alt="" loading="lazy" />)}</div><div class="zq-0"><b>{c}</b><p>{d}</p></div></div>}
+  {k === 'stufen' && <div class="zs2">{a.map(([x, n], i) => <p style={`--w:${100 - i * 26}%`}><span>{x}</span><b>{n}</b></p>)}</div>}
+  {k === 'block' && <div class="zc zn2"><p class="zh"><b>{a}</b></p><div>{b.map(([x, p, m]) => <p class={m ? 'is-m' : undefined} style={`flex:${p}`}><b>{p} %</b><span>{x}</span></p>)}</div></div>}
+  {k === 'klone' && <div class="zkl">{[0, 1, 2, 3, 4].map(() => <div><p class="win-b"><i></i><i></i><i></i></p><b>{a}</b><s></s><u></u></div>)}</div>}
+  {k === 'orte' && <div class={`zor is-${a.length}`}>{a.map(([i, x, y]) => <div><i><Ico n={i} /></i><b>{x}</b>{y && <span>{y}</span>}</div>)}</div>}
+  {k === 'waren' && <><div class="zwa">{a.map((f) => <div><img src={`/m/${f}.webp`} alt="" loading="lazy" /><b>{b}</b></div>)}</div><b class="zz-q">{c}</b></>}
+  {k === 'balken' && <div class="zc zba"><p class="zh"><i><Ico n="book" /></i><b>{a}</b></p><b class="zba-n">{c}</b><s>{Array.from({ length: 15 }, () => <u></u>)}</s><span>{b}</span></div>}
+  {k === 'kasse' && <div class="zc zka"><i><Ico n="card" /></i><b>{a}</b><span>{b}</span></div>}
+  {k === 'platz' && <div class="zc zpl"><p class="zh"><i><Ico n="chatgpt" /></i><b>{a}</b></p><ol>{Array.from({ length: b }, (_, i) => <li class={i === b - 1 ? 'is-me' : undefined}><i>{i + 1}</i>{i === b - 1 ? <b>{c}</b> : <s style={`width:${[62, 48, 70, 54, 44][i]}%`}></s>}</li>)}</ol></div>}
+  {k === 'paar' && <div class="zpa">{[a, b].map(([i, x, y], n) => <>{n > 0 && <em><svg viewBox="0 0 24 24"><path d={X} /></svg></em>}<div><i><Ico n={i} /></i><b>{x}</b><span>{y}</span></div></>)}</div>}
+  {k === 'brief' && <><div class="zbr"><p>{a}</p><s></s><s></s><s></s></div><b class="zz-q is-t">{b}</b></>}
+  {k === 'videos' && <div class="zvi">{a.map((f, i) => <div><img src={`/m/${f}.webp`} alt="" loading="lazy" />{c && <b>{c[i]}</b>}<span>{!c && <svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg>}{b}</span></div>)}</div>}
+  {k === 'buch' && <div class="zbu"><div><b>{a}</b><s></s><s></s><s></s><s></s></div><div><s></s><s></s><s></s><s></s><s></s></div><em>{b}</em></div>}
+  {k === 'stapel' && <div class="zst"><div></div><div></div><div class="zc"><p><i><Ico n={c ? 'mega' : 'bell'} /></i><b>{a}</b><time>jetzt</time></p><p class="is-2"><i><Ico n={c ? 'paper' : 'quote'} /></i><b>{b}</b><time>vor 2 Std.</time></p></div></div>}
 </div>

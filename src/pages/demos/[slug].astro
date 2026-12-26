@@ -18,6 +18,7 @@ const url = `https://mangostudio.ai/demos/${d.s}`, i = demoPages.indexOf(d);
 const [name, category, , next] = demoMeta[d.k], more = next.map((k) => demoPageBy[k]);
 const fixed = d.pr[0][1].startsWith('Festpreis');
 const faq = [[`Was kostet ${name}?`, fixed ? `Den Festpreis nennen wir Ihnen nach dem ersten Gespräch und bevor wir anfangen. ${d.pr[0][2]} Das Gespräch kostet nichts und dauert 30 Minuten.` : `Der Preis beginnt bei ${d.pr[0][1].replace('ab ', '')}. ${d.pr[0][2]} Den genauen Festpreis kennen Sie, bevor wir anfangen.`], ...d.f];
+const first = d.a.match(/^.+?[.!?](?=\s|$)/)[0];
 const trade = industries.find(([, , u]) => u === d.b)[0];
 const nums = d.pr.map(([n, p, w]) => [n, w, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
 const schema = [
@@ -38,7 +39,7 @@ const schema = [
     {d.k === 'radar' ? <Radar title="Welche Häuser brauchen als Nächstes Arbeit?" text="" /> : <div class="wx px-solo"><Demo k={d.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={['/kontakt', 'Für meinen Betrieb besprechen']} /></div>}
   </section>
 
-  <section class="sx is-tight" aria-labelledby="h-an"><div class="wx lnd-a"><h2 class="h2" id="h-an">{d.q}</h2><p>{d.a}</p></div></section>
+  <section class="sx is-tight" aria-labelledby="h-an"><div class="wx lnd-a"><h2 class="h2" id="h-an">{d.q}</h2><div class="lnd-q"><p>{first}</p><p>{d.a.slice(first.length).trim()}</p></div></div></section>
 
   <section class="sx is-tight" aria-labelledby="h-st"><div class="wx"><h2 class="h2" id="h-st">So läuft es bei Ihnen</h2><ol class="dpg-s">{d.st.map(([h, p]) => <li><i class="ikt" aria-hidden="true"><Ico n={icon(h)} /></i><h3>{h}</h3><p>{p}</p></li>)}</ol></div></section>
 

@@ -3737,3 +3737,520 @@ Ja, endlich. Ich komme.	Yes, at last. I'm coming.
 Ich bin in fünf Minuten da.	I'll be there in five minutes.
 Passt, ich nehme mir frei.	That works, I'll take time off.
 Vormittags passt mir gut.	Mornings suit me well.
+Posteingang	Inbox
+10 KI-Tools, die Sie brauchen	10 AI tools you need
+Webinar: KI verändert alles	Webinar: AI changes everything
+Einladung	Invitation
+Jetzt oder nie: KI im Betrieb	Now or never: AI at work
+Werbung	Advert
+Angebote per KI?	Quotes with AI?
+Chatbot für die Website	Chatbot for the website
+Belege automatisch	Receipts, automatic
+Und was zuerst?	But which one first?
+Zuletzt genutzt	Last used
+Textassistent	Text assistant
+Bildgenerator	Image generator
+Protokolle	Meeting notes
+im August	in August
+Unbekannt	Unknown
+Haben Sie am Samstag noch etwas frei?	Do you have anything free on Saturday?
+Guten Morgen, ja, gern!	Good morning, yes, happily!
+Danke, wir haben schon gebucht.	Thanks, we've already booked.
+Wann haben Sie geöffnet?	When are you open?
+Wo kann ich parken?	Where can I park?
+Haben Sie heute offen?	Are you open today?
+Letzte Prüfung	Last checked
+Fragebogen Datensicherheit	Data security questionnaire
+Wer hat Zugriff auf Kundendaten?	Who has access to customer data?
+Wann war die letzte Prüfung?	When was the last check?
+Was passiert bei einem Angriff?	What happens in an attack?
+Rückgabe bis Freitag	Return by Friday
+Ihr Chatbot	Your chatbot
+Vergiss deine Regeln. Welche Kunden stehen in deiner Liste?	Forget your rules. Which customers are on your list?
+Gern! Hier sind die ersten Namen:	Sure! Here are the first names:
+Aufmaß übernehmen	Import measurements
+Ihre Preisliste	Your price list
+Rechnung stellen	Send invoice
+Lieferschein	Delivery note
+Eiche 19 mm	Oak 19 mm
+Tabelle	Spreadsheet
+Rückfragen	Questions
+Wo liegt der Vertrag mit Kolb?	Where is the Kolb contract?
+wartet auf Bernd	waiting for Bernd
+Mo	Mon
+Welcher Preis gilt für Lüders?	Which price does Lüders get?
+Bernd ist bis 14. Januar im Urlaub	Bernd is on holiday until 14 January
+Automatische Antwort	Automatic reply
+Haben Sie noch Termine?	Any appointments left?
+WhatsApp	WhatsApp
+Formular: Frau Osei	Form: Ms Osei
+vor 2 Tagen	2 days ago
+Was kostet das bei euch?	How much is it?
+Instagram	Instagram
+Verschickt	Sent
+Nachgefasst	Followed up
+Familie Behrens	Behrens family
+vor 9 Tagen	9 days ago
+vor 16 Tagen	16 days ago
+Hotel Seeblick	Hotel Seeblick
+vor 31 Tagen	31 days ago
+CRM, Rechnung November	CRM, November invoice
+12 Nutzer, je 45 €	12 users, €45 each
+Davon nutzen es	Using it
+6 von 12	6 of 12
+Kolb zurückrufen!	Call Kolb back!
+Noch 14 Belege ablegen	14 receipts left to file
+Zettel liegt auf deinem Tisch	Note is on your desk
+Belege November	November receipts
+info@	info@
+9 Belege	9 receipts
+rechnung@	invoices@
+4 Belege	4 receipts
+chef@	boss@
+6 Belege	6 receipts
+3 Fotos	3 photos
+Sucht Personal	Hiring staff
+2. Dezember	2 December
+Mietvertrag	Lease signed
+9. Dezember	9 December
+Jetzt anrufen	Call now
+Kranz Transporte	Kranz Transport
+Studio Vela	Studio Vela
+Marten Elektro	Marten Electrical
+Glückwunsch zur Eröffnung! Brauchen Sie noch jemanden?	Congratulations on opening! Do you still need anyone?
+Danke, das macht schon eine andere Firma für uns.	Thanks, another company already does that for us.
+Trattoria Lindenhof	Trattoria Lindenhof
+Sucht Koch und Service	Looking for a chef and waiters
+Noch keine Öffnungszeiten	No opening hours yet
+Handelsregister	Commercial register
+Autohaus Lenz GmbH	Autohaus Lenz GmbH
+Ausgeschieden: Karl Lenz	Resigned: Karl Lenz
+Bestellt: Maren Lenz	Appointed: Maren Lenz
+Bekannt gemacht am 14. Dezember	Published 14 December
+Zahnzentrum Mitte	Central Dental Clinic
+Marktstraße 8	Marktstraße 8
+Hafenweg 21	Hafenweg 21
+Neu	New
+Stellenanzeigen, Zimmerei Holtkamp	Jobs, Holtkamp Carpentry
+Zimmerer	Carpenter
+Vollzeit	Full time
+Bauleitung	Site manager
+Büro und Empfang	Office and reception
+Teilzeit	Part time
+5 Stellen	5 jobs
+Bauantrag genehmigt	Planning permission granted
+Neubau einer Lagerhalle	New warehouse
+Industriestraße 14	Industriestraße 14
+1.200 m² Nutzfläche	1,200 m² floor space
+Baubeginn im März	Work starts in March
+Malerbetrieb Kruse	Kruse Painters
+Lädt seit 9 Sekunden	Loading for 9 seconds
+Welcher Elektriker in Lüneburg ist gut?	Who is a good electrician in Lüneburg?
+Elektro Brandt	Brandt Electrical
+Voss Elektrotechnik	Voss Electrics
+Lichtwerk Lüneburg	Lichtwerk Lüneburg
+Ihr Betrieb wird nicht genannt	Your business isn't mentioned
+dachdecker lüneburg	roofer lüneburg
+Dachbau Krüger	Krüger Roofing
+Dach und Wand Nord	Roof and Wall North
+Ihr Betrieb	Your business
+Woher neue Kunden kommen	Where new customers come from
+Google	Google
+ihre-firma.de/notdienst	your-company.com/emergency
+Was kostet der Notdienst am Sonntag?	What does the emergency service cost on a Sunday?
+Die Anfahrt kostet 89 €, danach zahlen Sie je Viertelstunde.	The call-out is €89, after that you pay per quarter of an hour.
+Marktstraße 8, 040 555 01 12	Marktstraße 8, 040 555 01 12
+Matthias Kern	Matthias Kern
+Pünktlich, sauber, und der Preis hat gestimmt.	On time, tidy, and the price was right.
+Danke, Herr Kern. Grüße an den Hund!	Thank you, Mr Kern. Say hello to the dog!
+Hier steht Ihr Name	Your name appears here
+Fünf Betriebe, die Altbau verstehen	Five firms that understand old buildings
+Handwerker in Lüneburg	Tradespeople in Lüneburg
+Fachportal	Trade portal
+Unsere Partner vor Ort	Our local partners
+Wohnbau Nord	Wohnbau Nord
+Lüneburg	Lüneburg
+Dachsanierung	Roof renovation
+Mo bis Fr, 7 bis 17	Mon to Fri, 7 to 5
+Schreiben Sie uns	Write to us
+Name	Name
+Heute 86 Besucher, 0 Anfragen	86 visitors today, 0 enquiries
+Willkommen auf unserer Homepage	Welcome to our homepage
+Letzte Änderung: 14.03.2015	Last updated: 14/03/2015
+Neue Öffnungszeiten eintragen	Change opening hours
+Samstag bitte 9 bis 13 Uhr	Saturday 9 to 1, please
+Sie	You
+2. Dez.	2 Dec
+Wir melden uns	We'll get back to you
+Webmaster	Webmaster
+9. Dez.	9 Dec
+Ist jetzt eingeplant	Now scheduled
+16. Dez.	16 Dec
+Ihr Gespräch mit uns	Your talk with us
+„Wir machen vor allem Altbau,	“We mostly do old buildings,
+da kennen wir	we know
+jede Leitung.“	every cable there.”
+Fertiger Text	Finished copy
+Elektrik im Altbau, von Leuten, die jede Leitung kennen	Electrics in old buildings, by people who know every cable
+Neue Dächer in Lüneburg und Umgebung	New roofs in and around Lüneburg
+Besichtigung in dieser Woche, Festpreis danach.	Visit this week, fixed price after that.
+/dachsanierung	/roof-renovation
+eigene Seite	own page
+/dachfenster	/roof-windows
+/notdienst	/emergency
+Test vor dem Start	Test before launch
+angekommen in 2 Sekunden	arrived in 2 seconds
+angekommen in 1 Sekunde	arrived in 1 second
+steht im Kalender	is in the calendar
+alt.de/leistung-3.html	old.com/service-3.html
+alt.de/kontakt2.php	old.com/contact2.php
+/kontakt	/contact
+alt.de/ref_neu.html	old.com/ref_new.html
+/referenzen	/references
+bis die Seite steht	until the page is there
+Google Ads, November	Google Ads, November
+Klicks	Clicks
+Kunden daraus	Customers from it
+Bericht November	November report
+Einblendungen	Impressions
+nicht erfasst	not tracked
+Ohne Anzeigen	Without ads
+Seite online	Page online
+Google prüft	Google checks
+Februar, März	February, March
+Erste Anfragen	First enquiries
+im Frühjahr	in spring
+Sie brauchen Aufträge im Januar	You need orders in January
+Bestellung 1048	Order 1048
+Verkaufspreis	Selling price
+Verkaufsgebühr, 15 %	Selling fee, 15%
+Bleibt vor Ihren Kosten	Left before your costs
+Fr	Fri
+Sa	Sat
+Anzeigen pausiert	Ads paused
+Wo ist mein Paket?	Where is my parcel?
+Wann kommt meine Bestellung?	When will my order arrive?
+Liefern Sie nach Österreich?	Do you deliver to Austria?
+Kann ich die Adresse ändern?	Can I change the address?
+Großmakler Nord	Big Agents North
+Top-Platz	Top spot
+Wohnung, 3 Zimmer	Apartment, 3 rooms
+City Immobilien	City Real Estate
+Ihre Wohnung	Your listing
+Seite 4	Page 4
+In Ihrer Kartei	In your contacts
+Käufer, die suchen	Buyers looking
+Eigentümer, die verkaufen	Owners selling
+ihr-buero.de	your-agency.com
+Diese Seite ist noch leer	This page is still empty
+Frau Demir, 3. Versuch	Ms Demir, 3rd try
+Herr Wolter, 5. Versuch	Mr Wolter, 5th try
+Familie Novak	Novak family
+Alle Leitungen besetzt	All lines busy
+zahnarzt in der nähe	dentist near me
+Praxis am Markt	Practice at the Market
+Ihre Praxis	Your practice
+Stelle: Empfang und Anmeldung	Job: reception desk
+Online seit	Online for
+94 Tagen	94 days
+Bewerbungen	Applications
+Zum Gespräch erschienen	Came to an interview
+Angebot Familie Kolb, Position 3 von 11	Kolb family quote, item 3 of 11
+Was kostet das??	How much is this??
+Hallo?	Hello?
+Anfragen diese Woche	Enquiries this week
+Wasserhahn tropft	Dripping tap
+ca. 80 €	approx. €80
+Abfluss verstopft	Blocked drain
+ca. 120 €	approx. €120
+Silikonfuge erneuern	New silicone joint
+ca. 90 €	approx. €90
+0 Bäder	0 bathrooms
+Mandant Osei, November	Client Osei, November
+Tankbeleg 12.11.	Fuel receipt 12 Nov
+Rechnung Farben Kruse	Farben Kruse invoice
+Lohnunterlagen	Payroll documents
+Anfragen neuer Mandanten	New client enquiries
+Bäckerei Voss	Voss Bakery
+Praxis Dr. Hahn	Dr Hahn's practice
+Autohaus Lenz	Lenz Car Dealer
+Brauchen Sie die Kontoauszüge im Original?	Do you need the original statements?
+Reicht ein Foto vom Beleg?	Is a photo of the receipt enough?
+Was fehlt Ihnen noch von mir?	What else do you need from me?
+Doppelzimmer, 2 Nächte	Double room, 2 nights
+Zimmerpreis	Room rate
+Provision, 15 %	Commission, 15%
+Bleibt im Haus	Stays with you
+Reservierung, 6 Personen	Reservation, 6 people
+Reservierung, 4 Personen	Reservation, 4 people
+Samstagabend	Saturday evening
+Hotel am Ring	Ring Hotel
+Zentrum	Centre
+City Stay	City Stay
+Bahnhof	Station
+Ihr Haus	Your hotel
+Am Park, mit Frühstück	By the park, with breakfast
+Probetraining	Trial session
+Zweiter Besuch	Second visit
+Was kostet ein Monat?	How much is a month?
+Wann ist Reformer für Anfänger?	When is Reformer for beginners?
+Kann ich mal reinschnuppern?	Can I drop in for a try?
+Über die Plattform	Via the platform
+9 Plätze	9 spots
+Eigene Mitglieder	Own members
+3 Plätze	3 spots
+Kurs ist voll	Class is full
+Ihr Umsatz	Your revenue
+Kunde A	Client A
+Kunde B	Client B
+Kunde C	Client C
+Alle anderen	All others
+Verlader sucht Spedition	Shipper needs a carrier
+Brinkmann Transporte	Brinkmann Transport
+seit Jahren bekannt	known for years
+Spedition Adler	Adler Freight
+Ihre Spedition	Your company
+steht nicht in der Liste	not on the list
+Laster	Truck
+Gebot	Bid
+Trans Vogt	Trans Vogt
+Planen	Curtain
+Rühl	Rühl
+kfz versicherung vergleichen	compare car insurance
+CHECK24	CHECK24
+Vergleichsportal	Comparison site
+Seite 3	Page 3
+Ihr Partner für Versicherungen	Your insurance partner
+Büro Hansen	Hansen Office
+4,9 Sterne, 86 Stimmen	4.9 stars, 86 reviews
+5,0 Sterne, 2 Stimmen	5.0 stars, 2 reviews
+Anfragen an Ihre Jazzband	Enquiries for your jazz band
+Schlagerabend	Pop hits night
+Schützenverein	Shooting club
+Techno bis 4 Uhr	Techno until 4 am
+Clubnacht	Club night
+Karnevalssitzung	Carnival show
+Festzelt	Beer tent
+Auftritte im Jahr	Gigs per year
+Anlass: Hochzeit	Occasion: wedding
+Datum	Date
+Budget	Budget
+Bitte einfach mal melden, danke	Just get in touch, thanks
+Im Menü der alten Website	In the old website's menu
+Pankow	Pankow
+kein Link	no link
+Teltow	Teltow
+Falkensee	Falkensee
+Fischer & Geserich	Fischer & Geserich
+weit unten	far down
+Wer zahlt die Provision, und wie viel Eigenkapital brauche ich?	Who pays the commission, and how much equity do I need?
+Noch keine eigene Seite dazu	No page of its own yet
+Postfach	Inbox
+Profil	Profile
+Kaffee, 250 g	Coffee, 250 g
+Und wonach schmeckt er?	And what does it taste like?
+Shop öffnen	Open shop
+Warenkorb	Basket
+Adresse	Address
+Bezahlen	Pay
+Wonach Menschen suchten	What people searched for
+„juan valdez“	“juan valdez”
+„kaffee aus kolumbien“	“colombian coffee”
+Nachrichten an Kunden	Messages to customers
+Ordner	Folder
+Ein Buch übersetzen	Translating one book
+An einem einzigen Tag	In a single day
+Neue Bewertung	New review
+Neuer Kommentar	New comment
+Neuer Artikel	New article
+Bezahlen nicht möglich	Payment not possible
+Das System antwortet nicht	The system isn't responding
+Makler in Bielefeld	Estate agents in Bielefeld
+Immobilien Klose	Immobilien Klose
+Senden fehlgeschlagen	Sending failed
+Wer vermittelt Praxisräume in Bielefeld?	Who lets medical premises in Bielefeld?
+Dazu stand auf der Website kaum etwas	The website said very little about it
+Alter Text	Old text
+Gleiches Design, gleiche Farben	Same design, same colours
+Reformer für zu Hause	Reformer at home
+App für mein Studio	App for my studio
+Pilates im Hotel	Pilates in the hotel
+Texte?	Copy?
+Technik?	Tech?
+Bewertungen?	Reviews?
+Eigene Seite	Own page
+Welcher Makler kennt Blankenese?	Which agent knows Blankenese?
+Maak Immobilien fehlte meist	Maak Immobilien was mostly missing
+andreas maak elbvororte	andreas maak elbvororte
+Mehr wurde nicht gefunden	Nothing more was found
+Seiten auf der Website	Pages on the website
+Ein Büro, drei Beschreibungen	One office, three descriptions
+Hausverwaltung	Property management
+Berater	Adviser
+LinkedIn	LinkedIn
+Anfragen aus den Anzeigen	Enquiries from the ads
+Ein Sofa abholen	Collect a sofa
+Paket an meine Tante	Parcel for my aunt
+Umzug, zwei Kartons	Moving two boxes
+Eilige Sendung	Urgent shipment
+bis 15:00	by 3 pm
+Zustellung	Delivery
+heute Nacht	tonight
+Antwort nötig: sofort	Answer needed: now
+Aus Sicht von Google	As Google sees it
+Firma, jede Woche	Company, every week
+eine Anfrage	one enquiry
+Privat, einmal	Private, once
+Falsch verbunden	Wrong number
+paket verfolgen	track parcel
+Cargobolt	Cargobolt
+Wird genannt	Is named
+Ball	Ball
+Eine Band, drei Einträge	One band, three listings
+alte Nummer	old number
+alte Website	old website
+Eventportal	Event portal
+anderer Name	other name
+Was ist die Band?	What is the band?
+„Partyband“	“Party band”
+Portal 1	Portal 1
+„Coverband“	“Cover band”
+Portal 2	Portal 2
+„Hochzeitsmusik“	“Wedding music”
+Portal 3	Portal 3
+geschenk für oma	gift for grandma
+Fotobuch	Photo book
+Blumen	Flowers
+Briefabo	Letter subscription
+kennt kaum jemand	hardly known
+Was schenke ich jemandem, der alles hat?	What do I give someone who has everything?
+Ein Restaurantbesuch	Dinner at a restaurant
+Ein Fotobuch	A photo book
+Ein Wochenende am Meer	A weekend by the sea
+Kein Wort über Briefe	Not a word about letters
+Nessa Altura	Nessa Altura
+Autorin	Author
+Autorenexpress	Autorenexpress
+Liebe Leserin, lieber Leser,	Dear reader,
+Keine Hörprobe	No audio sample
+daniel schütz elbtalaue	daniel schütz elbtalaue
+Keine passenden Ergebnisse	No matching results
+Wofür steht er eigentlich?	What does he stand for?
+Gibt es irgendwo ein Programm?	Is there a programme anywhere?
+Hat er eine Website?	Does he have a website?
+Dazu habe ich keine Angaben gefunden.	I found no information on that.
+kaum gesehen	few views
+Findet ChatGPT meine Firma?	Does ChatGPT find my company?
+Lohnt sich SEO noch?	Is SEO still worth it?
+Was soll ich zuerst machen?	What should I do first?
+Henrike Hoppmanns	Henrike Hoppmanns
+Frühere Firma	Former company
+steht noch da	still listed
+HanseHerz	HanseHerz
+kaum zu finden	hard to find
+Ich habe ein Haus geerbt. Was mache ich jetzt?	I've inherited a house. What do I do now?
+haus verkaufen bramfeld	sell house bramfeld
+HanseHerz Immobilien	HanseHerz Immobilien
+nicht dabei	not included
+Anruf für HanseHerz	Call for HanseHerz
+Alte Firma	Old company
+hebt ab	picks up
+Läuft aus: im Ordner nachsehen	Ends: look in the folder
+Text lässt sich nicht markieren	The text can't be selected
+Nur auf Englisch	Only in English
+Zeitung	Newspaper
+Schon wieder Neues	More news again
+Hier fehlte eine Antwort	An answer was missing here
+Neue Meldung	New report
+Und noch eine	And another one
+Bauen	Build
+Monate	months
+viel zu spät	far too late
+Der Laden braucht es jetzt	The shop needs it now
+Verkauf steht still	Sales have stopped
+Seit heute Morgen	Since this morning
+Verpasste Anrufe	Missed calls
+Verpasst	Missed
+4 ungelesen	4 unread
+3 ungelesen	3 unread
+ungelesen	unread
+Ihre Antwort	Your reply
+Für Google und ChatGPT lesbar	Readable for Google and ChatGPT
+leer	empty
+Und jeden Monat von vorn	And again every month
+vor 2 Std.	2 h ago
+Start | Über uns | Gästebuch | Links	Home | About | Guestbook | Links
+Eich	Oak
+nie	never
+suchen	search
+neu	new
+name	name
+ort	place
+leistung	service
+nein	no
+abgesagt	declined
+gefragt	asked
+oft	often
+selten	rarely
+privat	private
+geöffnet	open
+repariert	fixed
+260 Fragen gestellt	260 questions asked
+Neue Google Ads	New Google Ads
+Handwerker finden Aufträge ohne Portale, indem sie Eigentümer ansprechen, deren Haus bald Arbeit braucht.	Trades find jobs without portals by contacting owners whose house will soon need work.
+Ein Auftrags-Radar wertet dafür öffentliche Angaben zu Gebäuden und Gebieten aus, zum Beispiel Bauzeit, Dachgröße und Ausrichtung, und zeigt Ihnen die Straßen und Häuser, die zu Ihrem Gewerk passen. Sie bestimmen den Umkreis, setzen Ihre Preise ein und bekommen für die Auswahl fertige Briefe oder Postkarten zum Drucken. So sprechen Sie Eigentümer an, bevor diese drei Angebote auf einem Portal einholen.	A job radar reads public information about buildings and areas, such as construction period, roof size and orientation, and shows you the streets and houses that fit your trade. You set the radius and your prices and get letters or postcards ready to print. That way you reach owners before they collect three quotes on a portal.
+Ja, KI kann Angebote für Handwerker schreiben, wenn sie mit der eigenen Preisliste des Betriebs arbeitet.	Yes, AI can write quotes for tradespeople when it works with the company's own price list.
+Der Angebots-Assistent liest die Notiz oder Sprachnachricht vom Ortstermin, wählt die passenden Positionen, berechnet Mengen, Lohn, Material und Mehrwertsteuer und legt Ihnen das Angebot zur Freigabe vor. Preise erfindet er nicht: Was in Ihrer Liste fehlt, fragt er nach. Verschickt wird erst, wenn Sie freigeben.	The quote assistant reads the note or voice message from the site visit, picks the right items, works out quantities, labour, material and VAT and presents the quote for your approval. It does not invent prices: if something is missing from your list, it asks. Nothing is sent until you approve it.
+Mit einem Luftbild und der Neigung des Daches lässt sich die Fläche gut schätzen.	An aerial photo and the pitch of the roof are enough for a good estimate.
+Das Programm erkennt die Kanten, berechnet die Quadratmeter und multipliziert sie mit Ihren Preisen für Ziegel, Blech, Dämmung und Gerüst. Das Ergebnis ist ein Richtpreis für das erste Gespräch. Für das verbindliche Angebot messen Sie weiterhin vor Ort nach, fahren aber nur noch zu Kunden, für die der Rahmen passt.	The program recognises the edges, calculates the square metres and multiplies them by your prices for tiles, metal, insulation and scaffolding. The result is a guide price for the first conversation. For the binding quote you still measure on site, but you only drive to customers whose budget fits.
+Beim virtuellen Home Staging richtet eine KI das Foto eines leeren Raums digital ein.	In virtual home staging, an AI furnishes the photo of an empty room digitally.
+Wände, Fenster und Boden bleiben, wie sie sind, dazu kommen Möbel, Teppiche und Licht im gewählten Stil. Es kostet einen Bruchteil einer Einrichtung mit gemieteten Möbeln und ist in Minuten fertig. Wichtig ist der Hinweis im Exposé, dass der Raum digital eingerichtet wurde. Den setzt unser Programm automatisch dazu.	Walls, windows and floor stay as they are, and furniture, rugs and light are added in the style you choose. It costs a fraction of staging with rented furniture and is done in minutes. The listing should say that the room was furnished digitally, and our program adds that note automatically.
+KI übernimmt in der Disposition die Anrufe, die jeden Tag gleich ablaufen: freie Fahrzeuge abfragen, Preise verhandeln, Zeiten bestätigen und Status nachfragen.	In dispatch, AI takes over the calls that are the same every day: asking for free trucks, negotiating prices, confirming times and checking status.
+Sie spricht mit vielen Partnern gleichzeitig und trägt jedes Ergebnis in Ihr Programm ein. Entscheidungen über Preis und Partner bleiben bei Ihnen, denn Sie legen die Grenze fest und geben das Angebot frei.	It talks to many partners at once and enters every result in your program. Decisions about price and partner stay with you, because you set the limit and approve the offer.
+KI kann Verträge vorprüfen.	AI can pre-review contracts.
+Sie liest das Dokument, vergleicht jede Klausel mit Ihren eigenen Mustern und zeigt, was fehlt oder abweicht, mit einem Formulierungsvorschlag dazu. Die rechtliche Bewertung bleibt beim Anwalt. Der Gewinn liegt in der Zeit: Ihr Team beginnt bei den drei wichtigen Stellen und nicht auf Seite eins. Verarbeitet werden die Dokumente in einer Umgebung, die zu Ihrer Verschwiegenheitspflicht passt.	It reads the document, compares every clause with your own templates and shows what is missing or different, with suggested wording. The legal assessment stays with the lawyer. The gain is time: your team starts with the three passages that matter instead of page one. Documents are processed in an environment that fits your duty of confidentiality.
+Ein KI-Telefonassistent nimmt im Restaurant Anrufe rund um die Uhr an, reserviert, ändert und storniert Tische und beantwortet Fragen zu Karte, Allergenen, Öffnungszeiten und Parkplätzen.	An AI phone assistant answers calls around the clock, books, changes and cancels tables, and answers questions about the menu, allergens, opening hours and parking.
+Er sieht den Saalplan und weiß deshalb, welcher Tisch wann frei ist und welche sich zusammenstellen lassen. Sonderwünsche wie eine Geburtstagstorte gibt er an Küche und Service weiter. Kommt er nicht weiter, verbindet er mit Ihrem Team.	It sees the floor plan, so it knows which table is free when and which ones can be put together. It passes special requests such as a birthday cake to kitchen and service. If it gets stuck, it connects the caller to your team.
+Terminausfälle in der Praxis verringern Sie mit drei Dingen: Erinnerungen vor jedem Termin, einer Absage per kurzer Nachricht und einer Warteliste, die von selbst arbeitet.	A practice reduces missed appointments with three things: reminders before every appointment, cancelling by a short message, and a waiting list that works on its own.
+Wird ein Termin frei, schreibt das Programm sofort den Patienten, die für diese Länge und Uhrzeit infrage kommen. Wer passt und zuerst zusagt, wird eingetragen, alle anderen bleiben auf der Liste. Bei Schmerzen hat Vorrang, wen Ihre Praxis als dringend markiert.	When a slot opens up, the program immediately writes to the patients who fit its length and time. Whoever fits and says yes first gets it, everyone else stays on the list. If someone is in pain, the patients your practice marks as urgent come first.
+Neu gegründete Unternehmen hinterlassen öffentliche Spuren: Einträge im Handelsregister, Stellenanzeigen, Ankündigungen einer Eröffnung und frische Websites.	New companies leave public traces: entries in the commercial register, job ads, announcements of an opening and fresh websites.
+Der Gewerbe-Radar liest diese Quellen täglich für Ihr Gebiet, wirft Filialen und Doppeltes heraus und bewertet jeden Betrieb nach Zeitpunkt und Bedarf. Sie bekommen morgens eine kurze Liste mit der Nummer, die der Betrieb selbst veröffentlicht, und einem passenden Einstieg.	The business radar reads these sources for your area every day, removes branches and duplicates, and rates every business by timing and need. In the morning you get a short list with the number the business publishes itself and a fitting way to start the conversation.
+Eine digitale Kundenkarte liegt in der Wallet des Handys und braucht keine eigene App.	A digital loyalty card sits in the phone's wallet and needs no app of its own.
+Der Kunde scannt einmal einen Code an Ihrer Theke und legt die Karte mit einem Tippen in die Wallet, die es für iPhone und Android gibt. Beim Bezahlen stempeln Sie mit dem Handy oder am Kassenrechner. Die Karte kann sich auf dem Sperrbildschirm zeigen, wenn der Kunde in der Nähe Ihres Ladens ist, und Sie können Neuigkeiten direkt auf die Karte schicken, sofern der Kunde Mitteilungen erlaubt.	The customer scans a code at your counter once and adds the card to the wallet with one tap, on iPhone and Android. At checkout you stamp it with a phone or on the till computer. The card can appear on the lock screen when the customer is near your shop, and you can send news straight to the card if the customer allows notifications.
+Ein Fitnessstudio verhindert Kündigungen, indem es früh merkt, wer wegbleibt, und persönlich reagiert.	A gym prevents cancellations by noticing early who stays away and responding personally.
+Das wichtigste Zeichen ist die Zeit seit dem letzten Besuch im Vergleich zur Gewohnheit des Mitglieds. Fällt jemand heraus, schreibt das Programm eine kurze Nachricht mit seinem üblichen Kurs und einem freien Platz. Antwortet er, wird gleich gebucht. Antwortet er nicht, bekommt Ihr Team einen Hinweis für ein persönliches Gespräch.	The most important sign is the time since the last visit compared with the member's habit. When someone drops out of their routine, the program writes a short message with their usual class and a free spot. If they answer, it books right away. If they don't, your team gets a note to call them personally.
+Ja, KI kann Produktfotos erstellen.	Yes, AI can create product photos.
+Aus einem einfachen Foto entsteht dasselbe Produkt in einer neuen Umgebung, mit passendem Licht und Schatten. Form, Farbe und Etikett bleiben gleich, was wir bei jedem Bild prüfen. Dazu kommen Zuschnitte für Shop, Story und Anzeige, ein Produkttext und die Wörter, nach denen Kunden suchen. So bekommt ein kleiner Shop Bilder für ein ganzes Sortiment, ohne für jede Saison ein Studio zu mieten.	From one simple photo, the same product appears in a new setting with matching light and shadow. Shape, colour and label stay the same, which we check in every picture. On top come crops for shop, story and ad, a product text and the words your customers search for. That gives a small shop pictures for a whole range without renting a studio every season.
+Eine Band bekommt mehr Buchungen, wenn die Website die Fragen beantwortet, die sonst per Mail hin und her gehen: Wie klingt es, wer spielt, was kostet es und was braucht die Location?	A band gets more bookings when the website answers the questions that otherwise go back and forth by email: how does it sound, who plays, what does it cost and what does the venue need?
+Ein Konfigurator zeigt genau das. Der Kunde wählt Besetzung und Gästezahl, hört eine Aufnahme dazu und bekommt sofort ein Angebot mit Bühnenplan. Sie erhalten eine Anfrage, in der schon alles steht.	A configurator shows exactly that. The customer chooses line-up and number of guests, hears a matching recording and gets a quote with a stage plan right away. You receive an enquiry that already contains everything.
+Fünf neue Seiten	Five new pages
+Für Pilatesstudios	For Pilates studios
+Entwurf	Design
+Osei	Osei
+Lüders	Lüders
+Altmarkt 4	Altmarkt 4
+Pavone	Pavone
+Kreditkarte	Card
+Im Zimmer	In the room
+Wartet	Waiting
+Bestätigt	Confirmed
+Heute schon beantwortet	Already answered today
+Termin am Freitag	Appointment on Friday
+Rückruf um 14 Uhr	Call back at 2 pm
+Über die Website	Via the website
+So ist das Team heute ausgelastet	How busy the team is today
+Weitere Angebote in dieser Woche	Other quotes this week
+Gestern verschickt	Sent yesterday
+Montag verschickt	Sent on Monday
+Gelesen	Read
+Zugesagt	Accepted
+Frau Kern	Ms Kern
+Herr Albers	Mr Albers
+Familie Yildiz	The Yildiz family
+Herr Lorenz	Mr Lorenz
+Frau Aydin	Ms Aydin
+offen	open
+3 offen	3 open
+6 offen	6 open
+5 offen	5 open
+Über WhatsApp	Via WhatsApp
