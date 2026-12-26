@@ -4281,3 +4281,4 @@ Nein, das war’s schon. Vielen Dank.	No, that was everything. Thank you.
 Gerne, Frau Berger. Einen schönen Abend noch.	You are welcome, Ms Berger. Have a lovely evening.
 Anrufe heute Abend	Calls this evening
 FaceTime	FaceTime
+Zahnreinigung	Dental cleaning
