@@ -106,4 +106,4 @@ export const minis = {
   'Kurzvideos und Social Media': ['video', 'br-bands-kuenstler-und-events'],
 };
 // Photo behind the first card of each page.
-export const lead = { 'lead-radare': 'bielefeld', 'ki-rezeption': 'hero-empfang', 'ki-software': 'hero-handwerk', crm: 'svc-crm', 'backoffice-automatisierung': 'live-kanzlei', 'sichtbarkeit-google-ki': 'foto-hamburg-rathaus', websites: 'svc-websites', 'google-ads': 'foto-ladenstrasse', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' };
+export const lead = { 'lead-radare': 'bielefeld', 'ki-rezeption': 'hero-empfang', 'ki-software': 'hero-handwerk', crm: 'svc-crm', 'backoffice-automatisierung': 'live-kanzlei', 'sichtbarkeit-google-ki': 'foto-hamburg-rathaus', websites: 'svc-websites', 'google-ads': 'svc-google-ads', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' };
