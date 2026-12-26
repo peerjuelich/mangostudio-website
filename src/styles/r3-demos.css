@@ -4,7 +4,7 @@
 @media (prefers-color-scheme: dark) { :root { --s0: #151413; --s1: #1B1A19; --s2: #252322; --hl: #2B2927; --hx: #3A3734; --tx: #F5F3EF; --mu: #A19C94; --tn: 17%; --ti: 14%; } }
 .apr { display: none; }
 @media (min-width: 901px) {
-  .dm { --z: .8; --free: calc(100svh - 160px); } .px .dm { --free: calc(100svh - 176px); } .is-top .dm { --free: calc(100svh - 160px); }
+  .dm { --z: .8; --free: calc(100svh - 160px); } .px .dm { --free: calc(100svh - 200px); } .is-top .dm { --free: calc(100svh - 160px); }
   .dm > .dm-s.dm-s.dm-s, .px .dm > .dm-s.dm-s.dm-s { zoom: var(--z); height: calc(clamp(470px, var(--free), 700px) / var(--z)) !important; min-height: 0 !important; border-radius: 20px !important; background-color: var(--s0) !important; color: var(--tx); box-shadow: 0 0 0 1px var(--hl), 0 50px 90px -60px rgba(0,0,0,.5) !important; }
   .dm-tip.dm-tip { margin-top: 12px !important; font-size: 14px; } .dm-tip i { width: 7px; height: 7px; }
   /* Frame */
