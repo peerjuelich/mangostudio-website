@@ -67,3 +67,7 @@
 .hrz.hrz > li > .szn, .stx-m.stx-m > li > .szn { overflow: visible; } .hrz.hrz > li > .szn > img:is(.z-ph, .z-bg) { inset: -28px -28px auto; height: 400px; } .stx-m.stx-m > li > .szn > img:is(.z-ph, .z-bg) { inset: -28px -28px auto; height: 344px; }
 .stx-l .tlx > .sec-p { inset: -32px; width: calc(100% + 64px) !important; height: calc(100% + 64px) !important; filter: blur(10px); }
 .kun > .kun-p { inset: -28px; width: calc(100% + 56px); height: calc(100% + 56px); max-width: none; filter: blur(9px); }
+
+/* Peer's rule, 26 December: a section with a photograph has its windows on colours, a section in one colour may have windows on photographs. Szene.astro, farbe={1..3} */
+.szn.is-f { background: rgb(255,190,160) !important; } .szn.f-2 { background: rgb(176,222,200) !important; } .szn.f-3 { background: rgb(255,216,122) !important; }
+.szn.is-f::before { display: none; } .szn.is-f .zu > b { color: rgb(18,18,18); text-shadow: none; }

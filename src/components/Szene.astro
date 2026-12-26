@@ -1,12 +1,13 @@
 ---
 // A small, specific piece of interface for one sentence. Content: src/data/szenen.js. Styles: src/styles/szenen.css.
+// farbe 1 to 3: the section already has a photograph, so this window stands on a colour
 import Ico from './Ico.astro';
 import { szenen } from '../data/szenen.js'; import { zbild } from '../data/bilder.js';
-const { t } = Astro.props; const z = szenen[t]; if (!z) throw new Error('szenen.js: no scene for "' + t + '"');
+const { t, farbe } = Astro.props; const z = szenen[t]; if (!z) throw new Error('szenen.js: no scene for "' + t + '"');
 const [k, a, b, c, d, e] = z; const X = 'M7 7l10 10M17 7L7 17', V = 'M6 12.500l4 4L18 8';
 const M = 'JFMAMJJASOND';
 ---
-<div class={`szn z-${k}`} aria-hidden="true">{zbild[t] && <img class="z-ph" src={`/m/z-${zbild[t]}.webp`} alt="" width="840" height="640" loading="lazy" />}
+<div class={`szn z-${k}${farbe ? ' is-f f-' + farbe : ''}`} aria-hidden="true">{!farbe && zbild[t] && <img class="z-ph" src={`/m/z-${zbild[t]}.webp`} alt="" width="840" height="640" loading="lazy" />}
   {k === 'mail' && <div class="zc"><p class="zh"><b>{a}</b>{c && <span>{c}</span>}</p><ul class="zl">{b.map(([i, h, s, w, x]) => <li class={x === 1 ? 'is-x' : x === 2 ? 'is-ok' : undefined}><i><Ico n={i} /></i><p><b>{h}</b><span>{s}</span></p>{w && <time>{w}</time>}{x && <u><svg viewBox="0 0 24 24"><path d={x === 1 ? X : V} /></svg></u>}</li>)}</ul></div>}
   {k === 'dir' && <div class="zc"><p class="zh"><b>{a}</b></p><ul class="zl">{b.map(([i, h, s, o]) => <li class={o ? 'is-ok' : c ? 'is-n' : 'is-x'}><i><Ico n={i} /></i><p><b>{h}</b></p><em>{s}</em></li>)}</ul></div>}
   {k === 'tbl' && <div class="zc zt" style={`--n:${a.filter((x, i) => x || i < 2).length}`}><p class="is-h">{a.map((x) => <span>{x}</span>)}</p>{b.map((r, i) => <p class={e === i ? 'is-me' : undefined}>{r.map((x, j) => <span class={c.includes(j) ? 'is-r' : undefined}>{x}</span>)}</p>)}</div>}
@@ -18,7 +19,7 @@ const M = 'JFMAMJJASOND';
   {k === 'check' && <div class="zc"><p class="zh"><b>{a}</b></p><ul class="zk">{b.map(([x, o]) => <li class={o ? 'is-ok' : 'is-x'}><u><svg viewBox="0 0 24 24"><path d={o ? V : X} /></svg></u>{x}<em>{o ? '' : 'fehlt'}</em></li>)}</ul></div>}
   {k === 'copy' && <div class="zy"><div class="zy-a"><b>{a}</b>{b.map((x) => x ? <p>{x}</p> : <s></s>)}</div><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg><div class="zy-b"><b>{c}</b>{d ? <p>{d}</p> : b.map((x, i) => <p class={i === 1 ? 'is-c' : undefined}>{i < 1 ? x : i === 1 ? x.slice(0, 4) : ''}</p>)}</div></div>}
   {k === 'fee' && <div class="zc zf"><p class="zh"><b>{a}</b></p>{b.map(([x, p, m]) => <p class={m ? 'is-m' : undefined}><span>{x}</span><b>{p}</b></p>)}<p class="is-s"><span>{c[0]}</span><b>{c[1]}</b></p>{d && <em class="zf-z">{d}</em>}</div>}
-  {k === 'uhr' && <><img class="z-bg" src={`/m/${c}.webp`} alt="" loading="lazy" /><div class="zu"><b>{a}</b><p><i><Ico n="alarm" /></i><span>{b}</span></p></div></>}
+  {k === 'uhr' && <>{!farbe && <img class="z-bg" src={`/m/${c}.webp`} alt="" loading="lazy" />}<div class="zu"><b>{a}</b><p><i><Ico n="alarm" /></i><span>{b}</span></p></div></>}
   {k === 'zeit' && <div class="zc zi"><p class="zh"><b>{a}</b></p><ol>{b.map(([x, y]) => <li><u></u><b>{x}</b><span>{y}</span></li>)}</ol><p class="zi-f">{c}</p></div>}
   {k === 'karte' && <div class="zc zp"><img src={`/m/${a}.webp`} alt="" loading="lazy" /><div><b>{b}</b><em>{c}</em>{d.map((x) => <span>{x}</span>)}</div></div>}
   {k === 'map' && <><svg class="z-bg" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><rect width="400" height="220" class="m0" /><path class="m1" d="M250 0h150v86l-96 26z" /><path class="m2" d="M0 176c80-26 150 18 236-4s110-20 170-8v60H0z" /><path class="m3" d="M-10 92c110-22 210 14 420-22M96-10c8 80-14 150-6 240M250-10c-10 80 10 160-14 240M-10 30c90 12 200-6 420 6" /></svg><p class="zm-q"><Ico n="search" />{a}</p>{b.map((x, i) => <div class={`zm-p is-${i}${d && i === 1 ? ' is-off' : ''}`}><svg viewBox="0 0 24 30"><path d="M12 30C9 22 1 19 1 11.500a11 11 0 0 1 22 0C23 19 15 22 12 30z" /><circle cx="12" cy="11.500" r="4.200" /></svg><p><b>{x}</b>{(d ? i === 0 : i === 1) && <em>{c}</em>}</p></div>)}</>}
@@ -31,7 +32,7 @@ const M = 'JFMAMJJASOND';
   {k === 'code' && <div class="zc zo">{a.map(([x, y]) => <p><span>{x}</span><b>{y}</b></p>)}<em><svg viewBox="0 0 24 24"><path d={V} /></svg>Für Google und ChatGPT lesbar</em></div>}
   {k === 'form' && <div class="zc ze"><p class="zh"><b>{a}</b></p>{b.map((x) => <p class:list={['ze-i', x[0] === '!' && 'is-x', !x.startsWith('!') && x.includes(':') && 'is-v']}><span>{x.replace('!', '')}</span>{x[0] === '!' && <em>leer</em>}</p>)}<p class:list={['ze-f', d && 'is-e']}>{d && <Ico n="warn" />}{c}</p></div>}
   {k === 'weg' && <div class="zc zx">{a.map(([x, y], i) => <p><span class={b ? 'is-s' : undefined}>{b && <i>{i + 1}</i>}{x}</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg><b>{y}</b></p>)}{b && <em class="zx-r"><Ico n="repeat" />Und jeden Monat von vorn</em>}</div>}
-  {k === 'handy' && <><img class="z-bg is-d" src={`/m/${c}.webp`} alt="" loading="lazy" /><div class="zu"><b>{a}</b><p><i><Ico n="bolt" /></i><span>{b}</span></p></div></>}
+  {k === 'handy' && <>{!farbe && <img class="z-bg is-d" src={`/m/${c}.webp`} alt="" loading="lazy" />}<div class="zu"><b>{a}</b><p><i><Ico n="bolt" /></i><span>{b}</span></p></div></>}
   {k === 'tage' && <div class="zc zj"><p class="zh"><b>{a}</b><span>{c}</span></p><div>{b.map(([x, v], i) => <p class={i >= d ? 'is-0' : undefined}><b>{v}</b><u style={`height:${Math.max(3, v * 5.4)}px`}></u><span>{x}</span></p>)}</div></div>}
   {k === 'jahr' && <div class="zc zj"><p class="zh"><b>{a}</b></p><div class="is-12">{b.map((v, i) => <p class={v < 3 ? 'is-0' : undefined}><u style={`height:${Math.max(3, v * 9)}px`}></u><span>{M[i]}</span></p>)}</div></div>}
   {k === 'list' && <div class="zc"><ul class="zl zl-p">{a.map(([f, h, s, w, x]) => <li class={x === 1 ? 'is-me' : undefined}><img src={`/m/${f}.webp`} alt="" loading="lazy" /><p><b>{h}</b><span>{s}</span></p>{w && <em>{w}</em>}</li>)}</ul></div>}
