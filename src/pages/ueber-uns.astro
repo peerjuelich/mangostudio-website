@@ -3,13 +3,16 @@ import Beleg from '../components/Beleg.astro';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Logos from '../components/Logos.astro';
-import Finanz from '../components/Finanz.astro';
 import { review, google } from '../data/reviews.js';
 const founders = [
-  { n: 'Peer', f: 'Peer Jülich', w: 'baut', r: 'Mitgründer für Technik, Software und KI', p: 'Peer baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/kopf-peer-juelich.webp', u: '/team/peer-juelich' },
-  { n: 'Jesús', f: 'Jesús Agamez', w: 'plant', r: 'Mitgründer für Strategie, Marketing und Marke', p: 'Jesús entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/kopf-jesus-agamez.webp', u: '/team/jesus-agamez' },
+  { n: 'Peer', f: 'Peer Jülich', w: 'baut', r: 'Mitgründer für Technik, Software und KI', p: 'Peer baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/gruender-peer-juelich.webp', u: '/team/peer-juelich' },
+  { n: 'Jesús', f: 'Jesús Agamez', w: 'plant', r: 'Mitgründer für Strategie, Marketing und Marke', p: 'Jesús entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/gruender-jesus-agamez.webp', u: '/team/jesus-agamez' },
 ];
-const built = [['Alle Finanzen auf einem Bildschirm', 'Einnahmen, Rechnungen und Fristen aus jedem Bereich.'], ['Bücher in einer Stunde übersetzt', 'Vorher saß jemand rund 15 Stunden an einem Buch.'], ['Ein Shop für den Notfall', 'Der Laden Pavone brauchte sofort Ersatz. Peer hat ihn auf Shopify aufgesetzt.']];
+const heute = [
+  { t: 'Gefunden werden', p: 'Fischer & Geserich in Berlin erscheint bei Google nach zwei Monaten 24-mal so oft.', u: '/ergebnisse/fischer-geserich', img: 'ort-berlin' },
+  { t: 'Online verkaufen', p: 'Juan Valdez in Neuseeland hat einen neuen Online-Shop und ein Kaffee-Abo.', u: '/ergebnisse/juan-valdez-nz', img: 'ort-kolumbien' },
+  { t: 'Arbeit abgeben', p: 'Dreizehn Beispiele zum Ausprobieren, vom Telefonassistenten bis zum Auftrags-Radar.', u: '/demos', img: 'h-werkstatt' },
+];
 const values = [
   ['Ergebnisse statt Stunden', 'Sie kennen den Preis vor dem Start. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.'],
   ['Wir bauen nur, was Ihnen etwas bringt', 'Wenn eine einfachere oder günstigere Lösung reicht, sagen wir Ihnen das, auch wenn unsere Rechnung dadurch kleiner wird.'],
@@ -19,21 +22,29 @@ const values = [
 const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Mango Studio', url: 'https://mangostudio.ai/ueber-uns', mainEntity: { '@id': 'https://mangostudio.ai/#organization' } }];
 ---
 <Base title="Über Mango Studio: KI, Software und Marketing" description="Mango Studio wurde von Peer Jülich und Jesús Agamez gegründet. Wir bauen KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien." schema={schema}>
-  <section class="ub-h" aria-labelledby="h1"><div class="wx">
-    <h1 id="h1">Mango Studio, das sind <span><img src={founders[0].img} alt="" width="264" height="264" fetchpriority="high" />Peer</span> und <span><img src={founders[1].img} alt="" width="264" height="264" fetchpriority="high" />Jesús</span></h1>
-    <ul>{founders.map((f) => <li><h2>{f.n} <i class="aw">{f.w}</i></h2><p>{f.p}</p><p class="ub-r"><b>{f.f}</b>{f.r}</p><a class="tl-a" href={f.u}>Zum Profil</a></li>)}</ul>
-  </div></section>
+  <section class="ph st-h cl-h ub-1" aria-labelledby="h1">
+    <picture><source media="(max-width: 900px)" srcset="/m/gruender-mango-studio-portrait-phone.webp" /><img class="cl-p" src="/m/gruender-mango-studio-portrait-desktop.webp" alt="Jesús Agamez und Peer Jülich, die Gründer von Mango Studio" fetchpriority="high" width="1536" height="1024" /></picture>
+    <div class="wx"><h1 id="h1">Wir sind Peer und Jesús</h1><p class="ph-l">Peer baut, Jesús plant. Zusammen sorgen wir dafür, dass Betriebe gefunden werden und weniger Arbeit liegen bleibt. Angefangen haben wir auf einem Bauernhof.</p></div>
+  </section>
 
   <section class="ub-s" aria-labelledby="h-an"><div class="wx">
-    <img src="/m/sammatz-waldsee.webp" alt="Waldsee mit Gartenterrassen beim Michaelshof Sammatz von oben" width="1340" height="578" loading="lazy" />
-    <div class="ub-2"><h2 class="big" id="h-an">Angefangen hat alles <i class="aw">auf einem Bauernhof</i></h2>
-      <div><p class="is-l">Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut.</p><p>Zwischen Hofladen, Café und Bibliothek haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem.</p><p>Deshalb machen wir heute beides, für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.</p></div></div>
+    <h2 class="big" id="h-an">Wie es <i class="aw">angefangen hat</i></h2>
+    <ol class="ub-l">
+      <li><img src="/m/h-waldsee.webp" alt="Waldsee mit Gartenterrassen beim Michaelshof Sammatz von oben" width="1500" height="900" loading="lazy" /><div><h3>Ein Hof mit über 300 Menschen</h3><p>Der Michaelshof Sammatz im Wendland führt Landwirtschaft, Hofladen, Café und Bibliothek unter einem Dach. Jesús kam 2022 als Freiwilliger und leitete später das Marketing, Peer baute die Technik.</p></div></li>
+      <li><img src="/m/6afc876f10d3f851085aa201-r20-gruender-4x5-538-996b88.webp" alt="Jesús und Peer auf dem Michaelshof" width="538" height="672" loading="lazy" /><div><h3>Die ersten Werkzeuge</h3><p>Ein Buch zu übersetzen dauerte rund 15 Stunden, mit unserem Programm noch eine. Dann kam ein Bildschirm für alle Finanzen. Und als der Laden Pavone sofort einen neuen Shop brauchte, setzte Peer ihn auf.</p><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Die ganze Geschichte vom Hof</a></div></li>
+      <li><img src="/m/peer-arbeit.webp" alt="Peer Jülich arbeitet am Laptop am Wasser" width="1224" height="1633" loading="lazy" /><div><h3>Daraus wurde Mango Studio</h3><p>Auf dem Hof haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem. Deshalb machen wir beides.</p></div></li>
+    </ol>
   </div></section>
 
-  <section class="ub-w" aria-labelledby="h-st"><div class="wx">
-    <div class="ub-k"><h2 class="big" id="h-st">Was wir dort <i class="aw">gebaut haben</i></h2><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
-    <div class="ub-d" aria-hidden="true"><Finanz /></div>
-    <ul>{built.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
+  <section class="ub-n" aria-labelledby="h-he"><div class="wx">
+    <h2 class="big" id="h-he">Was wir <i class="aw">heute machen</i></h2>
+    <p class="ub-a">Wir arbeiten für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.</p>
+    <ul>{heute.map((x) => <li><a href={x.u}><img src={`/m/${x.img}.webp`} alt="" loading="lazy" width="800" height="480" /><h3>{x.t}</h3><p>{x.p}</p></a></li>)}</ul>
+  </div></section>
+
+  <section class="ub-f" aria-labelledby="h-fo"><div class="wx">
+    <h2 class="big" id="h-fo">Mit wem Sie <i class="aw">sprechen</i></h2>
+    <ul>{founders.map((f) => <li><a href={f.u}><img src={f.img} alt={f.f} width="430" height="538" loading="lazy" /><span><h3>{f.f}</h3><em>{f.r}</em><p>{f.p}</p><u>Zum Profil<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></u></span></a></li>)}</ul>
   </div></section>
 
   <section class="ub-v" aria-labelledby="h-vl"><div class="wx ub-2">
@@ -43,7 +54,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
 
   <section class="ub-q" id="stimmen" aria-labelledby="h-st2"><div class="wx">
     <h2 class="vh" id="h-st2">Was Kunden über uns sagen</h2>
-    <figure><blockquote>„{review.klose.q}“</blockquote><figcaption><span><b>{review.klose.n}</b>{review.klose.r}</span><Beleg n={review.klose.n} /></figcaption></figure>
+    <figure class="rvw"><blockquote>„{review.klose.q}“</blockquote><figcaption><i aria-hidden="true">AK</i><span><b>{review.klose.n}</b>{review.klose.r}</span><Beleg n={review.klose.n} /></figcaption></figure>
     <p class="ub-g"><b>4,9 von 5</b><span>So bewerten uns unsere Kunden bei Google.</span><a class="tl-a" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></p>
   </div></section>
   <Logos />

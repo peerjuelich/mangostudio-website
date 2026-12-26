@@ -1,25 +1,16 @@
 ---
-import Ico from './Ico.astro';
-// The PR screen we built, redrawn as the inbox of an invented farm: everything people say on the left, the open review and its answer on the right.
-// No sentence and no figure here comes from a client.
-const nav = ['M4 5h16v11H9l-5 4z', 'M12 3.500l2.600 5.500 6 .800-4.400 4.200 1.100 6L12 17.100 6.700 20l1.100-6L3.400 9.800l6-.800z', 'M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7', 'M5 6h14M5 12h14M5 18h9'];
-const li = [['google', 'M. Krüger', 'Hofladen wunderbar, Parkplatz leider voll', '9:12', 1], ['instagram', 'lena.unterwegs', 'Kann man bei euch eine Woche mithelfen?', '8:40', 1], ['chatgpt', 'ChatGPT', 'Nennt den Hof, aber mit alten Öffnungszeiten', '8:05', 1], ['paper', 'Regionalzeitung', 'Neue Bibliothek öffnet am Wochenende', 'Gestern'], ['google', 'Familie Adler', 'Die Kinder wollten gar nicht mehr weg', 'Gestern'], ['facebook', 'Gartenfreunde Elbe', 'Wann beginnt der Kurs zum Obstbaumschnitt?', 'Freitag']];
-const star = 'M10 1l2.700 5.800 6.300.8-4.600 4.400 1.200 6.300L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z';
+// "Pulse", the press and reviews dashboard we built for the Michaelshof, in its own design, with name, texts and figures swapped.
+const nav = [['Übersicht', 'k'], ['Gäste & Bewertungen', 'o'], ['Social Media', 'd'], ['KI & Google', 'b'], ['Ruf & Presse', 'r'], ['Empfehlungen & Wochenplan', 'q']];
+const kpi = [['o', 'Google-Sterne, Hof', '4,7', '212 Bewertungen', 'wie in KW 50', 'M0 16H100'], ['o', 'Neue Bewertungen, letzte 14 Tage', '9', 'Google, Hof und Café', '+4 seit KW 50', 'M0 24L50 20L100 6'], ['d', 'Beiträge diese Woche, Ziel 4', '5', 'Instagram', '+2 seit KW 50', 'M0 22L50 22L100 8'], ['b', 'KI-Antworten mit dem Hof', '6 von 8', 'ChatGPT und Gemini', '+1 seit KW 50', 'M0 20L50 14L100 8']];
+const w = [['o', 'Stark', 'Gäste loben die neue Bibliothek und den ruhigen Leseraum.'], ['d', 'Im Blick', 'Drei Gäste schreiben, dass der Parkplatz am Samstag voll war.'], ['q', 'Chance', 'ChatGPT nennt den Hof als Ausflugsziel, aber mit alten Öffnungszeiten.']];
 ---
-<div class="fz dx dx-m" role="img" aria-label="PR-Dashboard mit Bewertungen, Kommentaren, Presse und Antworten von ChatGPT, daneben die offene Google-Bewertung mit fertiger Antwort"><div class="fz-i" aria-hidden="true">
-  <div class="fz-n"><ul>{nav.map((p, i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg></li>)}</ul></div>
-  <div class="fz-m">
-    <div class="dx-t"><b>Was man über uns sagt</b><p>Diese Woche 38 Stimmen</p></div>
-    <div class="dx-w">
-      <ul class="dx-l">{li.map(([l, n, t, z, neu], i) => <li class={i ? undefined : 'is-on'}><i class={`i-${l}`}><Ico n={l} /></i><p><b>{n}</b>{t}</p><span class={neu ? 'is-n' : undefined}>{z}</span></li>)}</ul>
-      <div class="dx-o">
-        <div class="o-r"><i>K</i><p><b>M. Krüger</b><svg viewBox="0 0 108 20">{[0, 22, 44, 66, 88].map((x, i) => <path class={i === 4 ? 'is-0' : undefined} d={star} transform={`translate(${x} 0)`} />)}</svg></p><q>Wunderbarer Hofladen und sehr nette Leute. Nur der Parkplatz war am Samstag schon um elf voll.</q></div>
-        <div class="o-a"><p>Danke für den Besuch und den Hinweis. Ab Samstag öffnen wir die Wiese hinter der Scheune als zweiten Parkplatz. Bis bald!</p><p class="fz-x"><u class="is-b">Veröffentlichen</u><u>Ändern</u></p></div>
-        <div class="o-z">
-          <div><b>ChatGPT über den Hof</b><p><del>Geöffnet Montag bis Freitag</del><ins>Auch samstags bis 14 Uhr</ins></p><p class="fz-x"><u>Auf der Website ergänzen</u></p></div>
-          <div class="is-p"><img src="/m/d-lese.webp" alt="" width="420" height="300" loading="lazy" /><p><b>Neue Bibliothek öffnet am Wochenende</b>Regionalzeitung</p></div>
-        </div>
-      </div>
-    </div>
+<div class="fz pu" role="img" aria-label="PR-Dashboard mit Bewertungen, Social Media, KI-Antworten, Presse und Empfehlungen für die Woche, hier mit erfundenen Daten"><div class="fz-i" aria-hidden="true">
+  <div class="pu-n"><p class="pu-l">HOF AM WALD <b>Pulse</b></p><p class="pu-w">KW 51, 14. bis 20. Dezember<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg></p><ul>{nav.map(([n, s], i) => <li class={i ? undefined : 'is-on'}><i class={`s-${s}`}></i>{n}</li>)}</ul></div>
+  <div class="pu-m">
+    <div class="pu-t"><div><p>Hallo Lea,</p><b>Die Bibliothek bringt neue Gäste auf den Hof, und jetzt fehlt nur noch Platz zum Parken.</b><span>Wochenbericht vom 14. bis 20. Dezember</span></div><div class="pu-p"><img class="p-q" src="/m/z-buecher.webp" alt="" loading="lazy" /><img class="p-o" src="/m/h-waldsee.webp" alt="" loading="lazy" /><img class="p-d" src="/m/h-lichter.webp" alt="" loading="lazy" /></div></div>
+    <h5>Die Kennzahlen der Woche</h5>
+    <ul class="pu-k">{kpi.map(([s, n, v, u, d, p]) => <li class={`c-${s}`}><p><i class={`s-${s}`}></i>{n}</p><b>{v}</b><span>{u}</span><em>{d}</em><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path d={p} /></svg></li>)}</ul>
+    <h5>Das Wichtigste diese Woche</h5>
+    <ul class="pu-g">{w.map(([s, l, t]) => <li class={`c-${s}`}><u>{l}</u><p>{t}</p></li>)}</ul>
   </div>
 </div></div>

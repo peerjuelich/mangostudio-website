@@ -71,3 +71,23 @@
 /* the finance and press screens stand whole in the client cards */
 .kun-w :is(img[src*="shot-finanz"], img[src*="shot-pr"]):is(img, picture img) { aspect-ratio: auto !important; height: auto !important; }
 .kun-w:has(img[src*="shot-pr."], img[src*="shot-pr-"]) { max-width: 74%; margin-inline: auto; }
+
+/* the Auftrags-Radar: glass panel and house card over the 3D town, light by day and dark by night */
+.twn.twn { background: #ECE8E0; } .twn picture { display: contents; }
+.twn.twn .twn-l { background: rgb(255 255 255 / .82); backdrop-filter: blur(22px) saturate(1.5); -webkit-backdrop-filter: blur(22px) saturate(1.5); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .6), 0 30px 60px -30px rgb(18 18 18 / .4) !important; }
+.twn .twn-c.twn-c { width: 400px; background: rgb(255 255 255 / .86); backdrop-filter: blur(22px) saturate(1.5); -webkit-backdrop-filter: blur(22px) saturate(1.5); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .6), 0 40px 80px -36px rgb(18 18 18 / .5) !important; }
+.twn .twn-h.twn-h { height: 250px; margin: 8px 8px 0; border-radius: 17px; } .twn .twn-h span { left: 20px; bottom: 16px; font-size: 21px; } .twn .twn-h::after { inset: 50% 0 0; background: linear-gradient(transparent, rgb(18 14 10 / .62)); }
+.twn .twn-c .twn-x { right: 20px; top: 20px; background: rgb(255 255 255 / .85); color: rgb(18 18 18); }
+.twn .twn-d.twn-d { padding: 20px 26px 26px; } .twn .twn-v b { font-size: 44px; } .twn .twn-d ul { gap: 0; margin: 14px 0 22px; } .twn .twn-d li { padding: 11px 0; border-top: 1px solid rgb(18 18 18 / .1); font-size: 17px; }
+.twn-o { position: absolute; z-index: 1; right: 16px; bottom: 12px; padding: 3px 8px; border-radius: 6px; font-size: 12px; line-height: 1.4; text-decoration: none; color: rgb(18 18 18 / .62); background: rgb(255 255 255 / .55); }
+@media (max-width: 900px) { .twn .twn-c.twn-c { width: auto; } .twn .twn-h.twn-h { height: 200px; } .twn-o { top: 12px; bottom: auto; } }
+@media (prefers-color-scheme: dark) {
+  .twn.twn { background: rgb(20 19 18); } .twn canvas.twn-n0 { background: none; }
+  .twn.twn .twn-l, .twn .twn-c.twn-c { background: rgb(26 25 23 / .74); color: rgb(245 243 239); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .1), 0 40px 80px -36px rgb(0 0 0 / .8) !important; }
+  .twn.twn .twn-l :is(h1, h2, h4), .twn.twn .twn-m b, .twn.twn .twn-n, .twn.twn .twn-n b, .twn.twn .twn-y, .twn.twn .twn-v b { color: rgb(245 243 239) !important; } .twn.twn .twn-p, .twn.twn .twn-m, .twn.twn .twn-v span { color: rgb(178 173 165) !important; }
+  .twn.twn .dm-sg.dm-sg { background: rgb(255 255 255 / .09) !important; } .twn.twn .dm-sg button { color: rgb(190 185 177); } .twn.twn .dm-sg button.is-on.is-on { background: rgb(245 243 239) !important; color: rgb(18 18 18) !important; }
+  .twn.twn .twn-b .b:last-child { background: rgb(255 255 255 / .12); color: rgb(245 243 239); } .twn .twn-d li { border-color: rgb(255 255 255 / .12); }
+  .twn.twn input[type=range]::-webkit-slider-runnable-track { background: linear-gradient(90deg, #FF582D var(--f, 50%), rgb(255 255 255 / .2) var(--f, 50%)); }
+  .twn-o { color: rgb(255 255 255 / .6); background: rgb(0 0 0 / .35); }
+}
+@media (prefers-color-scheme: dark) and (max-width: 900px) { .twn canvas { background: rgb(20 19 18) url(/m/stadt-start-nacht.webp) 62% 50% / cover; } }

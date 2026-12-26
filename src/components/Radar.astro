@@ -5,22 +5,22 @@ const T = h;
 const trades = [['dach', 'Dach'], ['heizung', 'Heizung'], ['solar', 'Solar'], ['fenster', 'Fenster']];
 ---
 <section class="twn" aria-labelledby="h-rd" data-rd>
-  <img class="twn-0" src="/m/stadt-start.webp" alt="" width="1600" height="1000" fetchpriority="high" />
+  <picture><source srcset="/m/stadt-start-nacht.webp" media="(prefers-color-scheme: dark)" /><img class="twn-0" src="/m/stadt-start.webp" alt="" width="1600" height="1000" fetchpriority="high" /></picture>
   <canvas aria-label="Modell einer Stadt, in dem passende Häuser aufleuchten"></canvas>
   <div class="twn-l">
     <T id="h-rd">{title}</T>
     {text && <p class="twn-p">{text}</p>}
     <div class="dm-sg" role="group" aria-label="Gewerk">{trades.map(([k, n], i) => <button type="button" data-rt={k} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
     <label class="twn-y"><span>Baujahr bis <b data-r="y">1975</b></span><input type="range" min="1900" max="2020" value="1975" /></label>
-    <p class="twn-n" aria-live="off"><b data-r="n">139</b> <span data-r="w">Häuser mit altem Dach</span></p>
-    <p class="twn-m"><b data-r="m">3,9 Mio. €</b> möglicher Auftragswert in dieser Beispielstadt</p>
+    <p class="twn-n" aria-live="off"><b data-r="n">74</b> <span data-r="w">Häuser mit altem Dach</span></p>
+    <p class="twn-m"><b data-r="m">2,6 Mio. €</b> möglicher Auftragswert in dieser Beispielstadt</p>
     <p class="twn-b"><button class="b b-ember" type="button" data-r="best">Den größten Auftrag zeigen</button><button class="b" type="button" data-r="send">Allen schreiben</button></p>
   </div>
   <div class="twn-c" data-r="c" hidden>
     <button type="button" class="twn-x" data-r="x" aria-label="Zurück zur Stadt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
     <div class="twn-h"><img alt="" data-r="hi" /><span data-r="a"></span></div>
     <div class="twn-d"><p class="twn-v"><span>Möglicher Auftrag</span><b data-r="v"></b></p>
-      <ul data-r="f">{['M4 21V9l8-6 8 6v12M10 21v-6h4v6', 'M4 20L20 4M4 14v6h6M14 4h6v6', 'M12 8v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z'].map((d) => <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d={d} /></svg></i><span></span></li>)}</ul>
+      <ul data-r="f"><li><span></span></li><li><span></span></li><li><span></span></li></ul>
       <button class="b b-ember" type="button" data-r="p">Postkarte schreiben</button></div>
   </div>
   <div class="twn-pc" data-r="pc" role="dialog" aria-label="Fertige Postkarte" hidden>
@@ -32,6 +32,7 @@ const trades = [['dach', 'Dach'], ['heizung', 'Heizung'], ['solar', 'Solar'], ['
     <div class="twn-g"><p><b>Druckfertig</b><span>Jede Karte bekommt einen eigenen Text zum Haus.</span></p><button class="b" type="button" data-r="pb">Zurück</button><button class="b b-ember" type="button" data-r="nx">Nächstes Haus</button></div>
   </div>
   <p class="twn-s" data-r="s" hidden></p>
+  <a class="twn-o" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
 </section>
 {link && <p class="twn-u"><a class="tl-a" href="/demos/auftrags-radar">Auftrags-Radar: Ablauf und Preis</a></p>}
 <script>

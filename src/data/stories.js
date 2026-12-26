@@ -2,8 +2,8 @@
 const M = '/m/';
 export const stories = [
   {
-    slug: 'fischer-geserich', work: { d: 'work-fg-start', p: 'work-fg-phone', bg: '#0B0C33', alt: 'Startseite von Fischer & Geserich, gebaut von Mango Studio' }, detail: ['work-fg-gebiet', 'Eine von 30 Gebietsseiten: Charlottenburg-Wilmersdorf'], client: 'Fischer & Geserich', growth: 'fg', photo: M + 'case-fischer-geserich.webp', alt: 'Wohnhaus in Berlin',
-    h: 'Fischer & Geserich erscheint bei Google 24-mal so oft wie im Oktober.',
+    slug: 'fischer-geserich', work: { d: 'work-fg-start', p: 'work-fg-phone', sb: '#0C0D31', bg: '#0B0C33', alt: 'Startseite von Fischer & Geserich, gebaut von Mango Studio' }, detail: ['work-fg-gebiet', 'Eine von 30 Gebietsseiten: Charlottenburg-Wilmersdorf'], client: 'Fischer & Geserich', growth: 'fg', photo: M + 'case-fischer-geserich.webp', alt: 'Wohnhaus in Berlin',
+    h: 'Fischer & Geserich erscheint bei Google nach zwei Monaten 24-mal so oft.',
     lead: 'Das inhabergeführte Maklerbüro verkauft, vermietet und finanziert Immobilien von Berlin bis Dresden. Wir haben die Website neu gebaut, sie für 30 Gebiete geöffnet und bauen jede Woche weiter.',
     glance: [['Branche', 'Immobilien'], ['Ort', 'Berlin'], ['Status', 'Laufende Betreuung'], ['Website', 'fg-realestate.de', 'https://fg-realestate.de']],
     who: 'Timon Fischer und Lennart Geserich führen ihr Büro selbst. Timon kümmert sich um die Finanzierung, Lennart um Verkauf und Vermietung. Wer dort anruft, spricht mit einem der beiden, vom ersten Gespräch bis zum Notartermin.',
@@ -19,7 +19,7 @@ export const stories = [
     built: ['Neue Website', '30 Gebietsseiten', 'Cockpit für das Büro'], services: ['websites', 'sichtbarkeit-google-ki', 'ki-software'],
   },
   {
-    slug: 'juan-valdez-nz', work: { d: 'work-jv-feld', bg: '#8E1B1B', alt: 'Online-Shop von Juan Valdez Neuseeland, gebaut von Mango Studio' }, detail: ['work-jv-hell2', 'Der Einstieg in den Shop'], client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
+    slug: 'juan-valdez-nz', work: { d: 'work-jv-start', bg: '#8E1B1B', alt: 'Online-Shop von Juan Valdez Neuseeland, gebaut von Mango Studio' }, detail: ['work-jv-hell2', 'Der Einstieg in den Shop'], client: 'Juan Valdez', growth: 'jv', photo: M + 'foto-kaffeebohnen.webp', alt: 'Kaffeebohnen in einem Jutesack',
     h: 'Juan Valdez verkauft in Neuseeland mit neuem Online-Shop und Kaffee-Abo.',
     lead: 'Die bekannteste Kaffeemarke Kolumbiens hat in Neuseeland ihr eigenes Team. Mit dieser Niederlassung haben wir den Shop neu gebaut und sorgen dafür, dass Kaffeetrinker ihn bei Google finden.',
     glance: [['Branche', 'Online-Handel'], ['Ort', 'Neuseeland'], ['Status', 'Laufende Betreuung'], ['Website', 'nz.juanvaldez.com', 'https://nz.juanvaldez.com']],
@@ -27,7 +27,7 @@ export const stories = [
     why: 'Wer keine Filiale hat, muss im Netz gefunden werden. Der Shop erklärte zu wenig, worin sich die Kaffees unterscheiden, und Google zeigte ihn vor allem Menschen, die den Namen schon kannten.',
     parts: [
       ['Ein neuer Shop', 'Klare Kategorien, Geschmacksnoten bei jedem Kaffee und ein kurzer Test, der den passenden Kaffee findet. Online seit dem 22. Dezember 2026.', ['bild', 'work-jv-hell2', 'nz.juanvaldez.com']],
-      ['Ein Kaffee-Abo', 'Kunden wählen Sorte und Abstand, bekommen jede Lieferung zehn Prozent günstiger und müssen nicht mehr nachbestellen.', ['post', 'Juan Valdez', 'Ihr Kaffee-Abo', 'Ihre nächste Lieferung ist unterwegs', 'Alle vier Wochen, zehn Prozent günstiger als der Einzelkauf.', 'Sorte ändern']],
+      ['Ein Kaffee-Abo', 'Kunden wählen Sorte und Abstand, bekommen jede Lieferung zehn Prozent günstiger und müssen nicht mehr nachbestellen.', ['abo']],
       ['Ratgeber und Seiten für die Anbaugebiete', 'Von Huila bis Sierra Nevada, dazu Anleitungen für Filterkaffee, Espresso und French Press. Diese Seiten bringen Menschen in den Shop, die nach gutem Kaffee suchen.', ['orte', 'Kaffee aus Kolumbien', 'Huila', 'Sierra Nevada', 'Filterkaffee', 'Espresso', 'French Press']],
       ['Kampagnen über das ganze Jahr', 'Newsletter zu Muttertag, Weihnachten und dem kolumbianischen Unabhängigkeitstag.', ['liste', 'Newsletter im Jahr', ['Muttertag', 'verschickt'], ['Kolumbianischer Unabhängigkeitstag', 'verschickt'], ['Weihnachten', 'verschickt']]],
     ],
@@ -149,7 +149,7 @@ export const stories = [
     built: ['Acht neue Seiten', 'Texte für Geschenkanlässe', 'Seite zum Hineinhören'], services: ['sichtbarkeit-google-ki', 'websites'],
   },
   {
-    slug: 'daniel-schuetz', work: { d: '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', bg: '#2F6B4F', alt: 'Startseite von Daniel Schütz, gebaut von Mango Studio' }, client: 'Daniel Schütz', photo: M + 'case-daniel-schuetz.webp', alt: 'Schafe am Elbdeich',
+    slug: 'daniel-schuetz', work: { d: '6af1c26e44d1357a09b312f7-site-schuetz-1440-9d6983', p: '6af1c26eae4dafae6a11a8e5-site-schuetz-390-c033cc', sb: '#16215A', bg: '#2F6B4F', alt: 'Startseite von Daniel Schütz, gebaut von Mango Studio' }, client: 'Daniel Schütz', photo: M + 'case-daniel-schuetz.webp', alt: 'Schafe am Elbdeich',
     h: 'Über Daniel Schütz stand fast nichts im Netz. Dann kam seine Website.',
     lead: 'Er trat 2026 als unabhängiger Kandidat in der Samtgemeinde Elbtalaue an. Wir haben ihm die Website gebaut, auf der Wähler ihn kennenlernen konnten.',
     glance: [['Branche', 'Kommunalpolitik'], ['Ort', 'Samtgemeinde Elbtalaue'], ['Status', 'Laufende Betreuung'], ['Website', 'danielschuetz.online', 'https://danielschuetz.online']],
@@ -172,7 +172,7 @@ export const stories = [
     who: 'Your Web Team baut Websites für Unternehmen in Neuseeland und berät sie dabei, wie sie online gefunden werden.',
     why: 'Wer Websites verkauft, muss selbst gesehen werden. Anfang 2026 erreichten die Videos des Teams nur wenige Menschen.',
     parts: [
-      ['Über 70 Videos in fünf Monaten', 'Vom ersten Einfall bis zur Veröffentlichung, mitgezählt sind auch die Testfassungen.', ['liste', 'Videoplan', ['Montag', 'veröffentlicht'], ['Mittwoch', 'veröffentlicht'], ['Freitag', 'veröffentlicht']]],
+      ['Über 70 Videos in fünf Monaten', 'Vom ersten Einfall bis zur Veröffentlichung, mitgezählt sind auch die Testfassungen.', ['reels']],
       ['Drei Fassungen von jedem Video', 'Wir haben sie gegeneinander getestet, und nur die beste kam auf das Profil.', ['liste', 'Ein Video, drei Fassungen', ['Fassung A', 'getestet', 'wa'], ['Fassung B', 'kommt aufs Profil'], ['Fassung C', 'getestet', 'wa']]],
       ['Beratung für das Team', 'Was Your Web Team den eigenen Kunden für Website, Sichtbarkeit und Marketing empfehlen kann.', ['orte', 'Was wir empfohlen haben', 'Website', 'Sichtbarkeit', 'Marketing']],
     ],
@@ -180,7 +180,7 @@ export const stories = [
     built: ['Kurzvideos', 'Beratung für das Team'], services: ['google-ads', 'ki-beratung'],
   },
   {
-    slug: 'hanseherz-immobilien', work: { d: 'work-hh-start', bg: '#8ED462', alt: 'Startseite von HanseHerz Immobilien, gebaut von Mango Studio' }, client: 'HanseHerz Immobilien', photo: M + 'foto-hamburg-rathaus.webp', alt: 'Hamburger Rathaus am Abend',
+    slug: 'hanseherz-immobilien', work: { d: 'work-hh-start', p: '6af1c26ecc1187efc25a7688-site-hanseherz-390-a7a180', sb: '#070D1F', bg: '#8ED462', alt: 'Startseite von HanseHerz Immobilien, gebaut von Mango Studio' }, client: 'HanseHerz Immobilien', photo: M + 'foto-hamburg-rathaus.webp', alt: 'Hamburger Rathaus am Abend',
     h: 'HanseHerz Immobilien tritt online endlich unter dem eigenen Namen auf.',
     lead: 'Henrike Hoppmanns begleitet Menschen in Hamburg beim Verkauf ihrer Immobilie. Wir haben dafür gesorgt, dass Google und KI-Assistenten sie als Maklerin kennen.',
     glance: [['Branche', 'Immobilien'], ['Ort', 'Hamburg'], ['Status', 'Online seit Oktober 2026'], ['Website', 'hanseherz-immobilien.de', 'https://www.hanseherz-immobilien.de']],

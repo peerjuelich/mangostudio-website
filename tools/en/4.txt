@@ -4348,3 +4348,173 @@ Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanis
 Finanz-Dashboard: der Dezember als Plan mit Einnahmen, Rechnungen und Fristen aus jedem Bereich, daneben die offene Rechnung	Finance dashboard: December as a plan with income, invoices and deadlines from every area, with the open invoice beside it
 PR-Dashboard mit Bewertungen, Kommentaren, Presse und Antworten von ChatGPT, daneben die offene Google-Bewertung mit fertiger Antwort	PR dashboard with reviews, comments, press and ChatGPT answers, with the open Google review and its prepared reply beside them
 4,9 von 5	4.9 out of 5
+Im Oktober 42‑mal am Tag, zwei Monate später 1.017‑mal. Dazwischen lag die neue Website für das Berliner Maklerbüro.	42 times a day in October, 1,017 times two months later. In between, the Berlin estate agency got its new website.
+2,6 Mio. €	2.6 million euros
+Jesús Agamez und Peer Jülich, die Gründer von Mango Studio	Jesús Agamez and Peer Jülich, the founders of Mango Studio
+Wir sind Peer und Jesús	We are Peer and Jesús
+Peer baut, Jesús plant. Zusammen sorgen wir dafür, dass Betriebe gefunden werden und weniger Arbeit liegen bleibt. Angefangen haben wir auf einem Bauernhof.	Peer builds, Jesús plans. Together we make sure that businesses get found and less work piles up. We started on a farm.
+Wie es	How it
+angefangen hat	started
+Ein Hof mit über 300 Menschen	A farm with over 300 people
+Der Michaelshof Sammatz im Wendland führt Landwirtschaft, Hofladen, Café und Bibliothek unter einem Dach. Jesús kam 2022 als Freiwilliger und leitete später das Marketing, Peer baute die Technik.	Michaelshof Sammatz in the Wendland region runs a farm, a farm shop, a café and a library under one roof. Jesús came as a volunteer in 2022 and later led the marketing, while Peer built the technology.
+Jesús und Peer auf dem Michaelshof	Jesús and Peer at Michaelshof
+Die ersten Werkzeuge	The first tools
+Ein Buch zu übersetzen dauerte rund 15 Stunden, mit unserem Programm noch eine. Dann kam ein Bildschirm für alle Finanzen. Und als der Laden Pavone sofort einen neuen Shop brauchte, setzte Peer ihn auf.	Translating a book used to take around 15 hours, and with our program it takes one. Then came a single screen for all the finances. And when the Pavone shop needed a new online store right away, Peer set it up.
+Die ganze Geschichte vom Hof	The whole story of the farm
+Peer Jülich arbeitet am Laptop am Wasser	Peer Jülich working on his laptop by the water
+Daraus wurde Mango Studio	That became Mango Studio
+Auf dem Hof haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem. Deshalb machen wir beides.	The farm taught us what helps a business: customers have to find it, and the work behind it has to run easily. Doing only one of the two solves half the problem. That is why we do both.
+Was wir	What we
+heute machen	do today
+Wir arbeiten für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.	We work for estate agencies, trades, studios and online stores in seven countries.
+Gefunden werden	Get found
+Fischer & Geserich in Berlin erscheint bei Google nach zwei Monaten 24-mal so oft.	Fischer & Geserich in Berlin appears on Google 24 times as often after two months.
+Online verkaufen	Sell online
+Juan Valdez in Neuseeland hat einen neuen Online-Shop und ein Kaffee-Abo.	Juan Valdez in New Zealand has a new online store and a coffee subscription.
+Arbeit abgeben	Hand work over
+Dreizehn Beispiele zum Ausprobieren, vom Telefonassistenten bis zum Auftrags-Radar.	Thirteen examples to try, from the phone assistant to the job radar.
+Mit wem Sie	Who you
+sprechen	talk to
+Fischer & Geserich erscheint bei Google nach zwei Monaten 24-mal so oft.	Fischer & Geserich appears on Google 24 times as often after two months.
+Studio mit Reformer-Geräten	Studio with reformer machines
+Was dem	What the
+Kunden gehört	client owns
+Alle 260 Fragen und die Antworten der vier KI-Assistenten.	All 260 questions and the answers of the four AI assistants.
+Für Studios, Hotels, Fitnessclubs und den Vergleich der Anbieter.	For studios, hotels, fitness clubs and the comparison of providers.
+Das Team veröffentlicht, wann es möchte.	The team publishes whenever it likes.
+Berlin mit Spree und Fernsehturm im Abendlicht	Berlin with the Spree and the TV tower in the evening light
+Die Website	The website
+Das Cockpit von Fischer & Geserich mit neuen Anfragen, ihrer Herkunft und einer fertigen Antwort, hier mit erfundenen Daten	The Fischer & Geserich cockpit with new enquiries, where they came from and a prepared reply, shown here with invented data
+Marktradar	Market radar
+Gebiete	Areas
+Wohnung in Pankow	Flat in Pankow
+über ChatGPT	via ChatGPT
+Haus in Falkensee	House in Falkensee
+über Google	via Google
+Erste Wohnung in Teltow	First flat in Teltow
+über Website	via website
+Zwei Zimmer in Steglitz	Two rooms in Steglitz
+Vermietung	Letting
+Herr Lenz	Mr Lenz
+Mehrfamilienhaus in Oranienburg	Apartment building in Oranienburg
+Möchte verkaufen	Wants to sell
+bis März	by March
+Geschätzter Wert	Estimated value
+430.000 bis 465.000 €	€430,000 to €465,000
+Was sie gelesen hat	What she read
+Immobilienmakler in Pankow	Estate agent in Pankow
+Was kostet der Verkauf?	What does selling cost?
+Kostenlose Bewertung	Free valuation
+Guten Tag Frau Winter, danke für Ihre Anfrage. Die Eckdaten Ihrer Wohnung in Pankow habe ich mir angesehen. Passt Ihnen Donnerstag um 17 Uhr für ein Gespräch?	Hello Ms Winter, thank you for your enquiry. I have looked at the details of your flat in Pankow. Does Thursday at 5 pm suit you for a call?
+Antwort kopieren	Copy reply
+Nachgebaut nach dem Cockpit des Büros. Namen, Texte und Zahlen sind ausgetauscht.	Rebuilt after the agency's cockpit. Names, texts and figures have been swapped.
+Nachgebaut nach dem Dashboard des Hofs. Name, Texte und Zahlen sind ausgetauscht.	Rebuilt after the farm's dashboard. Name, texts and figures have been swapped.
+nach den ersten zwei Monaten	after the first two months
+Im Oktober 2026 zeigte Google Fischer & Geserich 42‑mal am Tag, zwei Monate später 1.017‑mal.	In October 2026 Google showed Fischer & Geserich 42 times a day, two months later 1,017 times.
+Auch die 30 Gebietsseiten und jeder Fachartikel gehören dem Büro.	The 30 area pages and every article belong to the agency too.
+Timon Fischer und Lennart Geserich entscheiden, wer darin arbeiten darf.	Timon Fischer and Lennart Geserich decide who may work in it.
+Jede Anfrage und jede Bewertung bleibt beim Büro.	Every enquiry and every review stays with the agency.
+Speicherstadt in Hamburg am Abend	Hamburg's Speicherstadt in the evening
+Unter dem eigenen Namen, ohne Spuren der alten Firma.	Under its own name, with no trace of the old company.
+Neu aufgebaut, mit Hamburg als Einzugsgebiet.	Rebuilt, with Hamburg as its area.
+Zu Verkauf im Alter, Erbe, Bewertung und Ablauf.	On selling later in life, inheritance, valuation and the process.
+Das Büro kann jede Seite selbst ändern, ohne uns zu fragen.	The agency can change every page itself without asking us.
+Alles zu Praxisräumen, vom Mieten bis zur Bewertung.	Everything about medical premises, from renting to valuation.
+Andreas Klose sieht selbst, wie seine Seiten gefunden werden.	Andreas Klose sees for himself how his pages are found.
+Berge im Hochland von Kolumbien	Mountains in the Colombian highlands
+Neue Bestellung aus einem Abo	New subscription order
+Huila und Antioquia, nz.juanvaldez.com	Huila and Antioquia, nz.juanvaldez.com
+Abo von Emma R.	Subscription by Emma R.
+Aktiv	Active
+Ganze Bohne	Whole bean
+Antioquia	Antioquia
+alle 3 Wochen	every 3 weeks
+Rabatt im Abo	Subscription discount
+Nächste Bestellung	Next order
+14. Januar	14 January
+Pausieren	Pause
+nach den ersten sieben Wochen	after the first seven weeks
+Im November 2026 zeigte Google Juan Valdez 194‑mal am Tag, Mitte Dezember 1.175‑mal.	In November 2026 Google showed Juan Valdez 194 times a day, in mid-December 1,175 times.
+Produkte, Bestellungen und Abos laufen auf dem eigenen Konto der Marke.	Products, orders and subscriptions run on the brand's own account.
+Wer bestellt oder den Newsletter liest, ist Kunde von Juan Valdez.	Anyone who orders or reads the newsletter is a customer of Juan Valdez.
+Von den Geschmacksnoten bis zur Anleitung für French Press.	From the tasting notes to the French press guide.
+Waldsee beim Michaelshof Sammatz von oben	Forest lake at Michaelshof Sammatz from above
+Im Winter wollte mein Vater ihn für Brennholz fällen. Sie stellte einen Stuhl neben den Stamm und blieb dort sitzen, bis er wieder hineinging.	In the winter my father wanted to cut it down for firewood. She put a chair beside the trunk and sat there until he went inside again.
+PR-Dashboard mit Bewertungen, Social Media, KI-Antworten, Presse und Empfehlungen für die Woche, hier mit erfundenen Daten	PR dashboard with reviews, social media, AI answers, press and recommendations for the week, shown here with invented data
+KW 51, 14. bis 20. Dezember	Week 51, 14 to 20 December
+Gäste & Bewertungen	Guests & reviews
+Social Media	Social media
+KI & Google	AI & Google
+Ruf & Presse	Reputation & press
+Empfehlungen & Wochenplan	Recommendations & week plan
+Hallo Lea,	Hello Lea,
+Die Bibliothek bringt neue Gäste auf den Hof, und jetzt fehlt nur noch Platz zum Parken.	The library brings new guests to the farm, and now all that is missing is parking.
+Wochenbericht vom 14. bis 20. Dezember	Weekly report, 14 to 20 December
+Die Kennzahlen der Woche	This week in numbers
+Google-Sterne, Hof	Google stars, farm
+212 Bewertungen	212 reviews
+wie in KW 50	same as week 50
+Neue Bewertungen, letzte 14 Tage	New reviews, last 14 days
+Google, Hof und Café	Google, farm and café
++4 seit KW 50	+4 since week 50
+Beiträge diese Woche, Ziel 4	Posts this week, goal 4
++2 seit KW 50	+2 since week 50
+KI-Antworten mit dem Hof	AI answers naming the farm
+6 von 8	6 of 8
+ChatGPT und Gemini	ChatGPT and Gemini
++1 seit KW 50	+1 since week 50
+Das Wichtigste diese Woche	What matters this week
+Stark	Strong
+Gäste loben die neue Bibliothek und den ruhigen Leseraum.	Guests praise the new library and the quiet reading room.
+Im Blick	Keep an eye on
+Drei Gäste schreiben, dass der Parkplatz am Samstag voll war.	Three guests write that the car park was full on Saturday.
+Chance	Opportunity
+ChatGPT nennt den Hof als Ausflugsziel, aber mit alten Öffnungszeiten.	ChatGPT names the farm as a day trip, but with old opening hours.
+Das bleibt beim Hof, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with the farm, even if we stop working together one day.
+Finanzen, Übersetzer, PR und Shop, jeweils mit allem, was darin steht.	Finances, translator, PR and shop, each with everything in it.
+Als Dokumente, die das Team weiter bearbeiten und drucken kann.	As documents the team can keep editing and print.
+Der Laden verkauft über sein eigenes Konto.	The shop sells through its own account.
+Vom Immobilienmarkt der Elbvororte bis zur Bewertung.	From the property market in the Elbe suburbs to valuation.
+Mit derselben Beschreibung wie überall sonst im Netz.	With the same description as everywhere else online.
+Was Eigentümer in den Elbvororten vor einem Verkauf wissen wollen.	What owners in the Elbe suburbs want to know before they sell.
+Kampagnen, Suchbegriffe und Ergebnisse vom ersten Tag an.	Campaigns, search terms and results from day one.
+Mit Formular und Telefonnummer für eilige Sendungen.	With a form and a phone number for urgent shipments.
+Geprüft und sortiert, direkt dort, wo das Team arbeitet.	Checked and sorted, right where the team works.
+Konzert mit Bühnenlicht	Concert with stage lights
+Alle 250 Fragen und die Anlässe, bei denen die Band genannt wird.	All 250 questions and the occasions where the band is named.
+Für Hochzeit, Ball, Firmenfeier und Dinner.	For weddings, balls, company parties and dinners.
+Von den Hochzeitsportalen bis zum Branchenbuch.	From the wedding portals to the business directory.
+Der Shop läuft weiter auf der eigenen Adresse.	The shop keeps running on its own address.
+Jeder Text ist von Nessa Altura freigegeben.	Every text has been approved by Nessa Altura.
+So sieht sie, bei welchen Geschenkfragen ihr Name fällt.	So she sees which gift questions bring up her name.
+Daniel Schütz auf einer Bank am Deich, Bild aus seinem Film	Daniel Schütz on a bench by the dyke, a frame from his film
+Sieben Seiten auf seinem eigenen Namen.	Seven pages under his own name.
+Er kann sie auch nach der Wahl weiter nutzen.	He can keep using them after the election.
+Folgen	Follow
+Über 70 Kurzvideos, auch die Testfassungen.	Over 70 short videos, test versions included.
+Abonnenten und Auswertungen bleiben beim Team.	Followers and statistics stay with the team.
+Getreidefeld am Abend	Grain field in the evening
+Verträge, Rechnungen und Fristen aus jedem Bereich.	Contracts, invoices and deadlines from every area.
+Der Hof entscheidet, wer welche Zahlen sieht.	The farm decides who sees which figures.
+Regale einer Bibliothek	Library shelves
+Das Team lädt jedes neue Buch selbst hoch.	The team uploads each new book itself.
+Als Dokumente, zum Bearbeiten, Drucken und Weitergeben.	As documents to edit, print and pass on.
+Weg durch Wiesen bei Sonnenaufgang	Path through meadows at sunrise
+Mit jedem Wochenbericht, den es bisher gab.	With every weekly report so far.
+Das Team entscheidet, was es davon umsetzt.	The team decides what to act on.
+Straße mit Läden	Street with shops
+Der Laden meldet sich selbst an und verwaltet alles dort.	The shop signs in itself and manages everything there.
+Übernommen aus dem alten System, bereit für jedes neue.	Carried over from the old system, ready for any new one.
+Das bleibt bei Calla REF, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Calla REF, even if we stop working together one day.
+Das bleibt bei Fischer & Geserich, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Fischer & Geserich, even if we stop working together one day.
+Das bleibt bei HanseHerz Immobilien, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with HanseHerz Immobilien, even if we stop working together one day.
+Das bleibt bei Immobilien Klose, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Immobilien Klose, even if we stop working together one day.
+Das bleibt bei Juan Valdez, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Juan Valdez, even if we stop working together one day.
+Das bleibt bei Maak Immobilien, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Maak Immobilien, even if we stop working together one day.
+Das bleibt bei Cargobolt, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Cargobolt, even if we stop working together one day.
+Das bleibt bei The Jetset Society, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with The Jetset Society, even if we stop working together one day.
+Das bleibt bei Autorenexpress, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Autorenexpress, even if we stop working together one day.
+Das bleibt bei Daniel Schütz, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Daniel Schütz, even if we stop working together one day.
+Das bleibt bei Your Web Team, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Your Web Team, even if we stop working together one day.
+Das bleibt bei Pavone, auch wenn wir einmal nicht mehr zusammenarbeiten.	This stays with Pavone, even if we stop working together one day.
+4,7	4.7

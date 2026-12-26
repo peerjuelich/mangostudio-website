@@ -1,21 +1,19 @@
 ---
-// The cockpit of the Berlin agency, redrawn for an invented one: enquiries with their homes, the open one in full. Names, streets and figures are made up.
-const nav = ['M4 6h16v12H4zM4 7l8 6 8-6', 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM16 16l5 5', 'M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z', 'M6 3h9l4 4v14H6zM9 12h7M9 16h5'];
-const an = [['d-wohnung', 'Frau Winter', 'Verkauft eine Wohnung in Pankow', '9:12', 1], ['d-haus1', 'Herr Osei', 'Möchte sein Haus in Falkensee bewerten lassen', '8:40', 1], ['d-haus2', 'Familie Brandt', 'Sucht drei Zimmer in Weißensee', 'Gestern'], ['d-haus3', 'Frau Demir', 'Fragt nach dem Altbau am Park', 'Gestern']];
-const su = [['wohnung verkaufen pankow', 3], ['makler falkensee', 2], ['immobilie bewerten teltow', 5]];
+// The cockpit of Fischer & Geserich in its own design (night blue, gold, Marcellus), with names, places and figures swapped.
+const nav = [['Posteingang', 'M4 13h4l1.500 3h5L16 13h4M5.500 5h13L20 13v6H4v-6z', 3], ['Marktradar', 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12l6-6'], ['Gebiete', 'M12 21s7-6.200 7-11.500a7 7 0 1 0-14 0C5 14.800 12 21 12 21zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z'], ['Sichtbarkeit', 'M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z'], ['Bewertungen', 'M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z'], ['Ergebnis', 'M4 19h16M6 15l4-5 3 3 5-7']];
+const an = [['Frau Winter', 'Verkauf', 'Wohnung in Pankow', 'ChatGPT', '9:12', 1], ['Herr Osei', 'Bewertung', 'Haus in Falkensee', 'Google', '8:40', 1], ['Familie Brandt', 'Finanzierung', 'Erste Wohnung in Teltow', 'Website', '8:05', 1], ['Frau Demir', 'Vermietung', 'Zwei Zimmer in Steglitz', 'Google', 'Gestern'], ['Herr Lenz', 'Verkauf', 'Mehrfamilienhaus in Oranienburg', 'ChatGPT', 'Gestern']];
 ---
-<div class="fz dx dx-m dx-k" role="img" aria-label="Cockpit für ein Maklerbüro mit neuen Anfragen, Plätzen bei Google und Bewertungen, hier mit erfundenen Daten"><div class="fz-i" aria-hidden="true">
-  <div class="fz-n"><ul>{nav.map((p, i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg></li>)}</ul></div>
-  <div class="fz-m">
-    <div class="dx-t"><b>Anfragen</b><p>4 seit gestern</p></div>
-    <div class="dx-w">
-      <div class="dx-l"><ul>{an.map(([b, n, t, z, neu], i) => <li class={i ? undefined : 'is-on'}><i><img src={`/m/${b}.webp`} alt="" loading="lazy" /></i><p><b>{n}</b>{t}</p><span class={neu ? 'is-n' : undefined}>{z}</span></li>)}</ul>
-        <div class="k-g"><b>Ihre Plätze bei Google</b>{su.map(([t, p]) => <p><span>{t}</span><b>Platz {p}</b></p>)}</div></div>
-      <div class="dx-o">
-        <img class="k-b" src="/m/d-wohnung.webp" alt="" width="900" height="420" loading="lazy" />
-        <div class="k-h"><p><b>Frau Winter</b>Wohnung in Pankow, 3 Zimmer, 84 m²</p><p class="fz-x"><u class="is-b">Anrufen</u><u>Termin vorschlagen</u></p></div>
-        <q>Wir ziehen im März um und möchten die Wohnung vorher verkaufen. Am besten erreichen Sie mich ab 17 Uhr.</q>
-        <div class="o-z"><div><b>Neue Bewertung</b><p>„Von der Bewertung bis zum Notar immer dieselbe Ansprechpartnerin.“</p><p class="fz-x"><u>Antwort ansehen</u></p></div><div><b>Artikel der Woche</b><p>Wer zahlt die Maklerprovision?</p><p class="fz-x"><u>Freigeben</u></p></div></div>
+<div class="fz ck" role="img" aria-label="Das Cockpit von Fischer & Geserich mit neuen Anfragen, ihrer Herkunft und einer fertigen Antwort, hier mit erfundenen Daten"><div class="fz-i" aria-hidden="true">
+  <div class="ck-n"><img src="/m/6af8714b03f075364cdab88f-r19-logo-fischer-geserich-ink-2870ad.svg" alt="" loading="lazy" /><ul>{nav.map(([n, p, z], i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg>{n}{z && <u>{z}</u>}</li>)}</ul></div>
+  <div class="ck-m">
+    <div class="ck-h"><b>Posteingang</b><p><span class="is-on">Alle</span><span>Verkauf</span><span>Bewertung</span><span>Finanzierung</span></p></div>
+    <div class="ck-g">
+      <ul>{an.map(([n, a, o, q, z, neu], i) => <li class={i ? undefined : 'is-on'}><p><b>{n}</b><time class={neu ? 'is-n' : undefined}>{z}</time></p><span>{o}</span><em>{a}</em><em class="is-q">über {q}</em></li>)}</ul>
+      <div class="ck-d">
+        <p class="ck-t"><b>Frau Winter</b><span>Wohnung in Pankow, 3 Zimmer, 84 m²</span></p>
+        <dl><div><dt>Gefunden über</dt><dd>ChatGPT</dd></div><div><dt>Möchte verkaufen</dt><dd>bis März</dd></div><div><dt>Geschätzter Wert</dt><dd>430.000 bis 465.000 €</dd></div></dl>
+        <div class="ck-w"><p>Was sie gelesen hat</p><ol><li>Immobilienmakler in Pankow</li><li>Was kostet der Verkauf?</li><li>Kostenlose Bewertung</li></ol></div>
+        <div class="ck-a"><p>Antwort liegt bereit</p><q>Guten Tag Frau Winter, danke für Ihre Anfrage. Die Eckdaten Ihrer Wohnung in Pankow habe ich mir angesehen. Passt Ihnen Donnerstag um 17 Uhr für ein Gespräch?</q><p class="ck-b"><u>Antwort kopieren</u><u>Anrufen</u></p></div>
       </div>
     </div>
   </div>

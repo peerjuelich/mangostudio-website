@@ -15,7 +15,7 @@ import { industries } from '../../data/nav.js';
 export function getStaticPaths() { return demoPages.map((d) => ({ params: { slug: d.s }, props: { d } })); }
 const { d } = Astro.props;
 const url = `https://mangostudio.ai/demos/${d.s}`, i = demoPages.indexOf(d);
-const [name, category, , next] = demoMeta[d.k], more = next.map((k) => demoPageBy[k]);
+const [name, category, , next] = demoMeta[d.k], first3 = next.map((k) => demoPageBy[k]), more = [...first3, ...Object.values(demoPageBy).filter((x) => x.k !== d.k && !first3.includes(x))];
 const fixed = d.pr[0][1].startsWith('Festpreis');
 const faq = [[`Was kostet ${name}?`, fixed ? `Den Festpreis nennen wir Ihnen nach dem ersten Gespräch und bevor wir anfangen. ${d.pr[0][2]} Das Gespräch kostet nichts und dauert 30 Minuten.` : `Der Preis beginnt bei ${d.pr[0][1].replace('ab ', '')}. ${d.pr[0][2]} Den genauen Festpreis kennen Sie, bevor wir anfangen.`], ...d.f];
 const first = d.a.match(/^.+?[.!?](?=\s|$)/)[0];
@@ -54,7 +54,7 @@ const schema = [
   <Faq faq={faq} h="Häufige Fragen" />
 
   <section class="sx is-tight" aria-labelledby="h-we"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-we">Weitere Demos</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
-    <ul class="dms">{more.map((x) => <li><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>{x.c}</span><b>{x.n}</b></a></li>)}</ul><p class="more"><a class="tl-a" href={d.b}>Mehr für {trade}</a></p></div></section>
+    <ul class="dms" data-next="demos" data-k={d.s}>{more.map((x, n) => <li data-k={x.s} hidden={n > 2}><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>{x.c}</span><b>{x.n}</b></a></li>)}</ul><script is:inline src="/js/next.js"></script><p class="more"><a class="tl-a" href={d.b}>Mehr für {trade}</a></p></div></section>
 
   <Cta h="Sollen wir es für Ihren Betrieb bauen?" />
   {d.k !== 'radar' && <><script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script></>}

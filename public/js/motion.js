@@ -53,3 +53,9 @@
   };
   if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
 })();
+// Short clips play without sound while they are on screen
+(function () {
+  if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData)) return;
+  var io = new IntersectionObserver(function (x) { x.forEach(function (e) { var v = e.target; if (e.isIntersecting) { v.muted = true; var p = v.play(); p && p.catch(function () {}); } else v.pause(); }); }, { threshold: .25 });
+  document.querySelectorAll('video[data-clip]').forEach(function (v) { io.observe(v); });
+})();
