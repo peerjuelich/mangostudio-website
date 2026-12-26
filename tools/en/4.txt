@@ -4254,3 +4254,18 @@ offen	open
 6 offen	6 open
 5 offen	5 open
 Über WhatsApp	Via WhatsApp
+19:47	7:47 pm
+19:48	7:48 pm
+19:49	7:49 pm
+19:50	7:50 pm
+8:00	8:00 am
+Donnerstag um 10 Uhr ist er frei. Passt Ihnen das?	He's free on Thursday at 10. Does that suit you?
+Donnerstag um 10, das passt.	Thursday at 10, that works.
+Wunderbar, ich habe es eingetragen. Die Bestätigung kommt gleich per WhatsApp.	Lovely. It is in the calendar. The confirmation will reach you on WhatsApp in a moment.
+Haben Sie sonst noch eine Frage?	Is there anything else you would like to know?
+Nein, das war es schon. Vielen Dank.	No, that was everything. Thank you.
+Gerne, Frau Berger. Einen schönen Abend noch.	You are welcome, Ms Berger. Have a lovely evening.
+Studio für Steinzeug	Stoneware Studio
+https://www.studio-steinzeug.example	https://www.stoneware-studio.example
+So entsteht eine blaue Glasur	How a blue glaze is made
+Die Farbe kommt erst im Ofen. Deshalb gleicht keine Vase der anderen.	The colour only appears in the kiln. That is why no two vases are alike.

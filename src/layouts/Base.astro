@@ -87,7 +87,7 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <Header />
     <main id="inhalt"><slot /></main>
     <Footer />
-    <dialog class="bk" id="bk" aria-label="Gespräch buchen"><Book /><button class="bk-x" type="button" aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button></dialog>
+    <dialog class="bk" id="bk" aria-label="Gespräch buchen"><button class="bk-x" type="button" aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button><Book /></dialog>
     <script is:inline src="/js/motion.js" defer></script>
     <script is:inline src="/js/book.js" defer></script>
   </body>

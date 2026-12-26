@@ -14,7 +14,7 @@ export const extra = {
       ['19:48', 'Sie fragt nach einem Termin in dieser Woche. Die Rezeption sieht in Ihrem Kalender nach und nennt zwei freie Zeiten.'],
       ['19:49', 'Die Kundin nimmt Donnerstag, 10 Uhr. Der Termin steht im Kalender, die Bestätigung kommt per WhatsApp.'],
       ['19:50', 'Sie hat noch eine Frage, die ein Mensch klären soll. Die Rezeption schreibt sie auf und verspricht einen Rückruf.'],
-      ['08:00', 'Ihr Team sieht am Morgen den neuen Termin und eine Notiz für den Rückruf, mit Name, Nummer und Anliegen.'],
+      ['8:00', 'Ihr Team sieht am Morgen den neuen Termin und eine Notiz für den Rückruf, mit Name, Nummer und Anliegen.'],
     ] },
     steps: [['Fragen sammeln', 'Wir hören uns an, was Ihre Kunden am häufigsten wissen wollen.'], ['Regeln festlegen', 'Sie bestimmen, was die Rezeption sagen und buchen darf und wann sie an einen Menschen übergibt.'], ['Probe anrufen', 'Sie und Ihr Team rufen selbst an und stellen schwierige Fragen, bevor Kunden es tun.'], ['Einschalten', 'Zuerst nach Feierabend, dann so weit, wie Sie möchten.']],
     read: ['ki-rezeption', 'praxis-bei-google-und-chatgpt-gefunden-werden', 'restaurant-bei-google-und-chatgpt', 'in-meiner-stadt-bei-google-gefunden-werden'],

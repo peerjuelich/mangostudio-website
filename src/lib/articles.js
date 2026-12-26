@@ -33,11 +33,13 @@ function parse(file) {
   });
   // Tables scroll sideways on phones instead of breaking the page.
   const body = once.trim().replace(/<table>/g, '<div class="ar-tbl"><table>').replace(/<\/table>/g, '</table></div>');
+  // On phones a table with three or more columns becomes a list; every cell knows the name of its column.
+  const labelled = body.replace(/<div class="ar-tbl"><table>[\s\S]*?<\/table>/g, (t) => { const h = [...t.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => plain(m[1]).replace(/"/g, '&quot;')); return h.length < 3 || !/<thead/.test(t) ? t : t.replace('ar-tbl', 'ar-tbl is-3').replace(/<tbody>[\s\S]*<\/tbody>/, (b) => b.replace(/<tr>([\s\S]*?)<\/tr>/g, (_, r) => { let i = 0; return '<tr>' + r.replace(/<(td|th)([^>]*)>/g, (_, q, a) => `<${q}${a} data-l="${h[i++] || ''}">`) + '</tr>'; })); });
   return {
     slug: data.slug, name: data.name, category: data.category, categorySlug: (categories.find((c) => c.name === data.category) || {}).slug || slugify(data.category),
     seoTitle: data.seo_title, description: data.meta_description || desc(data.answer), answer: data.answer,
     readingTime: data.reading_time, offerPage: data.offer_page, writtenOn: String(data.written_on), date: iso(data.written_on), updatedOn: data.updated_on ? String(data.updated_on) : '', changed: iso(data.updated_on || data.written_on), cover: String(data.cover_words || '').split('|').map((x) => x.trim()),
-    body, sources: sources.trim(), faq,
+    body: labelled, sources: sources.trim(), faq,
   };
 }
 

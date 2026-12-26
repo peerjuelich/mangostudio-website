@@ -20,7 +20,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ContactPage', name
       <div>
         <h1 id="h1">Was kostet Sie gerade <em>Zeit oder Kunden?</em></h1>
         <p class="ph-l">Erzählen Sie es Peer in 30 Minuten. Danach wissen Sie, was sich zuerst lohnt und was es kostet.</p>
-        <ul class="kw">{ways.map(([t, d, l, u]) => <li><a href={u}><div><b>{t}</b><span>{d}</span></div><i>{l}</i></a></li>)}</ul>
+        <ul class="kw">{ways.map(([t, d, l, u]) => <li><a href={u} target={/wa.me/.test(u) ? '_blank' : undefined} rel={/wa.me/.test(u) ? 'noopener' : undefined}><div><b>{t}</b><span>{d}</span></div><i>{l}</i></a></li>)}</ul>
         <p class="kw-a">Mango Studio, Im Dorfe 11, 29490 Neu Darchau</p>
       </div>
       <div class="kcb">
