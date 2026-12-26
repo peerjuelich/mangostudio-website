@@ -1,0 +1,32 @@
+---
+// The example dashboard for "Software nach Maß": the week of an invented joinery. Every name and figure is made up.
+import Ico from './Ico.astro';
+const nav = [['Heute', 'house'], ['Aufträge', 'box', 14], ['Wochenplan', 'cal'], ['Material', 'stack', 2], ['Team', 'people'], ['Angebote', 'doc', 3], ['Auswertung', 'chart']];
+const kpi = [['Aufträge in Arbeit', '14', 'box', '3 mehr als letzte Woche'], ['Fertig bis Freitag', '5', 'check', 'alle im Plan'], ['Heute im Team', '11 von 12', 'people', 'Jonas ist auf Lehrgang'], ['Werkstatt ausgelastet', '86 %', 'chart', 'Platz ab dem 18. Januar']];
+const days = [['Mo', '11.'], ['Di', '12.'], ['Mi', '13.'], ['Do', '14.'], ['Fr', '15.']];
+// [station, who, [[start day 0-5, length, job, note, colour, state]]]
+const plan = [
+  ['Zuschnitt', 'Meike', [[0, 1.5, 'Küche Behrens', '18 Platten', 0, 'ok'], [1.5, 1.5, 'Praxis Lüders', 'Empfang', 1, 'on'], [3.2, 1.7, 'Schrank Osei', 'Eiche', 3]]],
+  ['Kanten und CNC', 'Tarek', [[.6, 1.6, 'Küche Behrens', '42 Teile', 0, 'on'], [2.4, 1.5, 'Praxis Lüders', '26 Teile', 1], [4.1, .9, 'Schrank Osei', '', 3]]],
+  ['Montage', 'Ruth, Paul', [[0, 1.2, 'Tür Altmarkt 4', '', 2, 'ok'], [1.6, 1.9, 'Küche Behrens', 'Korpusse', 0, 'on'], [3.7, 1.3, 'Praxis Lüders', '', 1]]],
+  ['Lackieren', 'Ines', [[1, 1.4, 'Tür Altmarkt 4', 'Trocknet bis 14 Uhr', 2, 'on'], [3.4, 1.6, 'Küche Behrens', 'Fronten', 0]]],
+  ['Beim Kunden', 'Bernd, Ali', [[.2, 1.1, 'Treppe Kolb', 'Aufmaß', 3, 'ok'], [1.6, .9, 'Praxis Lüders', '8:00 Uhr', 1, 'on'], [4, 1, 'Tür Altmarkt 4', 'Einbau', 2]]],
+];
+const now = [['warn', 'Scharniere für Küche Behrens fehlen', 'Lieferung Mittwoch möglich', 'Bestellen'], ['truck', 'Praxis Lüders, Aufmaß Empfang', 'Heute 8:00 Uhr, Bernd und Ali', 'Route'], ['doc', 'Angebot Treppe Kolb wartet auf Sie', '6.840 €, geschrieben aus dem Aufmaß', 'Prüfen']];
+const mat = [['Eiche, 19 mm', 72, '14 Platten'], ['Multiplex Birke', 48, '9 Platten'], ['Scharniere', 9, '12 Stück'], ['Hartwachsöl', 64, '8 Liter']];
+---
+<div class="fz tsl" role="img" aria-label="Beispiel-Dashboard einer Tischlerei mit Wochenplan, Aufträgen, Team und Material"><div class="fz-i" aria-hidden="true">
+  <div class="fz-n"><p class="fz-f"><i>N</i><b>Tischlerei Nordholz</b></p><ul>{nav.map(([n, ic, z], i) => <li class={i ? undefined : 'is-on'}><Ico n={ic} />{n}{z && <u>{z}</u>}</li>)}</ul><p class="fz-w"><i>KN</i><span><b>Karin</b>Werkstattleitung</span></p></div>
+  <div class="fz-m">
+    <div class="fz-t"><p>Guten Morgen, Karin</p><span class="fk-q"><Ico n="search" />Auftrag, Kunde oder Material</span></div>
+    <ul class="tsl-k">{kpi.map(([a, b, ic, c]) => <li><i><Ico n={ic} /></i><p>{a}<b>{b}</b><span>{c}</span></p></li>)}</ul>
+    <div class="tsl-g">
+      <div class="fz-p tsl-p"><p class="fz-h"><b>Wochenplan</b><span>Woche 3, 11. bis 15. Januar</span></p>
+        <div class="tsl-d"><span></span>{days.map(([d, n], i) => <b class={i === 1 ? 'is-on' : undefined}>{d}<em>{n}</em></b>)}</div>
+        {plan.map(([st, who, jobs]) => <div class="tsl-r"><p><b>{st}</b>{who}</p><div>{jobs.map(([s, l, j, n, c, z]) => <span class={`c${c} is-${z || 'wa'}`} style={`left:${s * 20}%;width:calc(${l * 20}% - .3em)`}><b>{j}</b>{l > 1.3 && n}</span>)}</div></div>)}
+      </div>
+      <div class="fz-p tsl-n"><p class="fz-h"><b>Heute wichtig</b><span>3 Punkte</span></p><ul>{now.map(([ic, t, d, b]) => <li><i><Ico n={ic} /></i><span><b>{t}</b>{d}</span><u>{b}</u></li>)}</ul></div>
+      <div class="fz-p tsl-m"><p class="fz-h"><b>Material</b><span>Bestand im Lager</span></p><ul>{mat.map(([n, w, t]) => <li class={w < 20 ? 'is-r' : undefined}><span>{n}</span><i><u style={`width:${w}%`}></u></i><b>{t}</b></li>)}</ul></div>
+    </div>
+  </div>
+</div></div>

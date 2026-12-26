@@ -1,8 +1,10 @@
 ---
 // Finished work on screen: one desktop capture, one phone capture, on the client's own colour.
+import { stories } from '../data/stories.js';
 const { w } = Astro.props;
+const url = stories.find((s) => s.work?.d === w.d)?.glance.find((g) => g[2])?.[1];
 ---
 <div class="wk" style={`--wk:${w.bg}`}>
-  <img class="wk-d" src={`/m/${w.d}.webp`} alt={w.alt} width="1280" height="800" loading="lazy" />
+  <div class="wk-w"><p class="win-b" aria-hidden="true"><i></i><i></i><i></i><span>{url}</span></p><img src={`/m/${w.d}.webp`} alt={w.alt} loading="lazy" /></div>
   {w.p && <img class="wk-p" src={`/m/${w.p}.webp`} alt="" width="520" height="1126" loading="lazy" />}
 </div>

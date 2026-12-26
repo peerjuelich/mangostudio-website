@@ -12,6 +12,7 @@ import Calc from '../components/Calc.astro';
 import Ask from '../components/Ask.astro';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
+import Szene from '../components/Szene.astro';
 import { apps } from '../data/apps.js';
 import rev from '../../content/bewertungen.json';
 import all from '../../content/industries.json';
@@ -55,7 +56,7 @@ const schema = [
   <section class="trx" id="hoeren" aria-labelledby="h-ho">
     <div class="wx">
       <div class="trx-h"><h2 id="h-ho">Kommt Ihnen das bekannt vor?</h2><p>Drei Sätze, die wir oft hören, und was dagegen hilft.</p></div>
-      <ul class="hrz">{d.heard.slice(0, 3).map((h, i) => <li><p class="hrz-q">„{h}“</p><p class="hrz-a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg><span>Das bauen wir dafür</span>{d.heard_fix[i]}</p></li>)}</ul>
+      <ul class="hrz">{d.heard.slice(0, 3).map((h, i) => <li><Szene t={h} v={i + 1} /><p class="hrz-q">„{h}“</p><p class="hrz-a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg><span>Das bauen wir dafür</span>{d.heard_fix[i]}</p></li>)}</ul>
     </div>
   </section>
 

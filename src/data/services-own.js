@@ -33,7 +33,7 @@ export const extra = {
   },
   'crm': {
     who: ['Anfragen kommen über fünf Wege herein, und manche werden erst Tage später gesehen.', 'Sie schicken Angebote hinaus und haken selten nach, weil im Alltag die Zeit fehlt.', 'Ihr jetziges CRM kostet pro Nutzer, und die Hälfte des Teams schreibt trotzdem auf Zettel.'],
-    own: { type: 'wege', h: 'Der Weg einer Anfrage', p: 'Fünf Schritte von der ersten Nachricht bis zum Auftrag. Wählen Sie Ihre Branche und tippen Sie auf einen Schritt, das Programm zeigt ihn darunter.', rows: [
+    own: { type: 'wege', h: 'Der Weg einer Anfrage', p: 'Fünf Schritte von der ersten Nachricht bis zum Auftrag.', rows: [
       ['Eingang', 'Jemand füllt Ihr Formular aus oder schreibt per WhatsApp. Der Kontakt steht sofort im CRM.'],
       ['Zuständig', 'Die Anfrage landet bei der richtigen Person, und sie bekommt eine Nachricht aufs Handy.'],
       ['Angebot', 'Preis, Datum und Dokument liegen beim Kontakt, sodass jeder im Team Bescheid weiß.'],

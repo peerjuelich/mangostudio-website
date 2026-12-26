@@ -4,6 +4,8 @@ import { updated } from '../../data/updated.js';
 import Base from '../../layouts/Base.astro';
 import Demo from '../../components/Demo.astro';
 import Radar from '../../components/Radar.astro';
+import Ico from '../../components/Ico.astro';
+import { icon } from '../../data/ikone.js';
 import Weg from '../../components/Weg.astro';
 import Faq from '../../components/Faq.astro';
 import Ask from '../../components/Ask.astro';
@@ -33,12 +35,12 @@ const schema = [
       <h1 id="h1">{d.h}</h1>
       <p class="ph-l">{d.l}</p>
     </div></div>
-    {d.k === 'radar' ? <Radar title="Probieren Sie es aus" text="Wählen Sie Ihr Gewerk, schieben Sie das Baujahr und tippen Sie auf ein leuchtendes Haus." /> : <div class="wx px-solo"><Demo k={d.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={['/kontakt', 'Für meinen Betrieb besprechen']} /></div>}
+    {d.k === 'radar' ? <Radar title="Welche Häuser brauchen als Nächstes Arbeit?" text="" /> : <div class="wx px-solo"><Demo k={d.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={['/kontakt', 'Für meinen Betrieb besprechen']} /></div>}
   </section>
 
   <section class="sx is-tight" aria-labelledby="h-an"><div class="wx lnd-a"><h2 class="h2" id="h-an">{d.q}</h2><p>{d.a}</p></div></section>
 
-  <section class="sx is-tight" aria-labelledby="h-st"><div class="wx"><h2 class="h2" id="h-st">So läuft es bei Ihnen</h2><ol class="dpg-s">{d.st.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol></div></section>
+  <section class="sx is-tight" aria-labelledby="h-st"><div class="wx"><h2 class="h2" id="h-st">So läuft es bei Ihnen</h2><ol class="dpg-s">{d.st.map(([h, p]) => <li><i class="ikt" aria-hidden="true"><Ico n={icon(h)} /></i><h3>{h}</h3><p>{p}</p></li>)}</ol></div></section>
 
   {d.k === 'fracht' && <Weg only="logistik" />}
 

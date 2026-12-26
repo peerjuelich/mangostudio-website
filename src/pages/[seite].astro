@@ -1,4 +1,6 @@
 ---
+import Ico from '../components/Ico.astro';
+import { icon } from '../data/ikone.js';
 import { updated } from '../data/updated.js';
 // One page for one thing people type into Google. Content in src/data/landing.js.
 import Beleg from '../components/Beleg.astro';
@@ -50,7 +52,7 @@ const schema = [
   <section class="sx is-tight" aria-labelledby="h-in">
     <div class="wx">
       <h2 class="h2" id="h-in">{l.ih}</h2>
-      <ul class="sv-l">{l.inc.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
+      <ul class="sv-l">{l.inc.map(([h, p]) => <li><i class="ikt" aria-hidden="true"><Ico n={icon(h)} /></i><h3>{h}</h3><p>{p}</p></li>)}</ul>
     </div>
   </section>
 

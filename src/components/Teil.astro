@@ -1,18 +1,22 @@
 ---
 // The picture of one part of a client's project. [type, ...content]; content repeats what the text says, nothing more.
 import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; import Buch from './BuchApp.astro'; import Cockpit from './Cockpit.astro'; import Phone from './Phone.astro';
+import Ico from './Ico.astro'; import { icon } from '../data/ikone.js';
 const { v } = Astro.props; const [k, ...d] = v;
+// Where a step stands: a plan starts with its first step, finished work is done
+const plan = d.some((x) => /Nächstes|^Heute$|^Diesen Monat$/.test(x[0] + '\n' + x[1]) || x[0] === 'Heute' || /Nächstes/.test(x[1]));
+const when = (a, b, n) => !plan ? 'ok' : n === 0 ? 'on' : 'wa';
 const ok = 'M6.500 12.500l3.500 3.500 7.500-8';
 ---
 <div class={`tlx is-${k}`} aria-hidden="true">
   {k === 'bild' && <div class="tl-w"><p class="win-b"><i></i><i></i><i></i><span>{d[1]}</span></p><img src={`/m/${d[0]}.webp`} alt="" loading="lazy" /></div>}
   {k === 'fon' && <Phone><img class="fon-p" src={`/m/${d[0]}.webp`} alt="" loading="lazy" /></Phone>}
   {k === 'fragen' && <div class="tl-q">{d.map((t, i) => <p class={i % 2 ? 'is-r' : undefined}>{t}</p>)}</div>}
-  {k === 'liste' && <div class="tl-l"><p>{d[0]}</p><ul>{d.slice(1).map(([a, b, x]) => <li class={x ? 'is-' + x : undefined}><i><svg viewBox="0 0 24 24"><path d={x === 'no' ? 'M7 7l10 10M17 7L7 17' : ok} /></svg></i><span>{a}</span><b>{b}</b></li>)}</ul></div>}
+  {k === 'liste' && <div class="tl-l"><p>{d[0]}</p><ul>{d.slice(1).map(([a, b, x]) => <li class={x ? 'is-' + x : undefined}><i><Ico n={icon(a)} /></i><span>{a}</span><b>{b}</b></li>)}</ul></div>}
   {k === 'orte' && <div class="tl-o"><p><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z" /></svg>{d[0]}</p><ul>{d.slice(1).map((t, i) => <li class={i % 5 === 1 ? 'is-on' : undefined}>{t}</li>)}</ul></div>}
   {k === 'seite' && <div class="tl-w"><p class="win-b"><i></i><i></i><i></i><span>{d[0]}</span></p><div class="tl-s" style={d[3] ? `background-image:linear-gradient(90deg,rgba(18,12,8,.78),rgba(18,12,8,.15)),url(/m/${d[3]}.webp)` : undefined}><p>{d[1]}</p><b>{d[2]}</b><u>{d[4] || 'Mehr erfahren'}</u></div></div>}
   {k === 'post' && <div class="tl-m"><p class="tl-mh"><i>{d[0][0]}</i><span><b>{d[0]}</b>{d[1]}</span></p><p class="tl-mt">{d[2]}</p>{d[3] && <p>{d[3]}</p>}<p class="tl-mb"><u>{d[4]}</u></p></div>}
-  {k === 'kette' && <ol class="tl-kt">{d.map(([a, b]) => <li class={d.some((x) => /Nächstes/.test(x[1])) ? 'is-wa' : undefined}><i><svg viewBox="0 0 24 24"><path d={ok} /></svg></i><span><b>{a}</b>{b}</span></li>)}</ol>}
+  {k === 'kette' && <ol class="tl-kt">{d.map(([a, b], n) => <li class={'is-' + (when(a, b, n))}><i><Ico n={icon(a)} /></i><span><b>{a}</b>{b}</span><em>{when(a, b, n) === 'ok' ? <svg viewBox="0 0 24 24"><path d={ok} /></svg> : null}{{ ok: 'Erledigt', on: 'Läuft', wa: 'Geplant' }[when(a, b, n)]}</em></li>)}</ol>}
   {k === 'suche' && <div class="tl-g"><p><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM16 16l5 5" /></svg>{d[0]}</p><div><span>{d[1]}</span><b>{d[2]}</b><em>{d[3]}</em></div></div>}
   {k === 'scan' && <div class="tb"><div class="tb-p is-alt"><b>4</b><em>The old pear tree</em><p>Nobody remembered who had planted it. It stood at the end of the wall, older than the house.</p><i></i></div><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg><div class="tb-t"><span>Erkannter Text</span><b>The old pear tree</b><p>Nobody remembered who had planted it. It stood at the end of the wall, older than the house.</p></div></div>}
   {k === 'lauf' && <div class="tb-l"><p><b>Ein ganzes Buch</b><span>214 Seiten, 12 Kapitel</span></p><ol>{Array.from({ length: 12 }, (_, n) => <li class:list={[n < 8 && 'is-ok', n === 8 && 'is-on']}><i></i><span>{n + 1}</span></li>)}</ol><p class="tb-u"><span>Gestartet 9:00 Uhr</span><b>Fertig gegen 10:00 Uhr</b></p></div>}

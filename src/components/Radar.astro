@@ -1,16 +1,15 @@
 ---
 // The Auftrags-Radar: a town the visitor searches. Scene: src/scripts/town.js, loaded only when it comes near the screen.
-const { h = 'h2', title = 'Welche Häuser in Ihrer Stadt brauchen Sie als Nächstes?', text = 'Der Auftrags-Radar findet sie, bevor jemand anderes anruft. Wählen Sie Ihr Gewerk und tippen Sie auf ein leuchtendes Haus.', link } = Astro.props;
+const { h = 'h2', title = 'Welche Häuser in Ihrer Stadt brauchen Sie als Nächstes?', text = 'Der Auftrags-Radar findet sie, bevor jemand anderes anruft.', link } = Astro.props;
 const T = h;
 const trades = [['dach', 'Dach'], ['heizung', 'Heizung'], ['solar', 'Solar'], ['fenster', 'Fenster']];
 ---
 <section class="twn" aria-labelledby="h-rd" data-rd>
   <img class="twn-0" src="/m/stadt-start.webp" alt="" width="1600" height="1000" fetchpriority="high" />
   <canvas aria-label="Modell einer Stadt, in dem passende Häuser aufleuchten"></canvas>
-  <p class="twn-tip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 11V6.500a1.500 1.500 0 0 1 3 0V11m0-1.500a1.500 1.500 0 0 1 3 0V12m0-1a1.500 1.500 0 0 1 3 0v3.500c0 3.500-2 6-5.500 6S7 19 5.800 16.300L4.600 13.600c-.5-1.200.9-2 1.800-1.100L8 14" /></svg>Halten und ziehen, um die Stadt zu drehen</p>
   <div class="twn-l">
     <T id="h-rd">{title}</T>
-    <p class="twn-p">{text}</p>
+    {text && <p class="twn-p">{text}</p>}
     <div class="dm-sg" role="group" aria-label="Gewerk">{trades.map(([k, n], i) => <button type="button" data-rt={k} class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
     <label class="twn-y"><span>Baujahr bis <b data-r="y">1975</b></span><input type="range" min="1900" max="2020" value="1975" /></label>
     <p class="twn-n" aria-live="off"><b data-r="n">139</b> <span data-r="w">Häuser mit altem Dach</span></p>

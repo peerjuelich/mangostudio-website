@@ -1,0 +1,11 @@
+---
+// The picture of a client, the same on every page: a photograph from the client's world, and in front of it one window of one size.
+// The window shows the finished website or dashboard, otherwise the client's own logo.
+const { s, logo, word, photo } = Astro.props;
+const url = s?.glance?.find((g) => g[2])?.[1];
+const bg = { 'fischer-geserich': '/m/case-fischer-geserich.webp', 'sammatz-finanz-dashboard': '/m/sammatz-waldsee.webp', 'sammatz-buch-uebersetzer': '/m/bild-kanzlei.webp', 'sammatz-pr-dashboard': '/m/foto-landschaft.webp', 'sammatz-pavone-shop': '/m/foto-ladenstrasse.webp', 'michaelshof-sammatz': '/m/sammatz-waldsee.webp' }[s?.slug] || photo || s?.photo;
+const shot = s?.work?.d || (s?.screen || (s?.slug === 'michaelshof-sammatz' && 'finanz') ? 'shot-' + (s.screen || 'finanz') : null);
+---
+<div class="kun" aria-hidden="true"><img class="kun-p" src={bg} alt="" loading="lazy" />
+  <div class="kun-w"><p class="win-b"><i></i><i></i><i></i><span>{url || (s?.screen || s?.slug === 'michaelshof-sammatz' ? 'Hof am Wald' : s?.client || word)}</span></p>
+    {shot ? <img class="kun-s" src={`/m/${shot}.webp`} alt="" loading="lazy" /> : <div class="kun-l">{logo && s?.client !== 'Pavone' ? <img src={logo} alt="" loading="lazy" /> : <b>{word || s?.client}</b>}</div>}</div></div>

@@ -1,6 +1,7 @@
 ---
 // The newer demos. Behaviour: public/js/demo-more.js. Content: src/data/demos-more.js.
 import { jobs, firms, band, scenes, guests } from '../data/demos-more.js';
+import App from './App.astro';
 import Phone from './Phone.astro';
 const { k } = Astro.props;
 const first = ['Jana', 'Tobias', 'Merve', 'Lukas', 'Sophie', 'Emre', 'Klara', 'Jonas', 'Alina', 'Felix', 'Miriam', 'David', 'Nora', 'Philipp', 'Lea', 'Tarek', 'Paula', 'Simon', 'Ella', 'Marco', 'Greta', 'Nils', 'Aylin', 'Hannes'];
@@ -8,7 +9,7 @@ const R = (s) => () => { s = Math.imul(s ^ s >>> 15, s | 1); s ^= s + Math.imul(
 const col = ['#1D7A72', '#7B4FA6', '#A8380B', '#3D6FB4', '#8A6A1F', '#5A5F66'];
 const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x = r(); return x < .62 ? 0 : x < .74 ? 1 : x < .82 ? 2 : x < .88 ? 3 : x < .93 ? 4 : x < .97 ? 5 : 6; });
 ---
-{k === 'angebot' && <div class="dm-s ag" data-jobs={JSON.stringify(jobs)}>
+{k === 'angebot' && <div class="dm-s ag" data-jobs={JSON.stringify(jobs)}><App k={k} />
   <div class="ag-l">
     <p class="dm-k">Notiz vom Termin</p>
     <div class="dm-sg is-in" role="group" aria-label="Auftrag">{jobs.map((j, i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{j.n}</button>)}</div>
@@ -16,7 +17,6 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
       <p class="ntz-d">Heute um 16:20</p>
       <p class="ag-n" data-o="n"></p>
       <div class="ag-q"><p class="dm-k">Vor dem Versand klären</p><div data-o="q"></div></div></div>
-    <p class="ag-h">Ändern Sie eine Zahl, und das Angebot rechnet neu.</p>
   </div>
   <div class="ag-r">
     <div class="ag-w"><span>Angebot liegt bereit</span><div class="dm-sg ag-v" role="group" aria-label="Ansicht"><button type="button" class="is-on" aria-pressed="true">Angebot</button><button type="button" aria-pressed="false">Seite für Ihren Kunden</button></div></div>
@@ -25,7 +25,7 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     </div>
     <div class="ag-c" data-o="c" hidden>
       <p class="ag-cu" aria-hidden="true"><i></i><i></i><i></i><span>angebot.ihr-betrieb.de</span></p>
-      <div class="ag-cb"><div class="ag-ca"><p class="ag-ci"><b data-firm>Ihr Unternehmen</b> für <span data-o="cw"></span></p><h4 data-o="ch"></h4><p class="ag-ct">Wählen Sie dazu, was Sie möchten. Der Preis rechnet mit.</p><div class="ag-cx" data-o="cx"></div><p class="ag-ck">Wann sollen wir anfangen?</p><div class="ag-cd" data-o="cd" role="group" aria-label="Beginn"></div></div>
+      <div class="ag-cb"><div class="ag-ca"><p class="ag-ci"><b data-firm>Ihr Unternehmen</b> für <span data-o="cw"></span></p><h4 data-o="ch"></h4><div class="ag-cx" data-o="cx"></div><p class="ag-ck">Wann sollen wir anfangen?</p><div class="ag-cd" data-o="cd" role="group" aria-label="Beginn"></div></div>
       <div class="ag-cp"><div data-o="c1"><p>Festpreis mit Mehrwertsteuer</p><b data-o="cs"></b><p class="ag-cn">Anzahlung heute <strong data-o="ca"></strong></p><button class="b b-ember" type="button" data-pay>Annehmen und anzahlen</button><p class="ag-cl">Oder das Angebot als PDF unterschreiben</p><div class="ag-ci2"><p>Im Preis enthalten</p><ul data-o="cg"></ul></div></div>
         <div data-o="c2" hidden><p>Wie möchten Sie anzahlen?</p><div class="ag-cm" data-o="cm" role="group" aria-label="Zahlungsart">{['Karte', 'PayPal', 'Überweisung'].map((x, i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}>{x}</button>)}</div><button class="b b-ember" type="button" data-pay2></button></div>
         <div data-o="c3" hidden class="ag-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 12.500l3.500 3.500 7.500-8" /></svg><b>Auftrag angenommen</b><p data-o="c4"></p><button class="b" type="button" data-pay0>Noch einmal</button></div></div></div>
@@ -49,7 +49,7 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
   </div>
 </div>}
 
-{k === 'karte' && <div class="dm-s dsk skd" data-c={JSON.stringify(guests)}>
+{k === 'karte' && <div class="dm-s dsk skd" data-c={JSON.stringify(guests)}><App k={k} />
   <div class="dsk-h"><b>Stammkunden</b><span data-o="z"></span><div class="skd-n" role="group" aria-label="Beispiel wählen">{guests.map((g, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} class:list={[i === 0 && 'is-on']}>{g.l}</button>)}</div></div>
   <div class="skd-l"><table class="dsk-t"><thead><tr><th>Name</th><th>Besuche im Monat</th><th>Zuletzt da</th><th>Status</th></tr></thead><tbody>{guests[0].p.map(() => <tr tabindex="0"><td></td><td></td><td></td><td><i data-s></i></td></tr>)}</tbody></table>
     <div class="skd-a"><p><b data-o="n"></b><span data-o="i"></span></p><button class="b b-ember" type="button" data-send>Einladung schicken</button></div></div>
@@ -60,12 +60,12 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
   </div></Phone><p class="skd-x"><span>In der Apple Wallet, neben der Bankkarte. Ihre Kunden brauchen keine App.</span><span hidden>In der Google Wallet, neben der Bankkarte. Ihre Kunden brauchen keine App.</span></p></div>
 </div>}
 
-{k === 'studio' && <div class="dm-s dsk dsk-m">
+{k === 'studio' && <div class="dm-s dsk dsk-m"><App k={k} />
   <div class="dsk-h"><b>Mitglieder</b><span><u data-o="z">0</u> von 120 kommen nicht mehr regelmäßig</span><em><u data-o="e">0 €</u> Beiträge im Jahr in Gefahr</em></div>
   <div class="st7-f"><label><span>Zeigen, wer länger fehlt als <b data-o="w">3 Wochen</b></span><input type="range" min="1" max="6" value="3" /></label><button class="b b-ember" type="button" data-all>Alle persönlich einladen</button></div>
   <div class="st7-t" aria-hidden="true"><span>Name</span><span>Kurs</span><span>Besuche in acht Wochen</span><span>Zuletzt da</span><span>Status</span></div>
   <div class="st7-g">{people.map((w, i) => [w, i]).filter(([w]) => w).sort((a, b) => b[0] - a[0]).map(([w, i]) => <button type="button" data-w={w} data-i={i} data-n={first[i % 24]} data-a={first[i % 24][0]} style={`--a:${col[i % 6]}`}><b>{`${first[i % 24]} ${'ABEFGHKLMNPRSTW'[i % 15]}.`}</b><span>{['Reformer, Dienstag 18 Uhr', 'Reformer, Mittwoch 7 Uhr', 'Matte, Samstag 10 Uhr'][i % 3]}</span><s aria-hidden="true">{Array.from({ length: 8 }, (_, k) => <u style={`height:${k >= 8 - w ? 12 : 45 + ((i * 7 + k * 5) % 3) * 27}%`} class:list={[k >= 8 - w && 'is-0']}></u>)}</s><span>{`vor ${w} ${w === 1 ? 'Woche' : 'Wochen'}`}</span><i></i></button>)}</div>
-  <div class="dsk-r st7-c"><p class="st7-w" data-o="n">Wählen Sie ein Mitglied</p><p class="dm-f" data-o="i"></p><div class="wax"><div class="dsk-c" data-o="m" aria-live="polite"></div></div><button class="b" type="button" data-next>Nächstes Mitglied</button></div>
+  <div class="dsk-r st7-c"><p class="st7-w" data-o="n"></p><p class="dm-f" data-o="i"></p><div class="wax"><div class="dsk-c" data-o="m" aria-live="polite"></div></div><button class="b" type="button" data-next>Nächstes Mitglied</button></div>
 </div>}
 
 {k === 'shop' && <div class="dm-s sh" data-sc={JSON.stringify(scenes)}>
@@ -73,7 +73,9 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     <div class="sh-f is-raw"><span class="sh-i"><img src="/m/demo-vase-foto.webp" alt="Einfaches Handyfoto einer Vase" width="1344" height="896" loading="lazy" /></span><p>So kam das Foto vom Handy</p></div>
     <div class="sh-f is-shop"><p class="win-b"><i></i><i></i><i></i><span>ihr-shop.de/vasen</span></p><div class="sh-g"><span class="sh-i"><img alt="" /><img alt="" /></span><div class="sh-p"><p class="sh-k">Vasen</p><h4 data-h></h4><p class="sh-e">68 €</p><p data-p></p><u>In den Warenkorb</u><p class="sh-l">In drei Tagen bei Ihnen</p></div></div></div>
     <div class="sh-f is-story"><Phone c="is-st" dark t="9:41"><div class="igs"><span class="sh-i"><img alt="" /><img alt="" /></span><p class="igs-b"><i></i><i></i><i></i></p><p class="igs-w"><i data-l>I</i><b data-firm>Ihr Shop</b><span>2 Std.</span><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.700" /><circle cx="12" cy="12" r="1.700" /><circle cx="19" cy="12" r="1.700" /></svg><svg class="is-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" /></svg></p><p class="igs-h" data-h></p><p class="igs-l"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1" /></svg>IHR-SHOP.DE</p></div><div class="igs-f"><span>Nachricht senden</span><svg viewBox="0 0 24 24"><path d="M16.800 3.900a5 5 0 0 1 4.700 5.200c0 4.300-4.200 6.700-9.500 11.400-5.300-4.700-9.500-7.100-9.500-11.400a5 5 0 0 1 4.700-5.200c2.100 0 3.700 1.200 4.800 3 1.100-1.800 2.700-3 4.800-3z" /></svg><svg viewBox="0 0 24 24"><path d="M22 3L9.200 10.100M11.700 20.300L22 3H2l7.200 7.100z" /></svg></div></Phone></div>
-    <div class="sh-f is-ad"><div class="gad"><p class="ad-k">Bei Google</p><div class="gad-c"><p class="gad-s"><span data-q></span><svg viewBox="0 0 24 24"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.500 15.500L20.500 20.500" /></svg></p><p class="gad-t"><b>Alle</b><span>Bilder</span><span>Shopping</span><span>Maps</span></p><p class="gad-g">Gesponsert</p><div class="gad-u"><i data-l>I</i><p><b data-firm>Ihr Shop</b>https://www.ihr-shop.de</p></div><div class="gad-r"><div><h5><u data-q></u></h5><p data-p></p></div><span class="sh-i"><img alt="" /><img alt="" /></span></div><p class="gad-l"><u>Alle Vasen</u><u>Neu im Shop</u><u>Geschenkideen</u></p></div></div>
+    <div class="sh-f is-ad"><div class="gad"><p class="ad-k">Bei Google</p><div class="gad-c"><p class="gad-w"><i></i><i></i><i></i><span>google.de</span></p><p class="gad-s"><img src="/m/app/google.webp" alt="" width="96" height="96" loading="lazy" /><span data-q></span><svg viewBox="0 0 24 24"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.500 15.500L20.500 20.500" /></svg></p><p class="gad-t"><b>Alle</b><span>Bilder</span><span>Shopping</span><span>Maps</span></p><p class="gad-g">Gesponsert</p><div class="gad-u"><i data-l>I</i><p><b data-firm>Ihr Shop</b>https://www.ihr-shop.de</p></div><div class="gad-r"><div><h5><u data-q></u></h5><p data-p></p></div><span class="sh-i"><img alt="" /><img alt="" /></span></div><p class="gad-l"><u>Alle Vasen</u><u>Neu im Shop</u><u>Geschenkideen</u></p>
+        <div class="gad-o">{[['K', 'Keramik-Magazin', 'https://www.keramik-magazin.example', 'Steinzeug oder Porzellan: der Unterschied', 'Steinzeug wird bei rund 1.200 Grad gebrannt, ist wasserdicht und hält ein Leben lang.'], ['W', 'Wohnen mit Blumen', 'https://www.wohnen-mit-blumen.example', 'Welche Vase passt zu welchen Zweigen?', 'Bauchige Vasen geben langen Zweigen Halt. Drei reichen oft schon aus.']].map(([l, n, u, h, t]) => <div><p class="gad-u"><i>{l}</i><span><b>{n}</b>{u}</span></p><h5>{h}</h5><p>{t}</p></div>)}</div>
+        <p class="gad-n"><b>1</b><u>2</u><u>3</u><u>4</u><u>Weiter</u></p></div></div>
       <div class="iad"><p class="ad-k">Bei Instagram</p><div class="iad-c"><p class="iad-h"><i data-l>I</i><span><b data-firm>Ihr Shop</b>Gesponsert</span><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.700" /><circle cx="12" cy="12" r="1.700" /><circle cx="19" cy="12" r="1.700" /></svg></p><span class="sh-i"><img alt="" /><img alt="" /></span><p class="iad-b">Jetzt einkaufen<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg></p><p class="iad-i"><svg viewBox="0 0 24 24"><path d="M16.800 3.900a5 5 0 0 1 4.700 5.200c0 4.300-4.200 6.700-9.500 11.400-5.300-4.700-9.500-7.100-9.500-11.400a5 5 0 0 1 4.700-5.200c2.100 0 3.700 1.200 4.800 3 1.100-1.800 2.700-3 4.800-3z" /></svg><svg viewBox="0 0 24 24"><path d="M20.700 17a9.800 9.800 0 1 0-3.600 3.600L22 22z" /></svg><svg viewBox="0 0 24 24"><path d="M22 3L9.200 10.100M11.700 20.300L22 3H2l7.200 7.100z" /></svg><svg viewBox="0 0 24 24"><path d="M20 21l-8-7.600L4 21V3h16z" /></svg></p><p class="iad-t"><b data-firm>Ihr Shop</b> <span data-p></span></p></div></div></div>
   </div>
   <div class="dm-c sh-c"><p class="dm-k">Ein Foto, jede Szene</p><div class="sh-t">{scenes.map(([f, n], i) => <button type="button" class:list={[i === 0 && 'is-on']} aria-pressed={i === 0 ? 'true' : 'false'}><img src={`/m/demo-vase-${f}-s.webp`} alt="" width="150" height="100" loading="lazy" />{n}</button>)}</div>
@@ -81,7 +83,7 @@ const r = R(77); const people = Array.from({ length: 120 }, (_, i) => { const x 
     <dl><div><dt>Text für die Produktseite</dt><dd data-o="d"></dd></div><div><dt>Wonach Kunden suchen</dt><dd data-o="s"></dd></div></dl></div>
 </div>}
 
-{k === 'band' && <div class="dm-s dsk qb" data-b={JSON.stringify(band)}>
+{k === 'band' && <div class="dm-s dsk qb" data-b={JSON.stringify(band)}><App k={k} />
   <div class="qb-l"><div class="qb-v"><img src="/m/bild-band.webp" alt="Band spielt auf einer Terrasse am Meer" width="1224" height="816" loading="lazy" /><button class="b" type="button" data-play aria-pressed="false">Musik an</button></div>
     <div class="qb-o"><p class="dsk-k">Wer soll spielen?</p><div class="qb-m">{band.map((x, i) => <button type="button" data-m={i} aria-pressed={i < 3 ? 'true' : 'false'}><i aria-hidden="true"></i><b>{x[0]}</b><span>{x[2]} €</span></button>)}</div>
       <label><span>Gäste <b data-o="g">120</b></span><input type="range" min="40" max="600" step="20" value="120" /></label>

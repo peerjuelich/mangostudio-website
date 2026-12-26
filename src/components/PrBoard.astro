@@ -1,11 +1,12 @@
 ---
+import Ico from './Ico.astro';
 // The PR dashboard we built, redrawn as one whole screen for an invented farm. No sentence and no figure here comes from a client.
 // Sized in em like the finance dashboard, so it scales with its frame and is always fully visible.
 const nav = [['Überblick', 'M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z'], ['Bewertungen', 'M12 3.500l2.600 5.500 6 .800-4.400 4.200 1.100 6L12 17.100 6.700 20l1.100-6L3.400 9.800l6-.800z', 2], ['Kommentare', 'M4 5h16v11H9l-5 4z', 4], ['Presse', 'M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7'], ['KI-Antworten', 'M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'], ['Aufgaben', 'M5 6h14M5 12h14M5 18h9', 3], ['Berichte', 'M5 20V10M12 20V4M19 20v-7']];
 const kpi = [['Erwähnungen', '38', '9 mehr als zuvor'], ['Google-Sterne', '4,7', 'aus 212 Rezensionen'], ['Positiv', '82 %', '31 von 38 Stimmen'], ['Offene Antworten', '3', '2 davon heute']];
 const day = [['Mo', 1, 1, 1], ['Di', 2, 2, 1], ['Mi', 1, 2, 1], ['Do', 3, 4, 2], ['Fr', 2, 4, 1], ['Sa', 3, 3, 0], ['So', 2, 2, 0]];
 const src = [['Bewertungen', '#FF582D'], ['Kommentare', '#B7A999'], ['Presse', '#6F665C']];
-const neu = [['G', '#A8380B', 'Google-Bewertung', 'Hofladen wunderbar, Parkplatz voll', 'Antwort bereit'], ['P', '#6F665C', 'Regionalzeitung', 'Neue Bibliothek öffnet am Wochenende', 'Positiv'], ['K', '#8A6A4F', 'Kommentar bei Instagram', 'Kann man eine Woche mithelfen?', 'Antwort bereit'], ['C', '#45403A', 'ChatGPT, Ausflug ins Wendland', 'Hof genannt, Öffnungszeiten veraltet', 'Prüfen']];
+const neu = [['google', '#A8380B', 'Google-Bewertung', 'Hofladen wunderbar, Parkplatz voll', 'Antwort bereit'], ['paper', '#6F665C', 'Regionalzeitung', 'Neue Bibliothek öffnet am Wochenende', 'Positiv'], ['instagram', '#8A6A4F', 'Kommentar bei Instagram', 'Kann man eine Woche mithelfen?', 'Antwort bereit'], ['chatgpt', '#45403A', 'ChatGPT, Ausflug ins Wendland', 'Hof genannt, Öffnungszeiten veraltet', 'Prüfen']];
 const tun = [['Auf zwei Bewertungen antworten', 'Heute', 1], ['Öffnungszeiten auf der Website ändern', 'Morgen'], ['Der Zeitung für den Artikel danken', 'Diese Woche']];
 ---
 <div class="fz prd" role="img" aria-label="PR-Dashboard mit Bewertungen, Kommentaren, Presse, Antworten von KI-Assistenten und Empfehlungen für die Woche"><div class="fz-i" aria-hidden="true">
@@ -16,7 +17,7 @@ const tun = [['Auf zwei Bewertungen antworten', 'Heute', 1], ['Öffnungszeiten a
     <div class="prd-g">
       <div class="fz-p"><p class="fz-h"><b>Erwähnungen pro Tag</b></p><div class="prd-b">{day.map(([d, a, b, c]) => <p><i style={`height:${c * .78}em;background-color:${src[2][1]}`}></i><i style={`height:${b * .78}em;background-color:${src[1][1]}`}></i><i style={`height:${a * .78}em;background-color:${src[0][1]}`}></i><span>{d}</span></p>)}</div><p class="prd-l">{src.map(([n, c]) => <span><i style={`background-color:${c}`}></i>{n}</span>)}</p></div>
       <div class="fz-p prd-t"><p class="fz-h"><b>Empfohlen für diese Woche</b></p><ul>{tun.map(([t, w, d]) => <li class={d ? 'is-ok' : undefined}><i><svg viewBox="0 0 24 24"><path d="M5.500 12.500l4 4L18.500 8" /></svg></i><span>{t}</span><em>{w}</em></li>)}</ul></div>
-      <div class="fz-p prd-n"><p class="fz-h"><b>Neu seit gestern</b><span>Alle ansehen</span></p><ul>{neu.map(([l, c, w, t, s]) => <li><i style={`background-color:${c}`}>{l}</i><span><b>{w}</b>{t}</span><em>{s}</em></li>)}</ul></div>
+      <div class="fz-p prd-n"><p class="fz-h"><b>Neu seit gestern</b><span>Alle ansehen</span></p><ul>{neu.map(([l, c, w, t, s]) => <li><i class="is-q"><Ico n={l} /></i><span><b>{w}</b>{t}</span><em>{s}</em></li>)}</ul></div>
       <div class="fz-p prd-a"><p class="fz-h"><b>Antwort an M. Krüger</b></p><p>Danke für den Besuch und den Hinweis. Ab Samstag öffnen wir die Wiese hinter der Scheune als zweiten Parkplatz. Bis bald!</p><p class="fz-x"><u class="is-b">Freigeben</u><u>Ändern</u></p></div>
     </div>
   </div>

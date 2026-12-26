@@ -1,5 +1,6 @@
 ---
 // What we build, as a plain list beside one photograph. Each entry leads to the page or article that explains it.
-const { items, photo } = Astro.props;
+import Ico from './Ico.astro'; import { icon } from '../data/ikone.js';
+const { items, photo, flow } = Astro.props;
 ---
-<div class="bld"><div class="bld-p"><img src={`/m/${photo}.webp`} alt="" decoding="async" width="1336" height="888" /></div><ul>{items.map(([t, d, u, l]) => <li class={u && 'is-u'}>{u ? <a href={u}><h3>{t}</h3><p>{d}</p>{l && <span class="bld-a">{l}</span>}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a> : <><h3>{t}</h3><p>{d}</p></>}</li>)}</ul></div>
+<div class:list={['bld', 'is-ic', flow && 'is-flow']}><div class="bld-p"><img src={`/m/${photo}.webp`} alt="" decoding="async" width="1336" height="888" /></div><ul>{items.map(([t, d, u, l]) => <li class={u && 'is-u'}>{u ? <a href={u}><i class="bld-i" aria-hidden="true"><Ico n={icon(t)} /></i><h3>{t}</h3><p>{d}</p>{l && <span class="bld-a">{l}</span>}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a> : <><i class="bld-i" aria-hidden="true"><Ico n={icon(t)} /></i><h3>{t}</h3><p>{d}</p></>}</li>)}</ul></div>

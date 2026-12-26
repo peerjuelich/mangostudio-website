@@ -3633,3 +3633,107 @@ Anfragen kommen mit Datum, Anlass und Budget an, und der Kalender ist schon gepr
 Sie tragen ein Konzert einmal ein, und Website, Google und Ticketseite zeigen es	You enter a concert once, and website, Google and ticket page show it
 Sagt der Kunde zu, gehen Vertrag und Rechnung von selbst hinaus	When the client says yes, contract and invoice go out by themselves
 Eigene Seiten für Hochzeit, Firmenfeier und Festival bringen Anfragen ohne Vermittlungsgebühr	Your own pages for weddings, company parties and festivals bring enquiries without an agency fee
+Wer ist gut in meiner Nähe?	Who is good near me?
+Ihr Betrieb?	Your business?
+Ein genannter Name ist noch kein Auftrag.	A name in an answer is not yet an order.
+Beispiele mit erfundenen Daten. Wir bauen, was Ihr Betrieb braucht, auch wenn es hier nicht steht.	Examples with invented data. We build what your business needs, even if it isn't listed here.
+60 Min.	60 min
+30 Min.	30 min
+90 Min.	90 min
+Nachricht an die Warteliste	Message to the waiting list
+Heute wird um 09:30 Uhr ein Termin frei. Passt das bei Ihnen?	A slot opened up today at 9:30. Would that suit you?
+google.de	google.com
+Keramik-Magazin	Ceramics Magazine
+https://www.keramik-magazin.example	https://www.ceramics-magazine.example
+Steinzeug oder Porzellan: der Unterschied	Stoneware or porcelain: the difference
+Steinzeug wird bei rund 1.200 Grad gebrannt, ist wasserdicht und hält ein Leben lang.	Stoneware is fired at around 1,200 degrees, is watertight and lasts a lifetime.
+Wohnen mit Blumen	Living with Flowers
+https://www.wohnen-mit-blumen.example	https://www.living-with-flowers.example
+Welche Vase passt zu welchen Zweigen?	Which vase suits which branches?
+Bauchige Vasen geben langen Zweigen Halt. Drei reichen oft schon aus.	Round vases hold long branches well. Three are often enough.
+Weiter	Next
+Wir bauen für jede Branche andere Lösungen.	We build different solutions for every industry.
+Der Auftrags-Radar findet sie, bevor jemand anderes anruft.	The job radar finds them before anyone else calls.
+Aufträge, Team und Material auf einem Bildschirm, statt auf zehn Zetteln.	Jobs, team and materials on one screen instead of ten slips of paper.
+Beispiel-Dashboard einer Tischlerei mit Wochenplan, Aufträgen, Team und Material	Example dashboard of a joinery with weekly plan, jobs, team and materials
+Tischlerei Nordholz	Nordholz Joinery
+Wochenplan	Weekly plan
+Karin	Karin
+Werkstattleitung	Workshop manager
+Guten Morgen, Karin	Good morning, Karin
+Auftrag, Kunde oder Material	Job, client or material
+Aufträge in Arbeit	Jobs in progress
+3 mehr als letzte Woche	3 more than last week
+Fertig bis Freitag	Done by Friday
+alle im Plan	all on schedule
+Heute im Team	On the team today
+11 von 12	11 of 12
+Jonas ist auf Lehrgang	Jonas is on a course
+Werkstatt ausgelastet	Workshop capacity
+Platz ab dem 18. Januar	Free from 18 January
+Woche 3, 11. bis 15. Januar	Week 3, 11 to 15 January
+Zuschnitt	Cutting
+Meike	Meike
+Küche Behrens	Behrens kitchen
+18 Platten	18 boards
+Praxis Lüders	Lüders clinic
+Schrank Osei	Osei closet
+Eiche	Oak
+Kanten und CNC	Edges and CNC
+Tarek	Tarek
+42 Teile	42 parts
+26 Teile	26 parts
+Montage	Assembly
+Ruth, Paul	Ruth, Paul
+Tür Altmarkt 4	Altmarkt door
+Korpusse	Carcasses
+Lackieren	Painting
+Ines	Ines
+Trocknet bis 14 Uhr	Dry by 2 pm
+Fronten	Fronts
+Bernd, Ali	Bernd, Ali
+Treppe Kolb	Kolb stairs
+Heute wichtig	Important today
+3 Punkte	3 items
+Scharniere für Küche Behrens fehlen	Hinges missing for Behrens kitchen
+Lieferung Mittwoch möglich	Delivery possible on Wednesday
+Bestellen	Order
+Praxis Lüders, Aufmaß Empfang	Lüders clinic, measure reception
+Heute 8:00 Uhr, Bernd und Ali	Today 8:00, Bernd and Ali
+Angebot Treppe Kolb wartet auf Sie	Kolb stairs quote is waiting for you
+6.840 €, geschrieben aus dem Aufmaß	€6,840, written from the measurements
+Bestand im Lager	In stock
+Eiche, 19 mm	Oak, 19 mm
+14 Platten	14 boards
+Multiplex Birke	Birch plywood
+9 Platten	9 boards
+Scharniere	Hinges
+12 Stück	12 pieces
+Hartwachsöl	Hardwax oil
+8 Liter	8 litres
+Beispiel für eine Tischlerei mit zwölf Leuten. Ihres zeigt, was in Ihrem Betrieb zählt.	Example for a joinery with twelve people. Yours shows what counts in your business.
+So viel Zeit geht jede Woche für Abtippen, Suchen und Nachfragen weg.	This is how much time goes into retyping, searching and asking every week.
+Firmen, die gerade neu gegründet haben oder bald eröffnen, und was sie jetzt brauchen.	Companies that have just been founded or are about to open, and what they need now.
+Fünf Schritte von der ersten Nachricht bis zum Auftrag.	Five steps from the first message to the order.
+Jede Bestellung, die über Ihren eigenen Shop kommt, spart die Verkaufsgebühr. Wir rechnen hier mit 15 %.	Every order that comes through your own shop saves the selling fee. We calculate with 15% here.
+Erledigt	Done
+Läuft	In progress
+Geplant	Planned
+Welche Häuser brauchen als Nächstes Arbeit?	Which houses need work next?
+Aus der Notiz vom Termin wird in Sekunden ein fertiges Angebot, mit Ihren Preisen gerechnet.	Notes from a visit become a finished quote in seconds, calculated with your prices.
+Der Kunde gibt seine Adresse ein, das Programm misst das Dach im Luftbild und rechnet das Angebot mit Ihren Preisen.	The client enters an address, the program measures the roof from the air and calculates the quote with your prices.
+Aus dem Handyfoto einer leeren Wohnung wird in einer Minute ein eingerichteter Raum, dazu das Exposé.	A phone photo of an empty flat becomes a furnished room in one minute, with the listing text to go with it.
+Die KI ruft alle Ihre Partner gleichzeitig an, fragt nach Ladefläche, verhandelt den Preis und legt das beste Angebot vor.	The AI calls all your partners at once, asks for loading space, negotiates the price and shows you the best offer.
+Die KI liest den Vertrag, markiert Klauseln, die von Ihren Standards abweichen, und schreibt den Gegenvorschlag.	The AI reads the contract, marks clauses that differ from your standards and writes the counter-proposal.
+Die KI nimmt jeden Anruf im Restaurant an, reserviert Tische, kennt die Karte und plant den Saal.	The AI answers every restaurant call, books tables, knows the menu and plans the room.
+Sagt ein Patient ab, schreibt die KI der Warteliste und vergibt den Termin neu.	When a patient cancels, the AI messages the waiting list and gives the slot to someone else.
+Jeden Morgen sehen Sie, welche Betriebe neu gegründet wurden, bald eröffnen oder einstellen, mit Bedarf und erstem Satz.	Every morning you see which businesses were founded, are about to open or are hiring, with their needs and an opening line.
+Die Stammkarte liegt neben der Bankkarte im Handy, und Sie sehen, welcher Stammkunde wegbleibt.	The loyalty card sits next to the bank card on the phone, and you see which regular stops coming.
+Sehen Sie, welche Mitglieder bald kündigen, und holen Sie sie mit einer persönlichen Nachricht zurück.	See which members are about to cancel and win them back with a personal message.
+Aus einem Handyfoto werden Bilder für Shop, Story und Anzeige, dazu Produkttext und Suchbegriffe.	One phone photo becomes pictures for shop, story and ad, plus product text and search terms.
+Kunden stellen Ihre Band auf der Website zusammen, hören die Besetzung und bekommen sofort ein Angebot.	Clients put your band together on the website, hear the line-up and get a quote straight away.
+Ja, sofort. Es tut weh.	Yes, right away. It hurts.
+Ja, endlich. Ich komme.	Yes, at last. I'm coming.
+Ich bin in fünf Minuten da.	I'll be there in five minutes.
+Passt, ich nehme mir frei.	That works, I'll take time off.
+Vormittags passt mir gut.	Mornings suit me well.

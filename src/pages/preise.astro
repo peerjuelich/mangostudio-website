@@ -20,6 +20,7 @@ const more = [
   ['KI-Schulung', 'Festpreis vor dem Start', 'Ihr Team übt live per Video mit Aufgaben aus Ihrem Betrieb. Der Preis richtet sich nach Gruppe und Umfang.', '/ki-schulung'],
   ['Software und CRM nach Maß', 'ab 1.900 €', 'Je nachdem, was die Software können soll. Den Festpreis kennen Sie, bevor wir anfangen.', '/leistungen/ki-software'],
 ];
+const pics = { '/ki-schulung': 'ki-beratung' };
 const versus = [
   ['Mit wem Sie sprechen', 'Mit den Menschen, die bauen', 'Mit einem Account Manager', 'Mit niemandem'],
   ['Preis', 'Offen, fest vor dem Start', 'Oft erst auf Anfrage', 'Ihre eigenen Stunden'],
@@ -56,7 +57,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
           </li>
         ))}
       </ul>
-      <ul class="pm">{more.map(([t, n, d, u]) => <li><a href={u}><h2>{t}</h2><p class="pm-n">{n}</p><p>{d}</p></a></li>)}</ul>
+      <ul class="pm">{more.map(([t, n, d, u]) => <li><a href={u}><img src={`/m/menu-${pics[u] || u.split('/').pop()}.webp`} alt="" width="680" height="578" loading="lazy" /><h2>{t}</h2><p class="pm-n">{n}</p><p>{d}</p></a></li>)}</ul>
     </div>
   </section>
   <section class="s-x" aria-labelledby="h-vs">

@@ -1,0 +1,12 @@
+---
+// A small drawn scene for one problem: three things that belong to the sentence, arranged so that the trouble shows. v picks the arrangement.
+import Ico from './Ico.astro';
+import { trio } from '../data/ikone.js';
+const { t, v = 0 } = Astro.props; const [a, b, c] = trio(t), k = v % 4;
+---
+<div class={`sze is-${k}`} aria-hidden="true">
+  {k === 0 && <><i class="s-b"><Ico n={b} /></i><i class="s-a"><Ico n={a} /></i><i class="s-c"><Ico n={c} /></i><s></s><s></s></>}
+  {k === 1 && <><u></u><u></u><i class="s-a"><Ico n={a} /></i><i class="s-b"><Ico n={b} /></i><em><Ico n="warn" /></em></>}
+  {k === 2 && <ul><li><i><Ico n={b} /></i><span></span></li><li class="is-q"><i><Ico n={a} /></i><span></span><em>?</em></li><li><i><Ico n={c} /></i><span></span></li></ul>}
+  {k === 3 && <><i class="s-a"><Ico n={a} /></i><s></s><em><svg class="ico" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" /></svg></em><s></s><i class="s-b"><Ico n={b} /></i></>}
+</div>
