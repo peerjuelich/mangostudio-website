@@ -123,7 +123,7 @@ const schema = [
         <Blick g={glance} steps={steps} />
         </div>
     </section>
-    <section class="blx has-p" aria-labelledby="h-wn"><img class="sec-p" src={`/m/h-${service[s.slug][0]}.webp`} alt="" loading="lazy" width="2000" height="1200" /><div class="wx"><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2><ul>{x.who.map((w, i) => <li><Szene t={w} farbe={i + 1} /><p>{w}</p></li>)}</ul></div></section>
+    <section class="blx has-p" aria-labelledby="h-wn"><img class="sec-p" src={`/m/h-${service[s.slug][0]}.webp`} alt="" loading="lazy" width="2000" height="1200" /><div class="wx"><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2><ul>{x.who.map((w, i) => <li><Szene t={w} /><p>{w}</p></li>)}</ul></div></section>
 
     <section class:list={['sv-o', 'is-' + o.type]} aria-labelledby="h-ow">
       <div class="wx">

@@ -4280,3 +4280,4 @@ Haben Sie sonst noch eine Frage?	Is there anything else you would like to know?
 Nein, das war’s schon. Vielen Dank.	No, that was everything. Thank you.
 Gerne, Frau Berger. Einen schönen Abend noch.	You are welcome, Ms Berger. Have a lovely evening.
 Anrufe heute Abend	Calls this evening
+FaceTime	FaceTime
