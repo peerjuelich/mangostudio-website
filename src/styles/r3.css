@@ -26,8 +26,8 @@
   main .lgz h2#h-lg { font-size: clamp(30px, 3vw, 46px) !important; font-weight: 600 !important; line-height: 1.08 !important; letter-spacing: -.04em !important; color: rgb(18,18,18) !important; opacity: 1 !important; margin-bottom: clamp(26px, 2.6vw, 40px) !important; }
   .kiq-p { position: relative; isolation: isolate; } .kiq-p::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; bottom: 0; top: clamp(70px, 8vw, 130px); border-radius: 28px; background: linear-gradient(#F8E9E0, #F3D9CB); }
 }
-/* 13 */
-.clc-o .b.b { transition: background .22s, color .22s, translate .22s, box-shadow .22s; } .clc-o .b.b:is(:hover, :focus-visible) { background: rgb(18,18,18) !important; color: rgb(255,255,255) !important; translate: 0 -2px; box-shadow: 0 14px 26px -14px rgba(0,0,0,.6) !important; } .clc-o .b.b:active { translate: 0 0; }
+/* 13: the white button on the orange card fills with black */
+.clc > .clc-o .b.b.b { --go: #121212; --on: #FFFFFF; transition: color .3s, translate .22s, box-shadow .22s; } .clc > .clc-o .b.b.b:is(:hover, :focus-visible) { color: rgb(255,255,255) !important; border-color: transparent; translate: 0 -2px; box-shadow: 0 14px 26px -14px rgba(0,0,0,.6) !important; } .clc > .clc-o .b.b.b:active { translate: 0 0; }
 
 /* Icon tile used in every list */
 .ikt, .bld-i { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 15px; background: #FBE3D8; color: #A8380B; } .ikt svg, .bld-i svg { width: 27px; height: 27px; } :is(.ikt, .bld-i) img { width: 27px; height: 27px; object-fit: contain; }
