@@ -6,6 +6,12 @@
     var run = function () { var a = +r[0].value, b = +r[1].value; r.forEach(function (e) { var o = e.parentNode.querySelector('output'), u = o.getAttribute('data-u'); o.textContent = en && u === '€' ? '€' + nf(+e.value) : nf(+e.value) + (u ? ' ' + (en && u === 'Std.' ? 'hrs' : u) : ''); e.style.setProperty('--f', (e.value - e.min) / (e.max - e.min) * 100 + '%'); }); out.textContent = (en ? '€' : '') + nf(k === 'hours' ? a * b * 46 : k === 'market' ? a * 12 * b * .15 : k === 'noshow' ? a * 46 * b : k === 'cancel' ? a * 12 * b * 12 : k === 'missed' ? a * 48 * b / 5 : a / 100 * 12 * b / 5); };
     r.forEach(function (e) { e.addEventListener('input', run); });
   });
+  // Every timeline: icons start white and turn orange when the visitor reaches their step, the line fills behind them
+  var tl = all('.bld.is-flow > ul, .tl-kt, .dpg-s, ol.sw, .fest ol, .sv-f').filter(function (e) { return e.children.length > 1; }).map(function (e) { e.classList.add('tls', 'is-go'); return [e, [].slice.call(e.children)]; });
+  if (tl.length) {
+    var walk = function () { var h = innerHeight, end = scrollY + h > document.documentElement.scrollHeight - 4; tl.forEach(function (t) { var r = t[1].map(function (e) { return e.getBoundingClientRect(); }), row = Math.abs(r[0].top - r[1].top) < 8; t[1].forEach(function (e, i) { e.classList.toggle('is-da', end || r[i].top + 30 < h * (row ? .8 - .3 * i / (r.length - 1) : .6)); }); }); };
+    addEventListener('scroll', walk, { passive: true }); addEventListener('resize', walk); walk();
+  }
   if (!still && window.IntersectionObserver) {
     var io = new IntersectionObserver(function (e) { e.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('is-in'); io.unobserve(x.target); } }); }, { threshold: .2 });
     all('.bto .mi').forEach(function (e) { if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('mi-go'); io.observe(e); } });

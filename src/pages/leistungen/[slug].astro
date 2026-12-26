@@ -12,7 +12,7 @@ import Tisch from '../../components/Tischlerei.astro';
 import { stories } from '../../data/stories.js';
 import Cta from '../../components/Cta.astro';
 import { review } from '../../data/reviews.js';
-import Szene from '../../components/Szene.astro';
+import Szene from '../../components/Szene.astro'; import { service } from '../../data/bilder.js';
 import Ico from '../../components/Ico.astro';
 import { icon } from '../../data/ikone.js';
 import Build from '../../components/Build.astro';
@@ -123,7 +123,7 @@ const schema = [
         <Blick g={glance} steps={steps} />
         </div>
     </section>
-    <section class="blx" aria-labelledby="h-wn"><div class="wx"><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2><ul>{x.who.map((w, i) => <li><Szene t={w} v={[0, 3, 2][i]} /><p>{w}</p></li>)}</ul></div></section>
+    <section class="blx has-p" aria-labelledby="h-wn"><img class="sec-p" src={`/m/h-${service[s.slug][0]}.webp`} alt="" loading="lazy" width="2000" height="1200" /><div class="wx"><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2><ul>{x.who.map((w, i) => <li><Szene t={w} v={[0, 3, 2][i]} /><p>{w}</p></li>)}</ul></div></section>
 
     <section class:list={['sv-o', 'is-' + o.type]} aria-labelledby="h-ow">
       <div class="wx">
@@ -157,7 +157,7 @@ const schema = [
 
   {demos.length > 0 && <section class="sx is-tight" aria-labelledby="h-dm"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-dm">Zum Ausprobieren</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
     <ul class="dms">{demos.map((q) => <li><a href={`/demos/${q.s}`}><img src={`/m/shot-${q.k}.webp`} alt={`Demo ${q.n}`} width="1200" height="750" loading="lazy" /><span>{q.c}</span><b>{q.t.split(':')[0]}</b><p>{q.l.split('. ')[0].replace(/\.?$/, '.')}</p></a></li>)}</ul></div></section>}
-  {calc && <Calc kind={calc} />}
+  {calc && <Calc kind={calc} img={service[s.slug][1]} />}
   <Ask topic={ask} />
 
   {!onlyOwn && <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">

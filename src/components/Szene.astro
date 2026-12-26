@@ -1,12 +1,12 @@
 ---
 // A small, specific piece of interface for one sentence. Content: src/data/szenen.js. Styles: src/styles/szenen.css.
 import Ico from './Ico.astro';
-import { szenen } from '../data/szenen.js';
+import { szenen } from '../data/szenen.js'; import { zbild } from '../data/bilder.js';
 const { t } = Astro.props; const z = szenen[t]; if (!z) throw new Error('szenen.js: no scene for "' + t + '"');
 const [k, a, b, c, d, e] = z; const X = 'M7 7l10 10M17 7L7 17', V = 'M6 12.500l4 4L18 8';
 const M = 'JFMAMJJASOND';
 ---
-<div class={`szn z-${k}`} aria-hidden="true">
+<div class={`szn z-${k}`} aria-hidden="true">{zbild[t] && <img class="z-ph" src={`/m/z-${zbild[t]}.webp`} alt="" width="840" height="640" loading="lazy" />}
   {k === 'mail' && <div class="zc"><p class="zh"><b>{a}</b>{c && <span>{c}</span>}</p><ul class="zl">{b.map(([i, h, s, w, x]) => <li class={x === 1 ? 'is-x' : x === 2 ? 'is-ok' : undefined}><i><Ico n={i} /></i><p><b>{h}</b><span>{s}</span></p>{w && <time>{w}</time>}{x && <u><svg viewBox="0 0 24 24"><path d={x === 1 ? X : V} /></svg></u>}</li>)}</ul></div>}
   {k === 'dir' && <div class="zc"><p class="zh"><b>{a}</b></p><ul class="zl">{b.map(([i, h, s, o]) => <li class={o ? 'is-ok' : c ? 'is-n' : 'is-x'}><i><Ico n={i} /></i><p><b>{h}</b></p><em>{s}</em></li>)}</ul></div>}
   {k === 'tbl' && <div class="zc zt" style={`--n:${a.filter((x, i) => x || i < 2).length}`}><p class="is-h">{a.map((x) => <span>{x}</span>)}</p>{b.map((r, i) => <p class={e === i ? 'is-me' : undefined}>{r.map((x, j) => <span class={c.includes(j) ? 'is-r' : undefined}>{x}</span>)}</p>)}</div>}

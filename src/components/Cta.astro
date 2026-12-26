@@ -1,10 +1,10 @@
 ---
-// Closing block on every inner page: the Glow (never twice in the same place), one large sentence and one white card with the two ways to start.
+// Closing block on every inner page: a photograph that fits the page (src/data/bilder.js), one large sentence and one white card with the two ways to start.
+import { closing } from '../data/bilder.js';
 const { id = 'h-ct', h = 'Erzählen Sie uns von Ihrem Betrieb', check = true } = Astro.props;
-const n = [...Astro.url.pathname].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-const [x, y] = [[-22, 14], [24, 12], [-18, -16], [20, -14], [2, 22], [-6, -20]][n % 6];
 ---
-<section class="fin3 glw" style={`--gx:${x}%;--gy:${y}%`} aria-labelledby={id}>
+<section class="fin3 glw" aria-labelledby={id}>
+  <img class="sec-p" src={`/m/h-${closing(Astro.url.pathname)}.webp`} alt="" loading="lazy" width="2000" height="1200" />
   <div class="wx">
     <h2 class="big" id={id} set:html={h} />
     <div class="fin3-c">

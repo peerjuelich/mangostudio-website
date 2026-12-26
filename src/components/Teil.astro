@@ -2,13 +2,13 @@
 // The picture of one part of a client's project. [type, ...content]; content repeats what the text says, nothing more.
 import Finanz from './Finanz.astro'; import PrBoard from './PrBoard.astro'; import Buch from './BuchApp.astro'; import Cockpit from './Cockpit.astro'; import Phone from './Phone.astro';
 import Ico from './Ico.astro'; import { icon } from '../data/ikone.js';
-const { v } = Astro.props; const [k, ...d] = v;
+const { v, img } = Astro.props; const [k, ...d] = v;
 // Where a step stands: a plan starts with its first step, finished work is done
 const plan = d.some((x) => /Nächstes|^Heute$|^Diesen Monat$/.test(x[0] + '\n' + x[1]) || x[0] === 'Heute' || x[0] === 'Zuerst' || /Nächstes/.test(x[1]));
 const when = (a, b, n) => !plan ? 'ok' : n === 0 ? 'on' : 'wa';
 const ok = 'M6.500 12.500l3.500 3.500 7.500-8';
 ---
-<div class={`tlx is-${k}`} aria-hidden="true">
+<div class={`tlx is-${k}`} aria-hidden="true">{img && <img class="sec-p" src={`/m/h-${img}.webp`} alt="" loading="lazy" width="1500" height="900" />}
   {k === 'bild' && <div class="tl-w"><p class="win-b"><i></i><i></i><i></i><span>{d[1]}</span></p><img src={`/m/${d[0]}.webp`} alt="" loading="lazy" /></div>}
   {k === 'fon' && <Phone><img class="fon-p" src={`/m/${d[0]}.webp`} alt="" loading="lazy" /></Phone>}
   {k === 'fragen' && <div class="tl-q">{d.map((t, i) => <p class={i % 2 ? 'is-r' : undefined}>{t}</p>)}</div>}

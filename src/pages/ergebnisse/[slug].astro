@@ -7,7 +7,7 @@ import PrBoard from '../../components/PrBoard.astro';
 import Finanz from '../../components/Finanz.astro';
 import { growth } from '../../data/growth.js';
 import services from '../../../content/services.json';
-import Szene from '../../components/Szene.astro';
+import Szene from '../../components/Szene.astro'; import { client } from '../../data/bilder.js';
 import Ico from '../../components/Ico.astro';
 import { icon } from '../../data/ikone.js';
 import Teil from '../../components/Teil.astro';
@@ -48,7 +48,7 @@ const schema = [
 
   <section class="stx" id="gebaut" aria-labelledby="h-gb"><div class="wx">
     <h2 class="big" id="h-gb">So haben wir <i class="aw">jeden Punkt gelöst</i></h2>
-    <ol class="stx-l">{s.parts.map(([t, d, v, u], n) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide']}><div><p class="stx-v"><i aria-hidden="true"><Ico n={icon(s.pain[n])} /><u><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" /></svg></u></i><span><b>Vorher</b>{s.pain[n]}</span></p><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div><div><Teil v={v} />{['cockpit', 'finanz', 'pr', 'buch'].includes(v[0]) && <p class="stx-b">Beispielansicht. Name und Zahlen sind erfunden, Kundendaten zeigen wir nicht.</p>}</div></li>)}</ol>
+    <ol class="stx-l">{s.parts.map(([t, d, v, u], n) => <li class:list={['is-' + v[0], ['finanz', 'pr', 'buch', 'cockpit'].includes(v[0]) && 'is-wide', v[0] === 'fon' && 'has-p']}><div><p class="stx-v"><i aria-hidden="true"><Ico n={icon(s.pain[n])} /><u><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" /></svg></u></i><span><b>Vorher</b>{s.pain[n]}</span></p><h3>{t}</h3><p>{d}</p>{u && <a class="tl-a" href={`/ergebnisse/${u}`}>Die ganze Geschichte</a>}</div><div><Teil v={v} img={v[0] !== 'fon' && client[s.slug][n]} />{v[0] === 'fon' && <img class="sec-p" src={`/m/h-${client[s.slug][n]}.webp`} alt="" loading="lazy" width="2000" height="1200" />}{['cockpit', 'finanz', 'pr', 'buch'].includes(v[0]) && <p class="stx-b">Beispielansicht. Name und Zahlen sind erfunden, Kundendaten zeigen wir nicht.</p>}</div></li>)}</ol>
     {s.slug === 'sammatz-buch-uebersetzer' && <Spart />}
   </div></section>
 

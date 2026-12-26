@@ -1,6 +1,6 @@
 ---
 // A small calculator. The visitor's own figures go in, a plain sentence comes out. Works on the values in the HTML without JavaScript.
-const { kind, noun = 'eines Auftrags', value = 1500, n = 3 } = Astro.props;
+const { kind, noun = 'eines Auftrags', value = 1500, n = 3, img = 'rechner' } = Astro.props;
 const T = {
   hours: { h: 'Was kostet Sie die Handarbeit heute?', p: 'So viel Zeit geht jede Woche für Abtippen, Suchen und Nachfragen weg.', a: ['Stunden Handarbeit pro Woche im Team', 1, 80, 1, 12, 'Std.'], b: ['Kosten pro Arbeitsstunde', 20, 120, 5, 45, '€'], o: 'So viel kostet Sie diese Arbeit im Jahr' },
   missed: { h: 'Was kosten Sie verpasste Anfragen?', p: 'Wer abends oder mitten in der Arbeit anruft und niemanden erreicht, fragt beim Nächsten.', a: ['Anfragen pro Woche, die niemand annimmt', 0, 30, 1, n, ''], b: [`Wert ${noun}`, 50, value > 5000 ? 30000 : 10000, 50, value, '€'], o: 'So viel Umsatz geht Ihnen im Jahr verloren, wenn aus jeder fünften Anfrage etwas geworden wäre, gerechnet mit 48 Wochen' },
@@ -18,6 +18,6 @@ const nf = (x) => Math.round(x).toLocaleString('de-DE');
       <h2 class="h2" id="h-cl">{T.h}</h2><p class="clc-p">{T.p}</p>
       {[T.a, T.b].map(([l, mi, ma, st, v, u], i) => <div class="clc-r"><label for={`cl-${i}`}>{l}</label><output for={`cl-${i}`} data-u={u}>{nf(v)}{u && ' ' + u}</output><input id={`cl-${i}`} type="range" min={mi} max={ma} step={st} value={v} style={`--f:${((v - mi) / (ma - mi)) * 100}%`} /></div>)}
     </div>
-    <div class="clc-o"><p>{T.o}</p><p class="clc-v" aria-live="polite"><b data-out>{nf(f)}</b> €</p><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
+    <div class="clc-o"><img class="sec-p" src={`/m/h-${img}.webp`} alt="" loading="lazy" width="1500" height="900" /><p>{T.o}</p><p class="clc-v" aria-live="polite"><b data-out>{nf(f)}</b> €</p><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
   </div>
 </section>

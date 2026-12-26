@@ -12,7 +12,7 @@ import Calc from '../components/Calc.astro';
 import Ask from '../components/Ask.astro';
 import Faq from '../components/Faq.astro';
 import ResultCard from '../components/ResultCard.astro';
-import Szene from '../components/Szene.astro';
+import Szene from '../components/Szene.astro'; import { trade } from '../data/bilder.js';
 import { apps } from '../data/apps.js';
 import rev from '../../content/bewertungen.json';
 import all from '../../content/industries.json';
@@ -77,7 +77,7 @@ const schema = [
     </div>
   </section>
 
-  <Calc kind={{ 'online-shops-und-marken': 'market', 'aerzte-und-praxen': 'noshow', 'fitness-und-pilatesstudios': 'cancel' }[d.slug] || 'missed'} noun={cv[0]} value={cv[1]} n={cv[1] > 5000 ? 1 : cv[1] <= 100 ? 12 : 3} />
+  <Calc img={trade[d.slug][0]} kind={{ 'online-shops-und-marken': 'market', 'aerzte-und-praxen': 'noshow', 'fitness-und-pilatesstudios': 'cancel' }[d.slug] || 'missed'} noun={cv[0]} value={cv[1]} n={cv[1] > 5000 ? 1 : cv[1] <= 100 ? 12 : 3} />
 
   <section class="s-x wn" id="empfohlen" aria-labelledby="h-wn">
     <div class="wx">

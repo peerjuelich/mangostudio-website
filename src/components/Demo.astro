@@ -70,8 +70,7 @@ const mid = (r) => [...r[1], ...r[2]].reduce((s, p) => [s[0] + p[0] / 8, s[1] + 
   <div class="rs-g"><div class="rs-x" aria-hidden="true">{[17, 18, 19, 20, 21, 22].map((h) => <span>{h}:00</span>)}</div>
     {tables.map(([id, , , n, , g, t], i) => <div class="rs-l" data-t={id}><p><b>Tisch {i + 1}</b>{n} Plätze</p><div>{g && <span class="rs-b" data-k={i % 3} style={`left:${(t[0] - 17) / 6 * 100}%;width:${(Math.min(t[1], 23) - t[0]) / 6 * 100}%`}><b>{g}</b>{n} Personen</span>}</div></div>)}</div>
   <div class="dsk-r rs-c">
-    <div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg><span>{c.b}<em></em></span></button>)}</div>
-    <div class="wax"><p class="dsk-k" data-o="k" data-calls={JSON.stringify(calls)}>Drei Anrufe warten</p><div class="dsk-c" data-o="m" aria-live="polite"><i class="rs-0"></i></div></div>
+    <div class="wax"><p class="dsk-k" data-o="k" data-calls={JSON.stringify(calls)}>Drei Anrufe warten</p><div class="dsk-c"><div class="dm-cb">{calls.map((c, i) => <button type="button" data-call={i}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .6 1.2 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.2.6 3c.1 1.2-.8 2.1-2 2.1C10.5 19.5 4.5 13.5 4.5 5.5c0-1.2.9-2.1 2.1-2z" /></svg><span>{c.b}<em></em></span></button>)}</div><div class="rs-m" data-o="m" aria-live="polite"></div></div></div>
   </div>
 </div>}
 

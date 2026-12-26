@@ -1,0 +1,63 @@
+/* Peer, round 4 (26 December). Photographs instead of flat colour, cards in one piece, timelines that move with the visitor.
+   Colours are written as rgb() so the dark-mode converter leaves them alone: they stand on photographs in both modes. */
+.sec-p { position: absolute; inset: 0; z-index: -2; display: block; width: 100% !important; height: 100% !important; max-width: none; object-fit: cover; border-radius: 0 !important; }
+
+/* 1. "Wann sich das für Sie lohnt" */
+.blx.has-p { position: relative; isolation: isolate; overflow: hidden; overflow: clip; background: rgb(24,20,17); padding: clamp(72px, 7vw, 124px) 0; } .blx.has-p::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(16,12,9,.72), rgba(16,12,9,.42) 60%, rgba(16,12,9,.6)); } .blx.has-p .h2, .blx.has-p .h2 * { color: rgb(255,255,255) !important; }
+
+/* 3 and 5. A photograph behind every small scene */
+.szn .z-ph { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; filter: brightness(.86) saturate(.95); } .szn:has(> .z-ph) { background: rgb(60,52,45) !important; }
+
+/* 10 and 13. Picture, problem and answer are one card: the photograph runs out softly under the words */
+.hrz.hrz > li, .stx-m.stx-m > li { --k: rgb(245,243,239); position: relative; isolation: isolate; overflow: hidden; padding: 0 0 6px; background: var(--k); } .hrz.hrz > li > .szn, .stx-m.stx-m > li > .szn { position: relative; isolation: auto; z-index: auto; overflow: visible; background: none !important; border-radius: 0; }
+.hrz.hrz > li > .szn :is(.z-ph, .z-bg), .stx-m.stx-m > li > .szn :is(.z-ph, .z-bg) { inset: 0 0 auto; z-index: -2; height: 372px; -webkit-mask: linear-gradient(#000 50%, rgba(0,0,0,.45) 68%, transparent 85%); mask: linear-gradient(#000 50%, rgba(0,0,0,.45) 68%, transparent 85%); } .stx-m.stx-m > li > .szn :is(.z-ph, .z-bg) { height: 316px; }
+.hrz.hrz > li > :is(.z-uhr, .z-handy)::before { inset: 0 0 auto; z-index: -1; height: 372px; background: linear-gradient(rgba(12,9,7,.42), rgba(12,9,7,.5) 50%, transparent 82%); }
+.hrz.hrz .hrz-q { padding-top: 34px; padding-bottom: 22px; } .hrz.hrz .hrz-a.hrz-a { min-height: 0; margin: 0 clamp(20px, 1.9vw, 30px); padding: 18px 0 24px 46px; background: none !important; } .hrz.hrz .hrz-a svg { left: 0; top: 20px; } .stx-m.stx-m > li > span { padding: 24px 24px 22px; }
+@media (prefers-color-scheme: dark) { .hrz.hrz > li, .stx-m.stx-m > li { --k: rgb(30,27,24); } }
+
+/* 2. Timelines: white first, orange when the step is reached */
+:is(.bld.is-flow .bld-i.bld-i, .tl-kt.tl-kt li > i, .dpg-s .ikt.ikt) { transition: background-color .35s, color .35s, box-shadow .35s; }
+.tls.is-go > li:not(.is-da) :is(.bld-i.bld-i, .ikt.ikt), .tl-kt.tl-kt.tls.is-go > li:not(.is-da) > i { background: rgb(255,255,255) !important; color: rgb(18,18,18) !important; box-shadow: inset 0 0 0 1.500px rgba(18,18,18,.16) !important; }
+.tls.is-go > li.is-da :is(.bld-i.bld-i, .ikt.ikt), .tl-kt.tl-kt.tls.is-go > li.is-da > i { background: #FF582D !important; color: rgb(18,18,18) !important; }
+.bld.is-flow .tls > li:not(:last-child)::after { background: linear-gradient(#FF582D, #FF582D) no-repeat 0 0 / 100% 0, #DDD6CB; transition: background-size .5s cubic-bezier(.4,0,.2,1); } .bld.is-flow .tls > li.is-da:has(+ .is-da)::after { background-size: 100% 100%; }
+@media (min-width: 901px) { .tl-kt.tl-kt.tls > li:not(:last-child)::after { height: 8px; top: 38px; background: linear-gradient(#FF582D, #FF582D) no-repeat 0 0 / 0 100%, rgb(214,206,196); transition: background-size .5s cubic-bezier(.4,0,.2,1); } .tl-kt.tl-kt.tls > li.is-da:has(+ .is-da)::after { background-size: 100% 100%; } }
+@media (max-width: 900px) { .tl-kt.tl-kt.tls > li:not(:last-child)::after { background: linear-gradient(#FF582D, #FF582D) no-repeat 0 0 / 100% 0, rgb(214,206,196); transition: background-size .5s; } .tl-kt.tl-kt.tls > li.is-da:has(+ .is-da)::after { background-size: 100% 100%; } }
+.tl-kt.tls.is-go > li:not(.is-da) > em { opacity: 0; } .tl-kt.tls > li > em { transition: opacity .3s .2s; }
+.ueb-z.ueb-z.ueb-z.is-go li:not(.is-da) i { background: rgb(255,255,255); color: rgb(18,18,18); box-shadow: inset 0 0 0 2px rgba(18,18,18,.16); }
+.fest ol.tls > li::before { transition: background-color .35s; background: rgb(255,255,255); color: rgb(18,18,18); } .fest ol.tls.is-go > li.is-da::before { background: #FF582D; box-shadow: none !important; } .fest ol.tls > li:not(:last-child)::after { width: 3px; left: 16.500px; background: linear-gradient(#FF582D, #FF582D) no-repeat 0 0 / 100% 0, var(--edge); transition: background-size .5s; } .fest ol.tls > li.is-da:has(+ .is-da)::after { background-size: 100% 100%; }
+.sv-f.sv-f.tls.is-go > li { border-top: 3px solid var(--line) !important; transition: border-color .35s; } .sv-f.sv-f.tls.is-go > li.is-da { border-color: #FF582D !important; }
+.sw.tls > li > span { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: rgb(255,255,255); box-shadow: inset 0 0 0 2px rgba(18,18,18,.16) !important; color: rgb(18,18,18); font-size: 20px; font-weight: 600; transition: background-color .35s, box-shadow .35s; } .sw.tls.is-go > li.is-da > span { background: #FF582D; box-shadow: none !important; }
+
+/* 4. A logo stands directly on its tile, never in a box of its own */
+.ico.is-img.is-img { padding: 0; border-radius: 0; background: none !important; } .tls.is-go > li.is-da > :is(i, a > i) .ico.is-img, .tls.is-go > li.is-da .bld-i .ico.is-img, .tl-kt.is-go > li.is-da > i .ico.is-img { filter: brightness(0); }
+
+/* 6 and 11. The whole column is one chat, the calls to choose from are a message in it */
+.dm-s .rs-c.rs-c { padding: 0 !important; } .dm-s .rs-c .wax { flex: 1; border: 0 !important; } .dm-s .rs-c .rs-m { display: contents; } .dm-s .rs-c .dsk-c { gap: 8px; }
+.dm-s .rs-c .dm-cb.dm-cb { flex: none; align-self: flex-start; display: grid; gap: 0; width: 88%; box-sizing: border-box; margin: 0; padding: 4px 0; overflow: hidden; border-radius: 3px 14px 14px; background: var(--s0); box-shadow: 0 1px 1px rgba(18,18,18,.1) !important; } .dm-s .rs-c .dm-cb.dm-cb button { width: 100%; min-height: 54px; box-sizing: border-box; padding: 9px 14px; border-radius: 0; background: none !important; box-shadow: none !important; font-size: 15.500px; font-weight: 500; color: var(--tx) !important; } .dm-s .rs-c .dm-cb.dm-cb button + button { border-top: 1px solid var(--hl); } .dm-s .rs-c .dm-cb.dm-cb button:is(:hover, :focus-visible) { background: var(--s2) !important; } .dm-s .rs-c .dm-cb.dm-cb svg { width: 34px; height: 34px; padding: 8px; border-radius: 50%; background: #FF582D; stroke: rgb(18,18,18); } .dm-s .rs-c .dm-cb.dm-cb button.is-ok svg { background: var(--s2); stroke: var(--tx); }
+@media (prefers-color-scheme: dark) { .dm-s .rs-c .dm-cb.dm-cb { background: rgb(32,44,51); } .dm-s .rs-c .dm-cb.dm-cb button:is(:hover, :focus-visible) { background: rgb(42,57,66) !important; } .dm-s .rs-c .dm-cb.dm-cb button.is-ok svg { background: rgb(42,57,66); } .dm-s .rs-c .dm-cb.dm-cb em { color: rgb(255,154,120); } }
+
+/* 7. Word by word */
+.tra-w u { text-decoration: none; } .is-leer.is-los .tra-w u:not(.is-w) { visibility: hidden; } .is-leer.is-los .tra-w u.is-w { animation: wort .16s ease-out both; } @keyframes wort { from { opacity: 0; } }
+
+/* 8. Calculators */
+.clc.clc > .clc-o { position: relative; isolation: isolate; overflow: hidden; background: rgb(24,20,17) !important; } .clc-o::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(14,10,8,.66), rgba(14,10,8,.34) 42%, rgba(14,10,8,.84)); } .clc.clc .clc-o :is(p, .clc-v, b) { color: rgb(255,255,255) !important; } .clc-o p { text-shadow: 0 1px 14px rgba(14,10,8,.5); }
+
+/* 9. Closing sections */
+.fin3.fin3.glw, .ziel.ziel.glw { background: rgb(18,14,12); } .fin3.glw::before, .ziel.glw::before { inset: 0; left: 0; top: 0; translate: none; width: auto; height: auto; aspect-ratio: auto; background: linear-gradient(90deg, rgba(14,10,8,.84), rgba(14,10,8,.6) 45%, rgba(14,10,8,.3)); } .fin3 .big { color: rgb(255,255,255); } .fin3.fin3.glw .big :is(em, .aw), .ziel.ziel.glw h2 em { color: rgb(255,150,118) !important; }
+@media (max-width: 900px) { .fin3.glw::before { background: linear-gradient(rgba(14,10,8,.8), rgba(14,10,8,.55)); } }
+
+/* 12. What decides whom ChatGPT names: three lively cards, no photographs */
+.wn.wn .wx > ol > li { --wk: rgb(255,190,160); background: var(--wk) !important; color: rgb(18,18,18); } .wn.wn .wx > ol > li:nth-child(2) { --wk: rgb(176,222,200); } .wn.wn .wx > ol > li:nth-child(3) { --wk: rgb(255,216,122); } .wn.wn .wx > ol > li > .we { background: none; } .wn.wn .wx > ol > li > :is(h3, p, .wn-w) { color: rgb(18,18,18) !important; } .wn.wn .wx > ol > li > .wn-w { border-color: rgba(18,18,18,.2); } .wn.wn .wx > ol > li > .wn-w::before { border-color: rgb(18,18,18) !important; }
+.wn.wn .we > :is(.we-g, .we-n) , .wn.wn .we > .we-g *, .wn.wn .we > .we-n * { color: rgb(18,18,18) !important; } .wn.wn .we > .we-g svg, .wn.wn .we > .we-n svg { fill: rgb(18,18,18); } .wn.wn .we > .we-g mark { background: rgb(226,245,236); }
+
+/* 14. Panels of a client story, 15. the phone without a box */
+.stx-l .tlx:has(> .sec-p) { position: relative; isolation: isolate; overflow: hidden; border-radius: 24px; background: rgb(40,34,29) !important; } .stx-l .tlx:has(> .sec-p)::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(14,10,8,.26); pointer-events: none; } .stx-l .tlx.is-kette:has(> .sec-p)::after { background: linear-gradient(rgba(14,10,8,.52), rgba(14,10,8,.74)); } .stx-l .is-kette:has(> .sec-p) .tl-kt li > span, .stx-l .is-kette:has(> .sec-p) .tl-kt li > span b { color: rgb(255,255,255); } .stx-l .is-kette:has(> .sec-p) .tl-kt .is-ok > em { box-shadow: none !important; }
+.stx-l > li.has-p { position: relative; isolation: isolate; overflow: hidden; margin: clamp(28px, 3vw, 48px) 0; padding: clamp(28px, 4vw, 64px); border: 0; border-radius: 24px; } .stx-l > li.has-p + li { border-top: 0; } .stx-l > li.has-p::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(14,10,8,.82), rgba(14,10,8,.5) 50%, rgba(14,10,8,.12)); } .stx-l > li.has-p :is(h3, div:first-child > p:not(.stx-v)) { color: rgb(255,255,255) !important; } .stx-l > li.has-p .tlx { background: none !important; min-height: 0; height: auto; padding: 0; overflow: visible; }
+@media (max-width: 900px) { .stx-l > li.has-p::after { background: linear-gradient(rgba(14,10,8,.82), rgba(14,10,8,.3)); } }
+.dm-s .rs-c.rs-c .wax.wax { margin: 0; } .dm-s .rs-c.rs-c .dsk-c.dsk-c { padding: 14px 12px 18px; } .dm-s .rs-c .dm-cb.dm-cb button.is-on { background: #FFE9E0 !important; }
+@media (prefers-color-scheme: dark) { .dm-s .rs-c .dm-cb.dm-cb button.is-on { background: rgb(58,45,40) !important; } }
+.tl-kt.tl-kt.tl-kt .is-on > em { background: rgb(255,233,224); color: rgb(168,56,11); } .stx-l .is-doc:has(> .sec-p)::after { background: rgba(14,10,8,.56); } .stx-l .is-doc .tb-a :is(b, span) { color: rgb(255,255,255) !important; } .stx-l .is-doc .tb-a u:not(.is-1) { background: rgb(255,255,255); color: rgb(18,18,18); }
+.we li img[src*="app/google"] { background: #EAE5DC; box-shadow: none !important; } .swx .app-ic i:has(img[src*="app/google"]) { background: none; box-shadow: none !important; } .swx .app-ic i img[src*="app/google"] { scale: 1.3; }
+.wn.wn .we.we-f .we-g mark { background: rgb(226,245,236) !important; color: rgb(18,18,18) !important; }
+@media (prefers-color-scheme: dark) { .we li img[src*="app/google"] { background: rgb(53,51,47); } }
+.so-i span:has(> img[src*="app/google"]) { background: none !important; box-shadow: none !important; }
