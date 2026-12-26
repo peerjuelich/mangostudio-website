@@ -6,62 +6,49 @@ import Logos from '../components/Logos.astro';
 import Finanz from '../components/Finanz.astro';
 import { review, google } from '../data/reviews.js';
 const founders = [
-  { n: 'Jesús Agamez', r: 'Mitgründer für Strategie, Marketing und Marke', chips: ['Strategie', 'Marketing', 'Marke und Texte'], l: 'Spanisch, Englisch', p: 'Jesús verantwortet Strategie und Marketing bei Mango Studio. Er entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/gruender-jesus-agamez.webp', u: '/team/jesus-agamez' },
-  { n: 'Peer Jülich', r: 'Mitgründer für Technik, Software und KI', chips: ['KI-Software', 'Automatisierung', 'Websites'], l: 'Deutsch, Englisch', p: 'Peer verantwortet die Technik bei Mango Studio. Er baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/gruender-peer-juelich.webp', u: '/team/peer-juelich' },
+  { n: 'Peer', f: 'Peer Jülich', w: 'baut', r: 'Mitgründer für Technik, Software und KI', p: 'Peer baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/kopf-peer-juelich.webp', u: '/team/peer-juelich' },
+  { n: 'Jesús', f: 'Jesús Agamez', w: 'plant', r: 'Mitgründer für Strategie, Marketing und Marke', p: 'Jesús entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/kopf-jesus-agamez.webp', u: '/team/jesus-agamez' },
 ];
+const built = [['Alle Finanzen auf einem Bildschirm', 'Einnahmen, Rechnungen und Fristen aus jedem Bereich.'], ['Bücher in einer Stunde übersetzt', 'Vorher saß jemand rund 15 Stunden an einem Buch.'], ['Ein Shop für den Notfall', 'Der Laden Pavone brauchte sofort Ersatz. Peer hat ihn auf Shopify aufgesetzt.']];
 const values = [
   ['Ergebnisse statt Stunden', 'Sie kennen den Preis vor dem Start. Braucht das Ergebnis mehr Arbeit, arbeiten wir weiter, ohne nachzuberechnen.'],
   ['Wir bauen nur, was Ihnen etwas bringt', 'Wenn eine einfachere oder günstigere Lösung reicht, sagen wir Ihnen das, auch wenn unsere Rechnung dadurch kleiner wird.'],
   ['Sicherheit ab dem ersten Tag', 'Jedes System geht vor dem Start durch eine Sicherheitsprüfung. Ihre Daten bleiben Ihre Daten.'],
   ['Wir nutzen selbst, was wir bauen', 'Unsere Radare, unser CRM und unsere KI-Assistenten laufen jeden Tag in unserem eigenen Unternehmen.'],
 ];
-const ico = ['M5 12.500l4.500 4.500L19 7.500', 'M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18M12 8a4 4 0 1 0 0 8 4 4 0 1 0 0-8', 'M12 3l8 3v6c0 5-3.500 7.500-8 9-4.500-1.500-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5', 'M4 12a8 8 0 0 1 14-5.300L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.300L4 15M4 20v-5h5'];
 const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Über Mango Studio', url: 'https://mangostudio.ai/ueber-uns', mainEntity: { '@id': 'https://mangostudio.ai/#organization' } }];
 ---
 <Base title="Über Mango Studio: KI, Software und Marketing" description="Mango Studio wurde von Peer Jülich und Jesús Agamez gegründet. Wir bauen KI-Software, Automatisierungen, CRM-Systeme, Websites und Marketing für Unternehmen in Europa, Amerika und Ozeanien." schema={schema}>
-  <section class="hof" aria-labelledby="h1">
-    <img src="/m/foto-getreidefeld.webp" alt="Getreidefeld im Abendlicht" fetchpriority="high" />
-    <div><h1 id="h1">Angefangen hat Mango Studio auf einem Bauernhof</h1></div>
-  </section>
+  <section class="ub-h" aria-labelledby="h1"><div class="wx">
+    <h1 id="h1">Mango Studio, das sind <span><img src={founders[0].img} alt="" width="264" height="264" fetchpriority="high" />Peer</span> und <span><img src={founders[1].img} alt="" width="264" height="264" fetchpriority="high" />Jesús</span></h1>
+    <ul>{founders.map((f) => <li><h2>{f.n} <i class="aw">{f.w}</i></h2><p>{f.p}</p><p class="ub-r"><b>{f.f}</b>{f.r}</p><a class="tl-a" href={f.u}>Zum Profil</a></li>)}</ul>
+  </div></section>
 
-  <section class="hof-t" aria-label="Wie alles anfing">
-    <div class="wx">
-      <p class="hof-g">Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut.</p>
-      <div><p>Zwischen Hofladen, Café und Bibliothek haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem.</p><p>Deshalb machen wir heute beides, für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.</p><p class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></p></div>
-    </div>
-  </section>
+  <section class="ub-s" aria-labelledby="h-an"><div class="wx">
+    <img src="/m/sammatz-waldsee.webp" alt="Waldsee mit Gartenterrassen beim Michaelshof Sammatz von oben" width="1340" height="578" loading="lazy" />
+    <div class="ub-2"><h2 class="big" id="h-an">Angefangen hat alles <i class="aw">auf einem Bauernhof</i></h2>
+      <div><p class="is-l">Beim Michaelshof Sammatz im Wendland arbeiten über 300 Menschen. Jesús hat dort das Marketing geleitet und Peer die Technik gebaut.</p><p>Zwischen Hofladen, Café und Bibliothek haben wir gelernt, was einem Betrieb hilft: Kunden müssen ihn finden, und die Arbeit dahinter muss leicht laufen. Wer nur eines von beidem kann, löst das halbe Problem.</p><p>Deshalb machen wir heute beides, für Maklerbüros, Handwerker, Studios und Online-Shops in sieben Ländern.</p></div></div>
+  </div></section>
 
-  <section class="hof-w" aria-labelledby="h-st">
-    <div class="wx"><article class="knd is-a">
-      <div class="knd-t"><h2 id="h-st">Was wir dort <i class="aw">gebaut haben</i></h2><ul class="hof-l"><li><b>Bücher in einer Stunde übersetzt</b>Vorher saß jemand rund 15 Stunden an einem Buch.</li><li><b>Alle Finanzen auf einem Bildschirm</b>Einnahmen, Rechnungen und Fristen aus jedem Bereich.</li><li><b>Ein Shop für den Notfall</b>Der Laden Pavone brauchte sofort Ersatz. Peer hat ihn auf Shopify aufgesetzt.</li></ul><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
-      <div class="knd-v"><div class="win" aria-hidden="true"><Finanz /></div></div>
-    </article></div>
-  </section>
+  <section class="ub-w" aria-labelledby="h-st"><div class="wx">
+    <div class="ub-k"><h2 class="big" id="h-st">Was wir dort <i class="aw">gebaut haben</i></h2><a class="tl-a" href="/ergebnisse/michaelshof-sammatz">Geschichte lesen</a></div>
+    <div class="ub-d" aria-hidden="true"><Finanz /></div>
+    <ul>{built.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
+  </div></section>
 
-  <section class="hof-f" aria-labelledby="h-fo">
-    <div class="wx">
-      <h2 class="big" id="h-fo">Das sind <i class="aw">Peer und Jesús</i></h2>
-      <ul>{[...founders].reverse().map((f) => <li><img src={f.img} alt={f.n} loading="lazy" width="160" height="160" /><div><h3>{f.n}</h3><p class="hof-r">{f.r}</p><p>{f.p}</p><p class="hof-s"><span>{f.l.replace(', ', ' und ')}</span><a href={f.u}>Zum Profil</a></p></div></li>)}</ul>
-    </div>
-  </section>
+  <section class="ub-v" aria-labelledby="h-vl"><div class="wx ub-2">
+    <h2 class="big" id="h-vl">Darauf können Sie <i class="aw">sich verlassen</i></h2>
+    <ul>{values.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
+  </div></section>
 
-  <section class="hof-v" aria-labelledby="h-vl">
-    <div class="wx">
-      <h2 class="big" id="h-vl">Darauf können Sie <i class="aw">sich verlassen</i></h2>
-      <ul>{values.map(([t, p], i) => <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ico[i]} /></svg></i><h3>{t}</h3><p>{p}</p></li>)}</ul>
-      <div class="hof-2 is-1">
-        <div class="hof-o"><img src="/m/foto-landschaft.webp" alt="Weg im Wendland bei Sonnenaufgang" loading="lazy" /><p><b>Zuhause im Wendland</b>Im Dorfe 11, 29490 Neu Darchau. Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.</p></div></div>
-    </div>
-  </section>
-  <section class="vox" id="stimmen" aria-labelledby="h-st2"><div class="wx">
-    <h2 class="big" id="h-st2">Was Kunden <i class="aw">über uns sagen</i></h2>
-    <div class="vox-g">
-      <figure class="vox-a"><img src="/m/6af625a4e08c56639d89bd46-logo-immobilien-klose-ink-fa98a9.svg" alt="Immobilien Klose" loading="lazy" /><blockquote>„{review.klose.q}“</blockquote><figcaption><b>{review.klose.n}</b>{review.klose.r}<Beleg n={review.klose.n} /></figcaption></figure>
-      <div class="vox-n"><p><b>4,9</b> <i class="aw">von 5</i></p><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><span>So bewerten uns unsere Kunden bei Google.</span><a class="vox-u" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></div>
-      {['gary', 'kim', 'ilyes'].map((k) => review[k]).map((r) => <figure class="vox-b"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} c="vox-l" /></figcaption></figure>)}
-    </div>
+  <section class="ub-q" id="stimmen" aria-labelledby="h-st2"><div class="wx">
+    <h2 class="vh" id="h-st2">Was Kunden über uns sagen</h2>
+    <figure><blockquote>„{review.klose.q}“</blockquote><figcaption><span><b>{review.klose.n}</b>{review.klose.r}</span><Beleg n={review.klose.n} /></figcaption></figure>
+    <p class="ub-g"><b>4,9 von 5</b><span>So bewerten uns unsere Kunden bei Google.</span><a class="tl-a" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></p>
   </div></section>
   <Logos />
+
+  <section class="ub-o" aria-label="Adresse"><div class="wx"><p><b>Zuhause im Wendland</b><span>Im Dorfe 11, 29490 Neu Darchau</span></p><p><b>Überall erreichbar</b><span>Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.</span></p></div></section>
 
   <Cta h="Lernen wir uns <em>kennen</em>." />
 </Base>

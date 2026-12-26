@@ -4282,3 +4282,69 @@ Gerne, Frau Berger. Einen schönen Abend noch.	You are welcome, Ms Berger. Have 
 Anrufe heute Abend	Calls this evening
 FaceTime	FaceTime
 Zahnreinigung	Dental cleaning
+Milchgeld	Milk sales
+Futter	Feed
+Traktor	Tractor
+Kasse	Till
+Großhandel	Wholesale
+Kaffee	Coffee
+Maschine	Machine
+Buchverkauf	Book sales
+Strom	Power
+Versicherung	Insurance
+Heizung	Heating
+Dach	Roof
+7.800 € frei	€7,800 left
+1.100 € frei	€1,100 left
+4.900 € frei	€4,900 left
+2.300 € frei	€2,300 left
+540 € zu viel	€540 over
+Einnahme	Income
+Bezahlt	Paid
+Kommt noch	Coming up
+Rechnung 1184	Invoice 1184
+28. Dezember	28 December
+Winterweizen	Winter wheat
+Ackerbohnen	Field beans
+Zu zahlen	Total due
+Bereich	Area
+Zahlbar bis	Due by
+stimmt überein	matches
+Nachfragen	Ask back
+Diese Woche 38 Stimmen	38 mentions this week
+Hofladen wunderbar, Parkplatz leider voll	Lovely farm shop, car park was full
+Kann man bei euch eine Woche mithelfen?	Can I come and help for a week?
+Nennt den Hof, aber mit alten Öffnungszeiten	Names the farm, with old opening hours
+Familie Adler	The Adler family
+Die Kinder wollten gar nicht mehr weg	The children did not want to leave
+Gartenfreunde Elbe	Elbe Garden Friends
+Wann beginnt der Kurs zum Obstbaumschnitt?	When does the fruit tree pruning course start?
+Wunderbarer Hofladen und sehr nette Leute. Nur der Parkplatz war am Samstag schon um elf voll.	Wonderful farm shop and very kind people. But on Saturday the car park was full by eleven.
+ChatGPT über den Hof	ChatGPT about the farm
+Geöffnet Montag bis Freitag	Open Monday to Friday
+Auch samstags bis 14 Uhr	Also Saturdays until 2 pm
+Auf der Website ergänzen	Add to the website
+Anfragen	Enquiries
+Verkauft eine Wohnung in Pankow	Is selling an apartment in Pankow
+Möchte sein Haus in Falkensee bewerten lassen	Would like his house in Falkensee valued
+Sucht drei Zimmer in Weißensee	Looking for three rooms in Weißensee
+Fragt nach dem Altbau am Park	Asks about the period building by the park
+Wohnung in Pankow, 3 Zimmer, 84 m²	Apartment in Pankow, 3 rooms, 84 m²
+Termin vorschlagen	Suggest a time
+Wir ziehen im März um und möchten die Wohnung vorher verkaufen. Am besten erreichen Sie mich ab 17 Uhr.	We are moving in March and would like to sell the apartment before then. You can best reach me after 5 pm.
+Mango Studio, das sind	Mango Studio is
+Peer	Peer
+und	and
+Jesús	Jesús
+baut	builds
+plant	plans
+Peer baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.	Peer builds the software, automations and websites our clients use every day, and checks every system for security before it goes live.
+Jesús entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.	Jesús decides with clients what gets built so that it brings in revenue, and makes sure the brand and the content convince.
+Angefangen hat alles	It all started
+auf einem Bauernhof	on a farm
+Überall erreichbar	Available anywhere
+Im Dorfe 11, 29490 Neu Darchau	Im Dorfe 11, 29490 Neu Darchau, Germany
+Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.	We come to you or meet you by video, in German, English and Spanish.
+Finanz-Dashboard: der Dezember als Plan mit Einnahmen, Rechnungen und Fristen aus jedem Bereich, daneben die offene Rechnung	Finance dashboard: December as a plan with income, invoices and deadlines from every area, with the open invoice beside it
+PR-Dashboard mit Bewertungen, Kommentaren, Presse und Antworten von ChatGPT, daneben die offene Google-Bewertung mit fertiger Antwort	PR dashboard with reviews, comments, press and ChatGPT answers, with the open Google review and its prepared reply beside them
+4,9 von 5	4.9 out of 5

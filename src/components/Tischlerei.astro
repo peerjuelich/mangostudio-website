@@ -2,7 +2,6 @@
 // The example dashboard for "Software nach Maß": the week of an invented joinery. Every name and figure is made up.
 import Ico from './Ico.astro';
 const nav = [['Heute', 'house'], ['Aufträge', 'box', 14], ['Wochenplan', 'cal'], ['Material', 'stack', 2], ['Team', 'people'], ['Angebote', 'doc', 3], ['Auswertung', 'chart']];
-const kpi = [['Aufträge in Arbeit', '14', 'box', '3 mehr als letzte Woche'], ['Fertig bis Freitag', '5', 'check', 'alle im Plan'], ['Heute im Team', '11 von 12', 'people', 'Jonas ist auf Lehrgang'], ['Werkstatt ausgelastet', '86 %', 'chart', 'Platz ab dem 18. Januar']];
 const days = [['Mo', '11.'], ['Di', '12.'], ['Mi', '13.'], ['Do', '14.'], ['Fr', '15.']];
 // [station, who, [[start day 0-5, length, job, note, colour, state]]]
 const plan = [
@@ -18,10 +17,9 @@ const mat = [['Eiche, 19 mm', 72, '14 Platten'], ['Multiplex Birke', 48, '9 Plat
 <div class="fz tsl" role="img" aria-label="Beispiel-Dashboard einer Tischlerei mit Wochenplan, Aufträgen, Team und Material"><div class="fz-i" aria-hidden="true">
   <div class="fz-n"><p class="fz-f"><i>N</i><b>Tischlerei Nordholz</b></p><ul>{nav.map(([n, ic, z], i) => <li class={i ? undefined : 'is-on'}><Ico n={ic} />{n}{z && <u>{z}</u>}</li>)}</ul><p class="fz-w"><i>KN</i><span><b>Karin</b>Werkstattleitung</span></p></div>
   <div class="fz-m">
-    <div class="fz-t"><p>Guten Morgen, Karin</p><span class="fk-q"><Ico n="search" />Auftrag, Kunde oder Material</span></div>
-    <ul class="tsl-k">{kpi.map(([a, b, ic, c]) => <li><i><Ico n={ic} /></i><p>{a}<b>{b}</b><span>{c}</span></p></li>)}</ul>
+    <div class="fz-t"><p>Wochenplan</p><span class="dx-s">Woche 3, 11. bis 15. Januar</span></div>
     <div class="tsl-g">
-      <div class="fz-p tsl-p"><p class="fz-h"><b>Wochenplan</b><span>Woche 3, 11. bis 15. Januar</span></p>
+      <div class="fz-p tsl-p">
         <div class="tsl-d"><span></span>{days.map(([d, n], i) => <b class={i === 1 ? 'is-on' : undefined}>{d}<em>{n}</em></b>)}</div>
         {plan.map(([st, who, jobs]) => <div class="tsl-r"><p><b>{st}</b>{who}</p><div>{jobs.map(([s, l, j, n, c, z]) => <span class={`c${c} is-${z || 'wa'}`} style={`left:${s * 20}%;width:calc(${l * 20}% - .3em)`}><b>{j}</b>{l > 1.3 && n}</span>)}</div></div>)}
       </div>
