@@ -221,7 +221,7 @@ html[lang^="en"] :is(.cw-s li, .cw-h > span) { text-transform: capitalize; }
 
 /* Third look, 26 December, night */
 .is-leer .tra-m:not(.is-da), .is-leer .kal:not(.is-da) { display: none !important; } .tra-m.is-x { display: none; } .is-leer .tra-m.is-x.is-da { display: block; }
-@media (min-width: 901px) { .is-leer .anr { min-height: 32em; } .is-leer.is-los .anr-g { box-sizing: border-box; height: 35em; display: flex; flex-direction: column; } .is-leer.is-los .anr-t { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; align-content: start; } .is-leer.is-los .kal { flex: none; } }
+@media (min-width: 901px) { .is-leer .anr { min-height: 32em; } .is-leer .anr .anr-g { box-sizing: border-box; height: 35em; display: flex; flex-direction: column; } .is-leer.is-los .anr-t { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; align-content: start; } .is-leer.is-los .kal { flex: none; } }
 @media (max-width: 900px) { .is-leer.is-los .anr-t { max-height: 420px; overflow-y: auto; scrollbar-width: none; } }
 .rv2.rv2:not(.is-t) > li:last-child:nth-child(odd):not(:first-child) { grid-column: auto; } .rv2.rv2:not(.is-t) > li:last-child:nth-child(even) { grid-column: 1 / -1; }
 @media (max-width: 760px) { .rv2.rv2:not(.is-t) > li:last-child:nth-child(n) { grid-column: auto; } main .lgz h2#h-lg.h2, main .lgz h2#h-lg { font-size: 25px !important; padding: 0 20px; } }
