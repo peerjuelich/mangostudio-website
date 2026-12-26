@@ -61,3 +61,9 @@
 .wn.wn .we.we-f .we-g mark { background: rgb(226,245,236) !important; color: rgb(18,18,18) !important; }
 @media (prefers-color-scheme: dark) { .we li img[src*="app/google"] { background: rgb(53,51,47); } }
 .so-i span:has(> img[src*="app/google"]) { background: none !important; box-shadow: none !important; }
+
+/* Peer, 26 December, evening: a photograph behind a small window is out of focus, so the window reads first. Maps stay sharp, they are the example itself. */
+.szn { overflow: hidden; overflow: clip; } .szn > img:is(.z-ph, .z-bg) { inset: -28px; width: calc(100% + 56px); height: calc(100% + 56px); max-width: none; filter: blur(9px) brightness(.88) saturate(1.05); }
+.hrz.hrz > li > .szn, .stx-m.stx-m > li > .szn { overflow: visible; } .hrz.hrz > li > .szn > img:is(.z-ph, .z-bg) { inset: -28px -28px auto; height: 400px; } .stx-m.stx-m > li > .szn > img:is(.z-ph, .z-bg) { inset: -28px -28px auto; height: 344px; }
+.stx-l .tlx > .sec-p { inset: -32px; width: calc(100% + 64px) !important; height: calc(100% + 64px) !important; filter: blur(10px); }
+.kun > .kun-p { inset: -28px; width: calc(100% + 56px); height: calc(100% + 56px); max-width: none; filter: blur(9px); }
