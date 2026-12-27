@@ -37,7 +37,7 @@
 .hd-i { all: unset; cursor: pointer; font-size: 15px; font-weight: 500; color: var(--ink); white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; height: 76px; transition: color .2s; }
 .hd-i i { font-style: normal; font-size: 10px; opacity: .55; }
 .hd-i:hover, .hd-i[aria-expanded="true"], .hd-i.is-on { color: var(--ember); }
-.hd-i:focus-visible, .hd-book:focus-visible, .b:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+.hd-i:focus-visible, .hd-book:focus-visible, .b:focus-visible { outline: 2px solid var(--fc); outline-offset: 3px; }
 .hd-book { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: var(--rs); background: var(--ink); color: #fff; font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; flex: none; transition: background .2s, color .2s; }
 .hd-book:hover { background: var(--ember); color: var(--ink); }
 .hd-burger, .hd-x { display: none; }

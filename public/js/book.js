@@ -20,9 +20,13 @@
     });
   });
   if (!dlg || !dlg.showModal) return;
+  // The page dims at once, the window follows; closing is one short fade. Same way from every button.
+  var out, open = function () { clearTimeout(out); if (!dlg.open) dlg.showModal(); dlg.getBoundingClientRect(); requestAnimationFrame(function () { dlg.classList.add('is-in'); }); dlg.setAttribute('tabindex', '-1'); dlg.focus({ preventScroll: true }); },
+    shut = function () { dlg.classList.remove('is-in'); clearTimeout(out); out = setTimeout(function () { dlg.close(); }, 210); };
+  dlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href$="/kontakt"]');
-    if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && (a.hasAttribute('data-book') || /Gespräch (mit Peer )?buchen\s*$/.test(a.textContent)) && !/^\/kontakt/.test(location.pathname)) { e.preventDefault(); var m = document.querySelector('[data-hd-burger][aria-expanded="true"]'); if (m) m.click(); dlg.showModal(); dlg.setAttribute('tabindex', '-1'); dlg.focus(); return; }
-    if (e.target === dlg || (e.target.closest && e.target.closest('.bk-x'))) dlg.close();
+    if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && (a.hasAttribute('data-book') || /Gespräch (mit Peer )?buchen\s*$/.test(a.textContent)) && !/^\/kontakt/.test(location.pathname)) { e.preventDefault(); var m = document.querySelector('[data-hd-burger][aria-expanded="true"]'); if (m) m.click(); open(); return; }
+    if (e.target === dlg || (e.target.closest && e.target.closest('.bk-x'))) shut();
   });
 })();

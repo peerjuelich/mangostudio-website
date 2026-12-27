@@ -27,7 +27,7 @@ export const extra = {
   },
   'ki-software': {
     who: ['Für Ihre Aufgabe gibt es kein fertiges Werkzeug, oder es kann nur die Hälfte.', 'Ihr Team liest, vergleicht oder überträgt stundenlang Dokumente von Hand.', 'Ein Mitarbeiter weiß alles, und wenn er im Urlaub ist, steht die Arbeit still.'],
-    own: { type: 'buch', h: 'Aus unserer Arbeit: ein Buch in rund einer Stunde', p: 'Für den Michaelshof Sammatz haben wir einen Übersetzer für ganze Bücher gebaut. So läuft er ab.', link: ['/ergebnisse/sammatz-buch-uebersetzer', 'Die ganze Geschichte'] },
+    own: { type: 'finanz', h: 'Aus unserer Arbeit: jede Rechnung an ihrem Tag', p: 'Für den Michaelshof Sammatz haben wir ein Finanz-Dashboard gebaut. Es zeigt, was fällig ist, was ausläuft und was eine Entscheidung braucht.', link: ['/ergebnisse/sammatz-finanz-dashboard', 'Die ganze Geschichte'] },
     steps: [['Aufgabe verstehen', 'Sie zeigen uns die Arbeit an Beispielen aus Ihrem Alltag.'], ['Erste Version', 'Sie testen früh mit Ihren eigenen Unterlagen, bevor wir alles ausbauen.'], ['Fertig bauen', 'Wir verbinden das Werkzeug mit Ihrer Software und prüfen es auf Sicherheit.'], ['Übergeben', 'Ihr Team lernt es kennen, und alle Zugänge gehören Ihnen.']],
     read: ['individuelle-software-oder-standard', 'ki-automatisierung-kleine-unternehmen', 'firmendaten-chatgpt-sicher', 'software-verbinden'],
   },
@@ -99,4 +99,18 @@ export const extra = {
     steps: [['Konto ansehen', 'Läuft schon Werbung, prüfen wir zuerst, wo Geld verloren geht.'], ['Messung einrichten', 'Anrufe, Formulare und WhatsApp werden gezählt, bevor die erste Anzeige läuft.'], ['Klein starten', 'Wenige Suchbegriffe, eine passende Seite, ein klares Budget.'], ['Nachsteuern', 'Was Anfragen bringt, bekommt mehr Budget, der Rest wird abgeschaltet.']],
     read: ['lohnt-sich-google-ads', 'was-kostet-google-ads', 'google-ads-oder-seo', 'was-kostet-eine-marketing-agentur'],
   },
+};
+
+// One sentence under the intro of every service: how we solve it. Taken from the steps of the same page.
+export const loesung = {
+ "lead-radare": "Sie beschreiben Ihren Wunschkunden, der Radar sucht zur Probe, und wir schärfen nach, bis jeden Tag passende Firmen bei Ihnen ankommen.",
+ "ki-rezeption": "Wir sammeln die häufigsten Fragen Ihrer Anrufer, Sie legen die Regeln fest und rufen zur Probe an, bevor die Rezeption den ersten Kunden begrüßt.",
+ "ki-software": "Wir sehen uns die Arbeit an Ihren Beispielen an, geben Ihnen früh eine erste Version zum Testen und verbinden sie dann mit Ihrer Software.",
+ "crm": "Wir schreiben auf, wie bei Ihnen aus einer Anfrage ein Auftrag wird, räumen Ihre Kontakte auf und schließen alle Kanäle an.",
+ "backoffice-automatisierung": "Wir beginnen mit der Aufgabe, die am meisten nervt, lassen den Assistenten neben Ihnen mitlaufen und geben sie erst ab, wenn die Qualität stimmt.",
+ "websites": "Wir klären, wer bei Ihnen anrufen soll, zeigen Ihnen die Startseite mit fertigen Texten und bauen dann alle Seiten für Handy und Computer.",
+ "google-ads": "Wir zählen zuerst jeden Anruf und jedes Formular, starten klein und geben nur dort mehr aus, wo Anfragen kommen.",
+ "ki-beratung": "Wir sprechen mit den Menschen, die die Arbeit machen, rechnen jede Aufgabe durch und probieren die beste mit Ihren eigenen Daten aus.",
+ "ki-sicherheit": "Wir suchen die Lücken wie ein Angreifer, erklären sie in einfachen Worten und beheben sie nach Dringlichkeit.",
+ "sichtbarkeit-google-ki": "Wir fragen ChatGPT und Google, was Ihre Kunden fragen, vergleichen die Antworten und ändern zuerst, was am meisten bewegt."
 };

@@ -4,7 +4,7 @@
 import Phone from './Phone.astro';
 import Quelle from './Quelle.astro';
 import Gpt from './Gpt.astro';
-const { h = 'h2' } = Astro.props;
+const { h = 'h2', wie } = Astro.props;
 const T = h, id = h === 'h1' ? 'h1' : 'h-aq';
 const shots = [
   ['is-l', 'ki-dach', 'Ein Dach ist undicht', 'ChatGPT nennt einen Dachdecker in München', 'Beispiel: ChatGPT empfiehlt auf die Frage nach einem schnellen Dachdecker in München die Dachdeckerei Brandt.', 1, '19:42'],
@@ -21,7 +21,7 @@ const why = [
 <section class:list={["kiq", h === "h1" && "is-top"]} id="antwort" aria-labelledby={id}>
   <div class="wx">
     <div class="kiq-h"><T class="big" id={id}>Jemand fragt gerade nach Ihrer Leistung. <i class="aw">Sind Sie die Antwort?</i></T>
-      <p>Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:</p></div>
+      <p>Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:</p>{wie && <p class="ph-w">{wie}</p>}</div>
     <div class="kiq-p" data-kiq>{shots.map(([c, s, who, q, alt, dark, t]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} dark={!!dark} t={t} /><figcaption><b>{who}</b><span>{q}</span></figcaption></figure>)}</div>
     <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
       <ol>{why.map(([b, t], i) => <li class={'k' + i}><div class="kiq-x"><h4>{b}</h4><p>{t}</p></div><div class="kiq-v" aria-hidden="true"><Quelle i={i} /></div></li>)}</ol></div>
@@ -37,4 +37,4 @@ const why = [
     </div>
   </div>
 </section>
-<script is:inline src="/js/weg.js" defer></script>
+<script is:inline src="/js/weg.js" defer></script><script is:inline src="/js/reiter.js" defer></script>

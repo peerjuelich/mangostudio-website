@@ -78,5 +78,5 @@ const schema = [
       </div>
     </section>
   </article>
-  <Cta />
+  <Cta k={a.offerPage?.startsWith('/leistungen/') ? a.offerPage.split('/').pop() : main ? main.s : ({ 'websites-und-werbung': 'websites', 'website-anfragen': 'websites', 'google-ads': 'google-ads', automatisierung: 'backoffice-automatisierung', 'software-und-automatisierung': 'backoffice-automatisierung', 'ki-und-sicherheit': 'ki-sicherheit', branchen: 'websites', 'preise-agenturwahl': 'websites' })[a.categorySlug] || 'sichtbarkeit-google-ki'} />
 </Base>

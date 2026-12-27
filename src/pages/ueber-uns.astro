@@ -1,9 +1,9 @@
 ---
-import Beleg from '../components/Beleg.astro';
+import Stimmen from '../components/Stimmen.astro'; import Ico from '../components/Ico.astro';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Logos from '../components/Logos.astro';
-import { review, google } from '../data/reviews.js';
+import { google } from '../data/reviews.js';
 const founders = [
   { n: 'Peer', f: 'Peer Jülich', w: 'baut', r: 'Mitgründer für Technik, Software und KI', p: 'Peer baut die Software, Automatisierungen und Websites, die unsere Kunden jeden Tag nutzen, und prüft jedes System auf Sicherheit, bevor es live geht.', img: '/m/gruender-peer-juelich.webp', u: '/team/peer-juelich' },
   { n: 'Jesús', f: 'Jesús Agamez', w: 'plant', r: 'Mitgründer für Strategie, Marketing und Marke', p: 'Jesús entscheidet mit Kunden, was gebaut wird, damit es Umsatz bringt, und sorgt dafür, dass Marke und Inhalte überzeugen.', img: '/m/gruender-jesus-agamez.webp', u: '/team/jesus-agamez' },
@@ -47,16 +47,16 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 
     <ul>{founders.map((f) => <li><a href={f.u}><img src={f.img} alt={f.f} width="430" height="538" loading="lazy" /><span><h3>{f.f}</h3><em>{f.r}</em><p>{f.p}</p><u>Zum Profil<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></u></span></a></li>)}</ul>
   </div></section>
 
-  <section class="ub-v" aria-labelledby="h-vl"><div class="wx ub-2">
+  <section class="ub-v has-f" aria-labelledby="h-vl"><img class="sec-f" src="/m/h-schreibtisch.webp" alt="" loading="lazy" width="2000" height="1200" /><div class="wx ub-2">
     <h2 class="big" id="h-vl">Darauf können Sie <i class="aw">sich verlassen</i></h2>
-    <ul>{values.map(([t, p]) => <li><h3>{t}</h3><p>{p}</p></li>)}</ul>
+    <ul>{values.map(([t, p], i) => <li><i aria-hidden="true"><Ico n={['target', 'bulb', 'shield', 'gear'][i]} /></i><h3>{t}</h3><p>{p}</p></li>)}</ul>
   </div></section>
 
-  <section class="ub-q" id="stimmen" aria-labelledby="h-st2"><div class="wx">
+  <section class="ub-q" id="stimmen" aria-labelledby="h-st2">
     <h2 class="vh-x" id="h-st2">Was Kunden über uns sagen</h2>
-    <figure class="rvw"><blockquote>„{review.klose.q}“</blockquote><figcaption><i aria-hidden="true">AK</i><span><b>{review.klose.n}</b>{review.klose.r}</span><Beleg n={review.klose.n} /></figcaption></figure>
-    <p class="ub-g"><b>4,9 von 5</b><span>So bewerten uns unsere Kunden bei Google.</span><a class="tl-a" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></p>
-  </div></section>
+    <Stimmen karten />
+    <div class="wx"><p class="ub-g"><b>4,9 von 5</b><span>So bewerten uns unsere Kunden bei Google.</span><a class="tl-a" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></p></div>
+  </section>
   <Logos />
 
   <section class="ub-o" aria-label="Adresse"><div class="wx"><p><b>Zuhause im Wendland</b><span>Im Dorfe 11, 29490 Neu Darchau</span></p><p><b>Überall erreichbar</b><span>Wir kommen zu Ihnen oder treffen Sie per Video, auf Deutsch, Englisch und Spanisch.</span></p></div></section>

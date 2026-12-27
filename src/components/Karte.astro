@@ -1,0 +1,22 @@
+---
+// Small map with official outlines (src/data/karten.json, made by tools/karten/build.py). A chip selects an area: it turns orange and the pin moves there. Behaviour: public/js/karte.js.
+// What is not a place (a way of making coffee) selects the whole country and shows the object instead of the pin.
+import karten from '../data/karten.json';
+import Ico from './Ico.astro';
+const { m, t, list } = Astro.props;
+const k = karten[m], ding = { Filterkaffee: 'filter', Espresso: 'espresso', 'French Press': 'presse' };
+const on = list.find((x) => k.a[x]) , ort = (x) => (k.a[x] ? x : ding[x] ? 'Kolumbien' : null);
+const osm = m !== 'kolumbien';
+---
+<div class={'kt kt-' + m} data-karte>
+  <p class="kt-h"><Ico n="pin" /><b>{t}</b></p>
+  <div class="kt-m" data-h={k.h}>
+    <svg viewBox="0 0 1000 517" aria-hidden="true"><g class="kt-g"><g class="kt-b">{k.b.map((d) => <path d={d} />)}</g><g class="kt-a">{Object.entries(k.a).map(([n, [d, x, y]]) => <path d={d} data-n={n} data-x={x} data-y={y} data-v={k.v ? k.v[n].join(' ') : undefined} class={n === on ? 'is-on' : undefined} />)}</g></g></svg>
+    {(k.l || []).map(([n, x, y]) => <span class="kt-l" data-x={x} data-y={y}>{n}</span>)}
+    <span class="kt-s" aria-hidden="true"></span><i class="kt-p" aria-hidden="true"><Ico n="pin" /></i>
+    {list.some((x) => ding[x]) && <div class="kt-d" aria-hidden="true">{list.filter((x) => ding[x]).map((x) => <img src={`/m/i/${ding[x]}.svg`} alt="" data-d={x} loading="lazy" />)}</div>}
+    <small>{osm ? '© OpenStreetMap' : 'Natural Earth'}</small>
+  </div>
+  <ul>{list.map((x) => <li>{ort(x) ? <button type="button" data-o={ort(x)} data-t={x} aria-pressed={x === on ? 'true' : 'false'}>{x}</button> : <span>{x}</span>}</li>)}</ul>
+</div>
+<script is:inline src="/js/karte.js" defer></script>

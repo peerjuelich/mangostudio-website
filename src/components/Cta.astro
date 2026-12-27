@@ -1,18 +1,22 @@
 ---
 // Closing block on every inner page: a photograph that fits the page (src/data/bilder.js), one large sentence and one white card with the two ways to start.
 import { closing } from '../data/bilder.js';
-const { id = 'h-ct', h = 'Erzählen Sie uns von Ihrem Betrieb', check = true } = Astro.props;
+import { schluss } from '../data/schluss.js';
+const { id = 'h-ct', h = 'Erzählen Sie uns von Ihrem Betrieb', check = true, k } = Astro.props;
+const { k: thema, t } = schluss(k);
+const von = Astro.url.pathname.replace(/\.html$|\/$/g, '') || '/';
 ---
 <section class="fin3 glw" aria-labelledby={id}>
   <img class="sec-p" src={`/m/h-${closing(Astro.url.pathname)}.webp`} alt="" loading="lazy" width="2000" height="1200" />
   <div class="wx">
     <h2 class="big" id={id} set:html={h} />
     <div class="fin3-c">
-      <p>Sie erzählen, was Sie Zeit oder Kunden kostet. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.</p>
-      <p class="fin3-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="https://wa.me/4915783923929" target="_blank" rel="noopener">Per WhatsApp schreiben</a></p>
+      <p>{`Sie erzählen, ${t[0]}. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.`}</p>
+      <p class="fin3-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href={`https://wa.me/4915783923929?text=${encodeURIComponent('mangostudio.ai' + von + '\n')}`} target="_blank" rel="noopener">Per WhatsApp schreiben</a></p>
       {check && <form action="/kostenloser-check" method="get">
-        <label for={id + '-w'}>Lieber erst einmal schauen? Wir prüfen kostenlos, was ChatGPT und Google über Ihre Firma sagen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.</label>
-        <div><input id={id + '-w'} name="website" type="text" inputmode="url" autocomplete="url" placeholder="ihre-firma.de" required /><button class="b b-ink" type="submit">Kostenlos prüfen</button></div>
+        <label for={id + '-w'}>{`Lieber erst einmal schauen? ${t[1]} und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.`}</label>
+        <div><input id={id + '-w'} name="website" type="text" inputmode="url" autocomplete="url" placeholder={t[3]} required /><button class="b b-ink" type="submit">{t[2]}</button></div>
+        <input type="hidden" name="thema" value={thema} /><input type="hidden" name="von" value={von} />
       </form>}
     </div>
   </div>

@@ -4657,3 +4657,285 @@ Kein fertiges Programm macht es so, wie Sie es brauchen. Dann bauen wir Ihnen ei
 Ein fertiges Programm kann schon alles, was Sie brauchen. Dann empfehlen wir Ihnen dieses.	A ready-made program already does everything you need. Then we recommend that one.
 Das spricht für KI	In favour of AI
 Das spricht gegen KI	Against AI
+Was kostet ein Lead-Radar?	What does a lead radar cost?
+Der Aufbau hat einen einmaligen Festpreis, danach zahlen Sie einen festen Betrag im Monat. Beides kennen Sie vor dem Start.	Building it has a one-off fixed price, after that you pay a fixed amount per month. You know both before we start.
+Wie aktuell sind die Daten?	How fresh is the data?
+Der Radar durchsucht seine Quellen in dem Rhythmus, den Sie brauchen, auf Wunsch jeden Tag.	The radar searches its sources as often as you need, every day if you like.
+Kann ich den Radar vorher testen?	Can I test the radar first?
+Ja. Vor dem Start läuft er einmal zur Probe, und Sie sagen uns, welche Treffer passen.	Yes. Before the start it runs once as a trial, and you tell us which matches fit.
+Wem gehören die gefundenen Kontakte?	Who owns the contacts it finds?
+Ihnen. Sie laden die Liste als Excel herunter oder bekommen sie direkt in Ihr CRM.	You do. Download the list as an Excel file or receive it straight in your CRM.
+Kann ich die Rezeption vorher ausprobieren?	Can I try the reception first?
+Ja. Sie und Ihr Team rufen selbst an und stellen schwierige Fragen, bevor Kunden es tun.	Yes. You and your team call it yourselves and ask difficult questions before customers do.
+Wann nimmt die Rezeption Anrufe an?	When does the reception take calls?
+Wann Sie möchten. Wir schalten sie zuerst für die Zeit nach Feierabend ein und erweitern danach.	Whenever you like. It makes sense to begin with the hours after closing time and extend from there.
+Müssen wir vorher genau wissen, was wir brauchen?	Do we need to know exactly what we want?
+Nein. Sie zeigen uns die Arbeit an Beispielen aus Ihrem Alltag, und wir machen daraus einen Vorschlag.	No. You show us the work with examples from your day, and we turn it into a proposal.
+Was kostet ein eigenes CRM?	What does a custom CRM cost?
+Es beginnt bei 1.900 €, je nach Umfang. Den Festpreis kennen Sie, bevor wir anfangen.	It starts at €1,900, depending on the scope. You know the fixed price before we begin.
+Wie lange dauert es bis zum Start?	How long until we can start?
+Sie probieren früh eine erste Version aus. Danach arbeitet Ihr Team eine Woche damit, und wir passen an, was stört.	You try a first version early on. Then your team works with it for a week and we adjust whatever gets in the way.
+Landen Anfragen von selbst im CRM?	Do enquiries reach the CRM by themselves?
+Ja. Website, E-Mail, Telefon und WhatsApp schreiben direkt hinein.	Yes. Website, email, phone and WhatsApp write straight into it.
+Womit fangen wir an?	Where do we start?
+Mit der Aufgabe, die am meisten nervt und am leichtesten abzugeben ist. Die finden wir in der ersten Woche.	With the task that annoys you most and is easiest to hand over. We find it in the first week.
+Was ändern Sie als Erstes?	What do you change first?
+Das, was bei Ihnen am meisten bewegt. Vorher vergleichen wir Sie mit den Anbietern, die heute genannt werden.	Whatever moves the most for you. Before that we compare you with the providers named today.
+Kann unser Team selbst mitarbeiten?	Can our own team do some of the work?
+Ja. Ihr Team setzt um und wir begleiten, oder wir übernehmen alles.	Yes. Your team makes the changes and we guide it, or we take care of everything.
+Woran sehen wir, ob es wirkt?	How do we see whether it works?
+Wir stellen jeden Monat dieselben Fragen und zeigen Ihnen, was sich verändert hat.	We ask the same questions every month and show you what has changed.
+Schreiben Sie auch die Texte?	Do you write the texts as well?
+Ja. Sie sehen die Startseite mit fertigen Texten, bevor wir den Rest bauen.	Yes. You see the homepage with finished texts before we build the rest.
+Verlieren wir beim Umzug Plätze bei Google?	Will we lose Google positions in the move?
+Wir leiten alte Adressen auf die neuen weiter und melden die Seiten bei Google an, damit Ihre Plätze erhalten bleiben.	We redirect old addresses to the new ones and register the pages with Google to protect your positions.
+Gehört uns die Website am Ende?	Does the website belong to us?
+Ja. Website, Domain und Texte gehören Ihnen.	Yes. The website, the domain and the texts are yours.
+Können Sie unsere alte Website überarbeiten?	Can you rework our existing website?
+Ja, eine Überarbeitung gibt es ab 1.900 €. Was gut ist, bleibt.	Yes, a rework starts at €1,900. Whatever works well stays.
+Wie lange bin ich gebunden?	How long am I tied in?
+Nach den ersten drei Monaten können Sie jeden Monat kündigen.	After the first three months you can cancel every month.
+Woher weiß ich, was die Anzeigen bringen?	How do I know what the ads achieve?
+Wir zählen Anrufe, Formulare und WhatsApp-Nachrichten und zeigen sie Ihnen jeden Monat.	We count calls, forms and WhatsApp messages and show them to you every month.
+Es läuft schon Werbung. Übernehmen Sie das Konto?	Ads are already running. Can you take over?
+Ja. Zuerst prüfen wir, wo heute Geld verloren geht.	Yes. First we check where money is being lost today.
+Was kostet eine Sicherheitsprüfung?	What does a security check cost?
+Das hängt vom Umfang ab. Sie bekommen vorab einen Festpreis und den Termin.	That depends on the scope. You get a fixed price and the date in advance.
+Beheben Sie die Lücken auch?	Do you close the gaps as well?
+Ja, oder wir begleiten Ihren Dienstleister. Danach prüfen wir noch einmal.	Yes, or we guide your IT provider. Afterwards we check once more.
+Was bekommen wir am Ende?	What do we get in the end?
+Einen Bericht in einfachen Worten, sortiert nach Dringlichkeit, und alle Änderungen.	A report in plain words, sorted by urgency, and all the changes.
+Schreiben Sie die Seiten für unsere Stadtteile?	Do you write the pages for our districts?
+Ja. Jede Seite zeigt Preise, Lage und Ihre verkauften Objekte in diesem Stadtteil.	Yes. Each page shows prices, location and the properties you sold in that district.
+Wer beantwortet Anrufe während einer Besichtigung?	Who answers calls during a viewing?
+Die KI-Rezeption. Sie nimmt Anrufe und WhatsApp an und vereinbart Bewertungstermine.	The AI reception. It takes calls and WhatsApp messages and books valuation appointments.
+Womit fangen wir in einem Maklerbüro an?	Where should an agency start?
+Mit der Website und den Seiten für die eigenen Stadtteile, weil Eigentümer dort zuerst nachsehen.	With the website and the pages for its own districts, because owners look there first.
+Was passiert bei einem dringenden Anruf?	What happens with an urgent call?
+Die Rezeption leitet Dringendes sofort an Ihr Team weiter. Die Regeln dafür legen Sie fest.	The reception passes urgent matters to your team at once. You set the rules for that.
+Können Patienten Rezepte online anfragen?	Can patients request prescriptions online?
+Ja. Ihr Team bekommt die Anfrage fertig vorbereitet und entscheidet.	Yes. Your team receives the request ready prepared and decides.
+Wie lernt unser Team den Umgang mit KI?	How does our team learn to use AI?
+In einer Schulung für das Praxisteam, mit klaren Regeln, damit keine Patientendaten nach außen gehen.	In a training for the practice team, with clear rules so that no patient data gets out.
+Kommen Anfragen mit Fotos und Adresse?	Do enquiries arrive with photos and address?
+Ja. Formular und WhatsApp fragen Adresse, Fotos und Wunschtermin gleich ab.	Yes. The form and WhatsApp ask for address, photos and preferred date right away.
+Finden wir damit auch neue Mitarbeiter?	Does it help us find new staff?
+Dafür bauen wir eine eigene Seite für Bewerber, die zeigt, warum man bei Ihnen arbeiten will.	For that we build a page for applicants that shows why people want to work with you.
+Wie schnell läuft die erste Lösung?	How soon does the first solution run?
+Meist nach wenigen Wochen. Wir beginnen mit einer Aufgabe und bauen dann aus.	Usually after a few weeks. We start with one task and build from there.
+Wie kommen wir an fehlende Belege?	How do we get missing receipts?
+Der Ablauf erkennt, was fehlt, und fragt beim Mandanten automatisch nach.	The workflow sees what is missing and asks the client for it automatically.
+Behalten wir den Überblick über Fristen?	Do we keep track of deadlines?
+Ja. Ein Dashboard zeigt alle Fristen und offenen Punkte der Kanzlei auf einen Blick.	Yes. A dashboard shows every deadline and open item of the firm at a glance.
+Hilft das auch bei der Suche nach Personal?	Does it help with finding staff?
+Ja. Eine Karriereseite zeigt Bewerbern, warum Ihre Kanzlei ein guter Arbeitsplatz ist.	Yes. A careers page shows applicants why your firm is a good place to work.
+Was passiert, wenn das Lokal voll ist?	What happens when we are full?
+Die Rezeption bietet dem Gast eine andere Zeit an oder gibt die Anfrage an Ihr Team weiter.	The reception offers the guest another time or passes the request to your team.
+Wie bekommen wir mehr Bewertungen?	How do we get more reviews?
+Nach dem Besuch geht eine freundliche Bitte um eine Bewertung raus.	After the visit a friendly request for a review goes out.
+Wie schnell nimmt die Rezeption Anrufe an?	How soon does the reception take calls?
+Oft schon nach wenigen Wochen. Vorher rufen Sie selbst zur Probe an.	Often after a few weeks. Before that you make trial calls yourself.
+Was passiert nach einem Probetraining?	What happens after a trial session?
+Der Gast bekommt eine Erinnerung und zur richtigen Zeit ein Angebot, ohne dass jemand daran denken muss.	The guest gets a reminder and an offer at the right time, without anyone having to think of it.
+Findet Google unseren Kursplan?	Can Google find our class schedule?
+Ja, wenn Kurse, Zeiten und Preise als lesbare Seiten neben Ihrer Buchung stehen. Die bauen wir.	Yes, once classes, times and prices stand as readable pages next to your booking. We build them.
+Sehen wir, wie viele Mitglieder kommen und gehen?	Do we see how many members come and go?
+Ja. Das Dashboard zeigt neue Mitglieder, Kündigungen und woher Ihre Mitglieder kommen.	Yes. The dashboard shows new members, cancellations and where your members come from.
+Beantwortet die KI auch Fragen zu Rückgaben?	Does the AI answer questions about returns?
+Ja. Sie beantwortet Fragen zu Lieferung, Rückgabe und Produkten, im Shop und per WhatsApp.	Yes. It answers questions about delivery, returns and products, in the shop and on WhatsApp.
+Können Kunden bei uns ein Abo abschließen?	Can customers subscribe in our shop?
+Ja. Wir bauen Abos, Erinnerungen und Newsletter, die Kunden zurück in Ihren Shop holen.	Yes. We build subscriptions, reminders and newsletters that bring customers back to your shop.
+Gehört der Shop uns?	Does the shop belong to us?
+Ja. Shop, Domain, Texte und Kundendaten gehören Ihnen.	Yes. The shop, the domain, the texts and the customer data are yours.
+Fragt das Formular alle Angaben ab?	Does the form ask for every detail?
+Ja. Maße, Gewicht, Strecke und Termin stehen in der Anfrage, bevor Ihr Team sie sieht.	Yes. Dimensions, weight, route and date are in the enquiry before your team sees it.
+Kann das System selbst einen Preis nennen?	Can it quote a price by itself?
+Ein Rechner macht aus den Angaben einen Vorschlag. Was der Kunde bekommt, entscheiden Sie.	A calculator turns the details into a proposal. You decide what the customer receives.
+Wie schnell läuft der erste Teil?	How soon does the first part run?
+Meist nach wenigen Wochen. Den Zeitplan kennen Sie vor dem Start.	Usually after a few weeks. You know the schedule before we start.
+Können Kunden Termine selbst buchen?	Can clients book appointments themselves?
+Ja, direkt auf Ihrer Website, mit einer Liste der Unterlagen vorab.	Yes, directly on your website, with a list of documents in advance.
+Denkt das System an Jahresgespräche?	Does it remember annual reviews?
+Ja. Jeder Kunde bekommt zur richtigen Zeit seine Einladung.	Yes. Every client gets an invitation at the right time.
+Wir haben schon eine Seite vom Baukasten. Bleibt sie?	We have a template website. Does it stay?
+Sie bekommen eine eigene Website mit Ihrer Person und Ihren Schwerpunkten. Ihre Domain bleibt.	You get a website of your own about you and your focus. Your domain stays.
+Bekommen Veranstalter sofort eine Antwort?	Do event planners get an answer at once?
+Ja, mit Verfügbarkeit und Paketen. Das letzte Wort haben Sie.	Yes, with availability and packages. You have the last word.
+Welche Angaben enthält eine Anfrage?	What details does an enquiry contain?
+Datum, Ort, Anlass, Gästezahl und Budget. So wissen Sie sofort, ob der Abend passt.	Date, place, occasion, number of guests and budget. So you know at once whether the evening fits.
+Findet man uns auch über ChatGPT?	Can people find us through ChatGPT too?
+Dafür bauen wir Seiten zu Ihren Anlässen und Ihrer Region, damit Google und ChatGPT Sie einordnen können.	For that we build pages about your occasions and your region, so that Google and ChatGPT can place you.
+Was bekommen wir am Ende in die Hand?	What do we get in the end?
+Einen Fahrplan mit den drei Projekten, die am meisten Nutzen bringen, und alle Vorlagen.	A roadmap with the three most useful projects, and all the templates.
+Können wir erst ein Projekt ausprobieren?	Can we try one project first?
+Ja. Das erste Projekt bauen wir als kleine Version mit Ihren eigenen Daten.	Yes. We build the first project as a small version with your own data.
+Sind die Daten in der Demo erfunden?	Is the data in the demo made up?
+Ja. Alle Namen, Preise und Nachrichten sind Beispiele. Bei Ihnen läuft es mit Ihren Daten.	Yes. All names, prices and messages are examples. Yours runs with your own data.
+Können wir es vor dem Start testen?	Can we test it before it goes live?
+Ja. Sie bekommen früh eine erste Version und probieren sie mit Ihren eigenen Daten aus.	Yes. You get a first version early on and try it with your own data.
+Müssen wir dafür Programme wechseln?	Do we have to change our software?
+Nein. Wir verbinden, was Sie heute nutzen, und bauen dazu, was fehlt.	No. We connect what you use today and build what is missing.
+Wem gehört das Werkzeug am Ende?	Who owns the tool in the end?
+Ihnen, mit allen Zugängen und Daten.	You do, with all access and data.
+Wie schnell läuft es bei uns?	How soon does it run in our business?
+Meist nach wenigen Wochen. Den Termin kennen Sie vor dem Start.	Usually after a few weeks. You know the date before we start.
+Sie erzählen, welche Kunden Ihnen fehlen und in welcher Region Sie sie suchen. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which customers you are missing and in which region you are looking for them. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir sehen uns kostenlos an, wem Sie etwas verkaufen und an welchen Anlässen ein Radar diese Firmen erkennt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We look, free of charge, at who you sell to and at the occasions by which a radar would recognise those companies, and send you the result within 24 hours.
+Wir sehen uns kostenlos an, wem Sie etwas verkaufen und an welchen Anlässen ein Radar diese Firmen erkennt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We look, free of charge, at who you sell to and at the occasions by which a radar would recognise those companies, and send you the result within 24 hours.
+Radar-Check anfordern	Request a radar check
+Radar-Check für ihre-firma.de	Radar check for your-company.com
+Lead-Radar	Lead radar
+Sie erzählen, wen Ihre Kunden heute finden, wenn sie nach Ihrem Angebot fragen. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us who your customers find today when they ask for what you offer. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, was ChatGPT und Google über Ihre Firma sagen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge what ChatGPT and Google say about your company, and send you the result within 24 hours.
+Wir prüfen kostenlos, was ChatGPT und Google über Ihre Firma sagen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge what ChatGPT and Google say about your company, and send you the result within 24 hours.
+Sichtbarkeit prüfen	Check my visibility
+Sichtbarkeits-Check für ihre-firma.de	Visibility check for your-company.com
+Sichtbarkeit	Visibility
+Sie erzählen, was Ihre Website heute nicht leistet. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us what your website is not doing for you today. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos Ihre Website und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check your website free of charge and send you the result within 24 hours.
+Wir prüfen kostenlos Ihre Website und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check your website free of charge and send you the result within 24 hours.
+Website prüfen lassen	Have my website checked
+Website-Check für ihre-firma.de	Website check for your-company.com
+Website	Website
+Sie erzählen, welche Aufträge Sie sich von Ihrer Werbung wünschen. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which jobs you want your advertising to bring in. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, ob die Seite hinter Ihren Anzeigen Anfragen bringt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge whether the page behind your ads brings enquiries, and send you the result within 24 hours.
+Wir prüfen kostenlos, ob die Seite hinter Ihren Anzeigen Anfragen bringt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge whether the page behind your ads brings enquiries, and send you the result within 24 hours.
+Anzeigen-Check anfordern	Request an ads check
+Anzeigen-Check für ihre-firma.de	Ads check for your-company.com
+Google Ads	Google Ads
+Sie erzählen, welche Anrufe bei Ihnen liegen bleiben. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which calls go unanswered in your business. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir sehen uns kostenlos an, welche Fragen Ihrer Anrufer eine KI-Rezeption beantworten kann, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We look, free of charge, at which of your callers’ questions an AI reception can answer, and send you the result within 24 hours.
+Wir sehen uns kostenlos an, welche Fragen Ihrer Anrufer eine KI-Rezeption beantworten kann, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We look, free of charge, at which of your callers’ questions an AI reception can answer, and send you the result within 24 hours.
+Telefon-Check anfordern	Request a phone check
+Telefon-Check für ihre-firma.de	Phone check for your-company.com
+KI-Rezeption	AI reception
+Sie erzählen, welche Arbeit heute in Listen und auf Zetteln steckt. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which work still sits in lists and on slips of paper. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir sehen uns kostenlos Ihre Idee und Ihren Betrieb an, schätzen den Aufwand ein und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We look at your idea and your business free of charge, estimate the effort and send you the result within 24 hours.
+Wir sehen uns kostenlos Ihre Idee und Ihren Betrieb an, schätzen den Aufwand ein und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We look at your idea and your business free of charge, estimate the effort and send you the result within 24 hours.
+Software-Check anfordern	Request a software check
+Software-Check für ihre-firma.de	Software check for your-company.com
+Software	Software
+Sie erzählen, wie bei Ihnen aus einer Anfrage ein Auftrag wird. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us how an enquiry becomes an order in your business. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, über welche Wege Anfragen bei Ihnen ankommen und wo sie verloren gehen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge how enquiries reach you and where they get lost, and send you the result within 24 hours.
+Wir prüfen kostenlos, über welche Wege Anfragen bei Ihnen ankommen und wo sie verloren gehen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge how enquiries reach you and where they get lost, and send you the result within 24 hours.
+CRM-Check anfordern	Request a CRM check
+CRM-Check für ihre-firma.de	CRM check for your-company.com
+CRM	CRM
+Sie erzählen, welche Büroarbeit jede Woche wiederkommt. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which office work comes back every week. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, welche Ihrer Aufgaben sich zuerst automatisieren lässt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge which of your tasks can be automated first, and send you the result within 24 hours.
+Wir prüfen kostenlos, welche Ihrer Aufgaben sich zuerst automatisieren lässt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge which of your tasks can be automated first, and send you the result within 24 hours.
+Automatisierungs-Check anfordern	Request an automation check
+Büro-Check für ihre-firma.de	Office check for your-company.com
+Automatisierung	Automation
+Sie erzählen, womit Ihr Team den Tag verbringt. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us how your team spends its day. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, wo KI in Ihrem Betrieb zuerst Zeit spart, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge where AI saves time first in your business, and send you the result within 24 hours.
+Wir prüfen kostenlos, wo KI in Ihrem Betrieb zuerst Zeit spart, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge where AI saves time first in your business, and send you the result within 24 hours.
+KI-Check anfordern	Request an AI check
+KI-Check für ihre-firma.de	AI check for your-company.com
+KI-Beratung	AI consulting
+Sie erzählen, was Sie schützen möchten und was schon passiert ist. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us what you want to protect and what has already happened. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, was von außen an Ihrer Website auffällt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge what stands out about your website from the outside, and send you the result within 24 hours.
+Wir prüfen kostenlos, was von außen an Ihrer Website auffällt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge what stands out about your website from the outside, and send you the result within 24 hours.
+Sicherheits-Check anfordern	Request a security check
+Sicherheits-Check für ihre-firma.de	Security check for your-company.com
+Sicherheit	Security
+Sie erzählen, in welchen Vierteln Sie mehr Eigentümer gewinnen möchten. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us in which districts you want to win more owners. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, was Eigentümer auf Ihrer Website finden und was ihnen fehlt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge what owners find on your website and what they are missing, and send you the result within 24 hours.
+Wir prüfen kostenlos, was Eigentümer auf Ihrer Website finden und was ihnen fehlt, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge what owners find on your website and what they are missing, and send you the result within 24 hours.
+Makler-Check anfordern	Request an agency check
+Makler-Check für ihr-maklerbuero.de	Agency check for your-agency.com
+Maklerbüro	Estate agency
+Sie erzählen, wo Ihr Empfang heute die meiste Zeit verliert. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us where your front desk loses the most time today. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, wie leicht Patienten auf Ihrer Website zu einem Termin kommen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge how easily patients get an appointment on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, wie leicht Patienten auf Ihrer Website zu einem Termin kommen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge how easily patients get an appointment on your website, and send you the result within 24 hours.
+Praxis-Check anfordern	Request a practice check
+Praxis-Check für ihre-praxis.de	Practice check for your-practice.com
+Praxis	Practice
+Sie erzählen, welche Aufträge Ihnen fehlen und was abends im Büro liegen bleibt. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which jobs you are missing and what is left on the desk in the evening. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, ob Ihre Website die Aufträge zeigt, die Sie haben möchten, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge whether your website shows the jobs you would like to have, and send you the result within 24 hours.
+Wir prüfen kostenlos, ob Ihre Website die Aufträge zeigt, die Sie haben möchten, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge whether your website shows the jobs you would like to have, and send you the result within 24 hours.
+Betriebs-Check anfordern	Request a business check
+Betriebs-Check für ihr-betrieb.de	Business check for your-business.com
+Handwerksbetrieb	Trades business
+Sie erzählen, auf welche Unterlagen Ihre Kanzlei immer wieder wartet. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which documents your firm keeps waiting for. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, was Mandanten und Bewerber auf Ihrer Website finden, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge what clients and applicants find on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, was Mandanten und Bewerber auf Ihrer Website finden, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge what clients and applicants find on your website, and send you the result within 24 hours.
+Kanzlei-Check anfordern	Request a firm check
+Kanzlei-Check für ihre-kanzlei.de	Firm check for your-firm.com
+Kanzlei	Firm
+Sie erzählen, wann bei Ihnen das Telefon klingelt und niemand Zeit hat. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us when your phone rings and nobody has time. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, wie schnell Gäste auf Ihrer Website reservieren oder buchen können, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge how quickly guests can reserve or book on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, wie schnell Gäste auf Ihrer Website reservieren oder buchen können, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge how quickly guests can reserve or book on your website, and send you the result within 24 hours.
+Gäste-Check anfordern	Request a guest check
+Gäste-Check für ihr-haus.de	Guest check for your-place.com
+Gastronomie und Hotel	Restaurants and hotels
+Sie erzählen, wie Mitglieder zu Ihnen kommen und warum sie wieder gehen. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us how members come to you and why they leave. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, wie leicht jemand auf Ihrer Website ein Probetraining bucht, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge how easily someone books a trial session on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, wie leicht jemand auf Ihrer Website ein Probetraining bucht, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge how easily someone books a trial session on your website, and send you the result within 24 hours.
+Studio-Check anfordern	Request a studio check
+Studio-Check für ihr-studio.de	Studio check for your-studio.com
+Studio	Studio
+Sie erzählen, warum Kunden auf dem Marktplatz bestellen und nicht bei Ihnen. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us why customers order on the marketplace and not from you. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, wo Ihr Shop Bestellungen verliert, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge where your shop loses orders, and send you the result within 24 hours.
+Wir prüfen kostenlos, wo Ihr Shop Bestellungen verliert, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge where your shop loses orders, and send you the result within 24 hours.
+Shop-Check anfordern	Request a shop check
+Shop-Check für ihr-shop.de	Shop check for your-shop.com
+Online-Shop	Online shop
+Sie erzählen, wie eine Anfrage bei Ihnen zum Auftrag wird. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us how an enquiry becomes an order in your business. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, ob Verlader und Einkäufer auf Ihrer Website finden, was sie suchen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge whether shippers and buyers find what they need on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, ob Verlader und Einkäufer auf Ihrer Website finden, was sie suchen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge whether shippers and buyers find what they need on your website, and send you the result within 24 hours.
+Logistik-Check anfordern	Request a logistics check
+Logistik-Check für ihre-spedition.de	Logistics check for your-company.com
+Logistik und B2B	Logistics and B2B
+Sie erzählen, wen Sie am liebsten beraten und in welcher Region. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us who you like to advise most and in which region. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, ob Ihre Website neuen Kunden einen Grund gibt, einen Termin zu buchen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge whether your website gives new clients a reason to book an appointment, and send you the result within 24 hours.
+Wir prüfen kostenlos, ob Ihre Website neuen Kunden einen Grund gibt, einen Termin zu buchen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge whether your website gives new clients a reason to book an appointment, and send you the result within 24 hours.
+Berater-Check anfordern	Request an adviser check
+Berater-Check für ihr-buero.de	Adviser check for your-office.com
+Beratungsbüro	Advisory office
+Sie erzählen, für welche Abende Sie gebucht werden möchten. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us which evenings you want to be booked for. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, was Veranstalter auf Ihrer Website sehen und hören, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge what event planners see and hear on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, was Veranstalter auf Ihrer Website sehen und hören, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge what event planners see and hear on your website, and send you the result within 24 hours.
+Bühnen-Check anfordern	Request a stage check
+Bühnen-Check für ihre-band.de	Stage check for your-band.com
+Band und Event	Band and events
+Sie erzählen, womit Ihr Team arbeitet und was es lernen soll. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us what your team works with and what it should learn. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, welche Aufgaben Ihres Teams sich für eine Schulung eignen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge which of your team’s tasks suit a training, and send you the result within 24 hours.
+Wir prüfen kostenlos, welche Aufgaben Ihres Teams sich für eine Schulung eignen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge which of your team’s tasks suit a training, and send you the result within 24 hours.
+Schulungs-Check anfordern	Request a training check
+Schulungs-Check für ihre-firma.de	Training check for your-company.com
+KI-Schulung	AI training
+Sie erzählen, warum Gäste über Portale buchen und nicht direkt bei Ihnen. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us why guests book through portals and not directly with you. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos, wie leicht Gäste auf Ihrer Website direkt buchen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check free of charge how easily guests book directly on your website, and send you the result within 24 hours.
+Wir prüfen kostenlos, wie leicht Gäste auf Ihrer Website direkt buchen, und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check free of charge how easily guests book directly on your website, and send you the result within 24 hours.
+Hotel-Check anfordern	Request a hotel check
+Hotel-Check für ihr-hotel.de	Hotel check for your-hotel.com
+Hotel	Hotel
+Sie erzählen, was Sie Zeit oder Kunden kostet. Nach 30 Minuten wissen Sie, was sich zuerst lohnt, und danach bekommen Sie einen Festpreis.	You tell us what costs you time or customers. After 30 minutes you know what is worth doing first, and then you get a fixed price.
+Lieber erst einmal schauen? Wir prüfen kostenlos Ihre Website und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	Rather take a look first? We check your website free of charge and send you the result within 24 hours.
+Wir prüfen kostenlos Ihre Website und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.	We check your website free of charge and send you the result within 24 hours.
+Website prüfen lassen	Have my website checked
+Website-Check für ihre-firma.de	Website check for your-company.com
+Allgemein	General
+Sie beschreiben Ihren Wunschkunden, der Radar sucht zur Probe, und wir schärfen nach, bis jeden Tag passende Firmen bei Ihnen ankommen.	You describe your ideal customer, the radar makes a trial run, and we sharpen it until suitable companies reach you every day.
+Wir sammeln die häufigsten Fragen Ihrer Anrufer, Sie legen die Regeln fest und rufen zur Probe an, bevor die Rezeption den ersten Kunden begrüßt.	We collect the questions your callers ask most, you set the rules and make trial calls before the reception greets its first customer.
+Wir sehen uns die Arbeit an Ihren Beispielen an, geben Ihnen früh eine erste Version zum Testen und verbinden sie dann mit Ihrer Software.	We look at the work using your examples, give you a first version to test early on and then connect it with your software.
+Wir schreiben auf, wie bei Ihnen aus einer Anfrage ein Auftrag wird, räumen Ihre Kontakte auf und schließen alle Kanäle an.	We write down how an enquiry becomes an order in your business, tidy up your contacts and connect every channel.
+Wir beginnen mit der Aufgabe, die am meisten nervt, lassen den Assistenten neben Ihnen mitlaufen und geben sie erst ab, wenn die Qualität stimmt.	We start with the task that annoys you most, let the assistant work alongside you and only hand it over once the quality is right.
+Wir klären, wer bei Ihnen anrufen soll, zeigen Ihnen die Startseite mit fertigen Texten und bauen dann alle Seiten für Handy und Computer.	We work out who should call you, show you the homepage with finished texts and then build every page for phone and computer.
+Wir zählen zuerst jeden Anruf und jedes Formular, starten klein und geben nur dort mehr aus, wo Anfragen kommen.	We first count every call and every form, start small and only spend more where enquiries come in.
+Wir sprechen mit den Menschen, die die Arbeit machen, rechnen jede Aufgabe durch und probieren die beste mit Ihren eigenen Daten aus.	We talk to the people who do the work, do the sums for every task and try out the best one with your own data.
+Wir suchen die Lücken wie ein Angreifer, erklären sie in einfachen Worten und beheben sie nach Dringlichkeit.	We look for the gaps the way an attacker would, explain them in plain words and fix them in order of urgency.
+Wir fragen ChatGPT und Google, was Ihre Kunden fragen, vergleichen die Antworten und ändern zuerst, was am meisten bewegt.	We ask ChatGPT and Google what your customers ask, compare the answers and first change what moves the most.
+Aus unserer Arbeit: jede Rechnung an ihrem Tag	From our work: every invoice on its day
+Für den Michaelshof Sammatz haben wir ein Finanz-Dashboard gebaut. Es zeigt, was fällig ist, was ausläuft und was eine Entscheidung braucht.	We built a finance dashboard for Michaelshof Sammatz. It shows what is due, what is expiring and what needs a decision.
+Ein Cockpit für das Büro: Anfragen, Sichtbarkeit und Bewertungen	A cockpit for the office: enquiries, visibility and reviews
+So sieht das Team jeden Morgen, was zuerst dran ist.	So the team sees every morning what comes first.
+Notfall-Shop	Emergency shop
+Zwölf Unternehmen, von der Maklerin in Hamburg bis zum Kaffee-Shop in Neuseeland. Lesen Sie, wer sie sind, was ihnen gefehlt hat und was heute anders läuft.	Twelve companies, from an estate agent in Hamburg to a coffee shop in New Zealand. Read who they are, what they were missing and what is different today.
+Zu den Geschichten	To the stories
+Das sagen Kunden auf LinkedIn	What clients say on LinkedIn
+Ausgabe 12, 2026	Issue 12, 2026
+Leben in der Stadt	City life
+Hohe Decken, alte Dielen: So eine Wohnung verkauft sich nicht nebenbei.	High ceilings, old floorboards: a home like this does not sell by itself.
+Wer eine Altbauwohnung verkauft, merkt schnell, wie viel Erfahrung zählt. Wir haben Eigentümer gefragt, wem sie ihre Schlüssel noch einmal geben würden.	Anyone selling a period apartment soon notices how much experience counts. We asked owners whom they would hand their keys to again.

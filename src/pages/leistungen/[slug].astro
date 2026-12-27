@@ -26,7 +26,8 @@ import { byslug, own } from '../../data/cases.js';
 import { serviceGroups } from '../../data/nav.js';
 
 import { landingBy } from '../../data/landing.js';
-import { extra } from '../../data/services-own.js';
+import { extra, loesung } from '../../data/services-own.js';
+import Finanz from '../../components/Finanz.astro';
 import Buch from '../../components/Buch.astro';
 import Bilder from '../../components/Bilder.astro';
 import Handgriff from '../../components/Handgriff.astro';
@@ -40,12 +41,13 @@ const { s } = Astro.props;
 const em = (t) => t.replace(/\*(.+?)\*/g, '<em>$1</em>');
 const flat = serviceGroups.flatMap((g) => g.items);
 const info = (slug) => flat.find(([, , u]) => u.endsWith('/' + slug));
-const cards = s.results.map((r) => (typeof r === 'string' ? byslug[r] : own(r.own, r.t)));
+const cards = s.results.map((r) => (typeof r === 'string' ? byslug[r] : r.case ? { ...byslug[r.case], ...r } : own(r.own, r.t)));
+const wie = loesung[s.slug];
 const x = extra[s.slug];
 const o = x.own;
 const arts = getArticles(); const all = x.read.map((r) => arts.find((a) => a.slug === r)).filter(Boolean);
 const read = all.slice(0, 3);
-const onlyOwn = s.results.every((r) => typeof r !== 'string');
+const onlyOwn = s.results.every((r) => typeof r !== 'string' && !r.case);
 const FP = 'Festpreis, passend zum Umfang';
 const glance = ({
   'sichtbarkeit-google-ki': ['Analyse ab 990 €, Umsetzung ab 1.900 €', 'Erste Änderungen nach wenigen Wochen', 'Alle Seiten, Texte und Zugänge'],
@@ -105,9 +107,10 @@ const schema = [
       <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
       <h1 id="h1" set:html={em(s.h1)} />
       <p class="ph-l">{s.lead}</p>
+      <p class="ph-l ph-w">{wie}</p>
       <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a></div>
     </div>
-  </section> : <Antwort h="h1" />}
+  </section> : <Antwort h="h1" wie={wie} />}
 
   {top && <section class="svx" aria-labelledby="h-tp">
     <div class="wx"><div class="trx-h"><h2 id="h-tp">{top[0]}</h2>{top[1] && <p>{top[1]}</p>}</div></div>
@@ -134,13 +137,13 @@ const schema = [
       <div class="wx">
         {pic ? <div class={'wg-c is-one c' + pic[1]} data-wc><div class="wg-t"><h2 id="h-ow">{o.h}</h2><p>{o.p}</p>{s.slug === 'ki-rezeption' && <Anhoeren />}</div><div class="wg-v" aria-hidden="true"><WegBild w={wege.find((w) => w.k === pic[0])} s={pic[1]} /></div></div>
           : <><h2 class="h2" id="h-ow">{o.h}</h2>{o.p && <p class="sv-p">{o.p}</p>}</>}
-        {o.type === 'buch' && <Buch />}
+        {o.type === 'finanz' && <div class="fnz-s is-st"><Finanz /><p>Nachgebaut mit Beispieldaten</p></div>}
         {o.type === 'wege' && <Wege rows={o.rows} />}
         {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
         {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t, u]) => <li>{u ? <a class="sv-lb" href={u} tabindex="-1" aria-hidden="true"><Szene t={k} /></a> : <Szene t={k} />}<h3>{k}</h3><p>{t}</p>{u && <a class="bld-a" href={u}>Artikel lesen</a>}</li>)}</ul>}
         {o.type === 'hand' && <Handgriff />}
         {['sicher', 'fragen'].includes(o.type) && <Bilder k={o.type} />}
-        {o.type === 'table' && <div class:list={['sv-t', s.slug === 'google-ads' && 'is-ads']}><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{s.slug === 'google-ads' ? <span><Ico n="search" />{a}</span> : a}</td><td data-l={o.b}>{s.slug === 'google-ads' ? <span><Ico n="google" />{b}</span> : b}</td></tr>)}</tbody></table></div>}
+        {o.type === 'table' && <div class:list={['sv-t', s.slug === 'google-ads' && 'is-ads']}><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{s.slug === 'google-ads' ? <span><Ico n="search" ui />{a}</span> : a}</td><td data-l={o.b}>{s.slug === 'google-ads' ? <span><Ico n="google" />{b}</span> : b}</td></tr>)}</tbody></table></div>}
         {o.link && <p class="sv-u"><a class="b b-line" href={o.link[0]}>{o.link[1]}</a></p>}
       </div>
     </section>
@@ -183,6 +186,6 @@ const schema = [
     </div>
   </section>
 
-  <Cta h={em(x.cta || s.cta)} />
+  <Cta h={em(x.cta || s.cta)} k={s.slug} />
   {(show || s.slug === 'sichtbarkeit-google-ki') && <><script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script></>}
 </Base>

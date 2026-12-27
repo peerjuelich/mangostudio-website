@@ -54,6 +54,6 @@ const schema = [
   <section class="sx is-tight" aria-labelledby="h-we"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-we">Weitere Demos</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
     <ul class="dms" data-next="demos" data-k={d.s}>{more.map((x, n) => <li data-k={x.s} hidden={n > 2}><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>{x.c}</span><b>{x.n}</b></a></li>)}</ul><script is:inline src="/js/next.js"></script><p class="more"><a class="tl-a" href={d.b}>Mehr für {trade}</a></p></div></section>
 
-  <Cta h="Sollen wir es für Ihren Betrieb bauen?" />
+  <Cta h="Sollen wir es für Ihren Betrieb bauen?" k={d.k} />
   {d.k !== 'radar' && <><script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script></>}
 </Base>

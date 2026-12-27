@@ -2,10 +2,11 @@
 // The contact card on the left, the questions on the right. The reason to write comes from src/data/kontakt.js, a different one per page.
 import { updated, updatedText } from '../data/updated.js';
 import { kontakt } from '../data/kontakt.js';
-import Ico from './Ico.astro';
-const { faq, k, h = 'Fragen', id = 'h-faq' } = Astro.props;
+import Ico from './Ico.astro'; import { mehr } from '../data/fragen-mehr.js';
+const { faq: own, k, h = 'Fragen', id = 'h-faq' } = Astro.props;
 if (!kontakt[k]) throw new Error('kontakt.js: nothing for ' + k);
-const [t, p, wa, b] = kontakt[k];
+const [t, p, wa, b] = kontakt[k], faq = mehr(k, own);
+const von = Astro.url.pathname.replace(/\.html$|\/$/g, '') || '/';
 ---
 <section class="sx is-tight kfr" aria-labelledby={id}>
   <div class="wx kfr-g">
@@ -14,7 +15,7 @@ const [t, p, wa, b] = kontakt[k];
       <p class="kfr-n"><a href="/team/peer-juelich">Peer Jülich</a><span>Mitgründer für Technik, Software und KI</span></p>
       <h3>{t}</h3>
       <p class="kfr-p">{p}</p>
-      <p class="kfr-b"><a class="b b-ink b-lg" href="https://wa.me/4915783923929" target="_blank" rel="noopener"><Ico n="whatsapp" />{wa}</a><a class="b b-line b-lg" href="/kontakt">{b}</a></p>
+      <p class="kfr-b"><a class="b b-ink b-lg" href={`https://wa.me/4915783923929?text=${encodeURIComponent('mangostudio.ai' + von + '\n')}`} target="_blank" rel="noopener"><Ico n="whatsapp" />{wa}</a><a class="b b-line b-lg" href="/kontakt">{b}</a></p>
       <p class="kfr-d">Seite zuletzt aktualisiert am <time datetime={updated}>{updatedText}</time></p>
     </aside>
     <div class="fa kfr-q"><h2 class="h2" id={id} set:html={h} /><div>{faq.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div></div>

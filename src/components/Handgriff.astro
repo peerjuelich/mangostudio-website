@@ -12,7 +12,7 @@ const ok = 'M5.500 12.500l4 4L18.500 8';
 ---
 <div class="hg">
   <p class="hg-h" aria-hidden="true"><span></span><b>Das kommt herein</b><b>Das macht der Assistent</b><b>Das entscheiden Sie</b></p>
-  <ol>{rows.map(([n, a, b, c, q], i) => <li>
+  <ol data-rt>{rows.map(([n, a, b, c, q], i) => <li>
     <h3>{n}</h3>
     <div class="hg-c"><div class="hg-v" aria-hidden="true">
       {i === 0 && <div class="hg-z"><b>Farben Kruse</b><p>2 × Wandfarbe<span>39,90</span></p><p>1 × Rolle<span>6,90</span></p><p class="is-s">Summe<span>46,80 €</span></p></div>}
@@ -31,3 +31,4 @@ const ok = 'M5.500 12.500l4 4L18.500 8';
     <div class="hg-c"><div class="hg-v is-d" aria-hidden="true"><div class="hg-q"><b>{q[0]}</b><p><u>{q[1]}</u><u>{q[2]}</u></p></div></div><p>{c}</p></div>
   </li>)}</ol>
 </div>
+<script is:inline src="/js/reiter.js" defer></script>

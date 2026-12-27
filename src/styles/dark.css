@@ -28,7 +28,7 @@
   .knd blockquote, .vox-a blockquote { text-wrap: pretty; }
   /* Sections that are black by day go deeper than the page by night */
   :where(.fin3, .ziel, footer, .ft, .glw, .vox-n, .wg-c.c1, .fon.is-dark, .is-hot, .ckr-a, .clc-o) { --d-k: #0B0A0A; }
-  .pr li.is-hot, li.is-hot, .ckr-a, .clc-o { box-shadow: inset 0 0 0 1px #35332F; } li.is-hot { box-shadow: inset 0 0 0 1px #FF582D; }
+  .pr li.is-hot, li.is-hot, .ckr-a, .clc-o { box-shadow: inset 0 0 0 1px #35332F; } li.is-hot { box-shadow: inset 0 0 0 1px var(--fc); }
   /* Client logos are black drawings: white by night */
   .lgz img, .lgz svg, .knd-t > img, .vox-a img { filter: brightness(0) invert(1); }
 }

@@ -1,0 +1,5 @@
+---
+// One drawn object from public/m/i (icons and larger things such as a padlock or a clock).
+const { n, c } = Astro.props;
+---
+<img class:list={['ob', 'ob-' + n, c]} src={`/m/i/${n}.svg`} alt="" loading="lazy" decoding="async" />

@@ -3,14 +3,14 @@
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   [].forEach.call(document.querySelectorAll('[data-lauf]'), function (r) {
     if (r.dataset.on) return; r.dataset.on = 1; r.classList.add('is-js');
-    var u = r.querySelector('ul'), n = u.children.length, i, c, w = 0, x = 0, v = 0, over = false, focus = false, seen = true, drag = null, moved = 0, last = 0;
-    for (i = 0; i < n * 2; i++) { c = u.children[i % n].cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.inert = true; c.className = 'is-copy'; u.appendChild(c); }
+    var dir = r.dataset.dir === '-1' ? -1 : 1, u = r.querySelector('ul'), n = u.children.length, i, c, w = 0, x = 0, v = 0, over = false, focus = false, seen = true, drag = null, moved = 0, last = 0;
+    for (i = 0; i < n * Math.max(2, Math.ceil(9 / n)); i++) { c = u.children[i % n].cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.inert = true; c.className = 'is-copy'; u.appendChild(c); }
     var size = function () { w = u.children[n].offsetLeft - u.children[0].offsetLeft; };
     var put = function () { if (w) x = ((x % w) + w) % w; u.style.transform = 'translate3d(' + -x + 'px,0,0)'; };
     size(); addEventListener('resize', size); addEventListener('load', size);
     var step = function (t) {
       var d = Math.min(50, t - last) / 1000; last = t;
-      if (seen && !drag) { if (Math.abs(v) > 4) { x += v * d; v *= Math.pow(.04, d); put(); } else if (!still && !over && !focus) { x += 38 * d; put(); } }
+      if (seen && !drag) { if (Math.abs(v) > 4) { x += v * d; v *= Math.pow(.04, d); put(); } else if (!still && !over && !focus) { x += 38 * dir * d; put(); } }
       requestAnimationFrame(step);
     };
     requestAnimationFrame(step);

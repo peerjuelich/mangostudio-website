@@ -112,6 +112,6 @@ const schema = [
   </section>}
 
   <div id="fragen"><Fragen faq={d.faq} k={d.slug} h={`Fragen von ${d.heard_label}`} /></div>
-  <Cta h={em(d.cta)} />
+  <Cta h={em(d.cta)} k={d.slug} />
   <script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script>
 </Base>

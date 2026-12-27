@@ -8,6 +8,7 @@ import Finanz from '../../components/Finanz.astro';
 import { growth } from '../../data/growth.js';
 import services from '../../../content/services.json';
 import Szene from '../../components/Szene.astro'; import { client } from '../../data/bilder.js';
+import Stimmen from '../../components/Stimmen.astro';
 import Ico from '../../components/Ico.astro';
 import { icon } from '../../data/ikone.js';
 import Teil from '../../components/Teil.astro';
@@ -55,7 +56,7 @@ const schema = [
 
   {s.growth && <section class="stx" id="google" aria-labelledby="h-gg"><div class="wx"><div class="st-z stx-g"><h2 id="h-gg">Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p class="st-2">{s.growth === 'fg' ? 'nach den ersten zwei Monaten' : 'nach den ersten sieben Wochen'}</p><p>{s.growth === 'fg' ? 'Im Oktober 2026 zeigte Google Fischer & Geserich 42‑mal am Tag, zwei Monate später 1.017‑mal.' : 'Im November 2026 zeigte Google Juan Valdez 194‑mal am Tag, Mitte Dezember 1.175‑mal.'}</p></div></div></div></section>}
 
-  {s.quote && <section class="stx" aria-label="Bewertung"><div class="wx"><figure class="rvw"><blockquote>„{s.quote[0]}“</blockquote><figcaption><i aria-hidden="true">{s.quote[1].split(' ').map((x) => x[0]).slice(0, 2).join('')}</i><span><b>{s.quote[1]}</b>{s.quote[2]}</span><Beleg n={s.quote[1]} /></figcaption></figure></div></section>}
+  {s.quote && <Stimmen karten quote={s.quote} />}
 
   <section class="stx" aria-labelledby="h-eg"><div class="wx"><div class="own">
     <img class="own-p" src={`/m/${ort[s.slug][0]}.webp`} alt="" loading="lazy" />
@@ -70,5 +71,5 @@ const schema = [
       <ul class="tk is-3" data-next="kunden" data-k={(hub || s).slug}>{more.map((m, n) => <li data-k={m.slug} hidden={n > 2}><StoryTile s={m} /></li>)}</ul><script is:inline src="/js/next.js"></script>
     </div>
   </section>
-  <Cta h="Was würde Ihrem Betrieb helfen?" />
+  <Cta h="Was würde Ihrem Betrieb helfen?" k={s.slug} />
 </Base>

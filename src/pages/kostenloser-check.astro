@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
+import { checks } from '../data/schluss.js';
 import Steps from '../components/Steps.astro';
 import LogoRow from '../components/LogoRow.astro';
 const steps = [
@@ -43,5 +44,6 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   <LogoRow />
   <Steps steps={steps} h="So <em>läuft</em> der Check" />
   <Faq faq={faq} h="Fragen zum Check" />
+  <ul id="ck-themen" hidden>{Object.entries(checks).map(([k, [n, t]]) => <li data-k={k}><b>{n}</b><span>{`${t} und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.`}</span></li>)}</ul>
   <script is:inline src="/js/check-form.js" defer></script>
 </Base>

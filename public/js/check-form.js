@@ -15,6 +15,11 @@
   try {
     var w = new URLSearchParams(location.search).get('website');
     if (w && form.elements['Website'] && !form.elements['Website'].value) form.elements['Website'].value = w;
+    // Where the visitor came from travels with the request. Another topic than visibility also changes the headline, and the ChatGPT example goes.
+    var q = new URLSearchParams(location.search), from = (q.get('von') || '').replace(/[^\w\/-]/g, '').slice(0, 90), th = (q.get('thema') || '').replace(/[^\w-]/g, ''), li = th && document.querySelector('#ck-themen [data-k="' + th + '"]');
+    if (from || th) form.elements['Branche'].value = 'Kostenloser Check: ' + (li ? li.querySelector('b').textContent : 'Sichtbarkeit oder Website') + ', angefragt auf ' + (from || 'mangostudio.ai');
+    if (li) { document.getElementById('h1').textContent = li.querySelector('b').textContent + (document.documentElement.lang === 'en' ? ': your free check' : ': Ihr kostenloser Check'); document.querySelector('.ckh .ph-l').textContent = li.querySelector('span').textContent; document.documentElement.classList.add('ck-thema'); }
+    if (from && window.history.replaceState) { history.replaceState(null, '', location.pathname); }
   } catch (e) {}
 
   // A field people never see. Programs that fill in every field give themselves away here.

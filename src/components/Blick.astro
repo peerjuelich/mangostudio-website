@@ -1,13 +1,14 @@
 ---
 // "Auf einen Blick": three facts in one row, below them the way from the first talk to the finished work, as a line that fills up.
+import Ico from './Ico.astro';
 const { g, steps } = Astro.props;
 const cut = (t) => { const i = t.indexOf(', '); return i < 0 ? [t, ''] : [t.slice(0, i), t.slice(i + 2)]; };
 const up = (t) => t && t[0].toUpperCase() + t.slice(1);
 const [p, p2] = cut(g[0]);
-const facts = [['Preis', up(p), p2 ? up(p2) : 'Steht vor dem Start fest', 'M20.500 13.200l-7.300 7.300a2 2 0 0 1-2.800 0L3.500 13.600V3.500h10.100l6.900 6.900a2 2 0 0 1 0 2.800zM8.300 8.300h.01'], ['Zeitplan', g[1], '', 'M4 6.500h16v14H4zM4 10.500h16M8.500 3.500v5M15.500 3.500v5M8.500 15l2.300 2.300 4.700-4.700'], ['Gehört Ihnen', g[2], '', 'M14.500 9.500a5 5 0 1 0-4.300 4.950L12 16.200h2.300v2.300h2.300v2h4v-3.300l-6.400-6.400c.2-.4.3-.9.300-1.300zM8.200 8.700h.01']];
+const facts = [['Preis', up(p), p2 ? up(p2) : 'Steht vor dem Start fest', 'euro'], ['Zeitplan', g[1], '', 'cal'], ['Gehört Ihnen', g[2], '', 'key']];
 ---
 <div class="ueb" data-kiq>
-  <dl class="ueb-f">{facts.map(([k, v, s, d]) => <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg><dt>{k}</dt><dd><b>{v}</b>{s && <span>{s}</span>}</dd></div>)}</dl>
+  <dl class="ueb-f">{facts.map(([k, v, s, d]) => <div><i aria-hidden="true"><Ico n={d} /></i><dt>{k}</dt><dd><b>{v}</b>{s && <span>{s}</span>}</dd></div>)}</dl>
   <div class="ueb-z">
     <h3>So läuft es ab</h3>
     <ol style={`--k:${steps.length + 1}`}>
@@ -17,11 +18,15 @@ const facts = [['Preis', up(p), p2 ? up(p2) : 'Steht vor dem Start fest', 'M20.5
   </div>
 </div>
 <script is:inline>
+  // One line from the first circle to the last. The same number moves the line, fills every circle from its edge and lights up the text.
   (function () {
     var z = document.querySelector('.ueb-z'); if (!z || z._on) return; z._on = 1;
-    var ol = z.querySelector('ol'), li = ol.children, n = li.length - 1, was;
-    var step = function () { var r = ol.getBoundingClientRect(), h = innerHeight, tall = r.height > h * .6, a = h * .9, b = tall ? h * .66 - r.height : h * .52, p = Math.max(0, Math.min(1, (a - r.top) / (a - b)));
-      if (scrollY + h > document.documentElement.scrollHeight - 4) p = 1; if (p === was) return; was = p; ol.style.setProperty('--p', p.toFixed(4)); for (var i = 0; i <= n; i++) li[i].classList.toggle('is-da', p * n >= i - .02); };
-    z.classList.add('is-go'); addEventListener('scroll', step, { passive: true }); addEventListener('resize', step); step();
+    var ol = z.querySelector('ol'), li = [].slice.call(ol.children), still = matchMedia('(prefers-reduced-motion: reduce)').matches, c = [], len = 0, side = true, p = 0, to = 0, on = false, last = 0;
+    var size = function () { side = li[1].offsetTop - li[0].offsetTop < 20; c = li.map(function (e) { return (side ? e.offsetLeft : e.offsetTop) + 28; }); len = c[c.length - 1] - c[0]; ol.style.setProperty('--len', len + 'px'); };
+    var draw = function () { var x = c[0] + p * (len + 28); ol.style.setProperty('--x', Math.min(1, p * (len + 28) / len).toFixed(4)); li.forEach(function (e, i) { var f = Math.max(0, Math.min(1, (x - c[i] + 28) / 56)); e.style.setProperty('--f', (f * 100).toFixed(1) + '%'); e.classList.toggle('is-da', i === 0 || f > .02); }); };
+    var aim = function () { var r = ol.getBoundingClientRect(), h = innerHeight, tall = r.height > h * .6, a = h * .9, b = tall ? h * .66 - r.height : h * .52; to = Math.max(0, Math.min(1, (a - r.top) / (a - b))); if (scrollY + h > document.documentElement.scrollHeight - 4) to = 1; };
+    var tick = function (now) { var d = Math.min(.05, (now - last) / 1000), g = to - p; last = now; p = still || Math.abs(g) < .002 ? to : p + g * Math.min(1, d * 9); draw(); if (p !== to) requestAnimationFrame(tick); else on = false; };
+    var step = function () { aim(); if (!on) { on = true; last = performance.now(); requestAnimationFrame(tick); } };
+    z.classList.add('is-go'); size(); aim(); p = to; draw(); addEventListener('scroll', step, { passive: true }); addEventListener('resize', function () { size(); step(); }); if (document.fonts) document.fonts.ready.then(function () { size(); draw(); });
   })();
 </script>

@@ -14,8 +14,8 @@ const log = ['inbox', 'person', 'doc', 'bell', 'check'];
   <div class="wgs-n" role="tablist" aria-label="Branche">{trades.map((x, i) => <button type="button" role="tab" id={`wt-${x.k}`} aria-controls={`wp-${x.k}`} aria-selected={i ? 'false' : 'true'} tabindex={i ? -1 : undefined}>{x.n}</button>)}</div>
   <ol class="cw-z" style="--p:0">{steps.map(([t, d], i) => <li class:list={[!i && 'is-on']}><button type="button" data-st={i} aria-pressed={i ? 'false' : 'true'}><i><span>{i + 1}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ok} /></svg></i><b>{t}</b></button><p>{d}</p></li>)}</ol>
   {trades.map((x, i) => <div class="cw-p" role="tabpanel" id={`wp-${x.k}`} aria-labelledby={`wt-${x.k}`} data-s="0" hidden={i > 0}>
-    <div class="cw-s" aria-hidden="true"><p><i>{x.f[0]}</i><b>{x.f}</b></p><ul>{mods.map(([n, ic]) => <li class={n === 'Anfragen' ? 'is-on' : undefined}><Ico n={ic} />{n}{n === 'Anfragen' && <u>7</u>}</li>)}</ul></div>
-    <div class="cw-h"><span>Anfragen</span><em>{x.who}</em><q aria-hidden="true"><Ico n="search" />Suchen</q></div>
+    <div class="cw-s" aria-hidden="true"><p><i>{x.f[0]}</i><b>{x.f}</b></p><ul>{mods.map(([n, ic]) => <li class={n === 'Anfragen' ? 'is-on' : undefined}><Ico n={ic} ui />{n}{n === 'Anfragen' && <u>7</u>}</li>)}</ul></div>
+    <div class="cw-h"><span>Anfragen</span><em>{x.who}</em><q aria-hidden="true"><Ico n="search" ui />Suchen</q></div>
     <ol class="cw-b" aria-hidden="true">{steps.map(([t], n) => <li data-n={n}><svg viewBox="0 0 24 24"><path d={ok} /></svg>{t}</li>)}</ol>
     <div class="cw-g">
       <div class="cw-l">
