@@ -18,8 +18,8 @@ import { icon } from '../../data/ikone.js';
 import Build from '../../components/Build.astro';
 import Blick from '../../components/Blick.astro';
 import Calc from '../../components/Calc.astro';
-import Ask from '../../components/Ask.astro';
-import Faq from '../../components/Faq.astro';
+import Fragen from '../../components/Fragen.astro';
+import Stimmen from '../../components/Stimmen.astro';
 import ResultCard from '../../components/ResultCard.astro';
 import services from '../../../content/services.json';
 import { byslug, own } from '../../data/cases.js';
@@ -59,9 +59,12 @@ const glance = ({
   'ki-beratung': [FP, 'Erste Werkzeuge nach wenigen Wochen', 'Der Fahrplan und alle Vorlagen'],
   'ki-sicherheit': [FP, 'Umfang und Termin vorab vereinbart', 'Der Bericht und alle Änderungen'],
 })[s.slug];
-const voice = review[{ websites: 'timon', 'sichtbarkeit-google-ki': 'kim', 'ki-beratung': 'ilyes', 'google-ads': 'gary' }[s.slug]];
+const voice = review[{ websites: 'timon', 'ki-beratung': 'ilyes' }[s.slug]];
+// LinkedIn stands with a Google review beside it, the other pages with this setup get the moving row
+const zwei = { websites: 'kirill', 'ki-beratung': 'gary' }[s.slug], lauf = ['sichtbarkeit-google-ki', 'google-ads', 'backoffice-automatisierung', 'ki-sicherheit'].includes(s.slug);
+// Three pages with long rows: a photograph behind them, and the section before it side by side
+const reihen = { 'backoffice-automatisierung': 'rechner', 'ki-sicherheit': 'monitore', 'ki-beratung': 'notizbuch' }[s.slug];
 const calc = { 'ki-rezeption': 'missed', 'ki-software': 'hours', crm: 'missed', 'backoffice-automatisierung': 'hours', websites: 'visits', 'ki-beratung': 'hours' }[s.slug];
-const ask = { 'lead-radare': 'Welche Signale verraten Ihren nächsten Kunden?', 'ki-rezeption': 'Möchten Sie die Rezeption im Gespräch ausprobieren?', 'ki-software': 'Haben Sie schon eine Idee im Kopf?', crm: 'Womit arbeitet Ihr Vertrieb heute?', 'backoffice-automatisierung': 'Welche Aufgabe nervt Ihr Team am meisten?', 'sichtbarkeit-google-ki': 'Möchten Sie wissen, warum ChatGPT andere nennt?', websites: 'Was soll Ihre neue Website für Sie tun?', 'google-ads': 'Lohnen sich Anzeigen für Ihr Angebot?', 'ki-beratung': 'Wo würden Sie mit KI anfangen?', 'ki-sicherheit': 'Hatten Sie schon einen verdächtigen Vorfall?' }[s.slug];
 // What opens each page: the thing itself, not a picture of it.
 const show = { 'google-ads': ['shop'], 'ki-rezeption': ['restaurant'], crm: ['gewerbe'], 'backoffice-automatisierung': ['angebot'] }[s.slug];
 const hero = { 'lead-radare': 'svc-lead-radare-berlin', websites: 'svc-websites', 'google-ads': 'svc-google-ads', 'ki-rezeption': 'hero-empfang', 'ki-software': 'svc-unternehmenssoftware', crm: 'svc-crm', 'backoffice-automatisierung': 'svc-backoffice-automatisierung', 'ki-beratung': 'svc-ki-beratung', 'ki-sicherheit': 'hero-tresor' }[s.slug];
@@ -123,16 +126,18 @@ const schema = [
         <Blick g={glance} steps={steps} />
         </div>
     </section>
-    <section class="blx has-p" aria-labelledby="h-wn"><img class="sec-p" src={`/m/h-${service[s.slug][0]}.webp`} alt="" loading="lazy" width="2000" height="1200" /><div class="wx"><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2><ul>{x.who.map((w, i) => <li><Szene t={w} /><p>{w}</p></li>)}</ul></div></section>
+    {reihen ? <section class="lohn" aria-labelledby="h-wn"><div class="wx"><div class="lohn-l"><img src={`/m/h-${service[s.slug][0]}.webp`} alt="" loading="lazy" width="2000" height="1200" /><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2></div><ul>{x.who.map((w) => <li><Szene t={w} /><p>{w}</p></li>)}</ul></div></section>
+    :     <section class="blx has-p" aria-labelledby="h-wn"><img class="sec-p" src={`/m/h-${service[s.slug][0]}.webp`} alt="" loading="lazy" width="2000" height="1200" /><div class="wx"><h2 class="h2" id="h-wn">Wann sich das für Sie lohnt</h2><ul>{x.who.map((w, i) => <li><Szene t={w} /><p>{w}</p></li>)}</ul></div></section>}
 
-    <section class:list={['sv-o', 'is-' + o.type]} aria-labelledby="h-ow">
+    <section class:list={['sv-o', 'is-' + o.type, reihen && 'has-r']} aria-labelledby="h-ow">
+      {reihen && <div class="sec-r" aria-hidden="true"><img src={`/m/h-${reihen}.webp`} alt="" loading="lazy" width="2000" height="1200" /></div>}
       <div class="wx">
         {pic ? <div class={'wg-c is-one c' + pic[1]} data-wc><div class="wg-t"><h2 id="h-ow">{o.h}</h2><p>{o.p}</p>{s.slug === 'ki-rezeption' && <Anhoeren />}</div><div class="wg-v" aria-hidden="true"><WegBild w={wege.find((w) => w.k === pic[0])} s={pic[1]} /></div></div>
           : <><h2 class="h2" id="h-ow">{o.h}</h2>{o.p && <p class="sv-p">{o.p}</p>}</>}
         {o.type === 'buch' && <Buch />}
         {o.type === 'wege' && <Wege rows={o.rows} />}
         {o.type === 'flow' && <ol class="sv-f">{o.rows.map(([k, t]) => <li><b>{k}</b><p>{t}</p></li>)}</ol>}
-        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t, u]) => <li><Szene t={k} /><h3>{k}</h3><p>{t}</p>{u && <a class="bld-a" href={u}>Artikel lesen</a>}</li>)}</ul>}
+        {o.type === 'list' && <ul class:list={['sv-l', o.rows.length === 5 && 'is-5']}>{o.rows.map(([k, t, u]) => <li>{u ? <a class="sv-lb" href={u} tabindex="-1" aria-hidden="true"><Szene t={k} /></a> : <Szene t={k} />}<h3>{k}</h3><p>{t}</p>{u && <a class="bld-a" href={u}>Artikel lesen</a>}</li>)}</ul>}
         {o.type === 'hand' && <Handgriff />}
         {['sicher', 'fragen'].includes(o.type) && <Bilder k={o.type} />}
         {o.type === 'table' && <div class:list={['sv-t', s.slug === 'google-ads' && 'is-ads']}><table><thead><tr><td></td><th scope="col">{o.a}</th><th scope="col">{o.b}</th></tr></thead><tbody>{o.rows.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={o.a}>{s.slug === 'google-ads' ? <span><Ico n="search" />{a}</span> : a}</td><td data-l={o.b}>{s.slug === 'google-ads' ? <span><Ico n="google" />{b}</span> : b}</td></tr>)}</tbody></table></div>}
@@ -140,11 +145,11 @@ const schema = [
       </div>
     </section>
 
-    {s.slug === 'backoffice-automatisierung' && <section class="bux" aria-labelledby="h-bx"><div class="wx">
+    {s.slug === 'backoffice-automatisierung' && <section class="bux" aria-labelledby="h-bx"><div class="wx"><div class="bux-p">
       <h2 class="h2" id="h-bx">Aus unserer Arbeit: <em>ein Buch in rund einer Stunde</em></h2>
       <p class="sv-p">Für den Michaelshof Sammatz haben wir eine Automatisierung gebaut, die eingescannte Bücher übersetzt. Von Hand dauerte ein Buch rund 15 Stunden.</p>
       <Buch /><p class="sv-u"><a class="b b-line" href="/ergebnisse/sammatz-buch-uebersetzer">Die ganze Geschichte</a></p>
-    </div></section>}
+    </div></div></section>}
 
     <section class="sx sv-b" aria-labelledby="h-bu">
       <div class="wx">
@@ -158,17 +163,17 @@ const schema = [
   {demos.length > 0 && <section class="sx is-tight" aria-labelledby="h-dm"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-dm">Zum Ausprobieren</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
     <ul class="dms">{demos.map((q) => <li><a href={`/demos/${q.s}`}><img src={`/m/shot-${q.k}.webp`} alt={`Demo ${q.n}`} width="1200" height="750" loading="lazy" /><span>{q.c}</span><b>{q.t.split(':')[0]}</b><p>{q.l.split('. ')[0].replace(/\.?$/, '.')}</p></a></li>)}</ul></div></section>}
   {calc && <Calc kind={calc} img={service[s.slug][1]} />}
-  <Ask topic={ask} />
 
   {!onlyOwn && <section class="sx is-tight" id="ergebnisse" aria-labelledby="h-er">
     <div class="wx">
       <div class="hrow is-btn"><h2 class="h2" id="h-er">Für Kunden gebaut</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2', cards.length === 4 && 'is-4']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
-      {voice && <figure class="vq"><blockquote>„{voice.q}“</blockquote><figcaption><b>{voice.n}</b>{voice.r}<Beleg n={voice.n} /></figcaption></figure>}
+      {zwei && <Stimmen paar={[voice, review[zwei]]} />}
     </div>
   </section>}
 
-  <Faq faq={faq} h="Fragen" />
+  {lauf && <Stimmen />}
+  <Fragen faq={faq} k={s.slug} />
 
   <section class="sx is-tight" aria-labelledby="h-rd">
     <div class="wx">

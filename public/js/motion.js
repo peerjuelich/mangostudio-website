@@ -7,7 +7,7 @@
     r.forEach(function (e) { e.addEventListener('input', run); });
   });
   // Every timeline: icons start white and turn orange when the visitor reaches their step, the line fills behind them
-  var tl = all('.bld.is-flow > ul, .tl-kt, .dpg-s, ol.sw, .fest ol, .sv-f').filter(function (e) { return e.children.length > 1; }).map(function (e) { e.classList.add('tls', 'is-go'); return [e, [].slice.call(e.children)]; });
+  var tl = all('.bld.is-flow > ul, .bux .buf > ol, .tl-kt, .dpg-s, ol.sw, .fest ol, .sv-f').filter(function (e) { return e.children.length > 1; }).map(function (e) { e.classList.add('tls', 'is-go'); return [e, [].slice.call(e.children)]; });
   if (tl.length) {
     var walk = function () { var h = innerHeight, end = scrollY + h > document.documentElement.scrollHeight - 4; tl.forEach(function (t) { var r = t[1].map(function (e) { return e.getBoundingClientRect(); }), row = Math.abs(r[0].top - r[1].top) < 8; t[1].forEach(function (e, i) { e.classList.toggle('is-da', end || r[i].top + 30 < h * (row ? .8 - .3 * i / (r.length - 1) : .6)); }); }); };
     addEventListener('scroll', walk, { passive: true }); addEventListener('resize', walk); walk();

@@ -4523,3 +4523,120 @@ Texte zum Kopieren	Texts to copy
 Beliebte Artikel	Popular articles
 Dezember 2026	December 2026
 11. bis 15. Januar	11 to 15 January
+Beispiel	Example
+Beschreiben Sie Peer, was Ihr Programm können soll, auch wenn es erst ein Gedanke ist. Er sagt Ihnen, wie es sich bauen lässt.	Tell Peer what your program should be able to do, even if it is only a thought so far. He will tell you how it can be built.
+Nach Ihrer Software fragen	Ask about your software
+Termin zu Ihrer Software buchen	Book a call about your software
+Nennen Sie Peer die Aufgabe, die jede Woche die meisten Stunden kostet. Er sagt Ihnen, was sich davon automatisieren lässt.	Tell Peer which task takes the most hours every week. He will tell you how much of it can be automated.
+Nach Ihrer Automatisierung fragen	Ask about your automation
+Termin zur Automatisierung buchen	Book a call about automation
+Erzählen Sie Peer, wann bei Ihnen Anrufe liegen bleiben. Er zeigt Ihnen, was die KI-Rezeption davon übernimmt.	Tell Peer when calls go unanswered at your company. He will show you which of them the AI receptionist can take.
+Nach Ihrer KI-Rezeption fragen	Ask about your AI receptionist
+Termin zur KI-Rezeption buchen	Book a call about the receptionist
+Erzählen Sie Peer, womit Ihr Team den Tag verbringt. Er sagt Ihnen, wo KI zuerst Zeit spart.	Tell Peer how your team spends the day. He will tell you where AI saves time first.
+Nach Ihrer KI-Beratung fragen	Ask about AI consulting
+Termin zur KI-Beratung buchen	Book a call about AI consulting
+Nennen Sie Peer Ihr Angebot und Ihre Region. Er sagt Ihnen, ob sich Google Ads dafür lohnen und womit Sie starten.	Tell Peer what you offer and where. He will tell you whether Google Ads pay off for it and what to start with.
+Nach Google Ads fragen	Ask about Google Ads
+Termin zu Google Ads buchen	Book a call about Google Ads
+Schreiben Sie Peer, wen Sie suchen und in welcher Region. Er sagt Ihnen, woran Ihr Radar diese Firmen erkennt.	Tell Peer who you are looking for and in which region. He will tell you how your radar recognises these companies.
+Nach Ihrem Lead-Radar fragen	Ask about your lead radar
+Termin zum Lead-Radar buchen	Book a call about the lead radar
+Schreiben Sie Peer, was passiert ist oder was Sie schützen möchten. Er sagt Ihnen, was zuerst geprüft werden sollte.	Tell Peer what happened or what you want to protect. He will tell you what should be checked first.
+Nach Ihrer Sicherheitsprüfung fragen	Ask about your security check
+Termin zur Sicherheit buchen	Book a call about security
+Schreiben Sie Peer, was Sie anbieten und wo. Er sagt Ihnen, was Google und ChatGPT über Sie noch fehlt.	Tell Peer what you offer and where. He will tell you what Google and ChatGPT still need to know about you.
+Nach Ihrer Sichtbarkeit fragen	Ask about your visibility
+Termin zur Sichtbarkeit buchen	Book a call about visibility
+Schicken Sie Peer Ihre heutige Website. Er sagt Ihnen, wo Besucher abspringen und womit eine neue anfangen würde.	Send Peer your current website. He will tell you where visitors leave and what a new one should start with.
+Nach Ihrer neuen Website fragen	Ask about your new website
+Termin zur Website buchen	Book a call about the website
+Erzählen Sie Peer, wo Ihre Kontakte und Angebote heute liegen. Er sagt Ihnen, wie daraus ein CRM wird, das Ihr Team gern benutzt.	Tell Peer where your contacts and quotes are kept today. He will tell you how they become a CRM your team likes to use.
+Nach Ihrem CRM fragen	Ask about your CRM
+Termin zum CRM buchen	Book a call about the CRM
+Wie kommen Ihre nächsten Eigentümer zu Ihnen?	How will your next sellers find you?
+Schreiben Sie Peer, in welchen Vierteln Sie verkaufen. Er sagt Ihnen, wie Eigentümer dort zuerst auf Sie stoßen.	Tell Peer which neighbourhoods you sell in. He will tell you how owners there can come across you first.
+Nach mehr Eigentümern fragen	Ask how to reach more owners
+Termin für Ihr Maklerbüro buchen	Book a call for your agency
+Was bleibt bei Ihnen abends liegen?	What is still on your desk in the evening?
+Erzählen Sie Peer, welche Büroarbeit nach Feierabend wartet oder welche Aufträge Ihnen fehlen. Er sagt Ihnen, was sich zuerst lohnt.	Tell Peer which office work waits until after hours, or which jobs you would like more of. He will tell you what pays off first.
+Nach Hilfe für Ihren Betrieb fragen	Ask about help for your business
+Termin für Ihren Betrieb buchen	Book a call for your business
+Wie viel Zeit verliert Ihr Empfang am Telefon?	How much time does your front desk lose on the phone?
+Erzählen Sie Peer, wie Termine bei Ihnen heute entstehen. Er sagt Ihnen, was davon ohne Ihr Team laufen kann.	Tell Peer how appointments are made at your practice today. He will tell you what can happen without your team.
+Nach Entlastung für Ihre Praxis fragen	Ask about support for your practice
+Termin für Ihre Praxis buchen	Book a call for your practice
+Worauf wartet Ihre Kanzlei heute wieder?	What is your firm waiting for again today?
+Erzählen Sie Peer, welche Unterlagen und Rückmeldungen immer zu spät kommen. Er sagt Ihnen, was sich davon von selbst erledigen kann.	Tell Peer which documents and replies always arrive late. He will tell you how much of the chasing can be automated.
+Nach Entlastung für Ihre Kanzlei fragen	Ask about support for your firm
+Termin für Ihre Kanzlei buchen	Book a call for your firm
+Wer nimmt am Samstagabend die Reservierungen an?	Who takes the reservations on a Saturday night?
+Erzählen Sie Peer, wann bei Ihnen das Telefon klingelt und niemand Zeit hat. Er sagt Ihnen, wie trotzdem jeder Gast eine Antwort bekommt.	Tell Peer when the phone rings and nobody has time to answer. He will tell you how every guest can still get a reply.
+Nach mehr Reservierungen fragen	Ask about more reservations
+Termin für Ihr Haus buchen	Book a call for your business
+Wie viele Angebote schreiben Sie, bis eines zusagt?	How many quotes do you write before one is accepted?
+Erzählen Sie Peer, wie eine Anfrage bei Ihnen zum Auftrag wird. Er sagt Ihnen, welche Schritte davon von selbst laufen können.	Tell Peer how an enquiry becomes an order at your company. He will tell you which of the steps can be automated.
+Nach mehr Aufträgen fragen	Ask about more orders
+Termin für Ihr Unternehmen buchen	Book a call for your company
+Warum bestellen Kunden auf dem Marktplatz statt bei Ihnen?	Why do customers order on marketplaces instead of from you?
+Schicken Sie Peer den Link zu Ihrem Shop. Er sagt Ihnen, was Sie Bestellungen kostet und was Sie zuerst ändern sollten.	Send Peer the link to your shop. He will tell you what is costing you orders and what to change first.
+Nach mehr Bestellungen fragen	Ask about more orders
+Termin für Ihren Shop buchen	Book a call for your shop
+Wer war seit drei Wochen nicht mehr da?	Who has not shown up for three weeks?
+Erzählen Sie Peer, wie Mitglieder zu Ihnen kommen und warum sie gehen. Er sagt Ihnen, wie mehr von ihnen bleiben.	Tell Peer how members find you and why they leave. He will tell you how more of them will stay.
+Nach mehr Mitgliedern fragen	Ask about more members
+Termin für Ihr Studio buchen	Book a call for your studio
+Wie finden neue Kunden heute zu Ihnen?	How do new clients find you today?
+Schreiben Sie Peer, wen Sie beraten und in welcher Region. Er sagt Ihnen, wie Sie dort mehr Termine bekommen.	Tell Peer who you advise and in which region. He will tell you how to get more appointments there.
+Nach mehr Beratungsterminen fragen	Ask about more appointments
+Termin für Ihr Büro buchen	Book a call for your office
+Für welche Abende möchten Sie gebucht werden?	Which nights would you like to be booked for?
+Schicken Sie Peer Ihre Website oder ein Video. Er sagt Ihnen, wie Veranstalter Sie leichter finden und schneller anfragen.	Send Peer your website or a video. He will tell you how organisers can find you more easily and enquire faster.
+Nach mehr Buchungen fragen	Ask about more bookings
+Termin für Ihre Band buchen	Book a call for your band
+Wie viele Leute möchten Sie schulen?	How many people would you like to train?
+Erzählen Sie Peer, womit Ihr Team arbeitet. Er sagt Ihnen, welche Schulung passt und was danach leichter geht.	Tell Peer what your team works with. He will tell you which training fits and what will be easier afterwards.
+Nach Ihrer KI-Schulung fragen	Ask about AI training
+Termin zur KI-Schulung buchen	Book a call about AI training
+Was soll Ihr Shop besser können?	What should your shop do better?
+Nach Ihrem Shopify-Shop fragen	Ask about your Shopify shop
+Termin zum Shop buchen	Book a call about the shop
+Sollen Ihre Objekte von selbst auf der Website stehen?	Should your listings appear on your website by themselves?
+Schicken Sie Peer Ihre heutige Website. Er sagt Ihnen, wie Ihre Objekte aus onOffice dort erscheinen und Anfragen zurückkommen.	Send Peer your current website. He will tell you how your onOffice listings appear there and how enquiries come back.
+Nach der onOffice-Anbindung fragen	Ask about the onOffice connection
+Wie finden neue Patienten heute zu Ihnen?	How do new patients find you today?
+Schreiben Sie Peer, welche Behandlungen Sie häufiger machen möchten. Er sagt Ihnen, wie Patienten in Ihrer Stadt dafür zu Ihnen finden.	Tell Peer which treatments you would like to do more often. He will tell you how patients in your city can find you for them.
+Nach mehr Patienten fragen	Ask about more patients
+Welche Mandate möchten Sie häufiger bekommen?	Which cases would you like to take on more often?
+Schreiben Sie Peer Ihr Rechtsgebiet und Ihre Stadt. Er sagt Ihnen, wie Mandanten dort zuerst auf Ihre Kanzlei stoßen.	Tell Peer your area of law and your city. He will tell you how clients there can come across your firm first.
+Nach mehr Mandanten fragen	Ask about more clients
+An welchen Tagen bleiben Ihre Tische leer?	On which days do your tables stay empty?
+Erzählen Sie Peer von Ihrem Restaurant und Ihrer Stadt. Er sagt Ihnen, wie Gäste Sie dort finden und gleich reservieren.	Tell Peer about your restaurant and your city. He will tell you how guests there can find you and reserve right away.
+Nach mehr Gästen fragen	Ask about more guests
+Termin für Ihr Restaurant buchen	Book a call for your restaurant
+Wie viele Gäste buchen direkt bei Ihnen?	How many guests book directly with you?
+Schicken Sie Peer Ihre Website. Er sagt Ihnen, warum Gäste über Portale buchen und wie mehr von ihnen direkt zu Ihnen kommen.	Send Peer your website. He will tell you why guests book through portals and how more of them can come to you directly.
+Nach mehr Direktbuchungen fragen	Ask about more direct bookings
+Termin für Ihr Hotel buchen	Book a call for your hotel
+Soll das auch in Ihrem Betrieb laufen?	Would you like this in your business too?
+Schreiben Sie Peer, wie Sie das heute machen. Er sagt Ihnen, wie es mit Ihren Daten aussehen würde.	Tell Peer how you do this today. He will tell you what it would look like with your data.
+Termin zur Demo buchen	Book a call about the demo
+Nach dem Auftrags-Radar fragen	Ask about the job radar
+Nach dem Angebots-Assistenten fragen	Ask about the quote assistant
+Nach der Dachvermessung fragen	Ask about roof measuring
+Nach dem Home Staging fragen	Ask about home staging
+Nach der KI-Disposition fragen	Ask about AI dispatching
+Nach der Vertragsprüfung fragen	Ask about contract review
+Nach dem KI-Telefon fragen	Ask about the AI phone
+Nach der Warteliste fragen	Ask about the waiting list
+Nach dem Gewerbe-Radar fragen	Ask about the business radar
+Nach der Kundenkarte fragen	Ask about the loyalty card
+Nach dem Mitglieder-Assistenten fragen	Ask about the member assistant
+Nach den Produktfotos fragen	Ask about product photos
+Nach dem Band-Konfigurator fragen	Ask about the band configurator
+Nach Ihrer Website in Lüneburg fragen	Ask about your website in Lüneburg
+Nach Ihrer Website in Hamburg fragen	Ask about your website in Hamburg
+Nach Ihrer Website in Berlin fragen	Ask about your website in Berlin
+Nach Ihrer Website in Bielefeld fragen	Ask about your website in Bielefeld
+Nach Ihrer Website in Wien fragen	Ask about your website in Vienna
+27. Dezember 2026	27 December 2026

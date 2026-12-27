@@ -35,7 +35,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       </div>
       <div class="nvp is-br" id="hd-m-b" hidden>
         <p class="nvp-h"><span>Ihre Branche</span><a href="/branchen">Alle Branchen</a></p>
-        <ul class="nvp-g">{industries.map(([n, d, u]) => <li><a href={u}><img data-src={`/m/nav-${u.split('/').pop()}.webp`} alt="" width="600" height="330" /><b>{n}</b><span>{d}</span></a></li>)}</ul>
+        <ul class="nvp-g">{industries.map(([n, , u]) => <li><a href={u}><img data-src={`/m/nav-${u.split('/').pop()}.webp`} alt="" width="600" height="330" /><b>{n}</b></a></li>)}</ul>
       </div>
       <div class="nvp is-in3" id="hd-m-i" hidden>
         <div class="nvp-c is-2">

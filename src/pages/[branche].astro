@@ -9,8 +9,7 @@ import Weg from '../components/Weg.astro';
 import { sceneOf } from '../data/branchen-home.js';
 import Wen from '../components/Wen.astro';
 import Calc from '../components/Calc.astro';
-import Ask from '../components/Ask.astro';
-import Faq from '../components/Faq.astro';
+import Fragen from '../components/Fragen.astro';
 import ResultCard from '../components/ResultCard.astro';
 import Szene from '../components/Szene.astro'; import { trade } from '../data/bilder.js';
 import { apps } from '../data/apps.js';
@@ -43,8 +42,8 @@ const schema = [
 ];
 ---
 <Base title={d.title} description={d.description} schema={schema}>
-  <section class="phx" aria-labelledby="h1">
-    <img src={`/m/bild-${scene}.webp`} alt="" fetchpriority="high" width="1224" height="816" />
+  <section class={`phx is-voll v-${scene}`} aria-labelledby="h1">
+    <picture><source srcset={`/m/bild-${scene}.webp`} media="(max-width: 900px)" /><img src={`/m/voll-${scene}.webp`} alt="" fetchpriority="high" width="1920" height="1280" /></picture>
     <div class="phx-c">
       <p class="crumb"><a href="/branchen">Branchen</a> / {d.crumb}</p>
       <h1 id="h1" set:html={em(d.h1)} />
@@ -112,8 +111,7 @@ const schema = [
     </div>
   </section>}
 
-  <Ask topic={`Was möchten Sie als Erstes verbessern?`} />
-  <div id="fragen"><Faq faq={d.faq} h={`Fragen von ${d.heard_label}`} /></div>
+  <div id="fragen"><Fragen faq={d.faq} k={d.slug} h={`Fragen von ${d.heard_label}`} /></div>
   <Cta h={em(d.cta)} />
   <script is:inline src="/js/demo-more.js" defer></script><script is:inline src="/js/demo.js" defer></script>
 </Base>

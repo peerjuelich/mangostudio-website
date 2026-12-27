@@ -3,11 +3,11 @@ import Ico from '../components/Ico.astro';
 import { icon } from '../data/ikone.js';
 import { updated } from '../data/updated.js';
 // One page for one thing people type into Google. Content in src/data/landing.js.
-import Beleg from '../components/Beleg.astro';
 import Base from '../layouts/Base.astro';
 import Stage from '../components/Stage.astro';
-import Ask from '../components/Ask.astro';
-import Faq from '../components/Faq.astro';
+import Fragen from '../components/Fragen.astro';
+import Stimmen from '../components/Stimmen.astro';
+import { reviews, review } from '../data/reviews.js';
 import Cta from '../components/Cta.astro';
 import ResultCard from '../components/ResultCard.astro';
 import { landing, landingBy } from '../data/landing.js';
@@ -20,7 +20,8 @@ const all = getArticles();
 const arts = l.arts.map((s) => all.find((a) => a.slug === s)).filter(Boolean).slice(0, 5);
 const rel = l.rel.map((s) => landingBy[s]);
 const cards = l.cs.map((s) => byslug[s]);
-const voice = l.cs.map((s) => storyOf[s]?.quote).find(Boolean);
+const said = l.cs.map((s) => storyOf[s]?.quote).find(Boolean), voice = said && { ...reviews.find((r) => r.n === said[1]), q: said[0], n: said[1], r: said[2] };
+const zwei = /web|shop|seo|geo|sicht/.test(l.s) ? review.kirill : review.gary;
 const url = `https://mangostudio.ai/${l.s}`;
 const nums = l.pr.map(([n, p, w]) => [n, w, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
 const name = l.city ? `Webdesign und SEO in ${l.city}` : l.c;
@@ -61,7 +62,7 @@ const schema = [
     <div class="wx">
       <div class="hrow is-btn"><h2 class="h2" id="h-er">{l.ph}</h2><a class="b b-line" href="/ergebnisse">Alle Kundenergebnisse</a></div>
       <ul class:list={['rc', cards.length === 1 && 'is-1', cards.length === 2 && 'is-2']}>{cards.map((c) => <li><ResultCard c={c} /></li>)}</ul>
-      {voice && <figure class="vq"><blockquote>„{voice[0]}“</blockquote><figcaption><b>{voice[1]}</b>{voice[2]}<Beleg n={voice[1]} /></figcaption></figure>}
+      {voice && <Stimmen paar={[voice, zwei]} />}
     </div>
   </section>}
 
@@ -79,9 +80,7 @@ const schema = [
     </div>
   </section>
 
-  <Ask topic={l.city ? `Haben Sie eine Frage zu Ihrem Projekt in ${l.city}?` : 'Fragen Sie den, der es baut'} />
-
-  <Faq faq={l.f} h="Häufige Fragen" />
+  <Fragen faq={l.f} k={l.s} h="Häufige Fragen" />
 
   <section class="sx is-tight" aria-labelledby="h-we">
     <div class="wx lnd-w">

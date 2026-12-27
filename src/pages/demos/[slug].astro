@@ -7,8 +7,7 @@ import Radar from '../../components/Radar.astro';
 import Ico from '../../components/Ico.astro';
 import { icon } from '../../data/ikone.js';
 import Weg from '../../components/Weg.astro';
-import Faq from '../../components/Faq.astro';
-import Ask from '../../components/Ask.astro';
+import Fragen from '../../components/Fragen.astro';
 import Cta from '../../components/Cta.astro';
 import { demoPages, demoPageBy, demoMeta } from '../../data/demo-pages.js';
 import { industries } from '../../data/nav.js';
@@ -50,8 +49,7 @@ const schema = [
     <div><ul class="dpg-i">{d.inc.map((x) => <li>{x}</li>)}</ul><dl class="lnd-p">{d.pr.map(([n, p, w]) => <div><dt>{n}<span>{w}</span></dt><dd>{p}</dd></div>)}</dl><p class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Festpreis anfragen</a><a class="tl-a" href={d.u[1]}>Mehr zur Leistung {d.u[0]}</a></p></div>
   </div></section>
 
-  <Ask topic="Fragen Sie den, der es baut" />
-  <Faq faq={faq} h="Häufige Fragen" />
+  <Fragen faq={faq} k={'demo-' + d.k} h="Häufige Fragen" />
 
   <section class="sx is-tight" aria-labelledby="h-we"><div class="wx"><div class="hrow is-btn"><h2 class="h2" id="h-we">Weitere Demos</h2><a class="b b-line" href="/demos">Alle Demos</a></div>
     <ul class="dms" data-next="demos" data-k={d.s}>{more.map((x, n) => <li data-k={x.s} hidden={n > 2}><a href={`/demos/${x.s}`}><img src={`/m/shot-${x.k}.webp`} alt={`Demo ${x.n}`} width="1200" height="750" loading="lazy" /><span>{x.c}</span><b>{x.n}</b></a></li>)}</ul><script is:inline src="/js/next.js"></script><p class="more"><a class="tl-a" href={d.b}>Mehr für {trade}</a></p></div></section>

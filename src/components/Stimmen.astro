@@ -1,0 +1,10 @@
+---
+// Client reviews. `lauf`: all of them in a row that moves by itself, stops under the mouse and can be dragged. `paar`: one LinkedIn review with a Google review beside it.
+import Beleg from './Beleg.astro';
+import { reviews, review } from '../data/reviews.js';
+const { paar } = Astro.props;
+const lauf = ['timon', 'kim', 'klose', 'gary', 'ilyes', 'kirill', 'boris', 'daniel'].map((k) => review[k]);
+---
+{paar ? <div class="vqs">{paar.map((r, i) => <figure class={i ? 'vq is-2' : 'vq'}><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} /></figcaption></figure>)}</div>
+  : <section class="lauf" aria-label="Was Kunden über uns sagen" data-lauf><ul>{lauf.map((r) => <li><figure class="vq"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} /></figcaption></figure></li>)}</ul></section>}
+{!paar && <script is:inline src="/js/lauf.js" defer></script>}

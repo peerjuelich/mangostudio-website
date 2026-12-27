@@ -1,6 +1,8 @@
 ---
 // "An AI recommends what it can read enough about": four cards, one object each. The marked sentence is the one the AI picks up.
+import Ico from './Ico.astro';
 const { i } = Astro.props;
+const tp = 'M17.227 16.67l2.19 6.742-7.413-5.388 5.223-1.354zM24 9.31h-9.165L12.005.589l-2.84 8.723L0 9.3l7.422 5.397-2.84 8.714 7.422-5.388 4.583-3.326L24 9.311z';
 const star = 'M10 1l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L10 15.2l-5.6 3.1 1.2-6.3L1 7.600l6.300-.8z';
 const Star5 = [0, 22, 44, 66, 88];
 ---
@@ -13,9 +15,10 @@ const Star5 = [0, 22, 44, 66, 88];
   <div class="qa"><p class="qa-f">Was kostet ein Makler in Hamburg?</p><p class="qa-a"><span>Bei Linde Immobilien zahlen Käufer und Verkäufer je 3,12 Prozent. <u>linde-immobilien.de</u></span></p></div>
 </div>}
 {i === 1 && <div class="kvx q-rev">
-  <div class="qr-s"><p><b>4,9</b><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><span>Google-Rezensionen</span></p><ul>{[92, 6, 2, 0, 0].map((w, n) => <li><span>{5 - n}</span><i><u style={`width:${w}%`}></u></i></li>)}</ul></div>
-  <div class="qr"><p class="qr-h"><i>F</i><span><b>Franziska Berger</b>vor einer Stunde</span></p><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p><mark>Abends um acht bekam ich noch einen Termin</mark>, und am Donnerstag stand Herr Linde schon vor der Tür.</p></div>
-  <div class="qr is-2"><p class="qr-h"><i>M</i><span><b>Matthias Kern</b>vor drei Tagen</span></p><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p>Drei Besichtigungen, ein fairer Preis, alles in einem Monat.</p></div>
+  <span class="qr-x">Beispiel</span>
+  <div class="qr-s"><p><b>4,9<Ico n="google" /></b><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><span>Google-Rezensionen</span></p><ul>{[92, 6, 2, 0, 0].map((w, n) => <li><span>{5 - n}</span><i><u style={`width:${w}%`}></u></i></li>)}</ul></div>
+  <div class="qr is-g"><Ico n="google" /><p class="qr-h"><i>F</i><span><b>Franziska Berger</b>vor einer Stunde</span></p><svg viewBox="0 0 110 20">{Star5.map((x) => <path d={star} transform={`translate(${x} 0)`} />)}</svg><p><mark>Abends um acht bekam ich noch einen Termin</mark>, und am Donnerstag stand Herr Linde schon vor der Tür.</p></div>
+  <div class="qr is-2 is-t"><p class="qr-tp"><svg viewBox="0 0 24 24"><path d={tp} /></svg>Trustpilot</p><p class="qr-h"><i>M</i><span><b>Matthias Kern</b>vor drei Tagen</span></p><p class="qr-ts">{Star5.map(() => <i><svg viewBox="0 0 24 24"><path d={tp} /></svg></i>)}</p><p>Drei Besichtigungen, ein fairer Preis, alles in einem Monat.</p></div>
 </div>}
 {i === 2 && <div class="kvx q-map">
   <svg class="qm" viewBox="0 92 640 460" preserveAspectRatio="xMidYMid slice"><rect width="640" height="560" fill="#EFECE6" />
