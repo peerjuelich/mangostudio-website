@@ -6652,7 +6652,21 @@
 "27. Dezember 2026": "27 December 2026",
 "Ja": "Yes",
 "da": "complete",
-"Wo": "Where"
+"Wo": "Where",
+"Wie oft kommt die Aufgabe vor?": "How often does the task come up?",
+"Ihr Team schreibt jeden Tag Angebote. Bei einer Aufgabe, die so oft anfällt, lohnt sich KI schnell.": "Your team writes quotes every day. When a task comes up that often, AI pays off quickly.",
+"Die Inventur steht nur zweimal im Jahr an. Dafür lohnt es sich nicht, etwas zu bauen.": "Stocktaking only happens twice a year. Building something for it is not worth the money.",
+"Wie lange dauert die Aufgabe?": "How long does the task take?",
+"Sie kostet Ihr Team sechs Stunden in der Woche. Wir rechnen Ihnen aus, wie viel Geld das im Jahr ist.": "It takes your team six hours a week. We work out how much money that is in a year.",
+"Sie ist in zehn Minuten im Monat erledigt. Da bleibt alles besser, wie es ist.": "It is done in ten minutes a month. In that case it is better to leave everything as it is.",
+"Im Entwurf steht ein falsches Wort. Das fällt auf, weil Sie jeden Entwurf vor dem Abschicken lesen.": "There is a wrong word in the draft. You notice it, because you read every draft before it goes out.",
+"Geld geht an das falsche Konto. Bei solchen Aufgaben bereitet die KI nur vor, und Sie geben frei.": "Money goes to the wrong account. For tasks like this, the AI only prepares and you approve.",
+"Preise und alte Angebote liegen in einem Ordner, und die KI kann sofort damit arbeiten.": "Prices and old quotes are in one folder, and the AI can start working with them right away.",
+"Zettel, Mails und Dateien liegen überall verteilt. Dann räumen wir zuerst gemeinsam auf.": "Notes, emails and files are scattered everywhere. Then we tidy up together first.",
+"Kein fertiges Programm macht es so, wie Sie es brauchen. Dann bauen wir Ihnen ein eigenes.": "No ready-made program does it the way you need it. Then we build you your own.",
+"Ein fertiges Programm kann schon alles, was Sie brauchen. Dann empfehlen wir Ihnen dieses.": "A ready-made program already does everything you need. Then we recommend that one.",
+"Das spricht für KI": "In favour of AI",
+"Das spricht gegen KI": "Against AI"
 },
 "js": {
 "Durch die hohen Fenster fällt nachmittags die Sonne bis auf das Fischgrätparkett. Im Wohnzimmer ist Platz für ein großes Sofa und lange Abende, und die Flügeltüren führen direkt ins Nebenzimmer.": "Afternoon sun falls through the tall windows onto the herringbone parquet. The living room has space for a large sofa and long evenings, and the double doors lead straight into the next room.",

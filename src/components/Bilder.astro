@@ -11,13 +11,13 @@ const sicher = [
   ['Ihr Team', 'Am Telefon klingt eine Stimme wie der Chef und will eine Überweisung.', 'Wir üben mit gestellten Anrufen und Mails.', 'Ihr Team ruft zurück, bevor Geld fließt.'],
 ];
 const fragen = [
-  ['Wie oft kommt sie vor?', 'Jeden Tag, zum Beispiel Angebote schreiben.', 'Zweimal im Jahr, zum Beispiel Inventur.'],
-  ['Wie lange dauert sie?', 'Sechs Stunden in der Woche. Wir rechnen Ihnen aus, was das kostet.', 'Zehn Minuten im Monat. Das bleibt besser, wie es ist.'],
-  ['Was passiert bei einem Fehler?', 'Ein falsches Wort im Entwurf. Sie lesen ihn vor dem Abschicken.', 'Eine falsche Überweisung. Dann bereitet die KI nur vor, und Sie entscheiden.'],
-  ['Liegt alles bereit?', 'Preise und alte Angebote liegen in einem Ordner.', 'Alles ist verstreut. Dann räumen wir zuerst zusammen auf.'],
-  ['Gibt es das schon zu kaufen?', 'Nein. Dann bauen wir es für Sie.', 'Ja. Dann empfehlen wir Ihnen das fertige Programm.'],
+  ['Wie oft kommt die Aufgabe vor?', 'Ihr Team schreibt jeden Tag Angebote. Bei einer Aufgabe, die so oft anfällt, lohnt sich KI schnell.', 'Die Inventur steht nur zweimal im Jahr an. Dafür lohnt es sich nicht, etwas zu bauen.'],
+  ['Wie lange dauert die Aufgabe?', 'Sie kostet Ihr Team sechs Stunden in der Woche. Wir rechnen Ihnen aus, wie viel Geld das im Jahr ist.', 'Sie ist in zehn Minuten im Monat erledigt. Da bleibt alles besser, wie es ist.'],
+  ['Was passiert bei einem Fehler?', 'Im Entwurf steht ein falsches Wort. Das fällt auf, weil Sie jeden Entwurf vor dem Abschicken lesen.', 'Geld geht an das falsche Konto. Bei solchen Aufgaben bereitet die KI nur vor, und Sie geben frei.'],
+  ['Liegt alles bereit?', 'Preise und alte Angebote liegen in einem Ordner, und die KI kann sofort damit arbeiten.', 'Zettel, Mails und Dateien liegen überall verteilt. Dann räumen wir zuerst gemeinsam auf.'],
+  ['Gibt es das schon zu kaufen?', 'Kein fertiges Programm macht es so, wie Sie es brauchen. Dann bauen wir Ihnen ein eigenes.', 'Ein fertiges Programm kann schon alles, was Sie brauchen. Dann empfehlen wir Ihnen dieses.'],
 ];
-const rows = k === 'fragen' ? fragen : sicher, head = k === 'fragen' ? ['Das spricht dafür', 'Das spricht dagegen'] : ['Das kann passieren', 'Das prüfen wir', 'So ist es danach'];
+const rows = k === 'fragen' ? fragen : sicher, head = k === 'fragen' ? ['Das spricht für KI', 'Das spricht gegen KI'] : ['Das kann passieren', 'Das prüfen wir', 'So ist es danach'];
 const list = { 0: [['Kontaktformular', 'sicher', 1], ['Kundenbereich', 'sicher', 1], ['Alter Baustein', 'offen', 0]], 1: [['Anna', 'arbeitet hier', 1], ['Tom', 'seit März weg', 0], ['Passwort sommer22', 'zu leicht', 0]], 2: [['Test in Ihrem Namen', '', 1], ['Beim Kunden', 'angekommen', 0]], 3: [['Eigene Rechnung', 'sichtbar', 1], ['Fremde Rechnung', 'sichtbar', 0]], 5: [['Falsche Rechnung', 'erkannt', 1], ['Falscher Anruf', 'erkannt', 1], ['Falsche Mail', 'geöffnet', 0]] };
 ---
 <div class:list={['hg', 'hg-2', k === 'fragen' && 'is-2']}>
