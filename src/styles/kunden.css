@@ -229,3 +229,7 @@ figure:has(a[href*="google.com/maps"]) blockquote { padding-right: 56px; }
 .wn.wn .we .we-c.is-go { margin-top: 14px; }
 @media (max-width: 900px) { .wg-c.c4.c4 .wg-v:has(.rez) { height: 694px; } .rez-x { right: 24px; bottom: 10px; } }
 .szn.szn .zc.zv.zv { box-sizing: border-box; padding: 13px 15px 14px; border-radius: 14px; background: rgb(255 255 255); color: rgb(24 23 21); text-shadow: none; box-shadow: 0 0 0 1px #EA4335 !important; } .szn.szn .zc.zv.zv .zv-a { background: rgb(243 241 236); }
+/* service pages: mirrored where the subject would sit behind the text */
+@media (min-width: 901px) { .is-voll:is(.v-ki-software, .v-ki-rezeption, .v-google-ads) img { transform: scaleX(-1); } }
+@media (max-width: 900px) { .phx.phx.phx.is-voll.v-ki-software img { object-position: 74% 50%; } .phx.phx.phx.is-voll.v-websites img { object-position: 34% 50%; } .phx.phx.phx.is-voll.v-google-ads img { object-position: 66% 50%; } }
+@media (max-width: 900px) { .phx.phx.phx.is-voll.v-websites img { top: -58%; height: 158%; object-position: 40% 50%; } }

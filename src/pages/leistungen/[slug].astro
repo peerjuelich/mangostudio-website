@@ -99,8 +99,8 @@ const schema = [
 <Base title={s.title} description={s.lead} schema={schema}>
   {s.slug !== 'sichtbarkeit-google-ki' && <script is:inline src="/js/weg.js" defer></script>}
   {/* One photo, one headline, a short explanation, one button. The visibility page opens with the question itself. */}
-  {hero ? <section class="phx" aria-labelledby="h1">
-    <img src={`/m/${hero}.webp`} alt="" fetchpriority="high" width="1336" height="888" />
+  {hero ? <section class={`phx is-voll v-${s.slug}`} aria-labelledby="h1">
+    <picture><source srcset={`/m/${hero.startsWith('hero-') ? hero + '-phone' : hero}.webp`} media="(max-width: 900px)" /><img src={`/m/${hero.startsWith('hero-') ? '' : 'voll-'}${hero}.webp`} alt="" fetchpriority="high" width="1920" height="1276" /></picture>
     <div class="phx-c">
       <p class="crumb"><a href="/leistungen">Leistungen</a> / {s.name}</p>
       <h1 id="h1" set:html={em(s.h1)} />
