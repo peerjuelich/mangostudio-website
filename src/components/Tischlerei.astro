@@ -1,7 +1,6 @@
 ---
 // The example dashboard for "Software nach Maß": the week of an invented joinery. Every name and figure is made up.
 import Ico from './Ico.astro';
-const nav = [['Heute', 'house'], ['Aufträge', 'box', 14], ['Wochenplan', 'cal'], ['Material', 'stack', 2], ['Team', 'people'], ['Angebote', 'doc', 3], ['Auswertung', 'chart']];
 const days = [['Mo', '11.'], ['Di', '12.'], ['Mi', '13.'], ['Do', '14.'], ['Fr', '15.']];
 // [station, who, [[start day 0-5, length, job, note, colour, state]]]
 const plan = [
@@ -14,10 +13,9 @@ const plan = [
 const now = [['warn', 'Scharniere für Küche Behrens fehlen', 'Lieferung Mittwoch möglich', 'Bestellen'], ['truck', 'Praxis Lüders, Aufmaß Empfang', 'Heute 8:00 Uhr, Bernd und Ali', 'Route'], ['doc', 'Angebot Treppe Kolb wartet auf Sie', '6.840 €, geschrieben aus dem Aufmaß', 'Prüfen']];
 const mat = [['Eiche, 19 mm', 72, '14 Platten'], ['Multiplex Birke', 48, '9 Platten'], ['Scharniere', 9, '12 Stück'], ['Hartwachsöl', 64, '8 Liter']];
 ---
-<div class="fz tsl" role="img" aria-label="Beispiel-Dashboard einer Tischlerei mit Wochenplan, Aufträgen, Team und Material"><div class="fz-i" aria-hidden="true">
-  <div class="fz-n"><p class="fz-f"><i>N</i><b>Tischlerei Nordholz</b></p><ul>{nav.map(([n, ic, z], i) => <li class={i ? undefined : 'is-on'}><Ico n={ic} />{n}{z && <u>{z}</u>}</li>)}</ul><p class="fz-w"><i>KN</i><span><b>Karin</b>Werkstattleitung</span></p></div>
+<div class="fz is-frei tsl" role="img" aria-label="Beispiel-Dashboard einer Tischlerei mit Wochenplan, Aufträgen, Team und Material"><div class="fz-i" aria-hidden="true">
   <div class="fz-m">
-    <div class="fz-t"><p>Wochenplan</p><span class="dx-s">Woche 3, 11. bis 15. Januar</span></div>
+    <div class="fz-t"><p class="fz-s"><svg viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6" /></svg><b>11. bis 15. Januar</b><svg viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6" /></svg></p><span class="dx-s">Tischlerei Nordholz</span></div>
     <div class="tsl-g">
       <div class="fz-p tsl-p">
         <div class="tsl-d"><span></span>{days.map(([d, n], i) => <b class={i === 1 ? 'is-on' : undefined}>{d}<em>{n}</em></b>)}</div>

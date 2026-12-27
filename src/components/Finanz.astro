@@ -1,7 +1,6 @@
 ---
 // The finance screen we built, redrawn for an invented farm as the month itself: every invoice stands on its day, the open one lies beside it.
 // No figure here comes from a client. Everything is sized in em, so the screen scales like a picture with the width of its frame.
-const nav = ['M4 5h16v15H4zM4 10h16M8 3v4M16 3v4', 'M6 3h9l4 4v14H6zM9 12h7M9 16h5', 'M3 7h18v11H3zM3 11h18', 'M5 4h14v16H5zM8 9h8M8 13h8'];
 // [area, what is left of the budget, over budget?, [[day, days wide, name, amount, state]]] states: in = money in, ok = paid, op = waits for approval, ne = still to come
 const plan = [
   ['Landwirtschaft', '7.800 € frei', 0, [[1.3, 6, 'Futter', '1.980 €', 'ok'], [9, 7, 'Milchgeld', '22.400 €', 'in'], [18, 6.6, 'Saatgut', '4.260 €', 'op is-on'], [26, 6, 'Traktor', '890 €', 'ne']]],
@@ -13,10 +12,9 @@ const plan = [
 const x = (d) => (((d - 1) / 31) * 100).toFixed(2) + '%';
 const bal = [[1, '274.740 €'], [8, '281.900 €'], [15, '296.300 €'], [22, '318.260 €', 1]];
 ---
-<div class="fz dx dx-f" role="img" aria-label="Finanz-Dashboard: der Dezember als Plan mit Einnahmen, Rechnungen und Fristen aus jedem Bereich, daneben die offene Rechnung"><div class="fz-i" aria-hidden="true">
-  <div class="fz-n"><ul>{nav.map((p, i) => <li class={i ? undefined : 'is-on'}><svg viewBox="0 0 24 24"><path d={p} /></svg></li>)}</ul></div>
+<div class="fz is-frei dx dx-f" role="img" aria-label="Finanz-Dashboard: der Dezember als Plan mit Einnahmen, Rechnungen und Fristen aus jedem Bereich, daneben die offene Rechnung"><div class="fz-i" aria-hidden="true">
   <div class="fz-m">
-    <div class="dx-t"><b>Dezember</b><p><span class="k-in">Einnahme</span><span class="k-ok">Bezahlt</span><span class="k-op">Wartet auf Sie</span><span class="k-ne">Kommt noch</span></p></div>
+    <div class="dx-t"><p class="fz-s"><svg viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6" /></svg><b>Dezember 2026</b><svg viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6" /></svg></p><p><span class="k-in">Einnahme</span><span class="k-ok">Bezahlt</span><span class="k-op">Wartet auf Sie</span><span class="k-ne">Kommt noch</span></p></div>
     <div class="dx-w">
       <div class="dx-p">
         <div class="dx-d"><span></span><p>{[1, 8, 15, 22, 29].map((d) => <b class={d === 22 ? 'is-on' : undefined} style={`left:${x(d)}`}>{d}.</b>)}</p></div>
