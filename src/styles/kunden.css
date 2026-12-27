@@ -138,3 +138,7 @@ figure:has(a[href*="linkedin.com"]) blockquote { padding-right: 56px; } figure.v
 .nvp .nvp-g b { margin: 0; font-size: clamp(17px, 1.25vw, 21px); font-weight: 600; line-height: 1.2; color: rgb(255 255 255); } .nvp .nvp-g span { margin-top: 5px; font-size: 14.5px; color: rgb(255 255 255 / .88); text-wrap: balance; }
 .nvp .nvp-g:has(a:hover) a:not(:hover) img { opacity: 1; } .nvp .nvp-g a:is(:hover, :focus-visible) > img { scale: 1.07; } .nvp .nvp-g a:is(:hover, :focus-visible)::after { background: rgb(18 13 10 / .32); } .nvp .nvp-g a:focus-visible { outline: 3px solid #FF582D; outline-offset: 3px; }
 .nvp .nvp-g { gap: clamp(12px, 1.1vw, 18px); } @media (max-height: 640px) { .nvp .is-br a, .is-br.nvp .nvp-g a { aspect-ratio: 2.6; } }
+/* client pages and Über uns: the photo is a rounded box inside the page margins, same edges as the trade pages */
+.cl-h.cl-h.cl-h { margin: 8px clamp(20px, 3.4vw, 52px) 0; border-radius: 16px; min-height: min(calc(100svh - 104px), 720px); } .cl-h.cl-h .wx { width: 100%; padding-left: clamp(28px, 3.4vw, 56px); padding-right: clamp(28px, 3.4vw, 56px); }
+@media (max-width: 900px) { .cl-h.cl-h.cl-h { margin: 8px 12px 0; border-radius: 18px; min-height: 560px; } .cl-h.cl-h .wx { padding-left: 20px; padding-right: 20px; } .ub-1.cl-h.cl-h.cl-h { min-height: 600px; } }
+.cl-h.cl-h.cl-h h1 :is(em, i, span, .aw) { color: rgb(255 219 206) !important; }
