@@ -119,3 +119,14 @@ figure:has(a[href*="linkedin.com"]) blockquote { padding-right: 56px; } figure.v
 .zig { height: 268px; }
 @media (min-width: 901px) { .cl-h .cl-p[src*="ort-elbtalaue"] { width: 134%; max-width: none; object-position: 50% 84%; } }
 .fz.is-frei .fz-t .fz-s { margin-right: auto; } @media (min-width: 901px) { .zig + span.zig-x, .zig + span { padding-top: 33px !important; } }
+/* phone: the month whole, the open invoice below it */
+@media (max-width: 900px) {
+  .fz.is-frei .fz-s b { white-space: nowrap; } .fz.is-frei.tsl .fz-t > span { display: none; }
+  .fz.fz.is-frei.dx-f .fz-i { width: auto; min-width: 0; font-size: 13px; } .fnz-s.fnz-s > .dx-f, .fz.fz.is-frei.dx-f { min-width: 0; width: 100%; box-sizing: border-box; } .is-frei.dx-f .dx-d.dx-d b { font-size: 9px; }
+  .is-b .knd-v.knd-v:has(.dx-f) { height: auto; } .knd-v.knd-v .win:has(.dx-f) { position: relative; inset: auto; width: 100%; height: auto; transform: none; } .knd-v .is-frei.dx-f .dx-b { display: none; }
+  .fz.fz.is-frei.ba { width: 100%; min-width: 0; } .fz.fz.is-frei.ba .fz-i { width: auto; min-width: 0; font-size: 13px; } .is-frei.ba .ba-g.ba-g { grid-template-columns: minmax(0, 1fr); } .is-frei.ba .ba-g > .ba-o:first-child { display: none; } .fz.fz.is-frei.ba .ba-g > div + div { border-left: 0; } .fz.fz.is-frei.ba .ba-g > .ba-r { border-top: 1px solid var(--line); }
+  .is-frei.dx-f .dx-t p { display: none; } .is-frei.dx-f .dx-w.dx-w { grid-template-columns: minmax(0, 1fr); } .is-frei.dx-f .dx-p { font-size: min(10.4px, 2.72vw); } .is-frei.dx-f :is(.dx-d, .dx-r) { grid-template-columns: 7.4em 1fr; } .is-frei.dx-f .dx-r > p { padding-left: 1em; } .is-frei.dx-f .dx-r i { padding: 0 .4em; letter-spacing: -.03em; }
+  .is-frei.dx-f .dx-b { border-left: 0; border-top: 1px solid var(--line); }
+}
+@media (max-width: 900px) { .knd-v.knd-v:has(.dx-f) { padding: 6px 20px 24px !important; box-sizing: border-box; } .fz.fz.is-frei.ba .ba-s.ba-s { height: auto; min-height: 0; aspect-ratio: auto; padding-bottom: 3.4em; font-size: 12.5px; } .fz.fz.is-frei.ba :is(.ba-p p, .ba-w, .fz-t span) { font-size: 12.5px; } }
+@media (max-width: 900px) { .fz.fz.is-frei.ba .fz-t { padding: .6em 1em .6em 1.6em; } .fz.fz.is-frei.ba .fz-t span { font-size: 11px; padding: .4em .8em; } .fz.is-frei .fz-s.is-t b { font-size: 1.2em; } }
