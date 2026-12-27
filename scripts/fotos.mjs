@@ -6,10 +6,12 @@ const D = 'dist', L = Object.entries(JSON.parse(fs.readFileSync('tools/bilder/fo
 let sharp; try { sharp = createRequire(import.meta.url)('sharp'); } catch {}
 const q = [...L], ok = [], t0 = Date.now(); let stop = false;
 const one = async ([n, [id, x, y, w, h, W, H, flip]]) => {
-  const u = `https://images.unsplash.com/photo-${id}?rect=${x},${y},${w},${h}&w=${W}&h=${H}&fit=crop&fm=webp&q=${W > 2000 ? 68 : 74}${flip ? '&flip=h' : ''}`;
+  const u = `https://images.unsplash.com/photo-${id}?rect=${x},${y},${w},${h}&w=${W}&h=${H}&fit=crop&fm=webp&q=${W > 2000 ? 90 : 80}${flip ? '&flip=h' : ''}`;
   const r = await fetch(u, { signal: AbortSignal.timeout(20000) }); if (!r.ok || !/image\/webp/.test(r.headers.get('content-type') || '')) throw new Error('status ' + r.status);
-  const b = Buffer.from(await r.arrayBuffer()); if (b.length < 8000) throw new Error('too small');
-  fs.writeFileSync(`${D}/m/${n}`, b); if (sharp && W >= 1800) { fs.writeFileSync(`${D}/m/${n.replace('.webp', '-h.webp')}`, await sharp(b).resize(Math.round(W / 2)).webp({ quality: 74 }).toBuffer()); ok.push([n, W, true]); } else ok.push([n, W, false]);
+  let b = Buffer.from(await r.arrayBuffer()); if (b.length < 8000) throw new Error('too small'); const src = b;
+  // Full size, but never heavier than about 380 KB: the quality steps down until it fits
+  if (sharp) { const max = W >= 1800 ? 380e3 : 190e3; for (const k of [70, 62, 54, 46, 38, 30]) { b = await sharp(src).webp({ quality: k, effort: 5 }).toBuffer(); if (b.length <= max) break; } }
+  fs.writeFileSync(`${D}/m/${n}`, b); if (sharp && W >= 1800) { fs.writeFileSync(`${D}/m/${n.replace('.webp', '-h.webp')}`, await sharp(src).resize(Math.round(W / 2)).webp({ quality: 66 }).toBuffer()); ok.push([n, W, true]); } else ok.push([n, W, false]);
 };
 await Promise.all(Array.from({ length: 8 }, async () => { let e, bad = 0; while (!stop && (e = q.shift())) try { await one(e); } catch (x) { if (++bad > 2 && !ok.length) stop = true; if (bad < 3) console.log('fotos:', e[0], String(x.message).slice(0, 60)); } }));
 const half = new Map(ok.filter((o) => o[2]).map(([n, W]) => [n, W])); let k = 0;
