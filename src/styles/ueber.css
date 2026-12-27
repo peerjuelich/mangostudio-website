@@ -20,7 +20,6 @@
 .ub-v li { padding: 26px 0 30px; border-top: 1px solid #DDD8CE; } .ub-v li:last-child { padding-bottom: 0; } .ub-v li h3 { margin: 0 0 8px; font-size: clamp(23px, 1.9vw, 28px); line-height: 1.2; letter-spacing: -.034em; font-weight: 600; } .ub-v li p { margin: 0; font-size: 18px; line-height: 1.55; color: #5F5D5A; }
 .ub-q { padding-bottom: clamp(56px, 6vw, 88px); }
 .ub-g { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; margin: 28px 0 0; font-size: 17px; color: #5F5D5A; } .ub-g b { font-size: 22px; letter-spacing: -.03em; font-weight: 600; color: var(--ink); } .ub-g a { margin-left: auto; }
-.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .ub-o { padding: clamp(56px, 6vw, 88px) 0 clamp(72px, 8vw, 120px); } .ub-o .wx { display: grid; grid-template-columns: 1fr 1fr; gap: 24px clamp(32px, 5vw, 80px); } .ub-o p { margin: 0; font-size: 17px; line-height: 1.5; color: #5F5D5A; } .ub-o b { display: block; color: var(--ink); font-weight: 600; }
 @media (max-width: 900px) {
   .ub-l li, .ub-2, .ub-n ul, .ub-f ul, .ub-o .wx { grid-template-columns: 1fr; } .ub-l li:nth-child(even) > img { order: 0; } .ub-l img { height: 280px; border-radius: 18px; } .ub-f li a { grid-template-columns: 1fr; } .ub-f img { height: 340px; min-height: 0; } .ub-g a { margin-left: 0; }
