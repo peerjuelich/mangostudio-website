@@ -27,6 +27,7 @@ import '../styles/kunden.css';
 import '../styles/runde6.css';
 import '../styles/szene6.css';
 import '../styles/demo6.css';
+import '../styles/eins.css';
 import Book from '../components/Book.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -96,6 +97,8 @@ const schemas = [org, website, ...(Array.isArray(schema) ? schema : [schema]).fi
     <Footer />
     <dialog class="bk" id="bk" aria-label="Gespräch buchen"><button class="bk-x" type="button" aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button><Book /></dialog>
     <script is:inline src="/js/motion.js" defer></script>
+    <script is:inline src="/js/reiter.js" defer></script>
+    <script is:inline src="/js/passt.js" defer></script>
     <script is:inline src="/js/book.js" defer></script>
     <script is:inline src="/js/begriff.js" defer></script>
   </body>

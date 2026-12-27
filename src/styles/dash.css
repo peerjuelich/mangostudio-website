@@ -24,7 +24,7 @@
 .dx-f .dx-r i.is-in { background: var(--in); border-color: var(--inr); } .dx-f .dx-r i.is-ne { background: var(--bg-c, #fff); border: 1px dashed var(--ner); }
 .dx-f .dx-r i.is-op { background: rgb(255 88 45); border-color: rgb(255 88 45); color: rgb(18 18 18 / .82); } .dx-f .dx-r i.is-op b { color: rgb(18 18 18); }
 .dx-f .dx-r i.is-op:not(.is-on) { background: color-mix(in srgb, #FF582D 15%, var(--bg-c, #fff)); color: #5F5D5A; } .dx-f .dx-r i.is-op:not(.is-on) b { color: var(--ink); }
-.dx-f .dx-r i.is-on { outline: .16em solid #FF582D; outline-offset: .18em; }
+.dx-f .dx-r i.is-on { outline: .16em solid var(--fc); outline-offset: .18em; }
 .dx-f .is-s > div { height: 3.7em; } .dx-f .is-s u { position: absolute; top: 1.25em; padding-left: .5em; font-size: .86em; color: #6B6862; font-variant-numeric: tabular-nums; white-space: nowrap; } .dx-f .is-s .k2 { left: auto !important; right: .6em; } .dx-f .is-s .k1 { color: var(--ink); font-weight: 600; }
 .dx-f .dx-p > div { flex: 1 0 auto; } .dx-f .dx-p > .dx-d { flex: none; } .dx-f .dx-r > div { height: auto; min-height: 5em; } .dx-f .is-s > div { min-height: 3.7em; height: auto; }
 .dx-f .dx-b { display: flex; flex-direction: column; padding: 1.4em 1.5em 1.5em; border-left: 1px solid var(--line); background: #FAF8F4; }

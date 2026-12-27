@@ -24,7 +24,7 @@ const why = [
       <p>Früher zeigte Google eine Seite voller Links. Heute nennt ChatGPT eine Handvoll Betriebe, und bei einem davon ruft man an. So sieht es aus, wenn Ihr Name ganz oben steht:</p>{wie && <p class="ph-w">{wie}</p>}</div>
     <div class="kiq-p" data-kiq>{shots.map(([c, s, who, q, alt, dark, t]) => <figure class={'kiq-f ' + c}><Phone shot={s} alt={alt} dark={!!dark} t={t} /><figcaption><b>{who}</b><span>{q}</span></figcaption></figure>)}</div>
     <div class="kiq-w"><h3>Eine KI empfiehlt, <i class="aw">worüber sie genug findet.</i></h3>
-      <ol>{why.map(([b, t], i) => <li class={'k' + i}><div class="kiq-x"><h4>{b}</h4><p>{t}</p></div><div class="kiq-v" aria-hidden="true"><Quelle i={i} /></div></li>)}</ol></div>
+      <ol data-rt="2" data-rt-n="Website und Bewertungen|Karte und Presse">{why.map(([b, t], i) => <li class={'k' + i}><div class="kiq-x"><h4>{b}</h4><p>{t}</p></div><div class="kiq-v" aria-hidden="true"><Quelle i={i} /></div></li>)}</ol></div>
   </div>
   <div class="chq has-f" id="check"><img class="sec-f" src="/m/h-cafe.webp" alt="" loading="lazy" width="2000" height="1200" />
     <div class="wx">
@@ -37,4 +37,4 @@ const why = [
     </div>
   </div>
 </section>
-<script is:inline src="/js/weg.js" defer></script><script is:inline src="/js/reiter.js" defer></script>
+<script is:inline src="/js/weg.js" defer></script>

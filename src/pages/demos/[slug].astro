@@ -44,7 +44,7 @@ const schema = [
     <ul>{q.p.map(([ic, h, t]) => <li><i class="ikt" aria-hidden="true"><Ico n={ic} /></i><h3>{h}</h3><p>{t}</p></li>)}</ul></div></section>
 
   <section class="sx is-tight dmt" aria-labelledby="h-vs"><div class="wx"><h2 class="h2" id="h-vs">Was viele schon versucht haben</h2>
-    <ul>{q.t.map(([h, t, u]) => <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" /></svg></i><h3>{h}</h3><p>{t}</p>{u && <a class="tl-a" href={`/wissen/${u}`} aria-label={`Artikel dazu lesen: ${h}`}>Artikel dazu lesen</a>}</li>)}</ul></div></section>
+    <ul>{q.t.map(([h, t, u]) => <li><img class="dmt-x" src="/m/i/kreuz.svg" alt="" width="38" height="38" /><h3>{h}</h3><p>{t}</p>{u && <a class="tl-a" href={`/wissen/${u}`} aria-label={`Artikel dazu lesen: ${h}`}>Artikel dazu lesen</a>}</li>)}</ul></div></section>
 
   <section class="dml" id="demo" aria-labelledby="h-ls">
     {d.k === 'radar' ? <Radar title="So sieht die Lösung aus" text="" /> : <div class="wx px-solo"><h2 class="h2" id="h-ls">So sieht die Lösung aus</h2><Demo k={d.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={['/kontakt', 'Für meinen Betrieb besprechen']} /></div>}

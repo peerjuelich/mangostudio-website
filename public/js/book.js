@@ -26,7 +26,7 @@
   dlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href$="/kontakt"]');
-    if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && (a.hasAttribute('data-book') || /Gespräch (mit Peer )?buchen\s*$/.test(a.textContent)) && !/^\/kontakt/.test(location.pathname)) { e.preventDefault(); var m = document.querySelector('[data-hd-burger][aria-expanded="true"]'); if (m) m.click(); open(); return; }
+    if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && (a.hasAttribute('data-book') || /Gespräch( .+)? buchen\s*$|^\s*Book a call/.test(a.textContent)) && !/^\/kontakt/.test(location.pathname)) { e.preventDefault(); var m = document.querySelector('[data-hd-burger][aria-expanded="true"]'); if (m) m.click(); open(); return; }
     if (e.target === dlg || (e.target.closest && e.target.closest('.bk-x'))) shut();
   });
 })();
