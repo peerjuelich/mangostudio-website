@@ -130,3 +130,11 @@ figure:has(a[href*="linkedin.com"]) blockquote { padding-right: 56px; } figure.v
 }
 @media (max-width: 900px) { .knd-v.knd-v:has(.dx-f) { padding: 6px 20px 24px !important; box-sizing: border-box; } .fz.fz.is-frei.ba .ba-s.ba-s { height: auto; min-height: 0; aspect-ratio: auto; padding-bottom: 3.4em; font-size: 12.5px; } .fz.fz.is-frei.ba :is(.ba-p p, .ba-w, .fz-t span) { font-size: 12.5px; } }
 @media (max-width: 900px) { .fz.fz.is-frei.ba .fz-t { padding: .6em 1em .6em 1.6em; } .fz.fz.is-frei.ba .fz-t span { font-size: 11px; padding: .4em .8em; } .fz.is-frei .fz-s.is-t b { font-size: 1.2em; } }
+/* menu tiles: the photo blurred, name and description centred on it */
+.nvp .nvp-g a { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; aspect-ratio: 1.86; padding: 14px 16px; border-radius: 14px; text-align: center; background: rgb(40 34 29); color: rgb(255 255 255); }
+.nvp .nvp-r .nvp-g a { aspect-ratio: 1.12; }
+.nvp .nvp-g a > img { position: absolute; inset: -14px; z-index: -2; width: calc(100% + 28px); height: calc(100% + 28px); max-width: none; aspect-ratio: auto; border-radius: 0; filter: blur(7px) saturate(1.1); transition: scale .5s cubic-bezier(.2,.7,.2,1); }
+.nvp .nvp-g a::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(18 13 10 / .5); transition: background .25s; }
+.nvp .nvp-g b { margin: 0; font-size: clamp(17px, 1.25vw, 21px); font-weight: 600; line-height: 1.2; color: rgb(255 255 255); } .nvp .nvp-g span { margin-top: 5px; font-size: 14.5px; color: rgb(255 255 255 / .88); text-wrap: balance; }
+.nvp .nvp-g:has(a:hover) a:not(:hover) img { opacity: 1; } .nvp .nvp-g a:is(:hover, :focus-visible) > img { scale: 1.07; } .nvp .nvp-g a:is(:hover, :focus-visible)::after { background: rgb(18 13 10 / .32); } .nvp .nvp-g a:focus-visible { outline: 3px solid #FF582D; outline-offset: 3px; }
+.nvp .nvp-g { gap: clamp(12px, 1.1vw, 18px); } @media (max-height: 640px) { .nvp .is-br a, .is-br.nvp .nvp-g a { aspect-ratio: 2.6; } }
