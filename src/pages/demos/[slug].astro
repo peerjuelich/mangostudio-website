@@ -10,9 +10,11 @@ import Weg from '../../components/Weg.astro';
 import Fragen from '../../components/Fragen.astro';
 import Cta from '../../components/Cta.astro';
 import { demoPages, demoPageBy, demoMeta } from '../../data/demo-pages.js';
+import { problem } from '../../data/demo-problem.js';
 import { industries } from '../../data/nav.js';
 export function getStaticPaths() { return demoPages.map((d) => ({ params: { slug: d.s }, props: { d } })); }
 const { d } = Astro.props;
+const q = problem[d.k];
 const url = `https://mangostudio.ai/demos/${d.s}`, i = demoPages.indexOf(d);
 const [name, category, , next] = demoMeta[d.k], first3 = next.map((k) => demoPageBy[k]), more = [...first3, ...Object.values(demoPageBy).filter((x) => x.k !== d.k && !first3.includes(x))];
 const fixed = d.pr[0][1].startsWith('Festpreis');
@@ -29,18 +31,28 @@ const schema = [
 ];
 ---
 <Base title={d.t} description={d.d} schema={schema}>
-  <section class="ph" aria-labelledby="h1">
+  <section class="ph dmh" aria-labelledby="h1">
     <div class="wx ph-g is-solo"><div>
       <p class="crumb"><a href="/demos">Demos</a> / {d.n}</p>
       <h1 id="h1">{d.h}</h1>
       <p class="ph-l">{d.l}</p>
+      <div class="ph-b"><a class="b b-ember b-lg" href="#demo">Demo ausprobieren</a><a class="tl-a" href="/kontakt">Gespräch buchen</a></div>
     </div></div>
-    {d.k === 'radar' ? <Radar title="Welche Häuser brauchen als Nächstes Arbeit?" text="" /> : <div class="wx px-solo"><Demo k={d.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={['/kontakt', 'Für meinen Betrieb besprechen']} /></div>}
   </section>
 
-  <section class="sx is-tight" aria-labelledby="h-an"><div class="wx lnd-a"><h2 class="h2" id="h-an">{d.q}</h2><div class="lnd-q"><p>{first}</p><p>{d.a.slice(first.length).trim()}</p></div></div></section>
+  <section class="sx is-tight dmp" aria-labelledby="h-pb"><div class="wx"><h2 class="h2" id="h-pb">{q.h}</h2>
+    <ul>{q.p.map(([ic, h, t]) => <li><i class="ikt" aria-hidden="true"><Ico n={ic} /></i><h3>{h}</h3><p>{t}</p></li>)}</ul></div></section>
+
+  <section class="sx is-tight dmt" aria-labelledby="h-vs"><div class="wx"><h2 class="h2" id="h-vs">Was viele schon versucht haben</h2>
+    <ul>{q.t.map(([h, t, u]) => <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" /></svg></i><h3>{h}</h3><p>{t}</p>{u && <a class="tl-a" href={`/wissen/${u}`} aria-label={`Artikel dazu lesen: ${h}`}>Artikel dazu lesen</a>}</li>)}</ul></div></section>
+
+  <section class="dml" id="demo" aria-labelledby="h-ls">
+    {d.k === 'radar' ? <Radar title="So sieht die Lösung aus" text="" /> : <div class="wx px-solo"><h2 class="h2" id="h-ls">So sieht die Lösung aus</h2><Demo k={d.k} tip="Alle Namen und Preise sind Beispiele. Bei Ihnen läuft es mit Ihren Daten." link={['/kontakt', 'Für meinen Betrieb besprechen']} /></div>}
+  </section>
 
   <section class="sx is-tight" aria-labelledby="h-st"><div class="wx"><h2 class="h2" id="h-st">So läuft es bei Ihnen</h2><ol class="dpg-s">{d.st.map(([h, p]) => <li><i class="ikt" aria-hidden="true"><Ico n={icon(h)} /></i><h3>{h}</h3><p>{p}</p></li>)}</ol></div></section>
+
+  <section class="sx is-tight" aria-labelledby="h-an"><div class="wx lnd-a"><h2 class="h2" id="h-an">{d.q}</h2><div class="lnd-q"><p>{first}</p><p>{d.a.slice(first.length).trim()}</p></div></div></section>
 
   {d.k === 'fracht' && <Weg only="logistik" />}
 

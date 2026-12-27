@@ -1,0 +1,6 @@
+// Glossary terms: one icon each (public/m/i) and the first sentence for the small card behind a glossary link.
+const mods = import.meta.glob('../../content/glossar/*.json', { eager: true });
+export const terms = Object.values(mods).map((m) => m.default).sort((a, b) => a.name.localeCompare(b.name, 'de'));
+export const satz = (d) => d.split(/(?<=[a-zäöüß)“]\.) (?=[A-ZÄÖÜ])/)[0];
+export const zeichen = { '301-weiterleitung': 'swap', aeo: 'frage', alleinauftrag: 'vertrag', bewertungsplattform: 'star', 'bing-places': 'pin', crawler: 'bot', 'e-e-a-t': 'siegel', geo: 'ki', 'google-ads': 'mega', 'google-unternehmensprofil': 'shop', immobilienbewertung: 'house', indexierung: 'regal', 'ki-modus': 'chat', 'ki-sichtbarkeit': 'eye', 'ki-sichtbarkeits-score': 'tacho', 'ki-slop': 'warn', 'ki-uebersicht': 'ueberblick', llm: 'wissen', 'llms-txt': 'doc', 'local-pack': 'umkreis', nap: 'kontakt', 'query-fan-out': 'zweige', 'ranking-seite': 'cup', 'robots-txt': 'dokschloss', 'search-console': 'trend', seo: 'search', 'share-of-voice': 'kreis', snippet: 'ausschnitt', 'strukturierte-daten': 'code', 'utm-parameter': 'link', 'zitierte-quelle': 'quote' };
+for (const t of terms) if (!zeichen[t.slug]) throw new Error('No glossary icon for ' + t.slug);

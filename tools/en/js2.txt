@@ -44,3 +44,24 @@ Eingetragen: 	Booked:
 Tische 7, 8 und 9	Tables 7, 8 and 9
 Heute wird um 	A slot opens up today at 
  Uhr ein Termin frei. Passt das bei Ihnen?	. Would that suit you?
+Kanal 	Channel 
+ und 	 and 
+Tonanlage für 	Sound system for 
+Extras	Extras
+Anfahrt	Travel
+Termin unter der Woche	Weekday date
+Starkstrom	High-voltage supply
+zwei normale Steckdosen	two standard sockets
+2 Steckdosen	2 sockets
+ Std.	 hrs
+Bühne 	Stage 
+ Meter, 	 metres, 
+Angebot offen	Quote sent
+Angenommen	Accepted
+Angenommen, der Termin ist eingetragen	Accepted, the date is booked
+Angebot annehmen	Accept quote
+Wird für Sie gebrannt, in zehn Tagen bei Ihnen	Fired for you, with you in ten days
+In drei Tagen bei Ihnen	With you in three days
+Liegt im Warenkorb	In your cart
+In den Warenkorb	Add to cart
+Musiker	Musicians

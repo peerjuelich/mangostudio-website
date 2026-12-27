@@ -3,7 +3,7 @@
 (function () {
   if (window.mangoReiter) return; window.mangoReiter = 1;
   var big = matchMedia('(min-width: 901px)'), en = document.documentElement.lang === 'en', id = 0;
-  [].forEach.call(document.querySelectorAll('[data-rt]'), function (l) {
+  [].forEach.call(document.querySelectorAll('ol[data-rt], ul[data-rt], div[data-rt]'), function (l) {
     var it = [].slice.call(l.children).filter(function (e) { return e.tagName !== 'SCRIPT'; }), k = +l.dataset.rt || 1, n = Math.ceil(it.length / k), at = 0; if (n < 2) return;
     var names = (l.dataset.rtN || '').split('|'), nav = document.createElement('div'), b = []; nav.className = 'rt-n' + (k > 1 && !l.dataset.rtN ? ' is-p' : ''); nav.setAttribute('role', 'tablist');
     for (var i = 0; i < n; i++) (function (i) { var e = document.createElement('button'), h = it[i].querySelector(l.dataset.rtH || 'h3, .rt-l'); e.type = 'button'; e.setAttribute('role', 'tab'); e.id = 'rt' + (++id); if (k > 1 && !l.dataset.rtN) e.setAttribute('aria-label', (en ? 'Page ' : 'Seite ') + (i + 1)); else e.textContent = names[i] || (h ? h.textContent.replace(/\s+/g, ' ').trim() : i + 1); e.addEventListener('click', function () { go(i); }); nav.appendChild(e); b.push(e); })(i);

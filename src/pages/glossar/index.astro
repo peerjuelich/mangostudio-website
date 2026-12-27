@@ -1,21 +1,18 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
-const mods = import.meta.glob('../../../content/glossar/*.json', { eager: true });
-const terms = Object.values(mods).map((m) => m.default).sort((a, b) => a.name.localeCompare(b.name, 'de'));
-const groups = [];
-for (const t of terms) { const l = t.name[0].toUpperCase(); const g = groups.find((x) => x.l === l) || (groups.push({ l, items: [] }), groups.at(-1)); g.items.push(t); }
+import { terms, zeichen } from '../../data/begriffe.js';
 const schema = [{ '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Glossar von Mango Studio', url: 'https://mangostudio.ai/glossar', hasDefinedTerm: terms.map((t) => ({ '@type': 'DefinedTerm', name: t.name, description: t.def, url: `https://mangostudio.ai/glossar/${t.slug}` })) }];
 ---
 <Base title="Glossar: Begriffe rund um KI, Software und Sichtbarkeit | Mango Studio" description="Von AEO bis Zitierte Quelle: was die Begriffe rund um KI, Google und Websites bedeuten, in einfachen Worten." schema={schema}>
-  <section class="ph is-c" aria-labelledby="h1">
+  <section class="ph is-c gl-k" aria-labelledby="h1">
     <div class="wx">
       <h1 id="h1">Begriffe, <em>einfach</em> erklärt.</h1>
       <p class="ph-l">Was die Begriffe rund um KI, Google und Websites bedeuten, in einfachen Worten.</p>
     </div>
   </section>
-  <section class="sx" aria-label="Alle Begriffe">
-    <div class="wx"><ul class="gl">{terms.map((t) => <li><a href={`/glossar/${t.slug}`}><h2>{t.name}</h2><p>{t.def}</p></a></li>)}</ul></div>
+  <section class="sx gl-x" aria-label="Alle Begriffe">
+    <div class="wx"><ul class="gl">{terms.map((t) => <li><a href={`/glossar/${t.slug}`}><img src={`/m/i/${zeichen[t.slug]}.svg`} alt="" width="48" height="48" /><h2>{t.name}</h2><p>{t.def}</p></a></li>)}</ul></div>
   </section>
   <Cta />
 </Base>

@@ -1,0 +1,26 @@
+---
+// The shop page inside the product photo demo: header, breadcrumb, gallery, variants, quantity, details and matching pieces. Behaviour: demo-more.js (shop).
+const sizes = [['18 cm', 48], ['25 cm', 68], ['32 cm', 89]], glaze = [['Meerblau', '#6F8794', '#C9BFAF', 3], ['Sand', '#CDB28C', '#EADFCB', 10], ['Moos', '#6E7A55', '#C7C6A4', 10]];
+const facts = [['Details', 'Von Hand gedreht, jede Vase ein Einzelstück. Öffnung 6 Zentimeter, passt für drei bis fünf Zweige.'], ['Material', 'Steinzeug, zweimal gebrannt. Wasserdicht, spülmaschinenfest und schwer genug für hohe Zweige.'], ['Versand', 'Versand 4,90 €, ab 75 € kostenlos. 30 Tage Rückgabe, bruchsicher verpackt.']];
+const more = [['Schale', '39 €', 'M8 34h84c0 26-18 40-42 40S8 60 8 34z', 'M8 34a42 9 0 0 0 84 0 42 9 0 0 0-84 0z'], ['Becher', '24 €', 'M24 22h48v44c0 8-8 12-24 12s-24-4-24-12zM72 34c16-3 18 24 0 24v-7c8 0 8-12 0-11z', 'M24 22a24 6 0 0 0 48 0 24 6 0 0 0-48 0z'], ['Teller', '32 €', 'M4 46h92c-6 14-22 20-46 20S10 60 4 46z', 'M4 46a46 12 0 0 0 92 0 46 12 0 0 0-92 0z']];
+---
+<div class="sh-f is-shop"><p class="win-b"><i></i><i></i><i></i><span>ihr-shop.de/vasen</span></p>
+  <div class="sp-h"><b data-firm>Ihr Shop</b><p><u>Neu</u><u class="is-on">Vasen</u><u>Geschirr</u><u>Geschenke</u></p><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.500 15.500L20.500 20.500" /></svg><i class="sp-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V6.500a3 3 0 0 1 6 0V8" /></svg><em data-o="wk">0</em></i></span></div>
+  <div class="sp-g">
+    <div class="sp-l" role="group" aria-label="Bilder">{['Ganzes Bild', 'Glasur aus der Nähe', 'Öffnung aus der Nähe', 'Zweites Bild'].map((x, i) => <button type="button" data-g={i} aria-label={x} aria-pressed={i === 0 ? 'true' : 'false'} class:list={[i === 0 && 'is-on']}><img alt="" /></button>)}</div>
+    <span class="sh-i" data-z="0"><img alt="" /><img alt="" /></span>
+    <div class="sh-p">
+      <p class="sp-b">Startseite <s>/</s> Vasen <s>/</s> Steinzeug</p>
+      <h4 data-h></h4>
+      <p class="sp-r"><svg viewBox="0 0 110 20" aria-hidden="true">{[0, 22, 44, 66, 88].map((x) => <path d="M10 1l2.700 5.800 6.300.8-4.600 4.400 1.200 6.300L10 15.200l-5.600 3.100 1.200-6.300L1 7.600l6.300-.8z" transform={`translate(${x} 0)`} />)}</svg><b>4,8</b> <span>46 Bewertungen</span></p>
+      <p class="sp-e"><b data-o="pr">68 €</b> <span>inkl. MwSt.</span></p>
+      <p class="sp-d" data-p></p>
+      <div class="sp-v"><p>Glasur <b data-o="gn">Meerblau</b></p><div role="group" aria-label="Glasur">{glaze.map(([n, a, b, d], i) => <button type="button" class:list={['is-g', i === 0 && 'is-on']} data-gl={n} data-dy={d} aria-label={n} aria-pressed={i === 0 ? 'true' : 'false'} style={`--a:${a};--b:${b}`}></button>)}</div></div>
+      <div class="sp-v"><p>Höhe</p><div role="group" aria-label="Höhe">{sizes.map(([n, p], i) => <button type="button" data-sz={p} aria-pressed={i === 1 ? 'true' : 'false'} class:list={[i === 1 && 'is-on']}>{n}</button>)}</div></div>
+      <div class="sp-a"><p class="sp-q"><button type="button" data-qt="-1" aria-label="Weniger">−</button><b data-o="qn">1</b><button type="button" data-qt="1" aria-label="Mehr">+</button></p><button type="button" class="sp-k" data-cart>In den Warenkorb</button></div>
+      <p class="sp-w"><i aria-hidden="true"></i><span data-o="lz">In drei Tagen bei Ihnen</span></p>
+      <div class="sp-t"><div role="tablist" aria-label="Produktangaben">{facts.map(([n], i) => <button type="button" role="tab" data-ft={i} aria-selected={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>{facts.map(([, t], i) => <p role="tabpanel" data-fp={i} hidden={i > 0}>{t}</p>)}</div>
+    </div>
+  </div>
+  <div class="sp-m"><b>Passt dazu</b>{more.map(([n, p, d, top], i) => <span><svg viewBox="0 0 100 86" aria-hidden="true"><defs><linearGradient id={`sp${i}`} x2="1" y2="1"><stop stop-color="#E9DFCF" /><stop offset=".45" stop-color="#B9AE9C" /><stop offset="1" stop-color="#5F7480" /></linearGradient></defs><ellipse cx="50" cy="79" rx="36" ry="5" fill="#000" opacity=".22" /><path d={d} fill={`url(#sp${i})`} /><path d={top} fill="#7E929C" /><path d={top} fill="#fff" fill-opacity=".18" transform="translate(5 -1) scale(.9 .95)" />{[[30, 50], [44, 56], [61, 52], [38, 62], [55, 63], [68, 45]].map(([x, y]) => <circle cx={x} cy={y} r="1.100" fill="#4A3D31" opacity=".55" />)}</svg><em>{n}<b>{p}</b></em></span>)}</div>
+</div>
