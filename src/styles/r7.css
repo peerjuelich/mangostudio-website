@@ -1,6 +1,6 @@
 /* Website Feedback 3 */
 /* (29) a photograph behind "Was wir für Sie bauen" */
-.sv-b.has-bb { position: relative; isolation: isolate; overflow: clip; } .sv-b.has-bb::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(250 246 240 / .86) 12%, rgb(250 246 240 / .62)); } .sv-b.has-bb .bld.is-ic { background: rgb(255 255 255 / .94); }
+.sv-b.has-bb { position: relative; isolation: isolate; overflow: clip; } .sv-b.has-bb::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(250 246 240 / .92) 16%, rgb(250 246 240 / .66)); } .sv-b.has-bb .bld.is-ic { background: rgb(255 255 255 / .94); }
 @media (prefers-color-scheme: dark) { .sv-b.has-bb::after { background: linear-gradient(rgb(16 13 11 / .8) 12%, rgb(16 13 11 / .6)); } .sv-b.has-bb .bld.is-ic { background: rgb(26 23 21 / .95); } }
 /* (27) a small curl on the magazine page and free space under the last line */
 .q-z6 .qz.qz { clip-path: polygon(evenodd, -20% -20%, 120% -20%, 120% 140%, -20% 140%, -20% -20%, 100% calc(100% - 2.1em), 100% 100%, calc(100% - 2.1em) 100%, 100% calc(100% - 2.1em), -20% -20%); } .q-z6 .qz-e.qz-e { width: 2.2em; height: 2.2em; border-radius: .6em 0 0 0; } .q-z6 .qz .qz-g.qz-g { padding-bottom: 3.6em; } .q-z6 .qz .qz-t.qz-t { padding-right: 0; }
