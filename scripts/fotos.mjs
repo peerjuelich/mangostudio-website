@@ -15,7 +15,7 @@ const one = async ([n, [id, x, y, w, h, W, H, flip]]) => {
 };
 await Promise.all(Array.from({ length: 8 }, async () => { let e, bad = 0; while (!stop && (e = q.shift())) try { await one(e); } catch (x) { if (++bad > 2 && !ok.length) stop = true; if (bad < 3) console.log('fotos:', e[0], String(x.message).slice(0, 60)); } }));
 // Our own large photographs get a small version for phones as well
-if (sharp) for (const n of ['h-waldsee.webp']) { const f = `${D}/m/${n}`; if (!fs.existsSync(f)) continue; const { width } = await sharp(f).metadata(); fs.writeFileSync(f.replace('.webp', '-h.webp'), await sharp(f).resize(Math.round(width / 2)).webp({ quality: 66 }).toBuffer()); ok.push([n, width, true]); }
+if (sharp) for (const n of ['h-waldsee.webp', ...['leer', 'warm', 'nord'].map((x) => `demo-altbau-${x}.webp`), ...['foto', 'wohnen', 'studio', 'tafel'].map((x) => `demo-vase-${x}.webp`)]) { const f = `${D}/m/${n}`; if (!fs.existsSync(f)) continue; const { width } = await sharp(f).metadata(); fs.writeFileSync(f.replace('.webp', '-h.webp'), await sharp(f).resize(Math.round(width / 2)).webp({ quality: 66 }).toBuffer()); ok.push([n, width, true]); }
 // Computers always load the full file, so that every photo has at least twice its shown width. Only where the picture is a small card (klein.json, measured) half the file is already enough.
 const klein = JSON.parse(fs.readFileSync('tools/bilder/klein.json', 'utf8'));
 const half = new Map(ok.filter((o) => o[2]).map(([n, W]) => [n, W])); let k = 0;
