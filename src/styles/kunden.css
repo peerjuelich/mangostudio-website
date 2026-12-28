@@ -117,7 +117,6 @@ figure:has(a[href*="linkedin.com"]) blockquote { padding-right: 56px; } figure.v
 .ub-v.ub-v { background: #EFEBE2; } .ub-v.ub-v li { border-color: #D3CCBE; } @media (prefers-color-scheme: dark) { .ub-v.ub-v { background: rgb(43 41 37); } .ub-v.ub-v li { border-color: rgb(255 255 255 / .16); } }
 /* the three cards of a client share one picture height */
 .zig { height: 268px; }
-@media (min-width: 901px) { .cl-h .cl-p[src*="ort-elbtalaue"] { width: 134%; max-width: none; object-position: 50% 84%; } }
 .fz.is-frei .fz-t .fz-s { margin-right: auto; } @media (min-width: 901px) { .zig + span.zig-x, .zig + span { padding-top: 33px !important; } }
 /* phone: the month whole, the open invoice below it */
 @media (max-width: 900px) {
