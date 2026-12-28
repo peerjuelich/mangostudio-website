@@ -24,7 +24,8 @@ for f in sorted(glob.glob('public/m/i/*.svg')):
     s = re.sub(r'<[a-z]+\b[^>]*>', lambda t: re.sub(r'\s(fill-opacity|stroke-opacity)="[^"]*"(?=.*\s\1=)', '', t[0], flags=re.S), s)  # never twice
     s = re.sub(r'(<[a-z]+\b[^>]*?) stroke="#fff" stroke-opacity="\.?\d+" stroke-width="\.\d+"', r'\1', s)  # light rim
     # painted reflections
-    for d in ['M13.500 14A11', 'M50 106l-7', 'M56 72v26', 'M20 62A64', 'M20 5l4.300', 'M38.500 88V57']: s = re.sub(r'<path d="' + re.escape(d) + r'[^>]*/>', '', s)
+    for d in ['M13.500 14A11', 'M50 106l-7', 'M56 72v26', 'M20 62A64', 'M20 5l4.300 11.700L20 21z', 'M16 12.500v8c0 3', 'M9 26.500a9', 'M38.500 88V57']: s = re.sub(r'<path d="' + re.escape(d) + r'[^>]*/>', '', s)
+    if f.endswith('/pin.svg'): s = re.sub(r'<ellipse[^>]*/>', '', s)
     s = re.sub(r'<defs>\s*</defs>', '', s)
     assert 'url(#' not in s or 'clipPath' in s or 'mask' in s, f
     open(f, 'w', encoding='utf8').write(s)
