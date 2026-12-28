@@ -31,7 +31,7 @@
   .ziel .big { font-size: clamp(40px, 4vw, 72px); } .ziel { padding: 36px 0; } .ziel-g { margin-top: 18px; }
 .spa.spa { margin-top: 20px; padding: 26px 32px; }
 }
-@media (min-width: 901px) { .kd3 .is-fz .win > .fz.fz { position: relative; inset: auto; } .kd3 .is-fz .knd-v { min-height: 0; } .rc.is-1 .kun.kun { height: 400px; aspect-ratio: auto; } .sx.is-tight .vqs { margin-top: 18px; } .hc.is-2 .hc-v { height: 215px; } .spa.spa { margin-top: 0; } }
+@media (min-width: 901px) { .kd3 .is-fz .win > .fz.fz { position: relative; inset: auto; } .kd3 .is-fz .knd-v { min-height: 0; } .rc.is-1 .kun.kun { height: 400px; aspect-ratio: auto; } .sx.is-tight .vqs { margin-top: 34px; } .hc.is-2 .hc-v { height: 215px; } .spa.spa { margin-top: 0; } }
 @media (min-width: 901px) { :root { --air: clamp(48px, 4.8vw, 84px); } .rc:is(.is-2, .is-3) .kun.kun, .rc:not(.is-1, .is-4) .kun.kun { max-height: 270px; } .ph .twn.twn { height: clamp(440px, calc(100svh - 250px), 740px); } }
 @media (min-width: 901px) { .twn.twn.twn:not(.px *) { height: clamp(440px, calc(100svh - 250px), 740px); } }
 .dx-f .dx-r i.is-op.is-op.is-op { border-color: var(--gr) !important; }
