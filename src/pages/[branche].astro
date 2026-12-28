@@ -15,7 +15,7 @@ import Szene from '../components/Szene.astro'; import { trade } from '../data/bi
 import { apps } from '../data/apps.js';
 import rev from '../../content/bewertungen.json';
 import all from '../../content/industries.json';
-import { landing } from '../data/landing.js';
+import { landing, tradeFor } from '../data/landing.js';
 import { byslug, own } from '../data/cases.js';
 
 export function getStaticPaths() { return all.map((d) => ({ params: { branche: d.slug }, props: { d } })); }
@@ -30,6 +30,7 @@ const cards = d.work.filter((w) => w.case).map((w) => {
 });
 // What one customer is worth in this trade: a starting value, the visitor sets the own one.
 const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakler: ['einer Provision', 12000], 'aerzte-und-praxen': ['eines neuen Patienten', 400], 'handwerk-und-werkstaetten': ['eines Auftrags', 2500], 'steuerberater-und-kanzleien': ['eines Mandats im Jahr', 2400], 'gastronomie-und-hotels': ['einer Reservierung', 100], 'fitness-und-pilatesstudios': ['einer Mitgliedschaft im Jahr', 1000], 'logistik-und-b2b-dienstleister': ['eines Auftrags', 600], 'versicherungs-und-finanzberater': ['eines neuen Kunden', 900], 'bands-kuenstler-und-events': ['eines Auftritts', 2500] }[d.slug];
+const y27 = Object.keys(tradeFor).find((s) => s.endsWith('-2027') && tradeFor[s] === d.slug);
 const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
 const url = `https://mangostudio.ai/${d.slug}`, scene = sceneOf[d.slug], way = { immobilienmakler: 'makler', 'handwerk-und-werkstaetten': 'handwerk', 'aerzte-und-praxen': 'praxis', 'gastronomie-und-hotels': 'gastro', 'steuerberater-und-kanzleien': 'kanzlei', 'logistik-und-b2b-dienstleister': 'logistik', 'online-shops-und-marken': 'shop', 'fitness-und-pilatesstudios': 'studio', 'versicherungs-und-finanzberater': 'versicherung', 'bands-kuenstler-und-events': 'band' }[d.slug];
 const beside = { immobilienmakler: 'live-altbau', 'steuerberater-und-kanzleien': 'live-kanzlei', 'versicherungs-und-finanzberater': 'svc-laufende-betreuung', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
@@ -89,7 +90,7 @@ const schema = [
         <div><h3>Wie viele Bewertungen brauchen Sie in Ihrer Stadt?</h3><p>So viele Google-Bewertungen hat das Maklerbüro, das ChatGPT dort zuerst nennt.</p><a class="tl-a" href="/wissen/makler-in-chatgpt">Den ganzen Vergleich lesen</a></div>
         <table><caption class="vh-x">Google-Bewertungen des zuerst genannten Maklerbüros je Stadt</caption><tbody>{reviewCounts.map(([c, n]) => <tr><th scope="row">{c}</th><td>{n}</td></tr>)}</tbody></table>
       </div>}
-      <p class="wn-c"><a class="b b-ink b-lg" href="/kostenloser-check">Werden Sie genannt? Prüfen</a></p>
+      <p class="wn-c"><a class="b b-ink b-lg" href="/kostenloser-check">Werden Sie genannt? Prüfen</a>{y27 && <a class="tl-a" href={`/wissen/${y27}`}>Was sich 2027 in Ihrer Branche ändert</a>}</p>
     </div>
   </section>
 

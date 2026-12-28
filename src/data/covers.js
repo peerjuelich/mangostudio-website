@@ -1,5 +1,16 @@
 // One topical photo per article. New photos are art-<slug>.webp; the rest reuse service and industry photos.
 const reuse = {
+  'aenderungen-2027-unternehmen': 'h-schreibtisch',
+  'immobilienmakler-2027': 'h-altstadtstrasse',
+  'arztpraxis-2027': 'h-stethoskop',
+  'handwerk-2027': 'h-dach',
+  'steuerkanzlei-2027': 'h-rechner',
+  'gastronomie-2027': 'bild-restaurant',
+  'fitnessstudio-2027': 'bild-reformer',
+  'onlineshop-2027': 'h-pakete',
+  'logistik-2027': 'h-lkw',
+  'versicherung-finanzberatung-2027': 'h-unterschrift',
+  'bands-events-2027': 'bild-band',
   'beste-geo-agentur-finden': 'live-kanzlei',
   'mehr-eigentuemeranfragen-makler': 'live-altbau',
   'was-kostet-ki-telefonassistent': 'hero-empfang',
