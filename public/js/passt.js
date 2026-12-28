@@ -27,5 +27,7 @@
   var last = 0, t, go = function () { var k = innerWidth + 'x' + innerHeight; if (k === last) return; last = k; run(); };
   go(); addEventListener('resize', function () { clearTimeout(t); t = setTimeout(go, 160); });
   addEventListener('load', function () { last = 0; go(); });
+  // A browser that translates the page makes the texts longer: measure again
+  if (window.MutationObserver) new MutationObserver(function () { [500, 1800, 4000].forEach(function (ms) { setTimeout(function () { last = 0; go(); }, ms); }); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'lang'] });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { last = 0; go(); });
 })();
