@@ -18,6 +18,8 @@ export const service = {
   'lead-radare': ['dorf', 'analyse', 'altstadtstrasse'], 'sichtbarkeit-google-ki': ['ladenabend', 'inhaber', 'offen'], websites: ['designer', 'google', 'atelier'], 'google-ads': ['platz', 'diagramm', 'laden'], 'ki-rezeption': ['rezeption', 'telefonat', 'fenster'],
   'ki-software': ['team', 'monitore', 'atelier'], crm: ['beratung', 'schreibtisch', 'inhaber'], 'backoffice-automatisierung': ['schreiben', 'fenster', 'sofa'], 'ki-beratung': ['buero', 'team', 'beratung'], 'ki-sicherheit': ['server', 'code', 'chip'],
 };
+// Services: the photograph behind "Was wir für Sie bauen" (Peer, round 7). Not shown anywhere else on that page.
+export const bauBild = { 'lead-radare': 'stadt', 'sichtbarkeit-google-ki': 'cafehaus', websites: 'monitore', 'google-ads': 'ladenabend', 'ki-rezeption': 'buero', 'ki-software': 'server', crm: 'notizbuch', 'backoffice-automatisierung': 'buecher' };
 // Clients: photographs behind the panels of the story, in order; the last one is the closing section. A phone gets a whole section (fon).
 export const client = {
   'fischer-geserich': ['fassade', 'berlin', 'villa', 'wohnung', 'stadt'], 'juan-valdez-nz': ['brot', 'huegel', 'landschaft', 'tafel', 'strasse'], 'michaelshof-sammatz': ['huegel', 'notizbuch', 'waldsee', 'offen', 'landschaft'], 'immobilien-klose': ['backstein', 'villa', 'rezeption', 'bielefeld', 'altstadtstrasse'],

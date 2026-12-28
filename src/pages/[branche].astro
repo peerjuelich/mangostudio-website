@@ -33,7 +33,7 @@ const cv = { 'online-shops-und-marken': ['einer Bestellung', 80], immobilienmakl
 const y27 = Object.keys(tradeFor).find((s) => s.endsWith('-2027') && tradeFor[s] === d.slug);
 const deeper = landing.filter((l) => l.p[1] === '/' + d.slug);
 const url = `https://mangostudio.ai/${d.slug}`, scene = sceneOf[d.slug], way = { immobilienmakler: 'makler', 'handwerk-und-werkstaetten': 'handwerk', 'aerzte-und-praxen': 'praxis', 'gastronomie-und-hotels': 'gastro', 'steuerberater-und-kanzleien': 'kanzlei', 'logistik-und-b2b-dienstleister': 'logistik', 'online-shops-und-marken': 'shop', 'fitness-und-pilatesstudios': 'studio', 'versicherungs-und-finanzberater': 'versicherung', 'bands-kuenstler-und-events': 'band' }[d.slug];
-const beside = { immobilienmakler: 'live-altbau', 'steuerberater-und-kanzleien': 'live-kanzlei', 'versicherungs-und-finanzberater': 'svc-laufende-betreuung', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
+const beside = { immobilienmakler: 'art-altbau', 'steuerberater-und-kanzleien': 'art-besprechung', 'versicherungs-und-finanzberater': 'svc-laufende-betreuung', 'bands-kuenstler-und-events': 'case-the-jetset-society', 'online-shops-und-marken': 'demo-vase-tafel' }[d.slug] || `br-${d.slug}`;
 const mine = demosFor('/' + d.slug), demo = mine.find((x) => x.k !== 'radar');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title.replace(' | Mango Studio', ''), description: d.description, url, provider: { '@id': 'https://mangostudio.ai/#organization' } },

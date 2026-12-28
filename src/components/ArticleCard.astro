@@ -3,7 +3,7 @@ import { cover } from '../data/covers.js';
 const { a, big = false } = Astro.props;
 ---
 <a class:list={['ac', big && 'is-big']} href={`/wissen/${a.slug}`}>
-  <img class="ac-img" src={cover(a.slug)} alt="" loading="lazy" decoding="async" width="1400" height="933" />
+  <img class="ac-img" src={cover(a.slug).replace('art-besprechung', 'live-kanzlei')} alt="" loading="lazy" decoding="async" width="1400" height="933" />
   <p class="ac-k">{a.category}</p>
   <h3>{a.name}</h3>
   <p class="ac-d">{a.description}</p>

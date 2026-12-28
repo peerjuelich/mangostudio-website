@@ -126,7 +126,7 @@ export const szenen = {
   'ChatGPT nannte für die Elbvororte meist andere Namen': ['gpt', 'Welcher Makler kennt Blankenese?', ['', '', ''], 'Maak Immobilien fehlte meist'],
   'Über seine Erfahrung in den Stadtteilen stand kaum etwas im Netz': ['serp', 'andreas maak elbvororte', [['', '', 0], ['Mehr wurde nicht gefunden', '', 2]]],
   'Zu Verkauf und Bewertung gab es keine eigene Seite': ['dir', 'Seiten auf der Website', [['shop', 'Verkaufen', 'fehlt'], ['star', 'Bewertung', 'fehlt'], ['quote', 'Fragen', 'fehlt']]],
-  'Jeder Eintrag im Netz beschrieb das Büro anders': ['dir', 'Ein Büro, drei Beschreibungen', [['google', 'Immobilienmakler', 'Google'], ['paper', 'Hausverwaltung', 'Branchenbuch'], ['person', 'Berater', 'LinkedIn']], 1],
+  'Jeder Eintrag im Netz beschrieb das Büro anders': ['dir', 'Ein Büro, drei Beschreibungen', [['google', 'Immobilienmakler', 'Google'], ['paper', 'Hausverwaltung', 'Branchenbuch'], ['linkedin', 'Berater', 'LinkedIn']], 1],
   // Cargobolt
   'Die Anzeigen brachten viele private Einzelanfragen': ['mail', 'Anfragen aus den Anzeigen', [['box', 'Ein Sofa abholen', 'privat', '', 1], ['box', 'Paket an meine Tante', 'privat', '', 1], ['box', 'Umzug, zwei Kartons', 'privat', '', 1]]],
   'Bei Expressfracht zählen Minuten, und jede Anfrage brauchte schnell eine Antwort': ['zeit', 'Eilige Sendung', [['Anfrage', '14:02'], ['Abholung', 'bis 15:00'], ['Zustellung', 'heute Nacht']], 'Antwort nötig: sofort'],

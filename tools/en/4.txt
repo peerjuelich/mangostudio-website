@@ -2114,7 +2114,7 @@ Wird gesendet	Sending
 Ist bei Peer angekommen	Peer has received it
 Danke, Peer meldet sich bei Ihnen	Thank you, Peer will be in touch
 . Die Bestätigung kommt innerhalb von 24 Stunden per WhatsApp oder E-Mail.	. You will get the confirmation within 24 hours by WhatsApp or email.
-ihre-firma.de	your-company.com
+ihre-firma.de	your-site.com
 Ein Shop für den Notfall	A shop in an emergency
 Der Laden Pavone brauchte sofort Ersatz. Peer hat ihn auf Shopify aufgesetzt.	The Pavone store needed a replacement at once. Peer set it up on Shopify.
 Danke. Ihr Ergebnis kommt innerhalb von 24 Stunden per WhatsApp oder E-Mail.	Thank you. Your result arrives within 24 hours by WhatsApp or email.
@@ -3941,7 +3941,7 @@ Seite 4	Page 4
 In Ihrer Kartei	In your contacts
 Käufer, die suchen	Buyers looking
 Eigentümer, die verkaufen	Owners selling
-ihr-buero.de	your-agency.com
+ihr-buero.de	your-site.com
 Diese Seite ist noch leer	This page is still empty
 Frau Demir, 3. Versuch	Ms Demir, 3rd try
 Herr Wolter, 5. Versuch	Mr Wolter, 5th try
@@ -5247,3 +5247,13 @@ Website und Bewertungen	Website and reviews
 Karte und Presse	Map and press
 Website und Bewertungen|Karte und Presse	Website and reviews|Map and press
 Fischer & Geserich|Juan Valdez|Michaelshof Sammatz	Fischer & Geserich|Juan Valdez|Michaelshof Sammatz
+ihr-maklerbuero.de	your-site.com
+ihre-praxis.de	your-site.com
+ihr-betrieb.de	your-site.com
+ihre-kanzlei.de	your-site.com
+ihr-haus.de	your-site.com
+ihr-studio.de	your-studio.com
+ihre-spedition.de	your-site.com
+ihre-band.de	your-band.com
+ihr-hotel.de	your-hotel.com
+Teich mit Holzboot im Garten vom Michaelshof Sammatz	Pond with a wooden boat in the garden of Michaelshof Sammatz

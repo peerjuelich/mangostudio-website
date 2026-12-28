@@ -12,7 +12,7 @@ import Tisch from '../../components/Tischlerei.astro';
 import { stories } from '../../data/stories.js';
 import Cta from '../../components/Cta.astro';
 import { review } from '../../data/reviews.js';
-import Szene from '../../components/Szene.astro'; import { service } from '../../data/bilder.js';
+import Szene from '../../components/Szene.astro'; import { service, bauBild } from '../../data/bilder.js';
 import Ico from '../../components/Ico.astro';
 import { icon } from '../../data/ikone.js';
 import Build from '../../components/Build.astro';
@@ -154,7 +154,7 @@ const schema = [
       <Buch /><p class="sv-u"><a class="b b-line" href="/ergebnisse/sammatz-buch-uebersetzer">Die ganze Geschichte</a></p>
     </div></div></section>}
 
-    <section class="sx sv-b" aria-labelledby="h-bu">
+    <section class:list={['sx sv-b', bauBild[s.slug] && 'has-bb']} aria-labelledby="h-bu">{bauBild[s.slug] && <img class="sec-p" src={`/m/h-${bauBild[s.slug]}.webp`} alt="" width="2880" height="1728" loading="lazy" />}
       <div class="wx">
         <h2 class="h2" id="h-bu">{{ 'ki-beratung': 'Was Sie bekommen', 'ki-sicherheit': 'Was wir für Sie machen' }[s.slug] || 'Was wir für Sie bauen'}</h2>
         <Build items={s.build} photo={beside} flow={['lead-radare', 'crm', 'ki-beratung', 'sichtbarkeit-google-ki', 'ki-sicherheit'].includes(s.slug)} />

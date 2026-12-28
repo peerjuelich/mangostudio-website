@@ -9,8 +9,8 @@
     var put = function () { if (w) x = ((x % w) + w) % w; u.style.transform = 'translate3d(' + -x + 'px,0,0)'; };
     size(); addEventListener('resize', size); addEventListener('load', size);
     var step = function (t) {
-      var d = Math.min(50, t - last) / 1000; last = t;
-      if (seen && !drag) { if (Math.abs(v) > 4) { x += v * d; v *= Math.pow(.04, d); put(); } else if (!still && !over && !focus) { x += 38 * dir * d; put(); } }
+      var d = last ? Math.min(1500, t - last) / 1000 : 0; last = t; // the time that has passed, so the speed is the same in a slow or busy window
+      if (seen && !drag) { if (Math.abs(v) > 4) { x += v * d; v *= Math.pow(.04, d); put(); } else if (!still && !over && !focus) { x += 26 * dir * d; put(); } }
       requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
