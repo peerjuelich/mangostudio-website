@@ -663,7 +663,7 @@ Danke, Frau Petersen. Die nächste Tour ist schon eingeplant.	Thank you, Ms Pete
 Ein Hersteller sucht eine feste Spedition	A manufacturer wants a regular carrier
 20:15 Uhr	8:15 pm
 Jemand sucht	Someone is looking for
-eine Vase zum Verschenken	a vase to give away
+eine Vase zum Verschenken	a vase as a gift
 ChatGPT hat Ihren Shop genannt. Größe, Material und Lieferzeit stehen auf der Seite, und bis zur Kasse sind es zwei Klicks.	ChatGPT named your shop. Size, material and delivery time are on the page, and checkout is two clicks away.
 Vasen	Vases
 Geschirr	Tableware

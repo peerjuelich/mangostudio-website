@@ -30,3 +30,5 @@ html[lang="en"] .ins-a { display: none; }
 @media (min-width: 901px) { .q-z6 .qz.qz figure img { height: 8.4em; } .q-z6 .qz.qz h4 { font-size: 2.35em; } .q-z6 .qz.qz ol li { padding-top: .5em; padding-bottom: .5em; } .q-z6 .qz.qz ol { margin-top: .6em; } .q-z6 .qz .qz-g.qz-g { padding-top: .9em; } }
 @media (max-width: 900px) { .q-mag.q-z6 .qz.qz { min-height: 0; height: auto; } }
 html[lang="en"] .q-z6 .qz.qz h4.h4, html[lang="en"] .q-z6 .qz.qz h4 { font-size: 1.95em; } html[lang="en"] .q-z6 .qz.qz h4 { text-wrap: wrap; } @media (max-width: 900px) { html[lang="en"] .q-z6 .qz.qz figure img { height: 5.6em; } }
+/* the vase stands on the right, the headline on the free wall */
+.win .web > img[src*="demo-vase-wohnen"] { transform: scale(1.4); transform-origin: 0 70%; clip-path: inset(20% 28.57% 8.57% 0); }
