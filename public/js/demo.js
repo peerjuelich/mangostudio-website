@@ -103,7 +103,7 @@
   all('[data-dm]').forEach(function (r) { var k = r.dataset.dm; start[k] = make[k] ? make[k](r) : window.MD[k](r, { all: all, one: one, nf: nf, tag: tag, el: el, press: press, clock: clock, O: O, still: still, firm: firm }); if (!r.closest('[data-px]')) seen(r, start[k]); });
   var px = one('[data-px]');
   if (px) {
-    var tb = all('[role=tab]', px), pn = all('[role=tabpanel]', px), live = false;
+    var tb = all('.px-n [role=tab]', px), pn = tb.map(function (b) { return document.getElementById(b.getAttribute('aria-controls')); }), live = false;
     var trd = function () { return keep('trade'); };
     var pick = function (n, by) { pn.forEach(function (e, i) { if (!e.hidden && i !== n) all('[data-dm]', e).forEach(function (d) { d.dispatchEvent(new Event('dm-leave')); }); }); tb.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; pn[i].hidden = i !== n; }); if (by) { keep('trade', tb[n].dataset.trade); all('[data-for]').forEach(function (e) { if (document.documentElement.lang !== 'en') e.textContent = 'Für ' + trd().replace(/^ein(en|e)?/, 'Ihr$1') + '. '; }); if (tb[n].scrollIntoView && matchMedia('(max-width: 900px)').matches) tb[n].parentNode.scrollTo({ left: tb[n].offsetLeft - 20, behavior: 'smooth' }); } if (live) (start[tb[n].dataset.k] || Boolean)(); };
     tb.forEach(function (b, i) { b.addEventListener('click', function () { live = true; pick(i, true); }); b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { var n = (i + d + tb.length) % tb.length; live = true; pick(n, true); tb[n].focus(); } }); if (b.dataset.trade === trd()) pick(i); });

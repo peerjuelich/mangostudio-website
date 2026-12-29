@@ -35,3 +35,13 @@
   .is-js .dt-a { visibility: hidden; opacity: 0; transition: opacity .35s; } .is-js .is-on .dt-a { visibility: visible; opacity: 1; }
 }
 @media (max-width: 900px) { .is-js .dt-a { display: none; } .is-js .is-on .dt-a { display: block; } .dt-a { padding: 18px 0 26px; font-size: 17px; } .dt-k { scroll-margin-top: 76px; } }
+/* Nothing is cut off: phones are always shown whole, public/js/ganz.js does the same for the panels of the demos */
+@media (min-width: 901px) { .dm-s .sh-v { container-type: size; } .dm-s .fon.is-st.is-st { font-size: min(20px, calc((100cqh - 48px) / 39.4)); } }
+.fnz-s .fz.dx :is(.v-s, .v-a, .fz-x) { font-size: 1em; }
+.zig .fon.is-ig.is-ig, .zig .fon.is-ig + .fon.is-ig { margin-top: 0; align-self: center; font-size: 5.8px; } .zig { box-sizing: border-box; padding-top: 14px; }
+.dm .qk-g > .is-b span { hyphens: none; overflow-wrap: normal; white-space: nowrap; letter-spacing: -.02em; }
+@media (min-width: 1101px) { .kd2 .knd.is-a, .kd3 .knd.is-a { height: auto; min-height: clamp(520px, 37vw, 600px); } .kd3 .knd-t { padding-block: 24px; } .kd3 .knd-t blockquote { margin-top: 16px; padding-top: 16px; }
+  .knd.is-a .knd-v:has(.is-kn) { container-type: size; } .knd.is-a .knd-v:has(.is-kn) .win.win { width: min(100%, calc((100cqh - 90px) * 1.5)); margin: 0 auto; } .knd.is-a .fon.is-kn.is-kn { right: 34px; bottom: 22px; font-size: calc(64cqh / 34.4); } }
+.dm .sh-p .sp-d.sp-d { min-height: 0; }
+.dm .sh-p .sp-d + .sp-v { margin-top: 16px; }
+@media (max-width: 900px) { .wg-c.c0.c0 .wg-v { height: auto; } .wg-c.c0.c0 .fon.is-web.is-web { position: relative; inset: auto; left: auto; top: auto; margin: 34px auto; } }
