@@ -1,10 +1,10 @@
 {
  "slug": "zitierte-quelle",
- "title": "Zitierte Quelle: einfach erklärt | Mango Studio",
- "description": "Zitierte Quelle: eine Webseite, die ChatGPT oder Google als Beleg unter der KI-Antwort verlinkt. Sie zeigt, wo die KI nachliest und wo Ihr Name noch fehlt.",
+ "title": "Zitierte Quelle: Woher ChatGPT seine Antworten hat",
+ "description": "Unter jeder KI-Antwort stehen die Seiten, auf die sie sich stützt. Welche Quellen ChatGPT und Google nutzen und wie Ihre Seite zitiert wird.",
  "name": "Zitierte Quelle",
  "def": "Eine zitierte Quelle ist eine Webseite, die ein KI-Assistent als Beleg unter seiner Antwort verlinkt.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/bei-chatgpt-gefunden-werden",
   "Wie wird mein Unternehmen bei ChatGPT gefunden?"
@@ -33,7 +33,25 @@
   [
    "/glossar/bewertungsplattform",
    "Bewertungsplattform"
+  ],
+  [
+   "/glossar/e-e-a-t",
+   "E-E-A-T"
   ]
  ],
- "body": "<p>Wenn ChatGPT oder die KI von Google antwortet, stehen unter der Antwort die Seiten, auf die sie sich stützt. Mit eingeschalteter Websuche schickt ChatGPT eine Suchanfrage ins Web, liest einige der gefundenen Seiten, fasst sie zusammen und schreibt daraus eine Antwort.</p><p>Die zitierten Quellen zeigen Ihnen also, woher die KI ihre Informationen hat. Kommen Sie in einer Antwort nicht vor, sehen Sie an den Quellen, wo Ihre Wettbewerber erwähnt werden und Sie nicht.</p><p>Die größte Gruppe waren bei beiden Systemen die eigenen Leistungsseiten der Firmen, mit 61 % bei ChatGPT und 51 % bei Google. Verzeichnisse kamen bei ChatGPT auf 16 %, bei Google auf 3 %.</p><p>Google zitierte dafür häufiger Bestenlisten mit 13 % und Artikel mit 11 %. YouTube spielte nur bei Google eine Rolle, mit 7 %. Eine Seite, die klar sagt, was Sie anbieten, für wen und wo, ist damit der wichtigste Baustein, den Sie selbst in der Hand haben.</p><h2>Ein Beispiel</h2><p>Ein Fliesenleger in Leipzig fragt ChatGPT nach einem Fliesenleger in seiner Stadt und liest die Quellen unter der Antwort. Er sieht, auf welchen Verzeichnissen und Seiten seine Wettbewerber erwähnt werden und wo er selbst fehlt.</p><p>Daraus ergibt sich seine Liste: eine eigene Seite für jede Leistung mit einem klaren ersten Absatz und vollständige Einträge an den Stellen, an denen die KI nachliest.</p>"
+ "body": "<p>Wenn ChatGPT oder die KI von Google antwortet, stehen unter der Antwort die Seiten, auf die sie sich stützt. Mit eingeschalteter Websuche schickt ChatGPT eine Suchanfrage ins Web, liest einige der gefundenen Seiten, fasst sie zusammen und schreibt daraus eine Antwort.</p><p>Die zitierten Quellen zeigen Ihnen also, woher die KI ihre Informationen hat. Kommen Sie in einer Antwort nicht vor, sehen Sie an den Quellen, wo Ihre Wettbewerber erwähnt werden und Sie nicht.</p><p>In unserer Auswertung waren die größte Gruppe bei beiden Systemen die eigenen Leistungsseiten der Firmen, mit 61 % bei ChatGPT und 51 % bei Google. Verzeichnisse kamen bei ChatGPT auf 16 %, bei Google auf 3 %.</p><p>Google zitierte dafür häufiger Bestenlisten mit 13 % und Artikel mit 11 %. YouTube spielte nur bei Google eine Rolle, mit 7 %. Eine Seite, die klar sagt, was Sie anbieten, für wen und wo, ist damit der wichtigste Baustein, den Sie selbst in der Hand haben.</p><h2>Ein Beispiel</h2><p>Ein Fliesenleger in Leipzig fragt ChatGPT nach einem Fliesenleger in seiner Stadt und liest die Quellen unter der Antwort. Er sieht, auf welchen Verzeichnissen und Seiten seine Wettbewerber erwähnt werden und wo er selbst fehlt.</p><p>Daraus ergibt sich seine Liste: eine eigene Seite für jede Leistung mit einem klaren ersten Absatz und vollständige Einträge an den Stellen, an denen die KI nachliest.</p>",
+ "faq": [
+  [
+   "Wie wird meine Seite als Quelle zitiert?",
+   "Beantworten Sie eine konkrete Frage besser als die Seiten, die heute darunter stehen: mit eigenen Zahlen, einem Preis, einer Tabelle oder einem Fall aus der Praxis. Nennen Sie Datum und Autor."
+  ],
+  [
+   "Wo sehe ich die Quellen in ChatGPT?",
+   "Sie stehen als kleine Links im Text und gesammelt unter der Antwort. Fehlen sie, hat ChatGPT ohne Websuche geantwortet."
+  ],
+  [
+   "Ist eine Zitierung dasselbe wie eine Empfehlung?",
+   "Nein. ChatGPT kann Ihren Ratgeber zitieren und trotzdem andere Anbieter nennen. Für eine Empfehlung braucht es zusätzlich klare Angaben zu Leistung und Ort sowie Bestätigung von außen."
+  ]
+ ]
 }

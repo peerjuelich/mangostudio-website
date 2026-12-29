@@ -10,6 +10,7 @@ answer_word: Radar
 reading_time: 4
 offer_page: /leistungen/lead-radare
 written_on: 16.12.2026
+updated_on: 29.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
@@ -38,3 +39,7 @@ Q: Für welche Branchen passt das?
 A: Für jedes Geschäft, das an Unternehmen verkauft und weiß, welches Ereignis Bedarf auslöst.
 Q: Wie bekomme ich die Liste?
 A: Auf einer geschützten Seite mit Filtern und Export nach Excel, oder direkt in Ihrem CRM.
+Q: Was ist der Unterschied zwischen Lead-Radar und gekauften Adressen?
+A: Eine Adressliste sagt Ihnen, wer existiert. Ein Radar sagt Ihnen, bei wem gerade etwas passiert, das Bedarf auslöst. Deshalb wissen Sie beim ersten Kontakt, worüber Sie sprechen.
+Q: Was kostet ein Lead-Radar?
+A: Der Preis hängt von der Zahl der Signale und der Region ab. Sie bekommen vor dem Start einen Festpreis.

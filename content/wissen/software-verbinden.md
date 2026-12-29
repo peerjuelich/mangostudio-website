@@ -10,6 +10,7 @@ answer_word: verbinden
 reading_time: 4
 offer_page: /leistungen/backoffice-automatisierung
 written_on: 16.12.2026
+updated_on: 29.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
@@ -38,3 +39,7 @@ Q: Was ist, wenn ein Programm keine Schnittstelle hat?
 A: Dann gibt es oft einen Umweg, zum Beispiel über Exporte oder E-Mails. Das klären wir, bevor wir bauen.
 Q: Wie lange dauert eine Verbindung?
 A: Eine einzelne Verbindung ist oft in wenigen Wochen fertig.
+Q: Welche Programme lassen sich verbinden?
+A: Fast alle, die im Browser laufen: CRM, Kalender, Shop, Buchhaltung, Newsletter und Formulare. Auch ältere Programme gehen oft über einen Export, der automatisch abgeholt wird.
+Q: Was kostet es, zwei Programme zu verbinden?
+A: Das hängt davon ab, ob beide eine Schnittstelle haben und wie viele Sonderfälle es gibt. Sie bekommen vor dem Start einen Festpreis.

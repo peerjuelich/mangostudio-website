@@ -1,10 +1,10 @@
 {
  "slug": "crawler",
- "title": "Crawler: OAI-SearchBot und Googlebot erklärt | Mango Studio",
- "description": "Crawler wie Googlebot und OAI-SearchBot lesen Ihre Website für Google und ChatGPT. Wer sie aussperrt, fehlt in den Antworten. So prüfen Sie Ihre robots.txt.",
+ "title": "Crawler: Welche KI-Bots Ihre Website lesen dürfen",
+ "description": "Crawler wie Googlebot, OAI-SearchBot und GPTBot lesen Ihre Website für Google und ChatGPT. Welche Sie zulassen sollten und wie Sie Sperren finden.",
  "name": "Crawler (OAI-SearchBot, Googlebot)",
  "def": "Crawler sind Programme wie Googlebot und OAI-SearchBot, die Websites für Suchmaschinen und KI-Assistenten lesen und die eine Website hereinlassen muss.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/bei-chatgpt-gefunden-werden",
   "Wie wird mein Unternehmen bei ChatGPT gefunden?"
@@ -33,7 +33,29 @@
   [
    "/glossar/ki-sichtbarkeit",
    "KI-Sichtbarkeit"
+  ],
+  [
+   "/glossar/301-weiterleitung",
+   "301-Weiterleitung"
+  ],
+  [
+   "/glossar/indexierung",
+   "Indexierung"
   ]
  ],
- "body": "<p>Ein Crawler ist ein Programm, das Websites aufruft und liest. So erfahren Suchmaschinen und KI-Assistenten, was auf Ihren Seiten steht. Googlebot und Bingbot lesen für die Suchmaschinen.</p><p>OpenAI nutzt mehrere Crawler mit unterschiedlichen Aufgaben: OAI-SearchBot liest Seiten für die Suche in ChatGPT, ChatGPT-User ruft Seiten auf, wenn ein Nutzer ChatGPT direkt auf eine Seite schickt, und GPTBot sammelt Inhalte für das Training der Modelle.</p><p>Welche Crawler Ihre Website lesen dürfen, steht in einer Datei namens robots.txt. Laut OpenAI erscheinen Seiten, die OAI-SearchBot ausschließen, nicht in den Suchantworten von ChatGPT.</p><p>Oft ist eine Sperre ein Versehen: eine alte Einstellung, ein Plugin oder eine Firewall beim Hosting-Anbieter. Prüfen können Sie das in wenigen Minuten. Rufen Sie Ihre-Domain.de/robots.txt im Browser auf. Steht bei OAI-SearchBot „Disallow: /“, ist der Zugang gesperrt.</p><h2>Ein Beispiel</h2><p>Lässt ein Elektrobetrieb in Berlin seine Website neu bauen, kann nach dem Start die Sperre aus der Testumgebung aktiv bleiben. Dann bittet die neue Website Google ausdrücklich, sie nicht aufzunehmen.</p><p>Deshalb gehört eine Prüfung auf die Liste für den Starttag: Dürfen Googlebot, Bingbot und OAI-SearchBot die neue Website lesen? Mit gespeicherten KI-Antworten von vorher sieht der Betrieb danach, ob sich etwas verändert hat.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+ "body": "<p>Ein Crawler ist ein Programm, das Websites aufruft und liest. So erfahren Suchmaschinen und KI-Assistenten, was auf Ihren Seiten steht. Googlebot und Bingbot lesen für die Suchmaschinen.</p><p>OpenAI nutzt mehrere Crawler mit unterschiedlichen Aufgaben: OAI-SearchBot liest Seiten für die Suche in ChatGPT, ChatGPT-User ruft Seiten auf, wenn ein Nutzer ChatGPT direkt auf eine Seite schickt, und GPTBot sammelt Inhalte für das Training der Modelle.</p><p>Welche Crawler Ihre Website lesen dürfen, steht in einer Datei namens robots.txt. Laut OpenAI erscheinen Seiten, die OAI-SearchBot ausschließen, nicht in den Suchantworten von ChatGPT.</p><p>Oft ist eine Sperre ein Versehen: eine alte Einstellung, ein Plugin oder eine Firewall beim Hosting-Anbieter. Prüfen können Sie das in wenigen Minuten. Rufen Sie Ihre-Domain.de/robots.txt im Browser auf. Steht bei OAI-SearchBot „Disallow: /“, ist der Zugang gesperrt.</p><h2>Ein Beispiel</h2><p>Lässt ein Elektrobetrieb in Berlin seine Website neu bauen, kann nach dem Start die Sperre aus der Testumgebung aktiv bleiben. Dann bittet die neue Website Google ausdrücklich, sie nicht aufzunehmen.</p><p>Deshalb gehört eine Prüfung auf die Liste für den Starttag: Dürfen Googlebot, Bingbot und OAI-SearchBot die neue Website lesen? Mit gespeicherten KI-Antworten von vorher sieht der Betrieb danach, ob sich etwas verändert hat.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>",
+ "faq": [
+  [
+   "Welche KI-Crawler gibt es?",
+   "<ul><li><strong>OAI-SearchBot:</strong> Suche in ChatGPT</li><li><strong>GPTBot:</strong> Training der Modelle von OpenAI</li><li><strong>Googlebot:</strong> Google-Suche samt KI-Übersicht und KI-Modus</li><li><strong>Google-Extended:</strong> Training von Gemini, ohne Einfluss auf die Suche</li><li><strong>Bingbot:</strong> Bing und Copilot</li><li><strong>ClaudeBot:</strong> Training der Modelle von Anthropic</li></ul>"
+  ],
+  [
+   "Sollte ich KI-Crawler sperren?",
+   "Wenn Sie über ChatGPT gefunden werden möchten, muss OAI-SearchBot auf Ihre Website dürfen. GPTBot können Sie getrennt davon sperren, falls Ihre Texte nicht ins Training einfließen sollen."
+  ],
+  [
+   "Wie sehe ich, ob ein Crawler meine Website besucht?",
+   "Das steht in den Logdateien Ihres Servers, oft auch in der Statistik des Hosting-Anbieters. Für Googlebot zeigt es die Search Console unter Einstellungen in den Crawling-Statistiken."
+  ]
+ ]
 }

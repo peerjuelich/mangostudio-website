@@ -1,10 +1,10 @@
 {
  "slug": "llms-txt",
- "title": "llms.txt: einfach erklärt | Mango Studio",
- "description": "llms.txt: eine Textdatei auf Ihrer Website, die für KI-Systeme zusammenfasst, wer Sie sind, was Sie anbieten und wo. So beschreibt die KI Sie eher richtig.",
+ "title": "llms.txt: Aufbau, Beispiel und ob Sie sie brauchen",
+ "description": "Eine llms.txt fasst Ihre Website für KI-Systeme zusammen. Aufbau mit Beispiel, was Google dazu sagt und wann sich die Datei lohnt.",
  "name": "llms.txt",
  "def": "llms.txt ist eine einfache Textdatei auf einer Website, die die Website für KI-Systeme zusammenfasst.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/bei-chatgpt-gefunden-werden",
   "Wie wird mein Unternehmen bei ChatGPT gefunden?"
@@ -35,5 +35,19 @@
    "KI-Sichtbarkeit"
   ]
  ],
- "body": "<p>Eine llms.txt ist so etwas wie ein kurzer Steckbrief Ihrer Website für KI-Systeme. Sie liegt als einfache Textdatei auf Ihrer Website, so wie die robots.txt. Die beiden Dateien haben aber unterschiedliche Aufgaben. Die robots.txt legt fest, welche Programme Ihre Seiten lesen dürfen. Die llms.txt fasst zusammen, was auf diesen Seiten steht: wer Sie sind, was Sie anbieten und wo.</p><p>Wenn ChatGPT Ihre Seiten lesen darf, entscheidet der Inhalt. Die KI liest also vor allem, was eine Firma selbst über sich schreibt.</p><p>Dieselbe Idee wie die llms.txt verfolgt eine Faktenseite. Sie fasst Name, Leistungen, Standort, Gründer, Sprachen, Preise und Kontakt auf einer Seite zusammen und hilft der KI, Ihr Unternehmen richtig zu beschreiben. Wichtig ist, dass die Angaben überall gleich sind. Widersprechen sie sich, weiß die KI nicht, welche Angabe stimmt.</p><h2>Ein Beispiel</h2><p>Eine Hausverwaltung in Nürnberg beginnt ihre llms.txt mit einem klaren Satz: Wir sind eine Hausverwaltung in Nürnberg und betreuen Wohnanlagen in der Stadt und im Umland. Darunter stehen dieselben Angaben wie auf ihrer Faktenseite. Name, Adresse und Telefonnummer lauten genauso wie im Google-Unternehmensprofil und bei Bing Places. So findet die KI überall dasselbe Bild.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+ "body": "<p>Eine llms.txt ist so etwas wie ein kurzer Steckbrief Ihrer Website für KI-Systeme. Sie liegt als einfache Textdatei auf Ihrer Website, so wie die robots.txt. Die beiden Dateien haben aber unterschiedliche Aufgaben. Die robots.txt legt fest, welche Programme Ihre Seiten lesen dürfen. Die llms.txt fasst zusammen, was auf diesen Seiten steht: wer Sie sind, was Sie anbieten und wo.</p><p>Wenn ChatGPT Ihre Seiten lesen darf, entscheidet der Inhalt. Die KI liest also vor allem, was eine Firma selbst über sich schreibt.</p><p>Dieselbe Idee wie die llms.txt verfolgt eine Faktenseite. Sie fasst Name, Leistungen, Standort, Gründer, Sprachen, Preise und Kontakt auf einer Seite zusammen und hilft der KI, Ihr Unternehmen richtig zu beschreiben. Wichtig ist, dass die Angaben überall gleich sind. Widersprechen sie sich, weiß die KI nicht, welche Angabe stimmt.</p><h2>Ein Beispiel</h2><p>Eine Hausverwaltung in Nürnberg beginnt ihre llms.txt mit einem klaren Satz: Wir sind eine Hausverwaltung in Nürnberg und betreuen Wohnanlagen in der Stadt und im Umland. Darunter stehen dieselben Angaben wie auf ihrer Faktenseite. Name, Adresse und Telefonnummer lauten genauso wie im Google-Unternehmensprofil und bei Bing Places. So findet die KI überall dasselbe Bild.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>",
+ "faq": [
+  [
+   "Brauche ich eine llms.txt?",
+   "Pflicht ist sie nicht. Google schreibt, dass für die KI-Funktionen der Suche keine zusätzliche KI-Datei nötig ist. Sie schadet nicht und ist schnell angelegt, ersetzt aber keine guten Seiten."
+  ],
+  [
+   "Wie ist eine llms.txt aufgebaut?",
+   "Als Textdatei im Format Markdown: oben der Name als Überschrift, darunter ein Satz, was Sie tun, dann Listen mit Links zu Ihren wichtigsten Seiten und je einer kurzen Beschreibung. Sie liegt unter ihre-domain.de/llms.txt."
+  ],
+  [
+   "Was ist der Unterschied zur robots.txt?",
+   "Die robots.txt regelt, wer lesen darf. Die llms.txt sagt, was wichtig ist."
+  ]
+ ]
 }

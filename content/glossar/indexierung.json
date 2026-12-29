@@ -1,10 +1,10 @@
 {
  "slug": "indexierung",
- "title": "Indexierung: einfach erklärt | Mango Studio",
- "description": "Indexierung heißt, dass eine Suchmaschine eine Seite gelesen und in ihr Verzeichnis aufgenommen hat. Nur indexierte Seiten können in den Suchergebnissen erscheinen.",
+ "title": "Indexierung bei Google: Warum Ihre Seite fehlt",
+ "description": "Nur indexierte Seiten erscheinen bei Google und in der KI-Übersicht. Wie Sie den Status prüfen und was hilft, wenn eine Seite nicht indexiert ist.",
  "name": "Indexierung",
  "def": "Indexierung heißt, dass eine Suchmaschine eine Seite gelesen und in ihr Verzeichnis aufgenommen hat. Nur indexierte Seiten können in den Suchergebnissen erscheinen.",
- "updated": "15.12.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/google-ki-uebersicht-erscheinen",
   "Wie komme ich in die KI-Übersicht von Google?"
@@ -25,7 +25,29 @@
   [
    "/glossar/snippet",
    "Snippet"
+  ],
+  [
+   "/glossar/301-weiterleitung",
+   "301-Weiterleitung"
   ]
  ],
- "body": "<p>Bevor Google eine Seite zeigen kann, muss ein <a href=\"/glossar/crawler\">Crawler</a> sie abrufen. Danach entscheidet Google, ob die Seite in den Index kommt. Seiten, die gesperrt sind, kaum eigenen Inhalt haben oder fast identisch mit anderen sind, bleiben oft draußen.</p><p>Ob eine Seite indexiert ist, sehen Sie in der <a href=\"/glossar/search-console\">Search Console</a> unter „Seiten“ oder über die URL-Prüfung. Dort steht auch der Grund, wenn Google eine Seite nicht aufgenommen hat.</p><p>Für KI-Antworten ist die Indexierung die Grundlage. Google nennt als Voraussetzung für die KI-Übersicht, dass eine Seite indexiert ist und mit einem Snippet gezeigt werden darf.</p><h2>Ein Beispiel</h2><p>Eine Kanzlei hat zwölf neue Seiten zu ihren Schwerpunkten veröffentlicht, aber keine ist von der Startseite aus verlinkt. Nach vier Wochen sind erst drei indexiert. Nachdem die Seiten im Menü und in der Sitemap stehen, nimmt Google auch die übrigen auf.</p><p>Welche Ihrer Seiten im Index fehlen und warum, zeigt die <a href=\"/leistungen/sichtbarkeit-google-ki\">Sichtbarkeits-Analyse ab 990 €</a>.</p>"
+ "body": "<p>Bevor Google eine Seite zeigen kann, muss ein <a href=\"/glossar/crawler\">Crawler</a> sie abrufen. Danach entscheidet Google, ob die Seite in den Index kommt. Seiten, die gesperrt sind, kaum eigenen Inhalt haben oder fast identisch mit anderen sind, bleiben oft draußen.</p><p>Ob eine Seite indexiert ist, sehen Sie in der <a href=\"/glossar/search-console\">Search Console</a> unter „Seiten“ oder über die URL-Prüfung. Dort steht auch der Grund, wenn Google eine Seite nicht aufgenommen hat.</p><p>Für KI-Antworten ist die Indexierung die Grundlage. Google nennt als Voraussetzung für die KI-Übersicht, dass eine Seite indexiert ist und mit einem Snippet gezeigt werden darf.</p><h2>Ein Beispiel</h2><p>Eine Kanzlei hat zwölf neue Seiten zu ihren Schwerpunkten veröffentlicht, aber keine ist von der Startseite aus verlinkt. Nach vier Wochen sind erst drei indexiert. Nachdem die Seiten im Menü und in der Sitemap stehen, nimmt Google auch die übrigen auf.</p><p>Welche Ihrer Seiten im Index fehlen und warum, zeigt die <a href=\"/leistungen/sichtbarkeit-google-ki\">Sichtbarkeits-Analyse ab 990 €</a>.</p>",
+ "faq": [
+  [
+   "Wie prüfe ich, ob meine Seite bei Google indexiert ist?",
+   "Geben Sie die Adresse in der Search Console oben in die URL-Prüfung ein. Ohne Zugang hilft die Suche nach „site:ihre-domain.de/seite“ bei Google."
+  ],
+  [
+   "Was bedeutet „Gecrawlt, zurzeit nicht indexiert“?",
+   "Google hat die Seite gelesen und vorerst nicht aufgenommen. Meist hilft es, sie deutlich nützlicher zu machen und von wichtigen Seiten aus zu verlinken. „Gefunden, zurzeit nicht indexiert“ heißt dagegen, dass Google die Adresse kennt, aber noch nicht besucht hat."
+  ],
+  [
+   "Wie lange dauert die Indexierung?",
+   "Von wenigen Stunden bis zu mehreren Wochen. Bekannte Websites mit vielen Links werden öfter besucht als neue."
+  ],
+  [
+   "Kann ich die Indexierung beschleunigen?",
+   "Reichen Sie die Sitemap ein, verlinken Sie die Seite im Menü oder in einem passenden Artikel und beantragen Sie die Indexierung in der URL-Prüfung. Das geht nur für wenige Seiten am Tag."
+  ]
+ ]
 }

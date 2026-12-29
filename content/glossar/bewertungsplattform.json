@@ -1,10 +1,10 @@
 {
  "slug": "bewertungsplattform",
- "title": "Bewertungsplattform: einfach erklärt | Mango Studio",
- "description": "Bewertungsplattform: Websites wie Google, Trustpilot oder ProvenExpert, die Kundenbewertungen sammeln. Warum ChatGPT bei Maklern vor allem Google-Sterne liest.",
+ "title": "Bewertungsplattformen: Welche für Ihre Firma zählt",
+ "description": "Google, ProvenExpert, Trustpilot oder Jameda? Welche Bewertungsplattform zu Ihrer Branche passt und welche Regeln beim Sammeln gelten.",
  "name": "Bewertungsplattform",
  "def": "Eine Bewertungsplattform ist eine Website, die Kundenbewertungen sammelt, zum Beispiel Google, Trustpilot oder ProvenExpert.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/mehr-google-bewertungen",
   "Wie bekomme ich mehr Google-Bewertungen?"
@@ -33,7 +33,29 @@
   [
    "/glossar/ki-sichtbarkeit",
    "KI-Sichtbarkeit"
+  ],
+  [
+   "/glossar/nap",
+   "NAP"
+  ],
+  [
+   "/glossar/e-e-a-t",
+   "E-E-A-T"
   ]
  ],
- "body": "<p>Auf einer Bewertungsplattform schreiben Kunden öffentlich, wie zufrieden sie mit einem Unternehmen waren, meist mit Sternen. Für lokale Betriebe stehen dabei die Google-Bewertungen im Mittelpunkt. Sie sammeln sich in Ihrem Google-Unternehmensprofil, und Google und die KI lesen sie dort direkt.</p><p>Bewertungen wirken an drei Stellen. Kunden lesen sie, bevor sie anrufen. Google nutzt sie, wenn es entscheidet, welche Firmen im Local Pack erscheinen. Und KI-Assistenten stützen ihre Empfehlungen für lokale Firmen darauf. In unserem Makler-Test standen Sterne und Anzahl oft direkt neben dem Namen.</p><p>Dabei gelten klare Regeln: Google verbietet, Bewertungen zu kaufen, zu tauschen oder gegen Rabatte und Geschenke einzuholen. Seit Mai 2022 verbietet auch das Gesetz gegen den unlauteren Wettbewerb, gefälschte Bewertungen abzugeben oder in Auftrag zu geben.</p><h2>Ein Beispiel aus Bielefeld</h2><p>Sie brauchen nicht Hunderte Bewertungen, bevor die KI Sie wahrnimmt. Unser Kunde Immobilien Klose in Bielefeld wird von ChatGPT und Google mit 5,0 Sternen aus etwa 20 Bewertungen richtig beschrieben. Bewertungen sind ein wichtiges Signal unter mehreren.</p><p>Mehr werden es mit einer festen Routine: Bitten Sie jeden Kunden in der Woche, in der der Auftrag endet, persönlich um eine Bewertung, schicken Sie danach den direkten Link und antworten Sie auf jede Bewertung, auch auf kritische.</p><p>Wie Sie diese Routine aufbauen, lesen Sie im Artikel <a href=\"/wissen/mehr-google-bewertungen\">Wie bekomme ich mehr Google-Bewertungen?</a></p>"
+ "body": "<p>Auf einer Bewertungsplattform schreiben Kunden öffentlich, wie zufrieden sie mit einem Unternehmen waren, meist mit Sternen. Für lokale Betriebe stehen dabei die Google-Bewertungen im Mittelpunkt. Sie sammeln sich in Ihrem Google-Unternehmensprofil, und Google und die KI lesen sie dort direkt.</p><p>Bewertungen wirken an drei Stellen. Kunden lesen sie, bevor sie anrufen. Google nutzt sie, wenn es entscheidet, welche Firmen im Local Pack erscheinen. Und KI-Assistenten stützen ihre Empfehlungen für lokale Firmen darauf. In unserem Makler-Test standen Sterne und Anzahl oft direkt neben dem Namen.</p><p>Dabei gelten klare Regeln: Google verbietet, Bewertungen zu kaufen, zu tauschen oder gegen Rabatte und Geschenke einzuholen. Seit Mai 2022 verbietet auch das Gesetz gegen den unlauteren Wettbewerb, gefälschte Bewertungen abzugeben oder in Auftrag zu geben.</p><h2>Ein Beispiel aus Bielefeld</h2><p>Sie brauchen nicht Hunderte Bewertungen, bevor die KI Sie wahrnimmt. Unser Kunde Immobilien Klose in Bielefeld wird von ChatGPT und Google mit 5,0 Sternen aus etwa 20 Bewertungen richtig beschrieben. Bewertungen sind ein wichtiges Signal unter mehreren.</p><p>Mehr werden es mit einer festen Routine: Bitten Sie jeden Kunden in der Woche, in der der Auftrag endet, persönlich um eine Bewertung, schicken Sie danach den direkten Link und antworten Sie auf jede Bewertung, auch auf kritische.</p><p>Wie Sie diese Routine aufbauen, lesen Sie im Artikel <a href=\"/wissen/mehr-google-bewertungen\">Wie bekomme ich mehr Google-Bewertungen?</a></p>",
+ "faq": [
+  [
+   "Welche Bewertungsplattform ist die wichtigste?",
+   "Für Betriebe vor Ort ist es Google, weil die Sterne direkt in der Suche und auf der Karte stehen. Danach folgt die Plattform Ihrer Branche: Jameda für Praxen, HolidayCheck und Booking für Hotels, ImmoScout24 für Makler, Trustpilot für Online-Shops."
+  ],
+  [
+   "Darf ich Kunden um eine Bewertung bitten?",
+   "Bitten ist nach den Regeln von Google erlaubt. Verboten ist es, eine Gegenleistung anzubieten oder nur zufriedene Kunden auszuwählen."
+  ],
+  [
+   "Kann ich eine schlechte Bewertung löschen lassen?",
+   "Nur wenn sie gegen die Richtlinien verstößt, etwa Beleidigungen, Werbung oder ein Verfasser, der nie Kunde war. Melden Sie sie dann im Profil. In allen anderen Fällen wirkt eine sachliche Antwort am besten, denn sie wird von künftigen Kunden mitgelesen."
+  ]
+ ]
 }

@@ -24,6 +24,7 @@ const L = {
 
   'ki-schulung': ['Wie viele Leute möchten Sie schulen?', 'Erzählen Sie Peer, womit Ihr Team arbeitet. Er sagt Ihnen, welche Schulung passt und was danach leichter geht.', 'Nach Ihrer KI-Schulung fragen', 'Termin zur KI-Schulung buchen'],
   'shopify-agentur': ['Was soll Ihr Shop besser können?', 'Schicken Sie Peer den Link zu Ihrem Shop. Er sagt Ihnen, was Sie Bestellungen kostet und was Sie zuerst ändern sollten.', 'Nach Ihrem Shopify-Shop fragen', 'Termin zum Shop buchen'],
+  'seo-relaunch': ['Wann soll die neue Website online gehen?', 'Schicken Sie Peer Ihre heutige Adresse und den geplanten Termin. Er sagt Ihnen, welche Seiten Sie auf keinen Fall verlieren sollten.', 'Nach Ihrem Relaunch fragen', 'Termin zum Relaunch buchen'],
   'website-onoffice': ['Sollen Ihre Objekte von selbst auf der Website stehen?', 'Schicken Sie Peer Ihre heutige Website. Er sagt Ihnen, wie Ihre Objekte aus onOffice dort erscheinen und Anfragen zurückkommen.', 'Nach der onOffice-Anbindung fragen', 'Termin zur Website buchen'],
 };
 // Pages for one search: the service or trade they belong to

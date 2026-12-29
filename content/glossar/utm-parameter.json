@@ -1,10 +1,10 @@
 {
  "slug": "utm-parameter",
- "title": "UTM-Parameter: einfach erklärt | Mango Studio",
- "description": "UTM-Parameter sind kurze Zusätze am Ende eines Links, an denen Sie in Ihrer Statistik erkennen, über welche Anzeige, welchen Newsletter oder welches Profil ein Besucher gekommen ist.",
+ "title": "UTM-Parameter: Aufbau, Beispiel und Anleitung",
+ "description": "UTM-Parameter zeigen, über welchen Link ein Besucher kam. Aufbau mit Beispiel zum Kopieren und die Fehler, die Ihre Statistik verfälschen.",
  "name": "UTM-Parameter",
  "def": "UTM-Parameter sind kurze Zusätze am Ende eines Links, an denen Sie in Ihrer Statistik erkennen, über welche Anzeige, welchen Newsletter oder welches Profil ein Besucher gekommen ist.",
- "updated": "15.12.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/lohnt-sich-google-ads",
   "Lohnt sich Google Ads für kleine Unternehmen?"
@@ -27,5 +27,19 @@
    "Local Pack"
   ]
  ],
- "body": "<p>Ein Link mit UTM-Parametern sieht zum Beispiel so aus: ihre-firma.de/angebot?utm_source=google&amp;utm_medium=profil. Die Seite, die sich öffnet, ist dieselbe. Ihr Statistikprogramm liest aber die Zusätze mit und ordnet den Besuch der Quelle zu.</p><p>Üblich sind drei Angaben: utm_source für die Herkunft, utm_medium für die Art des Kanals und utm_campaign für die Aktion. Sinnvoll sind sie überall, wo Sie Links selbst setzen: im Google-Unternehmensprofil, in Anzeigen, in Newslettern und in Profilen auf Verzeichnissen.</p><p>So lässt sich beantworten, was eine Maßnahme gebracht hat, statt nur die Gesamtzahl der Besucher zu kennen.</p><h2>Ein Beispiel</h2><p>Ein Restaurant setzt im Google-Unternehmensprofil einen Link zur Reservierung mit UTM-Parametern. Nach einem Monat sieht es in der Statistik, wie viele Reservierungen über das Profil kamen und wie viele über die normale Suche.</p><p>Wie wir Anfragen ihrer Quelle zuordnen, steht bei <a href=\"/leistungen/google-ads\">Google Ads</a> und in der <a href=\"/preise\">Monatlichen Betreuung</a>.</p>"
+ "body": "<p>Ein Link mit UTM-Parametern sieht zum Beispiel so aus: ihre-firma.de/angebot?utm_source=google&amp;utm_medium=profil. Die Seite, die sich öffnet, ist dieselbe. Ihr Statistikprogramm liest aber die Zusätze mit und ordnet den Besuch der Quelle zu.</p><p>Üblich sind drei Angaben: utm_source für die Herkunft, utm_medium für die Art des Kanals und utm_campaign für die Aktion. Sinnvoll sind sie überall, wo Sie Links selbst setzen: im Google-Unternehmensprofil, in Anzeigen, in Newslettern und in Profilen auf Verzeichnissen.</p><p>So lässt sich beantworten, was eine Maßnahme gebracht hat, statt nur die Gesamtzahl der Besucher zu kennen.</p><h2>Ein Beispiel</h2><p>Ein Restaurant setzt im Google-Unternehmensprofil einen Link zur Reservierung mit UTM-Parametern. Nach einem Monat sieht es in der Statistik, wie viele Reservierungen über das Profil kamen und wie viele über die normale Suche.</p><p>Wie wir Anfragen ihrer Quelle zuordnen, steht bei <a href=\"/leistungen/google-ads\">Google Ads</a> und in der <a href=\"/preise\">Monatlichen Betreuung</a>.</p>",
+ "faq": [
+  [
+   "Wie erstelle ich einen UTM-Link?",
+   "Hängen Sie an die Zieladresse ein Fragezeichen und danach die Angaben, verbunden mit einem Und-Zeichen. Google bietet dafür den kostenlosen Campaign URL Builder an."
+  ],
+  [
+   "Schaden UTM-Parameter dem SEO?",
+   "Auf Links von außen nicht, wenn die Seite ein Canonical auf die Adresse ohne Zusätze hat. Für Links innerhalb der eigenen Website sollten Sie keine verwenden, weil sonst die ursprüngliche Quelle überschrieben wird."
+  ],
+  [
+   "Welche Fehler passieren häufig?",
+   "Unterschiedliche Schreibweisen wie „Newsletter“ und „newsletter“ zählen als zwei Quellen. Legen Sie eine Schreibweise fest, am besten alles klein."
+  ]
+ ]
 }

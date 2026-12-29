@@ -1,10 +1,10 @@
 {
  "slug": "e-e-a-t",
- "title": "E-E-A-T: einfach erklärt | Mango Studio",
- "description": "E-E-A-T steht für Experience, Expertise, Authoritativeness und Trust, auf Deutsch Erfahrung, Fachwissen, Autorität und Vertrauen. Google beschreibt damit, woran seine Prüfer die Qualität einer Seite beurteilen.",
+ "title": "E-E-A-T: Was Google unter Vertrauen versteht",
+ "description": "E-E-A-T steht für Erfahrung, Fachwissen, Autorität und Vertrauen. Was Google damit meint und wie ein kleiner Betrieb diese Punkte zeigt.",
  "name": "E-E-A-T",
  "def": "E-E-A-T steht für Experience, Expertise, Authoritativeness und Trust, auf Deutsch Erfahrung, Fachwissen, Autorität und Vertrauen. Google beschreibt damit, woran seine Prüfer die Qualität einer Seite beurteilen.",
- "updated": "15.12.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/lohnt-sich-seo-noch",
   "Lohnt sich SEO noch, wenn alle ChatGPT nutzen?"
@@ -27,5 +27,19 @@
    "Bewertungsplattform"
   ]
  ],
- "body": "<p>Der Begriff stammt aus den Richtlinien, nach denen Google Testpersonen Suchergebnisse bewerten lässt. Er ist kein einzelner Messwert, den man einstellen kann. Er beschreibt, was eine vertrauenswürdige Seite ausmacht: Es ist klar, wer schreibt, die Person kennt das Thema aus eigener Arbeit, andere verweisen auf sie, und die Angaben stimmen.</p><p>Für einen Betrieb heißt das: Zeigen Sie, wer hinter der Website steht, mit Namen, Foto und Qualifikation. Nennen Sie Quellen und ein Datum. Zeigen Sie Kundenprojekte und Bewertungen. Ein Impressum und erreichbare Kontaktdaten gehören dazu.</p><h2>Ein Beispiel</h2><p>Eine Physiotherapie-Praxis veröffentlicht Ratgeber ohne Autor. Sie ergänzt bei jedem Text die Therapeutin mit Ausbildung und Schwerpunkt, das Datum der letzten Prüfung und die verwendeten Quellen. Leser und Suchmaschinen sehen jetzt, wer für den Inhalt einsteht.</p><p>Wie Ihre Website in diesen Punkten dasteht, zeigt die <a href=\"/leistungen/sichtbarkeit-google-ki\">Sichtbarkeits-Analyse ab 990 €</a>.</p>"
+ "body": "<p>Der Begriff stammt aus den Richtlinien, nach denen Google Testpersonen Suchergebnisse bewerten lässt. Er ist kein einzelner Messwert, den man einstellen kann. Er beschreibt, was eine vertrauenswürdige Seite ausmacht: Es ist klar, wer schreibt, die Person kennt das Thema aus eigener Arbeit, andere verweisen auf sie, und die Angaben stimmen.</p><p>Für einen Betrieb heißt das: Zeigen Sie, wer hinter der Website steht, mit Namen, Foto und Qualifikation. Nennen Sie Quellen und ein Datum. Zeigen Sie Kundenprojekte und Bewertungen. Ein Impressum und erreichbare Kontaktdaten gehören dazu.</p><h2>Ein Beispiel</h2><p>Eine Physiotherapie-Praxis veröffentlicht Ratgeber ohne Autor. Sie ergänzt bei jedem Text die Therapeutin mit Ausbildung und Schwerpunkt, das Datum der letzten Prüfung und die verwendeten Quellen. Leser und Suchmaschinen sehen jetzt, wer für den Inhalt einsteht.</p><p>Wie Ihre Website in diesen Punkten dasteht, zeigt die <a href=\"/leistungen/sichtbarkeit-google-ki\">Sichtbarkeits-Analyse ab 990 €</a>.</p>",
+ "faq": [
+  [
+   "Wofür steht E-E-A-T?",
+   "Für Experience, Expertise, Authoritativeness und Trustworthiness, auf Deutsch Erfahrung, Fachwissen, Autorität und Vertrauenswürdigkeit. Vertrauen ist laut Google der wichtigste der vier Punkte."
+  ],
+  [
+   "Ist E-E-A-T ein Rankingfaktor?",
+   "Es gibt keinen einzelnen E-E-A-T-Wert. Google nutzt mehrere Signale, die solche Inhalte erkennen sollen. Besonders streng ist es bei Gesundheit, Geld und Sicherheit."
+  ],
+  [
+   "Wie zeige ich E-E-A-T auf meiner Website?",
+   "<ul><li>Autor mit Name, Foto und Qualifikation unter jedem Fachtext</li><li>Eigene Fotos und Fälle aus Ihrer Arbeit</li><li>Quellen und Datum bei jeder Zahl</li><li>Bewertungen, Mitgliedschaften und Presse mit Link</li><li>Impressum, Telefon und Adresse gut erreichbar</li></ul>"
+  ]
+ ]
 }

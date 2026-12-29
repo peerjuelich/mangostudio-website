@@ -1,10 +1,10 @@
 {
  "slug": "local-pack",
- "title": "Local Pack: einfach erklärt | Mango Studio",
- "description": "Local Pack: die Karte mit drei Unternehmen, die Google bei lokalen Suchen zeigt. Wer dort steht, wird eher angeklickt und angerufen als Firmen darunter.",
+ "title": "Local Pack: So kommt Ihre Firma in die Google-Karte",
+ "description": "Local Pack heißt die Karte mit drei Firmen bei lokalen Google-Suchen. Wonach Google auswählt, wie Sie hineinkommen und warum Sie heute fehlen.",
  "name": "Local Pack",
  "def": "Das Local Pack ist die Karte mit drei Unternehmen, die Google bei lokalen Suchen zeigt.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/mehr-google-bewertungen",
   "Wie bekomme ich mehr Google-Bewertungen?"
@@ -35,5 +35,23 @@
    "KI-Übersicht"
   ]
  ],
- "body": "<p>Wer bei Google nach einem Anbieter in seiner Stadt sucht, sieht oft eine Karte mit drei Firmen und darunter eine Reihe von Links. Diese Karte heißt Local Pack. Wer etwa nach „Steuerberater Hannover“ sucht, bekommt sie zu sehen. Der Kunde entscheidet danach selbst, welche Seite er öffnet und wen er anruft. Wer weiter oben steht, wird eher angeklickt.</p><p>Bewertungen spielen dabei eine große Rolle: Google nutzt sie, wenn es entscheidet, welche Firmen in der Karte mit drei Einträgen erscheinen. Außerdem gehört ein gepflegtes Google-Unternehmensprofil zu den Grundlagen, mit passenden Kategorien, allen Leistungen und einer sichtbaren Adresse.</p><p>Auch ChatGPT zeigt manche Antworten mit Karte. Eine sichtbare Adresse vor Ort war also die Voraussetzung für eine Kartenantwort.</p><h2>Ein Beispiel</h2><p>Eine Physiotherapiepraxis in Münster möchte in der Karte erscheinen, wenn Patienten in ihrer Stadt suchen. Sie bittet jeden Patienten beim letzten Termin persönlich um eine Bewertung und schickt danach den direkten Link aus ihrem Google-Unternehmensprofil. Auf jede Bewertung antwortet sie sachlich und zeitnah. Ihre Adresse steht auf der Website, im Impressum und im Profil überall gleich geschrieben.</p><p>Wie Sie mehr Bewertungen bekommen, lesen Sie im Artikel <a href=\"/wissen/mehr-google-bewertungen\">Wie bekomme ich mehr Google-Bewertungen?</a></p>"
+ "body": "<p>Wer bei Google nach einem Anbieter in seiner Stadt sucht, sieht oft eine Karte mit drei Firmen und darunter eine Reihe von Links. Diese Karte heißt Local Pack. Wer etwa nach „Steuerberater Hannover“ sucht, bekommt sie zu sehen. Der Kunde entscheidet danach selbst, welche Seite er öffnet und wen er anruft. Wer weiter oben steht, wird eher angeklickt.</p><p>Bewertungen spielen dabei eine große Rolle: Google nutzt sie, wenn es entscheidet, welche Firmen in der Karte mit drei Einträgen erscheinen. Außerdem gehört ein gepflegtes Google-Unternehmensprofil zu den Grundlagen, mit passenden Kategorien, allen Leistungen und einer sichtbaren Adresse.</p><p>Auch ChatGPT zeigt manche Antworten mit Karte. Eine sichtbare Adresse vor Ort hilft Ihnen deshalb an beiden Stellen.</p><h2>Ein Beispiel</h2><p>Eine Physiotherapiepraxis in Münster möchte in der Karte erscheinen, wenn Patienten in ihrer Stadt suchen. Sie bittet jeden Patienten beim letzten Termin persönlich um eine Bewertung und schickt danach den direkten Link aus ihrem Google-Unternehmensprofil. Auf jede Bewertung antwortet sie sachlich und zeitnah. Ihre Adresse steht auf der Website, im Impressum und im Profil überall gleich geschrieben.</p><p>Wie Sie mehr Bewertungen bekommen, lesen Sie im Artikel <a href=\"/wissen/mehr-google-bewertungen\">Wie bekomme ich mehr Google-Bewertungen?</a></p>",
+ "faq": [
+  [
+   "Wie komme ich in das Local Pack?",
+   "Google nennt drei Kriterien: Relevanz, Entfernung und Bekanntheit. Relevanz steuern Sie über die richtige Hauptkategorie und einzeln eingetragene Leistungen im Google-Unternehmensprofil. Bekanntheit wächst mit Bewertungen, Erwähnungen und einer starken Website. Die Entfernung zum Suchenden können Sie nicht ändern."
+  ],
+  [
+   "Warum erscheint meine Firma nicht in der Karte?",
+   "Häufige Gründe sind ein nicht bestätigtes Profil, eine unpassende Hauptkategorie, eine Adresse außerhalb der gesuchten Stadt oder deutlich weniger Bewertungen als die drei Firmen, die dort stehen. Suchen Sie auch aus einem anderen Stadtteil, denn die Karte ändert sich mit dem Standort."
+  ],
+  [
+   "Kostet ein Platz im Local Pack Geld?",
+   "Nein, die normalen Einträge sind kostenlos und lassen sich nicht kaufen. Über Google Ads kann zusätzlich eine Anzeige in der Karte stehen. Sie ist als gesponsert gekennzeichnet."
+  ],
+  [
+   "Was ist der Unterschied zwischen Local Pack und Google Maps?",
+   "Das Local Pack ist der Ausschnitt mit drei Firmen auf der normalen Ergebnisseite. Google Maps zeigt alle Treffer auf der Karte. Beide greifen auf dieselben Unternehmensprofile zu."
+  ]
+ ]
 }

@@ -10,6 +10,7 @@ answer_word: Lohnt
 reading_time: 18
 offer_page: /leistungen/sichtbarkeit-google-ki
 written_on: 15.12.2026
+updated_on: 29.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
@@ -151,3 +152,7 @@ Q: Lohnt sich SEO auch für einen kleinen Betrieb vor Ort?
 A: Ja, gerade bei Fragen nach Anbietern in der Nähe zählen die Grundlagen. Eine gepflegte Website und ein vollständiges Google-Unternehmensprofil sind dafür der Anfang.
 Q: Empfiehlt ChatGPT Betriebe vor Ort so oft, wie Google sie im Kartenteil zeigt?
 A: Nein, in der Messung von SOCi nicht. Laut dem Local Visibility Index 2026 von SOCi (Januar 2026) empfahl ChatGPT 1,2 % der untersuchten Standorte, während sie im Kartenteil von Google zu 35,9 % erschienen. Die Daten stammen von Ketten in den USA, für Deutschland nennt SOCi keine Werte.
+Q: Ist SEO noch wichtig, wenn Kunden mit ChatGPT suchen?
+A: Ja. Die Websuche von ChatGPT und die KI-Antworten von Google greifen auf Seiten zurück, die eine Suchmaschine kennt. SEO sorgt dafür, dass Ihre Seiten dort stehen.
+Q: Reicht klassisches SEO für KI-Antworten aus?
+A: Es ist die Grundlage, reicht aber oft nicht. Dazu kommen Bing, einheitliche Firmendaten, Bewertungen, Erwähnungen auf anderen Websites und Seiten, die eine Frage direkt beantworten.

@@ -10,6 +10,7 @@ answer_word: GEO-Agentur
 reading_time: 9
 offer_page: /geo-agentur
 written_on: 23.12.2026
+updated_on: 29.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
@@ -103,3 +104,7 @@ Q: Reicht für ein kleines Unternehmen ein Freelancer?
 A: Ja, wenn die Aufgabe klar begrenzt ist. Sobald Texte, Technik und Google-Profil zusammenkommen, ist ein kleines Team oft schneller.
 Q: Kann eine GEO-Agentur eine Empfehlung garantieren?
 A: Nein. Was ChatGPT antwortet, entscheidet ChatGPT. Wer es garantiert, verspricht etwas, das er nicht in der Hand hat.
+Q: Woran erkenne ich eine seriöse GEO-Agentur?
+A: Sie nennt Preise, zeigt eine Messung vor dem Start, erklärt jede Arbeit in einfachen Worten und verspricht keine Nennung. Ihre eigenen Kunden lassen sich anrufen oder zumindest mit Namen nachlesen.
+Q: Was kostet ein GEO-Audit mit Wettbewerbsvergleich?
+A: Veröffentlichte Preise beginnen bei 500 €. Bei Mango Studio kostet die Analyse mit drei Wettbewerbern ab 990 € und wird angerechnet, wenn Sie innerhalb von 30 Tagen die Umsetzung buchen.

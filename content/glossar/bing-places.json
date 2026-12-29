@@ -1,10 +1,10 @@
 {
  "slug": "bing-places",
- "title": "Bing Places: einfach erklärt | Mango Studio",
- "description": "Bing Places: der kostenlose Firmeneintrag von Microsoft. Er zählt für ChatGPT, weil dessen Websuche unter anderem Bing nutzt. So legen Sie ihn richtig an.",
+ "title": "Bing Places einrichten: Anleitung für Unternehmen",
+ "description": "Bing Places ist der kostenlose Firmeneintrag von Microsoft und hilft, in ChatGPT gefunden zu werden. So richten Sie ihn in fünf Schritten ein.",
  "name": "Bing Places",
  "def": "Bing Places ist der kostenlose Unternehmenseintrag von Microsoft, der für ChatGPT zählt, weil dessen Websuche unter anderem Bing nutzt.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/bei-chatgpt-gefunden-werden",
   "Wie wird mein Unternehmen bei ChatGPT gefunden?"
@@ -35,5 +35,23 @@
    "KI-Sichtbarkeit"
   ]
  ],
- "body": "<p>Bing Places ist das Gegenstück zum Google-Unternehmensprofil, nur bei Microsoft. Dort tragen Sie Ihren Firmennamen, Adresse, Telefonnummer, Website, Öffnungszeiten, Kategorien und Leistungen ein. Viele Unternehmen kümmern sich nur um Google und lassen diesen Eintrag aus.</p><p>Mit eingeschalteter Websuche sucht ChatGPT über Bing. Haben Sie keinen Eintrag bei Bing Places und ist Ihre Website bei Bing nicht angemeldet, sinkt die Chance, dass ChatGPT Sie überhaupt findet.</p><p>Weil die Suche von ChatGPT Bing nutzt, ist der Eintrag bei Bing Places für die KI wichtiger, als viele Unternehmer denken. Melden Sie Ihre Website außerdem in den Bing Webmaster Tools an und reichen Sie dort Ihre Sitemap ein. Das ist kostenlos.</p><h2>Ein Beispiel</h2><p>Eine Tischlerei in Kassel hat ein gepflegtes Google-Unternehmensprofil, aber keinen Eintrag bei Bing. Sie legt Bing Places an und schreibt den Firmennamen genau so, wie er auf der Website steht.</p><p>Adresse, Telefonnummer und Öffnungszeiten stimmen mit dem Google-Profil überein. Danach prüft sie beide Profile einmal im Quartal, denn kleine Fehler schleichen sich schnell ein, etwa eine neue Telefonnummer, die nur an einer Stelle aktualisiert wurde.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>"
+ "body": "<p>Bing Places ist das Gegenstück zum Google-Unternehmensprofil, nur bei Microsoft. Dort tragen Sie Ihren Firmennamen, Adresse, Telefonnummer, Website, Öffnungszeiten, Kategorien und Leistungen ein. Viele Unternehmen kümmern sich nur um Google und lassen diesen Eintrag aus.</p><p>Mit eingeschalteter Websuche sucht ChatGPT über Bing. Haben Sie keinen Eintrag bei Bing Places und ist Ihre Website bei Bing nicht angemeldet, sinkt die Chance, dass ChatGPT Sie überhaupt findet.</p><p>Weil die Suche von ChatGPT Bing nutzt, ist der Eintrag bei Bing Places für die KI wichtiger, als viele Unternehmer denken. Melden Sie Ihre Website außerdem in den Bing Webmaster Tools an und reichen Sie dort Ihre Sitemap ein. Das ist kostenlos.</p><h2>Ein Beispiel</h2><p>Eine Tischlerei in Kassel hat ein gepflegtes Google-Unternehmensprofil, aber keinen Eintrag bei Bing. Sie legt Bing Places an und schreibt den Firmennamen genau so, wie er auf der Website steht.</p><p>Adresse, Telefonnummer und Öffnungszeiten stimmen mit dem Google-Profil überein. Danach prüft sie beide Profile einmal im Quartal, denn kleine Fehler schleichen sich schnell ein, etwa eine neue Telefonnummer, die nur an einer Stelle aktualisiert wurde.</p><p>Mehr dazu im Artikel <a href=\"/wissen/bei-chatgpt-gefunden-werden\">Wie wird mein Unternehmen bei ChatGPT gefunden?</a></p>",
+ "faq": [
+  [
+   "Wie richte ich Bing Places ein?",
+   "<ol><li>Auf bingplaces.com mit einem Microsoft- oder Google-Konto anmelden</li><li>Firma suchen und beanspruchen oder das Google-Unternehmensprofil importieren</li><li>Name, Adresse, Telefon, Zeiten und Kategorien prüfen</li><li>Leistungen und Fotos ergänzen</li><li>Den Eintrag bestätigen, zum Beispiel per Telefon oder E-Mail</li></ol>"
+  ],
+  [
+   "Ist Bing Places kostenlos?",
+   "Ja. Eintrag, Änderungen und Bestätigung kosten nichts."
+  ],
+  [
+   "Kann ich mein Google-Unternehmensprofil übernehmen?",
+   "Ja, Bing bietet einen Import an. Kontrollieren Sie danach Kategorien und Öffnungszeiten, denn nicht jedes Feld wird eins zu eins übertragen."
+  ],
+  [
+   "Hilft Bing Places bei ChatGPT?",
+   "Es verbessert Ihre Chancen, weil ChatGPT für die Websuche unter anderem Bing nutzt. Der Eintrag allein reicht nicht, Ihre Website muss außerdem lesbar sein und Ihre Leistungen klar beschreiben."
+  ]
+ ]
 }

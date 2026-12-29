@@ -1,10 +1,10 @@
 {
  "slug": "aeo",
- "title": "AEO: Answer Engine Optimization erklärt | Mango Studio",
- "description": "Inhalte so schreiben, dass sie die Fragen der Menschen direkt beantworten, in einer Form, die KI und Suchmaschinen zitieren können.",
+ "title": "Was ist AEO? Answer Engine Optimization erklärt",
+ "description": "AEO heißt, Fragen so zu beantworten, dass Google und ChatGPT Ihre Seite zitieren. Mit Aufbau, Beispiel und dem Unterschied zu SEO und GEO.",
  "name": "AEO (Answer Engine Optimization)",
  "def": "AEO heißt, Inhalte so zu schreiben, dass sie die Fragen der Menschen direkt beantworten, in einer Form, die KI und Suchmaschinen zitieren können.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/seo-oder-geo",
   "SEO oder GEO: Was ist der Unterschied, und was brauche ich?"
@@ -33,7 +33,33 @@
   [
    "/glossar/llm",
    "LLM"
+  ],
+  [
+   "/glossar/query-fan-out",
+   "Query Fan-out"
+  ],
+  [
+   "/glossar/e-e-a-t",
+   "E-E-A-T"
   ]
  ],
- "body": "<p>AEO steht für Answer Engine Optimization. Gemeint ist eine Art zu schreiben: Jede Seite beantwortet eine Frage, die Kunden stellen, und zwar gleich in den ersten Sätzen. Die Einzelheiten folgen danach. Schreiben Sie so, wie Ihre Kunden fragen, nicht so, wie Ihre Branche intern spricht.</p><p>AEO ist ein Teil der Arbeit, die GEO ausmacht. Die KI zitiert Seiten, die eine Frage direkt beantworten. Kunden fragen die KI oft konkret: Was kostet das? Wie lange dauert es? Wie läuft es ab? Beantwortet Ihre Website diese Fragen, hat ChatGPT etwas zu zitieren.</p><p>Eine dünne Leistungsseite, auf der nur ein Begriff wie Suchmaschinenoptimierung steht, bietet der KI dagegen kaum etwas. Ein Abschnitt mit häufigen Fragen auf jeder Leistungsseite hilft, wenn jede Antwort auch ohne den Rest der Seite verständlich ist.</p><h2>Ein Beispiel</h2><p>Ein Heizungsbauer in Freiburg hört von Kunden immer wieder die Frage „Was kostet eine Wärmepumpe?“. Er beantwortet sie auf seiner Leistungsseite gleich im ersten Absatz und erklärt danach, wie der Einbau abläuft und wie lange er dauert. Darunter folgen häufige Fragen mit kurzen Antworten, die jeweils für sich stehen. So hat die KI etwas, das sie zitieren kann.</p><p>Mehr dazu im Artikel <a href=\"/wissen/seo-oder-geo\">SEO oder GEO: Was ist der Unterschied, und was brauche ich?</a></p>"
+ "body": "<p>AEO steht für Answer Engine Optimization. Gemeint ist eine Art zu schreiben: Jede Seite beantwortet eine Frage, die Kunden stellen, und zwar gleich in den ersten Sätzen. Die Einzelheiten folgen danach. Schreiben Sie so, wie Ihre Kunden fragen, nicht so, wie Ihre Branche intern spricht.</p><p>AEO ist ein Teil der Arbeit, die GEO ausmacht. Die KI zitiert Seiten, die eine Frage direkt beantworten. Kunden fragen die KI oft konkret: Was kostet das? Wie lange dauert es? Wie läuft es ab? Beantwortet Ihre Website diese Fragen, hat ChatGPT etwas zu zitieren.</p><p>Eine dünne Leistungsseite, auf der nur ein Begriff wie Suchmaschinenoptimierung steht, bietet der KI dagegen kaum etwas. Ein Abschnitt mit häufigen Fragen auf jeder Leistungsseite hilft, wenn jede Antwort auch ohne den Rest der Seite verständlich ist.</p><h2>Ein Beispiel</h2><p>Ein Heizungsbauer in Freiburg hört von Kunden immer wieder die Frage „Was kostet eine Wärmepumpe?“. Er beantwortet sie auf seiner Leistungsseite gleich im ersten Absatz und erklärt danach, wie der Einbau abläuft und wie lange er dauert. Darunter folgen häufige Fragen mit kurzen Antworten, die jeweils für sich stehen. So hat die KI etwas, das sie zitieren kann.</p><p>Mehr dazu im Artikel <a href=\"/wissen/seo-oder-geo\">SEO oder GEO: Was ist der Unterschied, und was brauche ich?</a></p>",
+ "faq": [
+  [
+   "Was ist der Unterschied zwischen AEO, SEO und GEO?",
+   "SEO bringt Ihre Seite in die Trefferliste. AEO formt den Inhalt so, dass eine Maschine ihn als Antwort übernehmen kann. GEO schließt beides ein und arbeitet zusätzlich an allem, was andere über Sie schreiben."
+  ],
+  [
+   "Wie schreibe ich einen Text für AEO?",
+   "<ol><li>Die Überschrift ist die Frage, so wie Kunden sie stellen.</li><li>Die ersten zwei bis drei Sätze beantworten sie vollständig.</li><li>Danach folgen Zahlen, Schritte oder ein Vergleich.</li><li>Jeder Abschnitt ist auch ohne den Rest der Seite verständlich.</li></ol>"
+  ],
+  [
+   "Was macht eine AEO-Agentur?",
+   "Sie sammelt die Fragen Ihrer Kunden, prüft, wessen Antworten ChatGPT und Google heute zitieren, und schreibt die Seiten, die Ihnen fehlen. Bei uns gehört das zur Arbeit als <a href=\"/geo-agentur\">GEO-Agentur</a>."
+  ],
+  [
+   "Braucht AEO strukturierte Daten?",
+   "Sie helfen, Ihre Angaben eindeutig zu machen, sind aber laut Google keine Voraussetzung für KI-Antworten. Der sichtbare Text entscheidet."
+  ]
+ ]
 }

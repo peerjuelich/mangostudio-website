@@ -28,6 +28,7 @@ const T = {
 };
 const V = 'sichtbarkeit-google-ki';
 const same = {
+  'seo-relaunch': 'websites',
   'geo-agentur': V, 'geo-agentur-schweiz': V, 'lokale-seo': V, 'seo-immobilienmakler': V, 'seo-onlineshop': V, 'ki-sichtbarkeit-immobilienmakler': V, 'seo-agentur-kleine-unternehmen': V,
   'ki-telefonassistent-arztpraxis': 'ki-rezeption', 'ki-telefonassistent-handwerk': 'ki-rezeption', 'website-handwerker': 'handwerk-und-werkstaetten', 'website-immobilienmakler': 'immobilienmakler', 'website-onoffice': 'immobilienmakler', 'google-ads-immobilienmakler': 'google-ads',
   'ki-agentur-kleine-unternehmen': 'ki-beratung', 'b2b-leadgenerierung': 'lead-radare', 'shopify-agentur': 'online-shops-und-marken', 'zahnarzt-marketing': 'aerzte-und-praxen', kanzleimarketing: 'steuerberater-und-kanzleien', 'restaurant-marketing': 'gastronomie-und-hotels', hotelmarketing: 'hotel',

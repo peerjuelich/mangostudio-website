@@ -1,0 +1,22 @@
+---
+// The questions behind one search: the list on the left, the answer on the right. All answers are in the page, also for Google and ChatGPT. Phones open them one by one.
+const { d, h } = Astro.props;
+---
+<section class="sx is-tight dt" aria-labelledby="h-dt">
+  <div class="wx">
+    <h2 class="h2" id="h-dt">{h}</h2>
+    <div class="dt-g" style={`--n:${d.length}`}>
+      {d.map(([q, a], i) => <div class:list={['dt-k', i === 0 && 'is-on']}><h3><button type="button" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`dt-${i}`}><span>{q}</span><i aria-hidden="true"></i></button></h3><div class="dt-a" id={`dt-${i}`} set:html={a} /></div>)}
+    </div>
+  </div>
+</section>
+<script is:inline>
+  (function () {
+    var g = document.querySelector('.dt-g'), big = matchMedia('(min-width: 901px)'); g.classList.add('is-js');
+    g.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return; var k = b.closest('.dt-k'), was = k.classList.contains('is-on'); if (was && big.matches) return;
+      g.querySelectorAll('.dt-k').forEach(function (x) { var on = x === k && !was; x.classList.toggle('is-on', on); x.querySelector('button').setAttribute('aria-expanded', on); });
+      if (!big.matches && !was && k.getBoundingClientRect().top < 80) k.scrollIntoView({ block: 'start' });
+    });
+  })();
+</script>

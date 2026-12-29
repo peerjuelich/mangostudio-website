@@ -1,10 +1,10 @@
 {
  "slug": "strukturierte-daten",
- "title": "Strukturierte Daten / Schema: einfach erklärt | Mango Studio",
- "description": "Code auf einer Seite, der Suchmaschinen und KI genau sagt, worum es auf der Seite geht (Unternehmen, Leistung, FAQ, Artikel).",
+ "title": "Strukturierte Daten: Schema.org einfach erklärt",
+ "description": "Strukturierte Daten sagen Google und ChatGPT eindeutig, wer Sie sind. Welche Typen Unternehmen brauchen, ein Beispiel und der kostenlose Test.",
  "name": "Strukturierte Daten / Schema",
  "def": "Strukturierte Daten sind Code auf einer Seite, der Suchmaschinen und KI genau sagt, worum es auf der Seite geht (Unternehmen, Leistung, FAQ, Artikel).",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/website-relaunch-seo",
   "Website-Relaunch mit SEO: Wie behalten Sie Ihre Besucher und Anfragen?"
@@ -35,5 +35,19 @@
    "GEO"
   ]
  ],
- "body": "<p>Strukturierte Daten sind ein kleiner Code-Abschnitt auf Ihrer Website, den Besucher nicht sehen. Er sagt Google und der KI in fester Form, wer Sie sind: Name, Adresse, Leistungen und häufige Fragen. Für Makler gibt es bei schema.org zum Beispiel den eigenen Typ RealEstateAgent, eine Unterart von LocalBusiness. Die meisten Website-Baukasten bieten dafür Felder oder Erweiterungen an.</p><p>Für Maschinen macht dieser Code Ihre Angaben eindeutig. Er gehört zu den Grundlagen, die SEO und GEO teilen: Strukturierte Daten sagen Maschinen, wer Sie sind und was Sie anbieten.</p><p>Ein häufiger Fehler beim Relaunch: Die strukturierten Daten gehen verloren. Prüfen Sie deshalb am Starttag, ob die Angaben zu Firma, Adresse, Leistungen und FAQ übernommen wurden, mit dem Test für Rich-Suchergebnisse von Google.</p><h2>Ein Beispiel aus Hamburg</h2><p>Henrike Hoppmanns hat 2026 HanseHerz Immobilien in Hamburg Nordost gegründet. Für das neue Unternehmen war eine neue Website der richtige Weg. Wir haben Seiten für 30 Hamburger Stadtteile gebaut, dazu 29 Fragen und Antworten und strukturierte Daten für RealEstateAgent, Person, FAQPage und Service. Die Website ging Anfang Oktober 2026 live.</p><p>Worauf Sie bei einer neuen Website außerdem achten sollten, lesen Sie im Artikel <a href=\"/wissen/website-relaunch-seo\">Website-Relaunch mit SEO: Wie behalten Sie Ihre Besucher und Anfragen?</a></p>"
+ "body": "<p>Strukturierte Daten sind ein kleiner Code-Abschnitt auf Ihrer Website, den Besucher nicht sehen. Er sagt Google und der KI in fester Form, wer Sie sind: Name, Adresse, Leistungen und häufige Fragen. Für Makler gibt es bei schema.org zum Beispiel den eigenen Typ RealEstateAgent, eine Unterart von LocalBusiness. Die meisten Website-Baukasten bieten dafür Felder oder Erweiterungen an.</p><p>Für Maschinen macht dieser Code Ihre Angaben eindeutig. Er gehört zu den Grundlagen, die SEO und GEO teilen: Strukturierte Daten sagen Maschinen, wer Sie sind und was Sie anbieten.</p><p>Ein häufiger Fehler beim Relaunch: Die strukturierten Daten gehen verloren. Prüfen Sie deshalb am Starttag, ob die Angaben zu Firma, Adresse, Leistungen und FAQ übernommen wurden, mit dem Test für Rich-Suchergebnisse von Google.</p><h2>Ein Beispiel aus Hamburg</h2><p>Henrike Hoppmanns hat 2026 HanseHerz Immobilien in Hamburg Nordost gegründet. Für das neue Unternehmen war eine neue Website der richtige Weg. Wir haben Seiten für 30 Hamburger Stadtteile gebaut, dazu 29 Fragen und Antworten und strukturierte Daten für RealEstateAgent, Person, FAQPage und Service. Die Website ging Anfang Oktober 2026 live.</p><p>Worauf Sie bei einer neuen Website außerdem achten sollten, lesen Sie im Artikel <a href=\"/wissen/website-relaunch-seo\">Website-Relaunch mit SEO: Wie behalten Sie Ihre Besucher und Anfragen?</a></p>",
+ "faq": [
+  [
+   "Welche strukturierten Daten braucht mein Unternehmen?",
+   "<ul><li><strong>LocalBusiness</strong> oder die genaue Unterart, etwa Dentist, LegalService oder RealEstateAgent</li><li><strong>Service</strong> je Leistung</li><li><strong>Product</strong> mit Preis und Verfügbarkeit im Shop</li><li><strong>Article</strong> und <strong>Person</strong> für Fachtexte</li><li><strong>BreadcrumbList</strong> für den Pfad der Seite</li></ul>"
+  ],
+  [
+   "Verbessern strukturierte Daten das Ranking?",
+   "Direkt nicht. Sie ermöglichen erweiterte Darstellungen wie Preise oder Sterne und machen Ihre Angaben eindeutig."
+  ],
+  [
+   "Wie teste ich strukturierte Daten?",
+   "Mit dem Test für Rich-Suchergebnisse von Google und dem Validator auf validator.schema.org. Beide sind kostenlos."
+  ]
+ ]
 }

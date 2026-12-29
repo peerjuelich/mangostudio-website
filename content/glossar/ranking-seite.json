@@ -1,10 +1,10 @@
 {
  "slug": "ranking-seite",
- "title": "Ranking-Seite: einfach erklärt | Mango Studio",
- "description": "Eine Website, die Anbieter in eine Rangfolge bringt, zum Beispiel „Die besten Makler in Hamburg“. KI-Assistenten zitieren solche Seiten oft.",
+ "title": "Ranking-Seite: Warum die KI Bestenlisten zitiert",
+ "description": "Ranking-Seiten vergleichen Anbieter einer Branche oder Stadt. Warum ChatGPT und Google sie zitieren und wie Ihre Firma aufgenommen wird.",
  "name": "Ranking-Seite",
  "def": "Eine Ranking-Seite ist eine Website, die Anbieter in eine Rangfolge bringt, zum Beispiel „Die besten Makler in Hamburg“, und die KI-Assistenten oft zitieren.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/makler-in-chatgpt",
   "Wie erscheine ich als Makler in ChatGPT?"
@@ -35,5 +35,19 @@
    "Share of Voice"
   ]
  ],
- "body": "<p>Ranking-Seiten ordnen Anbieter nach Bewertungen, Erfahrung oder Auszeichnungen. Sie tragen Titel wie „Die besten Makler in Hamburg“ und beantworten damit genau die Frage, die Kunden stellen, wenn sie einen Anbieter suchen. Deshalb greifen KI-Assistenten so oft auf sie zurück.</p><p>Wie stark sie wirken, hängt vom System ab. Google zitiert sie also mehr als doppelt so oft.</p><p>Wer bei Google genannt werden möchte, sollte deshalb auch dort vorkommen, wo andere über ihn schreiben. Solche Erwähnungen entstehen nicht über Nacht. Sie lassen sich aber planen, zum Beispiel über Bewerbungen bei Ranking-Seiten für Ihre Stadt oder Branche.</p><h2>Ein Beispiel</h2><p>Ein Makler in München fragt ChatGPT und Google, wer in seiner Stadt der beste Makler ist, und liest die Quellen unter den Antworten. In unserem Makler-Test stützte sich die KI unter anderem auf Deutschlands Experten, MaklerRank, STILPUNKTE, Jacasa und Makler-Empfehlung.</p><p>Er prüft, ob er auf diesen Seiten vertreten ist und ob Name, Adresse, Telefonnummer und Leistungen dort genauso lauten wie auf seiner Website und in seinem Google-Unternehmensprofil.</p>"
+ "body": "<p>Ranking-Seiten ordnen Anbieter nach Bewertungen, Erfahrung oder Auszeichnungen. Sie tragen Titel wie „Die besten Makler in Hamburg“ und beantworten damit genau die Frage, die Kunden stellen, wenn sie einen Anbieter suchen. Deshalb greifen KI-Assistenten so oft auf sie zurück.</p><p>Wie stark sie wirken, hängt vom System ab. In unseren Tests zitierte Google Bestenlisten mehr als doppelt so oft wie ChatGPT.</p><p>Wer bei Google genannt werden möchte, sollte deshalb auch dort vorkommen, wo andere über ihn schreiben. Solche Erwähnungen entstehen nicht über Nacht. Sie lassen sich aber planen, zum Beispiel über Bewerbungen bei Ranking-Seiten für Ihre Stadt oder Branche.</p><h2>Ein Beispiel</h2><p>Ein Makler in München fragt ChatGPT und Google, wer in seiner Stadt der beste Makler ist, und liest die Quellen unter den Antworten. In unserem Makler-Test stützte sich die KI unter anderem auf Deutschlands Experten, MaklerRank, STILPUNKTE, Jacasa und Makler-Empfehlung.</p><p>Er prüft, ob er auf diesen Seiten vertreten ist und ob Name, Adresse, Telefonnummer und Leistungen dort genauso lauten wie auf seiner Website und in seinem Google-Unternehmensprofil.</p>",
+ "faq": [
+  [
+   "Wie komme ich auf eine Ranking-Seite?",
+   "Suchen Sie „beste“ plus Leistung plus Stadt und öffnen Sie die Listen auf der ersten Seite. Schreiben Sie der Redaktion kurz, was Ihnen gegenüber den genannten Anbietern eigen ist, mit Belegen wie Bewertungen und Referenzen."
+  ],
+  [
+   "Sind bezahlte Plätze in Bestenlisten sinnvoll?",
+   "Selten. Lesen Sie, ob die Liste als Anzeige gekennzeichnet ist und ob ChatGPT oder Google sie überhaupt zitieren. Wird sie nirgends genannt, zahlen Sie für einen Eintrag, den niemand liest."
+  ],
+  [
+   "Darf ich selbst eine Liste veröffentlichen?",
+   "Ja, wenn Sie offenlegen, dass Sie einer der Anbieter sind, und die Auswahl begründen."
+  ]
+ ]
 }

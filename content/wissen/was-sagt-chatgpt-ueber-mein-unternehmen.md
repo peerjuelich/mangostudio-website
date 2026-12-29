@@ -10,6 +10,7 @@ answer_word: prüfe
 reading_time: 18
 offer_page: /kostenloser-check
 written_on: 15.12.2026
+updated_on: 29.12.2026
 ---
 
 <h2>Kurz gesagt</h2>
@@ -166,3 +167,5 @@ Q: Wie viele Durchläufe brauche ich, damit das Ergebnis etwas aussagt?
 A: SparkToro hat laut seinem Beitrag vom Januar 2026 jede Frage etwa 60- bis 100-mal stellen lassen, das ist für einen Betrieb allein kaum zu schaffen. Ein fester Plan mit neun Durchläufen je Frage und Dienst, verteilt auf drei Tage, gibt ein grobes Bild. Entscheidend ist, dass Sie diesen Plan bei jedem Test gleich lassen, damit die Anteile vergleichbar bleiben.
 Q: Wie oft sollte ich den kompletten Test wiederholen?
 A: Ein fester Rhythmus, etwa monatlich, ist ein guter Ausgangspunkt. Zusätzlich lohnt sich ein Durchlauf, nachdem Sie Ihre Website, Ihr Google-Unternehmensprofil oder wichtige Verzeichniseinträge geändert haben. So sehen Sie, ob sich die Antworten danach verändern.
+Q: Wie sehe ich, welche Wettbewerber ChatGPT statt uns empfiehlt?
+A: Fragen Sie nach Ihrer Leistung mit Stadt, ohne Ihren Firmennamen zu nennen, und wiederholen Sie die Frage in neuen Chats. Notieren Sie alle Namen und die Quellen darunter. Wer in den meisten Antworten steht, ist Ihr Maßstab.

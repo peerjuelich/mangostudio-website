@@ -1,10 +1,10 @@
 {
  "slug": "301-weiterleitung",
- "title": "301-Weiterleitung: einfach erklärt | Mango Studio",
- "description": "Eine 301-Weiterleitung schickt Besucher und Suchmaschinen dauerhaft von einer alten Adresse auf eine neue. Sie sorgt dafür, dass alte Links nach einem Umbau weiter ans Ziel führen.",
+ "title": "301-Weiterleitung: Erklärung und Einrichtung",
+ "description": "Eine 301-Weiterleitung schickt Besucher und Google dauerhaft auf eine neue Adresse. Einrichten in WordPress und Shopify, Dauer und typische Fehler.",
  "name": "301-Weiterleitung",
  "def": "Eine 301-Weiterleitung schickt Besucher und Suchmaschinen dauerhaft von einer alten Adresse auf eine neue. Sie sorgt dafür, dass alte Links nach einem Umbau weiter ans Ziel führen.",
- "updated": "15.12.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/website-keine-anfragen",
   "Warum bekomme ich über meine Website keine Anfragen?"
@@ -27,5 +27,23 @@
    "SEO"
   ]
  ],
- "body": "<p>Wenn sich die Adresse einer Seite ändert, etwa bei einem Relaunch, kennt Google noch die alte. Ohne Weiterleitung landen Besucher auf einer Fehlerseite, und die alte Seite verliert ihren Platz in den Suchergebnissen. Die Zahl 301 ist der Code, mit dem der Server „dauerhaft umgezogen“ meldet.</p><p>Vor jedem Umbau lohnt eine Liste aller alten Adressen, die Besucher bringen. Jede bekommt eine passende neue Seite als Ziel. Alles pauschal auf die Startseite zu leiten, hilft wenig, weil Besucher dort nicht finden, was sie gesucht haben.</p><h2>Ein Beispiel</h2><p>Ein Hotel baut seine Website neu, und aus „/zimmer-preise.html“ wird „/zimmer“. Die alte Adresse ist in Reiseportalen und alten Newslettern verlinkt. Mit einer 301-Weiterleitung kommen alle diese Besucher weiter auf der Zimmerseite an.</p><p>Bei einer <a href=\"/leistungen/websites\">neuen Website von uns</a> gehören die Weiterleitungen zum Umzug dazu.</p>"
+ "body": "<p>Wenn sich die Adresse einer Seite ändert, etwa bei einem Relaunch, kennt Google noch die alte. Ohne Weiterleitung landen Besucher auf einer Fehlerseite, und die alte Seite verliert ihren Platz in den Suchergebnissen. Die Zahl 301 ist der Code, mit dem der Server „dauerhaft umgezogen“ meldet.</p><p>Vor jedem Umbau lohnt eine Liste aller alten Adressen, die Besucher bringen. Jede bekommt eine passende neue Seite als Ziel. Alles pauschal auf die Startseite zu leiten, hilft wenig, weil Besucher dort nicht finden, was sie gesucht haben.</p><h2>Ein Beispiel</h2><p>Ein Hotel baut seine Website neu, und aus „/zimmer-preise.html“ wird „/zimmer“. Die alte Adresse ist in Reiseportalen und alten Newslettern verlinkt. Mit einer 301-Weiterleitung kommen alle diese Besucher weiter auf der Zimmerseite an.</p><p>Bei einer <a href=\"/leistungen/websites\">neuen Website von uns</a> gehören die Weiterleitungen zum Umzug dazu.</p>",
+ "faq": [
+  [
+   "Wie richte ich eine 301-Weiterleitung ein?",
+   "In WordPress geht es mit einem Plugin wie Redirection, in Shopify im Bereich Navigation unter URL-Weiterleitungen, in Webflow in den Einstellungen der Website. Auf einem Apache-Server genügt eine Zeile in der .htaccess: Redirect 301 /alte-seite /neue-seite"
+  ],
+  [
+   "Was ist der Unterschied zwischen 301 und 302?",
+   "301 bedeutet dauerhaft umgezogen, 302 nur vorübergehend. Bei einem Relaunch brauchen Sie 301, damit Google die neue Adresse übernimmt."
+  ],
+  [
+   "Wie lange muss eine Weiterleitung bestehen bleiben?",
+   "Google empfiehlt mindestens ein Jahr. Solange andere Websites noch auf die alte Adresse verlinken, lassen Sie sie besser dauerhaft stehen."
+  ],
+  [
+   "Wie prüfe ich, ob eine Weiterleitung funktioniert?",
+   "Rufen Sie die alte Adresse auf und achten Sie darauf, dass Sie in einem Schritt auf der passenden Seite landen. Die URL-Prüfung in der Search Console zeigt, wie Google die Adresse sieht. Den ganzen Umzug übernehmen wir beim <a href=\"/seo-relaunch\">SEO-Relaunch</a>."
+  ]
+ ]
 }

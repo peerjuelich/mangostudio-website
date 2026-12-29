@@ -8,6 +8,8 @@ import Stage from '../components/Stage.astro';
 import Fragen from '../components/Fragen.astro';
 import Stimmen from '../components/Stimmen.astro';
 import { reviews, review } from '../data/reviews.js';
+import Detail from '../components/Detail.astro';
+import { detail } from '../data/detail.js';
 import Cta from '../components/Cta.astro';
 import ResultCard from '../components/ResultCard.astro';
 import { landing, landingBy } from '../data/landing.js';
@@ -23,6 +25,7 @@ const cards = l.cs.map((s) => byslug[s]);
 const said = l.cs.map((s) => storyOf[s]?.quote).find(Boolean), voice = said && { ...reviews.find((r) => r.n === said[1]), q: said[0], n: said[1], r: said[2] };
 const zwei = /web|shop|seo|geo|sicht/.test(l.s) ? review.kirill : review.gary;
 const url = `https://mangostudio.ai/${l.s}`;
+const tief = detail[l.s]?.map(([q, a]) => [q, a.replace(/(\d) €/g, '$1\u00a0€')]), nur = (t) => t.replace(/<\/(p|li)>/g, ' ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const nums = l.pr.map(([n, p, w]) => [n, w, (p.match(/[\d.]+(?=\s€)/) || [])[0]?.replace('.', '')]).filter((x) => x[2]);
 const name = l.city ? `Webdesign und SEO in ${l.city}` : l.c;
 const [, first, rest] = l.a.match(/^(.+?[.?!])(?:\s+(?=[A-ZÄÖÜ])(.+))?$/s);
@@ -30,7 +33,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'Service', name, serviceType: name, description: l.d, url, provider: { '@id': 'https://mangostudio.ai/#organization' }, areaServed: l.city ? { '@type': 'City', name: l.city } : ['DE', 'AT', 'CH'],
     ...(nums.length ? { hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Preise', itemListElement: nums.map(([n, w, v]) => ({ '@type': 'Offer', name: n, ...(w ? { description: w } : {}), priceSpecification: { '@type': 'PriceSpecification', minPrice: v, priceCurrency: 'EUR' }, url })) } } : {}) },
   { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: l.t, datePublished: '2026-12-23', dateModified: updated, author: { '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, inLanguage: 'de' },
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[l.q, l.a], ...l.f].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[l.q, l.a], ...(tief || []).map(([q, a]) => [q, nur(a)]), ...l.f].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: l.p[0], item: 'https://mangostudio.ai' + l.p[1] }, { '@type': 'ListItem', position: 2, name, item: url }] },
 ];
 ---
@@ -72,6 +75,8 @@ const schema = [
       <div class="sv-t"><table><thead><tr>{l.tab.c.map((c, i) => c ? <th scope="col">{c}</th> : <td></td>)}</tr></thead><tbody>{l.tab.r.map(([k, a, b]) => <tr><th scope="row">{k}</th><td data-l={l.tab.c[1]}>{a}</td><td data-l={l.tab.c[2]}>{b}</td></tr>)}</tbody></table></div>
     </div>
   </section>
+
+  {tief && <Detail d={tief} h={`${name} im Detail`} />}
 
   <section class="sx is-tight" id="preise" aria-labelledby="h-pr">
     <div class="wx lnd-a">

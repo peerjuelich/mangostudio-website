@@ -1,10 +1,10 @@
 {
  "slug": "seo",
- "title": "SEO: einfach erklärt | Mango Studio",
- "description": "SEO: die Arbeit an Ihrer Website, damit sie in den normalen Google-Ergebnissen weit oben steht. Warum SEO auch die Grundlage für Nennungen in ChatGPT ist.",
+ "title": "Was ist SEO? Suchmaschinenoptimierung einfach erklärt",
+ "description": "SEO bringt Ihre Website in den Google-Ergebnissen nach oben. Die wichtigsten Maßnahmen, Kosten, Dauer und was Sie selbst erledigen können.",
  "name": "SEO",
  "def": "SEO ist die Optimierung einer Website, damit sie in den normalen Suchergebnissen von Google gut rankt.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/seo-oder-geo",
   "SEO oder GEO: Was ist der Unterschied, und was brauche ich?"
@@ -33,7 +33,37 @@
   [
    "/glossar/local-pack",
    "Local Pack"
+  ],
+  [
+   "/glossar/ki-slop",
+   "KI-Slop"
+  ],
+  [
+   "/glossar/301-weiterleitung",
+   "301-Weiterleitung"
+  ],
+  [
+   "/glossar/indexierung",
+   "Indexierung"
+  ],
+  [
+   "/glossar/e-e-a-t",
+   "E-E-A-T"
   ]
  ],
- "body": "<p>SEO steht für Search Engine Optimization, auf Deutsch Suchmaschinenoptimierung. Dazu gehören eine saubere Technik, schnelle Ladezeiten auch auf dem Handy, klare Texte zu jeder Leistung, ein gepflegtes Google-Unternehmensprofil und Links von anderen Websites.</p><p>Das Ergebnis ist ein Platz in einer Liste. Der Kunde sieht die Treffer und entscheidet selbst, welche Seite er öffnet und wen er anruft. Wer weiter oben steht, wird eher angeklickt.</p><p>SEO ist zugleich die Grundlage für Ihre Sichtbarkeit in KI-Antworten. KI-Assistenten erfinden ihre Antworten nicht aus dem Nichts. Mit Websuche lesen sie Seiten, die eine Suchmaschine vorher gefunden und aufgenommen hat. Die KI von Google nutzt dafür die Suche von Google, ChatGPT die Suche von Bing.</p><p>Eine Seite, die keine Suchmaschine kennt, kann die KI auch nicht zitieren. Messen lässt sich SEO in der Google Search Console. Dort sehen Sie, bei welchen Suchen Ihre Website erscheint, auf welcher Position und wie oft sie angeklickt wird.</p><h2>Ein Beispiel</h2><p>Eine Steuerkanzlei in Hamburg legt für jede Leistung eine eigene Seite mit einem klaren ersten Absatz an. Sie verkleinert große Bilder, damit die Seiten auf dem Handy schnell laden, und prüft das mit dem kostenlosen Tool PageSpeed Insights von Google. In der Search Console sieht sie danach, welche Seiten Klicks bekommen. Am Ende zählt, ob mehr Anfragen kommen.</p><p>Mehr dazu im Artikel <a href=\"/wissen/seo-oder-geo\">SEO oder GEO: Was ist der Unterschied, und was brauche ich?</a></p>"
+ "body": "<p>SEO steht für Search Engine Optimization, auf Deutsch Suchmaschinenoptimierung. Dazu gehören eine saubere Technik, schnelle Ladezeiten auch auf dem Handy, klare Texte zu jeder Leistung, ein gepflegtes Google-Unternehmensprofil und Links von anderen Websites.</p><p>Das Ergebnis ist ein Platz in einer Liste. Der Kunde sieht die Treffer und entscheidet selbst, welche Seite er öffnet und wen er anruft. Wer weiter oben steht, wird eher angeklickt.</p><p>SEO ist zugleich die Grundlage für Ihre Sichtbarkeit in KI-Antworten. KI-Assistenten erfinden ihre Antworten nicht aus dem Nichts. Mit Websuche lesen sie Seiten, die eine Suchmaschine vorher gefunden und aufgenommen hat. Die KI von Google nutzt dafür die Suche von Google, ChatGPT die Suche von Bing.</p><p>Eine Seite, die keine Suchmaschine kennt, kann die KI auch nicht zitieren. Messen lässt sich SEO in der Google Search Console. Dort sehen Sie, bei welchen Suchen Ihre Website erscheint, auf welcher Position und wie oft sie angeklickt wird.</p><h2>Ein Beispiel</h2><p>Eine Steuerkanzlei in Hamburg legt für jede Leistung eine eigene Seite mit einem klaren ersten Absatz an. Sie verkleinert große Bilder, damit die Seiten auf dem Handy schnell laden, und prüft das mit dem kostenlosen Tool PageSpeed Insights von Google. In der Search Console sieht sie danach, welche Seiten Klicks bekommen. Am Ende zählt, ob mehr Anfragen kommen.</p><p>Mehr dazu im Artikel <a href=\"/wissen/seo-oder-geo\">SEO oder GEO: Was ist der Unterschied, und was brauche ich?</a></p>",
+ "faq": [
+  [
+   "Was kostet SEO?",
+   "Laufende Betreuung kostet kleine Unternehmen meist einige hundert bis gut tausend Euro im Monat. Bei uns beginnt sie bei 690 €. Einen Überblick für kleine Betriebe finden Sie unter <a href=\"/seo-agentur-kleine-unternehmen\">SEO-Agentur für kleine Unternehmen</a>."
+  ],
+  [
+   "Wie lange dauert SEO?",
+   "Erste Bewegungen sind oft nach einigen Wochen sichtbar, belastbare Ergebnisse meist nach vier bis zwölf Monaten. Neue Websites brauchen länger als bekannte."
+  ],
+  [
+   "Kann ich SEO selbst machen?",
+   "Den Anfang ja: Google-Unternehmensprofil pflegen, je Leistung eine Seite schreiben, Titel verbessern, Bewertungen sammeln. Hilfe lohnt sich bei Technik, Relaunch und starkem Wettbewerb."
+  ]
+ ]
 }

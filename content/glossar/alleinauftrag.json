@@ -1,13 +1,13 @@
 {
  "slug": "alleinauftrag",
- "title": "Alleinauftrag: einfach erklärt | Mango Studio",
- "description": "Alleinauftrag: der exklusive Auftrag an einen Makler, eine Immobilie zu verkaufen. Eigentümer prüfen vorher bei Google und ChatGPT, wem sie ihn geben.",
+ "title": "Alleinauftrag: Bedeutung für Eigentümer und Makler",
+ "description": "Beim Alleinauftrag verkauft nur ein Makler Ihre Immobilie. Unterschied zum qualifizierten Alleinauftrag, übliche Laufzeit und was Makler dafür tun.",
  "name": "Alleinauftrag",
  "def": "Ein Alleinauftrag ist ein exklusiver Auftrag an einen Immobilienmakler, eine Immobilie zu verkaufen.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/webdesign-immobilienmakler",
-  "Webdesign für Immobilienmakler: Was braucht eine Website, die Eigentümer-Anfragen bringt?"
+  "Makler-Website: Welche Seiten bringen Eigentümer-Anfragen?"
  ],
  "related": [
   [
@@ -35,5 +35,19 @@
    "Local Pack"
   ]
  ],
- "body": "<p>Mit einem Alleinauftrag legt ein Eigentümer den Verkauf seiner Immobilie in die Hände eines einzigen Maklers. Er entscheidet sich also für eine Person, der er vertraut.</p><p>Bei dieser Wahl achten Eigentümer etwa auf Erfahrung im Stadtteil, die Art der Bewertung, den Vermarktungsplan und die Vertragslaufzeit. Und weil sie einen fremden Menschen in ihr Haus lassen, wollen sie vorher sehen, wer kommt.</p><p>Heute fragen Eigentümer Google, welcher Makler in ihrer Stadt gut ist. Sie fragen dasselbe auch ChatGPT. In unserem Test mit 48 Antworten in sechs Städten hatten alle Makler unter den ersten fünf Nennungen von ChatGPT mehr als 100 Google-Bewertungen.</p><p>Portale machten weniger als 2 % der Quellen aus. Ob Ihr Name dabei ist, entscheiden Ihre eigene Website und Ihr Google-Profil. Weil ein einziger Verkaufsauftrag eine hohe Provision bringt, rechnet sich eine Investition in Ihre Sichtbarkeit schon bei wenigen zusätzlichen Aufträgen.</p><h2>Ein Beispiel</h2><p>Ein Makler in Hannover zeigt auf seiner Website sein Team mit Fotos, Namen, Erfahrung und Zuständigkeit. Daneben stehen seine Google-Bewertungen, gut sichtbar und mit Link zum Profil.</p><p>Ein Ratgeber zur Maklerwahl erklärt mit klaren Kriterien statt Eigenlob, worauf Eigentümer achten sollten. So sieht ein Eigentümer schon vor dem ersten Anruf, wer zu ihm nach Hause kommt und ob andere zufrieden waren.</p><p>Mehr dazu im Artikel <a href=\"/wissen/webdesign-immobilienmakler\">Webdesign für Immobilienmakler: Was braucht eine Website, die Eigentümer-Anfragen bringt?</a></p>"
+ "body": "<p>Mit einem Alleinauftrag legt ein Eigentümer den Verkauf seiner Immobilie in die Hände eines einzigen Maklers. Er entscheidet sich also für eine Person, der er vertraut.</p><p>Bei dieser Wahl achten Eigentümer etwa auf Erfahrung im Stadtteil, die Art der Bewertung, den Vermarktungsplan und die Vertragslaufzeit. Und weil sie einen fremden Menschen in ihr Haus lassen, wollen sie vorher sehen, wer kommt.</p><p>Heute fragen Eigentümer Google, welcher Makler in ihrer Stadt gut ist. Sie fragen dasselbe auch ChatGPT. In unserem Test mit 48 Antworten in sechs Städten hatten alle Makler unter den ersten fünf Nennungen von ChatGPT mehr als 100 Google-Bewertungen.</p><p>Portale machten weniger als 2 % der Quellen aus. Ob Ihr Name dabei ist, entscheiden Ihre eigene Website und Ihr Google-Profil. Weil ein einziger Verkaufsauftrag eine hohe Provision bringt, rechnet sich eine Investition in Ihre Sichtbarkeit schon bei wenigen zusätzlichen Aufträgen.</p><h2>Ein Beispiel</h2><p>Ein Makler in Hannover zeigt auf seiner Website sein Team mit Fotos, Namen, Erfahrung und Zuständigkeit. Daneben stehen seine Google-Bewertungen, gut sichtbar und mit Link zum Profil.</p><p>Ein Ratgeber zur Maklerwahl erklärt mit klaren Kriterien statt Eigenlob, worauf Eigentümer achten sollten. So sieht ein Eigentümer schon vor dem ersten Anruf, wer zu ihm nach Hause kommt und ob andere zufrieden waren.</p><p>Mehr dazu im Artikel <a href=\"/wissen/webdesign-immobilienmakler\">Makler-Website: Welche Seiten bringen Eigentümer-Anfragen?</a></p>",
+ "faq": [
+  [
+   "Was ist der Unterschied zwischen einfachem und qualifiziertem Alleinauftrag?",
+   "Beim einfachen Alleinauftrag darf der Eigentümer noch selbst verkaufen, aber keinen zweiten Makler beauftragen. Beim qualifizierten Alleinauftrag verpflichtet er sich, alle Interessenten an seinen Makler zu verweisen."
+  ],
+  [
+   "Wie lange läuft ein Alleinauftrag?",
+   "Üblich sind etwa sechs Monate. Die Laufzeit wird im Vertrag vereinbart, ebenso, was danach gilt."
+  ],
+  [
+   "Wie gewinnen Makler mehr Alleinaufträge?",
+   "Eigentümer geben ihn dem Büro, dem sie vor dem ersten Treffen schon vertrauen. Dafür zählen Bewertungen, eigene Ortsseiten, ein Gesicht und eine verständliche Seite zur Immobilienbewertung. Wie das zusammenspielt, zeigt unsere Seite <a href=\"/seo-immobilienmakler\">SEO für Immobilienmakler</a>."
+  ]
+ ]
 }

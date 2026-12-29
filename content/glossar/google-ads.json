@@ -1,10 +1,10 @@
 {
  "slug": "google-ads",
- "title": "Google Ads: einfach erklärt | Mango Studio",
- "description": "Google Ads ist das Anzeigenprogramm von Google: Sie zahlen dafür, dass Ihre Anzeige über oder unter den normalen Suchergebnissen steht, meist pro Klick.",
+ "title": "Google Ads: Kosten, Aufbau und wann sie sich lohnen",
+ "description": "Google Ads zeigen Ihre Anzeige genau dann, wenn jemand nach Ihrer Leistung sucht. Wie sie funktionieren und wann sie sich für kleine Betriebe lohnen.",
  "name": "Google Ads",
  "def": "Google Ads ist das Anzeigenprogramm von Google: Sie zahlen dafür, dass Ihre Anzeige über oder unter den normalen Suchergebnissen steht, meist pro Klick.",
- "updated": "15.12.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/lohnt-sich-seo-noch",
   "Lohnt sich SEO noch, wenn alle ChatGPT nutzen?"
@@ -27,5 +27,19 @@
    "Google-Unternehmensprofil"
   ]
  ],
- "body": "<p>Bei Google Ads legen Sie fest, bei welchen Suchen Ihre Anzeige erscheinen soll, in welcher Region und mit welchem Tagesbudget. Google kennzeichnet diese Ergebnisse als „Gesponsert“. Abgerechnet wird in der Regel erst, wenn jemand klickt.</p><p>Anzeigen wirken sofort und hören auf, sobald das Budget endet. SEO wirkt langsamer und bleibt. Viele Betriebe nutzen deshalb beides: Anzeigen für Suchen, bei denen jemand jetzt einen Anbieter braucht, und die eigene Website für alles, was Kunden vorher wissen wollen.</p><p>Entscheidend ist, woran Sie die Anzeigen messen. Klicks allein sagen wenig. Zählen Sie Anrufe, Formulare und Buchungen, die aus einer Anzeige entstehen.</p><h2>Ein Beispiel</h2><p>Ein Schlüsseldienst schaltet Anzeigen für „Schlüsseldienst Notdienst“ in seiner Stadt und nur zu den Zeiten, in denen jemand ans Telefon geht. Jeder Anruf aus der Anzeige wird gezählt, und Suchbegriffe ohne Anrufe fliegen nach vier Wochen raus.</p><p>Wie wir Anzeigen betreuen, steht auf der Seite <a href=\"/leistungen/google-ads\">Google Ads ab 490 € im Monat</a>.</p>"
+ "body": "<p>Bei Google Ads legen Sie fest, bei welchen Suchen Ihre Anzeige erscheinen soll, in welcher Region und mit welchem Tagesbudget. Google kennzeichnet diese Ergebnisse als „Gesponsert“. Abgerechnet wird in der Regel erst, wenn jemand klickt.</p><p>Anzeigen wirken sofort und hören auf, sobald das Budget endet. SEO wirkt langsamer und bleibt. Viele Betriebe nutzen deshalb beides: Anzeigen für Suchen, bei denen jemand jetzt einen Anbieter braucht, und die eigene Website für alles, was Kunden vorher wissen wollen.</p><p>Entscheidend ist, woran Sie die Anzeigen messen. Klicks allein sagen wenig. Zählen Sie Anrufe, Formulare und Buchungen, die aus einer Anzeige entstehen.</p><h2>Ein Beispiel</h2><p>Ein Schlüsseldienst schaltet Anzeigen für „Schlüsseldienst Notdienst“ in seiner Stadt und nur zu den Zeiten, in denen jemand ans Telefon geht. Jeder Anruf aus der Anzeige wird gezählt, und Suchbegriffe ohne Anrufe fliegen nach vier Wochen raus.</p><p>Wie wir Anzeigen betreuen, steht auf der Seite <a href=\"/leistungen/google-ads\">Google Ads ab 490 € im Monat</a>.</p>",
+ "faq": [
+  [
+   "Lohnen sich Google Ads für kleine Unternehmen?",
+   "Ja, wenn ein Auftrag genug einbringt und Kunden aktiv nach Ihrer Leistung suchen. Notdienste, Handwerk, Praxen und Beratung passen gut. Für Produkte, nach denen noch niemand sucht, sind andere Kanäle besser."
+  ],
+  [
+   "Was ist der Unterschied zwischen Google Ads und SEO?",
+   "Anzeigen stehen sofort oben und verschwinden, sobald Sie aufhören zu zahlen. SEO braucht Monate, dafür kosten die Klicks danach nichts. Mit Ads finden Sie schnell heraus, welche Suchbegriffe Anfragen bringen, und bauen dafür eigene Seiten."
+  ],
+  [
+   "Was sind die häufigsten Fehler bei Google Ads?",
+   "<ul><li>Alle Klicks landen auf der Startseite.</li><li>Anrufe und Formulare werden nicht gemessen.</li><li>Unpassende Suchbegriffe sind nicht ausgeschlossen.</li><li>Die Anzeige läuft, wenn niemand ans Telefon geht.</li></ul>"
+  ]
+ ]
 }

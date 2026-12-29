@@ -1,13 +1,13 @@
 {
  "slug": "immobilienbewertung",
- "title": "Immobilienbewertung: einfach erklärt | Mango Studio",
- "description": "Immobilienbewertung: die Schätzung des Marktwerts, oft der erste Kontakt von Eigentümer und Makler. Warum ChatGPT hier in 4 von 6 Städten keinen Makler nennt.",
+ "title": "Immobilienbewertung: Verfahren, Kosten und wer sie macht",
+ "description": "Was ist meine Immobilie wert? Die drei Verfahren der Immobilienbewertung, der Unterschied zwischen Makler und Gutachter und was Eigentümer zahlen.",
  "name": "Immobilienbewertung",
  "def": "Immobilienbewertung ist die Schätzung des Marktwerts einer Immobilie, oft der erste Kontakt zwischen Eigentümer und Makler.",
- "updated": "08.11.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/webdesign-immobilienmakler",
-  "Webdesign für Immobilienmakler: Was braucht eine Website, die Eigentümer-Anfragen bringt?"
+  "Makler-Website: Welche Seiten bringen Eigentümer-Anfragen?"
  ],
  "related": [
   [
@@ -35,5 +35,19 @@
    "Ranking-Seite"
   ]
  ],
- "body": "<p>Bei einer Immobilienbewertung geht es um eine einfache Frage: Was ist mein Haus oder meine Wohnung heute wert? Ein Eigentümer verkauft seine Immobilie meist nur ein- oder zweimal im Leben.</p><p>Bevor er einen Makler anruft, will er genau das wissen. Wer eine Bewertung anfragt, überlegt oft, ob er verkaufen soll. Für Sie als Makler ist diese Anfrage deshalb der Moment, in dem ein Eigentümer Sie kennenlernt.</p><p>Dieselbe Frage stellen Eigentümer heute auch ChatGPT und Google. Bei Fragen wie „Wer kann mein Haus in Hannover bewerten?“ nannte ChatGPT in unserem Test in vier von sechs Städten nur Sachverständige und keinen einzigen Makler.</p><p>Offenbar fehlte der KI dort eine Seite eines Maklers, die diese Frage klar beantwortet. Wenn die KI an dieser Stelle nur Sachverständige nennt, landet der Eigentümer nicht bei Ihnen.</p><h2>Ein Beispiel</h2><p>Ein Makler in Lüneburg legt eine eigene Seite zur Immobilienbewertung an. Darauf erklärt er, wie er bewertet, was es kostet und wie lange es dauert. Die Seite beantwortet damit genau die Frage, die Eigentümer stellen, und sie gibt der KI etwas, worauf sie sich stützen kann. Dazu kommt eine Seite pro Stadtteil, damit Eigentümer sehen, dass er ihre Gegend kennt.</p><p>Mehr dazu im Artikel <a href=\"/wissen/webdesign-immobilienmakler\">Webdesign für Immobilienmakler: Was braucht eine Website, die Eigentümer-Anfragen bringt?</a></p>"
+ "body": "<p>Bei einer Immobilienbewertung geht es um eine einfache Frage: Was ist mein Haus oder meine Wohnung heute wert? Ein Eigentümer verkauft seine Immobilie meist nur ein- oder zweimal im Leben.</p><p>Bevor er einen Makler anruft, will er genau das wissen. Wer eine Bewertung anfragt, überlegt oft, ob er verkaufen soll. Für Sie als Makler ist diese Anfrage deshalb der Moment, in dem ein Eigentümer Sie kennenlernt.</p><p>Dieselbe Frage stellen Eigentümer heute auch ChatGPT und Google. Bei Fragen wie „Wer kann mein Haus in Hannover bewerten?“ nannte ChatGPT in unserem Test in vier von sechs Städten nur Sachverständige und keinen einzigen Makler.</p><p>Offenbar fehlte der KI dort eine Seite eines Maklers, die diese Frage klar beantwortet. Wenn die KI an dieser Stelle nur Sachverständige nennt, landet der Eigentümer nicht bei Ihnen.</p><h2>Ein Beispiel</h2><p>Ein Makler in Lüneburg legt eine eigene Seite zur Immobilienbewertung an. Darauf erklärt er, wie er bewertet, was es kostet und wie lange es dauert. Die Seite beantwortet damit genau die Frage, die Eigentümer stellen, und sie gibt der KI etwas, worauf sie sich stützen kann. Dazu kommt eine Seite pro Stadtteil, damit Eigentümer sehen, dass er ihre Gegend kennt.</p><p>Mehr dazu im Artikel <a href=\"/wissen/webdesign-immobilienmakler\">Makler-Website: Welche Seiten bringen Eigentümer-Anfragen?</a></p>",
+ "faq": [
+  [
+   "Welche Verfahren gibt es bei der Immobilienbewertung?",
+   "<ul><li><strong>Vergleichswert:</strong> Preise ähnlicher Objekte, üblich bei Wohnungen und Reihenhäusern</li><li><strong>Sachwert:</strong> Bodenwert plus Wert des Gebäudes, üblich beim selbst genutzten Einfamilienhaus</li><li><strong>Ertragswert:</strong> aus den Mieteinnahmen, üblich bei Miethäusern und Gewerbe</li></ul>Geregelt sind sie in der Immobilienwertermittlungsverordnung."
+  ],
+  [
+   "Makler oder Gutachter: Wen brauche ich?",
+   "Für einen Verkauf genügt meist die Einschätzung eines Maklers, der die Gegend kennt. Vor Gericht, bei Erbstreit oder gegenüber dem Finanzamt brauchen Sie in der Regel ein Gutachten eines Sachverständigen."
+  ],
+  [
+   "Wie bekommen Makler mehr Anfragen zur Bewertung?",
+   "Mit einer eigenen Seite je Ort, die Ablauf, Dauer und Ansprechpartner nennt. Fischer &amp; Geserich in Berlin wurde bei Google zuerst 42-mal am Tag gezeigt, rund zwei Monate nach dem Start der neuen Website mit solchen Seiten 1.017-mal. Mehr dazu: <a href=\"/seo-immobilienmakler\">SEO für Immobilienmakler</a>."
+  ]
+ ]
 }

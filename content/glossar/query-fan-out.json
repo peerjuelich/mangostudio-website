@@ -1,10 +1,10 @@
 {
  "slug": "query-fan-out",
- "title": "Query Fan-out: einfach erklärt | Mango Studio",
- "description": "Query Fan-out heißt, dass eine KI-Suche eine Frage in mehrere Teilfragen zerlegt, zu jeder eine eigene Suche startet und die Ergebnisse zu einer Antwort zusammenführt.",
+ "title": "Query Fan-out: Wie die Google-KI eine Frage zerlegt",
+ "description": "Beim Query Fan-out macht die KI aus einer Frage viele Suchen. Was das für Ihre Website heißt, mit Beispiel und einer Liste für eigene Seiten.",
  "name": "Query Fan-out",
  "def": "Query Fan-out heißt, dass eine KI-Suche eine Frage in mehrere Teilfragen zerlegt, zu jeder eine eigene Suche startet und die Ergebnisse zu einer Antwort zusammenführt.",
- "updated": "15.12.2026",
+ "updated": "29.12.2026",
  "article": [
   "/wissen/google-ki-uebersicht-erscheinen",
   "Wie komme ich in die KI-Übersicht von Google?"
@@ -27,5 +27,19 @@
    "Zitierte Quelle"
   ]
  ],
- "body": "<p>Google beschreibt dieses Verfahren für seinen KI-Modus. Aus einer Frage wie „Welcher Makler in Hamburg ist gut für eine geerbte Wohnung?“ werden im Hintergrund mehrere Suchen, etwa nach Maklern in Hamburg, nach Bewertungen, nach Erbimmobilien und nach Kosten. Die Antwort stützt sich dann auf Seiten aus allen diesen Suchen.</p><p>Für Ihr Unternehmen folgt daraus, dass eine einzige gute Startseite nicht reicht. Genannt wird eher, wer zu den Teilfragen eigene, klare Seiten hat: eine Seite pro Leistung, eine pro Ort oder Stadtteil und Antworten auf die Fragen, die Kunden vor dem Auftrag stellen.</p><h2>Ein Beispiel</h2><p>Ein Pilatesstudio in Wien hat bisher nur eine Seite mit allen Kursen. Es legt eigene Seiten für Reformer Pilates, für Einsteiger und für Preise an. Bei einer Frage nach „Reformer Pilates für Anfänger in Wien mit Probestunde“ findet die KI nun zu jeder Teilfrage eine passende Seite des Studios.</p><p>Welche Fragen Ihre Kunden stellen und wo Ihnen Seiten fehlen, zeigt die <a href=\"/leistungen/sichtbarkeit-google-ki\">Sichtbarkeits-Analyse ab 990 €</a>.</p>"
+ "body": "<p>Google beschreibt dieses Verfahren für seinen KI-Modus. Aus einer Frage wie „Welcher Makler in Hamburg ist gut für eine geerbte Wohnung?“ werden im Hintergrund mehrere Suchen, etwa nach Maklern in Hamburg, nach Bewertungen, nach Erbimmobilien und nach Kosten. Die Antwort stützt sich dann auf Seiten aus allen diesen Suchen.</p><p>Für Ihr Unternehmen folgt daraus, dass eine einzige gute Startseite nicht reicht. Genannt wird eher, wer zu den Teilfragen eigene, klare Seiten hat: eine Seite pro Leistung, eine pro Ort oder Stadtteil und Antworten auf die Fragen, die Kunden vor dem Auftrag stellen.</p><h2>Ein Beispiel</h2><p>Ein Pilatesstudio in Wien hat bisher nur eine Seite mit allen Kursen. Es legt eigene Seiten für Reformer Pilates, für Einsteiger und für Preise an. Bei einer Frage nach „Reformer Pilates für Anfänger in Wien mit Probestunde“ findet die KI nun zu jeder Teilfrage eine passende Seite des Studios.</p><p>Welche Fragen Ihre Kunden stellen und wo Ihnen Seiten fehlen, zeigt die <a href=\"/leistungen/sichtbarkeit-google-ki\">Sichtbarkeits-Analyse ab 990 €</a>.</p>",
+ "faq": [
+  [
+   "Wie finde ich die Teilfragen meiner Kunden?",
+   "Stellen Sie Ihre wichtigste Kundenfrage im KI-Modus und lesen Sie, welche Punkte die Antwort behandelt. Dazu kommen „Ähnliche Fragen“ bei Google und die Fragen, die am Telefon immer wieder gestellt werden."
+  ],
+  [
+   "Muss ich für jede Teilfrage eine eigene Seite bauen?",
+   "Nein. Große Themen wie eine Leistung oder ein Ort verdienen eine eigene Seite. Kleinere Fragen beantworten Sie als Abschnitt mit eigener Überschrift auf derselben Seite."
+  ],
+  [
+   "Nutzt ChatGPT auch Query Fan-out?",
+   "Auch ChatGPT formuliert Fragen um und startet bei der Websuche oft mehrere Suchanfragen. Der Begriff selbst stammt von Google."
+  ]
+ ]
 }

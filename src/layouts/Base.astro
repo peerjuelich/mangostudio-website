@@ -35,7 +35,10 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
 import { serviceGroups } from '../data/nav.js';
-const { title: rawTitle, description: rawDesc, schema = [], type = 'website', preloadImg, preloadPhone } = Astro.props;
+import { meta } from '../data/meta.js';
+const own = meta[Astro.url.pathname.replace(/(\/index)?(\.html)?\/?$/, '') || '/'] || [];
+const { schema = [], type = 'website', preloadImg, preloadPhone } = Astro.props;
+const rawTitle = own[1] || Astro.props.title, rawDesc = own[0] || Astro.props.description;
 const services = serviceGroups.flatMap((g) => g.items).map(([n, , u]) => [n, u]);
 const clamp = (t = '') => { if (t.length <= 160) return t; const c = t.slice(0, 158); const d = c.lastIndexOf('. '); return d > 90 ? c.slice(0, d + 1) : c.slice(0, c.lastIndexOf(' ')) + '…'; };
 const description = clamp(rawDesc);
