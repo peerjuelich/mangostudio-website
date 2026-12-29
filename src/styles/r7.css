@@ -7,11 +7,7 @@
 @media (max-width: 900px) { .q-z6 .qz .qz-g.qz-g { padding-bottom: 3em; } .q-z6 .qz ol span { padding-right: 0; } }
 /* (12, 4) laptops: the large picture of a section leaves room for the headline above it and the row below it */
 @media (min-width: 901px) and (max-height: 1000px) {
-  .sv-o .wg-c.wg-c.is-one { height: clamp(330px, calc(100svh - 500px), 470px); }
-  .sv-o .wg-c.is-one.c0 .win { left: 6em; width: 82em; } .sv-o .wg-c.is-one.c0 .fon.is-web { right: 7em; }
-  .sv-o .wg-c.is-one.c3 .wg-v > :not(.tos) { translate: 15em 0; }
   .sv-o .wg-c.is-one ~ .sv-l.sv-l, .sv-o .sv-l.sv-l.is-5 { margin-top: 30px; }
-  .sv-o.is-list .sv-l.is-5 > li { padding-bottom: 18px !important; } .sv-o.is-list .sv-l.is-5 .szn { height: 186px; } .sv-o.is-list .sv-l.is-5 .szn > :not(img) { zoom: .84; }
   .sv-o.is-finanz .fnz-s > .fz .fz-i { font-size: min(calc(100cqw / 82), calc((100svh - 330px) / 42)); } .sv-o.is-finanz .fnz-s { margin-top: 18px; }
   .cl-w .fnz-s > .fz.pu .fz-i { font-size: min(calc(100cqw / 82), calc((100svh - 250px) / 45)); }
   .dms.dms.is-8 { gap: 18px 20px; } .dms.is-8 img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 0; }
