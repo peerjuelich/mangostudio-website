@@ -5,7 +5,7 @@ import { serviceGroups, industries, insightLinks } from '../data/nav.js';
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
 const home = path === '/' || path.endsWith('/index');
 const at = (p) => path === p || path.startsWith(p + '/');
-const pic = (u) => `/m/menu-${u.split('/').pop()}.webp`;
+const pic = (u) => `/m/mv-${u.split('/').pop()}.webp`; // screenshots of the page itself, made with tools/menu-bilder.mjs
 const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
 ---
 <header class:list={['hd', home && 'is-top']} data-hd>
@@ -30,7 +30,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
             <div><p>{g.h}</p><ul>{g.items.map(([n, d, u]) => <li><a href={u} data-pic={pic(u)}><b>{n}</b><span>{d}</span></a></li>)}</ul></div>
           ))}
         </div>
-        <a class="nvp-v" href="/leistungen"><img data-src={pic(serviceGroups[0].items[0][2])} alt="" width="680" height="578" /><span>Alle Leistungen</span></a>
+        <a class="nvp-v" href="/leistungen"><img data-src={pic(serviceGroups[0].items[0][2])} alt="" width="640" height="768" /><span>Alle Leistungen</span></a>
         <a class="nvp-k" href="/kostenloser-check"><b>Wen empfiehlt ChatGPT statt Ihnen?</b><span class="nvp-ki" aria-hidden="true"><i>Wer ist gut in meiner Nähe?</i><ol><li><u style="width:74%"></u></li><li><u style="width:58%"></u></li><li class="is-q">Ihr Betrieb?</li></ol></span><em>Kostenlos prüfen</em></a>
       </div>
       <div class="nvp is-br" id="hd-m-b" hidden>
@@ -89,7 +89,7 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
   (function () {
     var h = document.querySelector('[data-hd]'); if (!h) return;
     if (h.classList.contains('is-top')) { var top = function () { h.classList.toggle('is-top', window.scrollY < 24); }; window.addEventListener('scroll', top, { passive: true }); top(); }
-    var open = null, timer;
+    var open = null, timer, tone = function (u) { return u.indexOf('/m/mv-') ? u : u.replace('.webp', (document.documentElement.lang === 'en' ? '-en' : '') + (window.matchMedia('(prefers-color-scheme: dark)').matches ? '-d' : '') + '.webp'); };
     var btn = function (id) { return h.querySelector('[data-hd-open="' + id + '"]'); };
     var gone, fine = window.matchMedia('(hover: hover) and (min-width: 1024px)');
     var hide = function () {
@@ -100,12 +100,12 @@ const inBranche = industries.some(([, , u]) => path === u) || at('/branchen');
       clearTimeout(timer); if (open === id) return; clearTimeout(gone);
       [].forEach.call(h.querySelectorAll('.nvp'), function (x) { x.hidden = x.id !== id; });
       if (open) btn(open).setAttribute('aria-expanded', 'false');
-      var m = document.getElementById(id); [].forEach.call(m.querySelectorAll('img[data-src]'), function (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); });
+      var m = document.getElementById(id); [].forEach.call(m.querySelectorAll('img[data-src]'), function (i) { i.src = tone(i.getAttribute('data-src')); i.removeAttribute('data-src'); });
       btn(id).setAttribute('aria-expanded', 'true'); open = id; h.classList.add('is-open');
     };
     // The picture follows the pointer: every service and every trade shows its own.
     [].forEach.call(h.querySelectorAll('[data-pic]'), function (a) {
-      var on = function () { var i = a.closest('.nvp').querySelector('.nvp-v img'), u = a.getAttribute('data-pic'); if (i.getAttribute('src') === u) return; var n = new Image(); n.onload = function () { i.src = u; i.classList.remove('is-in'); void i.offsetWidth; i.classList.add('is-in'); }; n.src = u; };
+      var on = function () { var i = a.closest('.nvp').querySelector('.nvp-v img'), u = tone(a.getAttribute('data-pic')); if (i.getAttribute('src') === u) return; var n = new Image(); n.onload = function () { i.src = u; i.classList.remove('is-in'); void i.offsetWidth; i.classList.add('is-in'); }; n.src = u; };
       a.addEventListener('mouseenter', on); a.addEventListener('focus', on);
     });
     var isl = h.querySelector('.isl'); isl.addEventListener('mouseenter', function () { clearTimeout(timer); }); isl.addEventListener('mouseleave', function () { if (fine.matches && open) later(); });

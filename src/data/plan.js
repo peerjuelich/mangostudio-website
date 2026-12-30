@@ -1,7 +1,7 @@
 // The website plan for 39 euros (idea from the TikTok lives, review of 27 December 2026).
-// PAY: Peer's Stripe payment link. As long as it is empty, the page takes the order and we send the link by WhatsApp.
+// PAY: Peer's Stripe payment link. If it is ever empty, the page takes the order and we send the link by WhatsApp.
 // In Stripe: after payment redirect to https://mangostudio.ai/website-plan/danke (English buyers: the page itself offers English).
-export const PAY = '';
+export const PAY = 'https://pay.mangostudio.ai/b/aFadR9cgF3h3bNo9CY1gs0z';
 export const tools = ['Claude', 'ChatGPT', 'Lovable', 'Cursor', 'v0 oder Bolt', 'WordPress oder Baukasten', 'Weiß ich nicht'];
 // The example in the plan viewer: invented dog salon. [title, what is wrong, why it matters, prompt paragraphs, how to see that it worked]
 export const fixes = [

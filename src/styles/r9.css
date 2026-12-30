@@ -1,0 +1,16 @@
+/* Peer's list of 31 December 2026 */
+/* 1. "Wann sich das für Sie lohnt" stands on a photo, so the widgets have blurred colours: a dark base with one soft glow, another tone per card */
+.szn.is-ton { --t: rgb(52 38 30); --t1: rgb(150 96 66 / .72); --t2: rgb(20 15 12); background: radial-gradient(72% 74% at 84% 6%, var(--t1), transparent 76%), radial-gradient(84% 80% at 6% 100%, var(--t2), transparent 78%), var(--t) !important; }
+.szn.is-t2 { --t: rgb(29 41 37); --t1: rgb(80 120 108 / .72); --t2: rgb(12 18 17); } .szn.is-t3 { --t: rgb(47 41 26); --t1: rgb(146 118 62 / .68); --t2: rgb(19 16 10); }
+.szn.szn.is-ton::after { background: none !important; } .szn.is-ton::before { background: none !important; }
+/* 2. The picture in the menu is a screenshot in the card's own shape, its name stands below it */
+#hd-m-l .nvp-v { display: flex; flex-direction: column; align-self: start; min-height: 0; background: var(--panel); color: var(--ink); } #hd-m-l .nvp-v::after { content: none; }
+#hd-m-l .nvp-v img { position: static; width: 100%; height: auto; aspect-ratio: 640 / 768; object-fit: cover; } #hd-m-l .nvp-v:hover img { scale: none; } #hd-m-l .nvp-v span { position: static; padding: 13px 16px 14px; font-size: 17px; }
+/* 3 and 4. People on the left, calm space under the text */
+@media (min-width: 901px) { .phx.phx.phx.is-voll:is(.v-kanzlei, .v-versicherung) img { width: 100%; object-position: 0 34%; } .phx.phx.phx.is-voll.v-kanzlei img { width: 108%; } .phx.phx.phx.is-voll.v-versicherung img { object-position: 0 22%; } }
+@media (max-width: 900px) { .phx.phx.phx.is-voll.v-kanzlei img { object-position: 17% 0; } .phx.phx.phx.is-voll.v-versicherung img { height: 66%; object-position: 4% 0; -webkit-mask: linear-gradient(#000 62%, transparent); mask: linear-gradient(#000 62%, transparent); } }
+/* 5. Kundenergebnisse opens like the client pages: one photo over the whole screen below the menu */
+.is-erg.cl-h.cl-h.cl-h { min-height: min(calc(100svh - 104px), 1100px); } .is-erg.cl-h .b-ember { color: rgb(18 18 18) !important; } .is-erg .ph-b { margin-top: 32px; } .is-erg.cl-h .cl-p { object-position: 40% 70%; }
+/* 6. LinkedIn and Google take turns, every card has the same size */
+.lauf.is-misch li { width: min(620px, 78vw); } @media (max-width: 900px) { .lauf.is-misch li { width: 84vw; max-width: 360px; } }
+.lauf.is-misch figcaption > a { flex: none; white-space: nowrap; } .lauf.is-gross .rvw:has(a[href*="google"]) figcaption > i { background: rgb(238 235 229); color: rgb(24 23 21); }

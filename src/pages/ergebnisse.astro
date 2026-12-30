@@ -8,7 +8,8 @@ import { google } from '../data/reviews.js';
 const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: stories.filter((s) => !s.of).map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.h, url: `https://mangostudio.ai/ergebnisse/${s.slug}` })) }];
 ---
 <Base title="Kundenergebnisse: Was wir gebaut haben | Mango Studio" description="Zwölf Kunden, ausführlich erzählt: wer sie sind, was sie brauchten und was wir für sie gebaut haben. Von der neuen Website in Berlin bis zum Online-Shop in Neuseeland." schema={schema}>
-  <section class="ph" aria-labelledby="h1">
+  <section class="ph st-h cl-h is-erg" aria-labelledby="h1">
+    <img class="cl-p" src="/m/ort-alster.webp" alt="Die Binnenalster in Hamburg mit Rathaus und Fontäne" fetchpriority="high" width="1920" height="1080" />
     <div class="wx">
       <h1 id="h1">Was wir für unsere Kunden gebaut haben.</h1>
       <p class="ph-l">Zwölf Unternehmen, von der Maklerin in Hamburg bis zum Kaffee-Shop in Neuseeland. Lesen Sie, wer sie sind, was ihnen gefehlt hat und was heute anders läuft.</p>

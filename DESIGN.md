@@ -179,3 +179,6 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 ## 31 December 2026: the check and the website plan
 - `/kostenloser-check` is the home of the former audit.mangostudio.ai: four questions, one tap each, then the contact fields (`public/js/check-form.js`, `check.css`). Short addresses `/audit` and `/en/audit`. `?src=`, `?website=`, `?von=`, `?thema=` keep working.
 - `/website-plan` sells the plan for 39 €. Peer's Stripe payment link goes into `PAY` in `src/data/plan.js`. While it is empty, the order is taken and the link follows by WhatsApp. Stripe sends buyers to `/website-plan/danke`.
+
+## 31 December 2026, second list by Peer
+- `r9.css`. Widgets on a photo section take `ton` (blurred colours) instead of a photo. Menu previews: `node tools/menu-bilder.mjs URL` retakes all 40 after a service page changes. `Stimmen karten misch` alternates LinkedIn and Google.
