@@ -5287,3 +5287,11 @@ Jesús Agamez ist Mitgründer von Mango Studio und verantwortet Strategie, Marke
 Aus eingescannten Büchern wird in rund einer Stunde eine fertige Übersetzung im selben Layout. So arbeitet der KI-Übersetzer für den Michaelshof Sammatz.	Scanned books become a finished translation in the same layout in about an hour. This is how the AI translator works for Michaelshof Sammatz.
 So⁠	Sun
 Hochzeit Kern	Kern wedding
+GEO-Agentur Österreich	GEO agency Austria
+KI-Agentur Österreich	AI agency Austria
+KI-Agentur Schweiz	AI agency Switzerland
+Marketing für Immobilienmakler in Österreich	Marketing for estate agents in Austria
+Marketing für Immobilienmakler in der Schweiz	Marketing for estate agents in Switzerland
+CRM programmieren lassen	Custom CRM development
+Marketing-Agentur für Immobilienmakler: SEO, Website, KI	Marketing agency for estate agents: SEO, website, AI
+KI-Automatisierung für Unternehmen: Agentur mit Festpreis	AI automation for businesses: an agency with fixed prices

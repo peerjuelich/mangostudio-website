@@ -2,6 +2,7 @@
 // Every page has its own content and its own proof. Never add a page that only swaps a city or a trade name.
 import { trade, svc, climb } from './live.js';
 import more from './landing-more.js';
+import dach from './landing-dach.js';
 const T = (s, i) => trade[s].s[i], V = (s, i) => svc[s].scenes[i];
 const C = (q) => ['climb', { ...climb, q }];
 const G = (c, q, a) => ['talk', { n: 'Frage an ChatGPT', c, m: [['b', q], ['a', a], ['b', 'Dann rufe ich dort an.']], r: ['Neuer Anruf', 'Gefunden über ChatGPT'] }];
@@ -23,7 +24,7 @@ export const landing = [
   tab: { h: 'GEO und SEO im Vergleich', c: ['', 'SEO', 'GEO'], r: [['Ziel', 'Ein guter Platz in der Trefferliste', 'Ihr Name in der Antwort'], ['Was der Kunde sieht', 'Zehn Links', 'Zwei bis drei Empfehlungen'], ['Was zählt', 'Inhalte, Technik, Links', 'Klare Antworten, gleiche Daten überall, Bewertungen, Erwähnungen'], ['Wie man misst', 'Position und Klicks', 'Wie oft Sie genannt werden und wer noch']] },
   pr: seo, ph: 'Für diese Kunden arbeiten wir an der KI-Sichtbarkeit', cs: ['calla-ref', 'fischer-geserich', 'juan-valdez-nz'],
   f: [['Was kostet eine GEO-Agentur?', 'Bei uns beginnt die Analyse bei 990 € und die Umsetzung bei 1.900 €, beides einmalig. Die laufende Betreuung kostet ab 690 € im Monat und ist nach drei Monaten monatlich kündbar.'], ['Kann eine Agentur garantieren, dass ChatGPT mich nennt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT. Wir bauen das, worauf sich die Antworten stützen, und zeigen Ihnen jeden Monat, was sich bewegt hat.'], ['Wie schnell sieht man etwas?', 'Neue Seiten und korrigierte Einträge werden oft nach einigen Wochen gelesen. Bis ein Unternehmen regelmäßig genannt wird, vergehen meist mehrere Monate.'], ['Brauche ich GEO, wenn ich schon SEO mache?', 'Gute SEO-Arbeit ist die Grundlage. GEO ergänzt Fragen in ganzen Sätzen, Verzeichnisse und Erwähnungen, auf die KI-Systeme stärker achten.'], ['Arbeiten Sie auch in Österreich und der Schweiz?', 'Ja. Wir messen für jedes Land getrennt, weil die Antworten sich nach dem Standort des Fragenden richten.']],
-  rel: ['ki-sichtbarkeit-immobilienmakler', 'geo-agentur-schweiz', 'lokale-seo'], arts: ['beste-geo-agentur-finden', 'seo-oder-geo', 'was-kostet-geo-optimierung', 'geo-agentur-oder-seo-agentur', 'bei-chatgpt-gefunden-werden', 'chatgpt-empfiehlt-meine-firma-nicht', 'gute-agentur-erkennen', 'welche-quellen-nutzt-chatgpt', 'wie-lange-bis-chatgpt-empfiehlt', 'chatgpt-empfehlung-garantie', 'was-sagt-chatgpt-ueber-mein-unternehmen'] },
+  rel: ['geo-agentur-oesterreich', 'geo-agentur-schweiz', 'ki-sichtbarkeit-immobilienmakler'], arts: ['beste-geo-agentur-finden', 'seo-oder-geo', 'was-kostet-geo-optimierung', 'geo-agentur-oder-seo-agentur', 'bei-chatgpt-gefunden-werden', 'chatgpt-empfiehlt-meine-firma-nicht', 'gute-agentur-erkennen', 'welche-quellen-nutzt-chatgpt', 'wie-lange-bis-chatgpt-empfiehlt', 'chatgpt-empfehlung-garantie', 'was-sagt-chatgpt-ueber-mein-unternehmen'] },
 
 { s: 'lokale-seo', c: 'Lokale SEO', p: L, t: 'Lokale SEO: bei Google in Ihrer Stadt gefunden werden', d: 'Lokale SEO für Betriebe mit Kunden vor Ort: Google-Profil, Bewertungen, Ortsseiten und Einträge aus einer Hand. Analyse ab 990 €, Festpreis vor dem Start.',
   h: 'Lokale SEO, damit Kunden in Ihrer Stadt bei Ihnen anrufen', l: 'Wir bringen Betriebe mit Kunden vor Ort in die Karte von Google, in die Suchergebnisse und in die Antworten von ChatGPT. Dafür arbeiten wir an Ihrem Google-Profil, Ihren Bewertungen und Ihrer Website zugleich.',
@@ -203,8 +204,9 @@ export const landing = [
   tab: { h: 'Deutschland und Österreich im Vergleich', c: ['', 'Deutschland', 'Österreich'], r: [['Verzeichnisse', 'Gelbe Seiten, Das Örtliche', 'Herold, Firmen-ABC'], ['Wettbewerb bei vielen Suchen', 'Höher', 'Meist kleiner'], ['Google-Ergebnisse', 'Mit deutschen Anbietern', 'Mischung aus beiden Ländern'], ['Was wir tun', 'Je Stadt messen', 'Wien und Bundesländer getrennt messen']] },
   pr: seo, ph: 'Unser Kunde in Wien', cs: ['calla-ref'],
   f: [['Was kostet SEO in Wien?', 'Die Analyse beginnt bei 990 €, die Umsetzung bei 1.900 € und die laufende Betreuung bei 690 € im Monat.'], ['Haben Sie ein Büro in Wien?', 'Nein. Wir sitzen in Norddeutschland und arbeiten mit Wiener Kunden per Video.'], ['Für wen arbeiten Sie in Österreich?', 'Zum Beispiel für Calla REF, eine App für Reformer Pilates, und The Jetset Society, eine Liveband.'], ['Messen Sie auch in anderen Sprachen?', 'Ja. Für Calla REF haben wir 260 Fragen auf Deutsch, Englisch und Rumänisch gestellt.'], ['Arbeiten Sie auch in Graz, Linz oder Salzburg?', 'Ja, in ganz Österreich.']],
-  rel: ['geo-agentur', 'lokale-seo'], arts: ['studio-online-gefunden-werden', 'band-event-online-gebucht-werden'] },
+  rel: ['geo-agentur-oesterreich', 'ki-agentur-oesterreich'], arts: ['studio-online-gefunden-werden', 'band-event-online-gebucht-werden'] },
 ...more({ T, V, C, G, L, web, seo, W1, W2, MB }),
+...dach({ T, V, C, G, L, B, seo, W1, W2, MB }),
 ];
 export const landingBy = Object.fromEntries(landing.map((l) => [l.s, l]));
 // Article -> the page that sells what the article explains.
@@ -215,6 +217,7 @@ export const offerFor = {
   'praxis-bei-google-und-chatgpt-gefunden-werden': 'zahnarzt-marketing', 'steuerkanzlei-mandanten-google-chatgpt': 'kanzleimarketing', 'restaurant-bei-google-und-chatgpt': 'restaurant-marketing', 'online-shop-in-chatgpt-empfohlen': 'seo-onlineshop',
   'in-meiner-stadt-bei-google-gefunden-werden': 'lokale-seo', 'google-unternehmensprofil-optimieren': 'lokale-seo', 'mehr-google-bewertungen': 'lokale-seo', 'wie-viele-google-bewertungen': 'lokale-seo',
   'seo-oder-geo': 'geo-agentur', 'was-kostet-geo-optimierung': 'geo-agentur', 'geo-agentur-oder-seo-agentur': 'geo-agentur', 'bei-chatgpt-gefunden-werden': 'geo-agentur', 'chatgpt-empfiehlt-meine-firma-nicht': 'geo-agentur', 'welche-quellen-nutzt-chatgpt': 'geo-agentur', 'wie-lange-bis-chatgpt-empfiehlt': 'geo-agentur', 'chatgpt-empfehlung-garantie': 'geo-agentur', 'was-sagt-chatgpt-ueber-mein-unternehmen': 'geo-agentur', 'chatgpt-google-unterschiedliche-empfehlungen': 'geo-agentur', 'google-ki-uebersicht-erscheinen': 'geo-agentur',
+  'geo-agenturen-oesterreich-vergleich': 'geo-agentur-oesterreich', 'geo-agenturen-schweiz-vergleich': 'geo-agentur-schweiz', 'ki-foerderung-2027': 'ki-agentur-kleine-unternehmen', 'eigenes-crm-oder-abo': 'crm-programmieren-lassen',
   'ki-schulung-mitarbeiter': 'ki-schulung', 'firmendaten-chatgpt-sicher': 'ki-schulung', 'ki-stimmen-betrug': 'ki-schulung',
 };
 // The trade an article is written for.
