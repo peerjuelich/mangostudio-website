@@ -50,7 +50,7 @@
 @media (min-width: 901px) { .kfr .kfr-c { min-height: 694px; padding-top: 34px; padding-bottom: 24px; } .kfr .kfr-c .kfr-b { padding-top: 22px; } .kfr .kfr-c h3 { margin-top: 24px; } .kfr .kfr-q { align-self: stretch; display: flex !important; flex-direction: column; } .kfr .kfr-q > div { flex: 1; display: flex; flex-direction: column; justify-content: space-between; } }
 
 /* (3) a check for another topic than visibility: the ChatGPT example and its steps give way */
-.ck-thema .ckh-g > div:last-child, .ck-thema .ckh ~ :is(.s-x, .sx, section):not(.logos) { display: none; }
+.ck-thema .ckh ~ :is(.s-x, .sx, section):not(.logos) { display: none; }
 @media (min-width: 901px) { .kfr .kfr-q > h2 { font-size: clamp(30px, 2.75vw, 46px); white-space: nowrap; letter-spacing: -.04em; } }
 
 /* (8) "So läuft es ab": one line, filled from left to right through every circle */

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Jülich;Peer;;;
+FN:Peer Jülich, Mango Studio
+ORG:Mango Studio
+TEL;TYPE=CELL,VOICE:+4915783923929
+EMAIL:peer@mangostudio.ai
+URL:https://mangostudio.ai
+END:VCARD

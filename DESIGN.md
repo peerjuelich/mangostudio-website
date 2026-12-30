@@ -175,3 +175,7 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 - Trade pages: `Build.astro` links each entry to its service page; the software section is a plain list with logos; "Was entscheidet" has a big picture and two short lines.
 - No green ticks. Ticks are ember. WhatsApp keeps its own colours.
 - Pictures of our screens on small cards (`shot-finanz`, `shot-pr`, `shot-buch`) have dark and English twins. Retake them when the screen changes.
+
+## 31 December 2026: the check and the website plan
+- `/kostenloser-check` is the home of the former audit.mangostudio.ai: four questions, one tap each, then the contact fields (`public/js/check-form.js`, `check.css`). Short addresses `/audit` and `/en/audit`. `?src=`, `?website=`, `?von=`, `?thema=` keep working.
+- `/website-plan` sells the plan for 39 €. Peer's Stripe payment link goes into `PAY` in `src/data/plan.js`. While it is empty, the order is taken and the link follows by WhatsApp. Stripe sends buyers to `/website-plan/danke`.

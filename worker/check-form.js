@@ -50,7 +50,7 @@ export default {
       website: clean(body.Website), first_name: clean(body.Vorname, 80), company: clean(body.Firmenname, 160),
       whatsapp: clean(body.WhatsApp, 40), email: clean(body['E-Mail'], 160).replace(/^.*@mangostudio\.invalid$/, ''), // placeholder of the short form
       follow_up: body['Follow-up-E-Mails'] === true || body['Follow-up-E-Mails'] === 'true',
-      branche: clean(body.Branche, 80), page: clean(body.pageUrl, 300),
+      branche: clean(body.Branche, 400), page: clean(body.pageUrl, 300),
     };
     // Website and WhatsApp are enough. An email is optional, but if one is given it has to look like one.
     if (!lead.website || !lead.whatsapp || (lead.email && !/^\S+@\S+\.\S+$/.test(lead.email))) {
@@ -61,7 +61,7 @@ export default {
 
     // 1. Telegram, plain text so nothing a visitor types can break the message.
     const text = [
-      '📥 Kostenloser Check (Website)',
+      clean(body.Art) === 'plan' ? '💳 Website-Plan 39 €, neue Bestellung' : '📥 Kostenloser Check (Website)',
       '',
       lead.first_name ? `👤 ${lead.first_name}` : '',
       `🏢 ${lead.company || lead.website}`,

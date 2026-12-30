@@ -5,44 +5,70 @@ import { checks } from '../data/schluss.js';
 import Steps from '../components/Steps.astro';
 import LogoRow from '../components/LogoRow.astro';
 const steps = [
-  ['Sie geben Ihre Website ein', 'Dazu Ihre WhatsApp-Nummer oder E-Mail-Adresse, damit wir Ihnen das Ergebnis schicken können.'],
+  ['Sie beantworten vier Fragen', 'Dann sagen Sie uns Ihre Website und wohin wir das Ergebnis schicken sollen. Das dauert weniger als eine Minute.'],
   ['Wir fragen ChatGPT', 'Zwei typische Fragen Ihrer Kunden und eine Frage zu Ihrem Unternehmen.'],
   ['Wir sehen uns Ihr Ergebnis selbst an', 'Wir prüfen, warum andere genannt werden und was bei Ihnen fehlt. Innerhalb von 24 Stunden haben Sie die Einschätzung.'],
+];
+// The four questions of the former audit.mangostudio.ai. [name, question, [[value for our lead list, answer]]]
+const fragen = [
+  ['q1', 'Wenn jemand ChatGPT nach einem Unternehmen wie Ihrem fragt, tauchen Sie auf?', [['yes', 'Ja, oft'], ['sometimes', 'Manchmal'], ['no', 'Nein, die Konkurrenz'], ['no idea', 'Weiß ich nicht']]],
+  ['q2', 'Welches Budget fühlt sich für Sie gut an?', [['open', 'Noch unklar'], ['to 500', 'Bis 500 €'], ['1-2k', '1.000 bis 2.000 €'], ['2.5k+', 'Ab 2.500 €']]],
+  ['q3', 'Wer entscheidet?', [['me', 'Ich'], ['with partner', 'Ich mit jemandem zusammen'], ['someone else', 'Jemand anderes']]],
+  ['q4', 'Wann möchten Sie starten?', [['this week', 'Diese Woche'], ['this month', 'Diesen Monat'], ['1-3 months', 'In ein bis drei Monaten'], ['looking', 'Ich sehe mich nur um']]],
 ];
 const faq = [
   ['Warum bekomme ich das Ergebnis nicht sofort?', 'Weil wir für Sie recherchieren. Ein automatischer Test gibt Ihnen eine Zahl. Wir lesen die Antworten von ChatGPT, vergleichen Sie mit den Firmen, die genannt werden, und sagen Ihnen, was Sie als Erstes ändern sollten. Das dauert bis zu 24 Stunden und kostet Sie nichts.'],
   ['Warum ist der Check kostenlos?', 'Weil Sie zuerst sehen sollen, wo Sie stehen. Viele Unternehmer setzen danach selbst etwas um, manche lassen uns bauen. Beides ist für uns in Ordnung, und wir rufen Sie nicht an, wenn Sie das nicht möchten.'],
   ['Was passiert nach dem Check?', 'Sie bekommen Ihr Ergebnis per WhatsApp oder E-Mail. Wenn Sie Fragen haben, antworten Sie einfach darauf oder buchen 30 Minuten mit Peer. Wir rufen nicht ungefragt an.'],
-  ['Welche Daten brauchen Sie?', 'Nur Ihre Website und eine WhatsApp-Nummer oder E-Mail-Adresse, an die wir Ihr Ergebnis schicken.'],
+  ['Welche Daten brauchen Sie?', 'Vier kurze Antworten, Ihren Namen, Ihre Website und eine WhatsApp-Nummer oder E-Mail-Adresse, an die wir Ihr Ergebnis schicken.'],
+  ['Kann ich die Punkte danach selbst umsetzen?', 'Ja. Für selbst gebaute Websites gibt es den Website-Plan für 39 €: 10 bis 20 Punkte für genau Ihre Website, jeder mit einem fertigen Prompt für Claude, ChatGPT oder Ihr Werkzeug.'],
   ['Können Sie garantieren, dass ChatGPT mich empfiehlt?', 'Nein. Welche Firmen ChatGPT nennt, entscheidet ChatGPT selbst. Wir bauen das, worauf sich solche Antworten stützen, und zeigen Ihnen, was sich bewegt.'],
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-<Base title="Kostenloser KI-Check: Wen empfiehlt ChatGPT statt Ihnen? | Mango Studio" description="Sehen Sie, ob ChatGPT Ihr Unternehmen nennt und wen es statt Ihnen empfiehlt. Kostenlos, von uns persönlich geprüft, Ergebnis innerhalb von 24 Stunden." schema={schema}>
-  <section class="ph ckh" aria-labelledby="h1">
+<Base title="Kostenloser KI-Check: Empfiehlt ChatGPT Sie?" description="Der kostenlose KI-Sichtbarkeits-Check: Vier Fragen, dann prüfen wir persönlich, ob ChatGPT und Google Ihr Unternehmen nennen. Ergebnis innerhalb von 24 Stunden." schema={schema}>
+  <section class="ph ckh is-fnl" aria-labelledby="h1">
     <div class="wx ckh-g">
       <div>
-        <h1 id="h1">Wen empfiehlt ChatGPT statt <em>Ihnen?</em></h1>
-        <p class="ph-l">Das ist kein automatischer Test, der nach einer Minute fertig ist. Wir fragen ChatGPT, was Ihre Kunden fragen, sehen uns die Antworten selbst an und schicken Ihnen innerhalb von 24 Stunden Ihre persönliche Einschätzung.</p>
-        <div class="ckh-f"><form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post" novalidate={false}>
-            <div class="ck-row is-full"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
-            <div class="ck-row is-full"><label for="ck-whatsapp">WhatsApp oder E-Mail, dorthin kommt Ihr Ergebnis</label><input id="ck-whatsapp" name="WhatsApp" type="text" maxlength="160" placeholder="+49 … oder name@firma.de" required /></div>
-            <input type="hidden" name="Branche" id="ck-branche" value="" />
-            <input class="ck-go is-full" type="submit" value="Kostenlos prüfen lassen" data-wait="Einen Moment bitte" />
-            <p class="ck-legal is-full">Hinweise zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
-          </form>
-          <div class="w-form-done ck-done" tabindex="-1" role="status"><p>Danke. Ihr Ergebnis kommt innerhalb von 24 Stunden per WhatsApp oder E-Mail.</p></div>
-          <div class="w-form-fail ck-fail" role="alert"><p>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a>.</p></div></div>
+        <h1 id="h1">Empfiehlt ChatGPT Sie oder <em>Ihre Konkurrenz?</em></h1>
+        <p class="ph-l">Vier kurze Fragen, dann prüfen wir persönlich, wen ChatGPT und Google nennen, wenn jemand ein Unternehmen wie Ihres sucht. Ihr Ergebnis ist kostenlos und kommt innerhalb von 24 Stunden.</p>
       </div>
-      <div><div class="ckr" role="img" aria-label="Beispiel für ein Ergebnis: 2 von 5. ChatGPT kennt das Unternehmen, empfiehlt aber drei Wettbewerber.">
+      <div class="fnl" data-fnl>
+        <form id="wf-form-Kostenloser-Check" name="Kostenloser Check" method="post">
+          <div class="fnl-t"><p class="fnl-b" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <i class:list={[!i && 'is-on']}></i>)}</p><button type="button" class="fnl-z" hidden>Zurück</button></div>
+          {fragen.map(([n, q, o], i) => <fieldset class="fnl-s" data-q={n} hidden={i > 0}><legend>{q}</legend><div>{o.map(([v, t]) => <label><input type="radio" name={n} value={v} /><span>{t}</span></label>)}</div></fieldset>)}
+          <fieldset class="fnl-s is-ziel" data-q="ziel" hidden><legend>Wohin schicken wir Ihr Ergebnis?</legend>
+            <div class="fl"><label for="ck-name">Name</label><input id="ck-name" name="Vorname" type="text" autocomplete="name" maxlength="80" placeholder="Ihr Name" required /></div>
+            <div class="fl"><label for="ck-website">Website</label><input id="ck-website" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="256" placeholder="ihre-firma.de" required /></div>
+            <div class="fl"><label for="ck-whatsapp">WhatsApp oder E-Mail</label><input id="ck-whatsapp" name="WhatsApp" type="text" maxlength="160" placeholder="+49 … oder name@firma.de" required /></div>
+            <input type="hidden" name="Branche" id="ck-branche" value="" />
+            <button class="b b-ember b-lg" type="submit">Mein Unternehmen prüfen</button>
+            <p class="fl-n">Kostenlos, kein Spam. <a href="/datenschutz">Datenschutz</a></p>
+            <p class="fl-e" role="alert" hidden>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an <a href="mailto:peer@mangostudio.ai">peer@mangostudio.ai</a>.</p>
+          </fieldset>
+        </form>
+        <div class="fnl-d" role="status" tabindex="-1" hidden>
+          <h2>Ihre Prüfung läuft.</h2>
+          <p data-wa>Ihr Ergebnis kommt innerhalb von 24 Stunden per WhatsApp, und zwar von dieser Nummer:</p>
+          <p data-mail hidden>Ihr Ergebnis kommt innerhalb von 24 Stunden per E-Mail von peer@mangostudio.ai. Haben Sie es eilig, schreiben Sie Peer:</p>
+          <p class="fnl-w"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><span><b>Peer Jülich</b><span>+49 1578 3923929</span></span><a class="b b-ink" href="/mango-studio.vcf">Nummer speichern</a></p>
+          <div class="fnl-x" data-hot hidden><p>Möchten Sie das Ergebnis lieber gleich besprechen? Suchen Sie sich 30 Minuten mit Peer aus.</p><a class="b b-ember" href="/kontakt" data-book>Gespräch buchen</a></div>
+          <div class="fnl-x" data-self hidden><p>Sie haben Ihre Website selbst gebaut? Für 39 € schreiben wir Ihnen alle Punkte auf, jeden mit fertigem Prompt.</p><a class="b b-ember" href="/website-plan">Zum Website-Plan</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sx is-tight ckx" aria-labelledby="h-erg"><div class="wx">
+    <h2 class="h2" id="h-erg">Ihr Ergebnis <em>an einem Beispiel</em></h2>
+    <div class="ckr" role="img" aria-label="Beispiel für ein Ergebnis: 2 von 5. ChatGPT kennt das Unternehmen, empfiehlt aber drei Wettbewerber.">
         <div class="ckr-a"><p>Dachdeckerei Beispiel, Lüneburg</p><p class="ckr-n"><b>2</b> von 5</p><p class="ckr-d">{[1, 2, 3, 4, 5].map((i) => <i class:list={[i < 3 && 'is-on']}></i>)}</p><p>ChatGPT kennt Sie, empfiehlt aber andere.</p></div>
         <div class="ckr-b"><p class="ckr-k">Die Frage Ihrer Kunden</p><p class="ckr-q">Welcher Dachdecker in Lüneburg ist gut?</p><p class="ckr-k">Die Antwort von ChatGPT</p><p>In Lüneburg kann ich diese drei Betriebe empfehlen:</p><ol><li><i style="width:52%"></i><span>Wettbewerber</span></li><li><i style="width:66%"></i><span>Wettbewerber</span></li><li><i style="width:44%"></i><span>Wettbewerber</span></li></ol></div>
         <div class="ckr-c"><p class="ckr-k">Warum diese drei</p><p>Alle drei haben eine eigene Seite für Dachsanierung in Lüneburg und deutlich mehr Google-Bewertungen als Sie.</p><p class="ckr-k">Ihr erster Schritt</p><p>Eine Seite für Ihre wichtigste Leistung, die Ablauf und Preise erklärt.</p></div>
-      </div><p class="bto-n">So sieht Ihr Ergebnis aus. Beispiel mit erfundenen Daten.</p></div>
-    </div>
-  </section>
+      </div><p class="bto-n">Beispiel mit erfundenen Daten.</p>
+  </div></section>
   <LogoRow />
-  <Steps steps={steps} h="So <em>läuft</em> der Check" />
+  <Steps steps={steps} h="In drei Schritten <em>zum Ergebnis</em>" />
+  <section class="sx is-tight ckp" aria-labelledby="h-plan"><div class="wx"><div class="ckp-c"><div><h2 class="h2" id="h-plan">Sie haben Ihre Website <em>selbst gebaut?</em></h2><p>Dann ist der Website-Plan für Sie: alles, was noch fehlt, mit fertigen Prompts für Claude, ChatGPT oder Ihr Werkzeug.</p></div><p class="plh-p"><b>39 €</b><span>einmalig</span></p><a class="b b-ember b-lg" href="/website-plan">Plan ansehen</a></div></div></section>
   <Faq faq={faq} h="Fragen zum Check" />
   <ul id="ck-themen" hidden>{Object.entries(checks).map(([k, [n, t]]) => <li data-k={k}><b>{n}</b><span>{`${t} und schicken Ihnen das Ergebnis innerhalb von 24 Stunden.`}</span></li>)}</ul>
   <script is:inline src="/js/check-form.js" defer></script>

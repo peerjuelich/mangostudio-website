@@ -14,7 +14,7 @@ const articleDates = Object.fromEntries(fs.readdirSync('content/wissen').filter(
 const termDates = Object.fromEntries(fs.readdirSync('content/glossar').map((f) => JSON.parse(fs.readFileSync(`content/glossar/${f}`, 'utf8'))).map((t) => [t.slug, t.updated.split('.').reverse().join('-')]));
 
 // The English pages are written by scripts/en.mjs after the build, so the sitemap gets them here.
-const enPages = ['', '/leistungen', '/branchen', '/preise', '/ueber-uns', '/kontakt', '/kostenloser-check', '/ergebnisse', '/demos', '/wissen', ...JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')).map((p) => '/' + p)].map((p) => 'https://mangostudio.ai/en' + p);
+const enPages = ['', '/leistungen', '/branchen', '/preise', '/ueber-uns', '/kontakt', '/kostenloser-check', '/website-plan', '/ergebnisse', '/demos', '/wissen', ...JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')).map((p) => '/' + p)].map((p) => 'https://mangostudio.ai/en' + p);
 
 export default defineConfig({
   site: 'https://mangostudio.ai',
@@ -31,6 +31,6 @@ export default defineConfig({
     '/kategorie/ki-sichtbarkeit': '/kategorie/sichtbarkeit', '/kategorie/google-seo': '/kategorie/sichtbarkeit', '/kategorie/preise-agenturwahl': '/kategorie/websites-und-werbung',
     '/kategorie/website-anfragen': '/kategorie/websites-und-werbung', '/kategorie/google-ads': '/kategorie/websites-und-werbung', '/kategorie/automatisierung': '/kategorie/software-und-automatisierung',
   },
-  integrations: [sitemap({ customPages: enPages, serialize(item) { const m = item.url.match(/\/wissen\/([^/]+)$/); if (m && articleDates[m[1]]) item.lastmod = articleDates[m[1]]; else if (/^\/($|leistungen|preise$|branchen$|ergebnisse|[a-z-]+$)/.test(new URL(item.url).pathname) && !/impressum|datenschutz|agb|bildnachweise/.test(item.url)) item.lastmod = updated; if (/\/glossar\//.test(item.url)) item.lastmod = termDates[item.url.split('/').pop()]; return item; } })],
+  integrations: [sitemap({ filter: (p) => !/\/danke$/.test(p), customPages: enPages, serialize(item) { const m = item.url.match(/\/wissen\/([^/]+)$/); if (m && articleDates[m[1]]) item.lastmod = articleDates[m[1]]; else if (/^\/($|leistungen|preise$|branchen$|ergebnisse|[a-z-]+$)/.test(new URL(item.url).pathname) && !/impressum|datenschutz|agb|bildnachweise/.test(item.url)) item.lastmod = updated; if (/\/glossar\//.test(item.url)) item.lastmod = termDates[item.url.split('/').pop()]; return item; } })],
   vite: { css: { postcss: { plugins: [dark()] } }, build: { rollupOptions: { output: { assetFileNames: '_astro/[name][extname]' } } } },
 });

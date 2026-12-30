@@ -11,7 +11,7 @@ export function GET() {
   const L = [];
   L.push('# Mango Studio', '');
   L.push('> Mango Studio baut KI-Software, Automatisierungen, CRM-Systeme, Websites und Werbung für Unternehmen, die wachsen wollen. Kunden in Deutschland, Österreich, der Slowakei, den USA, Kolumbien, Neuseeland und Australien. Gegründet von Peer Jülich und Jesús Agamez.', '');
-  L.push('## Start', `- [Startseite](${base}/): was wir bauen, für welche Branchen und für welche Kunden`, `- [Kostenloser Check](${base}/kostenloser-check): Wen empfiehlt ChatGPT statt Ihnen? Ergebnis kostenlos per WhatsApp`, `- [Preise](${base}/preise): Einstiegspreise der häufigsten Leistungen`, `- [Häufige Fragen](${base}/fragen)`, '');
+  L.push('## Start', `- [Startseite](${base}/): was wir bauen, für welche Branchen und für welche Kunden`, `- [Website-Plan für 39 €](${base}/website-plan): 10 bis 20 Punkte für eine selbst gebaute Website, jeder mit fertigem Prompt`, `- [Kostenloser Check](${base}/kostenloser-check): Wen empfiehlt ChatGPT statt Ihnen? Ergebnis kostenlos per WhatsApp`, `- [Preise](${base}/preise): Einstiegspreise der häufigsten Leistungen`, `- [Häufige Fragen](${base}/fragen)`, '');
   L.push('## Leistungen', `- [Alle Leistungen](${base}/leistungen)`, ...services.map((s) => `- [${s.name}](${base}/leistungen/${s.slug}): ${s.lead}`), '');
   L.push('## Branchen', ...industries.map(([n, d, u]) => `- [${n}](${base}${u}): ${d}`), '');
   L.push('## Demos zum Ausprobieren', `- [Alle Demos](${base}/demos)`, ...demoPages.map((d) => `- [${d.n}](${base}/demos/${d.s}): ${d.a}`), '');

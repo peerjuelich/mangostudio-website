@@ -1,0 +1,4 @@
+# Short addresses for profiles and lives (Cloudflare static assets)
+/audit /kostenloser-check 302
+/en/audit /en/kostenloser-check 302
+/plan /en/website-plan 302

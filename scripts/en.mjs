@@ -2,7 +2,7 @@
 // Since 24 December 2026 the English pages are public: language selector in the menu, hreflang on both versions, own sitemap entries (astro.config.mjs).
 import fs from 'node:fs'; import path from 'node:path';
 const D = 'dist', { text, js, data } = JSON.parse(fs.readFileSync('content/en.json', 'utf8')), miss = {};
-const pages = ['index', 'wissen', 'leistungen', 'branchen', 'preise', 'ueber-uns', 'kontakt', 'kostenloser-check', 'ergebnisse', 'demos', ...(process.env.EN_ALL ? [] : [])];
+const pages = ['index', 'wissen', 'leistungen', 'branchen', 'preise', 'ueber-uns', 'kontakt', 'kostenloser-check', 'website-plan', 'website-plan/danke', 'ergebnisse', 'demos', ...(process.env.EN_ALL ? [] : [])];
 const more = fs.existsSync('content/en-pages.json') ? JSON.parse(fs.readFileSync('content/en-pages.json', 'utf8')) : []; const all = [...pages, ...more].filter((p) => fs.existsSync(`${D}/${p}.html`));
 const dec = (s) => s.replace(/&#39;|&apos;/g, "'").replace(/&quot;|&#34;/g, '"').replace(/&nbsp;/g, '\u00a0').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)), enc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), att = (s) => enc(s).replace(/"/g, '&quot;');
 const word = { Hamburg: 'Hamburg', 'München': 'Munich', Bielefeld: 'Bielefeld', Wien: 'Vienna', 'Köln': 'Cologne', Berlin: 'Berlin', und: 'and', bringt: 'time', ihnen: 'will', Kontrolle: 'check-up', Beratung: 'consultation', Implantat: 'implant', 'Füllung': 'filling', Krone: 'crown', Zahnreinigung: 'cleaning', Bleaching: 'whitening', Mai: 'May', Okt: 'Oct', Dez: 'Dec', Vorlagen: 'Templates', Komfort: 'Comfort', Basis: 'Basic', Name: 'Name' };

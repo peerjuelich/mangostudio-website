@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Steps from '../components/Steps.astro';
+import PlanApp from '../components/PlanApp.astro';
+import { PAY, tools } from '../data/plan.js';
+const steps = [
+  ['Sie bestellen', 'Ihre Website, Ihr Werkzeug und Ihre WhatsApp-Nummer. Mehr brauchen wir nicht.'],
+  ['Wir prüfen jede Seite', 'Was Google findet, was ChatGPT über Sie sagt und was Besucher vermissen. Daraus schreiben wir Ihren Plan.'],
+  ['Sie setzen um', 'Innerhalb von 48 Stunden kommt der Plan per WhatsApp. Sie kopieren einen Prompt nach dem anderen in Ihr Werkzeug.'],
+];
+const rows = [
+  ['Was Sie bekommen', 'Wo Sie stehen und wen ChatGPT statt Ihnen nennt', '10 bis 20 Punkte mit fertigen Prompts', 'Alle Punkte fertig umgesetzt, 1 Monat Betreuung inklusive'],
+  ['Wer umsetzt', 'Niemand, es ist eine Einschätzung', 'Sie, in Ihrem eigenen Tempo', 'Wir'],
+  ['Passt, wenn', 'Sie zuerst wissen möchten, ob es ein Problem gibt', 'Sie Ihre Website selbst gebaut haben', 'Sie keine Zeit dafür haben'],
+];
+const faq = [
+  ['Funktioniert der Plan auch, wenn ich mit ChatGPT statt Claude gebaut habe?', 'Ja. Sie sagen uns, womit Ihre Website entstanden ist, und wir schreiben die Prompts dafür. Das gilt für Claude, ChatGPT, Lovable, Cursor, v0, Bolt und ähnliche Werkzeuge. Bei WordPress oder einem Baukasten bekommen Sie die Schritte zum Anklicken.'],
+  ['Kann ein Prompt meine Website kaputt machen?', 'Jeder Prompt sagt dem Werkzeug, was es ändern soll und was so bleiben muss. Speichern Sie trotzdem vor jedem Punkt den aktuellen Stand, dann sind Sie mit einem Klick wieder zurück.'],
+  ['Wie viele Punkte stehen in meinem Plan?', 'Meist 10 bis 20, der wichtigste zuerst. Finden wir weniger, sagen wir Ihnen das, denn dann ist Ihre Website schon gut gebaut.'],
+  ['Was unterscheidet den Plan vom kostenlosen Check?', 'Der Check zeigt Ihnen, ob ChatGPT Sie nennt und wen es statt Ihnen empfiehlt. Der Plan sagt Ihnen Punkt für Punkt, was Sie an Ihrer Website ändern, mit dem fertigen Prompt dazu.'],
+  ['Empfiehlt mich ChatGPT danach?', 'Das entscheidet ChatGPT. Der Plan räumt aus dem Weg, was heute dagegen spricht: gesperrte Seiten, fehlende Angaben und Texte, aus denen niemand erkennt, was Sie anbieten und wo.'],
+  ['Und wenn ich es doch nicht selbst machen möchte?', 'Dann bauen wir es für Sie. Beauftragen Sie innerhalb von drei Monaten ein Projekt, ziehen wir die 39 € vom Preis ab.'],
+];
+const url = 'https://mangostudio.ai/website-plan';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Product', name: 'Website-Plan', description: 'Ein Plan für Ihre Website mit 10 bis 20 Punkten und einem fertigen Prompt für jeden Punkt.', brand: { '@type': 'Brand', name: 'Mango Studio' }, image: 'https://mangostudio.ai/og.png', offers: { '@type': 'Offer', price: '39', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title="Website-Plan für 39 €: Was Ihrer Website fehlt" description="10 bis 20 Punkte für Ihre selbst gebaute Website, der wichtigste zuerst, jeder mit fertigem Prompt für Claude, ChatGPT oder Lovable. In 48 Stunden per WhatsApp." schema={schema}>
+  <section class="ph plh" aria-labelledby="h1">
+    <div class="wx plh-g">
+      <div>
+        <h1 id="h1">Ihre Website ist gebaut. Jetzt soll sie <em>gefunden werden.</em></h1>
+        <p class="ph-l">Wir prüfen Ihre Website und schreiben Ihnen einen Plan: alles, was für Google und ChatGPT noch fehlt, der wichtigste Punkt zuerst und jeder mit einem fertigen Prompt zum Kopieren.</p>
+        <p class="plh-p"><b>39 €</b><span>einmalig, in 48 Stunden per WhatsApp</span></p>
+        <p class="plh-b"><a class="b b-ember b-lg" href="#bestellen">Plan bestellen</a><a class="tl-a" href="/kostenloser-check">Zuerst kostenlos prüfen</a></p>
+      </div>
+      <PlanApp />
+    </div>
+  </section>
+  <Steps steps={steps} h="In drei Schritten <em>zu Ihrem Plan</em>" />
+  <section class="sx is-tight" aria-labelledby="h-was"><div class="wx">
+    <h2 class="h2" id="h-was">Prüfen, selbst machen oder <em>machen lassen?</em></h2>
+    <div class="plt"><table><thead><tr><th scope="col"><span class="vh-x">Frage</span></th><th scope="col">Kostenloser Check<b>0 €</b></th><th scope="col" class="is-on">Website-Plan<b>39 €</b></th><th scope="col">Umsetzung mit uns<b>ab 1.900 €</b></th></tr></thead>
+    <tbody>{rows.map(([k, ...c]) => <tr><th scope="row">{k}</th>{c.map((x, i) => <td class:list={[i === 1 && 'is-on']} data-l={['Kostenloser Check', 'Website-Plan', 'Umsetzung mit uns'][i]}>{x}</td>)}</tr>)}</tbody></table></div>
+  </div></section>
+  <section class="sx is-tight" id="bestellen" aria-labelledby="h-order"><div class="wx plo">
+    <div class="plo-l">
+      <h2 class="h2" id="h-order">Ihren Plan <em>bestellen</em></h2>
+      <p class="plo-p"><b>39 €</b><span>einmalig, kein Abo</span></p>
+      <ul><li>10 bis 20 Punkte für genau Ihre Website</li><li>Ein fertiger Prompt für jeden Punkt</li><li>Als PDF und als Text zum Kopieren</li><li>Nach 14 Tagen sehen wir uns an, was schon geschafft ist</li></ul>
+    </div>
+    <div class="plo-f">
+      <form id="plan-form" method="post" data-pay={PAY}>
+        <div class="fl"><label for="pl-w">Ihre Website</label><input id="pl-w" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="200" placeholder="ihre-website.de" required /></div>
+        <div class="fl"><label for="pl-v">Was bieten Sie an?</label><input id="pl-v" name="Angebot" type="text" maxlength="90" placeholder="Hundesalon in Leipzig" required /></div>
+        <fieldset class="fl"><legend>Womit ist sie gebaut?</legend><div class="fl-c">{tools.map((t, i) => <label><input type="radio" name="Werkzeug" value={t} required={i === 0} /><span>{t}</span></label>)}</div></fieldset>
+        <div class="fl"><label for="pl-n">Ihre WhatsApp-Nummer</label><input id="pl-n" name="WhatsApp" type="tel" autocomplete="tel" maxlength="40" placeholder="+49 …" required /></div>
+        <button class="b b-ember b-lg" type="submit">{PAY ? 'Weiter zur Zahlung' : 'Für 39 € bestellen'}</button>
+        <p class="fl-n">{PAY ? 'Sie bezahlen sicher über Stripe.' : 'Den Zahlungslink schicken wir Ihnen per WhatsApp.'} <a href="/datenschutz">Datenschutz</a> <a href="/agb">AGB</a></p>
+        <p class="fl-e" role="alert" hidden>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie uns per WhatsApp.</p>
+      </form>
+      <div class="plo-d" role="status" tabindex="-1" hidden><h3>Ihre Bestellung ist da.</h3><p>Peer schreibt Ihnen per WhatsApp und schickt den Zahlungslink. Nach der Zahlung haben Sie Ihren Plan innerhalb von 48 Stunden.</p><p class="fnl-w"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><span><b>Peer Jülich</b><span>+49 1578 3923929</span></span><a class="b b-ink" href="/mango-studio.vcf">Nummer speichern</a></p></div>
+    </div>
+  </div></section>
+  <Faq faq={faq} h="Fragen zum Plan" />
+  <script is:inline src="/js/plan.js" defer></script>
+</Base>

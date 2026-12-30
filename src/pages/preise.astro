@@ -63,6 +63,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
     <div class="wx">
       <h2 class="h2" id="h-wl">Weitere Leistungen <em>mit Einstiegspreis</em></h2>
       <ul class="pm">{more.map(([t, n, d, u]) => <li><a href={u}><img src={`/m/preis-${pics[u] || u.split('/').pop()}.webp`} alt="" width="1000" height="563" loading="lazy" /><h2>{t}</h2><p class="pm-n">{n}</p><p>{d}</p></a></li>)}</ul>
+      <div class="ckp-c is-pm"><div><h2 class="h2">Website-Plan zum Selbermachen</h2><p>Sie haben Ihre Website selbst gebaut? 10 bis 20 Punkte, die noch fehlen, jeder mit einem fertigen Prompt für Claude, ChatGPT oder Ihr Werkzeug.</p></div><p class="plh-p"><b>39 €</b><span>einmalig</span></p><a class="b b-ember b-lg" href="/website-plan">Plan ansehen</a></div>
     </div>
   </section>
   <section class="s-x" aria-labelledby="h-vs">
