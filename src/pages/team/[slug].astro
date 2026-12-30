@@ -14,7 +14,7 @@ export function getStaticPaths() {
   return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { p: m.default } }));
 }
 const { p } = Astro.props;
-const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: 'Mitgründer', worksFor: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, url: `https://mangostudio.ai/team/${p.slug}`, description: p.description, sameAs: [...p.rows, ...(p.slug === 'peer-juelich' ? [['', '', 'https://www.instagram.com/peerjuelich/']] : [])].filter((r) => r[2] && r[2].startsWith('http')).map((r) => r[2]) }];
+const schema = [{ '@context': 'https://schema.org', '@type': 'Person', ...(p.slug === 'jesus-agamez' ? { '@id': 'https://jesusagamez.com/#jesu' } : {}), name: p.name, jobTitle: 'Mitgründer', worksFor: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, url: `https://mangostudio.ai/team/${p.slug}`, description: p.description, sameAs: [...p.rows, ...(p.slug === 'peer-juelich' ? [['', '', 'https://www.instagram.com/peerjuelich/']] : [])].filter((r) => r[2] && r[2].startsWith('http')).map((r) => r[2].replace('jesusagamez.com/de/', 'jesusagamez.com/')) }];
 ---
 <Base title={p.title} description={p.description} schema={schema}>
   <section class="ph" aria-labelledby="h1">

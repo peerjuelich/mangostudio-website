@@ -90,6 +90,7 @@ const schema = [
         <div><h3>Wie viele Bewertungen brauchen Sie in Ihrer Stadt?</h3><p>So viele Google-Bewertungen hat das Maklerbüro, das ChatGPT dort zuerst nennt.</p><a class="tl-a" href="/wissen/makler-in-chatgpt">Den ganzen Vergleich lesen</a></div>
         <table><caption class="vh-x">Google-Bewertungen des zuerst genannten Maklerbüros je Stadt</caption><tbody>{reviewCounts.map(([c, n]) => <tr><th scope="row">{c}</th><td>{n}</td></tr>)}</tbody></table>
       </div>}
+      {d.slug === 'gastronomie-und-hotels' && <p class="lead is-under">Für Hotels und Touren hat unser Mitgründer Jesús aufgeschrieben, <a href="https://jesusagamez.com/en/business/chatgpt-recommend-your-hotel/" target="_blank" rel="noopener">was er sieht, wenn er ChatGPT fragt (auf Englisch)</a>.</p>}
       <p class="wn-c"><a class="b b-ink b-lg" href="/kostenloser-check">Werden Sie genannt? Prüfen</a>{y27 && <a class="tl-a" href={`/wissen/${y27}`}>Was sich 2027 in Ihrer Branche ändert</a>}</p>
     </div>
   </section>

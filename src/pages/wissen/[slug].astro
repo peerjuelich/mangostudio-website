@@ -28,7 +28,7 @@ const offer = main ? [main.h, main.d, 'Leistung und Preise'] : svcOf ? [svcOf.na
 const offerUrl = main ? '/' + main.s : svcOf || a.offerPage === '/leistungen' ? a.offerPage : '/kostenloser-check';
 // Every article points to the trade and the pages that belong to it.
 const more = [...fits.filter((l) => l !== main).map((l) => [l.city ? 'Webdesign ' + l.city : l.c, '/' + l.s]), ...(trade ? [[trade[0], trade[2]]] : []), ...(svcOf ? [[svcOf.name, a.offerPage]] : []), ['Preise', '/preise']].slice(0, 4);
-const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
+const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', '@id': 'https://jesusagamez.com/#jesu', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: a.name, image: `https://mangostudio.ai${cover(a.slug)}`, description: a.description, datePublished: a.date, dateModified: a.changed, author: authors, publisher: { '@type': 'Organization', name: 'Mango Studio', url: 'https://mangostudio.ai' }, mainEntityOfPage: url, inLanguage: 'de' },
   ...(a.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),

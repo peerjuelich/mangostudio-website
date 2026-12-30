@@ -54,6 +54,8 @@ const schema = [
   </div></section>
   {s.slug === 'sammatz-buch-uebersetzer' && <section class="stx"><div class="wx"><Spart /></div></section>}
 
+  {s.slug === 'michaelshof-sammatz' && <section class="stx" style="padding-top:32px"><div class="wx"><p class="st-2">Wie Jesús jedes Jahr rund 450 Freiwillige auf den Hof geholt hat, <a href="https://jesusagamez.com/en/business/how-to-attract-volunteers/" target="_blank" rel="noopener">beschreibt er hier auf Englisch</a>.</p></div></section>}
+
   {s.growth && <section class="stx" id="google" aria-labelledby="h-gg"><div class="wx"><div class="st-z stx-g"><h2 id="h-gg">Was sich bei Google getan hat</h2><div><p class="knd-n">{s.growth === 'fg' ? '24‑mal' : 'Sechsmal'} <i class="aw">so oft</i></p><p class="st-2">{s.growth === 'fg' ? 'nach den ersten zwei Monaten' : 'nach den ersten sieben Wochen'}</p><p>{s.growth === 'fg' ? 'Im Oktober 2026 zeigte Google Fischer & Geserich 42‑mal am Tag, zwei Monate später 1.017‑mal.' : 'Im November 2026 zeigte Google Juan Valdez 194‑mal am Tag, Mitte Dezember 1.175‑mal.'}</p></div></div></div></section>}
 
   {s.quote && <Stimmen karten quote={s.quote} />}

@@ -58,6 +58,8 @@ for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8'
   // On the English page Peer's Instagram is the English one
   // Entries that lead to an article we only have in German say so
   h = h.replace(/(<a [^>]*href="(?:\/en)?\/(wissen\/[a-z0-9-]+)"[^>]*>(?:(?!<\/a>)[\s\S])*?)(Artikel lesen|Read the article)/g, (x, a, u, t) => all.includes(u) ? x : `${a}<span>${t}</span><span data-t> (in German)</span>`);
+  // Jesús has a German and an English page about himself
+  h = h.replaceAll('https://jesusagamez.com/de/', 'https://jesusagamez.com/en/about/');
   if (p === 'team/peer-juelich') h = h.replace('href="https://www.instagram.com/juelichai/"', 'href="https://www.instagram.com/peerjuelich/"').replace('>@juelichai<', '>@peerjuelich<');
   if (p === 'index') h = h.replace(/(<h1 id="h1"[^>]*>)[\s\S]*?(<\/h1>)/, (_, a, b) => a + '<span style=\"--i:0\" data-t>' + 'The AI agency that brings you customers and takes work off your hands' + '</span>' + b);
   h = h.replace(/ihre-domain\.de\/sitemap/g, 'your-domain.com/sitemap').replace(/<th>Rechnung<\/th>/g, '<th><span data-t>Calculation</span></th>'); let skip = null; h = h.split(/(<script(?![^>]*\ssrc=)[^>]*>[\s\S]*?<\/script>|<[^>]+>)/).map((x) => {
