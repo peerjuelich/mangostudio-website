@@ -44,7 +44,7 @@ const schema = [
 ---
 <Base title={d.title} description={d.description} schema={schema}>
   <section class={`phx is-voll v-${scene}`} aria-labelledby="h1">
-    <picture><source srcset={`/m/bild-${scene}.webp`} media="(max-width: 900px)" /><img src={`/m/voll-${scene}.webp`} alt="" fetchpriority="high" width="1920" height="1280" /></picture>
+    <picture><source srcset={`/m/${['makler', 'spedition', 'restaurant'].includes(scene) ? 'voll' : 'bild'}-${scene}.webp`} media="(max-width: 900px)" /><img src={`/m/voll-${scene}.webp`} alt="" fetchpriority="high" width="1920" height="1280" /></picture>
     <div class="phx-c">
       <p class="crumb"><a href="/branchen">Branchen</a> / {d.crumb}</p>
       <h1 id="h1" set:html={em(d.h1)} />

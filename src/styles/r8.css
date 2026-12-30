@@ -45,3 +45,7 @@
 .dm .sh-p .sp-d.sp-d { min-height: 0; }
 .dm .sh-p .sp-d + .sp-v { margin-top: 16px; }
 @media (max-width: 900px) { .wg-c.c0.c0 .wg-v { height: auto; } .wg-c.c0.c0 .fon.is-web.is-web { position: relative; inset: auto; left: auto; top: auto; margin: 34px auto; } }
+/* Photos behind the first screen of the industry pages: heads stay whole, the calm part lies under the text */
+@media (min-width: 901px) { .phx.phx.phx.is-voll.v-handwerk img, .phx.phx.phx.is-voll.v-kanzlei img { object-position: 50% 0; } .phx.phx.phx.is-voll.v-makler img { object-position: 50% 86%; } .phx.phx.phx.is-voll.v-spedition img { object-position: 50% 45%; } .phx.phx.phx.is-voll.v-restaurant img { object-position: 50% 55%; } }
+@media (max-width: 900px) { .phx.phx.phx.is-voll.v-makler img { object-position: 30% 50%; } .phx.phx.phx.is-voll.v-spedition img { object-position: 8% 50%; } .phx.phx.phx.is-voll.v-restaurant img { object-position: 60% 50%; } }
+@media (min-width: 901px) { .is-voll.v-makler::after { background: linear-gradient(270deg, rgb(16 12 9 / .78), rgb(16 12 9 / .66) 44%, rgb(16 12 9 / .06) 72%); } .phx.phx.phx.is-voll.v-makler img { filter: saturate(1.12) contrast(1.04); } }
