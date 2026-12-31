@@ -2,6 +2,10 @@ name = "mango-check"
 main = "check-form.js"
 compatibility_date = "2026-12-01"
 
+# Orders that wait for their payment. Wrangler creates the storage on the first deploy and writes its id here.
+[[kv_namespaces]]
+binding = "ORDERS"
+
 [vars]
 TELEGRAM_CHATS = "-1003521266812,-1004414301504"
 LOOP_URL = "https://loop.mangostudio.ai/v1/forms/ai-visibility"

@@ -106,7 +106,8 @@ const seh = [
         <div class="fl"><label for="pl-w">Ihre Website</label><input id="pl-w" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="200" placeholder="ihre-website.de" required /></div>
         <div class="fl"><label for="pl-v">Was bieten Sie an?</label><input id="pl-v" name="Angebot" type="text" maxlength="90" placeholder="Bäckerei in Lüneburg" required /></div>
         <fieldset class="fl"><legend>Womit ist sie gebaut?</legend><div class="fl-c">{tools.map((t, i) => <label><input type="radio" name="Werkzeug" value={t} required={i === 0} /><span>{t}</span></label>)}</div></fieldset>
-        <div class="fl"><label for="pl-n">WhatsApp oder E-Mail</label><input id="pl-n" name="WhatsApp" type="text" maxlength="160" placeholder="+49 …" required /></div>
+        <div class="fl"><label for="pl-n">WhatsApp-Nummer</label><input id="pl-n" name="WhatsApp" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="+49 …" required /></div>
+        <div class="fl"><label for="pl-m">E-Mail</label><input id="pl-m" name="E-Mail" type="email" autocomplete="email" maxlength="160" required /></div>
         <button class="b b-ember b-lg" type="submit">{PAY ? 'Weiter zur Zahlung' : 'Für 39 € bestellen'}</button>
         <p class="fl-n">{PAY ? 'Sie bezahlen sicher über Stripe.' : 'Den Zahlungslink schicken wir Ihnen per WhatsApp.'} <a href="/datenschutz">Datenschutz</a> <a href="/agb">AGB</a></p>
         <p class="plz-c">Noch unsicher? <a href="/kostenloser-check">Erst kostenlos prüfen lassen</a></p>

@@ -5829,3 +5829,4 @@ Torten aus Lüneburg	Cakes from York
 Praxis Nordhaus	Nordhaus Practice
 Sie haben Ihre Website selbst gebaut? Wir finden 10 bis 20 Fehler, schreiben zu jedem den fertigen Prompt und bauen einen Claude Skill, der mit Claude Pro jeden Tag weiterprüft.	Did you build your website yourself? We find 10 to 20 mistakes, write the ready-made prompt for each one and build a Claude skill that keeps checking every day with Claude Pro.
 Und es kommen keine Anfragen? Wir finden 10 bis 20 Fehler, schreiben zu jedem den fertigen Prompt und bauen einen Claude Skill, der mit Claude Pro jeden Tag weiterprüft.	And no enquiries are coming in? We find 10 to 20 mistakes, write the ready-made prompt for each one and build a Claude skill that keeps checking every day with Claude Pro.
+WhatsApp-Nummer	WhatsApp number

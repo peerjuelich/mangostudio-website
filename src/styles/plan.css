@@ -13,7 +13,7 @@
 @media (max-width: 900px) {
   .plx, .plz { margin-left: 12px; margin-right: 12px; } .plx { grid-template-columns: 1fr; min-height: 0; } .plx::before { background: linear-gradient(180deg, rgba(28, 16, 9, .84), rgba(28, 16, 9, .8) 56%, rgba(28, 16, 9, .3)); } .plx-l { padding: 34px 20px 0; } .plx h1 { font-size: clamp(44px, 13vw, 66px); } .plx-p { justify-self: center; padding: 30px 0 34px; } .fon.is-cl.is-cl { font-size: 16.5px; }
 }
-@media (min-width: 640px) { .plz #plan-form { grid-template-columns: 1fr 1fr; } .plz #plan-form > :not(.fl:nth-child(-n+2)) { grid-column: 1 / -1; } }
+@media (min-width: 640px) { .plz #plan-form { grid-template-columns: 1fr 1fr; } .plz #plan-form > :not(div.fl) { grid-column: 1 / -1; } }
 .plx h1 em { display: block; } #h-was { padding-top: clamp(20px, 2.6vw, 44px); }
 @media (max-width: 480px) { .plx-d { gap: 6px; } .plx-d button { font-size: 14.5px; } }
 
@@ -69,3 +69,5 @@
 /* Tablets: the pretty homepage across the full width, the other two side by side */
 @media (min-width: 761px) and (max-width: 1000px) { .wov.wov { grid-template-columns: 1fr 1fr; grid-template-rows: none; } .wov .is-lz { grid-column: 1 / -1; grid-row: auto; } .wov-w { min-height: 0; height: 560px; flex: none; } .wov > li:not(.is-lz) > div { height: 330px; } .wov-c > img { object-position: 45% 50%; } .wov-c.wov-c.wov-c > p { max-width: 54%; } .wov-e b { font-size: 19px; } }
 @media (max-width: 480px) { .wov > li:not(.is-lz) > .wov-c { height: 352px; } }
+/* The order button: keeps its colour on the light card, by day and by night, and gets a line around it */
+.plo-f .b.b-lg::before { content: none; } .plo-f .b.b.b.b.b-lg { color: rgb(18 18 18) !important; outline: 2px solid transparent; outline-offset: 3px; transition: outline-color .18s; } .plo-f .b.b.b.b.b-lg:not(:disabled):is(:hover, :focus-visible) { outline-color: rgb(18 18 18); }

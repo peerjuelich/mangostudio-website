@@ -17,21 +17,25 @@
   var trap = document.createElement('input'); trap.type = 'text'; trap.name = 'Faxnummer'; trap.tabIndex = -1; trap.autocomplete = 'off'; trap.setAttribute('aria-hidden', 'true'); trap.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;opacity:0'; form.appendChild(trap);
   form.addEventListener('submit', function (e) {
     e.preventDefault(); fail.hidden = true;
-    var v = function (n) { return String(form.elements[n].value || '').trim(); }, tel = v('WhatsApp'), t = form.elements['WhatsApp'], mail = /^\S+@\S+\.\S+$/.test(tel) ? tel : '';
-    t.setCustomValidity(mail || tel.replace(/\D/g, '').length > 6 ? '' : (en ? 'Please enter a phone number or an email address.' : 'Bitte geben Sie eine Telefonnummer oder eine E-Mail-Adresse ein.')); t.oninput = function () { t.setCustomValidity(''); };
+    var v = function (n) { return String(form.elements[n].value || '').trim(); }, t = form.elements['WhatsApp'], tel = v('WhatsApp').replace(/^00/, '+'), num = tel.replace(/\(0\)/, '').replace(/\D/g, '');
+    // With country code, so that the number opens in WhatsApp straight away
+    t.setCustomValidity(tel.charAt(0) === '+' && num.length > 7 && num.length < 16 && num.charAt(0) !== '0' ? '' : (en ? 'Please enter the number with its country code, for example +44 7700 900123.' : 'Bitte geben Sie die Nummer mit Ländervorwahl ein, zum Beispiel +49 170 1234567.')); t.oninput = function () { t.setCustomValidity(''); };
+    var m = form.elements['E-Mail']; m.setCustomValidity(!v('E-Mail') || /^\S+@\S+\.\S{2,}$/.test(v('E-Mail')) ? '' : (en ? 'Please check your email address.' : 'Bitte prüfen Sie Ihre E-Mail-Adresse.')); m.oninput = function () { m.setCustomValidity(''); };
     if (!form.reportValidity()) return;
     var ok = function () { form.hidden = true; done.hidden = false; done.focus({ preventScroll: true }); if (done.getBoundingClientRect().top < 0) done.scrollIntoView({ block: 'center' }); };
     if (trap.value || Date.now() - loaded < 2000) { ok(); return; }
     btn.disabled = true;
+    // One reference per order. Stripe sends it back with the payment, and the worker finds the order again.
+    var ref = 'wp-' + Array.from(crypto.getRandomValues(new Uint8Array(8)), function (x) { return (x % 36).toString(36); }).join('') + Date.now().toString(36) + '-' + v('Website').replace(/^https?:\/\//i, '').replace(/[^\w-]+/g, '_').slice(0, 100);
     fetch('https://mango-check.mangostudio.workers.dev/', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
-      Art: 'plan', Website: v('Website'), Vorname: 'WEBSITE-PLAN 39 €', Firmenname: v('Angebot'), WhatsApp: mail ? 'per E-Mail' : tel, 'E-Mail': mail || 'keine-email-' + tel.replace(/\D/g, '') + '@mangostudio.invalid', 'Follow-up-E-Mails': 'false',
-      Branche: 'Bestellung, Zahlung offen, gebaut mit ' + v('Werkzeug'), trap: '', pageUrl: location.origin + location.pathname }) })
+      Art: 'plan', Bestellung: ref, Werkzeug: v('Werkzeug'), Website: v('Website'), Vorname: 'WEBSITE-PLAN, NOCH NICHT BEZAHLT', Firmenname: v('Angebot'), WhatsApp: '+' + num, 'E-Mail': v('E-Mail'), 'Follow-up-E-Mails': 'false',
+      Branche: 'Website-Plan 39 €, noch nicht bezahlt, gebaut mit ' + v('Werkzeug'), trap: '', pageUrl: location.origin + location.pathname }) })
       .then(function (r) {
         if (!r.ok) throw new Error('status ' + r.status);
         if (!pay) { ok(); return; }
         try { sessionStorage.setItem('ms-plan', en ? 'en' : 'de'); } catch (x) {}
-        // The website travels along, so that Peer sees in Stripe whose payment it is
-        location.href = pay + (pay.indexOf('?') < 0 ? '?' : '&') + 'locale=' + (en ? 'en' : 'de') + '&client_reference_id=' + encodeURIComponent(v('Website').replace(/^https?:\/\//i, '').replace(/[^\w-]+/g, '_').slice(0, 100));
+        // The reference travels along and ends with the website, so that Peer also sees in Stripe whose payment it is
+        location.href = pay + (pay.indexOf('?') < 0 ? '?' : '&') + 'locale=' + (en ? 'en' : 'de') + '&client_reference_id=' + ref;
       }).catch(function () { fail.hidden = false; btn.disabled = false; });
   });
 })();
