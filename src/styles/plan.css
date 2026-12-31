@@ -65,3 +65,7 @@
 @media (max-width: 1240px) { .plz-g { padding-right: 0; } }
 .tis-h b { text-wrap: balance; } .plz.plz { margin-bottom: clamp(50px, 5vw, 80px); } .tis { margin-bottom: clamp(0px, 2vw, 32px); }
 @media (max-width: 760px) { .wov-c.wov-c.wov-c > .wov-f { font-size: 29px; } }
+.wov-x i { white-space: nowrap; } .plz #plan-form input { font-size: 16.5px; } @media (max-width: 1400px) and (min-width: 1241px) { .plz #plan-form input { padding-inline: 13px; letter-spacing: -.02em; } .plz .plo-f { padding: 26px; } }
+/* Tablets: the pretty homepage across the full width, the other two side by side */
+@media (min-width: 761px) and (max-width: 1000px) { .wov.wov { grid-template-columns: 1fr 1fr; grid-template-rows: none; } .wov .is-lz { grid-column: 1 / -1; grid-row: auto; } .wov-w { min-height: 0; height: 560px; flex: none; } .wov > li:not(.is-lz) > div { height: 330px; } .wov-c > img { object-position: 45% 50%; } .wov-c.wov-c.wov-c > p { max-width: 54%; } .wov-e b { font-size: 19px; } }
+@media (max-width: 480px) { .wov > li:not(.is-lz) > .wov-c { height: 352px; } }

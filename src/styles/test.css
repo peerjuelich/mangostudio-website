@@ -72,3 +72,6 @@
 @media (min-width: 901px) { .ckt-b.is-handwerk.is-handwerk { object-position: 50% 0; } .ckt-ku { bottom: 2.3em; } }
 @media (max-width: 900px) { .ckt[data-at=ziel] .ckt-bsp { display: none; } .ckt-b:is(.is-praxis, .is-shop, .is-kanzlei, .is-andere) { height: 62%; } .ckt-b.is-praxis { object-position: 52% 0; } .ckt-b.is-shop { object-position: 60% 0; } }
 @media (min-width: 901px) { .ckt-b.is-andere.is-andere { width: 136%; max-width: none; } .ckt-b.is-shop.is-shop { width: 119%; } }
+@media (max-width: 900px) { .ckt-t img { object-position: 50% 14%; } .ckt-t [data-k=handwerk] img { object-position: 50% 4%; } .ckt-t [data-k=praxis] img { object-position: 50% 30%; } }
+@media (min-width: 600px) and (max-width: 900px) { .ckt-t button { height: 196px; } }
+@media (max-width: 900px) { .ckt-t [data-k=shop] img { object-position: 50% 34%; } }
