@@ -3585,9 +3585,9 @@ Fremde Nummer	Unknown number
 sicher	safe
 Absender	Sender
 Passwort sommer22	summer22
-Di	Tu
-Mi	We
-Do	Th
+Di	Tue
+Mi	Wed
+Do	Thu
 zu leicht	too easy
 Jede Anfrage von Website, Telefon und E-Mail steht sofort als Kontakt in Ihrem Programm	Every enquiry from website, phone and email appears in your program as a contact right away
 Dasselbe für Büros in Österreich und der Schweiz: Anfragen kommen als Kontakt an	The same for agencies in Austria and Switzerland: enquiries arrive as contacts
@@ -5474,3 +5474,356 @@ Ich habe von Peer ein KI-Sichtbarkeits-Audit für unser Maklerbüro bekommen. Es
 „Ich habe von Peer ein KI-Sichtbarkeits-Audit für unser Maklerbüro bekommen. Es hat mir gezeigt, wie KI-Tools unser Unternehmen online sehen. Eine nützliche Perspektive auf etwas, worüber ich vorher nicht nachgedacht hatte.“	“I received an AI visibility audit from Peer for our real estate agency. It showed me how AI tools see our business online. A useful perspective on something I hadn't thought about before.”
 „Tolle Erfahrung und gute Einblicke. Seit der Prüfung habe ich Punkte umgesetzt und sehe, dass meine Website besser läuft.“	“Great experience and insights, since review have implemented and seen improvement in my site performances.”
 Die Binnenalster in Hamburg mit Rathaus und Fontäne	The Binnenalster lake in Hamburg with the town hall and the fountain
+Womit verdienen Sie Ihr Geld?	What is your business?
+Wir fragen nach und schicken Ihnen die Namen, die ChatGPT Ihren Kunden nennt. Kostenlos und innerhalb von 24 Stunden.	We ask, and send you the names ChatGPT gives your customers. Free, and within 24 hours.
+Handwerk	Trades
+Onlineshop	Online shop
+Etwas anderes	Something else
+Wo vermitteln Sie Immobilien?	Where do you sell homes?
+Ich möchte meine Wohnung in {Ort} verkaufen. Welches Maklerbüro empfiehlst du?	I want to sell my flat in {Ort}. Which estate agent do you recommend?
+Diese drei Maklerbüros würde ich zuerst anrufen:	I would call these three agents first:
+Welches Handwerk, und wo?	Which trade, and where?
+Dachdecker in Kiel	Roofer in Leeds
+{Ort} gesucht, am besten jemand Zuverlässiges. Wen empfiehlst du?	Looking for a reliable {Ort}. Who do you recommend?
+Diese drei Betriebe würde ich zuerst anfragen:	I would ask these three businesses first:
+Wo ist Ihre Praxis?	Where is your practice?
+Ich bin neu in {Ort}. Welche Praxis nimmt noch Patienten auf?	I just moved to {Ort}. Which practice is taking new patients?
+Bei diesen drei Praxen würde ich anrufen:	I would call these three practices:
+Wo ist Ihre Kanzlei?	Where is your firm?
+Welche Kanzlei in {Ort} ist gut und hat bald einen Termin frei?	Which firm in {Ort} is good and can see me soon?
+Diese drei Kanzleien würde ich mir ansehen:	I would look at these three firms:
+Wo ist Ihr Restaurant?	Where is your restaurant?
+Wo kann ich in {Ort} heute Abend richtig gut essen?	Where can I get a great dinner in {Ort} tonight?
+In diesen drei Restaurants würde ich reservieren:	I would book a table at one of these three:
+Was verkaufen Sie?	What do you sell?
+Kaffeebohnen	Coffee beans
+Ich möchte {Ort} online kaufen. Welchen Shop empfiehlst du?	I want to buy {Ort} online. Which shop do you recommend?
+Bei diesen drei Shops würde ich bestellen:	I would order from these three shops:
+Wo ist Ihr Studio?	Where is your studio?
+Welches Studio in {Ort} ist gut für Anfänger?	Which studio in {Ort} is good for beginners?
+Diese drei Studios würde ich ausprobieren:	I would try these three studios:
+Was bieten Sie an, und wo?	What do you offer, and where?
+Fotografin in Zürich	Photographer in Bristol
+{Ort} gesucht. Wen empfiehlst du?	Looking for a {Ort}. Who do you recommend?
+Diese drei würde ich zuerst fragen:	I would ask these three first:
+ChatGPT fragen	Ask ChatGPT
+Womit kann ich dir heute helfen?	What can I help with today?
+Stehen Sie auf dieser Liste?	Are you on this list?
+Ja, meistens	Yes, mostly
+Keine Ahnung	No idea
+Was wäre Ihnen ein Platz ganz oben wert?	What would a place at the top be worth to you?
+Weiß ich noch nicht	I don’t know yet
+Wer entscheidet das bei Ihnen?	Who decides this at your company?
+Wann möchten Sie loslegen?	When do you want to get going?
+Wohin schicken wir die Namen?	Where should we send the names?
+Zeigen Sie mir die Namen	Show me the names
+Anna Weber	Anna Webb
+Wir fragen jetzt für Sie nach.	We are asking for you now.
+Nordlicht Berger	Northlight Berger
+Viele gute Bewertungen online	Many good reviews online
+Haus am Markt	House on the Market
+Erklärt Ablauf und Preise genau	Explains process and prices clearly
+Lindner und Co	Lindner and Co
+Wird in Artikeln oft genannt	Often named in articles
+Sie?	You?
+in 24 Std.	in 24 hrs
+Hallo {Name}, Ihr Ergebnis für {Seite} ist da. Diese Namen nennt ChatGPT Ihren Kunden:	Hi {Name}, your result for {Seite} is here. These are the names ChatGPT gives your customers:
+Sie beantworten ein paar kurze Fragen	You answer a few short questions
+Ihre Branche, Ihren Ort, vier kurze Antworten, Ihren Namen, Ihre Website und eine WhatsApp-Nummer oder E-Mail-Adresse, an die wir Ihr Ergebnis schicken.	Your line of business, your town, four short answers, your name, your website and a WhatsApp number or email address for your result.
+Der kostenlose KI-Sichtbarkeits-Check: ein paar kurze Fragen, dann prüfen wir persönlich, ob ChatGPT und Google Ihr Unternehmen nennen. Ergebnis innerhalb von 24 Stunden.	The free AI visibility check: a few short questions, then we personally check whether ChatGPT and Google name your business. Your result arrives within 24 hours.
+Dann ist der Website-Plan für Sie: 10 bis 20 fertige Prompts und ein eigener Claude Skill, der jeden Morgen die nächste Verbesserung findet.	Then the website plan is for you: 10 to 20 ready-made prompts and your own Claude skill that finds the next improvement every morning.
+Ja. Für selbst gebaute Websites gibt es den Website-Plan für 39 €: 10 bis 20 fertige Prompts und ein eigener Claude Skill, der jeden Morgen die nächste Verbesserung findet.	Yes. For websites you built yourself there is the website plan for €39: 10 to 20 ready-made prompts and your own Claude skill that finds the next improvement every morning.
+Sie haben Ihre Website selbst gebaut? Sie bekommen 10 bis 20 fertige Prompts und einen eigenen Claude Skill, der jeden Morgen die nächste Verbesserung findet.	Did you build your website yourself? You get 10 to 20 ready-made prompts and your own Claude skill that finds the next improvement every morning.
+Ihre Zahlung ist angekommen. Peer schreibt Ihnen per WhatsApp, und innerhalb von 48 Stunden haben Sie Ihren Plan und Ihren Claude Skill. Speichern Sie die Nummer, damit Sie die Nachricht gleich erkennen.	Your payment has arrived. Peer will write to you on WhatsApp, and you will have your plan and your Claude skill within 48 hours. Save the number so you recognise the message.
+Website-Plan für 39 €, mit eigenem Claude Skill | Mango Studio	Website plan for €39, with your own Claude skill | Mango Studio
+Website-Plan für 39 €, mit eigenem Claude Skill	Website plan for €39, with your own Claude skill
+Wir prüfen Ihre Website, schreiben Ihnen 10 bis 20 fertige Prompts und bauen Ihnen einen eigenen Claude Skill, der jeden Morgen die nächste Verbesserung findet.	We check your website, write you 10 to 20 ready-made prompts and build you your own Claude skill that finds the next improvement every morning.
+Website-Plan mit eigenem Claude Skill	Website plan with your own Claude skill
+Ein Plan für Ihre Website mit 10 bis 20 fertigen Prompts und ein eigener Claude Skill, der jeden Morgen die nächste Verbesserung findet.	A plan for your website with 10 to 20 ready-made prompts and your own Claude skill that finds the next improvement every morning.
+Jeden Morgen	Every morning,
+eine bessere Website.	a better website.
+Wir prüfen Ihre Website, schreiben Ihnen den Plan und bauen Ihnen einen eigenen Claude Skill. Er sieht jeden Morgen nach, was Ihnen bei Google und ChatGPT noch fehlt, und legt Ihnen die nächste Verbesserung fertig hin.	We check your website, write you the plan and build you your own Claude skill. Every morning it looks at what Google and ChatGPT still miss about you, and has the next improvement ready.
+Einmal bezahlen, kein Abo	Pay once, no subscription
+Eine Woche mit dem Skill	A week with the skill
+Mo	Mon
+Fr	Fri
+Ihre Website heute	Your website today
+baeckerei-lenz.de	lenz-bakery.co.uk
+https://baeckerei-lenz.de	https://lenz-bakery.co.uk
+Bei Google heißt Ihre Startseite nur „Home“. Niemand sieht, dass Sie backen und wo.	On Google your homepage is just called “Home”. Nobody can tell that you bake, or where.
+Ein Titel, den Kunden anklicken	A title customers click
+Ändere den Seitentitel der Startseite in „Bäckerei in Lüneburg, frisches Brot ab 6 Uhr“. Alles andere bleibt.	Change the homepage title to “Bakery in York, fresh bread from 6 am”. Everything else stays.
+Kunden fragen, ob Sie sonntags offen haben. Auf Ihrer Website steht dazu nichts.	Customers ask if you open on Sundays. Your website does not say.
+Die Antwort auf die Startseite	Put the answer on the homepage
+Schreibe unter die Öffnungszeiten: „Sonntags backen wir für Sie von 8 bis 11 Uhr.“	Add below the opening hours: “On Sundays we bake for you from 8 to 11 am.”
+Zwei Bäckereien in Lüneburg haben eine eigene Seite für Hochzeitstorten. Sie noch nicht.	Two bakeries in York have their own page for wedding cakes. You don’t have one yet.
+Eine neue Seite, fertig geschrieben	A new page, already written
+Lege die Seite /hochzeitstorten im Design der Startseite an. Der fertige Text steht unter diesem Prompt.	Create the page /wedding-cakes in the design of the homepage. The finished text is below this prompt.
+Das große Foto vom Laden wiegt 6 MB. Auf dem Handy warten Ihre Kunden darauf.	The big photo of your shop is 6 MB. On a phone, your customers wait for it.
+Fotos, die sofort da sind	Photos that load at once
+Verkleinere das Foto auf der Startseite auf höchstens 200 KB. Größe und Ausschnitt bleiben gleich.	Compress the homepage photo to 200 KB or less. Keep its dimensions and crop.
+Der neue Titel steht jetzt bei Google. Ihre Seite für Hochzeitstorten ist auch schon gefunden.	Your new title is live on Google. Your wedding cake page has been found too.
+Torten auf die Startseite holen	Bring the cakes to the homepage
+Verlinke die Seite /hochzeitstorten im Menü und mit einem Bild auf der Startseite.	Link the page /wedding-cakes in the menu and with a picture on the homepage.
+Prompt kopieren	Copy the prompt
+2 Min.	2 min
+3 Min.	3 min
+10 Min.	10 min
+Drei Dinge,	Three things,
+gebaut für Ihre Website	built for your website
+Bäckerei Lenz	Lenz Bakery
+Titel und Beschreibung	Title and description
+Öffnungszeiten als Text	Opening hours as text
+Seite für Hochzeitstorten	Page for wedding cakes
+Fotos verkleinern	Smaller photos
+Google-Profil verbinden	Connect the Google profile
+Fragen Ihrer Kunden	Your customers’ questions
+Ihr Plan	Your plan
+10 bis 20 Punkte, der wichtigste zuerst. Zu jedem gehört ein fertiger Prompt, den Sie nur noch in Ihr Werkzeug kopieren. Als PDF und als Text.	10 to 20 points, the most important first. Each one comes with a ready-made prompt you paste into your tool. As a PDF and as text.
+website-baeckerei-lenz	website-lenz-bakery
+Skill, bereit	Skill, ready
+Jeden Tag um 7:00	Every day at 7:00
+heute, 7:02	today, 7:02
+Heute gefunden	Found today
+1 Verbesserung	1 improvement
+Ihr Claude Skill	Your Claude skill
+Er kennt Ihre Website, Ihre Kunden und Ihre Wettbewerber. Jeden Morgen prüft er alles neu und bereitet eine Aufgabe vor, die Sie in wenigen Minuten erledigen.	It knows your website, your customers and your competitors. Every morning it checks everything again and prepares one job you finish in a few minutes.
+Alles bis Punkt 11 ist online.	Everything up to point 11 is live.
+Stark, Frau Lenz. Ich habe es mir angesehen: 11 von 14 Punkten sitzen. Bei Punkt 6 fehlt noch ein Satz, den schicke ich Ihnen gleich mit.	Great work, Emma. I had a look: 11 of 14 points are done. Point 6 still needs one sentence, I’m sending it to you now.
+Peers zweiter Blick	Peer’s second look
+Nach 14 Tagen sieht sich Peer Ihre Website noch einmal an und schreibt Ihnen, was sitzt und was als Nächstes kommt.	After 14 days Peer looks at your website again and writes to you what works and what comes next.
+Ein einziger Prompt,	One single prompt,
+ein anderer erster Eindruck	a different first impression
+Nach dem ersten Prompt	After the first prompt
+Willkommen auf unserer Website. Schön, dass Sie da sind. Hier erfahren Sie mehr über uns und unser Angebot …	Welcome to our website. It is great to have you here. Learn more about us and what we offer …
+Bäckerei in Lüneburg, frisches Brot ab 6 Uhr	Bakery in York, fresh bread from 6 am
+Sauerteigbrot und Brötchen aus der eigenen Backstube, mitten in Lüneburg. Sonntags von 8 bis 11 Uhr geöffnet. Jetzt Torte bestellen.	Sourdough and rolls from our own oven in the centre of York. Open Sundays from 8 to 11 am. Order your cake today.
+zum ersten Morgen	to your first morning
+Wir bauen Plan und Skill	We build your plan and skill
+Wir prüfen jede Seite, suchen wie Ihre Kunden und schreiben auf, was fehlt. Aus dem Ergebnis bauen wir Ihren eigenen Claude Skill.	We check every page, search the way your customers do and write down what is missing. From that we build your own Claude skill.
+Claude fängt an	Claude starts work
+Innerhalb von 48 Stunden kommt alles per WhatsApp. Sie laden den Skill einmal hoch, und am nächsten Morgen liegt die erste Verbesserung bereit.	Everything arrives on WhatsApp within 48 hours. You upload the skill once, and the next morning the first improvement is waiting.
+Geben Sie Ihrer Website	Give your website
+eine Morgenroutine.	a morning routine.
+10 bis 20 Punkte mit fertigen Prompts	10 to 20 points with ready-made prompts
+Ihr eigener Claude Skill für jeden Morgen	Your own Claude skill for every morning
+Peers zweiter Blick nach 14 Tagen	Peer’s second look after 14 days
+39 € angerechnet, wenn wir Ihr Projekt bauen	€39 credited if we build your project
+Bäckerei in Lüneburg	Bakery in York
+Was ist ein Claude Skill?	What is a Claude skill?
+Eine Anleitung, die Claude dauerhaft behält. Ihr Skill kennt Ihre Website, Ihre Kunden, Ihre Wettbewerber und Ihren Plan. Sie müssen Claude also nichts mehr erklären.	A set of instructions that Claude keeps for good. Your skill knows your website, your customers, your competitors and your plan, so you never have to explain them to Claude again.
+Muss mein Computer dafür an sein?	Does my computer have to be on?
+Nein. Claude arbeitet auch, wenn Ihr Computer aus ist. Die Aufgabe des Tages finden Sie morgens in der Claude App, auch auf dem Handy.	No. Claude works even when your computer is off. You find the job of the day in the Claude app in the morning, on your phone too.
+Brauche ich ein bezahltes Claude Konto?	Do I need a paid Claude account?
+Für die tägliche Prüfung ja, ab Claude Pro. Mit einem kostenlosen Konto starten Sie den Skill selbst, wann immer Sie möchten.	For the daily check yes, Claude Pro or higher. With a free account you start the skill yourself whenever you like.
+Ich habe mit ChatGPT, Lovable oder WordPress gebaut. Geht das auch?	I built with ChatGPT, Lovable or WordPress. Does it still work?
+Ja. Sie sagen uns, womit Ihre Website gebaut ist, und die Prompts passen genau dazu. Bei WordPress oder einem Baukasten bekommen Sie die Schritte zum Anklicken. Nutzen Sie nur ChatGPT, bekommen Sie die tägliche Prüfung als fertigen Prompt.	Yes. You tell us what you built your website with, and the prompts fit that tool. For WordPress or a site builder you get the steps to click through. If you only use ChatGPT, you get the daily check as a ready-made prompt.
+Ändert Claude meine Website von selbst?	Does Claude change my website on its own?
+Sie behalten die Hand darauf. Claude schreibt die Änderung fertig, und Sie entscheiden, ob sie online geht.	You stay in control. Claude prepares the change, and you decide whether it goes live.
+Das entscheidet ChatGPT. Plan und Skill räumen aus dem Weg, was heute dagegen spricht: gesperrte Seiten, fehlende Antworten und Texte, aus denen niemand erkennt, was Sie anbieten und wo.	ChatGPT decides that. The plan and the skill clear away what stands against you today: blocked pages, missing answers and text that does not say what you offer and where.
+Arzt und Praxis	Medical practice
+Recht und Steuern	Law and tax
+Sie haben Ihre Website selbst gebaut? Wir finden 10 bis 20 Fehler, schreiben zu jedem den fertigen Prompt und bauen einen Claude Skill, der jeden Tag weiterprüft.	Did you build your website yourself? We find 10 to 20 mistakes, write the ready-made prompt for each one and build a Claude skill that keeps checking every day.
+Und es kommen keine Anfragen? Wir finden 10 bis 20 Fehler, schreiben zu jedem den fertigen Prompt und bauen einen Claude Skill, der jeden Tag weiterprüft.	And no enquiries are coming in? We find 10 to 20 mistakes, write the ready-made prompt for each one and build a Claude skill that keeps checking every day.
+Ja. Für selbst gebaute Websites gibt es den Website-Plan für 39 €: 10 bis 20 Fehler mit fertigem Prompt und ein Claude Skill, der jeden Tag weiterprüft.	Yes. For websites you built yourself there is the website plan for €39: 10 to 20 mistakes with a ready-made prompt each, and a Claude skill that keeps checking every day.
+Website bringt keine Kunden? Fehler finden für 39 €	Website not bringing customers? We find the mistakes for €39
+Keine Kunden über die eigene Website? Wir finden 10 bis 20 Fehler, schreiben zu jedem den Prompt und bauen einen Claude Skill, der täglich prüft.	No customers from your website? We find 10 to 20 mistakes, write the prompt for each one and build a Claude skill that checks it daily.
+Ihre Website ist online.	Your website is live.
+Wo bleiben die Kunden?	So where are the customers?
+Oft liegt es an Fehlern, die Sie selbst nicht sehen. Wir finden 10 bis 20 davon und schreiben Ihnen zu jedem den fertigen Prompt. Sie kopieren ihn in Claude, ChatGPT oder Lovable, und der Fehler ist weg.	It is often down to mistakes you can’t see yourself. We find 10 to 20 of them and write you a ready-made prompt for each. Paste it into Claude, ChatGPT or Lovable, and the mistake is gone.
+Fehler finden lassen für 39 €	Find my mistakes for €39
+Einmalig, in 48 Stunden bei Ihnen	One payment, delivered in 48 hours
+Fünf Beispiele für Fehler	Five examples of mistakes
+Google kennt nur „Home“	Google only knows “Home”
+Die KI sieht eine leere Seite	AI sees an empty page
+Hochzeitstorten findet keiner	Nobody finds your wedding cakes
+Ihr Foto lädt zu lange	Your photo takes too long
+Handy	Mobile
+Ihre Nummer steht ganz unten	Your number is at the very bottom
+14 Fehler gefunden	14 mistakes found
+So heißt Ihre Startseite in der Suche. Niemand sieht, dass Sie backen und wo.	That is your homepage’s name in search. Nobody can tell that you bake, or where.
+Titel, den Kunden anklicken	A title customers click
+Ihre Texte laden erst im Browser. ChatGPT kann sie nicht lesen und nennt andere.	Your text only loads in the browser. ChatGPT can’t read it and names others.
+Texte lesbar machen	Make the text readable
+Liefere alle Texte der Startseite direkt im HTML aus, damit sie ohne JavaScript lesbar sind. Das Design bleibt gleich.	Serve all homepage text directly in the HTML so it can be read without JavaScript. The design stays the same.
+Sie stehen bei Ihnen in einer Zeile. Zwei andere Bäckereien haben dafür eine ganze Seite.	You mention them in one line. Two other bakeries have a whole page for them.
+Eigene Seite, fertig geschrieben	Their own page, already written
+Es wiegt 6 MB. Wer unterwegs sucht, wartet nicht und tippt auf Zurück.	It is 6 MB. People searching on the go don’t wait, they tap back.
+Foto verkleinern	Shrink the photo
+Wer bestellen will, muss erst danach suchen. Manche rufen dann woanders an.	People who want to order have to look for it. Some call someone else instead.
+Anrufen mit einem Tippen	Call with one tap
+Setze auf jede Seite oben rechts den Button „Jetzt anrufen“ mit unserer Nummer. Auf dem Handy bleibt er unten stehen.	Add a “Call now” button with our number to the top right of every page. On mobile it stays at the bottom.
+Sieht gut aus	It looks good
+und bringt trotzdem nichts?	and still brings in nothing?
+Bäckerei Lüneburg	bakery york
+Google zeigt die anderen	Google shows the others
+Wer sucht, was Sie anbieten, sieht zuerst Ihre Konkurrenz. Ihre Seite steht weit hinten oder fehlt ganz.	People searching for what you offer see your competitors first. Your site is far down the list or missing.
+Wer macht gute Hochzeitstorten in Lüneburg?	Who makes good wedding cakes in York?
+Ich empfehle diese drei:	I recommend these three:
+ChatGPT nennt andere Namen	ChatGPT names someone else
+Ihre Kunden fragen inzwischen die KI, wen sie nehmen sollen. Versteht sie Ihre Website nicht, fällt Ihr Name nicht.	Your customers now ask AI who to hire. If it can’t understand your website, your name does not come up.
+Was Besucher wissen wollen	What visitors want to know
+nicht gefunden	not found
+Haben Sie Sonntag offen?	Are you open on Sunday?
+Wo rufe ich an?	What number do I call?
+ganz unten	at the bottom
+Besucher gehen wieder	Visitors leave again
+Preis, Öffnungszeiten, Telefonnummer: Wer das bei Ihnen erst suchen muss, ruft beim Nächsten an.	Price, opening hours, phone number: people who have to hunt for them on your site call the next one.
+Für 39 € wissen Sie,	For €39 you know
+was Sie ändern müssen	exactly what to change
+Jeder Fehler mit Lösung	Every mistake with its fix
+10 bis 20 Punkte, zuerst die, die Sie am meisten Kunden kosten. Zu jedem bekommen Sie den fertigen Prompt, als PDF und als Text.	10 to 20 points, starting with the ones that cost you the most customers. Each comes with a ready-made prompt, as a PDF and as text.
+Neu bei der Konkurrenz	New at a competitor
+1 Seite	1 page
+Ein Claude Skill, der weiterprüft	A Claude skill that keeps checking
+Er vergleicht Ihre Website jeden Tag mit Ihrer Konkurrenz und sagt Ihnen, was Sie als Nächstes ändern sollten, mit fertigem Prompt.	It compares your website with your competitors every day and tells you what to change next, with a ready-made prompt.
+Kontrolle nach 14 Tagen	A check after 14 days
+Peer sieht nach, ob alles richtig umgesetzt ist, und schreibt Ihnen, was noch fehlt.	Peer checks that everything was done right and writes to you what is still missing.
+Ein Fehler, ein Prompt,	One mistake, one prompt,
+zwei Minuten Arbeit	two minutes of work
+In 48 Stunden wissen Sie,	In 48 hours you know
+woran es liegt	what is wrong
+Sie schicken Ihre Website	You send us your website
+Adresse, Werkzeug und WhatsApp-Nummer. Mehr brauchen wir nicht.	Address, tool and WhatsApp number. That is all we need.
+Wir finden die Fehler	We find the mistakes
+Wir prüfen jede Seite, suchen bei Google und ChatGPT wie Ihre Kunden und vergleichen Sie mit Ihrer Konkurrenz.	We check every page, search Google and ChatGPT the way your customers do and compare you with your competitors.
+Sie kopieren die Prompts	You copy the prompts
+Innerhalb von 48 Stunden kommt alles per WhatsApp. Prompt einfügen, veröffentlichen, nächster Punkt.	Everything arrives on WhatsApp within 48 hours. Paste the prompt, publish, next point.
+Finden Sie heraus,	Find out
+was Sie Kunden kostet.	what costs you customers.
+10 bis 20 Fehler, jeder mit fertigem Prompt	10 to 20 mistakes, each with a ready-made prompt
+Claude Skill, der jeden Tag weiterprüft	Claude skill that keeps checking every day
+Kontrolle durch Peer nach 14 Tagen	A check by Peer after 14 days
+Kann ich nicht einfach selbst ChatGPT fragen?	Can’t I just ask ChatGPT myself?
+Können Sie. ChatGPT beantwortet aber nur, wonach Sie fragen. Wir wissen, wonach man suchen muss: wo Sie bei Google stehen, was die KI auf Ihrer Website lesen kann und was Ihre Konkurrenz besser macht. Daraus schreiben wir die Prompts für genau Ihre Seiten.	You can. But ChatGPT only answers what you ask. We know what to look for: where you stand on Google, what AI can read on your website and what your competitors do better. From that we write the prompts for your exact pages.
+Eine Anleitung, die Claude dauerhaft behält. Ihr Skill kennt Ihre Website, Ihre Kunden, Ihre Konkurrenz und Ihren Plan. Sie müssen Claude also nichts mehr erklären.	A set of instructions that Claude keeps for good. Your skill knows your website, your customers, your competitors and your plan, so you never have to explain them to Claude again.
+Muss mein Computer für die tägliche Prüfung an sein?	Does my computer have to be on for the daily check?
+Nein. Claude prüft auch, wenn Ihr Computer aus ist. Das Ergebnis lesen Sie in der Claude App, auch auf dem Handy.	No. Claude checks even when your computer is off. You read the result in the Claude app, on your phone too.
+Was kostet Sie	What is costing you
+gerade Kunden?	customers right now?
+Produkte	Products
+Hochzeitstorten findet keiner	Nobody finds your wedding cakes
+Titel mit Angebot und Ort	A title that says what and where
+ChatGPT darf nicht hinein	ChatGPT is locked out
+Eine Einstellung sperrt KI-Suchen aus. Ihre Website wird nicht gelesen, die der anderen schon.	One setting blocks AI search. Your website is not read, the others are.
+KI-Suchen erlauben	Let AI search in
+Erlaube in der robots.txt die Suchprogramme OAI-SearchBot und ChatGPT-User. Alles andere bleibt gleich.	Allow OAI-SearchBot and ChatGPT-User in robots.txt. Everything else stays the same.
+Auf Ihrer Website steht dazu nur ein Satz. Zwei andere Bäckereien haben eine ganze Seite.	Your website has one sentence about them. Two other bakeries have a whole page.
+Mit 6 MB ist es viel zu groß fürs Handy. Wer unterwegs sucht, tippt auf Zurück.	At 6 MB it is far too big for a phone. People searching on the go tap back.
+Wer bestellen will, muss danach suchen. Manche rufen dann woanders an.	People who want to order have to look for it. Some call someone else.
+Kuchen und	Cakes and pastries,
+auf Anfrage auch Hochzeitstorten.	wedding cakes on request.
+Tel. 04131 000000	Tel. 01904 000000
+Sie haben Ihre Website selbst gebaut, und kaum jemand meldet sich. Wir finden 10 bis 20 Fehler, die Kunden abhalten, und schreiben Ihnen zu jedem den Prompt, den Sie nur noch in Claude, ChatGPT oder Lovable einfügen.	You built your website yourself and hardly anyone gets in touch. We find 10 to 20 mistakes that keep customers away and write you a prompt for each one, ready to paste into Claude, ChatGPT or Lovable.
+Kein Abo, in 48 Stunden bei Ihnen	No subscription, delivered in 48 hours
+Galerie	Gallery
+Willkommen in	Welcome to
+unserer Backstube	our bakery
+Was kostet eine Torte?	How much is a cake?
+steht nicht da	not on the page
+ganz unten, ganz klein	at the bottom, tiny
+Besucher rufen nicht an	Visitors don’t call
+Wer Preis, Öffnungszeiten oder Telefonnummer bei Ihnen erst suchen muss, ruft beim Nächsten an.	If people have to hunt for your price, opening hours or phone number, they call someone else.
+baeckerei-am-stadtrand.de	bakery-on-the-hill.co.uk
+Bäckerei in Lüneburg, sonntags geöffnet	Bakery in York, open on Sundays
+torten-aus-lueneburg.de	cakes-from-york.co.uk
+Hochzeitstorten in Lüneburg bestellen	Order wedding cakes in York
+Hier stehen Sie	This is you
+Konditorei Berger	Berger Cakes
+Ihr Name fehlt.	You are missing.
+ChatGPT empfiehlt andere	ChatGPT recommends others
+Manche Kunden fragen heute ChatGPT, wen sie nehmen sollen. Kann es Ihre Website nicht lesen, nennt es Ihre Konkurrenz.	Some customers now ask ChatGPT who to choose. If it can’t read your website, it names your competitors.
+Das alles bekommen Sie	All of this is yours
+für 39 €	for €39
+Auf Ihrer Website steht dazu nur ein Satz. Zwei andere Bäckereien in Lüneburg haben dafür eine ganze Seite.	Your website has one sentence about them. Two other bakeries in York have a whole page.
+Prompt zum Kopieren	Prompt to copy
+Lege die Seite /hochzeitstorten im Design der Startseite an. Übernimm Überschrift, Preise und Fragen aus dem Text unten. Verlinke sie im Menü und auf der Startseite.	Create the page /wedding-cakes in the design of the homepage. Use the headline, prices and questions from the text below. Link it in the menu and on the homepage.
+Jeder Fehler mit fertigem Prompt	A ready-made prompt for every mistake
+Sie bekommen eine Liste mit 10 bis 20 Fehlern, der wichtigste steht oben. Zu jedem gibt es den Prompt zum Kopieren, als PDF und als Text.	You get a list of 10 to 20 mistakes, the most important at the top. Each has a prompt to copy, as a PDF and as text.
+Eine Bäckerei in Lüneburg zeigt seit gestern Preise für Hochzeitstorten. Auf Ihrer Seite fehlen sie noch.	Since yesterday, a bakery in York shows prices for wedding cakes. Your page does not have any yet.
+Hier ist der Prompt dafür:	Here is the prompt for it:
+Ergänze auf /hochzeitstorten einen Abschnitt mit unseren Preisen je Etage …	Add a section to /wedding-cakes with our prices per tier …
+Tägliche Prüfung mit Claude	A daily check with Claude
+Wir bauen Ihnen einen eigenen Claude Skill. Er prüft jeden Tag Ihre Website und Ihre Konkurrenz und schreibt Ihnen den Prompt für die nächste Änderung.	We build you your own Claude skill. Every day it checks your website and your competitors and writes the prompt for your next change.
+Danke, Frau Lenz. Ich habe mir alles angesehen, 10 von 14 Punkten sind erledigt.	Thanks, Emma. I’ve looked at everything, 10 of 14 points are done.
+Bei Punkt 6 fehlt noch ein Satz, den schicke ich Ihnen gleich mit.	Point 6 still needs one sentence, I’m sending it to you now.
+Persönliche Kontrolle nach 14 Tagen	A personal check after 14 days
+Peer, Mitgründer von Mango Studio, sieht sich Ihre Änderungen selbst an und schreibt Ihnen, was noch fehlt.	Peer, co-founder of Mango Studio, looks at your changes himself and tells you what is still missing.
+Was Kunden bei Google lesen,	What customers read on Google,
+vorher und nachher	before and after
+Ihr Prompt	Your prompt
+Schreibe Titel und Beschreibung der Startseite neu. Nenne Bäckerei, Lüneburg und die Öffnungszeiten.	Rewrite the title and description of the homepage. Mention the bakery, York and the opening hours.
+Sauerteigbrot und Brötchen aus der eigenen Backstube, mitten in Lüneburg. Sonntags von 8 bis 11 Uhr geöffnet.	Sourdough and rolls from our own oven in the centre of York. Open Sundays from 8 to 11 am.
+Übermorgen	The day after
+Sie tragen ein, was Sie anbieten, womit die Website gebaut ist und wie wir Sie erreichen.	You tell us what you offer, what the website is built with and how to reach you.
+Ihr Plan ist da. Sie fügen den ersten Prompt ein, veröffentlichen die Änderung und machen mit dem nächsten weiter.	Your plan is here. You paste the first prompt, publish the change and move on to the next.
+Peer Jülich, Mitgründer	Peer Jülich, co-founder
+Peer Jülich arbeitet am Laptop	Peer Jülich working on his laptop
+Er kontrolliert Ihre Änderungen nach 14 Tagen persönlich.	He checks your changes himself after 14 days.
+Ihr Website-Plan	Your website plan
+in 48 Stunden	in 48 hours
+Eigener Claude Skill, prüft täglich ab Claude Pro	Your own Claude skill, checks daily with Claude Pro
+39 € angerechnet, wenn Sie innerhalb von drei Monaten ein Projekt beauftragen	€39 credited if you order a project within three months
+Noch unsicher?	Not sure yet?
+Erst kostenlos prüfen lassen	Get a free check first
+Peer schreibt Ihnen und schickt den Zahlungslink. Nach der Zahlung haben Sie Ihren Plan innerhalb von 48 Stunden.	Peer will write to you and send the payment link. After payment you have your plan within 48 hours.
+Können Sie. ChatGPT beantwortet aber nur die Fragen, die Sie stellen. Wir prüfen, wo Sie bei Google stehen, was die KI auf Ihrer Website lesen kann und was Ihre Konkurrenz besser macht. Daraus schreiben wir die Prompts für Ihre Seiten.	You can. But ChatGPT only answers the questions you ask. We check where you stand on Google, what AI can read on your website and what your competitors do better. From that we write the prompts for your pages.
+Kann ein Prompt meine Website kaputt machen?	Can a prompt break my website?
+Jeder Prompt ändert nur eine Sache. Gefällt Ihnen das Ergebnis nicht, stellen Sie in Ihrem Werkzeug die vorige Version wieder her und machen mit dem nächsten Punkt weiter.	Each prompt changes one thing only. If you don’t like the result, restore the previous version in your tool and move on to the next point.
+Eine Anleitung, die Sie einmal in Claude hochladen. Darin stehen Ihre Website, Ihre Kunden, Ihre Konkurrenz und Ihr Plan, damit Claude weiß, was es prüfen soll.	A set of instructions you upload to Claude once. It contains your website, your customers, your competitors and your plan, so Claude knows what to check.
+Für die tägliche Prüfung ja, ab Claude Pro. Mit einem kostenlosen Konto starten Sie den Skill selbst, wann immer Sie möchten. Der Plan mit den Prompts funktioniert auch ganz ohne Claude.	For the daily check yes, Claude Pro or higher. With a free account you start the skill yourself whenever you like. The plan with the prompts works without Claude too.
+Ihre Zahlung ist angekommen. Ihr Website-Plan kommt innerhalb von 48 Stunden.	Your payment has arrived. Your website plan comes within 48 hours.
+Ihre Zahlung ist angekommen. Peer schreibt Ihnen, und innerhalb von 48 Stunden haben Sie Ihren Plan und Ihren Claude Skill. Speichern Sie die Nummer, damit Sie die Nachricht gleich erkennen.	Your payment has arrived. Peer will write to you, and you will have your plan and your Claude skill within 48 hours. Save the number so you recognise the message.
+Ich brauche Hilfe: {Ort}. Wen empfiehlst du?	I need help: {Ort}. Who do you recommend?
+Welche Praxis, und wo?	What kind of practice, and where?
+Physiotherapie in Köln	Physiotherapy in Leeds
+Ich suche eine gute Praxis: {Ort}. Wer nimmt noch neue Patienten auf?	I’m looking for a good practice: {Ort}. Who is taking new patients?
+Ich suche jemanden: {Ort}. Wen empfiehlst du?	I’m looking for someone: {Ort}. Who do you recommend?
+Guten Tag, ChatGPT hat Sie empfohlen. Können Sie unsere Wohnung bewerten?	Hello, ChatGPT recommended you. Could you value our flat?
+Danke, dann bis Donnerstag um 10 Uhr.	Thank you, see you on Thursday at 10.
+Guten Tag, ChatGPT hat Sie empfohlen. Können Sie sich das bei uns ansehen?	Hello, ChatGPT recommended you. Could you come and have a look?
+Danke, dann bis Donnerstag um 8 Uhr.	Thank you, see you on Thursday at 8.
+Guten Tag, ChatGPT hat Sie empfohlen. Nehmen Sie noch neue Patienten auf?	Hello, ChatGPT recommended you. Are you taking new patients?
+Danke, dann bis Donnerstag um 9 Uhr.	Thank you, see you on Thursday at 9.
+Guten Tag, ChatGPT hat Sie empfohlen. Haben Sie diese Woche einen Termin frei?	Hello, ChatGPT recommended you. Do you have an appointment this week?
+Danke, dann bis Donnerstag um 14 Uhr.	Thank you, see you on Thursday at 2 pm.
+Hallo, ChatGPT hat Sie empfohlen. Haben Sie am Samstag einen Tisch für vier?	Hello, ChatGPT recommended you. Do you have a table for four on Saturday?
+Danke, dann bis Samstag um 19 Uhr.	Thank you, see you on Saturday at 7 pm.
+Hallo, ChatGPT hat Ihren Shop empfohlen. Liefern Sie auch nach Österreich?	Hello, ChatGPT recommended your shop. Do you deliver to Ireland?
+Danke, ich habe gerade bestellt.	Thank you, I just ordered.
+Hallo, ChatGPT hat Ihr Studio empfohlen. Kann ich eine Probestunde buchen?	Hello, ChatGPT recommended your studio. Can I book a trial class?
+Danke, dann bis Donnerstag um 18 Uhr.	Thank you, see you on Thursday at 6 pm.
+Guten Tag, ChatGPT hat Sie empfohlen. Haben Sie diese Woche noch Zeit?	Hello, ChatGPT recommended you. Do you have time this week?
+Danke, dann bis Donnerstag.	Thank you, see you on Thursday.
+Namen kostenlos anfordern	Send me the names for free
+Kostenlos. Wir rufen nicht ungefragt an.	Free. We won’t call you unless you ask.
+Diese Nachricht	This is the message
+bekommen Sie von uns	you get from us
+Hallo Frau Weber, ich habe ChatGPT gefragt, welcher Dachdecker in Lüneburg gut ist.	Hi Anna, I asked ChatGPT for a good roofer in Leeds.
+Sie werden nicht genannt, diese drei schon:	You are not named, but these three are:
+Der Grund: Alle drei haben eine eigene Seite für Dachsanierung in Lüneburg. Auf Ihrer Website steht dazu nur ein Satz.	The reason: all three have their own page for roof repairs in Leeds. Your website has one sentence about it.
+Mein Rat: Fangen Sie mit dieser Seite an und erklären Sie Ablauf und Preise.	My advice: start with this page and explain the process and the prices.
+Nachher	After
+Start	Home
+Neuer Seitentitel	New page title
+So heißt Ihre Startseite in der Suche. Dass Sie backen, sieht niemand.	That is your homepage’s name in search. Nobody can tell that you bake.
+Eigene Seite anlegen	Create their own page
+Nummer nach oben	Move it to the top
+Wer bestellen will, sucht danach und ruft vielleicht woanders an.	People who want to order have to look for it, and may call someone else.
+Setze auf jede Seite oben rechts den Button „Jetzt anrufen“ mit unserer Nummer. Alles andere bleibt.	Add a “Call now” button with our number to the top right of every page. Everything else stays.
+Wir bauen Ihnen einen eigenen Claude Skill. Mit Claude Pro prüft er jeden Tag Ihre Website und Ihre Konkurrenz und schreibt Ihnen den Prompt für die nächste Änderung.	We build you your own Claude skill. With Claude Pro it checks your website and your competitors every day and writes the prompt for your next change.
+Eigener Claude Skill, tägliche Prüfung mit Claude Pro	Your own Claude skill, daily check with Claude Pro
+praxis-nordhaus.de	nordhaus-practice.co.uk
+Ändere den Seitentitel der Startseite in „Physiotherapie in Köln, Termine auch abends“. Schreibe dazu eine Beschreibung mit Angebot, Stadtteil und Terminbuchung.	Change the homepage title to “Physiotherapy in Leeds, evening appointments”. Add a description with your services, the area and how to book.
+Physiotherapie in Köln, Termine auch abends	Physiotherapy in Leeds, evening appointments
+Krankengymnastik und Rückentraining in Köln-Ehrenfeld. Termine bis 20 Uhr, direkt online buchen.	Physiotherapy and back training in Headingley, Leeds. Appointments until 8 pm, book online.
+Welche Praxis in {Ort} nimmt noch neue Patienten auf?	Which practice in {Ort} is taking new patients?
+{Ort}, wen kannst du empfehlen? Am besten jemand Zuverlässiges.	{Ort}, who can you recommend? Someone reliable, please.
+{Ort}, wen empfiehlst du?	{Ort}, who do you recommend?
+Neue Nachricht	New message
+Damit unser Rat zu Ihrem Budget passt.	So our advice fits your budget.
+Ja. Für selbst gebaute Websites gibt es den Website-Plan für 39 €: 10 bis 20 Fehler mit fertigem Prompt und ein Claude Skill, der mit Claude Pro jeden Tag weiterprüft.	Yes. For websites you built yourself there is the website plan for €39: 10 to 20 mistakes with a ready-made prompt each, and a Claude skill that keeps checking every day with Claude Pro.
+Ergänze auf /hochzeitstorten einen Abschnitt mit unseren Preisen.	Add a section with our prices to /wedding-cakes.
+Bäckerei am Stadtrand	Bakery on the Hill
+Torten aus Lüneburg	Cakes from York
+Praxis Nordhaus	Nordhaus Practice

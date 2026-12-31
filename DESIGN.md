@@ -182,3 +182,8 @@ The site follows the visitor's device: light by day, dark by night. Safari 27.3 
 
 ## 31 December 2026, second list by Peer
 - `r9.css`. Widgets on a photo section take `ton` (blurred colours) instead of a photo. Menu previews: `node tools/menu-bilder.mjs URL` retakes all 40 after a service page changes. `Stimmen karten misch` alternates LinkedIn and Google.
+
+## Website plan and free check (31 December 2026)
+- Order on /website-plan: problem, where customers get lost, what they get, before and after, 48 hours, order form with Peer, questions. No poetry ("every morning"), no dashboards, no tinted tiles with a white card inside, no placeholder bars. Each picture shows one concrete situation.
+- Invented examples never carry a web address, only a business name.
+- /kostenloser-check: one photo per trade fills the screen, the phone answers along. The names in it are examples and labelled as such.

@@ -1,68 +1,118 @@
 ---
 import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
-import Steps from '../components/Steps.astro';
-import PlanApp from '../components/PlanApp.astro';
-import { PAY, tools } from '../data/plan.js';
+import LogoRow from '../components/LogoRow.astro';
+import Phone from '../components/Phone.astro';
+import { PAY, tools, woche } from '../data/plan.js';
 const steps = [
-  ['Sie bestellen', 'Ihre Website, Ihr Werkzeug und Ihre WhatsApp-Nummer. Mehr brauchen wir nicht.'],
-  ['Wir prüfen jede Seite', 'Was Google findet, was ChatGPT über Sie sagt und was Besucher vermissen. Daraus schreiben wir Ihren Plan.'],
-  ['Sie setzen um', 'Innerhalb von 48 Stunden kommt der Plan per WhatsApp. Sie kopieren einen Prompt nach dem anderen in Ihr Werkzeug.'],
-];
-const rows = [
-  ['Was Sie bekommen', 'Wo Sie stehen und wen ChatGPT statt Ihnen nennt', '10 bis 20 Punkte mit fertigen Prompts', 'Alle Punkte fertig umgesetzt, 1 Monat Betreuung inklusive'],
-  ['Wer umsetzt', 'Niemand, es ist eine Einschätzung', 'Sie, in Ihrem eigenen Tempo', 'Wir'],
-  ['Passt, wenn', 'Sie zuerst wissen möchten, ob es ein Problem gibt', 'Sie Ihre Website selbst gebaut haben', 'Sie keine Zeit dafür haben'],
+  ['Heute', 'Sie schicken Ihre Website', 'Sie tragen ein, was Sie anbieten, womit die Website gebaut ist und wie wir Sie erreichen.'],
+  ['Morgen', 'Wir finden die Fehler', 'Wir prüfen jede Seite, suchen bei Google und ChatGPT wie Ihre Kunden und vergleichen Sie mit Ihrer Konkurrenz.'],
+  ['Übermorgen', 'Sie kopieren die Prompts', 'Ihr Plan ist da. Sie fügen den ersten Prompt ein, veröffentlichen die Änderung und machen mit dem nächsten weiter.'],
 ];
 const faq = [
-  ['Funktioniert der Plan auch, wenn ich mit ChatGPT statt Claude gebaut habe?', 'Ja. Sie sagen uns, womit Ihre Website entstanden ist, und wir schreiben die Prompts dafür. Das gilt für Claude, ChatGPT, Lovable, Cursor, v0, Bolt und ähnliche Werkzeuge. Bei WordPress oder einem Baukasten bekommen Sie die Schritte zum Anklicken.'],
-  ['Kann ein Prompt meine Website kaputt machen?', 'Jeder Prompt sagt dem Werkzeug, was es ändern soll und was so bleiben muss. Speichern Sie trotzdem vor jedem Punkt den aktuellen Stand, dann sind Sie mit einem Klick wieder zurück.'],
-  ['Wie viele Punkte stehen in meinem Plan?', 'Meist 10 bis 20, der wichtigste zuerst. Finden wir weniger, sagen wir Ihnen das, denn dann ist Ihre Website schon gut gebaut.'],
-  ['Was unterscheidet den Plan vom kostenlosen Check?', 'Der Check zeigt Ihnen, ob ChatGPT Sie nennt und wen es statt Ihnen empfiehlt. Der Plan sagt Ihnen Punkt für Punkt, was Sie an Ihrer Website ändern, mit dem fertigen Prompt dazu.'],
-  ['Empfiehlt mich ChatGPT danach?', 'Das entscheidet ChatGPT. Der Plan räumt aus dem Weg, was heute dagegen spricht: gesperrte Seiten, fehlende Angaben und Texte, aus denen niemand erkennt, was Sie anbieten und wo.'],
+  ['Kann ich nicht einfach selbst ChatGPT fragen?', 'Können Sie. ChatGPT beantwortet aber nur die Fragen, die Sie stellen. Wir prüfen, wo Sie bei Google stehen, was die KI auf Ihrer Website lesen kann und was Ihre Konkurrenz besser macht. Daraus schreiben wir die Prompts für Ihre Seiten.'],
+  ['Ich habe mit ChatGPT, Lovable oder WordPress gebaut. Geht das auch?', 'Ja. Sie sagen uns, womit Ihre Website gebaut ist, und die Prompts passen genau dazu. Bei WordPress oder einem Baukasten bekommen Sie die Schritte zum Anklicken. Nutzen Sie nur ChatGPT, bekommen Sie die tägliche Prüfung als fertigen Prompt.'],
+  ['Kann ein Prompt meine Website kaputt machen?', 'Jeder Prompt ändert nur eine Sache. Gefällt Ihnen das Ergebnis nicht, stellen Sie in Ihrem Werkzeug die vorige Version wieder her und machen mit dem nächsten Punkt weiter.'],
+  ['Was ist ein Claude Skill?', 'Eine Anleitung, die Sie einmal in Claude hochladen. Darin stehen Ihre Website, Ihre Kunden, Ihre Konkurrenz und Ihr Plan, damit Claude weiß, was es prüfen soll.'],
+  ['Muss mein Computer für die tägliche Prüfung an sein?', 'Nein. Claude prüft auch, wenn Ihr Computer aus ist. Das Ergebnis lesen Sie in der Claude App, auch auf dem Handy.'],
+  ['Brauche ich ein bezahltes Claude Konto?', 'Für die tägliche Prüfung ja, ab Claude Pro. Mit einem kostenlosen Konto starten Sie den Skill selbst, wann immer Sie möchten. Der Plan mit den Prompts funktioniert auch ganz ohne Claude.'],
+  ['Empfiehlt mich ChatGPT danach?', 'Das entscheidet ChatGPT. Plan und Skill räumen aus dem Weg, was heute dagegen spricht: gesperrte Seiten, fehlende Antworten und Texte, aus denen niemand erkennt, was Sie anbieten und wo.'],
   ['Und wenn ich es doch nicht selbst machen möchte?', 'Dann bauen wir es für Sie. Beauftragen Sie innerhalb von drei Monaten ein Projekt, ziehen wir die 39 € vom Preis ab.'],
 ];
 const url = 'https://mangostudio.ai/website-plan';
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Product', name: 'Website-Plan', description: 'Ein Plan für Ihre Website mit 10 bis 20 Punkten und einem fertigen Prompt für jeden Punkt.', brand: { '@type': 'Brand', name: 'Mango Studio' }, image: 'https://mangostudio.ai/og.png', offers: { '@type': 'Offer', price: '39', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url } },
+  { '@context': 'https://schema.org', '@type': 'Product', name: 'Website-Plan mit eigenem Claude Skill', description: 'Keine Kunden über die eigene Website? Wir finden 10 bis 20 Fehler, schreiben zu jedem den Prompt und bauen einen Claude Skill, der täglich prüft.', brand: { '@type': 'Brand', name: 'Mango Studio' }, image: 'https://mangostudio.ai/og.png', offers: { '@type': 'Offer', price: '39', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url } },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
+// What is wrong, seen on the page itself. One small picture per mistake in the phone of the hero.
+const seh = [
+  '<p class="pfe-u">Bäckerei Lenz</p><p class="pfe-t">Home</p>',
+  '<p class="pfe-k">User-agent: OAI-SearchBot</p><p class="pfe-k"><mark>Disallow: /</mark></p>',
+  '<p class="pfe-l">Kuchen und <mark>auf Anfrage auch Hochzeitstorten.</mark></p>',
+  '<img src="/m/h-brot.webp" alt="" loading="lazy" /><i></i>',
+  '<p class="pfe-f">Impressum</p><p class="pfe-f">Datenschutz</p><p class="pfe-f"><mark>Tel. 04131 000000</mark></p>',
+];
 ---
-<Base title="Website-Plan für 39 €: Was Ihrer Website fehlt" description="10 bis 20 Punkte für Ihre selbst gebaute Website, der wichtigste zuerst, jeder mit fertigem Prompt für Claude, ChatGPT oder Lovable. In 48 Stunden per WhatsApp." schema={schema}>
-  <section class="ph plh" aria-labelledby="h1">
-    <div class="wx plh-g">
-      <div>
-        <h1 id="h1">Ihre Website ist gebaut. Jetzt soll sie <em>gefunden werden.</em></h1>
-        <p class="ph-l">Wir prüfen Ihre Website und schreiben Ihnen einen Plan: alles, was für Google und ChatGPT noch fehlt, der wichtigste Punkt zuerst und jeder mit einem fertigen Prompt zum Kopieren.</p>
-        <p class="plh-p"><b>39 €</b><span>einmalig, in 48 Stunden per WhatsApp</span></p>
-        <p class="plh-b"><a class="b b-ember b-lg" href="#bestellen">Plan bestellen</a><a class="tl-a" href="/kostenloser-check">Zuerst kostenlos prüfen</a></p>
-      </div>
-      <PlanApp />
+<Base title="Website bringt keine Kunden? Fehler finden für 39 €" description="Keine Kunden über die eigene Website? Wir finden 10 bis 20 Fehler, schreiben zu jedem den Prompt und bauen einen Claude Skill, der täglich prüft." schema={schema}>
+  <section class="plx" aria-labelledby="h1" data-plx>
+    <img class="plx-b" src="/m/h-brot.webp" alt="" fetchpriority="high" width="2000" height="1200" />
+    <div class="plx-l">
+      <h1 id="h1">Ihre Website ist online. <em>Wo bleiben die Kunden?</em></h1>
+      <p class="ph-l">Sie haben Ihre Website selbst gebaut, und kaum jemand meldet sich. Wir finden 10 bis 20 Fehler, die Kunden abhalten, und schreiben Ihnen zu jedem den Prompt, den Sie nur noch in Claude, ChatGPT oder Lovable einfügen.</p>
+      <p class="plx-c"><a class="b b-ember b-lg" href="#bestellen">Fehler finden lassen für 39 €</a><span>Kein Abo, in 48 Stunden bei Ihnen</span></p>
+      <div class="plx-d" role="tablist" aria-label="Fünf Beispiele für Fehler">{woche.map(([k, d], i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} aria-label={d}><b>{k}</b></button>)}</div>
     </div>
+    <div class="plx-p"><Phone c="is-gpt is-cl" t="9:41">
+      <div class="cm-t"><b>14 Fehler gefunden</b><span>Bäckerei Lenz</span></div>
+      <div class="cm-w">{woche.map(([, d, f, a, m, p], i) => <div class:list={['cm-d', !i && 'is-on']}>
+        <p class="cm-g">{d}</p><p class="cm-f">{f}</p><div class:list={["cm-s", `is-${i}`]} set:html={seh[i]} />
+        <div class="cm-c"><p class="cm-a"><b>{a}</b><span>{`${m} Min.`}</span></p><p class="cm-q">{p}</p><button type="button" data-copy>Prompt kopieren</button></div>
+      </div>)}</div>
+    </Phone></div>
   </section>
-  <Steps steps={steps} h="In drei Schritten <em>zu Ihrem Plan</em>" />
-  <section class="sx is-tight" aria-labelledby="h-was"><div class="wx">
-    <h2 class="h2" id="h-was">Prüfen, selbst machen oder <em>machen lassen?</em></h2>
-    <div class="plt"><table><thead><tr><th scope="col"><span class="vh-x">Frage</span></th><th scope="col">Kostenloser Check<b>0 €</b></th><th scope="col" class="is-on">Website-Plan<b>39 €</b></th><th scope="col">Umsetzung mit uns<b>ab 1.900 €</b></th></tr></thead>
-    <tbody>{rows.map(([k, ...c]) => <tr><th scope="row">{k}</th>{c.map((x, i) => <td class:list={[i === 1 && 'is-on']} data-l={['Kostenloser Check', 'Website-Plan', 'Umsetzung mit uns'][i]}>{x}</td>)}</tr>)}</tbody></table></div>
+
+  <section class="sx is-tight" aria-labelledby="h-pro"><div class="wx">
+    <h2 class="h2" id="h-pro">Sieht gut aus <em>und bringt trotzdem nichts?</em></h2>
+    <ul class="wov">
+      <li class="is-lz"><div class="wov-w" data-da aria-hidden="true"><img src="/m/h-brot.webp" alt="" loading="lazy" width="1600" height="960" />
+          <p class="wov-n"><b>Bäckerei Lenz</b><span>Start</span><span>Über uns</span><span>Galerie</span></p>
+          <p class="wov-t">Willkommen in <br />unserer Backstube</p>
+          <div class="wov-q"><p><b>Was kostet eine Torte?</b><span>steht nicht da</span></p><p><b>Haben Sie Sonntag offen?</b><span>steht nicht da</span></p><p><b>Wo rufe ich an?</b><span>ganz unten, ganz klein</span></p></div></div>
+        <h3>Besucher rufen nicht an</h3><p>Wer Preis, Öffnungszeiten oder Telefonnummer bei Ihnen erst suchen muss, ruft beim Nächsten an.</p></li>
+      <li><div class="wov-g" data-da aria-hidden="true"><p class="wov-e"><span>Bäckerei am Stadtrand</span><b>Bäckerei in Lüneburg, sonntags geöffnet</b></p><p class="wov-e"><span>Torten aus Lüneburg</span><b>Hochzeitstorten in Lüneburg bestellen</b></p>
+          <p class="wov-s"><span>1</span><span>2</span><span>3</span><span class="is-4">4<svg viewBox="0 0 120 96" preserveAspectRatio="none"><path pathLength="1" d="M70 8C34 2 8 22 9 50c1 27 28 40 58 38 30-3 46-22 43-46C107 18 82 5 50 12" /></svg></span><em>Hier stehen Sie</em></p></div>
+        <h3>Google zeigt die anderen</h3><p>Wer sucht, was Sie anbieten, sieht zuerst Ihre Konkurrenz. Ihre Seite steht weit hinten oder fehlt ganz.</p></li>
+      <li><div class="wov-c" data-da aria-hidden="true"><img src="/m/voll-torte.webp" alt="" loading="lazy" width="2400" height="1412" /><p class="wov-b">Wer macht gute Hochzeitstorten in Lüneburg?</p><p>Ich empfehle diese drei:</p><p class="wov-x"><i>Konditorei Berger</i><i>Haus am Markt</i><i>Lindner und Co</i></p><p class="wov-f">Ihr Name fehlt.</p></div>
+        <h3>ChatGPT empfiehlt andere</h3><p>Manche Kunden fragen heute ChatGPT, wen sie nehmen sollen. Kann es Ihre Website nicht lesen, nennt es Ihre Konkurrenz.</p></li>
+    </ul>
   </div></section>
-  <section class="sx is-tight" id="bestellen" aria-labelledby="h-order"><div class="wx plo">
+
+  <section class="sx is-tight" aria-labelledby="h-was"><div class="wx">
+    <h2 class="h2" id="h-was">Das alles bekommen Sie <em>für 39 €</em></h2>
+    <div class="tis"><ul data-da>
+      <li><div class="tis-o is-p" aria-hidden="true"><div class="tis-b"></div><div class="tis-a"><p class="tis-h"><i>3</i><b>Hochzeitstorten findet keiner</b></p><p>Auf Ihrer Website steht dazu nur ein Satz. Zwei andere Bäckereien in Lüneburg haben dafür eine ganze Seite.</p><p class="tis-k">Prompt zum Kopieren</p><p class="tis-q">Lege die Seite /hochzeitstorten im Design der Startseite an. Übernimm Überschrift, Preise und Fragen aus dem Text unten. Verlinke sie im Menü und auf der Startseite.</p><svg viewBox="0 0 60 50"><path pathLength="1" d="M6 28c6 4 10 9 14 16C28 28 38 14 54 5" /></svg><p class="tis-h is-4"><i>4</i><b>Ihr Foto lädt zu lange</b></p></div></div>
+        <h3>Jeder Fehler mit fertigem Prompt</h3><p>Sie bekommen eine Liste mit 10 bis 20 Fehlern, der wichtigste steht oben. Zu jedem gibt es den Prompt zum Kopieren, als PDF und als Text.</p></li>
+      <li><div class="tis-o is-s" aria-hidden="true"><div class="tis-a"><p class="tis-z"><b>Claude</b><span>heute, 7:02</span></p><p class="tis-m">Eine Bäckerei in Lüneburg zeigt seit gestern Preise für Hochzeitstorten. Auf Ihrer Seite fehlen sie noch.</p><p class="tis-m">Hier ist der Prompt dafür:</p><p class="tis-q">Ergänze auf /hochzeitstorten einen Abschnitt mit unseren Preisen.</p></div></div>
+        <h3>Tägliche Prüfung mit Claude</h3><p>Wir bauen Ihnen einen eigenen Claude Skill. Mit Claude Pro prüft er jeden Tag Ihre Website und Ihre Konkurrenz und schreibt Ihnen den Prompt für die nächste Änderung.</p></li>
+      <li><div class="tis-o is-w" aria-hidden="true"><Phone t="16:20"><p class="tis-x"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><b>Peer Jülich</b></p><div class="tis-c"><p class="is-du">Alles bis Punkt 11 ist online.</p><p>Danke, Frau Lenz. Ich habe mir alles angesehen, 10 von 14 Punkten sind erledigt.</p><p>Bei Punkt 6 fehlt noch ein Satz, den schicke ich Ihnen gleich mit.</p></div></Phone></div>
+        <h3>Persönliche Kontrolle nach 14 Tagen</h3><p>Peer, Mitgründer von Mango Studio, sieht sich Ihre Änderungen selbst an und schreibt Ihnen, was noch fehlt.</p></li>
+    </ul></div>
+  </div></section>
+
+  <section class="sx is-tight" aria-labelledby="h-vn"><div class="wx">
+    <h2 class="h2" id="h-vn">Was Kunden bei Google lesen, <em>vorher und nachher</em></h2>
+    <div class="vn" data-da>
+      <div class="vn-a"><p>Vorher</p><div><span>Praxis Nordhaus</span><b>Home</b></div></div>
+      <div class="vn-p"><p>Ihr Prompt</p><div>Ändere den Seitentitel der Startseite in „Physiotherapie in Köln, Termine auch abends“. Schreibe dazu eine Beschreibung mit Angebot, Stadtteil und Terminbuchung.</div></div>
+      <div class="vn-n"><p>Nachher</p><div><span>Praxis Nordhaus</span><b>Physiotherapie in Köln, Termine auch abends</b><small>Krankengymnastik und Rückentraining in Köln-Ehrenfeld. Termine bis 20 Uhr, direkt online buchen.</small></div><img src="/m/h-reformer.webp" alt="" loading="lazy" width="1600" height="960" /></div>
+    </div><p class="bto-n">Beispiel mit erfundenen Daten.</p>
+  </div></section>
+
+  <section class="sx is-tight" aria-labelledby="h-steps"><div class="wx">
+    <h2 class="h2" id="h-steps">In 48 Stunden wissen Sie, <em>woran es liegt</em></h2>
+    <ol class="zts" data-da>{steps.map(([w, t, d]) => <li><p class="zts-w">{w}</p><h3>{t}</h3><p>{d}</p></li>)}</ol>
+  </div></section>
+  <LogoRow />
+
+  <section class="plz" id="bestellen" aria-labelledby="h-order"><div class="plz-g">
+    <figure class="plz-b"><img src="/m/peer-plan.webp" alt="Peer Jülich arbeitet am Laptop" loading="lazy" width="1224" height="1633" /><figcaption><b>Peer Jülich, Mitgründer</b>Er kontrolliert Ihre Änderungen nach 14 Tagen persönlich.</figcaption></figure>
     <div class="plo-l">
-      <h2 class="h2" id="h-order">Ihren Plan <em>bestellen</em></h2>
+      <h2 id="h-order">Ihr Website-Plan <em>in 48 Stunden</em></h2>
       <p class="plo-p"><b>39 €</b><span>einmalig, kein Abo</span></p>
-      <ul><li>10 bis 20 Punkte für genau Ihre Website</li><li>Ein fertiger Prompt für jeden Punkt</li><li>Als PDF und als Text zum Kopieren</li><li>Nach 14 Tagen sehen wir uns an, was schon geschafft ist</li></ul>
+      <ul><li>10 bis 20 Fehler, jeder mit fertigem Prompt</li><li>Eigener Claude Skill, tägliche Prüfung mit Claude Pro</li><li>Persönliche Kontrolle nach 14 Tagen</li><li>39 € angerechnet, wenn Sie innerhalb von drei Monaten ein Projekt beauftragen</li></ul>
     </div>
     <div class="plo-f">
       <form id="plan-form" method="post" data-pay={PAY}>
         <div class="fl"><label for="pl-w">Ihre Website</label><input id="pl-w" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="200" placeholder="ihre-website.de" required /></div>
-        <div class="fl"><label for="pl-v">Was bieten Sie an?</label><input id="pl-v" name="Angebot" type="text" maxlength="90" placeholder="Hundesalon in Leipzig" required /></div>
+        <div class="fl"><label for="pl-v">Was bieten Sie an?</label><input id="pl-v" name="Angebot" type="text" maxlength="90" placeholder="Bäckerei in Lüneburg" required /></div>
         <fieldset class="fl"><legend>Womit ist sie gebaut?</legend><div class="fl-c">{tools.map((t, i) => <label><input type="radio" name="Werkzeug" value={t} required={i === 0} /><span>{t}</span></label>)}</div></fieldset>
-        <div class="fl"><label for="pl-n">Ihre WhatsApp-Nummer</label><input id="pl-n" name="WhatsApp" type="tel" autocomplete="tel" maxlength="40" placeholder="+49 …" required /></div>
+        <div class="fl"><label for="pl-n">WhatsApp oder E-Mail</label><input id="pl-n" name="WhatsApp" type="text" maxlength="160" placeholder="+49 …" required /></div>
         <button class="b b-ember b-lg" type="submit">{PAY ? 'Weiter zur Zahlung' : 'Für 39 € bestellen'}</button>
         <p class="fl-n">{PAY ? 'Sie bezahlen sicher über Stripe.' : 'Den Zahlungslink schicken wir Ihnen per WhatsApp.'} <a href="/datenschutz">Datenschutz</a> <a href="/agb">AGB</a></p>
+        <p class="plz-c">Noch unsicher? <a href="/kostenloser-check">Erst kostenlos prüfen lassen</a></p>
         <p class="fl-e" role="alert" hidden>Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie uns per WhatsApp.</p>
       </form>
-      <div class="plo-d" role="status" tabindex="-1" hidden><h3>Ihre Bestellung ist da.</h3><p>Peer schreibt Ihnen per WhatsApp und schickt den Zahlungslink. Nach der Zahlung haben Sie Ihren Plan innerhalb von 48 Stunden.</p><p class="fnl-w"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><span><b>Peer Jülich</b><span>+49 1578 3923929</span></span><a class="b b-ink" href="/mango-studio.vcf">Nummer speichern</a></p></div>
+      <div class="plo-d" role="status" tabindex="-1" hidden><h3>Ihre Bestellung ist da.</h3><p>Peer schreibt Ihnen und schickt den Zahlungslink. Nach der Zahlung haben Sie Ihren Plan innerhalb von 48 Stunden.</p><p class="fnl-w"><img src="/m/peer-klein.webp" alt="" width="56" height="56" loading="lazy" /><span><b>Peer Jülich</b><span>+49 1578 3923929</span></span><a class="b b-ink" href="/mango-studio.vcf">Nummer speichern</a></p></div>
     </div>
   </div></section>
   <Faq faq={faq} h="Fragen zum Plan" />
