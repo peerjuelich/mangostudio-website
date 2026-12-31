@@ -52,7 +52,7 @@ written_on: 28.12.2026
 <li>Bis Februar und noch einmal bis August: Eigentümer mit alter Heizung ansprechen, solange die höhere Förderung gilt.</li>
 <li>Laufend: Verkäufer nach der Beurkundung um eine Bewertung bitten. Wie viele Sie in Ihrer Stadt brauchen, zeigt der Vergleich <a href="/wissen/makler-in-chatgpt">Welche Makler ChatGPT nennt</a>.</li>
 <li>Für leere Wohnungen: mit <a href="/demos/virtuelles-home-staging">virtuellem Home Staging</a> zeigen, wie die Räume eingerichtet aussehen.</li>
-</ol>
+</ol><p>Welche Suchbegriffe Eigentümer eintippen und welche Seiten Ihr Büro dafür braucht, steht unter <a href="/seo-immobilienmakler">SEO für Immobilienmakler</a>.</p>
 
 ---SOURCES---
 <ul>

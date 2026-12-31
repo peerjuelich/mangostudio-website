@@ -47,7 +47,7 @@ const ld = (j) => { let ok = true; const url = (v) => { const u = v.replace(S, '
 const urls = new Set(all.map((p) => p === 'index' ? '/' : '/' + p));
 for (const p of all) { cur = p; let h = fs.readFileSync(`${D}/${p}.html`, 'utf8');
   // The English overview holds only the English articles
-  if (p === 'wissen') { const L = Object.entries(acs).filter(([k]) => k !== 'wissen/studie-wen-chatgpt-empfiehlt');
+  if (p === 'wissen') { const L = Object.entries(acs);
     h = h.replace(/<nav class="pl is-c"[\s\S]*?<\/nav>/, '').replace(/<a class="ins-v glw"[\s\S]*?<\/a>/, '').replace(/<div class="ins-l">[\s\S]*?<\/section>\s*<\/div>/, '')
       .replace(/(<ul class="ins-g">)[\s\S]*?(<\/ul>)/, (_, a, b) => a + L.map(([k, v]) => `<li><a href="/${k}"><img src="${v.match(/src="([^"]+)"/)[1]}" alt="" loading="lazy" width="1400" height="933"><h3>${v.match(/<h3>([\s\S]*?)<\/h3>/)[1]}</h3><p>${v.match(/class="ac-k">([\s\S]*?)<\/p>/)[1]}</p></a></li>`).join('') + b + '<p class="ph-l is-de"><span data-t>We have more than 50 further articles in German. </span><a class="tl-a" href="/wissen" hreflang="de"><span data-t>Read them in German</span></a></p>'); }
   // In an English article: glossary words without a link, German articles marked, buttons to the English service pages

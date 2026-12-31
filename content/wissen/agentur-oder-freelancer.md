@@ -50,7 +50,7 @@ written_on: 15.12.2026
 <li>Ihr Geschäft stark an der Website hängt, etwa weil fast alle Anfragen oder Bestellungen darüber kommen, und ein längerer Ausfall teuer wäre.</li>
 <li>mehrere Kanäle zusammen gesteuert werden sollen, zum Beispiel Website, SEO, Google Ads und das Google-Unternehmensprofil.</li>
 </ul>
-<p>Das größte Risiko bei der Agentur ist eine unbemerkte Bindung. Achten Sie auf Mindestlaufzeiten, auf eigene Systeme der Agentur, ohne die Ihre Website nicht weiterläuft, und darauf, ob Teile der Arbeit an Subunternehmer gehen.</p>
+<p>Das größte Risiko bei der Agentur ist eine unbemerkte Bindung. Achten Sie auf Mindestlaufzeiten, auf eigene Systeme der Agentur, ohne die Ihre Website nicht weiterläuft, und darauf, ob Teile der Arbeit an Subunternehmer gehen.</p><p>Es gibt noch einen dritten Weg. Wenn Sie Ihre Website mit KI selbst pflegen, reicht oft jemand, der Ihnen sagt, was zu ändern ist. Das macht unser <a href="/website-plan">Website-Plan für 39 €</a>, mit fertigen Prompts und einer persönlichen Kontrolle nach 14 Tagen.</p>
 
 <h2>Was kosten Agentur und Freelancer im Vergleich?</h2>
 <p>Für Freelancer gibt es eine aktuelle, offen veröffentlichte Auswertung. Laut dem Beitrag „So viel kosten SEO-Freelancer: Stundensätze &amp; Preise 2026“ von freelancermap vom 28. September 2026 verlangen SEO-Freelancer im deutschsprachigen Raum im Median 80 € pro Stunde.</p>

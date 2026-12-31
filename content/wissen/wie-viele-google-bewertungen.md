@@ -46,7 +46,7 @@ written_on: 15.12.2026
 
 <p>Die Spanne zwischen den Städten ist groß. Eine Zahl, die in einer kleineren Stadt weit vorne liegt, kann in einer Großstadt unter dem Niveau der Mitbewerber bleiben. Das ist der wichtigste Grund, warum es keine allgemeine Antwort auf die Frage im Titel gibt.</p>
 <p>Die Grenzen dieser Daten sollten Sie kennen, bevor Sie daraus ein Ziel ableiten. Die Werte betreffen eine Branche, nämlich Immobilienmakler, in 6 Städten, nur die Antworten von ChatGPT und nur den Erhebungszeitraum im Dezember 2026. Sie zeigen, welche Profile die zuerst genannten Makler hatten, und belegen nicht, dass diese Zahl der Grund für die Nennung war. Für andere Branchen, andere Städte und die Google-Suche selbst liefern sie keinen Wert.</p>
-<p>Wie Makler bei ChatGPT insgesamt vorkommen, beschreibt der Beitrag <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>. Für Maklerbüros gibt es zudem eine eigene Seite zu <a href="/immobilienmakler">Sichtbarkeit für Immobilienmakler</a>.</p>
+<p>Wie Makler bei ChatGPT insgesamt vorkommen, beschreibt der Beitrag <a href="/wissen/makler-in-chatgpt">Makler in ChatGPT</a>. Für Maklerbüros gibt es zudem eine eigene Seite zu <a href="/immobilienmakler">Sichtbarkeit für Immobilienmakler</a>.</p><p>Was neben Bewertungen noch zählt, damit Eigentümer Ihr Büro finden, lesen Sie unter <a href="/seo-immobilienmakler">SEO für Immobilienmakler</a>.</p>
 
 <h2>Wie finde ich die passende Zahl für mein Unternehmen?</h2>
 <p>Da Google keine Mindestzahl nennt, ist der Vergleich mit den Anbietern, die in Ihrer Stadt bei Ihrer Leistung oben stehen, der verlässlichste Maßstab. Diese Profile sehen Ihre möglichen Kunden direkt neben Ihrem, und an ihnen messen sie Ihre Bewertungen.</p>

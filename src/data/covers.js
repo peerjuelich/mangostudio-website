@@ -1,5 +1,6 @@
 // One topical photo per article. New photos are art-<slug>.webp; the rest reuse service and industry photos.
 const reuse = {
+  'studie-website-fehler': 'h-monitore',
   'aenderungen-2027-unternehmen': 'h-schreibtisch',
   'immobilienmakler-2027': 'h-altstadtstrasse',
   'arztpraxis-2027': 'h-stethoskop',

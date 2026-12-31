@@ -97,7 +97,7 @@ written_on: 15.12.2026
 <li>Prüfen Sie Ihre Einträge in Branchenverzeichnissen auf dieselben Angaben wie im Profil.</li>
 <li>Suchen Sie einmal im Monat in Google Maps nach Ihrer Leistung, verschieben Sie dabei die Karte auf Ihre Nachbarorte, und stellen Sie dieselbe Frage in ChatGPT ohne Anmeldung. Notieren Sie, welche Betriebe erscheinen und welche Quellen verlinkt sind.</li>
 </ol>
-<p>Die Ergebnisse dieser Suchen schwanken je nach Standort und Zeitpunkt, vergleichen Sie deshalb über mehrere Monate statt einen einzelnen Tag.</p>
+<p>Die Ergebnisse dieser Suchen schwanken je nach Standort und Zeitpunkt, vergleichen Sie deshalb über mehrere Monate statt einen einzelnen Tag.</p><p>Oft liegt es an der eigenen Website, wenn Sie in diesen Suchen fehlen. Für 39 € schreiben wir Ihnen auf, <a href="/website-plan">was dort zu ändern ist</a>, mit einem fertigen Auftrag für Ihr KI-Programm zu jedem Punkt.</p>
 
 <h2>Häufige Fragen</h2>
 <h3>Kann ich für ein besseres lokales Ranking bei Google bezahlen?</h3>

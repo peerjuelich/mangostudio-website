@@ -95,7 +95,7 @@ updated_on: 29.12.2026
 <li>Stellen Sie die Frage, die Ihre Kunden stellen würden, bei Google und in ChatGPT ohne Anmeldung, und öffnen Sie die verlinkten Quellen, um zu sehen, welche Seiten dort zitiert werden.</li>
 <li>Suchen Sie am selben Tag bei Google nach Ihrer Leistung mit Ihrer Stadt, notieren Sie die drei Betriebe im Kartenteil und vergleichen Sie diese Liste mit den Betrieben, die ChatGPT ohne Anmeldung auf dieselbe Frage nennt.</li>
 </ol>
-<p>Wenn Ihre Website zwar Besucher hat, aber kaum Anfragen bringt, finden Sie im Beitrag <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a> weitere Ansatzpunkte.</p>
+<p>Wenn Ihre Website zwar Besucher hat, aber kaum Anfragen bringt, finden Sie im Beitrag <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a> weitere Ansatzpunkte.</p><p>Möchten Sie das regelmäßig prüfen lassen? Zum <a href="/website-plan">Plan für Ihre Website</a> (39 €) gehört ein eigener Claude Skill. Mit Claude Pro sieht er jeden Tag nach Ihrer Website und Ihrer Konkurrenz und schreibt Ihnen die nächste Änderung auf.</p>
 
 <h2>Wie messe ich, ob meine SEO-Arbeit auch in KI-Antworten ankommt?</h2>
 <p>Für die KI-Funktionen von Google gibt es inzwischen einen eigenen Bericht. Laut der Search-Console-Hilfe <a href="https://support.google.com/webmasters/answer/16984139">„Generative AI performance report (Search)“</a> steht dieser Bericht seit dem 31. August 2026 für alle Websites weltweit bereit und zeigt Klicks, Impressionen und die Klickrate aus der KI-Übersicht und dem KI-Modus. Impressionen zählen, wie oft ein Link zu Ihrer Website in einer KI-Antwort angezeigt wurde.</p>

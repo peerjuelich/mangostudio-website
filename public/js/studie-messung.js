@@ -3,7 +3,8 @@
 const get = async (u) => { try { const r = await fetch(u); return [r.status, await r.text()]; } catch (e) { return [0, '']; } };
 const [[status, html], [rs, robots], [ss, sitemap]] = await Promise.all([location.href, '/robots.txt', '/sitemap.xml'].map(get));
 const raw = new DOMParser().parseFromString(html, 'text/html'), all = (d, s) => [...d.querySelectorAll(s)], page = document;
-const words = (d) => { const b = d.body.cloneNode(true); all(b, 'script,style,noscript,svg,template').forEach((x) => x.remove()); return b.textContent.split(/\s+/).filter(Boolean).length; };
+// Text for browsers without JavaScript (noscript) counts for the raw page only.
+const words = (d) => { const b = d.body.cloneNode(true); all(b, 'script,style,svg,template' + (d === page ? ',noscript' : '')).forEach((x) => x.remove()); return b.textContent.split(/\s+/).filter(Boolean).length; };
 const meta = (d, n) => (all(d, `meta[name="${n}"],meta[property="${n}"]`)[0] || {}).content || '';
 let group = [], last = '', shut = [], sm = '';
 for (const l of robots.split('\n')) { const [k, v] = l.replace(/#.*/, '').split(/:(.*)/).map((x) => (x || '').trim()); if (/^user-agent$/i.test(k)) { if (last !== 'u') group = []; group.push(v); last = 'u'; } else if (k) { if (/^disallow$/i.test(k) && v === '/') shut.push(...group); if (/^sitemap$/i.test(k)) sm = sm || v; last = 'r'; } }

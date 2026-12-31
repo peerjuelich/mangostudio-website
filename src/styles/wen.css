@@ -40,3 +40,10 @@
 @media (max-width: 1000px) { .hrz { grid-template-columns: 1fr; gap: 12px; } .hrz .hrz-q { padding-bottom: 28px; } }
 @media (max-width: 900px) { .swx li { grid-template-columns: 1fr; } }
 @media (prefers-color-scheme: dark) { .we { background: #2D2B28; } .we s { background: #3A3733; } .we li i { background: #35332F; } .we-u i { background: #4A4742; } .we mark { background: #5A2E1C; } .we-x u:not(:first-child) { background: #35332F; } .we-r li.is-on * { color: #121212 !important; } }
+
+/* Bars in our website study: one colour, every bar carries its own label */
+.ar-body .stu-b { list-style: none; margin: 24px 0 40px; padding: 0; display: grid; gap: 18px; } .ar-body .stu-b li { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; margin: 0; line-height: 1.35; }
+.stu-b li::before { content: none !important; } .stu-b b { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; } .stu-b i { grid-column: 1 / -1; grid-row: 2; height: 14px; border-radius: 0 4px 4px 0; background: linear-gradient(var(--ember), var(--ember)) 0 0 / calc(var(--w) * 1%) 100% no-repeat rgb(238 235 229); }
+@media (prefers-color-scheme: dark) { .stu-b i { background-color: #35332F; } }
+.ar-body .stu-p { margin: 24px 0; padding: 20px 24px; border: 0; background: var(--stone); border-radius: var(--rr); font: 15px/1.6 "JetBrains Mono", monospace; color: inherit; }
+@media (min-width: 901px) { html[lang="en"] .ins-g { grid-template-columns: repeat(3, 1fr); } }

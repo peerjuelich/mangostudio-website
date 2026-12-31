@@ -24,8 +24,8 @@ const fits = fitsFor(a.slug);
 const main = landingBy[offerFor[a.slug]];
 const trade = industries.find(([, , u]) => u === (tradeFor[a.slug] ? '/' + tradeFor[a.slug] : main && main.p[1]));
 const svcOf = services.find((x) => a.offerPage === `/leistungen/${x.slug}`);
-const offer = main ? [main.h, main.d, 'Leistung und Preise'] : svcOf ? [svcOf.name, svcOf.lead, 'Zur Leistung'] : a.offerPage === '/leistungen' ? ['Alles, was Ihr Unternehmen zum Wachsen braucht', 'KI und Software, Automatisierung, Websites und Werbung aus einem Team.', 'Leistungen ansehen'] : ['Wen empfiehlt ChatGPT statt Ihnen?', 'Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.', 'Kostenlos prüfen'];
-const offerUrl = main ? '/' + main.s : svcOf || a.offerPage === '/leistungen' ? a.offerPage : '/kostenloser-check';
+const offer = main ? [main.h, main.d, 'Leistung und Preise'] : svcOf ? [svcOf.name, svcOf.lead, 'Zur Leistung'] : a.offerPage === '/website-plan' ? ['Welche Fehler hat Ihre Website?', 'Für 39 € finden wir 10 bis 20 Fehler, die Kunden abhalten, und schreiben Ihnen zu jedem den fertigen Prompt.', 'Website-Plan ansehen'] : a.offerPage === '/leistungen' ? ['Alles, was Ihr Unternehmen zum Wachsen braucht', 'KI und Software, Automatisierung, Websites und Werbung aus einem Team.', 'Leistungen ansehen'] : ['Wen empfiehlt ChatGPT statt Ihnen?', 'Geben Sie Ihre Website ein. Sie bekommen Ihr Ergebnis kostenlos per WhatsApp.', 'Kostenlos prüfen'];
+const offerUrl = main ? '/' + main.s : svcOf || ['/leistungen', '/website-plan'].includes(a.offerPage) ? a.offerPage : '/kostenloser-check';
 // Every article points to the trade and the pages that belong to it.
 const more = [...fits.filter((l) => l !== main).map((l) => [l.city ? 'Webdesign ' + l.city : l.c, '/' + l.s]), ...(trade ? [[trade[0], trade[2]]] : []), ...(svcOf ? [[svcOf.name, a.offerPage]] : []), ['Preise', '/preise']].slice(0, 4);
 const authors = [{ '@type': 'Person', name: 'Peer Jülich', url: 'https://mangostudio.ai/team/peer-juelich' }, { '@type': 'Person', '@id': 'https://jesusagamez.com/#jesu', name: 'Jesús Agamez', url: 'https://mangostudio.ai/team/jesus-agamez' }];

@@ -65,7 +65,7 @@ written_on: 15.12.2026
 
 <tr><td>4.000 € (höchster Preis im Vergleich)</td><td>50</td><td>40</td><td>Mehrere neue Seiten oder Ratgebertexte, laufende Arbeit an Erwähnungen auf anderen Websites, auch für mehrere Standorte oder Sprachen.</td></tr>
 </tbody></table>
-<p>Die Umrechnung ersetzt kein Angebot, sie hilft aber bei der Einordnung. Steht in einem Angebot weder ein Stundensatz noch eine Liste der monatlichen Arbeiten, können Sie nicht beurteilen, ob der Preis angemessen ist. Fragen Sie in diesem Fall nach beidem, bevor Sie sich entscheiden.</p>
+<p>Die Umrechnung ersetzt kein Angebot, sie hilft aber bei der Einordnung. Steht in einem Angebot weder ein Stundensatz noch eine Liste der monatlichen Arbeiten, können Sie nicht beurteilen, ob der Preis angemessen ist. Fragen Sie in diesem Fall nach beidem, bevor Sie sich entscheiden.</p><p>Ist eine monatliche Betreuung noch zu viel, können Sie klein anfangen. Mit dem <a href="/website-plan">Website-Plan für einmalig 39 €</a> beheben Sie zuerst die Fehler auf Ihrer Website, Prompt für Prompt, und entscheiden danach.</p>
 
 <h2>Woran erkenne ich ein unseriöses SEO-Angebot?</h2>
 <p>Das klarste Warnzeichen nennt Google selbst. Auf der Seite „Benötigst du einen Suchmaschinenoptimierer (SEO)?“ (Stand Dezember 2026) schreibt Google, dass niemand eine Platzierung an erster Stelle bei Google zusichern kann, und rät, sich einen anderen SEO zu suchen, wenn jemand verspricht, dass die Website durch seine Änderungen ganz oben erscheint.</p>

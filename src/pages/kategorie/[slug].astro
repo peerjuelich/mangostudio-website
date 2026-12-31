@@ -10,8 +10,8 @@ export function getStaticPaths() {
 const { c } = Astro.props;
 const all = getArticles();
 const cats = getCategories().filter((x) => all.some((a) => a.categorySlug === x.slug));
-const own = all.filter((a) => a.categorySlug === c.slug), land = (a) => /^geo-agenturen-/.test(a.slug);
-// The first cards of this page are agreed; the two country comparisons follow them.
+const own = all.filter((a) => a.categorySlug === c.slug), land = (a) => /^(geo-agenturen-|studie-website-fehler)/.test(a.slug);
+// The first cards of this page are agreed; the study of 110 websites and the two country comparisons follow them.
 const articles = own.some(land) ? [...own.filter((a) => !land(a)).slice(0, 9), ...own.filter(land), ...own.filter((a) => !land(a)).slice(9)] : own;
 const intro = {
   'ki-und-sicherheit': 'Wie Sie Ihr Unternehmen schützen, wenn Angreifer KI nutzen, und wie Ihr Team sicher mit KI arbeitet.',

@@ -80,7 +80,7 @@ written_on: 15.12.2026
 <li>Rechnen Sie die laufenden Kosten für zwei Jahre mit dem Preis nach dem Aktionszeitraum, nicht mit dem Einstiegspreis.</li>
 <li>Legen Sie fest, wer Updates und Änderungen übernimmt, und planen Sie dafür feste Stunden pro Monat oder einen Pflegevertrag ein.</li>
 </ol>
-<p>Wenn Ihre bestehende Website zwar online ist, aber keine Anfragen bringt, lohnt vor einem Neubau der Blick in den Beitrag <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a>, denn manchmal reichen Änderungen an Texten und Kontaktwegen.</p>
+<p>Wenn Ihre bestehende Website zwar online ist, aber keine Anfragen bringt, lohnt vor einem Neubau der Blick in den Beitrag <a href="/wissen/website-keine-anfragen">Website bringt keine Anfragen</a>, denn manchmal reichen Änderungen an Texten und Kontaktwegen.</p><p>Viele Verbesserungen an einer fertigen Website können Sie selbst machen. Der <a href="/website-plan">Website-Plan</a> kostet 39 €, nennt Ihnen 10 bis 20 Fehler und liefert zu jedem den fertigen Prompt. Nach 14 Tagen prüfen wir persönlich, was sich geändert hat.</p>
 
 <h2>Wie vergleiche ich Angebote von Freelancern und Agenturen?</h2>
 <p>Ein Angebot lässt sich nur vergleichen, wenn es die Arbeit in Posten aufteilt. Ein Pauschalbetrag ohne Aufstellung sagt nichts darüber, ob Texte, Bilder, Rechtsseiten oder Weiterleitungen enthalten sind, und spätere Nachforderungen sind dann kaum zu prüfen.</p>

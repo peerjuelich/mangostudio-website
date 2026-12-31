@@ -13,7 +13,7 @@ const iso = (d) => { const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(String(d || ''
 
 // The first time a text uses a technical word, the word leads to its explanation in the glossary. At most six per article, never in headings, tables or other links.
 const words = [['301-weiterleitung', /301-Weiterleitung(?:en)?/], ['indexierung', /Indexierung/], ['search-console', /(?:Google )?Search Console/], ['e-e-a-t', /E-E-A-T/], ['robots-txt', /robots\.txt/], ['snippet', /Snippets?\b/], ['query-fan-out', /Query Fan-[oO]ut/], ['nap', /Name, Adresse und Telefon(?:nummer)?/], ['ki-uebersicht', /KI-Übersicht(?:en)?/], ['ki-modus', /KI-Modus/], ['google-ads', /Google Ads/], ['local-pack', /Local Pack/], ['bing-places', /Bing Places/], ['strukturierte-daten', /[Ss]trukturierten? Daten/], ['google-unternehmensprofil', /Google-Unternehmensprofil/], ['crawler', /OAI-SearchBot/], ['llms-txt', /llms\.txt/], ['utm-parameter', /UTM-Parameter[n]?/], ['alleinauftrag', /Alleinauftrag/], ['immobilienbewertung', /Immobilienbewertung/], ['ki-slop', /KI-Slop/], ['llm', /Sprachmodelle?\b/]];
-const inEnglish = new Set(['bei-chatgpt-gefunden-werden', 'mehr-eigentuemeranfragen-makler', 'studie-wen-chatgpt-empfiehlt', 'was-kostet-geo-optimierung', 'was-kostet-ki-telefonassistent']);
+const inEnglish = new Set(['bei-chatgpt-gefunden-werden', 'mehr-eigentuemeranfragen-makler', 'studie-wen-chatgpt-empfiehlt', 'studie-website-fehler', 'was-kostet-geo-optimierung', 'was-kostet-ki-telefonassistent']);
 function explain(html, slug) {
   if (inEnglish.has(slug)) return html;
   let n = 0;
