@@ -5928,3 +5928,41 @@ Text sichtbar machen	Make the text visible
 Liefere jede Seite fertig mit Überschriften, Texten und Links aus, auch ohne JavaScript. Das Design bleibt gleich.	Deliver every page complete with headings, text and links, even without JavaScript. Keep the design the same.
 Besucher sehen 640 Wörter	Visitors see 640 words
 ChatGPT liest 0 Wörter	ChatGPT reads 0 words
+baeckerei-lenz.de	lenz-bakery.com
+bäckerei lüneburg	bakery york
+Frisches Brot in Lüneburg ab 6 Uhr	Fresh bread in York from 6 am
+Brot aus dem Steinofen	Bread from our stone oven
+Täglich ab 6 Uhr, sonntags ab 8 Uhr	Daily from 6 am, Sundays from 8 am
+So sehen es Ihre Kunden	What customers see
+So sieht es ChatGPT	What ChatGPT sees
+Brot	Bread
+14 Sorten	14 kinds
+Brötchen	Rolls
+ab 45 Cent	from 45p
+Kuchen	Cakes
+ab 3,20 €	from £3.20
+Auf Anfrage auch Hochzeitstorten.	Wedding cakes on request.
+Lädt noch	Still loading
+1,2 von 6 MB	1.2 of 6 MB
+Wir freuen uns auf Sie	We look forward to seeing you
+Wer eine Bäckerei sucht, klickt deshalb auf die anderen.	So people looking for a bakery click on the others.
+Ihr Text lädt erst im Browser, und darauf wartet ChatGPT nicht.	Your text loads in the browser, and ChatGPT does not wait for it.
+Sie haben dafür einen Satz, andere Bäckereien eine ganze Seite.	You have one sentence about them, other bakeries a whole page.
+Wer unterwegs sucht, wartet nicht und tippt auf Zurück.	People searching on the go do not wait. They tap back.
+Wer bestellen will, sucht sie und ruft vielleicht woanders an.	People who want to order have to look for it and may call someone else.
+Ändere den Seitentitel der Startseite in „Bäckerei in Lüneburg, frisches Brot ab 6 Uhr“.	Change the page title of the homepage to “Bakery in York, fresh bread from 6 am”.
+Liefere jede Seite mit fertigem Text aus, auch ohne JavaScript. Das Design bleibt gleich.	Deliver every page with its text ready, even without JavaScript. Keep the design the same.
+Lege die Seite „Hochzeitstorten“ im Design der Startseite an. Der Text steht darunter.	Create a “Wedding cakes” page in the design of the homepage. The text is below.
+Verkleinere das Foto auf der Startseite auf höchstens 200 KB. Der Ausschnitt bleibt gleich.	Shrink the photo on the homepage to 200 KB at most. Keep the crop the same.
+Setze auf jede Seite oben rechts den Button „Jetzt anrufen“ mit unserer Nummer.	Add a “Call now” button with our number to the top right of every page.
+Kopieren	Copy
+20 Min.	20 min
+Text ausliefern	Show the text
+Eigene Seite	Their own page
+Nummer oben	Number on top
+Ihre Kunden sehen	Customers see
+ChatGPT sieht	ChatGPT sees
+Frisches Brot in Lüneburg	Fresh bread in York
+Ändere den Seitentitel in „Bäckerei in Lüneburg, frisches Brot ab 6 Uhr“.	Change the page title to “Bakery in York, fresh bread from 6 am”.
+Wer bestellen will, sucht sie und ruft vielleicht woanders an.	People who want to order may give up and call someone else.
+Text zeigen	Show the text

@@ -25,12 +25,13 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 // What is wrong, seen on the page itself. One small picture per mistake in the phone of the hero.
+const bar = '<p class="evb-a">baeckerei-lenz.de</p>', brot = '<img src="/m/h-brot.webp" alt="" />';
 const seh = [
-  '<p class="pfe-u">Bäckerei Lenz</p><p class="pfe-t">Home</p>',
-  '<p class="pfe-k">Besucher sehen 640 Wörter</p><p class="pfe-k"><mark>ChatGPT liest 0 Wörter</mark></p>',
-  '<p class="pfe-l">Kuchen und <mark>auf Anfrage auch Hochzeitstorten.</mark></p>',
-  '<img src="/m/h-brot.webp" alt="" loading="lazy" /><i></i>',
-  '<p class="pfe-f">Impressum</p><p class="pfe-f">Datenschutz</p><p class="pfe-f"><mark>Tel. 04131 000000</mark></p>',
+  `<div class="evg"><p class="evg-q">bäckerei lüneburg</p><div class="evg-r"><p>Bäckerei am Stadtrand</p><b>Frisches Brot in Lüneburg</b></div><div class="evg-r is-du"><p>Bäckerei Lenz</p><b>Home</b></div></div>`,
+  `<div class="evs-2"><div><div class="evb">${brot}<b>Brot aus dem Steinofen</b><p>Täglich ab 6 Uhr, sonntags ab 8 Uhr</p></div><span>Ihre Kunden sehen</span></div><div><div class="evb is-leer"></div><span>ChatGPT sieht</span></div></div>`,
+  `<div class="evb">${bar}<ul><li><b>Brot</b><span>14 Sorten</span></li><li><b>Brötchen</b><span>ab 45 Cent</span></li><li><b>Kuchen</b><span>ab 3,20 €</span></li></ul><p class="evb-m">Auf Anfrage auch Hochzeitstorten.</p></div>`,
+  `<div class="evb is-lad">${bar}<i></i><div class="evb-f">${brot}</div><p class="evb-w"><b>Lädt noch</b><span>1,2 von 6 MB</span></p></div>`,
+  `<div class="evb is-fuss">${bar}<div class="evb-f">${brot}</div><b>Wir freuen uns auf Sie</b><p class="evb-u"><span>Impressum</span><span>Datenschutz</span><mark>Tel. 04131 000000</mark></p><s></s></div>`,
 ];
 ---
 <Base title="Website bringt keine Kunden? Fehler finden für 39 €" description="Keine Kunden über die eigene Website? Wir finden 10 bis 20 Fehler, schreiben zu jedem den Prompt und bauen einen Claude Skill, der täglich prüft." schema={schema}>
@@ -43,10 +44,10 @@ const seh = [
       <div class="plx-d" role="tablist" aria-label="Fünf Beispiele für Fehler">{woche.map(([k, d], i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} aria-label={d}><b>{k}</b></button>)}</div>
     </div>
     <div class="plx-p"><Phone c="is-gpt is-cl" t="9:41">
-      <div class="cm-t"><b>14 Fehler gefunden</b><span>Bäckerei Lenz</span></div>
+      <div class="cm-t"><b>14 Fehler gefunden</b></div>
       <div class="cm-w">{woche.map(([, d, f, a, m, p], i) => <div class:list={['cm-d', !i && 'is-on']}>
-        <p class="cm-g">{d}</p><p class="cm-f">{f}</p><div class:list={["cm-s", `is-${i}`]} set:html={seh[i]} />
-        <div class="cm-c"><p class="cm-a"><b>{a}</b><span>{`${m} Min.`}</span></p><p class="cm-q">{p}</p><button type="button" data-copy>Prompt kopieren</button></div>
+        <p class="cm-g">{d}</p><p class="cm-f">{f}</p><div class:list={["cm-s", `is-${i}`]} aria-hidden="true" set:html={seh[i]} />
+        <div class="cm-c"><p class="cm-a"><b>{a}</b><span>{`${m} Min.`}</span></p><p class="cm-q">{p}</p><button type="button" data-copy>Kopieren</button></div>
       </div>)}</div>
     </Phone></div>
   </section>
