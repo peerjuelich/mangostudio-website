@@ -5922,3 +5922,9 @@ Google: Grundlagen zu JavaScript und Suche	Google: basics of JavaScript and sear
 Google: Bilder und Alternativtexte	Google: images and alt text
 OpenAI: Übersicht der Suchprogramme	OpenAI: overview of its crawlers
 Vercel und MERJ: The rise of the AI crawler, Dezember 2024	Vercel and MERJ: The rise of the AI crawler, December 2024
+ChatGPT sieht eine leere Seite	ChatGPT sees an empty page
+Ihr Text entsteht erst im Browser. Manche KI-Suchen lesen deshalb fast nichts von Ihrer Website.	Your text only loads in the browser, so some AI searches read almost nothing.
+Text sichtbar machen	Make the text visible
+Liefere jede Seite fertig mit Überschriften, Texten und Links aus, auch ohne JavaScript. Das Design bleibt gleich.	Deliver every page complete with headings, text and links, even without JavaScript. Keep the design the same.
+Besucher sehen 640 Wörter	Visitors see 640 words
+ChatGPT liest 0 Wörter	ChatGPT reads 0 words
