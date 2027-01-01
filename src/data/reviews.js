@@ -11,7 +11,7 @@ export const reviews = [
   { q: 'Besonders beeindruckt hat uns die Tiefe der Analyse: strukturiert, verständlich aufbereitet und mit klaren Ansatzpunkten für die weitere Verbesserung.', n: 'Boris Griesshaber', r: 'Kunde, Prüfung seiner Websites', id: 'boris', home: 1 },
   { q: 'Peer und sein Team haben meine komplette Kampagnenwebsite von Grund auf aufgebaut. Zwei Wochen nach dem Launch habe ich den Unterschied selbst gemerkt.', n: 'Daniel Schütz', r: 'Kampagnenwebsite, Samtgemeinde Elbtalaue', id: 'daniel' },
   { q: 'Danke für die ausführliche Bewertung meiner Webseite und Verbesserung der Sichtbarkeit!', n: 'Kirill Gorr', r: g, id: 'kirill' },
-  // Only in the mixed row on /ueber-uns (`mix`), read on 31 Dec 2026
+  // Only in the mixed rows on /ueber-uns and /ergebnisse (`mix`), read on 31 Dec 2026
   { q: 'Ich habe von Peer ein KI-Sichtbarkeits-Audit für unser Maklerbüro bekommen. Es hat mir gezeigt, wie KI-Tools unser Unternehmen online sehen. Eine nützliche Perspektive auf etwas, worüber ich vorher nicht nachgedacht hatte.', n: 'Antal Steflea', r: e, id: 'antal', mix: 1 },
   { q: 'Tolle Erfahrung und gute Einblicke. Seit der Prüfung habe ich Punkte umgesetzt und sehe, dass meine Website besser läuft.', n: 'Justin Sterrenberg', r: e, id: 'justin', mix: 1 },
 ];

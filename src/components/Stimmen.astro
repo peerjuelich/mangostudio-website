@@ -1,15 +1,16 @@
 ---
 // Client reviews. `lauf`: all of them in a row that moves by itself, stops under the mouse and can be dragged. `paar`: one LinkedIn review with a Google review beside it.
 // `karten misch`: LinkedIn and Google take turns.
-// `karten`: the large quote cards, moving against the row of logos; `quote` puts this client's own words first. `google` / `linkedin`: only reviews from there.
+// `karten`: the large quote cards, moving against the row of logos; `quote` puts this client's own words first. `alle`: all ten in the moving row, Google and LinkedIn taking turns.
 import Beleg from './Beleg.astro';
-import { reviews, review } from '../data/reviews.js';
-const { paar, karten, misch, quote, google, linkedin } = Astro.props;
-const lauf = google ? reviews.filter((r) => r.u.includes('google') && !r.mix) : linkedin ? reviews.filter((r) => r.u.includes('linkedin')) : ['timon', 'kim', 'klose', 'gary', 'ilyes', 'kirill', 'boris', 'daniel'].map((k) => review[k]);
+import { review } from '../data/reviews.js';
+const { paar, karten, misch, quote, alle } = Astro.props;
+const wechsel = ['kim', 'klose', 'gary', 'timon', 'antal', 'ilyes', 'justin', 'daniel', 'kirill', 'boris'];
+const lauf = (alle ? wechsel : ['timon', 'kim', 'klose', 'gary', 'ilyes', 'kirill', 'boris', 'daniel']).map((k) => review[k]);
 const big = misch ? ['klose', 'kim', 'timon', 'antal', 'ilyes', 'gary', 'daniel', 'justin', 'boris', 'kirill'].map((k) => review[k]) : [...(quote ? [{ q: quote[0], n: quote[1], r: quote[2] }] : []), ...['klose', 'timon', 'ilyes', 'gary', 'daniel', 'boris'].map((k) => review[k]).filter((r) => r.n !== quote?.[1])].slice(0, 5);
 const ini = (n) => n.split(' ').map((x) => x[0]).slice(0, 2).join('');
 ---
 {paar ? <div class="vqs">{paar.map((r, i) => <figure class={i ? 'vq is-2' : 'vq'}><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} /></figcaption></figure>)}</div>
   : karten ? <section class:list={['lauf is-gross', misch && 'is-misch']} aria-label="Was Kunden über uns sagen" data-lauf data-dir="-1"><ul>{big.map((r) => <li><figure class="rvw"><blockquote>„{r.q}“</blockquote><figcaption><i aria-hidden="true">{ini(r.n)}</i><span><b>{r.n}</b>{r.r}</span><Beleg n={r.n} /></figcaption></figure></li>)}</ul></section>
-  : <section class:list={['lauf', google && 'is-g']} aria-label="Was Kunden über uns sagen" data-lauf><ul>{lauf.map((r) => <li><figure class="vq"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} /></figcaption></figure></li>)}</ul></section>}
+  : <section class:list={['lauf', alle && 'is-g']} aria-label="Was Kunden über uns sagen" data-lauf><ul>{lauf.map((r) => <li><figure class="vq"><blockquote>„{r.q}“</blockquote><figcaption><b>{r.n}</b>{r.r}<Beleg n={r.n} /></figcaption></figure></li>)}</ul></section>}
 {!paar && <script is:inline src="/js/lauf.js" defer></script>}

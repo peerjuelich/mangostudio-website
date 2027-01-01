@@ -16,15 +16,12 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', itemLis
       <div class="ph-b"><a class="b b-ember b-lg" href="/kontakt">Gespräch buchen</a><a class="tl-a" href="#geschichten">Zu den Geschichten</a></div>
     </div>
   </section>
-  <Stimmen google />
+  <Stimmen alle />
+  <div class="wx"><p class="ub-g"><b>4,9 von 5</b><span>So bewerten uns unsere Kunden bei Google.</span><a class="tl-a" href={google} target="_blank" rel="noopener">Auf Google ansehen</a></p></div>
   <section class="sx ks" id="geschichten" aria-label="Kundengeschichten">
     <div class="wx">
       <ul class="tk">{stories.filter((s) => !s.of).map((s) => <li><StoryTile s={s} h="h2" /></li>)}</ul>
     </div>
-  </section>
-  <section class="s-x" aria-labelledby="h-rv">
-    <div class="wx"><div class="rv2-h"><h2 class="h2" id="h-rv">Das sagen Kunden auf LinkedIn</h2><p><a href={google} target="_blank" rel="noopener"><b>4,9 von 5 Sternen</b> auf Google</a></p></div></div>
-    <Stimmen linkedin />
   </section>
   <Cta h="Was sollen wir für Sie bauen?" />
 </Base>
