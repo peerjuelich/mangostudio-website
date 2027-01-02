@@ -1,6 +1,6 @@
 {
-  "monat": "Dezember 2026",
-  "gemessen": "2026-12-25",
+  "monat": "Januar 2027",
+  "gemessen": "2027-01-02",
   "fragen": [
     "Welcher Immobilienmakler in STADT ist der beste?",
     "Makler mit den besten Bewertungen in STADT",
@@ -8,12 +8,12 @@
   ],
   "regel": "ChatGPT ohne Anmeldung, mit Websuche, jede Frage in einem neuen Chat. Es zählt die Zahl der Google-Bewertungen des Büros auf Platz 1 der Liste. Wert je Stadt: Median der drei Antworten.",
   "antworten": {
-    "Lüneburg": [115, 115, 79],
-    "Hannover": [84, 106, 419],
-    "Hamburg": [143, 156, 452],
-    "München": [763, 763, 230],
+    "Lüneburg": [108, 115, 86],
+    "Hannover": [114, 114, 419],
+    "Hamburg": [143, 156, 246],
+    "München": [764, 764, 764],
     "Bielefeld": [634, 193, 634],
-    "Berlin": [1407, 229, 1407]
+    "Berlin": [1451, 315, 1451]
   },
-  "frueher": { "Oktober 2026": { "Lüneburg": 88, "Hannover": 106, "Hamburg": 175, "München": 214, "Bielefeld": 405, "Berlin": 1360 } }
+  "frueher": { "Oktober 2026": { "Lüneburg": 88, "Hannover": 106, "Hamburg": 175, "München": 214, "Bielefeld": 405, "Berlin": 1360 }, "Dezember 2026": { "Lüneburg": 115, "Hannover": 106, "Hamburg": 156, "München": 763, "Bielefeld": 634, "Berlin": 1407 } }
 }
